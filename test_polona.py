@@ -111,6 +111,7 @@ def test_parse_year_bounds_and_author_death_year() -> None:
 	assert polona_client.parse_year_bounds('[19 w.]') == (1801, 1900)
 	assert polona_client.parse_year_bounds('[przed 1900]') == (None, 1900)
 	assert polona_client.parse_year_bounds('[nie po 1900]') == (None, 1900)
+	assert polona_client.parse_year_bounds('[non post 1927]') == (None, 1927)
 	assert polona_client.parse_year_bounds('[ante 1918]') == (None, 1918)
 	assert polona_client.parse_year_bounds('[nie przed 1901]') == (1901, None)
 	assert polona_client.parse_year_bounds('b.d.', '1923-01-01') == (1923, 1923)
@@ -241,6 +242,24 @@ def test_commons_ops_filename_and_wikitext() -> None:
 	assert 'Poczt.13813a' in wt
 	assert '[[Category:Hrodna]]' in wt
 	assert '[[Category:1910 postcards]]' in wt
+
+	art_wt = commons_ops.build_commons_wikitext(
+		rec,
+		dec,
+		description_en='Test engraving.',
+		categories=('Hrodna',),
+		use_artwork_template=True,
+		author_override='{{Creator:Napoleon Orda}}',
+		date_override='1875',
+	)
+	assert '{{Artwork' in art_wt
+	assert '|artist = {{Creator:Napoleon Orda}}' in art_wt
+	assert '|date = 1875' in art_wt
+
+	sha_hits = commons_ops.parse_allimages_sha1_response({
+		'query': {'allimages': [{'title': 'File:Existing.jpg'}, {'name': 'Bare.jpg'}, {'title': 'File:Existing.jpg'}]}
+	})
+	assert sha_hits == ['File:Existing.jpg', 'File:Bare.jpg']
 
 
 def test_commons_dedup_id_and_perceptual_layers(tmp_path: Path) -> None:

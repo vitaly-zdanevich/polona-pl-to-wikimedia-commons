@@ -208,7 +208,7 @@ def upload_to_commons(
 		raise FileExistsError(f'Commons file already exists: {file_page.title()}')
 
 	file_size = local_path.stat().st_size
-	chunk_size = 1024 * 1024 if file_size > 4 * 1024 * 1024 else 0
+	chunk_size = 4 * 1024 * 1024 if file_size > 8 * 1024 * 1024 else 0
 	ok = site.upload(
 		file_page,
 		source_filename=str(local_path),

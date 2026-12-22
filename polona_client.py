@@ -126,7 +126,7 @@ def parse_year_bounds(date_descriptive: str, iso_date: str = '') -> tuple[int | 
 	if years:
 		if len(years) == 1:
 			y_str = str(years[0])
-			if re.search(r'\bnie\s+po\s+' + y_str + r'\b', low):
+			if re.search(r'\b(?:nie\s+po|non\s+post)\s+' + y_str + r'\b', low):
 				return None, years[0]
 			if re.search(r'\bnie\s+przed\s+' + y_str + r'\b', low):
 				return years[0], None
