@@ -125,12 +125,17 @@ def parse_year_bounds(date_descriptive: str, iso_date: str = '') -> tuple[int | 
 	years = [int(y) for y in YEAR_RE.findall(desc)]
 	if years:
 		if len(years) == 1:
-			if re.search(r'\b(?:nie\s+przed|po|post|after)\s+' + str(years[0]) + r'\b', low):
-				return years[0], None
-			if re.search(r'\b' + str(years[0]) + r'\s*[-–]\s*(?:\]|$)', low):
-				return years[0], None
-			if re.search(r'\b(?:przed|ante|before|nie\s+później\s+niż|do)\s+' + str(years[0]) + r'\b', low):
+			y_str = str(years[0])
+			if re.search(r'\bnie\s+po\s+' + y_str + r'\b', low):
 				return None, years[0]
+			if re.search(r'\bnie\s+przed\s+' + y_str + r'\b', low):
+				return years[0], None
+			if re.search(r'\b(?:przed|ante|before|nie\s+później\s+niż|do)\s+' + y_str + r'\b', low):
+				return None, years[0]
+			if re.search(r'\b(?:po|post|after)\s+' + y_str + r'\b', low):
+				return years[0], None
+			if re.search(r'\b' + y_str + r'\s*[-–]\s*(?:\]|$)', low):
+				return years[0], None
 		return min(years), max(years)
 	# Check century descriptions like "[19 w.]" -> (1801, 1900)
 	cent_match = CENTURY_RE.search(desc)
@@ -150,17 +155,17 @@ def extract_author_death_year(creator_string: str) -> int | None:
 	returning None for floruit ranges "(fl. ca 1875-1905)", open-ended ranges
 	"(1920- )", post-terminus markers "(1880-po 1920)", or undated names.
 	'''
-	if re.search(r'\(\s*fl\.', creator_string, re.IGNORECASE):
+	if re.search(r'\(\s*(?:fl\.|czynny|active)', creator_string, re.IGNORECASE):
 		return None
 	m = re.search(
-		r'\(\s*(?:(?:ca\.?|ok\.?)\s*)?\d{4}\s*[-–]\s*(?:(?:ca\.?|ok\.?|przed)\s*)?(\d{4})\s*\)',
+		r'\(\s*(?:(?:ca\.?|ok\.?)\s*)?\d{4}\s*[-–]\s*(?:(?:ca\.?|ok\.?|przed|ante)\s*)?(\d{4})\s*\)',
 		creator_string,
 		re.IGNORECASE,
 	)
 	if m:
 		return int(m.group(1))
 	m_died = re.search(
-		r'\(\s*(?:zm\.|d\.|†)\s*(?:(?:ca\.?|ok\.?|przed)\s*)?(\d{4})\s*\)',
+		r'\(\s*(?:zm\.|d\.|†)\s*(?:(?:ca\.?|ok\.?|przed|ante)\s*)?(\d{4})\s*\)',
 		creator_string,
 		re.IGNORECASE,
 	)
@@ -346,8 +351,10 @@ class PolonaClient:
 		url: str,
 		method: str = 'GET',
 		json_body: dict[str, Any] | None = None,
+		timeout: int | None = None,
 	) -> bytes:
 		'''Execute an HTTP request with bounded exponential backoff on transient failures.'''
+		req_timeout = self.timeout if timeout is None else timeout
 		data = None
 		headers = {'User-Agent': self.user_agent}
 		if json_body is not None:
@@ -358,7 +365,7 @@ class PolonaClient:
 		for attempt in range(1, self.max_attempts + 1):
 			req = urllib.request.Request(url, data=data, method=method, headers=headers)
 			try:
-				with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+				with urllib.request.urlopen(req, timeout=req_timeout) as resp:
 					return resp.read()
 			except urllib.error.HTTPError as exc:
 				last_error = exc
@@ -430,9 +437,15 @@ class PolonaClient:
 		raw_obj = self.fetch_object(oid)
 		return parse_search_hit(search_hit, raw_object=raw_obj)
 
-	def download_image(self, image_url: str, destination: Path) -> tuple[bytes, str, str]:
+	def download_image(
+		self,
+		image_url: str,
+		destination: Path,
+		*,
+		timeout: int = 180,
+	) -> tuple[bytes, str, str]:
 		'''Download an IIIF JPEG unchanged and return (bytes, sha1_hex, sha256_hex).'''
-		payload = self._request_bytes(image_url, method='GET')
+		payload = self._request_bytes(image_url, method='GET', timeout=timeout)
 		destination.parent.mkdir(parents=True, exist_ok=True)
 		destination.write_bytes(payload)
 		sha1_hex = hashlib.sha1(payload).hexdigest()

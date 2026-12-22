@@ -110,6 +110,7 @@ def test_parse_year_bounds_and_author_death_year() -> None:
 	assert polona_client.parse_year_bounds('[1880-1895]') == (1880, 1895)
 	assert polona_client.parse_year_bounds('[19 w.]') == (1801, 1900)
 	assert polona_client.parse_year_bounds('[przed 1900]') == (None, 1900)
+	assert polona_client.parse_year_bounds('[nie po 1900]') == (None, 1900)
 	assert polona_client.parse_year_bounds('[ante 1918]') == (None, 1918)
 	assert polona_client.parse_year_bounds('[nie przed 1901]') == (1901, None)
 	assert polona_client.parse_year_bounds('b.d.', '1923-01-01') == (1923, 1923)
@@ -117,8 +118,10 @@ def test_parse_year_bounds_and_author_death_year() -> None:
 	assert polona_client.extract_author_death_year('Bułhak, Jan (1876-1950)') == 1950
 	assert polona_client.extract_author_death_year('Kamieński, Antoni (1860-1933) Rytownik') == 1933
 	assert polona_client.extract_author_death_year('Zuliani, Giovanni (1730-ok. 1814). Ryt') == 1814
+	assert polona_client.extract_author_death_year('Dudrak, Andrzej Jan (1835-ante 1873). Rytownik') == 1873
 	assert polona_client.extract_author_death_year('Kowalski, Jan (zm. 1938)') == 1938
 	assert polona_client.extract_author_death_year('Boczkowski, Paweł (fl. ca 1875-1905)') is None
+	assert polona_client.extract_author_death_year('Musiałowski, Antoni (czynny 1882-1889) Rytownik') is None
 	assert polona_client.extract_author_death_year('Nowak, Jan (1920- )') is None
 	assert polona_client.extract_author_death_year('Nowak, Jan (1880-po 1920)') is None
 
