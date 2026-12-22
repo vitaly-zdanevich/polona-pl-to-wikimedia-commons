@@ -50,11 +50,11 @@ def add_image_to_wikidata_item(
 	file_page = pywikibot.FilePage(commons, f'File:{clean_name}')
 	claim = pywikibot.Claim(repo, 'P18')
 	claim.setTarget(file_page)
-	item.addClaim(claim, summary=summary)
-
 	ref = pywikibot.Claim(repo, 'P854')
 	ref.setTarget(source_url)
-	claim.addSources([ref], summary=summary)
+	claim_json = claim.toJSON()
+	claim_json['references'] = [{'snaks': {'P854': [ref.toJSON()['mainsnak']]}}]
+	item.editEntity({'claims': [claim_json]}, summary=summary)
 	return True
 
 
@@ -64,7 +64,7 @@ def link_commons_category_to_wikidata(
 	summary: str,
 	pywikibot_dir: Path = DEFAULT_PYWIKIBOT_DIR,
 ) -> dict[str, bool]:
-	'''Ensure a Wikidata item has both P373 and a commonswiki sitelink to `Category:<name>`.'''
+	'''Ensure a Wikidata item has both P373 and a commonswiki sitelink in one atomic edit.'''
 	os.environ.setdefault('PYWIKIBOT_DIR', str(pywikibot_dir))
 	import pywikibot
 
@@ -76,16 +76,20 @@ def link_commons_category_to_wikidata(
 	item = pywikibot.ItemPage(repo, qid)
 	item.get()
 
+	patch_data: dict[str, Any] = {}
 	p373_added = False
 	if not claim_target_exists(item.claims, 'P373', clean_cat):
 		claim = pywikibot.Claim(repo, 'P373')
 		claim.setTarget(clean_cat)
-		item.addClaim(claim, summary=summary)
+		patch_data['claims'] = [claim.toJSON()]
 		p373_added = True
 
 	sitelink_added = False
 	if 'commonswiki' not in item.sitelinks:
-		item.setSitelink({'site': 'commonswiki', 'title': f'Category:{clean_cat}'}, summary=summary)
+		patch_data['sitelinks'] = {'commonswiki': {'site': 'commonswiki', 'title': f'Category:{clean_cat}'}}
 		sitelink_added = True
+
+	if patch_data:
+		item.editEntity(patch_data, summary=summary)
 
 	return {'p373_added': p373_added, 'sitelink_added': sitelink_added}

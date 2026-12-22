@@ -353,3 +353,62 @@ def test_wikidata_claim_target_exists() -> None:
 	assert wikidata_ops.claim_target_exists(claims, 'P373', 'Hrodna') is True
 	assert wikidata_ops.claim_target_exists(claims, 'P18', 'Test.jpg') is True
 	assert wikidata_ops.claim_target_exists(claims, 'P18', 'Other.jpg') is False
+
+
+def test_wikidata_atomic_edit_helpers() -> None:
+	'''Verify add_image_to_wikidata_item and link_commons_category_to_wikidata use single atomic editEntity calls.'''
+	import sys
+	import types
+
+	recorded_edits: list[dict] = []
+
+	class _FakeSite:
+		def login(self) -> None:
+			pass
+
+	class _FakeFilePage:
+		def __init__(self, site: object, title: str) -> None:
+			self._title = title
+
+		def title(self, with_ns: bool = True) -> str:
+			return self._title if with_ns else self._title.replace('File:', '', 1)
+
+	class _FakeClaim:
+		def __init__(self, repo: object, prop: str) -> None:
+			self.prop = prop
+			self.target: object = None
+
+		def setTarget(self, target: object) -> None:
+			self.target = target
+
+		def toJSON(self) -> dict:
+			return {'mainsnak': {'property': self.prop, 'datavalue': {'value': str(self.target)}}}
+
+	class _FakeItemPage:
+		def __init__(self, repo: object, qid: str) -> None:
+			self.id = qid
+			self.claims: dict = {}
+			self.sitelinks: dict = {}
+
+		def get(self) -> None:
+			pass
+
+		def editEntity(self, data: dict, summary: str = '') -> None:
+			recorded_edits.append({'qid': self.id, 'data': data, 'summary': summary})
+
+	fake_pwb = types.ModuleType('pywikibot')
+	fake_pwb.config = types.SimpleNamespace(usernames={'wikidata': {}, 'commons': {}})  # type: ignore[attr-defined]
+	fake_pwb.Site = lambda *args, **kwargs: _FakeSite()  # type: ignore[attr-defined]
+	fake_pwb.ItemPage = _FakeItemPage  # type: ignore[attr-defined]
+	fake_pwb.FilePage = _FakeFilePage  # type: ignore[attr-defined]
+	fake_pwb.Claim = _FakeClaim  # type: ignore[attr-defined]
+
+	with patch.dict(sys.modules, {'pywikibot': fake_pwb}):
+		ok = wikidata_ops.add_image_to_wikidata_item('Q123', 'File:Sample.jpg', 'https://polona.pl/item-view/abc?page=0', 'add P18')
+		res = wikidata_ops.link_commons_category_to_wikidata('Q123', 'Category:Sample Cat', 'link cat')
+
+	assert ok is True
+	assert res == {'p373_added': True, 'sitelink_added': True}
+	assert len(recorded_edits) == 2
+	assert 'references' in recorded_edits[0]['data']['claims'][0]
+	assert recorded_edits[1]['data']['sitelinks']['commonswiki']['title'] == 'Category:Sample Cat'
