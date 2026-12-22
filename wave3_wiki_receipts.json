@@ -1,0 +1,79 @@
+[
+  {
+    "lang": "pl",
+    "title": "Powiat borysowski",
+    "file": "Map of Barysau County, Minsk Governorate (Mappa powiatu borysowskiego Minskey Gubernii), 1847 manuscript (Polona M-5929).jpg",
+    "mode": "infobox_param",
+    "status": "embedded"
+  },
+  {
+    "lang": "be",
+    "title": "Барысаўскі павет",
+    "file": "Map of Barysau County, Minsk Governorate (Mappa powiatu borysowskiego Minskey Gubernii), 1847 manuscript (Polona M-5929).jpg",
+    "mode": "after_infobox_thumb",
+    "status": "embedded"
+  },
+  {
+    "lang": "pl",
+    "title": "Powiat oszmiański",
+    "file": "Map of Asmiany County (Powiat oszmianski 1896) by Czeslaw Jankowski, 1896 (Polona ZZK 28 298).jpg",
+    "mode": "infobox_param",
+    "status": "embedded"
+  },
+  {
+    "lang": "be",
+    "title": "Ашмянскі павет (Расійская імперыя)",
+    "file": "Map of Asmiany County (Powiat oszmianski 1896) by Czeslaw Jankowski, 1896 (Polona ZZK 28 298).jpg",
+    "mode": "section_thumb",
+    "status": "embedded"
+  },
+  {
+    "lang": "pl",
+    "title": "Powiat piński (I Rzeczpospolita)",
+    "file": "Pinsk County in Southern Lithuania (Powiat Pinski w Litwie Poludniowey), 1772 multicolor manuscript map after Rizzi Zannoni (Polona ZZK 2 021).jpg",
+    "mode": "section_thumb",
+    "status": "embedded"
+  },
+  {
+    "lang": "uk",
+    "title": "Пінський повіт (Велике князівство Литовське)",
+    "file": "Pinsk County in Southern Lithuania (Powiat Pinski w Litwie Poludniowey), 1772 multicolor manuscript map after Rizzi Zannoni (Polona ZZK 2 021).jpg",
+    "mode": "section_thumb",
+    "status": "embedded"
+  },
+  {
+    "lang": "be",
+    "title": "Рымдзюны",
+    "file": "Geometric manuscript estate plan of Rymdziuny (Vilna Governorate), 1872 (Polona ZZK 24 816).jpg",
+    "mode": "section_thumb",
+    "status": "embedded"
+  },
+  {
+    "lang": "be-tarask",
+    "title": "Рымдзюны",
+    "file": "Manuscript estate plan of Rymdziuny (Zenkowycz heirs, Vilna Governorate), 1808 (Polona ZZK 24 817).jpg",
+    "mode": "section_thumb",
+    "status": "embedded"
+  },
+  {
+    "lang": "pl",
+    "title": "Bitwa pod Leśną",
+    "file": "Plan of the Battle of Lesnaya (28 September 1708), bilingual Russian-French lithograph, Saint Petersburg 1819 (Polona ZZK 3 480).jpg",
+    "mode": "section_thumb",
+    "status": "embedded"
+  },
+  {
+    "lang": "uk",
+    "title": "Битва під Лісною",
+    "file": "Plan of the Battle of Lesnaya (28 September 1708), bilingual Russian-French lithograph, Saint Petersburg 1819 (Polona ZZK 3 480).jpg",
+    "mode": "section_thumb",
+    "status": "embedded"
+  },
+  {
+    "lang": "uk",
+    "title": "Огінський канал",
+    "file": "Geographical map of the canals in Lithuania and Belarus (Geographische Charte von den Kanaelen in Lithauen), pre-1848 (Polona ZZK 5 756).jpg",
+    "mode": "section_thumb",
+    "status": "embedded"
+  }
+]
