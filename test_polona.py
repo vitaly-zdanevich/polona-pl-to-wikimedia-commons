@@ -33,7 +33,7 @@ def _sample_search_hit(
 		'dateDescriptive': {'values': [date_desc]},
 	}
 	if creators is not None:
-		basic['creator'] = {'values': creators}
+		basic['creatorForSearch'] = {'values': creators}
 	return {
 		'objectId': object_id,
 		'basicFields': basic,
@@ -106,14 +106,51 @@ def test_parse_search_hit_and_iiif_tiles() -> None:
 
 
 def test_parse_year_bounds_and_author_death_year() -> None:
-	'''Verify date range, century parsing, and NUKAT authority death-year extraction.'''
+	'''Verify date range, century, open-bound parsing, and NUKAT authority death-year extraction.'''
 	assert polona_client.parse_year_bounds('[1880-1895]') == (1880, 1895)
 	assert polona_client.parse_year_bounds('[19 w.]') == (1801, 1900)
+	assert polona_client.parse_year_bounds('[przed 1900]') == (None, 1900)
+	assert polona_client.parse_year_bounds('[ante 1918]') == (None, 1918)
+	assert polona_client.parse_year_bounds('[nie przed 1901]') == (1901, None)
 	assert polona_client.parse_year_bounds('b.d.', '1923-01-01') == (1923, 1923)
 	assert polona_client.parse_year_bounds('b.d.', '') == (None, None)
 	assert polona_client.extract_author_death_year('Bułhak, Jan (1876-1950)') == 1950
+	assert polona_client.extract_author_death_year('Kamieński, Antoni (1860-1933) Rytownik') == 1933
+	assert polona_client.extract_author_death_year('Zuliani, Giovanni (1730-ok. 1814). Ryt') == 1814
 	assert polona_client.extract_author_death_year('Kowalski, Jan (zm. 1938)') == 1938
+	assert polona_client.extract_author_death_year('Boczkowski, Paweł (fl. ca 1875-1905)') is None
 	assert polona_client.extract_author_death_year('Nowak, Jan (1920- )') is None
+	assert polona_client.extract_author_death_year('Nowak, Jan (1880-po 1920)') is None
+
+
+def test_parse_v2_creator_contributor_and_note_fields() -> None:
+	'''Regression test: Polona v2 emits creatorForSearch, contributorForSearch, and metadata.note.'''
+	hit = _sample_search_hit(
+		title='Litwin i Białorusin',
+		date_desc='[1912]',
+		iso_date='1912-01-01',
+		creators=['Kamieński, Antoni (1860-1933) Rytownik'],
+	)
+	hit['expandedFields']['contributorForSearch'] = {
+		'values': ['Orda, Napoleon (1807-1883). Autor wzoru']
+	}
+	obj = _sample_object_json()
+	obj['metadata']['note'] = 'Rycina z: "Szkice z Puszczy Białowieskiej", Warszawa 1912.'
+	rec = polona_client.parse_search_hit(hit, obj)
+	assert rec.creators == ('Kamieński, Antoni (1860-1933) Rytownik',)
+	assert rec.contributors == ('Orda, Napoleon (1807-1883). Autor wzoru',)
+	assert rec.note == 'Rycina z: "Szkice z Puszczy Białowieskiej", Warszawa 1912.'
+
+
+def test_rights_rejects_open_ended_lower_bound_date() -> None:
+	'''Open-ended lower bounds like "[nie przed 1901]" must not pass as bounded pre-1905.'''
+	hit = _sample_search_hit(date_desc='[nie przed 1901]', iso_date='1901-01-01')
+	rec = polona_client.parse_search_hit(hit, _sample_object_json())
+	assert rec.start_year == 1901
+	assert rec.end_year is None
+	dec = rights.evaluate_rights(rec, visual_2d_verified=True, current_year=2026)
+	assert not dec.eligible
+	assert 'missing bounded creation year' in dec.reason
 
 
 def test_rights_rejects_copyright_protected_and_unverified_2d() -> None:

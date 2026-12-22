@@ -155,6 +155,8 @@ def main() -> None:
 				'rcbn_id': full_rec.rcbn_id,
 				'title': full_rec.title,
 				'creators': list(full_rec.creators),
+				'contributors': list(full_rec.contributors),
+				'note': full_rec.note,
 				'date_descriptive': full_rec.date_descriptive,
 				'start_year': full_rec.start_year,
 				'end_year': full_rec.end_year,

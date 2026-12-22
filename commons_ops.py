@@ -93,6 +93,8 @@ def build_commons_wikitext(
 	categories: Iterable[str] = (),
 	page_index: int = 0,
 	use_artwork_template: bool = False,
+	author_override: str = '',
+	date_override: str = '',
 ) -> str:
 	'''Build full multilingual Wikimedia Commons file description wikitext for a Polona scan.'''
 	if not decision.eligible:
@@ -108,17 +110,26 @@ def build_commons_wikitext(
 		pl_parts.append(f"''Adres wydawniczy'': {record.imprint}")
 	if record.physical_description:
 		pl_parts.append(f"''Opis fizyczny'': {record.physical_description}")
+	if record.note:
+		pl_parts.append(f"''Uwagi'': {record.note}")
 	if record.call_number:
 		pl_parts.append(f"''Sygnatura'': {record.call_number}")
 	desc_lines.append(f'{{{{pl|1={" — ".join(p for p in pl_parts if p)}}}}}')
 	description_block = '\n'.join(desc_lines)
 
-	date_text = record.date_descriptive or record.iso_date or (
+	date_text = date_override.strip() or record.date_descriptive or record.iso_date or (
 		f'{record.start_year}–{record.end_year}'
 		if record.start_year and record.end_year and record.start_year != record.end_year
 		else str(record.start_year or record.end_year or '')
 	)
-	author_text = '; '.join(record.creators) if record.creators else '{{unknown|author}}'
+	if author_override.strip():
+		author_text = author_override.strip()
+	elif record.creators:
+		author_text = '; '.join(record.creators)
+	elif record.contributors:
+		author_text = '; '.join(record.contributors)
+	else:
+		author_text = '{{unknown|author}}'
 	source_text = _format_polona_source(record, page_index=page_index)
 	institution_text = _format_institution(record.institution) if record.institution else ''
 
@@ -196,6 +207,8 @@ def upload_to_commons(
 	if file_page.exists():
 		raise FileExistsError(f'Commons file already exists: {file_page.title()}')
 
+	file_size = local_path.stat().st_size
+	chunk_size = 1024 * 1024 if file_size > 4 * 1024 * 1024 else 0
 	ok = site.upload(
 		file_page,
 		source_filename=str(local_path),
@@ -203,6 +216,7 @@ def upload_to_commons(
 		comment=summary,
 		ignore_warnings=False,
 		report_success=True,
+		chunk_size=chunk_size,
 	)
 	if not ok:
 		raise RuntimeError(f'Pywikibot upload returned False for {target_filename}')

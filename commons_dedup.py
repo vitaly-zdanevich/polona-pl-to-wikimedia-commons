@@ -25,6 +25,9 @@ from PIL import Image
 
 from polona_client import PolonaRecord
 
+# Polona archival map scans regularly exceed Pillow's 89 MP default limit (100-260 MP).
+Image.MAX_IMAGE_PIXELS = None
+
 
 USER_AGENT = 'polona-commons-uploader/1.0 (https://commons.wikimedia.org/wiki/Category:Files_from_Polona)'
 RASTER_IMAGE_EXTENSIONS = frozenset({'.jpg', '.jpeg', '.png', '.tif', '.tiff', '.webp', '.gif'})

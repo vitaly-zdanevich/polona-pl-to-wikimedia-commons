@@ -99,7 +99,7 @@ def evaluate_rights(
 	'''Evaluate dual-jurisdiction (source country + US) public-domain status for one Polona scan.'''
 	now_year = current_year if current_year is not None else datetime.now(timezone.utc).year
 	us_pub_cutoff = now_year - 96  # 1930 in 2026
-	latest_year = record.end_year or record.start_year
+	latest_year = record.end_year
 	wrapper = 'PD-Art' if _is_art_record(record) else 'PD-scan'
 
 	if not record.is_public_domain_claimed or record.copyright_protected:

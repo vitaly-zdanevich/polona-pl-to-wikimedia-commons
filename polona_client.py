@@ -73,6 +73,7 @@ class PolonaRecord:
 	license_name: str
 	copyright_protected: bool
 	is_public_domain_claimed: bool
+	note: str = ''
 	tiles: tuple[PolonaTile, ...] = field(default_factory=tuple)
 	raw_search_hit: dict[str, Any] = field(default_factory=dict)
 	raw_object_json: dict[str, Any] = field(default_factory=dict)
@@ -115,10 +116,21 @@ def parse_year_bounds(date_descriptive: str, iso_date: str = '') -> tuple[int | 
 
 	Prefers explicit 4-digit years in `date_descriptive`; falls back to `iso_date`
 	only when `date_descriptive` contains no explicit years and no vague century.
+	Open-ended lower bounds such as "[nie przed 1901]" or "[po 1905]" return
+	`(year, None)` so callers never treat a lower bound as an upper date bound.
+	Upper-only bounds such as "[przed 1900]" or "[ante 1918]" return `(None, year)`.
 	'''
 	desc = _clean_text(date_descriptive)
+	low = desc.lower()
 	years = [int(y) for y in YEAR_RE.findall(desc)]
 	if years:
+		if len(years) == 1:
+			if re.search(r'\b(?:nie\s+przed|po|post|after)\s+' + str(years[0]) + r'\b', low):
+				return years[0], None
+			if re.search(r'\b' + str(years[0]) + r'\s*[-–]\s*(?:\]|$)', low):
+				return years[0], None
+			if re.search(r'\b(?:przed|ante|before|nie\s+później\s+niż|do)\s+' + str(years[0]) + r'\b', low):
+				return None, years[0]
 		return min(years), max(years)
 	# Check century descriptions like "[19 w.]" -> (1801, 1900)
 	cent_match = CENTURY_RE.search(desc)
@@ -134,12 +146,24 @@ def parse_year_bounds(date_descriptive: str, iso_date: str = '') -> tuple[int | 
 def extract_author_death_year(creator_string: str) -> int | None:
 	'''Extract a verified death year from a Polish/NUKAT authority string like "Bułhak, Jan (1876-1950)".
 
-	Returns None for open-ended ranges like "(1920- )" or undated names.
+	Supports approximate markers like "(1730-ok. 1814)" and "(zm. 1938)", while
+	returning None for floruit ranges "(fl. ca 1875-1905)", open-ended ranges
+	"(1920- )", post-terminus markers "(1880-po 1920)", or undated names.
 	'''
-	m = re.search(r'\(\s*(?:ca\s*)?\d{4}\s*[-–]\s*(\d{4})\s*\)', creator_string)
+	if re.search(r'\(\s*fl\.', creator_string, re.IGNORECASE):
+		return None
+	m = re.search(
+		r'\(\s*(?:(?:ca\.?|ok\.?)\s*)?\d{4}\s*[-–]\s*(?:(?:ca\.?|ok\.?|przed)\s*)?(\d{4})\s*\)',
+		creator_string,
+		re.IGNORECASE,
+	)
 	if m:
 		return int(m.group(1))
-	m_died = re.search(r'\(\s*(?:zm\.|d\.|†)\s*(\d{4})\s*\)', creator_string, re.IGNORECASE)
+	m_died = re.search(
+		r'\(\s*(?:zm\.|d\.|†)\s*(?:(?:ca\.?|ok\.?|przed)\s*)?(\d{4})\s*\)',
+		creator_string,
+		re.IGNORECASE,
+	)
 	if m_died:
 		return int(m_died.group(1))
 	return None
@@ -198,8 +222,28 @@ def parse_search_hit(
 	titles = _field_values(basic, 'title')
 	title = titles[0] if titles else _clean_text(obj_meta.get('title'))
 
-	creators = _field_values(basic, 'creator') or _field_values(expanded, 'creator')
-	contributors = _field_values(expanded, 'contributor')
+	creators = (
+		_field_values(basic, 'creatorForSearch')
+		or _field_values(basic, 'creator')
+		or _field_values(expanded, 'creatorForSearch')
+		or _field_values(expanded, 'creator')
+	)
+	if not creators:
+		meta_creator = _clean_text(obj_meta.get('creator'))
+		if meta_creator:
+			creators = (meta_creator,)
+
+	contributors = (
+		_field_values(expanded, 'contributorForSearch')
+		or _field_values(expanded, 'contributor')
+		or _field_values(expanded, 'contributorCorpForSearch')
+	)
+	if not contributors:
+		meta_contrib = _clean_text(obj_meta.get('contributor'))
+		if meta_contrib:
+			contributors = (meta_contrib,)
+
+	note = _clean_text(obj_meta.get('note'))
 
 	dates_desc = _field_values(basic, 'dateDescriptive')
 	date_descriptive = dates_desc[0] if dates_desc else _clean_text(obj_meta.get('dateDescriptive'))
@@ -276,6 +320,7 @@ def parse_search_hit(
 		license_name=license_name,
 		copyright_protected=copyright_protected,
 		is_public_domain_claimed=is_pd_claimed,
+		note=note,
 		tiles=tiles,
 		raw_search_hit=hit,
 		raw_object_json=obj,
