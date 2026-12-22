@@ -14,6 +14,7 @@ from pathlib import Path
 import re
 import time
 from typing import Any
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -89,10 +90,10 @@ class PolonaRecord:
 
 
 def _clean_text(value: Any) -> str:
-	'''Collapse whitespace and coerce optional JSON values to clean strings.'''
+	'''Collapse whitespace, NFC-normalize Unicode, and coerce optional JSON values to clean strings.'''
 	if value is None:
 		return ''
-	return re.sub(r'\s+', ' ', str(value)).strip()
+	return unicodedata.normalize('NFC', re.sub(r'\s+', ' ', str(value)).strip())
 
 
 def _field_values(container: dict[str, Any] | None, field_name: str) -> tuple[str, ...]:

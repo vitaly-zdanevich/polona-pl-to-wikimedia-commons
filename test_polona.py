@@ -144,6 +144,7 @@ def test_parse_v2_creator_contributor_and_note_fields() -> None:
 	assert rec.creators == ('Kamieński, Antoni (1860-1933) Rytownik',)
 	assert rec.contributors == ('Orda, Napoleon (1807-1883). Autor wzoru',)
 	assert rec.note == 'Rycina z: "Szkice z Puszczy Białowieskiej", Warszawa 1912.'
+	assert polona_client._clean_text('party\u00e2u\u030c') == 'party\u00e2\u01d4'
 
 
 def test_rights_rejects_open_ended_lower_bound_date() -> None:
