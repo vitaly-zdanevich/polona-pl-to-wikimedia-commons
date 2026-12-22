@@ -1,0 +1,77 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - '**'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    name: Tests and static checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      # Use system python3 inside a venv so CI does not pull in a Node 20 setup action.
+      - name: Create Python virtual environment and install test tools
+        run: |
+          python3 --version
+          python3 -m venv "${RUNNER_TEMP}/venv"
+          "${RUNNER_TEMP}/venv/bin/python" -m pip install --disable-pip-version-check pytest pytest-cov pillow
+
+      - name: Compile all Python files
+        run: '"${RUNNER_TEMP}/venv/bin/python" -m py_compile *.py'
+
+      - name: Check for trailing spaces
+        run: |
+          if grep -rn ' $' *.py README.md LICENSE .github/workflows/*.yml; then
+            echo 'Trailing spaces detected.' >&2
+            exit 1
+          fi
+
+      - name: Run unit tests with coverage
+        run: >-
+          "${RUNNER_TEMP}/venv/bin/pytest" -v
+          --cov=polona_client
+          --cov=rights
+          --cov=commons_ops
+          --cov=commons_dedup
+          --cov=wikidata_ops
+          --cov-report=term-missing
+
+      - name: Validate JSON upload receipts
+        run: |
+          "${RUNNER_TEMP}/venv/bin/python" - << 'EOF'
+          import json
+          from pathlib import Path
+
+          receipt_files = sorted(Path('.').glob('batch*_receipts.json'))
+          total = 0
+          for path in receipt_files:
+          	data = json.loads(path.read_text(encoding='utf-8'))
+          	assert isinstance(data, list) and data, f'Empty receipts: {path}'
+          	for row in data:
+          		assert row.get('object_id'), f'Missing object_id in {path}'
+          		assert row.get('status') in (
+          			'uploaded',
+          			'duplicate_sha1',
+          			'commons_id_exists',
+          			'commons_higher_res_exists',
+          		), f'Unexpected status in {path}: {row}'
+          		if row['status'] == 'uploaded':
+          			assert row.get('commons_title', '').startswith('File:')
+          			assert len(row.get('sha1', '')) == 40
+          			total += 1
+          print(f'Validated {len(receipt_files)} receipt files ({total} uploaded artifacts).')
+          EOF
