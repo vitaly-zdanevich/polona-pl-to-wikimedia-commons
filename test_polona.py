@@ -413,3 +413,65 @@ def test_wikidata_atomic_edit_helpers() -> None:
 	assert len(recorded_edits) == 2
 	assert 'references' in recorded_edits[0]['data']['claims'][0]
 	assert recorded_edits[1]['data']['sitelinks']['commonswiki']['title'] == 'Category:Sample Cat'
+
+
+def test_commons_ops_upload_retries_transient_stashfailed(tmp_path: Path) -> None:
+	'''Verify upload_to_commons retries transient Swift stashfailed API errors cleanly.'''
+	import sys
+	import types
+
+	img_path = tmp_path / 'map.jpg'
+	img_path.write_bytes(b'fake-jpeg-data')
+	attempts = {'count': 0}
+
+	class _FakeAPIError(Exception):
+		def __init__(self, code: str, info: str) -> None:
+			super().__init__(f'{code}: {info}')
+			self.code = code
+			self.info = info
+
+	class _FakeFileInfo:
+		sha1 = 'a' * 40
+		size = 14
+		width = 1000
+		height = 800
+
+	class _FakeFilePage:
+		def __init__(self, site: object, title: str) -> None:
+			self._title = title
+
+		def exists(self) -> bool:
+			return False
+
+		def title(self) -> str:
+			return self._title
+
+		def full_url(self) -> str:
+			return f'https://commons.wikimedia.org/wiki/{self._title}'
+
+		@property
+		def latest_file_info(self) -> _FakeFileInfo:
+			return _FakeFileInfo()
+
+	class _FakeSite:
+		def login(self) -> None:
+			pass
+
+		def upload(self, *args: object, **kwargs: object) -> bool:
+			attempts['count'] += 1
+			if attempts['count'] == 1:
+				raise _FakeAPIError('stashfailed', 'An unknown error occurred in storage backend "local-swift-eqiad".')
+			return True
+
+	fake_pwb = types.ModuleType('pywikibot')
+	fake_pwb.config = types.SimpleNamespace(usernames={'commons': {}})  # type: ignore[attr-defined]
+	fake_pwb.Site = lambda *args, **kwargs: _FakeSite()  # type: ignore[attr-defined]
+	fake_pwb.FilePage = _FakeFilePage  # type: ignore[attr-defined]
+	fake_pwb.exceptions = types.SimpleNamespace(APIError=_FakeAPIError)  # type: ignore[attr-defined]
+
+	with patch.dict(sys.modules, {'pywikibot': fake_pwb}), patch.object(commons_ops.time, 'sleep', return_value=None):
+		result = commons_ops.upload_to_commons(img_path, 'Test_Map.jpg', '== desc ==', 'test summary', max_attempts=3)
+
+	assert attempts['count'] == 2
+	assert result['title'] == 'File:Test_Map.jpg'
+	assert result['sha1'] == 'a' * 40

@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import re
+import time
 from typing import Any
 import urllib.parse
 import urllib.request
@@ -188,14 +189,28 @@ def build_commons_wikitext(
 	)
 
 
+RETRYABLE_UPLOAD_ERROR_CODES = frozenset({
+	'stashfailed',
+	'backend-fail-internal',
+	'internal_api_error',
+	'uploadstash-file-not-found',
+})
+
+
 def upload_to_commons(
 	local_path: Path,
 	target_filename: str,
 	wikitext: str,
 	summary: str,
 	pywikibot_dir: Path = DEFAULT_PYWIKIBOT_DIR,
+	max_attempts: int = 3,
 ) -> dict[str, Any]:
-	'''Upload a verified image to Wikimedia Commons via Pywikibot and return live metadata.'''
+	'''Upload a verified image to Wikimedia Commons via Pywikibot and return live metadata.
+
+	Retries bounded transient Wikimedia storage-backend errors (such as Swift
+	`stashfailed` during chunked uploads) while verifying that the target page
+	was not already created before re-attempting.
+	'''
 	os.environ.setdefault('PYWIKIBOT_DIR', str(pywikibot_dir))
 	import pywikibot
 
@@ -209,15 +224,28 @@ def upload_to_commons(
 
 	file_size = local_path.stat().st_size
 	chunk_size = 4 * 1024 * 1024 if file_size > 8 * 1024 * 1024 else 0
-	ok = site.upload(
-		file_page,
-		source_filename=str(local_path),
-		text=wikitext,
-		comment=summary,
-		ignore_warnings=False,
-		report_success=True,
-		chunk_size=chunk_size,
-	)
+	ok = False
+	for attempt in range(1, max_attempts + 1):
+		try:
+			ok = site.upload(
+				file_page,
+				source_filename=str(local_path),
+				text=wikitext,
+				comment=summary,
+				ignore_warnings=False,
+				report_success=True,
+				chunk_size=chunk_size,
+			)
+			break
+		except pywikibot.exceptions.APIError as exc:
+			code = str(getattr(exc, 'code', '') or '').lower()
+			is_retryable = code in RETRYABLE_UPLOAD_ERROR_CODES or code.startswith('internal_api_error')
+			if not is_retryable or attempt == max_attempts:
+				raise
+			if pywikibot.FilePage(site, f'File:{target_filename}').exists():
+				ok = True
+				break
+			time.sleep(10 * attempt)
 	if not ok:
 		raise RuntimeError(f'Pywikibot upload returned False for {target_filename}')
 
