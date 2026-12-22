@@ -1,0 +1,36 @@
+[
+  {
+    "type": "wikidata_p18",
+    "qid": "Q9144562",
+    "file": "Album Widokow Historycznych Polski title sheet with Varacevicy manor by Napoleon Orda and Alojzy Misierowicz (Polona G.5304-II).jpg",
+    "added": true
+  },
+  {
+    "type": "wikipedia",
+    "lang": "pl",
+    "title": "Album widoków historycznych Polski",
+    "file": "Album Widokow Historycznych Polski title sheet with Varacevicy manor by Napoleon Orda and Alojzy Misierowicz (Polona G.5304-II).jpg",
+    "status": "embedded"
+  },
+  {
+    "type": "wikipedia",
+    "lang": "be",
+    "title": "Суша (Лепельскі раён)",
+    "file": "Susa Fortress (Svssa Arx, 1579), 1837 lithograph after Stanislaw Pacholowiecki (Polona ZZK 5 087).jpg",
+    "status": "embedded"
+  },
+  {
+    "type": "wikipedia",
+    "lang": "uk",
+    "title": "Сопоцькин",
+    "file": "Old wooden granary (lamus) near Sapockin, 1878 (Polona G.4809-I).jpg",
+    "status": "embedded"
+  },
+  {
+    "type": "wikipedia",
+    "lang": "uk",
+    "title": "Дісна (місто)",
+    "file": "Layout plan of the uyezd town of Dzisna across the Dzisnienka River (Vilna Governorate), 1890 manuscript map (Polona ZZK 1 200).jpg",
+    "status": "embedded"
+  }
+]
