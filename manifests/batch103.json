@@ -1,0 +1,431 @@
+{
+	"batch": 103,
+	"summary_title": "Add Polona Batch 103 manifest and receipts",
+	"summary_body": "Includes 1500 Strasbourg Eusebius and Bede Ecclesiastical History incunabulum, 1518 Krakow Piotr Gaszowiec Computus novus with Renaissance woodcut portal, 1477 Turin Philippus de Barberis Chronica incunabulum, 1534 Krakow Sebastian z Felsztyna Opusculum Musices (Jagiellonian Library), 1576 Frankfurt Paolo Giovio Moscouitische Chronica with woodcut portrait of Vasili III, seven 162-184 MP 1663-1715 master maps by Johann Baptist Homann (Lower Hesse, Western Franconia) and Nicolas Sanson (Lesser Poland, Livonia, Poland-Lithuania, Polotsk/Vitebsk/Mstislavl, Novogrudok), 1835 Vienna Schlagbrucke, 1733 Jacobus Schijnvoet 12 Roman coins, 1842 60 MP Jean Victor Adam Battle of Wagram, 1840 68 MP Adolf Fryderyk Dietrich Kazimierz Palace Warsaw, pre-1800 Francesco Sesoni Fort Tantumquerry (Gold Coast), two 90-91 MP 1806 Jan Zachariasz Frey views of Jablonna and Mokotow Palaces, four verso-verified 1860-1861 Karol Beyer Warsaw portraits (Alfons Skarzynski, Aleksander Przezdziecki, Tomasz Potocki, 11 MP Stanislaw Hassewicz), four 1863 Tygodnik Illustrowany front pages (Wikidata-linked), 1782-1790 lifetime Joseph Haydn editions, and four 1860-1880 Franz Liszt editions.",
+	"creator_death_years": {
+		"Euzebiusz z Cezarei (263?-339) Autor": 339,
+		"Gaszowiec, Piotr (ca 1430-1474)": 1474,
+		"Barberis, Philippus de (1426-1487) Autor": 1487,
+		"Giovio, Paolo (1483-1552)": 1552,
+		"Homann, Johann Baptista (1664-1724)": 1724,
+		"Sanson, Nicolas (1600-1667). Autor": 1667,
+		"Sanson, Nicolas (1600-1667) Autor": 1667,
+		"Adam, Jean Victor (1801-1867). Rytownik": 1867,
+		"Dietrich, Adolf Fryderyk (1817-1860)": 1860,
+		"Frey, Jan Zachariasz (1769-1829)": 1829,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Haydn, Joseph (1732-1809)": 1809,
+		"Liszt, Ferenc (1811-1886)": 1886
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Eusebius of Caesarea and Bede - Historia ecclesiastica et Historia ecclesiastica gentis Anglorum 18 MP incunabulum title page (Strasbourg Georg Husner 14 March 1500, Polona SD Inc.F.1393 adl.)",
+			"description_en": "14 March 1500 Strasbourg 17.8-megapixel incunabulum title page (printed by Georg Husner) of Eusebius of Caesarea's (ca. 263–339) \"Historia ecclesiastica\" (translated by Tyrannius Rufinus) bound with Bede's (ca. 673–735) \"Historia ecclesiastica gentis Anglorum\"; National Library of Poland.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"Eusebius of Caesarea",
+				"National Library of Poland"
+			],
+			"date_override": "14 March 1500"
+		},
+		{
+			"seq": 3,
+			"stem": "Piotr Gaszowiec - Computus novus et ecclesiasticus totius fere astronomiae fundamentum Renaissance woodcut portal title page (Krakow Jan Haller 1518, Polona mf. B25)",
+			"description_en": "1518 Kraków 15.2-megapixel Renaissance woodcut title page (printed by Jan Haller) of Jagiellonian University rector Piotr Gaszowiec's (ca. 1430–1474) astronomical calendar manual \"Computus novus et ecclesiasticus totius fere astronomie fundamentum pulcherrimum\", framed by an architectural border with Polish, Lithuanian, and Kraków coats of arms; National Library of Poland.",
+			"categories": [
+				"1518 books",
+				"Books about astronomy",
+				"National Library of Poland"
+			],
+			"date_override": "1518"
+		},
+		{
+			"seq": 4,
+			"stem": "Philippus de Barberis - Chronica summorum pontificum imperatorumque rubricated incunabulum leaf (Turin Johannes Fabri 23 August 1477, Polona SD Inc.Qu.99)",
+			"description_en": "23 August 1477 Turin incunabulum opening leaf (printed by Johannes Fabri) with hand-rubricated red initial \"P\" of Sicilian Dominican scholar Philippus de Barberis's (1426–1487) \"Chronica summorum pontificum imperatorumque ac de septem aetatibus mundi\"; National Library of Poland.",
+			"categories": [
+				"1477 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "23 August 1477"
+		},
+		{
+			"seq": 5,
+			"stem": "Sebastian z Felsztyna - Opusculum Musices Renaissance music theory treatise 21 MP title page (Krakow Hieronim Wietor 1534, Polona BJ St. Dr. Cim. 5455)",
+			"description_en": "1534 Kraków 20.9-megapixel Renaissance title page (printed by Hieronim Wietor) of Polish composer and theorist Sebastian z Felsztyna's (ca. 1485–after 1543) Gregorian chant and mensural music manual \"Opusculum Musices noviter congestum\", with Marcin Kromer's added treatise and woodcut vignette of a musician; Jagiellonian Library.",
+			"categories": [
+				"1534 books",
+				"Music theory",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Sebastian z Felsztyna (ca. 1485–after 1543)",
+			"date_override": "1534",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Paolo Giovio and Sigismund von Herberstein - Die Moscovitische Chronica with woodcut portrait of Vasili III 20 MP title page (Frankfurt am Main 1576, Polona SD XVI.F.534 adl.)",
+			"description_en": "1576 Frankfurt am Main 20.3-megapixel two-color Renaissance title page (printed by Johann Schmidt for Sigmund Feyerabend, translated by Heinrich Pantaleon) of \"Die Moscovitische Chronica\" combining Paolo Giovio's (1483–1552) and Sigismund von Herberstein's accounts of Muscovy, featuring a woodcut portrait of Grand Prince Vasili III; National Library of Poland.",
+			"categories": [
+				"1576 books",
+				"Paolo Giovio",
+				"Vasily III, Grand Prince of Moscow",
+				"National Library of Poland"
+			],
+			"date_override": "1576"
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Baptist Homann - Landgraviatus Hassiae Inferioris Lower Hesse Kassel and Waldeck 182 MP hand-colored Baroque map (Nuremberg ante 1715, Polona ZZK 3 906)",
+			"description_en": "Ante 1715 Nuremberg 182.1-megapixel richly hand-colored Baroque copperplate map \"Landgraviatus Hassiae Inferioris nova tabula\" depicting Lower Hesse (Hesse-Kassel) and the County of Waldeck by Johann Baptist Homann (1664–1724); National Library of Poland.",
+			"categories": [
+				"1710s maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Hesse",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1715"
+		},
+		{
+			"seq": 9,
+			"stem": "Nicolas Sanson - Haute ou Petite Pologne Krakow Sandomierz and Lublin Palatinates 163 MP map (Paris Pierre Mariette 1666, Polona ZZK 14 791)",
+			"description_en": "1666 Parisian 162.5-megapixel copperplate map \"Haute, ou Petite Pologne: où sont les Palatinats de Cracow, Sandomirie, et Lublin\" (Lesser Poland) by French royal cartographer Nicolas Sanson (1600–1667), published by Pierre Mariette; National Library of Poland.",
+			"categories": [
+				"1666 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1666"
+		},
+		{
+			"seq": 10,
+			"stem": "Nicolas Sanson - La Livonie Duche Estonia and Latvia 168 MP map (Paris Pierre Mariette 1663, Polona ZZK 12 171)",
+			"description_en": "1663 Parisian 168.3-megapixel copperplate map \"La Livonie Duché: divisée en ses Principales Parties Esten, et Letten\" depicting historical Livonia (Estonia and Latvia) by Nicolas Sanson (1600–1667), published by Pierre Mariette; National Library of Poland.",
+			"categories": [
+				"1663 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Livonia",
+				"National Library of Poland"
+			],
+			"date_override": "1663"
+		},
+		{
+			"seq": 11,
+			"stem": "Nicolas Sanson - Tabula nova totius Regni Poloniae Poland-Lithuania 168 MP hand-colored map (Amsterdam Clement de Jonghe ca. 1670, Polona ZZK 54 766 A)",
+			"description_en": "Ca. 1670 Amsterdam 167.8-megapixel hand-colored copperplate map \"Tabula nova totius Regni Poloniae\" (Kingdom of Poland and Grand Duchy of Lithuania) after Nicolas Sanson (1600–1667), issued by Clement de Jonghe; National Library of Poland.",
+			"categories": [
+				"1670s maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1670"
+		},
+		{
+			"seq": 12,
+			"stem": "Nicolas Sanson - Partie de Lithuanie Polotsk Vitebsk Mstislavl and Minsk Palatinates 162 MP map (Paris Pierre Mariette 1665, Polona ZZK 14 621)",
+			"description_en": "1665 Parisian 162.4-megapixel copperplate map \"Partie de Lithuanie, où sont les palatinats de Poloczk, Witepsk, Mscislaw et partie de Minsk\" depicting eastern Belarus and the Grand Duchy of Lithuania, by Nicolas Sanson (1600–1667), engraved by Abraham Peyrounin and published by Pierre Mariette; National Library of Poland.",
+			"categories": [
+				"1665 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Belarus",
+				"Old maps of the Grand Duchy of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1665"
+		},
+		{
+			"seq": 13,
+			"stem": "Nicolas Sanson - Partie de Lithuanie Novogrudok and Brest-Litovsk Palatinates 174 MP map (Paris Pierre Mariette 1665, Polona ZZK 266)",
+			"description_en": "1665 Parisian 174.1-megapixel copperplate map \"Partie de Lithuanie où est le palatinat de Nowogrodeck Litawski\" depicting western and central Belarus (Novogrudok, Brest-Litovsk, Pinsk, Slutsk) in the Grand Duchy of Lithuania, by Nicolas Sanson (1600–1667), engraved by Abraham Peyrounin and published by Pierre Mariette; National Library of Poland.",
+			"categories": [
+				"1665 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Belarus",
+				"Old maps of the Grand Duchy of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1665"
+		},
+		{
+			"seq": 14,
+			"stem": "Johann Baptist Homann - Circuli Franconiae Pars Occidentalis Western Franconia and Electorate of Mainz 184 MP map (Nuremberg ante 1715, Polona ZZK 583)",
+			"description_en": "Ante 1715 Nuremberg 184.2-megapixel richly hand-colored Baroque copperplate map \"Circuli Franconiae Pars Occidentalis\" covering western Franconia, Würzburg, and the Electorate of Mainz by Johann Baptist Homann (1664–1724); National Library of Poland.",
+			"categories": [
+				"1710s maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Franconia",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1715"
+		},
+		{
+			"seq": 16,
+			"stem": "Augustin-Francois Lemaitre - Le Schlag Brukke Pont a Vienne Vienna Danube Canal bridge steel engraving (ca. 1835, Polona G.34559)",
+			"description_en": "Ca. 1835 architectural steel engraving \"Le Schlag Brükke, Pont à Vienne\" depicting the historic Schlagbrücke (today Schwedenbrücke) across the Danube Canal in Vienna, after Augustin-François Lemaître (1797–1870); National Library of Poland.",
+			"categories": [
+				"Bridges in Vienna",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"author_override": "After Augustin-François Lemaître (1797–1870)",
+			"date_override": "ca. 1835",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Jacobus Schijnvoet - Twelve ancient Roman coins of Julius Caesar and Augustus 24 MP numismatic engraving (1704-1733, Polona G.69002-I)",
+			"description_en": "1704–1733 23.6-megapixel numismatic copperplate engraving depicting twelve ancient Roman coins (\"Caesar Augur Pont. Max.\", \"Imp. Caesar\", \"Augustus\"), by Dutch engraver Jacobus Schijnvoet (1685–18th century); National Library of Poland.",
+			"categories": [
+				"Ancient Roman coins",
+				"18th-century prints",
+				"National Library of Poland"
+			],
+			"author_override": "Jacobus Schijnvoet (1685–18th century)",
+			"date_override": "1704-1733",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Jean Victor Adam - Bataille de Wagram 6 Juillet 1809 Napoleonic Wars battle 60 MP lithograph (1841-1842, Polona G.7677-III)",
+			"description_en": "1841–1842 60.0-megapixel panoramic military lithograph \"Bataille de Wagram, 6 Juillet 1809\" depicting Napoleon's decisive victory at the Battle of Wagram, by French battle painter and lithographer Jean Victor Adam (1801–1867); National Library of Poland.",
+			"categories": [
+				"Battle of Wagram",
+				"Victor Adam",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841-1842"
+		},
+		{
+			"seq": 20,
+			"stem": "Adolf Fryderyk Dietrich after Jan Feliks Piwarski - Palac Kazimierzowski Kazimierz Palace Warsaw 68 MP aquatint (1840, Polona G.11007-III)",
+			"description_en": "1840 67.6-megapixel architectural aquatint \"Pałac Kazimierzowski v. Gimnazjum Guberni Mazowieckiej w Warszawie\" depicting the Kazimierz Palace courtyard in Warsaw, engraved by Adolf Fryderyk Dietrich (1817–1860) after Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Kazimierz Palace",
+				"1840 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1840"
+		},
+		{
+			"seq": 21,
+			"stem": "Francesco Sesoni after William Smith - Veduta a mezzodi del Forte di Tantumquerri Fort Tantumquerry Gold Coast 20 MP engraving (ante 1800, Polona G.44795-I)",
+			"description_en": "Pre-1800 20.1-megapixel copperplate coastal view \"Veduta a mezzodì del Forte di Tantumquerri da Smith\" depicting the British coastal Fort Tantumquerry (Otuam, Ghana) on the Gold Coast after surveyor William Smith, engraved by Francesco Sesoni (1705–18th century); National Library of Poland.",
+			"categories": [
+				"Forts in Ghana",
+				"18th-century prints",
+				"National Library of Poland"
+			],
+			"author_override": "Francesco Sesoni (1705–18th century), after William Smith",
+			"date_override": "ante 1800",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Palac w Jablonnie Jablonna Palace near Warsaw 90 MP aquatint (ca. 1806, Polona G.54550-WAF.1691)",
+			"description_en": "Ca. 1806 89.7-megapixel Neoclassical architectural aquatint \"Pałac w Jabłonnie = Le Palais de Jabłonna\" showing Prince Józef Poniatowski's Jabłonna Palace near Warsaw, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Jabłonna Palace",
+				"Jan Zachariasz Frey",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1806"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Palac w Mokotowie Mokotow Palace Warsaw 91 MP aquatint (ca. 1806, Polona G.1580-Sz.)",
+			"description_en": "Ca. 1806 91.4-megapixel architectural landscape aquatint \"Pałac w Monkotowie [Mokotowie]\" depicting the historic Mokotów Palace (Szustrów Palace) park and facade in Warsaw, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Palaces in Warsaw",
+				"Mokotów",
+				"Jan Zachariasz Frey",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1806"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Alfons Skarzynski (Warsaw 1860, Polona F.68943)",
+			"description_en": "1860 Warsaw studio carte-de-visite albumen portrait of Alfons Skarżyński (inscribed on verso), photographed by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Polish historian Aleksander Przezdziecki (Warsaw 1860, Polona F.68948-W)",
+			"description_en": "1860 Warsaw studio carte-de-visite albumen portrait of Polish medievalist historian and writer Count Aleksander Przezdziecki (1814–1871), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Aleksander Przezdziecki",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Tomasz Potocki Adam Krzyztopor (Warsaw 1860, Polona F.68946-W)",
+			"description_en": "1860 Warsaw studio carte-de-visite albumen vignette portrait of Polish political economist and November Uprising officer Count Tomasz Potocki (1809–1861, pen name Adam Krzyżtopór), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Stanislaw Hassewicz 11 MP (Warsaw 1861, Polona F.6760-AFF.I-3)",
+			"description_en": "1861 Warsaw 11.3-megapixel studio carte-de-visite albumen portrait of Stanisław Hassewicz in traditional Polish czamara coat beside an ornate chair (inscribed 1861 on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 189 9 May 1863 front page with portrait of Ludwik Biernacki (Warsaw Jozef Unger 1863, Polona mf. 32991)",
+			"description_en": "9 May 1863 Warsaw 14.1-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 7, No. 189, published by Józef Unger), featuring a wood-engraved portrait of Ludwik Biernacki; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "9 May 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 8 No. 220 12 December 1863 front page with portrait of Polish historian Antoni Walewski (Warsaw Jozef Unger 1863, Polona mf. 32992)",
+			"description_en": "12 December 1863 Warsaw 17.0-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 8, No. 220, published by Józef Unger), featuring a wood-engraved portrait of Jagiellonian University historian Antoni Walewski (1805–1876); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "12 December 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 182 21 March 1863 front page with portrait of Jan Nepomucen Kaminski (Warsaw Jozef Unger 1863, Polona mf. 32991)",
+			"description_en": "21 March 1863 Warsaw 14.7-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 7, No. 182, published by Józef Unger), featuring a wood-engraved portrait of Polish theatre director and playwright Jan Nepomucen Kamiński (1777–1855); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Jan Nepomucen Kamiński",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "21 March 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Vol. 8 No. 200 25 July 1863 front page with allegorical globe sculpture engraving (Warsaw Jozef Unger 1863, Polona mf. 32992)",
+			"description_en": "25 July 1863 Warsaw 17.2-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 8, No. 200, published by Józef Unger), featuring an allegorical wood engraving of a putto seated on a celestial globe; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "25 July 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Joseph Haydn - Sonate pour le Clavecin ou Piano-Forte avec Violon et Violoncelle Hob. XV 14 26 MP lifetime score (Vienna Artaria 1790, Polona Mus.IV.905)",
+			"description_en": "1790 Viennese 26.1-megapixel engraved lifetime edition first score page (published by Artaria & Comp.) of Joseph Haydn's (1732–1809) Piano Trio in A-flat major (Sonate pour le Clavecin ou Piano-Forte, Hob. XV:14); National Library of Poland.",
+			"categories": [
+				"1790s music",
+				"Joseph Haydn",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 36,
+			"stem": "Joseph Haydn - Six Quatuors ou Divertissements Oeuvre XIX Hob. III 37-42 Russian Quartets 23 MP engraved frontispiece (Berlin J. J. Hummel 1782, Polona Mus.III.649)",
+			"description_en": "1782 Berlin 22.8-megapixel Neoclassical allegorical engraved title page (published by Johann Julius Hummel) for Joseph Haydn's (1732–1809) \"Six Quatuors ou Divertissements\" Op. 33 (issued as Oeuvre XIX, Hob. III:37–42, the \"Russian\" Quartets); National Library of Poland.",
+			"categories": [
+				"1780s music",
+				"Joseph Haydn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Liszt - Rhapsodie hongroise II dedicated to Count Laszlo Teleki Senff edition title page (Leipzig Bartholf Senff ca. 1880, Polona Mus.III.162.875)",
+			"description_en": "Ca. 1880 Leipzig 18.3-megapixel engraved title page (published by Bartholf Senff) of Franz Liszt's (1811–1886) \"Hungarian Rhapsody No. 2\" (Rhapsodie hongroise II pour le piano, S. 244/2), dedicated to Count László Teleki; National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Liszt - Valse de l opera Faust de Gounod S. 407 Bote and Bock title page (Berlin ca. 1880, Polona Mus.III.91.476)",
+			"description_en": "Ca. 1880 Berlin lithographic title page (published by Ed. Bote & G. Bock) of Franz Liszt's (1811–1886) concert paraphrase \"Valse de l'opéra Faust de Gounod\" (S. 407); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 39,
+			"stem": "Franz Liszt - Paraphrases de Concert Rigoletto de Verdi S. 434 Schuberth edition title page (Leipzig and New York ca. 1860, Polona Mus.III.96.897)",
+			"description_en": "Ca. 1860 Leipzig & New York engraved title page (published by J. Schuberth & Co.) of Franz Liszt's (1811–1886) \"Paraphrases de Concert: Rigoletto de Verdi\" (S. 434); National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 40,
+			"stem": "Franz Liszt - Rhapsodie hongroise Nr. 2 Edition Jurgenson Moscow title page (Moscow P. Jurgenson ca. 1870, Polona Mus.III.85.981)",
+			"description_en": "Ca. 1870 Moscow lithographic title page (Edition P. Jurgenson) of Franz Liszt's (1811–1886) \"Hungarian Rhapsody No. 2\" (Rhapsodie hongroise II pour le piano), dedicated to Count László Teleki; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
