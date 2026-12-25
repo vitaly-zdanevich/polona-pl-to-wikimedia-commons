@@ -1,0 +1,363 @@
+{
+	"batch": 102,
+	"summary_title": "Add Polona Batch 102 manifest and receipts",
+	"summary_body": "Crosses 2,600+ live Commons files using the new compact JSON manifest runner. Includes 1566 Konigsberg Prussian Chronicle, 1591 Vilnius Andrzej Jurgiewicz polemic against Andrzej Wolan, 1508 Krakow Piotr Gaszowiec Computus novus with Polish-Lithuanian-Krakow woodcut coats of arms, 1609 Gdansk Jan Herburt Chronica, five 159-184 MP 1702-1807 master maps by Gilles/Didier Robert de Vaugondy (1807 Napoleonic War in Poland, 1748 Germany) and Johann Baptist Homann (Eisenach, Upper Rhenish Circle, Franconia), ca. 1804 42 MP Antoni Smuglewicz Masonic Temple architectural drawing, two 71-140 MP Bartolomeo Francesco Rastrelli Winter Palace architectural drawings, 1799 Jean Duplessi-Bertaux Battle of St. George near Mantua, 1829 Georg Brunner Pulawy Palace, 1820 Fryderyk Dietrich Wilanow Palace, 1850 32 MP Jean-Louis Tirpenne Paris Chateau d Eau, eight Karol Beyer Warsaw photographs incl. 1862 Theatre Square, 1862 Wilanow entrance, and actor Anastazy Trapszo, 1802 lifetime first edition Joseph Haydn Die Jahreszeiten (arr. Sigismund Neukomm), 1800 lifetime first edition Joseph Haydn Die Schopfung (arr. August Eberhard Muller), 1809-1810 Haydn Sinfonie Op. 66, 1877 Cotta/Lebert Haydn Sonatas, 1870 Bote & Bock Haydn Serenade, and ca. 1875 25 MP illustrated Johannes Brahms Mondnacht.",
+	"creator_death_years": {
+		"Jurgiewicz, Andrzej (1560-1604)": 1604,
+		"Gaszowiec, Piotr (ca 1430-1474)": 1474,
+		"Herburt, Jan (post 1524-1577)": 1577,
+		"Robert de Vaugondy, Gilles (1688-1766)": 1766,
+		"Robert de Vaugondy, Didier (1723-1786)": 1786,
+		"Homann, Johann Baptista (1664-1724)": 1724,
+		"Smuglewicz, Antoni (1740-1810) Autor": 1810,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Duplessi Bertaux, Jean (1747-1819). Rytownik": 1819,
+		"Brunner, Georg (1804-1882)": 1882,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Tirpenne, Jean Louis (1801-1878) Rytownik": 1878,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Haydn, Joseph (1732-1809)": 1809,
+		"Brahms, Johannes (1833-1897)": 1897
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Chronica Kurtzer Auszzug der Preussischen Chronicken Prussian chronicle from 1200 to 1566 (Konigsberg Johann Daubmann 1566 title page, Polona SD XVI.Qu.1706)",
+			"description_en": "1566 Königsberg Renaissance printed title page (published by Johann Daubmann) of \"Chronica, Kurtzer Auszzug der Preussischen Chronicken von dem Jar 1200 biss auff diese jetzige zeit\", dedicated to Duke Albrecht of Prussia; National Library of Poland.",
+			"categories": [
+				"1566 books",
+				"History of Prussia",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (published by Johann Daubmann, 1566)",
+			"date_override": "1566",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Andrzej Jurgiewicz - Anatomia libelli famosi et scurrilis Andreae Volani Vilnius Counter-Reformation treatise (1591 title page, Polona SD XVI.Qu.1955)",
+			"description_en": "1591 Renaissance Latin title page of Vilnius canon Andrzej Jurgiewicz's (1560–1604) Counter-Reformation polemical treatise \"Anatomia libelli famosi et scurrilis Andreae Volani\" against Lithuanian Calvinist leader Andrzej Wolan; National Library of Poland.",
+			"categories": [
+				"1591 books",
+				"Counter-Reformation",
+				"National Library of Poland"
+			],
+			"date_override": "1591"
+		},
+		{
+			"seq": 6,
+			"stem": "Piotr Gaszowiec - Computus novus totius fere astronomie fundamentum with Polish Lithuanian and Krakow woodcut coats of arms 18 MP (Krakow 1508 title page, Polona mf. B150)",
+			"description_en": "1508 Kraków 18.2-megapixel early Renaissance astronomical manual title page of Jagiellonian University rector Piotr Gaszowiec's (ca. 1430–1474) \"Computus novus totius fere astronomie fundamentum pulcherrimum\", featuring woodcut coats of arms of Poland (White Eagle), Lithuania (Pahonia/Vytis), and the City of Kraków; National Library of Poland.",
+			"categories": [
+				"1508 books",
+				"Books about astronomy",
+				"National Library of Poland"
+			],
+			"date_override": "1508"
+		},
+		{
+			"seq": 7,
+			"stem": "Jan Herburt - Chronica sive Historiae Polonicae compendiosa descriptio (Gdansk Balthasar Andreae 1609 title page, Polona SD XVII.3.2326)",
+			"description_en": "1609 Gdańsk printed title page (published by Balthasar Andreae) of Polish historian and senator Jan Herburt's (ca. 1524–1577) \"Chronica sive Historiae Polonicae compendiosa ac per certa librorum capita ad facilem memoriam recens facta descriptio\"; National Library of Poland.",
+			"categories": [
+				"1609 books",
+				"History of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1609"
+		},
+		{
+			"seq": 10,
+			"stem": "Gilles Robert de Vaugondy - Carte pour servir a l histoire d Allemagne 159 MP hand-colored map of the Holy Roman Empire (Paris 1748, Polona ZZK 1 112)",
+			"description_en": "1748 Parisian 158.7-megapixel hand-colored copperplate map \"Carte pour servir à l'histoire d'Allemagne\" depicting the Holy Roman Empire, Germany, Bohemia, and neighboring states, by French royal geographer Gilles Robert de Vaugondy (1688–1766); National Library of Poland.",
+			"categories": [
+				"1748 maps",
+				"Gilles Robert de Vaugondy",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1748"
+		},
+		{
+			"seq": 11,
+			"stem": "Didier Robert de Vaugondy - Carte generale du theatre de la guerre en Pologne Napoleonic campaign 176 MP map (Paris 1807, Polona ZZK 4 395)",
+			"description_en": "1807 Parisian 176.2-megapixel copperplate military campaign map \"Carte générale du théâtre de la guerre en Pologne\" issued during Napoleon's War of the Fourth Coalition, after Didier Robert de Vaugondy (1723–1786); National Library of Poland.",
+			"categories": [
+				"1807 maps",
+				"Didier Robert de Vaugondy",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1807"
+		},
+		{
+			"seq": 12,
+			"stem": "Johann Baptist Homann - Principatus Isenacensis Eisenach and Thuringia 175 MP hand-colored Baroque map (Nuremberg 1712-1716, Polona ZZK 2 220)",
+			"description_en": "1712–1716 Nuremberg 174.6-megapixel richly hand-colored Baroque copperplate map \"Principatus Isenacensis cum adiacentibus vicinorum Statuum Ditionibus\" (Principality of Saxe-Eisenach and Thuringia) by Johann Baptist Homann (1664–1724); National Library of Poland.",
+			"categories": [
+				"1710s maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Thuringia",
+				"National Library of Poland"
+			],
+			"date_override": "1712-1716"
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Baptist Homann - S. R. I. Circulus Rhenanus Superior Upper Rhenish Circle Hesse and Palatinate 184 MP map (Nuremberg ante 1715, Polona ZZK 388)",
+			"description_en": "Ante 1715 Nuremberg 183.6-megapixel richly hand-colored Baroque copperplate map \"S. R. I. Circulus Rhenanus Superior\" covering the Upper Rhenish Circle (Hesse, Frankfurt, Nassau, Palatinate) by Johann Baptist Homann (1664–1724); National Library of Poland.",
+			"categories": [
+				"1710s maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Hesse",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1715"
+		},
+		{
+			"seq": 14,
+			"stem": "Johann Baptist Homann - Circuli Franconiae Pars Orientalis Franconia Nuremberg and Bamberg 184 MP map (Nuremberg 1702-1707, Polona ZZK 3 804)",
+			"description_en": "1702–1707 Nuremberg 183.5-megapixel hand-colored Baroque copperplate map \"Circuli Franconiae Pars Orientalis et Potior\" depicting eastern Franconia (Nuremberg, Bamberg, Bayreuth, Coburg) by Johann Baptist Homann (1664–1724); National Library of Poland.",
+			"categories": [
+				"1700s maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Franconia",
+				"National Library of Poland"
+			],
+			"date_override": "1702-1707"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Smuglewicz - Eglise du grand architecte de tout l univers Neoclassical Masonic temple 42 MP watercolor architectural drawing (ca. 1804, Polona R.1111-II)",
+			"description_en": "Ca. 1804 41.8-megapixel hand-colored Neoclassical ink-and-watercolor architectural elevation \"Église du grand architecte de tout l'univers\" depicting a domed Masonic temple portal above a checkered floor with Masonic emblems, by Polish stage designer and painter Antoni Smuglewicz (1740–1810); National Library of Poland.",
+			"categories": [
+				"1800s architectural drawings",
+				"Freemasonry in art",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1804"
+		},
+		{
+			"seq": 17,
+			"stem": "Bartolomeo Francesco Rastrelli - Interieur de l entree de la grande eglise Winter Palace Imperial Chapel portal 71 MP architectural drawing (1759, Polona R.5302)",
+			"description_en": "1759 70.9-megapixel pink-wash-and-ink Baroque architectural elevation \"Intérieur de l'entrée de la grande église\" (portal of the Grand Church of the Winter Palace in Saint Petersburg) by imperial architect Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Winter Palace",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1759"
+		},
+		{
+			"seq": 18,
+			"stem": "Jean Duplessi-Bertaux - Bataille de St. George pres de Mantoue 1796 Italian Campaign battle 30 MP etching (Paris 1799, Polona G.61338-II)",
+			"description_en": "1799 Parisian 29.5-megapixel copperplate battle etching \"Bataille de St. George, près de Mantoue\" depicting the 15 September 1796 Napoleonic engagement outside Mantua, by French etcher Jean Duplessi-Bertaux (1747–1819); National Library of Poland.",
+			"categories": [
+				"Jean Duplessis-Bertaux",
+				"Siege of Mantua",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1799"
+		},
+		{
+			"seq": 19,
+			"stem": "Georg Brunner - Erinnerungen an Pulawy Schloss von Pulawy Czartoryski Palace illustrated title lithograph (Leipzig P. G. Kummer 1829, Polona G.29771-I)",
+			"description_en": "1829 Leipzig lithographic title plate \"Erinnerungen an Puławy: Schloss von Puławy\" depicting the Czartoryski Palace in Puławy, drawn by Georg Brunner (1804–1882) and published by P. G. Kummer; National Library of Poland.",
+			"categories": [
+				"Czartoryski Palace in Puławy",
+				"1829 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1829"
+		},
+		{
+			"seq": 20,
+			"stem": "Fryderyk Dietrich - Le Chateau a Villanow Wilanow Palace Warsaw hand-colored aquatint (Warsaw 1820, Polona G.34021)",
+			"description_en": "1820 Warsaw hand-colored aquatint view \"Le Château à Villanow\" showing the Baroque entrance gate, carriages, and facade of Wilanów Palace in Warsaw, by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Wilanów Palace",
+				"1820 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1820"
+		},
+		{
+			"seq": 21,
+			"stem": "Jean-Louis Tirpenne - Vue du Chateau d Eau Paris fountain square 32 MP lithograph (Paris ca. 1850, Polona G.4626-I)",
+			"description_en": "Ca. 1850 Parisian 32.0-megapixel tinted architectural lithograph \"Vue du Château d'Eau\" depicting the Fontaine du Château d'Eau (site of today's Place de la République) in Paris, by Jean-Louis Tirpenne (1801–1878); National Library of Poland.",
+			"categories": [
+				"Place de la République (Paris)",
+				"Fountains in Paris",
+				"1850s prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 22,
+			"stem": "Bartolomeo Francesco Rastrelli - Fragment d un portique Palais d Hiver St. Petersburg Winter Palace portico plan 140 MP drawing (ca. 1760, Polona R.5263)",
+			"description_en": "Ca. 1760 140.4-megapixel pink-wash-and-ink Baroque architectural plan and vaulting detail \"Fragment d'un portique Palais d'Hiver\" for the Winter Palace in Saint Petersburg, by Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Winter Palace",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1760"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of a standing gentleman in dark coat (Warsaw 1861-1863, Polona F.2622-W)",
+			"description_en": "1861–1863 Warsaw studio carte-de-visite albumen portrait of a standing gentleman from the Józef Ignacy Kraszewski collection, photographed by Polish photography pioneer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861-1863"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Plac przed teatrem Theatre Square and Petyskusa Palace Warsaw 1862 albumen photograph (Warsaw 1862, Polona F.115621-IV)",
+			"description_en": "1862 Warsaw architectural albumen photograph \"Plac przed teatrem\" showing Theatre Square (Plac Teatralny) and surrounding Neoclassical townhouses in Warsaw, photographed by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Theatre Square in Warsaw",
+				"Warsaw in the 1860s",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1862"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Wjazd do Wilanowa entrance avenue and gate to Wilanow Palace Warsaw 1862 albumen photograph (Warsaw 1862, Polona F.115619)",
+			"description_en": "1862 Warsaw architectural albumen photograph \"Wjazd do Wilanowa\" documenting the tree-lined entrance courtyard and gate of Wilanów Palace in Warsaw, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Wilanów Palace",
+				"Warsaw in the 1860s",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1862"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Stanislaw Marian Biesiekierski (Warsaw 1868, Polona Kraszewscy 20)",
+			"description_en": "1868 Warsaw studio carte-de-visite albumen vignette portrait of Stanisław Marian Biesiekierski (inscribed 1868 on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1868"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Theatrical studio portrait of Polish actor Anastazy Trapszo in Sarmatian costume with saber (Warsaw ca. 1860 albumen print, Polona F.2353-W)",
+			"description_en": "Ca. 1860 Warsaw studio carte-de-visite albumen portrait of celebrated Polish stage actor and director Anastazy Trapszo (1832–1898) in historical Polish kontusz costume holding a curved saber, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Anastazy Trapszo",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Studio carte-de-visite portrait of Polish actor Anastazy Trapszo in evening dress (Warsaw ca. 1860 albumen print, Polona F.2352-W)",
+			"description_en": "Ca. 1860 Warsaw studio carte-de-visite albumen portrait of Polish stage actor and director Anastazy Trapszo (1832–1898) beside a classical pedestal, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Anastazy Trapszo",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Joseph Haydn arranged by Sigismund Neukomm - Die Jahreszeiten nach Thomson The Seasons piano reduction 24 MP lifetime edition (Vienna 1802 title page, Polona Mus.III.111.192 Cim.)",
+			"description_en": "1802 23.7-megapixel engraved lifetime first-edition title page of Joseph Haydn's (1732–1809) oratorio \"Die Jahreszeiten nach Thomson\" (The Seasons, Hob. XXI:3), arranged for piano by Haydn's pupil Sigismund von Neukomm (1778–1858); National Library of Poland.",
+			"categories": [
+				"1800s music",
+				"Joseph Haydn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1802"
+		},
+		{
+			"seq": 32,
+			"stem": "Joseph Haydn edited by Sigmund Lebert - Ausgewahlte Sonaten und Solostucke Band 2 Cotta edition (Stuttgart J. G. Cotta 1877 title page, Polona Mus.III.120.644-2)",
+			"description_en": "1877 Stuttgart printed title page (published by J. G. Cotta) for Volume 2 (Nos. 11–20) of Joseph Haydn's (1732–1809) \"Ausgewählte Sonaten & Solostücke für das Pianoforte\", edited by Sigmund Lebert with Immanuel Faisst and Ignaz Lachner; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Joseph Haydn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 33,
+			"stem": "Joseph Haydn - Sinfonie pour deux Violons Alto Basse Flute Hautbois Bassons et Cors Oeuvre 66 Liv. 1 orchestral part (Offenbach am Main Johann Andre 1809-1810 title page, Polona Mus.III.99.286 Cim.)",
+			"description_en": "1809–1810 Offenbach am Main engraved orchestral-part title page (published by Johann André, 2nd edition, plate 2913) for Joseph Haydn's (1732–1809) Symphony Op. 66 Liv. 1; National Library of Poland.",
+			"categories": [
+				"1810s music",
+				"Joseph Haydn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1809-1810"
+		},
+		{
+			"seq": 34,
+			"stem": "Joseph Haydn - Collection d Oeuvres Classiques Serenade illustrated angel lithographic cover 23 MP (Berlin Ed. Bote and G. Bock 1870, Polona Mus.III.104.221)",
+			"description_en": "1870 Berlin 23.0-megapixel ornately illustrated lithographic sheet-music cover (published by Ed. Bote & G. Bock) for \"Collection d'Oeuvres Classiques: Sérénade par Joseph Haydn\"; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Joseph Haydn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Johannes Brahms - Mondnacht poem by Joseph von Eichendorff WoO posth. 21 moonlit cypress illustrated cover 25 MP (Berlin Raabe and Plothow ca. 1875, Polona Mus.III.144.675)",
+			"description_en": "Ca. 1875 Berlin 25.3-megapixel Romantic moonlit-landscape lithographic sheet-music cover (published by Raabe & Plothow) for Johannes Brahms's (1833–1897) Lied \"Mondnacht\" (WoO posth. 21, text by Joseph von Eichendorff); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Johannes Brahms",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 37,
+			"stem": "Joseph Haydn arranged by August Eberhard Muller - Oratorium Die Schopfung The Creation Hob. XXI 2 piano-vocal score 25 MP lifetime edition (Leipzig Breitkopf and Hartel 1800 title page, Polona Mus.III.97.810 Cim.)",
+			"description_en": "1800 Leipzig 24.7-megapixel lifetime first-edition title page (published by Breitkopf & Härtel) of Joseph Haydn's (1732–1809) oratorio \"Die Schöpfung\" (The Creation, Hob. XXI:2) in the piano-vocal reduction by August Eberhard Müller (1767–1817); National Library of Poland.",
+			"categories": [
+				"1800s music",
+				"The Creation (Haydn)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1800"
+		}
+	]
+}
