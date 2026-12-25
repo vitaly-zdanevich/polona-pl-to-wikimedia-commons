@@ -1,0 +1,448 @@
+{
+	"batch": 104,
+	"summary_title": "Add Polona Batch 104 manifest and receipts",
+	"summary_body": "Includes 1498 Leipzig Prudentius Carmina incunabulum, 1500 Venice 53 MP Johannes de Ketham Fasciculus medicinae woodcut of Petrus de Montagnana (Jagiellonian Library), 1552 Konigsberg Historia de Solenni Convivio, 1492 Historia divae Annae incunabulum, 1494 Strasbourg Guido delle Colonne Historia destructionis Troiae incunabulum, 1498 Leipzig Johannes Tauler Sermonen incunabulum, five 30-168 MP 1654-1804 maps by Nicolas Sanson (Bohemia/Silesia/Moravia), Guillaume Sanson (1700 Italian map of Poland), Johann Baptist Homann (1728 Bavaria), Giovanni Antonio Rizzi Zannoni (1804 Partitions of Poland), and Didier Robert de Vaugondy, 1834 32 MP Westminster Bridge London, 1758 125 MP Bartolomeo Francesco Rastrelli Summer Palace staircase elevation, 1844 Donnington Castle, 1850 64 MP Chateau sur Niemen in Samogitia, 1838 Chateau de Neuilly, 1756 82 MP hand-colored Piazza Colonna Rome vue d optique, 1806 110 MP Jan Zachariasz Frey Kazimierz Dolny Castle, five verso-verified 1860-1865 Karol Beyer portraits (Karol Jezierski, Rudolf Jachowicz, Stanislaw Szczesny Kossakowski, Stanislaw Hiszpanski, General Jakub Lewinski), four 1867-1869 Klosy magazine front pages (Wikidata-linked), three Franz Schubert Lieder editions, three 1847-1853 Franz Liszt first editions (Tarantelle di bravura, Hungarian Rhapsodies 6 and 7), and 1885 Camille Schubert Les Colombes messageres.",
+	"creator_death_years": {
+		"Prudentius Clemens, Aurelius (348-około 405)": 405,
+		"Guido delle Colonne (ca 1210-ca 1280) Autor": 1280,
+		"Tauler, Johannes (ok. 1300-1361) Autor": 1361,
+		"Sanson, Nicolas (1600-1667) Autor Wydawca": 1667,
+		"Sanson, Guillaume (1633-1703) Autor": 1703,
+		"Homann, Johann Baptista (1664-1724)": 1724,
+		"Rizzi Zannoni, Giovanni Antonio (1736-1814) Autor": 1814,
+		"Robert de Vaugondy, Didier (1723-1786). Autor": 1786,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Champin, Jean Jacques (1796-1860) Rytownik": 1860,
+		"Frey, Jan Zachariasz (1769-1829)": 1829,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Schubert, Franz (1797-1828)": 1828,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Schubert, Camille (1810-1889)": 1889
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Aurelius Prudentius Clemens edited by Johannes Maius - Carmina De excidio Troiae historia incunabulum leaf (Leipzig Martin Landsberg ca. 1498, Polona BJ St. Dr. Inc. 42)",
+			"description_en": "Ca. 1498 Leipzig 19.1-megapixel incunabulum opening leaf (printed by Martin Landsberg) of Aurelius Prudentius Clemens's (348–ca. 405) \"Carmina\" edited by Johannes Maius; Jagiellonian Library.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "ca. 1498"
+		},
+		{
+			"seq": 2,
+			"stem": "Johannes de Ketham - Fasciculus medicinae Petrus de Montagnana medical consultation 53 MP Renaissance woodcut (Venice Giovanni and Gregorio de Gregori 1500, Polona BJ St. Dr. Inc. 3280)",
+			"description_en": "1500 Venetian 52.9-megapixel Renaissance medical woodcut frontispiece (printed by Giovanni and Gregorio de Gregori) depicting physician Petrus de Montagnana at his lectern above waiting patients from Johannes de Ketham's (ca. 1415–ca. 1470) \"Fasciculus medicinae\"; Jagiellonian Library.",
+			"categories": [
+				"Fasciculus Medicinae",
+				"1500 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Johannes de Ketham (ca. 1415–ca. 1470), Mondino dei Liuzzi, Rhazes, and Pietro da Tossignano",
+			"date_override": "1500",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Johannes Andreas and Helius Eobanus Hessus - Historia de Solenni Convivio in Arce Regiomontana Konigsberg university poem 24 MP title page (Konigsberg Hans Lufft 1552, Polona BJ St. Dr. Cim. 4986)",
+			"description_en": "1552 Königsberg 23.5-megapixel Renaissance printed title page (printed by Hans Lufft for the University of Königsberg) of Johannes Andreas's bucolic Latin poem \"Historia de Solenni Convivio quod in Arce Regiomontana...\" with Helius Eobanus Hessus's (1488–1540) elegy on Prussia; Jagiellonian Library.",
+			"categories": [
+				"1552 books",
+				"Albertina, Königsberg",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Johannes Andreas and Helius Eobanus Hessus (1488–1540)",
+			"date_override": "1552",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Historia divae Annae rubricated incunabulum prologue leaf (Leipzig Martin Landsberg ca. 1492, Polona SD Inc.Qu.305)",
+			"description_en": "Ca. 1492 Leipzig incunabulum opening leaf (printed by Martin Landsberg) with hand-rubricated red headings of the Latin hagiographical work \"Historia divae Annae\"; National Library of Poland.",
+			"categories": [
+				"1492 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (printed by Martin Landsberg, ca. 1492)",
+			"date_override": "ca. 1492",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Guido delle Colonne - Historia destructionis Troiae Trojan War chronicle rubricated incunabulum leaf (Strasbourg Georg Husner 25 July 1494, Polona SD Inc.F.1014 adl.)",
+			"description_en": "25 July 1494 Strasbourg 13.1-megapixel double-column incunabulum prologue leaf (printed by Georg Husner) with rubricated initials of Guido delle Colonne's (ca. 1210–ca. 1280) \"Historia destructionis Troiae\"; National Library of Poland.",
+			"categories": [
+				"1494 books",
+				"Incunabula",
+				"Trojan War",
+				"National Library of Poland"
+			],
+			"date_override": "25 July 1494"
+		},
+		{
+			"seq": 7,
+			"stem": "Johannes Tauler - Sermonen und Historia German mystic sermons incunabulum title page (Leipzig Conrad Kachelofen 17 March 1498, Polona SD Inc.Qu.278)",
+			"description_en": "17 March 1498 Leipzig incunabulum title page (printed by Conrad Kachelofen) of German mystic Johannes Tauler's (ca. 1300–1361) \"Sermonen und Historia\"; National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Johannes Tauler",
+				"National Library of Poland"
+			],
+			"date_override": "17 March 1498"
+		},
+		{
+			"seq": 8,
+			"stem": "Nicolas Sanson - Provinces unies et incorporees a la couronne de Boheme Silesia Moravia and Lusatia 158 MP map (Paris 1654, Polona ZZK 6 703)",
+			"description_en": "1654 Parisian 158.2-megapixel copperplate map \"Provinces unies, et incorporées à la couronne de Bohême\" depicting the Duchy of Silesia, Margraviate of Moravia, and Lusatia by Nicolas Sanson (1600–1667); National Library of Poland.",
+			"categories": [
+				"1654 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Silesia",
+				"Old maps of Bohemia",
+				"National Library of Poland"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 10,
+			"stem": "Guillaume Sanson - Statti della Corona di Polonia Italian hand-colored map of Poland-Lithuania 143 MP (Naples Paolo Petrini ca. 1700, Polona ZZK 54 785 A)",
+			"description_en": "Ca. 1700 Neapolitan 142.8-megapixel richly hand-colored Italian copperplate map \"Statti della Corona di Polonia\" after Guillaume Sanson (1633–1703), published by Paolo Petrini; National Library of Poland.",
+			"categories": [
+				"1700 maps",
+				"Maps by Guillaume Sanson",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1700"
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Baptist Homann - Bavariae Circulus et Electoratus Bavaria and Upper Palatinate 168 MP hand-colored map (Nuremberg 1728, Polona ZZK 544)",
+			"description_en": "1728 Nuremberg 168.4-megapixel hand-colored Baroque copperplate map \"Bavariae Circulus et Electoratus\" depicting the Bavarian Circle and Electorate of Bavaria by Johann Baptist Homann (1664–1724); National Library of Poland.",
+			"categories": [
+				"1728 maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Bavaria",
+				"National Library of Poland"
+			],
+			"date_override": "1728"
+		},
+		{
+			"seq": 14,
+			"stem": "Giovanni Antonio Rizzi Zannoni - Carte generale de la Pologne showing the Partitions of Poland 114 MP hand-colored map (Paris Delamarche 1804, Polona ZZK 54 810 A)",
+			"description_en": "1804 Parisian 114.2-megapixel hand-colored copperplate map \"Carte générale de la Pologne: divisée selon les derniers partages faits entre la Russie, la Prusse et l'Autriche\" by Giovanni Antonio Rizzi Zannoni (1736–1814), issued by Charles-François Delamarche; National Library of Poland.",
+			"categories": [
+				"1804 maps",
+				"Old maps of Poland",
+				"Partitions of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1804"
+		},
+		{
+			"seq": 15,
+			"stem": "Didier Robert de Vaugondy - Royaume de Pologne Haute et Basse Pologne 30 MP map (Paris ca. 1790, Polona ZZK 4 959)",
+			"description_en": "Ca. 1790 Parisian 30.0-megapixel copperplate map \"Royaume de Pologne: divisé en Haute et Basse Pologne, et subdivisé en palatinats\" by Didier Robert de Vaugondy (1723–1786), issued by Bureau de l'Atlas National; National Library of Poland.",
+			"categories": [
+				"1790 maps",
+				"Didier Robert de Vaugondy",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1790"
+		},
+		{
+			"seq": 16,
+			"stem": "C. Hall after William Tombleson - Westminster Bridge London River Thames view 32 MP steel engraving (London ca. 1834, Polona G.54277-WAF.1658)",
+			"description_en": "Ca. 1834 London 32.3-megapixel architectural steel engraving \"Westminster Bridge = Westminster Brücke = Pont de Westminster\" showing Old Westminster Bridge and Westminster Abbey on the Thames, engraved by C. Hall after William Tombleson (1795–1846); National Library of Poland.",
+			"categories": [
+				"Westminster Bridge",
+				"William Tombleson",
+				"National Library of Poland"
+			],
+			"author_override": "C. Hall (engraver, after William Tombleson, 1795–1846)",
+			"date_override": "ca. 1834",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Bartolomeo Francesco Rastrelli - Profil de escalier du Palais d Ete St. Petersburg Summer Palace staircase 125 MP drawing (1750-1758, Polona R.5371-WAF.99)",
+			"description_en": "1750–1758 124.9-megapixel pink-wash-and-ink Baroque architectural cross-section \"Profil de escalier du Palais d'Été\" depicting the grand ceremonial staircase of the Summer Palace in Saint Petersburg, by imperial architect Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1750-1758"
+		},
+		{
+			"seq": 19,
+			"stem": "J. Brain after George Cattermole - Chateau de Donnington Campement des Royalistes English Civil War engraving (Paris 1840-1844, Polona T.XI-1232)",
+			"description_en": "1840–1844 Parisian steel engraving \"Château de Donnington: Campement des Royalistes\" depicting Royalist troops encamped outside Donnington Castle during the English Civil War, engraved by J. Brain after George Cattermole (1800–1868); Provincial Public Library in Lublin.",
+			"categories": [
+				"Donnington Castle",
+				"George Cattermole",
+				"1840s prints"
+			],
+			"author_override": "J. Brain (engraver, after George Cattermole, 1800–1868)",
+			"date_override": "1840-1844",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Chateau sur Niemen en Samogitie castle on the Neman River in Samogitia 64 MP lithograph (ante 1850, Polona G.42500-I)",
+			"description_en": "Pre-1850 64.3-megapixel Romantic architectural lithograph \"Château sur Niemen en Samogitie\" showing a riverside castle and boats on the Neman River in Samogitia (Lithuania); National Library of Poland.",
+			"categories": [
+				"Castles in Lithuania",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (before 1850)",
+			"date_override": "ante 1850",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Jean-Jacques Champin after Auguste Regnier - Chateau de Neuilly Paris 19 MP lithograph (ca. 1838, Polona G.4491-I)",
+			"description_en": "Ca. 1838 19.1-megapixel French architectural lithograph depicting the Château de Neuilly near Paris, lithographed by Jean-Jacques Champin (1796–1860) after Auguste Régnier (1787–1860); National Library of Poland.",
+			"categories": [
+				"Château de Neuilly-sur-Seine",
+				"Jean-Jacques Champin",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1838"
+		},
+		{
+			"seq": 22,
+			"stem": "Martin Engelbrecht after Giovanni Battista Falda - Altra veduta di Piazza Colonna Rome Column of Marcus Aurelius 82 MP hand-colored optical view (Augsburg 1720-1756, Polona G.8933-II)",
+			"description_en": "1720–1756 Augsburg 82.0-megapixel hand-colored copperplate optical view (vue d'optique) \"Altra veduta di Piazza Colonna = Ander. Prospect des Plazes Coloña\" showing Rome's Piazza Colonna and the Column of Marcus Aurelius, published by Martin Engelbrecht (1684–1756) after Giovanni Battista Falda (ca. 1643–1678); National Library of Poland.",
+			"categories": [
+				"Piazza Colonna (Rome)",
+				"Martin Engelbrecht",
+				"18th-century prints",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Martin Engelbrecht (1684–1756), after Giovanni Battista Falda",
+			"date_override": "1720-1756",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Widok zamku w Kazimierzu Kazimierz Dolny Castle ruins 110 MP aquatint (ca. 1806, Polona G.10874-III)",
+			"description_en": "Ca. 1806 109.5-megapixel picturesque architectural aquatint \"Widok zamku w Kazimierzu = Vue du château de Kazimierz\" framing the hilltop ruins of Kazimierz Dolny Castle through a stone archway, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Kazimierz Dolny Castle",
+				"Jan Zachariasz Frey",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1806"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Count Karol Jezierski (Warsaw 1861-1863, Polona F.14776)",
+			"description_en": "1861–1863 Warsaw studio carte-de-visite albumen portrait of Count Karol Jezierski (inscribed on verso), photographed by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861-1863"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Rudolf Jachowicz (Warsaw ca. 1865, Polona F.2672)",
+			"description_en": "Ca. 1865 Warsaw studio carte-de-visite albumen portrait of Rudolf Jachowicz from the Józef Ignacy Kraszewski collection (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Count Stanislaw Szczesny Kossakowski (Warsaw 1857-1860, Polona F.14779)",
+			"description_en": "1857–1860 Warsaw studio carte-de-visite albumen portrait of Polish diplomat, writer, and heraldrist Count Stanisław Szczęsny Kossakowski (1795–1872), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1857-1860"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Stanislaw Hiszpanski member of the 1861 Warsaw City Delegation (Warsaw 1861, Polona F.2250)",
+			"description_en": "1861 Warsaw studio carte-de-visite albumen portrait of Warsaw master shoemaker and 1861 City Delegation member Stanisław Hiszpański (1815–1890) wearing the delegation armband (inscribed on verso, with Polish Museum in Rapperswil stamp), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of General Jakub Walenty Lewinski (Warsaw 1861, Polona F.27409)",
+			"description_en": "1861 Warsaw studio carte-de-visite albumen portrait of Polish Napoleonic and November Uprising Brigadier General Jakub Walenty Lewiński (1792–1867) wearing the 1861 Warsaw City Delegation armband (autographed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 5 No. 125 21 November 1867 illustrated Polish weekly front page (Warsaw Salomon Lewental 1867, Polona P.35004 A)",
+			"description_en": "21 November 1867 Warsaw 14.6-megapixel front page of the Polish illustrated literary weekly \"Kłosy\" (Vol. 5, No. 125, published by Salomon Lewental); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1867)",
+			"date_override": "21 November 1867",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 4 No. 80 9 January 1867 front page with wood engraving of horses for the Paris Exposition (Warsaw Salomon Lewental 1867, Polona P.35004 A)",
+			"description_en": "9 January 1867 Warsaw 13.9-megapixel front page of the Polish illustrated literary weekly \"Kłosy\" (Vol. 4, No. 80, published by Salomon Lewental), featuring a wood engraving of horses prepared for the 1867 Paris Exposition; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1867)",
+			"date_override": "9 January 1867",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy Vol. 9 No. 227 4 November 1869 front page with wood-engraved violinist portrait 23 MP (Warsaw Salomon Lewental 1869, Polona mf. Klosy 1869-227)",
+			"description_en": "4 November 1869 Warsaw 22.8-megapixel front page of the Polish illustrated weekly \"Kłosy\" (Vol. 9, No. 227, published by Salomon Lewental), featuring a wood-engraved portrait of Polish violinist Apolinary Kątski; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1869)",
+			"date_override": "4 November 1869",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Klosy Vol. 8 No. 201 6 May 1869 illustrated Polish weekly front page with woodcut portrait 22 MP (Warsaw Salomon Lewental 1869, Polona mf. Klosy 1869-201)",
+			"description_en": "6 May 1869 Warsaw 22.0-megapixel front page of the Polish illustrated weekly \"Kłosy\" (Vol. 8, No. 201, published by Salomon Lewental); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1869)",
+			"date_override": "6 May 1869",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Schubert - Lieder und Gesange Band 1 Dreissig Lieder von Goethe Breitkopf and Hartel title page (Leipzig 1860-1867, Polona Mus.II.17.814-1)",
+			"description_en": "1860–1867 Leipzig printed title page (Breitkopf & Härtel revised edition) for Volume 1 (\"Dreissig Lieder von Goethe\") of Franz Schubert's (1797–1828) \"Lieder und Gesänge\"; National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Schubert - Ausgewahlte Lieder C. F. Peters illustrated portrait-bust lithographic title page (Leipzig 1870-1871, Polona Mus.II.23.302)",
+			"description_en": "1870–1871 Leipzig 14.7-megapixel ornately illustrated Neoclassical lithographic title page (published by C. F. Peters, arranged by Robert Wittmann) with Schubert portrait bust and musical putti for Franz Schubert's (1797–1828) \"Ausgewählte Lieder\"; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1871"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Liszt - Tarantelle di bravura d apres La Muette de Portici d Auber dedicated to Marie Pleyel first edition title page (Vienna Pietro Mechetti 1847, Polona Mus.III.83.741 Cim.)",
+			"description_en": "1847 Viennese engraved first-edition title page (published by Pietro Mechetti) of Franz Liszt's (1811–1886) \"Tarantelle di bravura d'après la Tarantelle de la Muette de Portici d'Auber\" (S. 386), dedicated to pianist Marie Pleyel; National Library of Poland.",
+			"categories": [
+				"1840s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Liszt - Rapsodies Hongroises pour le Piano No. 6 first edition title page (Vienna Carl Haslinger 1853, Polona Mus.III.85.982)",
+			"description_en": "1853 Viennese engraved first-edition title page (published by Carl Haslinger) of Franz Liszt's (1811–1886) \"Hungarian Rhapsody No. 6\" (Rapsodies Hongroises pour le Piano, No. 6, S. 244/6); National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 39,
+			"stem": "Franz Liszt - Rapsodies Hongroises pour le Piano No. 7 first edition title page (Vienna Carl Haslinger 1853, Polona Mus.III.83.744 Cim.)",
+			"description_en": "1853 Viennese engraved first-edition title page (published by Carl Haslinger) of Franz Liszt's (1811–1886) \"Hungarian Rhapsody No. 7\" (Rapsodies Hongroises pour le Piano, No. 7, S. 244/7); National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 40,
+			"stem": "Camille Schubert - Les Colombes messageres valses brillantes Op. 169 Warsaw sheet music score page (Warsaw Ferdynand Hosick ca. 1885, Polona Mus.III.63.940)",
+			"description_en": "Ca. 1885 Warsaw engraved sheet-music score opening page (published by Ferdynand Hösick) for French composer Camille Schubert's (1810–1889) four-hand piano waltz \"Les Colombes messagères\", Op. 169; National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 41,
+			"stem": "Franz Schubert - Lieder und Gesange Band 4 Schwanengesang Breitkopf and Hartel title page (Leipzig 1860-1867, Polona Mus.II.17.814-5)",
+			"description_en": "1860–1867 Leipzig printed title page (Breitkopf & Härtel revised edition) for Volume 4 (\"Schwanengesang: vierzehn Gesänge\", D. 957) of Franz Schubert's (1797–1828) \"Lieder und Gesänge\"; National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		}
+	]
+}
