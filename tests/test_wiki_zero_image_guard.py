@@ -70,3 +70,30 @@ def test_rejects_rendered_template_photo() -> None:
 	ok, reason = guard.evaluate_page_zero_images(pg)
 	assert ok is False
 	assert reason.startswith('rendered_images:')
+
+
+def test_rejects_localized_redirects_and_api_redirect_flag() -> None:
+	'''Localized redirect directives (#WEITERLEITUNG, #PATRZ) and API redirect flags must be rejected.'''
+	for snippet in (
+		'#WEITERLEITUNG [[Johann Wigand]]',
+		'#PATRZ [[Jakub Walenty Lewiński]]',
+		'#REDIRECTION [[Example]]',
+		'#ПЕРЕНАПРАВЛЕНИЕ [[Пример]]',
+	):
+		ok, reason = guard.evaluate_page_zero_images(_page(snippet))
+		assert ok is False
+		assert reason == 'redirect'
+	flagged = _page('Normal text')
+	flagged['redirect'] = ''
+	ok, reason = guard.evaluate_page_zero_images(flagged)
+	assert ok is False
+	assert reason == 'redirect'
+
+
+def test_rejects_disambiguation_pages() -> None:
+	'''Disambiguation pages flagged via MediaWiki `pageprops.disambiguation` must be rejected.'''
+	pg = _page('Jan Herburt may refer to:\n* [[Jan Herburt (1524–1577)]]\n{{Disambig}}')
+	pg['pageprops'] = {'disambiguation': ''}
+	ok, reason = guard.evaluate_page_zero_images(pg)
+	assert ok is False
+	assert reason == 'disambiguation'

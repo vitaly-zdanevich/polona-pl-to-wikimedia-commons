@@ -1,9 +1,10 @@
 '''Strict runtime zero-image guard for Wikipedia article embeds.
 
 Guarantees that no Wikipedia article in any language is ever edited unless the
-live page currently renders zero article images (checking both wikitext media
-tags/infobox parameters and MediaWiki API `prop=images|pageimages`, which catches
-Wikidata-transcluded infobox portraits).
+live page is a real non-redirect, non-disambiguation article that currently renders
+zero article images (checking both wikitext media tags/infobox parameters and
+MediaWiki API `prop=info|images|pageimages|revisions|pageprops`, which catches
+Wikidata-transcluded infobox portraits, localized redirects, and disambiguation pages).
 '''
 
 import json
@@ -55,12 +56,23 @@ def is_content_image_title(title: str) -> bool:
 	return True
 
 
+# Matches localized MediaWiki redirect directives across en/de/fr/pl/ru/uk/be/be-tarask.
+LOCALIZED_REDIRECT_RE = re.compile(
+	r'^\s*#(?:redirect|weiterleitung|redirection|patrz|przekieruj|перенаправление|перенаправлення|перанакіраванне|перанакіраваньне)\b',
+	re.I,
+)
+
+
 def evaluate_page_zero_images(page_data: dict[str, Any]) -> tuple[bool, str]:
 	'''Evaluate a MediaWiki API page payload and return `(is_zero_image, reason)`.'''
 	if 'missing' in page_data:
 		return False, 'missing'
+	if 'redirect' in page_data:
+		return False, 'redirect'
+	if 'disambiguation' in page_data.get('pageprops', {}):
+		return False, 'disambiguation'
 	wikitext = page_data.get('revisions', [{}])[0].get('slots', {}).get('main', {}).get('*', '')
-	if wikitext.lstrip().lower().startswith('#redirect'):
+	if LOCALIZED_REDIRECT_RE.match(wikitext):
 		return False, 'redirect'
 	pageimage = page_data.get('pageimage')
 	if pageimage and is_content_image_title(str(pageimage)):
@@ -82,12 +94,12 @@ def evaluate_page_zero_images(page_data: dict[str, Any]) -> tuple[bool, str]:
 
 
 def check_live_zero_images(lang: str, title: str, *, timeout: int = 20) -> tuple[bool, str]:
-	'''Query live Wikipedia API (`prop=images|pageimages|revisions`) and confirm the article has zero images.'''
+	'''Query live Wikipedia API (`prop=info|images|pageimages|revisions|pageprops`) and confirm zero images.'''
 	params = urllib.parse.urlencode({
 		'action': 'query',
 		'format': 'json',
 		'titles': title,
-		'prop': 'images|pageimages|revisions',
+		'prop': 'info|images|pageimages|revisions|pageprops',
 		'imlimit': '50',
 		'rvprop': 'content',
 		'rvslots': 'main',
