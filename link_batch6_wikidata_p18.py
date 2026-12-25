@@ -1,6 +1,6 @@
 '''Add P18 (image) + P854 (Polona.pl reference URL) to all 13 Wikidata items for Polona Batch 6 periodicals.
 
-Reads `batch6_receipts.json` and records deterministic receipts in `batch6_wikidata_p18_receipts.json`.
+Reads `batch6_receipts.json` and records deterministic receipts in `wave4_wikidata_receipts.json`.
 '''
 
 import json
@@ -12,7 +12,7 @@ import wikidata_ops
 
 
 RECEIPTS_IN = Path('batch6_receipts.json')
-RECEIPTS_OUT = Path('batch6_wikidata_p18_receipts.json')
+RECEIPTS_OUT = Path('wave4_wikidata_receipts.json')
 
 
 def main() -> None:
