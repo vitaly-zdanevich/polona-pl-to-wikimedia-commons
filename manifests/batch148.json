@@ -1,0 +1,336 @@
+{
+	"batch": 148,
+	"summary_title": "Add Polona Batch 148 manifest and receipts",
+	"summary_body": "Includes six 1477-1656 incunabula and early prints highlighted by 1477 Perugia 78 MP Paul of Venice (Paulus Venetus) Summa Naturalium Aristotelis (Jagiellonian Library), 1511 Vienna Hieronim Wietor Georg von Peuerbach Institutiones in arithmeticam, 1495 Strasbourg St. Bonaventure Opuscula, 1493 Leipzig and ca. 1496 Cologne rubricated St. Isidore of Seville De summo bono, and 1656 Rostock Johann Moltken theological disputation, three 20-181 MP maps (181 MP 1797 Berlin Gottlob Daniel Reymann West-Galizien Sandomierz & Krakow title sheet, 62 MP pre-1816 Reymann Wittenberg, 1692 Paris Guillaume Sanson & Jaillot Poland), two Jacques Callot etchings (Le grand rocher, 1624 equestrian portrait of Louis de Lorraine Prince of Phalsbourg), seven verso-verified archival photographs (four ca. 1865 Giacomo Brogi Florence views of Arch of Triumph, Giotto's Campanile, Palazzo Vecchio, and Panorama; two ca. 1865 Carlo Ponti Venice views of Scala dei Giganti and Santa Maria della Salute; and ca. 1880 Etienne Carjat Paris portrait of French statesman Leon Gambetta), 1879 25 MP color Wikidata-linked Klosy No. 751 front page, and seven 1825-1881 scores highlighted by 1833-1834 Leipzig Breitkopf & Hartel lifetime first edition Frederic Chopin Variations brillantes Op. 12, ca. 1840 Chaillot 24 MP Jean-Philippe Rameau Castor et Pollux (1737) Air, 1881 30 MP Pablo de Sarasate Malaguena, ca. 1825 & ca. 1830 Francois Adrien Boieldieu La Dame blanche, ca. 1860 Warsaw Otto Nicolai Merry Wives of Windsor, and 1870 Charles-Auguste de Beriot 10th Violin Concerto Op. 127.",
+	"creator_death_years": {
+		"Izydor z Sewilli (święty ; ok. 560-636) Autor": 636,
+		"Bonawentura (święty ; ok. 1221-1274) Autor": 1274,
+		"Peuerbach, Georg von (1423-1461)": 1461,
+		"Moltken, Johann": 1700,
+		"Sarpi, Paolo (1552-1623)": 1623,
+		"Reymann, Gottlob Daniel (1759-1837). Autor": 1837,
+		"Sanson, Guillaume (1633-1703)": 1703,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Ponti, Carlo (1820-1893)": 1893,
+		"Carjat, Étienne (1828-1906). Fotografie": 1906,
+		"Nicolai, Otto (1810-1849) Kompozytor": 1849,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Boieldieu, François Adrien (1775-1834). Kompozytor": 1834,
+		"Rameau, Jean-Philippe (1683-1764). Kompozytor": 1764,
+		"Sarasate, Pablo de (1844-1908). Kompozytor": 1908,
+		"Bériot, Charles de (1802-1870) Kompozytor": 1870
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Saint Isidore of Seville - De summo bono incunabulum title page (Leipzig Arnold von Koln 1493, Polona SD Inc.Qu.396)",
+			"description_en": "1 October 1493 Leipzig incunabulum title page of \"De summo bono\" (Sententiae) by Saint Isidore of Seville (ca. 560–636), printed by Arnold von Köln; National Library of Poland.",
+			"categories": [
+				"1493 books",
+				"Incunabula",
+				"Isidore of Seville",
+				"National Library of Poland"
+			],
+			"date_override": "1493-10-01"
+		},
+		{
+			"seq": 2,
+			"stem": "Saint Bonaventure - Opuscula Vols. I-II 19 MP incunabulum title page (Strasbourg Georg Husner 1495, Polona SD Inc.F.1214)",
+			"description_en": "1495 Strasbourg 18.9-megapixel folio incunabulum title page of \"Opuscula\" (Vols. I–II) by Saint Bonaventure (ca. 1221–1274), printed by Georg Husner (Printer of the 1483 Jordanus de Quedlinburg); National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"Bonaventura",
+				"National Library of Poland"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 3,
+			"stem": "Georg von Peuerbach - Institutiones in arithmeticam 19 MP Renaissance mathematical title page (Vienna Hieronim Wietor 1511, Polona SD XVI.Qu.290)",
+			"description_en": "10 March 1511 Vienna 18.7-megapixel Renaissance title page of \"Georgii Peurbachii Mathematici omnium acutissimi Institutiones in arithmeticam\" by Austrian astronomer and mathematician Georg von Peuerbach (1423–1461), printed by Hieronim Wietor (Hieronymus Philovallis); National Library of Poland.",
+			"categories": [
+				"1511 books",
+				"Georg von Peuerbach",
+				"National Library of Poland"
+			],
+			"date_override": "1511-03-10"
+		},
+		{
+			"seq": 5,
+			"stem": "Saint Isidore of Seville - De summo bono rubricated incunabulum title page (Cologne Johann Landen ca. 1496, Polona SD Inc.Qu.310)",
+			"description_en": "Ca. 1496 Cologne rubricated incunabulum title page of \"De summo bono\" by Saint Isidore of Seville (ca. 560–636), printed by Johann Landen; National Library of Poland.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"Isidore of Seville",
+				"National Library of Poland"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Moltken and Johann Christoph Otto - De Deo verbo disputatio theologica title page (Rostock 1656, Polona mf. B10359)",
+			"description_en": "Before 5 March 1656 Rostock university theological disputation title page \"De Deo verbo disputatio theologica\" defended by Johann Moltken under praeses Johann Christoph Otto at the University of Rostock, printed by the heirs of Nikolaus Keil; National Library of Poland.",
+			"categories": [
+				"1656 books",
+				"National Library of Poland"
+			],
+			"author_override": "Johann Moltken (fl. 1656), praeses Johann Christoph Otto",
+			"date_override": "1656",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Paul of Venice - Summa Naturalium Aristotelis 78 MP folio incunabulum leaf (Perugia Robertus Anglicus 1477, Polona BJ St. Dr. Inc. 1411 IV)",
+			"description_en": "1477 Perugia 78.4-megapixel folio incunabulum leaf of \"Summa Naturalium Aristotelis\" by Italian Augustinian philosopher and logician Paul of Venice (Paulus Venetus, ca. 1369–1429; note: the Polona catalog record misattributes this 1477 incunabulum to Paolo Sarpi), edited by Valentinus da Camerino and printed by Robertus Anglicus; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1477 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Paul of Venice (Paulus Venetus, ca. 1369–1429)",
+			"date_override": "1477",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Gottlob Daniel Reymann - Wittenberg 62 MP topographical map sheet (before 1816, Polona ZZK S-8 789 A)",
+			"description_en": "Pre-1816 61.8-megapixel engraved topographical map sheet centered on Wittenberg (Saxony-Anhalt) from the Central Europe Special-Karte by Prussian cartographer Gottlob Daniel Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"1810s maps",
+				"Old maps of Germany",
+				"Wittenberg",
+				"National Library of Poland"
+			],
+			"date_override": "1816"
+		},
+		{
+			"seq": 9,
+			"stem": "Guillaume Sanson and Alexis-Hubert Jaillot - Estats de Pologne subdivises suivant l'estendue des palatinats map (Paris 1692, Polona ZZK 7 884)",
+			"description_en": "1692 Paris 20.3-megapixel engraved map \"Estats de Pologne subdivisés suivant l'estendue des palatinats\" by Guillaume Sanson (1633–1703), published by Alexis-Hubert Jaillot (ca. 1632–1712); National Library of Poland.",
+			"categories": [
+				"1692 maps",
+				"Maps by Guillaume Sanson",
+				"Maps by Alexis-Hubert Jaillot",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1692"
+		},
+		{
+			"seq": 11,
+			"stem": "Gottlob Daniel Reymann - Karte eines Theils von Neu oder West Gallicien Sandomierz and Krakow 181 MP map (Berlin Simon Schropp 1797, Polona ZZK 24 660)",
+			"description_en": "1797 Berlin 181.0-megapixel engraved map \"Karte eines Theils von Neu oder West Gallicien welcher die Woywodschaften Sendomier und Krakau enthält\" depicting Sandomierz and Kraków voivodeships in West Galicia after the Third Partition of Poland, by Gottlob Daniel Reymann (1759–1837), published by Simon Schropp & Comp.; National Library of Poland.",
+			"categories": [
+				"1797 maps",
+				"Old maps of Poland",
+				"Maps of Galicia (Central Europe)",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 13,
+			"stem": "Jacques Callot - Le grand rocher Nec imbellem feroces progenerant aquilae columbam etching (1621-1625, Polona G.2583 Sz.)",
+			"description_en": "1621–1625 allegorical etching \"Le grand rocher\" inscribed \"Nec imbellem feroces progenerant aquilae columbam\" by Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"1620s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1621-1625"
+		},
+		{
+			"seq": 14,
+			"stem": "Jacques Callot - Equestrian portrait of Louis de Lorraine Prince of Phalsbourg etching (1623-1624, Polona G.2848 Sz.)",
+			"description_en": "1623–1624 equestrian portrait etching \"Lovys de Lorraine Prince de Pfalsebourg, General des Armees de Son Altesse\" by Lorraine master printmaker Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"1620s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1623-1624"
+		},
+		{
+			"seq": 20,
+			"stem": "Giacomo Brogi - Triumphal Arch of the Lorraine Piazza della Liberta Florence archival photograph (ca. 1865, Polona F.80723 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph of the Triumphal Arch of the Lorraine (Arco di Trionfo dei Lorena) at Porta San Gallo in Florence by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 21,
+			"stem": "Giacomo Brogi - Giotto's Campanile Florence archival photograph (ca. 1865, Polona F.80722 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph \"Firenze, il campanile di Giotto\" showing Giotto's Campanile next to Florence Cathedral by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Giotto's Bell Tower",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 22,
+			"stem": "Giacomo Brogi - Palazzo Vecchio Florence archival photograph (ca. 1865, Polona F.80748 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph \"Firenze, Palazzo Vecchio\" showing Palazzo Vecchio on Piazza della Signoria in Florence by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Palazzo Vecchio",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 23,
+			"stem": "Giacomo Brogi - Panorama of Florence archival photograph (ca. 1865, Polona F.80717 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph \"Firenze, panorama\" showing a wide skyline view of Florence and the Arno valley by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Carlo Ponti - Scala dei Giganti Doge's Palace Venice archival photograph (ca. 1865, Polona F.80739 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph \"Scala dei Giganti di fronte\" showing the Giants' Staircase in the courtyard of the Doge's Palace in Venice by Carlo Ponti (ca. 1823–1893); National Library of Poland.",
+			"categories": [
+				"Photographs by Carlo Ponti",
+				"Doge's Palace (Venice)",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Carlo Ponti - Basilica of Santa Maria della Salute Venice archival photograph (ca. 1865, Polona F.80741 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph \"Chiesa della Salute\" showing the Baroque Basilica of Santa Maria della Salute in Venice by Carlo Ponti (ca. 1823–1893); National Library of Poland.",
+			"categories": [
+				"Photographs by Carlo Ponti",
+				"Santa Maria della Salute (Venice)",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Etienne Carjat - Portrait of French statesman Leon Gambetta archival photograph (Paris ca. 1880, Polona F.27447 W)",
+			"description_en": "Ca. 1880 Paris verso-verified albumen portrait photograph of French Republican statesman and Prime Minister Léon Gambetta (1838–1882) by Étienne Carjat (1828–1906); National Library of Poland.",
+			"categories": [
+				"Photographs by Étienne Carjat",
+				"Léon Gambetta",
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 29 No. 751 20 November 1879 25 MP color front page (Warsaw Salomon Lewental 1879, Polona P.35004 A-751)",
+			"description_en": "24.8-megapixel full-color front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 29, No. 751 (20 November 1879), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1879 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1879-11-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Otto Nicolai - Wesole kumoszki z Windsoru No. 2 Romans 25 MP Polish sheet music title page (Warsaw Gustaw Sennewald ca. 1860, Polona Mus.III.95.703)",
+			"description_en": "Ca. 1860 Warsaw 24.5-megapixel lithographed sheet music title page of \"Wesołe kumoszki z Windsoru : opera w 3 aktach, No. 2 Romans\" (Polish edition of \"Die lustigen Weiber von Windsor\") by Otto Nicolai (1810–1849), translated by Leopold Matuszyński and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Otto Nicolai",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Frederic Chopin - Variations brillantes Op. 12 lifetime first edition title page (Leipzig Breitkopf & Hartel 1833-1834, Polona Mus.III.64.624 Cim)",
+			"description_en": "1833–1834 Leipzig lifetime first German edition engraved sheet music title page of \"Variations brillantes pour le pianoforte sur le rondeau favori 'Je vends des Scapulaires' de Ludovic de Hérold et Halévy, Op. 12\" by Frédéric Chopin (1810–1849), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1833-1834"
+		},
+		{
+			"seq": 30,
+			"stem": "Francois Adrien Boieldieu - La dame blanche Air Nr 2 22 MP sheet music title page (Mainz B. Schott ca. 1825, Polona Mus.III.75.687 Cim.)",
+			"description_en": "Ca. 1825 Mainz 22.1-megapixel early engraved sheet music title page of \"La dame blanche : Opéra comique, Nr 2 Air chanté par Mr. Ponchard\" by French composer François Adrien Boieldieu (1775–1834), libretto by Eugène Scribe, arranged by Louis-Emmanuel Jadin and published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"François Adrien Boieldieu",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 31,
+			"stem": "Jean-Philippe Rameau - Castor et Pollux 1737 Act 2 Scene 2 Air 24 MP sheet music title page (Chaillot F. Delsarte ca. 1840, Polona Mus.III.127.288 9 Cim.)",
+			"description_en": "Ca. 1840 Chaillot (Paris) 23.8-megapixel engraved sheet music title page of \"Castor et Pollux : tragédie, Acte 2-me, scène 2-me : 1737 : Air\" by French Baroque composer Jean-Philippe Rameau (1683–1764), edited and published by François Delsarte (1811–1871) in Archives du Chant; National Library of Poland.",
+			"categories": [
+				"Sheet music of Jean-Philippe Rameau",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 32,
+			"stem": "Pablo de Sarasate - Tance hiszpanskie No. 1 Malaguena 30 MP Polish sheet music title page (Warsaw Rajchman i Frendler 1881, Polona Mus.III.85.560)",
+			"description_en": "1881 Warsaw 29.6-megapixel sheet music title page of \"Tańce hiszpańskie, No. 1: Malagueña\" by Spanish composer Pablo de Sarasate (1844–1908), arranged by Theodor Kirchner (1823–1903) and published by Rajchman i Frendler; National Library of Poland.",
+			"categories": [
+				"Pablo de Sarasate",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1881"
+		},
+		{
+			"seq": 33,
+			"stem": "Francois Adrien Boieldieu - Die weisse Dame German vocal score title page (Braunschweig G. M. Meyer jr. ca. 1830, Polona Mus.III.110.542)",
+			"description_en": "Ca. 1830 Braunschweig engraved vocal score title page of \"Die weisse Dame : Oper in drei Aufzügen\" (German edition of \"La dame blanche\") by François Adrien Boieldieu (1775–1834), published by G. M. Meyer jr.; National Library of Poland.",
+			"categories": [
+				"François Adrien Boieldieu",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 34,
+			"stem": "Charles-Auguste de Beriot - 10e Concerto pour le violon Op. 127 25 MP sheet music title page (Mainz B. Schott 1870, Polona Mus.III.92.513)",
+			"description_en": "1870 Mainz 24.9-megapixel first edition sheet music title page of \"10e Concerto pour le violon avec accompagnement d'orchestre ou de piano, op. 127\" by Charles-Auguste de Bériot (1802–1870), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Charles-Auguste de Bériot",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		}
+	]
+}
