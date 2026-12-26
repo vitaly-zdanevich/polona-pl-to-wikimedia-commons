@@ -1,0 +1,381 @@
+{
+	"batch": 105,
+	"summary_title": "Add Polona Batch 105 manifest and receipts",
+	"summary_body": "Pushes live archive past 2,700+ Commons files. Includes 1531 Hagenau Conrad Vecerius and Filippo Buonaccorsi Callimachus Attila, 1532 Lyon Niccolo Leonico Tomeo De varia historia (Sebastian Gryphius), 1590 Jena Johannes Wigand Vera historia de succino Borussico (first Baltic amber monograph), 1512 Vienna Piotr Gaszowiec Computus novus with royal woodcut coats of arms, 1479 and 1494 Historia Alexandri Magni incunabula, two 1749-1790 Didier Robert de Vaugondy maps of Poland, 1724 71 MP Johann Baptist Homann Plan of Gdansk, 1830 55 MP Chateau de Saint-Germain-en-Laye courtyard, 1761 64 MP Serafino Barozzi Winter Palace ceiling watercolor, 1820 Fryderyk Dietrich Krasinski Palace Warsaw, 1845 34 MP Celestin Nanteuil Apres la bataille Romantic lithograph, 1791 134 MP Antoine-Joseph Gaitte Pantheon Paris architectural elevation, 1831 96 MP Gaetano Ciuti Leaning Tower of Pisa engraving, six verso-verified 1860-1865 Karol Beyer photographs (Konstanty Fiszer, Teresa Zywolka, Jozef Kenig, Marcjanna Oborska, Karol Walewski, and Wilanow Cemetery chapel), 1876 Wedrowiec No. 346 (Wikidata-linked), 1880 25 MP Handel The Messiah, 1792 52 MP Mozart Variations La Belle Francoise, 1822 Weber Freischutz waltzes, 1854 26 MP Sigismond Thalberg L Art du Chant, and three 1852-1880 Robert Schumann editions (Der Rose Pilgerfahrt, Gesange fur Mannerchor, Das Paradies und die Peri).",
+	"creator_death_years": {
+		"Leonico Tomeo, Nicolò (1456-1531)": 1531,
+		"Wigand, Johann (1523-1587)": 1587,
+		"Gaszowiec, Piotr (ca 1430-1474)": 1474,
+		"Robert de Vaugondy, Didier (1723-1786). Autor": 1786,
+		"Homann, Johann Baptist (1664-1724). Rytownik": 1724,
+		"Barozzi, Serafino Lodovico (?-1810)": 1810,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Nanteuil, Célestin (1813-1873). Rytownik": 1873,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Händel, Georg Friedrich (1685-1759) Kompozytor": 1759,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Schumann, Robert (1810-1856)": 1856
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Conrad Vecerius and Filippo Buonaccorsi Callimachus - De seditionibus Siciliae historia et Attila Renaissance title page (Hagenau Johann Setzer 1531, Polona SD Z.A.53 adl.)",
+			"description_en": "February 1531 Hagenau Renaissance printed title page (printed by Johann Setzer) of Conrad Vecerius's \"De seditionibus Siciliae historia\" and \"De rebus gestis Imperatoris Henrici VII\", bound with Polish-Italian humanist Filippo Buonaccorsi Callimachus's (1437–1496) \"Attila\"; National Library of Poland.",
+			"categories": [
+				"1531 books",
+				"Filippo Buonaccorsi",
+				"National Library of Poland"
+			],
+			"author_override": "Conrad Vecerius and Filippo Buonaccorsi Callimachus (1437–1496)",
+			"date_override": "1531",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Niccolo Leonico Tomeo - De varia historia libri tres Renaissance title page with Gryphius printer device (Lyon Sebastian Gryphius 1532, Polona SD Z.A.30)",
+			"description_en": "1532 Lyon Renaissance printed title page (published by Sebastian Gryphius, bearing his griffin printer's mark) of Paduan philosopher Niccolò Leonico Tomeo's (1456–1531) \"De varia historia libri tres\"; National Library of Poland.",
+			"categories": [
+				"1532 books",
+				"Sebastian Gryphius",
+				"National Library of Poland"
+			],
+			"date_override": "1532"
+		},
+		{
+			"seq": 3,
+			"stem": "Johannes Wigand - Vera historia de succino Borussico first scientific treatise on Baltic amber title page (Jena Tobias Steinmann 1590, Polona SD XVI.O.699)",
+			"description_en": "1590 Jena Renaissance printed title page (printed by Tobias Steinmann for Leonhard Wipprecht, edited by Joannes Rosinus) of Bishop Johannes Wigand's (1523–1587) \"Vera historia de succino Borussico, de alce Borussica et de herbis in Borussia nascentibus\" — one of the earliest scientific treatises on Baltic amber, Prussian elk, and Prussian flora; National Library of Poland.",
+			"categories": [
+				"1590 books",
+				"Baltic amber",
+				"Johannes Wigand",
+				"National Library of Poland"
+			],
+			"date_override": "1590"
+		},
+		{
+			"seq": 4,
+			"stem": "Piotr Gaszowiec - Computus novus et ecclesiasticus with Polish Lithuanian and Krakow woodcut coats of arms 18 MP (Vienna Vietor and Singriener 1512, Polona SD XVI.Qu.271)",
+			"description_en": "1512 Viennese 17.5-megapixel Renaissance woodcut title page (printed by Hieronim Wietor and Johann Singriener) of Jagiellonian University rector Piotr Gaszowiec's (ca. 1430–1474) \"Computus novus et ecclesiasticus totius fere astronomie fundamentum pulcherrimum\", adorned with woodcut coats of arms of Poland, Lithuania, and Kraków; National Library of Poland.",
+			"categories": [
+				"1512 books",
+				"Books about astronomy",
+				"National Library of Poland"
+			],
+			"date_override": "1512"
+		},
+		{
+			"seq": 6,
+			"stem": "Leo of Naples - Historia Alexandri Magni incunabulum opening leaf with woodcut initial (Netherlands Gerardus de Leempt 1475-1479, Polona mf. 38235)",
+			"description_en": "1475–1479 Dutch incunabulum opening leaf (attributed to printer Gerardus de Leempt) with decorative woodcut initial \"S\" of the medieval Alexander Romance \"Historia Alexandri Magni\" in the Latin translation of Leo of Naples; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"Alexander the Great in literature",
+				"National Library of Poland"
+			],
+			"author_override": "Leo of Naples (printed by Gerardus de Leempt, ca. 1475–1479)",
+			"date_override": "1475-1479",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Leo of Naples - Historia Alexandri Magni incunabulum title page (Strasbourg Georg Husner 26 May 1494, Polona SD Inc.F.1015 adl.)",
+			"description_en": "26 May 1494 Strasbourg 13.2-megapixel incunabulum title page (printed by Georg Husner) of the Latin Alexander Romance \"Historia Alexandri Magni regis Macedonie de preliis\"; National Library of Poland.",
+			"categories": [
+				"1494 books",
+				"Incunabula",
+				"Alexander the Great in literature",
+				"National Library of Poland"
+			],
+			"author_override": "Leo of Naples (printed by Georg Husner, 1494)",
+			"date_override": "26 May 1494",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Didier Robert de Vaugondy - Etats de la Couronne de Pologne Poland Lithuania and Ruthenia 30 MP map (Paris ca. 1790, Polona ZZK 4 960)",
+			"description_en": "Ca. 1790 Parisian 29.8-megapixel hand-colored copperplate map \"États de la Couronne de Pologne: où sont les Royaumes de Pologne, le Grand Duché de Lithuanie, la Russie Noire...\" by Didier Robert de Vaugondy (1723–1786); National Library of Poland.",
+			"categories": [
+				"1790 maps",
+				"Didier Robert de Vaugondy",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1790"
+		},
+		{
+			"seq": 9,
+			"stem": "Didier Robert de Vaugondy - Royaume de Pologne Haute et Basse Pologne 31 MP hand-colored map (Paris 1749, Polona ZZK 14 672)",
+			"description_en": "1749 Parisian 31.1-megapixel hand-colored copperplate map \"Royaume de Pologne: divisé en Haute et Basse Pologne, et subdivisé en palatinats\" by Didier Robert de Vaugondy (1723–1786); National Library of Poland.",
+			"categories": [
+				"1749 maps",
+				"Didier Robert de Vaugondy",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1749"
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Baptist Homann - Plan de la grande ville marchande de Dantzic Gdansk and environs 71 MP map (ante 1724, Polona G.791-Sz.)",
+			"description_en": "Pre-1724 71.3-megapixel copperplate map and city plan \"Plan de la grande ville marchande de Dantzic et ses environs\" depicting fortified Gdańsk, the Vistula estuary, and the Bay of Gdańsk, attributed to Johann Baptist Homann (1664–1724); National Library of Poland.",
+			"categories": [
+				"Maps by Johann Baptist Homann",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1724"
+		},
+		{
+			"seq": 16,
+			"stem": "W. Faithorn after John Nash - Cour du Chateau de St. Germain-en-Laye royal chateau courtyard 55 MP engraving (1830, Polona G.29482-I)",
+			"description_en": "1830 54.8-megapixel architectural copperplate engraving \"Cour du Château de St. Germain-en-Laye\" showing the Renaissance courtyard of the Château de Saint-Germain-en-Laye near Paris, engraved by W. Faithorn after John Nash (1752–1835); National Library of Poland.",
+			"categories": [
+				"Château de Saint-Germain-en-Laye",
+				"1830 prints",
+				"National Library of Poland"
+			],
+			"author_override": "W. Faithorn (engraver, after John Nash, 1752–1835)",
+			"date_override": "1830",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Serafino Lodovico Barozzi - Ceiling ornament design for the small gallery beside the church in the Winter Palace 64 MP watercolor (1761, Polona R.5283-WAF.85)",
+			"description_en": "1761 64.4-megapixel Baroque hand-colored ink-and-watercolor architectural ceiling design for the small gallery next to the Imperial Chapel in the new Winter Palace in Saint Petersburg, by Italian architectural painter Serafino Lodovico Barozzi (d. 1810); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1761"
+		},
+		{
+			"seq": 18,
+			"stem": "Fryderyk Dietrich - Le Palais du Gouvernement ci-devant Krasinski Krasinski Palace Warsaw hand-colored aquatint (Warsaw 1820, Polona G.34024)",
+			"description_en": "1820 Warsaw hand-colored architectural aquatint \"Le Palais du Gouvernement ci-devant Krasiński\" showing the Baroque Krasiński Palace and square in Warsaw, by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Krasiński Palace",
+				"1820 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1820"
+		},
+		{
+			"seq": 19,
+			"stem": "Celestin Nanteuil - Apres la bataille Romantic lithographic sheet music cover 34 MP (Paris ca. 1845, Polona G.53549-I)",
+			"description_en": "Ca. 1845 Parisian 34.1-megapixel Romantic lithographic illustration for Alfred de Saint-Julien's song \"Après la bataille\", by French Romantic printmaker Célestin Nanteuil (1813–1873); National Library of Poland.",
+			"categories": [
+				"Célestin Nanteuil",
+				"1840s lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 20,
+			"stem": "Antoine-Joseph Gaitte - Elevation de la Nouvelle Eglise de Ste Genevieve Pantheon Paris 134 MP architectural engraving (Paris ca. 1791, Polona G.32045-WAF.348)",
+			"description_en": "Ca. 1791 Parisian 134.1-megapixel Neoclassical architectural elevation engraving \"Élévation de la Nouvelle Église de Ste Geneviève\" showing Jacques-Germain Soufflot's Panthéon in Paris, engraved by Antoine-Joseph Gaitte (b. 1753); National Library of Poland.",
+			"categories": [
+				"Panthéon de Paris",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Antoine-Joseph Gaitte (1753–early 19th century)",
+			"date_override": "ca. 1791",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Gaetano Ciuti - Veduta del campanile della cattedrale di Pisa Leaning Tower of Pisa 96 MP engraving (1819-1831, Polona G.10959-II)",
+			"description_en": "1819–1831 95.5-megapixel Italian architectural copperplate engraving \"Veduta del campanile della cattedrale di Pisa e tribuna della medesima in Toscana\" depicting the Leaning Tower and Cathedral apse of Pisa, by Gaetano Ciuti (active 1819–1831); National Library of Poland.",
+			"categories": [
+				"Leaning Tower (Pisa)",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"author_override": "Gaetano Ciuti (active 1819–1831)",
+			"date_override": "1819-1831",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Colonel Konstanty Fiszer (Warsaw 1861, Polona F.2653)",
+			"description_en": "1861 Warsaw studio carte-de-visite albumen portrait of Polish Colonel Konstanty Fiszer (vice-president of the Warsaw Charitable Society, inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Polish actress Teresa Zywolka in theatrical costume (Warsaw ca. 1865, Polona F.599)",
+			"description_en": "Ca. 1865 Warsaw studio carte-de-visite albumen portrait of actress Teresa Żywołka in stage costume (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Autographed studio carte-de-visite albumen portrait of Polish journalist and critic Jozef Kenig (Warsaw 1861, Polona F.119176-W)",
+			"description_en": "1861 Warsaw studio carte-de-visite albumen portrait of Polish journalist, art critic, and Gazeta Warszawska editor Józef Kenig (1821–1900) wearing the 1861 Warsaw City Delegation armband (autographed on recto), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Józef Kenig",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Marcjanna z Jawornickich Oborska (Warsaw ca. 1860, Polona F.117063-W)",
+			"description_en": "Ca. 1860 Warsaw studio carte-de-visite albumen portrait of Marcjanna Oborska née Jawornicka (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Karol Walewski (Warsaw 1860-1861, Polona F.68934-W)",
+			"description_en": "1860–1861 Warsaw studio carte-de-visite albumen portrait of Karol Walewski (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860-1861"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Cmentarz w Wilanowie Wilanow Cemetery chapel Warsaw 1860-1865 albumen photograph (Warsaw 1860-1865, Polona F.67450-W)",
+			"description_en": "1860–1865 Warsaw architectural albumen photograph \"Cmentarz w Wilanowie\" documenting the Neo-Gothic burial chapel at Wilanów Cemetery in Warsaw, photographed and published by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Wilanów Cemetery",
+				"Warsaw in the 1860s",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860-1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Wedrowiec Vol. 14 No. 346 17 August 1876 front page with Rocky Mountains landscape wood engraving (Warsaw Jozef Unger 1876, Polona mf. 31348)",
+			"description_en": "17 August 1876 Warsaw front page of the Polish illustrated travel and geographic weekly \"Wędrowiec\" (Series 2, Vol. 14, No. 346, published by Józef Unger), featuring the article \"Szwajcarya amerykańska\" with a wood engraving of the Colorado Rocky Mountains; National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1876 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Wędrowiec (published by Józef Unger, 1876)",
+			"date_override": "17 August 1876",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "George Frideric Handel arranged by John Bishop - The Messiah An Oratorio 25 MP engraved title page (London Robert Cocks ca. 1880, Polona Mus.III.96.412)",
+			"description_en": "Ca. 1880 London 24.5-megapixel calligraphic engraved title page (published by Robert Cocks & Co.) for George Frideric Handel's (1685–1759) oratorio \"The Messiah\" (with Mozart's additional accompaniments, arranged for piano or organ by John Bishop); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Georg Friedrich Händel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Wolfgang Amadeus Mozart - Collection Complette des Variations No. 4 La Belle Francoise K. 353 52 MP engraved score (Berlin Rellstab 1792, Polona Mus.III.615-4)",
+			"description_en": "1792 Berlin 52.4-megapixel early engraved score opening page (published by Johann Carl Friedrich Rellstab) of Wolfgang Amadeus Mozart's (1756–1791) \"Twelve Variations on La Belle Françoise\" (K. 353/300f); National Library of Poland.",
+			"categories": [
+				"1790s music",
+				"Wolfgang Amadeus Mozart",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 34,
+			"stem": "After Carl Maria von Weber - Walzer uber zwei Thema aus dem Freischutz lifetime piano edition title page (Berlin ca. 1822, Polona Mus.II.22.507 Cim.)",
+			"description_en": "Ca. 1822 Berlin engraved lifetime-era title page of piano waltzes \"Walzer über zwei Thema: Wir winden dir den Jungfernkranz; Ob die Wolke sich verhülle aus dem Freischütz\" after Carl Maria von Weber's (1786–1826) opera \"Der Freischütz\"; National Library of Poland.",
+			"categories": [
+				"1820s music",
+				"Der Freischütz",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"author_override": "After Carl Maria von Weber (1786–1826)",
+			"date_override": "ca. 1822",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Sigismond Thalberg - L Art du Chant applique au Piano Op. 70 Il mio Tesoro from Mozart Don Giovanni 26 MP title page (Leipzig Breitkopf and Hartel 1854, Polona Mus.III.108.313)",
+			"description_en": "1854 Leipzig 25.6-megapixel ornately framed lithographic title page (published by Breitkopf & Härtel) for virtuoso pianist Sigismond Thalberg's (1812–1871) transcription \"L'Art du Chant appliqué au Piano, Op. 70: Il mio Tesoro\" from Mozart's \"Don Giovanni\"; National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Sigismund Thalberg",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1854"
+		},
+		{
+			"seq": 36,
+			"stem": "Robert Schumann - Der Rose Pilgerfahrt Op. 112 lifetime first edition orchestral full score page 1 21 MP (Leipzig Fr. Kistner 1852, Polona Mus.III.122.667)",
+			"description_en": "1852 Leipzig 21.1-megapixel lifetime first-edition engraved full orchestral score opening page (published by Fr. Kistner) of Robert Schumann's (1810–1856) secular oratorio \"Der Rose Pilgerfahrt\", Op. 112; National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Robert Schumann",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 37,
+			"stem": "Robert Schumann edited by Alfred Dorffel - Gesange fur Mannerchor C. F. Peters 33 MP decorative title page (Leipzig ca. 1880, Polona Mus.II.24.364)",
+			"description_en": "Ca. 1880 Leipzig 33.1-megapixel decorative lyre-and-foliage lithographic title page (published by C. F. Peters, edited by Alfred Dörffel) for Robert Schumann's (1810–1856) \"Gesänge für Männerchor\"; National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Robert Schumann - Das Paradies und die Peri Op. 50 C. F. Peters piano-vocal score decorative title page (Leipzig 1870, Polona Mus.II.21.671)",
+			"description_en": "1870 Leipzig 13.9-megapixel decorative lithographic title page (published by C. F. Peters, piano-vocal score arranged by Gustav Friedrich Kogel) of Robert Schumann's (1810–1856) secular oratorio \"Das Paradies und die Peri\", Op. 50 (after Thomas Moore); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		}
+	]
+}
