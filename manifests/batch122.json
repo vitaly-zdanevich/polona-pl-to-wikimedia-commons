@@ -1,0 +1,396 @@
+{
+	"batch": 122,
+	"summary_title": "Add Polona Batch 122 manifest and receipts",
+	"summary_body": "Includes three 1484-1486 Latin Bible incunabula highlighted by a 108 MP 1484 Venice Johann Herbort illuminated leaf with gold-and-polychrome historiated initial, four 150-195 MP maps (157 MP 1808 Adolf Stieler Kingdom of Holland, 150 MP 1662 John Speed hand-colored Poland, 185 MP 1680 Justus Danckerts Peloponnesus/Morea Greece, 195 MP 1611 Mercator/Hondius hand-colored Prussia), 1711 Petrus Schenk Gdansk panorama, 90 MP Piazza del Popolo Obelisk architectural drawing, 1858 31 MP Jacottet hand-colored Versailles panorama, 1835 Ales Krakow panorama, 164 MP Armand Cassagne Parchatka, 1840 King Wladyslaw Lokietek tomb, 1795 44 MP Krakow Baroque panorama, 1820 76 MP Kratochwille hand-colored Tatra Mountains & Zakopane panorama, seven 1858-1888 photographs by Walery Rzewuski, Ignacy Krieger (49 MP St. Florian's Gate, Franciszek Wezyk, 19 MP Skalka Basilica), and Karol Beyer (self-portrait, 70 MP 1859 Krakow Antiquities Exhibition Polish arms, 74 MP Fajans portrait), two 1880 Wikidata-linked Wedrowiec issues, and seven Chopin, Rossini, Boyton Smith/Verdi, Dohler/Donizetti, Ferdinand Beyer, and Henri Cramer editions.",
+	"creator_death_years": {
+		"Stieler, Adolf (1775-1836)": 1836,
+		"Speed, John (1552-1629)": 1629,
+		"Danckerts, Justus (1635-1701)": 1701,
+		"Mercator, Gerard (1512-1594)": 1594,
+		"Schenk, Petrus (1660-1711) Rytownik": 1711,
+		"Jacottet, Louis-Julien (1806-1880)": 1880,
+		"Alès, Auguste François (1797-1878). Rytownik": 1878,
+		"Cassagne, Armand (1823-1907)": 1907,
+		"Kratochwille von Kronbach, Emanuel (1778-1861). Rytownik": 1861,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Smith, Boyton (1837-1911) Kompozytor": 1911,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Döhler, Theodor (1814-1856) Kompozytor": 1856,
+		"Beyer, Ferdinand (1803-1863) Kompozytor": 1863,
+		"Cramer, Henri (1818-1877). Kompozytor": 1877,
+		"Rossini, Gioacchino (1792-1868)": 1868
+	},
+	"items": [
+		{
+			"seq": 3,
+			"stem": "Biblia Latina incunabulum illuminated prologue leaf (Venice Johann Herbort 1484, Polona SD Inc.Qu.162)",
+			"description_en": "30 April 1484 Venice Latin Bible incunabulum opening leaf (\"Prologus in bibliam / Frater Ambrosius\") with hand-illuminated blue, red, green, and gold initial F, printed by Johann Herbort; National Library of Poland.",
+			"categories": [
+				"1484 books",
+				"Incunabula",
+				"Latin Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Printed by Johann Herbort (Venice, 1484)",
+			"date_override": "1484-04-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Biblia Latina incunabulum 108 MP illuminated historiated initial leaf (Venice Johann Herbort 1484, Polona SD Inc.Qu.195)",
+			"description_en": "30 April 1484 Venice 107.8-megapixel Latin Bible incunabulum opening leaf (\"Prologus in bibliam / Frater Ambrosius\") adorned with a richly hand-illuminated gold, blue, crimson, and green historiated initial F and floral border, printed by Johann Herbort; National Library of Poland.",
+			"categories": [
+				"1484 books",
+				"Incunabula",
+				"Latin Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Printed by Johann Herbort (Venice, 1484)",
+			"date_override": "1484-04-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Biblia Latina incunabulum Gospel of John rubricated leaf (Speyer Peter Drach 1486, Polona SD Inc.F.1818)",
+			"description_en": "1486 Speyer 16.2-megapixel Latin Bible incunabulum leaf opening the Gospel of John (\"Johannes\") with hand-rubricated red initials, printed by Peter Drach (1455–1504); National Library of Poland.",
+			"categories": [
+				"1486 books",
+				"Incunabula",
+				"Latin Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Printed by Peter Drach (Speyer, 1486)",
+			"date_override": "1486",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Adolf Stieler - Charte des Konigreichs Holland 157 MP map (Weimar 1808, Polona ZZK 512)",
+			"description_en": "1808 Weimar 157.4-megapixel hand-colored engraved map \"Charte des Königreichs Holland\" depicting the Napoleonic Kingdom of Holland, compiled by Adolf Stieler (1775–1836) and Friedrich Wilhelm Streit (1772–1839) for the Geographisches Institut; National Library of Poland.",
+			"categories": [
+				"1808 maps",
+				"Old maps of the Netherlands",
+				"Maps by Adolf Stieler",
+				"National Library of Poland"
+			],
+			"date_override": "1808"
+		},
+		{
+			"seq": 10,
+			"stem": "John Speed - A newe mape of Poland 150 MP hand-colored carte-a-figures map (London 1662, Polona ZZK 41 807 A)",
+			"description_en": "1662 London 150.3-megapixel hand-colored carte-à-figures map \"A newe mape of Poland\" by English cartographer John Speed (1552–1629), engraved by Dirck Gryp and published by Roger Rea the Elder and Younger, bordered by city views (Kraków, Gdańsk, Poznań, Krosno, Sandomierz, Wrocław) and Polish costume portraits; National Library of Poland.",
+			"categories": [
+				"1662 maps",
+				"Old maps of Poland",
+				"Maps by John Speed",
+				"National Library of Poland"
+			],
+			"date_override": "1662"
+		},
+		{
+			"seq": 11,
+			"stem": "Justus Danckerts - Peloponnesus hodie Moreae Regnum 185 MP map of the Peloponnese Greece (Amsterdam ca. 1680, Polona ZZK 10 267)",
+			"description_en": "Ca. 1680 Amsterdam 184.8-megapixel engraved map \"Peloponnesus hodie Moreae Regnum : distincte divisum in omnes suas provincias hodiernas atque veteres\" depicting the Peloponnese peninsula and surrounding Greek islands by Justus Danckerts (1635–1701); National Library of Poland.",
+			"categories": [
+				"1680s maps",
+				"Old maps of Greece",
+				"Justus Danckerts",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1680"
+		},
+		{
+			"seq": 14,
+			"stem": "Gerardus Mercator and Jodocus Hondius - Prussia 195 MP hand-colored map (Amsterdam 1611, Polona ZZK 46 404 A)",
+			"description_en": "1611 Amsterdam 194.6-megapixel hand-colored engraved map \"Prussia\" from the Mercator–Hondius Atlas by Gerardus Mercator (1512–1594), published by Jodocus Hondius; National Library of Poland.",
+			"categories": [
+				"1611 maps",
+				"Old maps of Prussia",
+				"Maps by Gerardus Mercator",
+				"National Library of Poland"
+			],
+			"date_override": "1611"
+		},
+		{
+			"seq": 16,
+			"stem": "Pieter Schenk - Panorama of Gdansk copper engraving (Amsterdam pre-1711, Polona G.5104)",
+			"description_en": "Pre-1711 Baroque panoramic copper engraving of Gdańsk (Danzig) seen from the hills with mounted figures in the foreground, engraved by Pieter Schenk the Elder (1660–1711); National Library of Poland.",
+			"categories": [
+				"Gdańsk in art",
+				"Pieter Schenk (I)",
+				"National Library of Poland"
+			],
+			"date_override": "before 1711",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 17,
+			"stem": "Flaminio Obelisk on Piazza del Popolo in Rome 90 MP architectural elevation drawing (1750-1800, Polona R.5075-WAF.71)",
+			"description_en": "1750–1800 90.3-megapixel ink-and-wash architectural elevation drawing of the Egyptian Flaminio Obelisk standing on Piazza del Popolo in Rome; National Library of Poland.",
+			"categories": [
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (18th-century architectural draftsman)",
+			"date_override": "1750-1800",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Louis-Julien Jacottet - Vue generale de Versailles 31 MP hand-colored lithograph (Paris 1858, Polona G.24906-AFG.31-III)",
+			"description_en": "1858 Paris 31.4-megapixel hand-colored bird's-eye panoramic lithograph \"Vue générale de Versailles\" showing the Palace and Gardens of Versailles with fountains playing, by Louis-Julien Jacottet (1806–1880), printed by Auguste Bry and published by Ledot; National Library of Poland.",
+			"categories": [
+				"Palace of Versailles in art",
+				"Palace of Versailles",
+				"1858 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1858",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Auguste Francois Ales - Vue generale de Krakovie 39 MP steel engraving (Paris ca. 1835, Polona G.27584-I)",
+			"description_en": "Ca. 1835 Paris 38.9-megapixel steel engraving \"Vue générale de Krakovie\" showing a distant panoramic view of Kraków and Wawel Castle, engraved by Auguste François Alès (1797–1878) and printed by Imprimerie de Leclère; National Library of Poland.",
+			"categories": [
+				"Kraków in art",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1835",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Armand Cassagne - Vue prise de Parchatka near Pulawy 164 MP lithograph (Paris ca. 1860, Polona G.29532-III)",
+			"description_en": "Ca. 1860 Paris 164.2-megapixel landscape lithograph \"Vue prise de Parchatka\" overlooking the Vistula valley near Puławy, lithographed by Armand Cassagne (1823–1907) after B. Czernof and printed by Auguste Bry; National Library of Poland.",
+			"categories": [
+				"Armand Cassagne",
+				"1860s lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Monument du Roi Wladislas Lokietek Wawel Cathedral royal tomb engraving (ca. 1840, Polona G.23595-I)",
+			"description_en": "Ca. 1840 17.7-megapixel architectural engraving \"Monument du Roi Wladislas Lokietek\" depicting the Gothic royal tomb of King Władysław I the Elbow-high in Wawel Cathedral, Kraków, after Augustin François Lemaitre (1797–1870) and Vernier; National Library of Poland.",
+			"categories": [
+				"Wawel Cathedral",
+				"1840s prints",
+				"National Library of Poland"
+			],
+			"author_override": "After Augustin François Lemaitre (1797–1870) and Vernier",
+			"date_override": "ca. 1840",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Baroque cartouche Panorama of Krakow 44 MP engraving (ca. 1795, Polona G.13874-II)",
+			"description_en": "Ca. 1795 44.1-megapixel decorative Rococo-framed panoramic view of Kraków showing Wawel Hill and the churches of the Old Town; National Library of Poland.",
+			"categories": [
+				"Kraków in art",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (ca. 1795)",
+			"date_override": "ca. 1795",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Emanuel Kratochwille von Kronbach - Panorama of the Tatra Mountains and Zakopane 76 MP hand-colored aquatint (1820, Polona G.26357-III)",
+			"description_en": "1820 75.9-megapixel hand-colored aquatint panorama \"Ansicht des Thales Zakopane mit dem Gebürge der hohen Karpathen = Vue de la vallée de Zakopane et des hautes Alpes de Krapaks\" depicting the Tatra Mountains above Zakopane, by Emanuel Kratochwille von Kronbach (1778–1861); National Library of Poland.",
+			"categories": [
+				"Tatra Mountains in art",
+				"Zakopane",
+				"1820 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1820",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Portrait of a young woman from the Stanislaw Zelenski family circle (Krakow 1880-1888, Polona F.43041)",
+			"description_en": "1880–1888 Kraków cabinet portrait of an unidentified young woman from the Stanisław Żeleński family circle, photographed by Walery Rzewuski (1837–1888, Kraków verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1888"
+		},
+		{
+			"seq": 25,
+			"stem": "Ignacy Krieger - Ulica i brama Floryanska St. Florian's Gate in Krakow 49 MP photograph (Krakow ca. 1880, Polona F.17801-AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel architectural albumen photograph \"Ulica i brama Floryańska\" looking down Floriańska Street toward medieval St. Florian's Gate, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Floriańska Street in Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Self-portrait of photographer Karol Beyer (Warsaw 1863-1867, Polona F.2232)",
+			"description_en": "1863–1867 Warsaw albumen studio portrait of Polish photography pioneer and numismatist Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Photographs by Karol Beyer in National Library in Warsaw",
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1863-1867"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Exhibition of Antiquities in Krakow 1858-1859 Plate 23 Polish weapons and maces 70 MP photograph (1859, Polona F.120113-V)",
+			"description_en": "1859 70.4-megapixel archival plate 23 from the \"Wystawa starożytności i zabytków sztuki w Krakowie 1858/1859\" album showing historic Polish buławas (maces), sabres, and ceremonial weapons framed in an illustrated decorative border, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Photographs by Karol Beyer in National Library in Warsaw",
+				"1859 in Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 28,
+			"stem": "Ignacy Krieger - Portrait of poet Franciszek Wezyk (Krakow ca. 1875, Polona F.2193-III)",
+			"description_en": "Ca. 1875 Kraków carte-de-visite portrait of Polish poet, dramatist, and senator Franciszek Wężyk (1785–1862), published by Ignacy Krieger (1820–1889, recto imprinted \"I. KRIEGER w KRAKOWIE\"); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Franciszek Wężyk",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Photographic reproduction of Maksymilian Fajans portrait lithograph 74 MP photograph (Warsaw ca. 1858, Polona F.119686-IV A)",
+			"description_en": "Ca. 1858 Warsaw 73.9-megapixel archival albumen photograph of a deathbed portrait lithograph attributed to Maksymilian Fajans (1827–1890), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Photographs by Karol Beyer in National Library in Warsaw",
+				"1850s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1858"
+		},
+		{
+			"seq": 30,
+			"stem": "Ignacy Krieger - Kosciol XX. Paulinow na Skalce Skalka Basilica in Krakow 19 MP photograph (Krakow ca. 1880, Polona KUL F-152)",
+			"description_en": "Ca. 1880 Kraków 19.2-megapixel architectural cabinet photograph \"23. Kościół XX. Paulinów na Skałce\" depicting the Baroque Pauline Basilica on the Rock (Skałka), photographed by Ignacy Krieger (1820–1889, Kraków recto and verso studio stamps verified); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Churches in Kraków"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Wedrowiec Series 3 Vol. 8 No. 200 - 28 October 1880 illustrated front page (Warsaw 1880, Polona mf. 31324)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Wędrowiec\" (Series 3, Vol. 8, No. 200, 28 October 1880), featuring an illustrated popular-science column \"Fizyka bez przyrządów\" on cylindrical anamorphic mirrors; National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-10-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Wedrowiec Series 3 Vol. 8 No. 196 - 30 September 1880 illustrated front page (Warsaw 1880, Polona mf. 31324)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Wędrowiec\" (Series 3, Vol. 8, No. 196, 30 September 1880), featuring an illustrated \"Fizyka bez przyrządów\" optical photometer experiment; National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-09-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Boyton Smith after Giuseppe Verdi - Illustrations operatiques Il Trovatore Op. 33 No. 6 title page (Offenbach J. Andre ca. 1880, Polona Mus.III.97.191)",
+			"description_en": "Ca. 1880 Offenbach am Main 22.8-megapixel architectural-frame title page of \"Illustrations opératiques: morceaux élégants pour piano, Op. 33 No. 6, Il Trovatore de Verdi\" by English pianist Boyton Smith (1837–1911), published by Jean André; National Library of Poland.",
+			"categories": [
+				"Il trovatore",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin ed. Jan Kleczynski - Oeuvres de Fr. Chopin Nocturne Op. 48 No. 1 illustrated title page (Warsaw Gebethner & Wolff 1864-1870, Polona BJ Muz. 6112 III 6-13)",
+			"description_en": "1864–1870 Warsaw illustrated medallion title page of \"Oeuvres de Fr. Chopin, Vol. III: Nocturnes\" (Nocturne in C minor, Op. 48 No. 1, edited by Jan Kleczyński, 1837–1895), published by Gebethner & Wolff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music"
+			],
+			"date_override": "1864-1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Theodor Dohler after Gaetano Donizetti - Romance et cavatine Op. 40 Nr 3 title page (Mainz Schott 1842, Polona Mus.III.97.110)",
+			"description_en": "1842 Mainz 22.2-megapixel calligraphic title page of \"Romance et cavatine de G. Donizetti pour le piano par Th. Döhler, Op. 40 Nr. 3\" by Theodor Döhler (1814–1856), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 36,
+			"stem": "Ferdinand Beyer after Gaetano Donizetti - Repertoire des jeunes pianistes Op. 36 Gothic title page (Mainz Schott 1847, Polona Mus.III.88.393)",
+			"description_en": "1847 Mainz 20.9-megapixel Gothic-revival architectural title page of \"Répertoire des jeunes pianistes: petites fantaisies instructives pour le piano sur des motifs d'opéras favoris par Ferdinand Beyer, Op. 36\" (after Donizetti), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Ferdinand Beyer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 37,
+			"stem": "Frederic Chopin ed. Karl Klindworth - Cinq Mazurkas Op. 7 No. 1 opening music page (Berlin Bote & Bock ca. 1880, Polona BJ Muz. 10592 III 5)",
+			"description_en": "Ca. 1880 Berlin opening music page of Frédéric Chopin's \"Cinq Mazurkas, Op. 7 No. 1\", edited by Karl Klindworth (1830–1916) and published by Ed. Bote & G. Bock; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Henri Cramer after Gioachino Rossini - Potpourris Il Barbiere di Siviglia blue-and-gold title page (Mainz Schott 1852, Polona Mus.III.97.311)",
+			"description_en": "1852 Mainz 17.7-megapixel blue-and-gold decorative title page of \"Potpourris sur des motifs d'Opéras favoris pour le Piano par Henri Cramer\" (The Barber of Seville by Gioachino Rossini), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Il barbiere di Siviglia (Rossini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 39,
+			"stem": "Gioachino Rossini - Ouverture Der Turke in Italien Warsaw title page (Warsaw A. Brzezina 1822-1825, Polona Mus.III.112.579 Cim.)",
+			"description_en": "1822–1825 Warsaw engraved title page of \"Rossini Ouvertures arrangées pour le Piano-Forte des Opéras\" (Il turco in Italia / Der Türke in Italien), published by Andrzej Brzezina; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1822-1825"
+		}
+	]
+}
