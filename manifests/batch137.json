@@ -1,0 +1,292 @@
+{
+	"batch": 137,
+	"summary_title": "Add Polona Batch 137 manifest and receipts",
+	"summary_body": "Includes 1674 Krakow Wojciech Gorecki first edition of Wespazjan Kochowski Nieproznujace proznowanie, 1521 Basel Johann Froben 23 MP Veterum aliquot de arte Rhetorica with Holbein-circle woodcut title border (ed. Beatus Rhenanus, Jagiellonian Library), 1516 Vienna Hieronim Wietor Congress of Vienna Orationes ad Maximilianum (incl. Joachim Vadianus oration to King Sigismund I), 1529 Vienna Georg von Logau poems to King Ferdinand I with Habsburg woodcut arms, 1512 Vienna Janus Pannonius Panegyricus edited by Pawel of Krosno with heraldic eagle woodcut, two 93-163 MP maps (163 MP 1639 Henricus Hondius Duchy of Berry France, 93 MP 1785 Antonio Zatta Independent Tartary / Central Asia), four Polish architectural & landscape views (31 MP 1845 Kazimierz Palace / University of Warsaw, 1860 Adolf Kozarski Red Monastery Czerwony Klasztor, 34 MP 1861 Wielun Town Hall, 115 MP 1850 Franz Joseph Sandmann Ojcow Castle), six 6-70 MP archival photographs (two 54 MP ca. 1890 Domenico Anderson Rome San Clemente fresco reproductions after Chiari & Conca, verso-verified Juliusz Mien portrait of Adam Ludwik Czartoryski, verso-verified 1884 Jozef Sebald portrait of Andrzej Zamoyski in Polish hussar armor as Jan Skrzetuski, and two 70 MP ca. 1870 Felix Bonfils views of Damascus and Jerusalem), and six 1852-1885 scores highlighted by Stanislaw Moniuszko Widma (Les Fantomes) after Adam Mickiewicz, Emanuel Kania Choeur des Brahmines from Paria, and four Lviv editions by Alojzy Lipinski (1841-1887).",
+	"creator_death_years": {
+		"Kochowski, Wespazjan Hieronim (1633-1700)": 1700,
+		"Logus, Georg": 1553,
+		"Janus Pannonius (1434-1472)": 1472,
+		"Kozarski, Adolf (ok. 1836-przed 1911) Rytownik": 1911,
+		"Sandmann, Franz Joseph (1805-1856)": 1856,
+		"Anderson, Domenico (1854-1938)": 1938,
+		"Mien, Jules (1842-1905)": 1905,
+		"Sebald, Józef (1853-1931)": 1931,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Lipiński, Alojzy": 1887,
+		"Kania, Emanuel (1827-1887)": 1887,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Wespazjan Kochowski - Nieproznujace proznowanie first edition title page (Krakow Wojciech Gorecki 1674, Polona SD XVII.3.2122)",
+			"description_en": "6 October 1674 Kraków first-edition title page of Polish Baroque poet Wespazjan Kochowski's (1633–1700) landmark lyric and epigram collection \"Niepróżnujące próżnowanie ojczystym rymem na lyrica y epigrammata polskie rozdzielone y wydane\", printed by Wojciech Górecki; National Library of Poland.",
+			"categories": [
+				"1674 books",
+				"Wespazjan Kochowski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1674-10-06"
+		},
+		{
+			"seq": 2,
+			"stem": "Beatus Rhenanus ed. - Veterum aliquot de arte Rhetorica traditiones 23 MP Renaissance woodcut border title page (Basel Johann Froben 1521, Polona BJ Cam. D. IX. 26)",
+			"description_en": "1521 Basel 22.9-megapixel ornate Renaissance woodcut-border title page of \"Veterum aliquot de arte Rhetorica traditiones\", edited by Alsatian humanist Beatus Rhenanus (1485–1547) and printed by Johann Froben; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1521 books",
+				"Beatus Rhenanus",
+				"Johannes Froben",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Edited by Beatus Rhenanus (1485–1547), printed by Johann Froben",
+			"date_override": "1521",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Joachim Vadianus and Christoph Kulber - Orationes Viennae Austriae ad Maximilianum 1515 Congress of Vienna woodcut title page (Vienna Hieronim Wietor 1516, Polona SD XVI.Qu.1594)",
+			"description_en": "1516 Vienna ornate Renaissance architectural woodcut title page of \"Orationes Viennae Austriae ad divum Maximilianum Caes. Aug. aliosque principes habitae\" commemorating the 1515 First Congress of Vienna (including Joachim Vadianus's oration before King Sigismund I of Poland), printed by Hieronim Wietor; National Library of Poland.",
+			"categories": [
+				"1516 books",
+				"Joachim Vadian",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Joachim Vadianus (1484–1551) et al., printed by Hieronim Wietor",
+			"date_override": "1516",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Georg von Logau - Ad inclytum Ferdinandum Pannoniae et Bohemiae regem hendecasyllabi elegiae et epigrammata woodcut arms title page (Vienna 1529, Polona)",
+			"description_en": "1529 Vienna Renaissance title page featuring a Habsburg royal heraldic eagle woodcut for \"G. Logi Silesii ad inclytum Ferdinandum, Pannoniae et Bohemiae regem invictissimum, hendecasyllabi, elegiae, et epigrammata\" by Silesian Neo-Latin humanist poet Georg von Logau (Georg Logus, ca. 1495–1553); National Library of Poland.",
+			"categories": [
+				"1529 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1529"
+		},
+		{
+			"seq": 5,
+			"stem": "Janus Pannonius - Panegyricus edited by Pawel of Krosno woodcut eagle title page (Vienna 1512, Polona)",
+			"description_en": "1512 Vienna Renaissance title page with crowned heraldic eagle woodcut of \"Joannis Pannonii episcopi Quinque ecclesiarum... Panegyricus in laudem Baptistae Guarini\" by Hungarian–Croatian humanist poet Janus Pannonius (1434–1472), edited by Polish humanist Paweł z Krosna (ca. 1470–1517); National Library of Poland.",
+			"categories": [
+				"1512 books",
+				"Janus Pannonius",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1512"
+		},
+		{
+			"seq": 10,
+			"stem": "Henricus Hondius - Bituricum Ducatus Duche de Berry 163 MP hand-colored map (Amsterdam 1639, Polona ZZK 9 146)",
+			"description_en": "1639 Amsterdam 163.0-megapixel engraved Dutch regional map \"Bituricum Ducatus = Duché de Berri\" depicting the historic Duchy of Berry in central France (Bourges, Châteauroux, Issoudun), published by Henricus Hondius (1597–1651); National Library of Poland.",
+			"categories": [
+				"1639 maps",
+				"Old maps of Berry",
+				"Old maps of France",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Henricus Hondius (1597–1651)",
+			"date_override": "1639",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Antonio Zatta - La Tartaria indipendente Turkestan and Central Asia 93 MP map (Venice 1785, Polona ZZK 22 704)",
+			"description_en": "1785 Venice 93.0-megapixel hand-colored engraved map \"La Tartaria indipendente: che comprende il Paese de' Calmuchi, quello degli Usbeks, e il Turkestan\" depicting Central Asia, the Aral and Caspian Seas, Samarkand, Bukhara, and Khiva, published by Antonio Zatta (1730–1804); National Library of Poland.",
+			"categories": [
+				"1785 maps",
+				"Old maps of Central Asia",
+				"Maps by Antonio Zatta",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Antonio Zatta (1730–1804)",
+			"date_override": "1785",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "After Leon Dembowski - Palac Uniwersytetu zwany Kazimirowski Kazimierz Palace Warsaw 31 MP lithograph (Warsaw 1845, Polona G.28471-I)",
+			"description_en": "1845 Warsaw 30.5-megapixel architectural facade lithograph \"Pałac Uniwersytetu, zwany Kazimirowski, czyli biblioteka publiczna przy Uniwersytecie Warszawskim\" depicting Kazimierz Palace at the University of Warsaw after Leon Dembowski (1823–1904); National Library of Poland.",
+			"categories": [
+				"Kazimierz Palace",
+				"Warsaw in art",
+				"1845 prints",
+				"National Library of Poland"
+			],
+			"author_override": "After Leon Dembowski (1823–1904)",
+			"date_override": "1845",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Adolf Kozarski - Czerwony Klasztor Red Monastery in the Pieniny Mountains lithograph (Warsaw A. Dzwonkowski ca. 1860, Polona T.VI-807)",
+			"description_en": "Ca. 1860 Warsaw Romantic mountain lithograph \"Czerwony Klasztor\" depicting the medieval Carthusian Red Monastery (Červený Kláštor) beneath the Three Crowns peaks in the Pieniny Mountains along the Dunajec River, lithographed by Adolf Kozarski (ca. 1836–before 1911); Regional Public Library in Lublin.",
+			"categories": [
+				"Červený Kláštor Monastery",
+				"19th-century lithographs"
+			],
+			"date_override": "ca. 1860",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Ratusz w Wieluniu Wielun Town Hall 34 MP wood engraving (1861, Polona G.41514-I)",
+			"description_en": "1861 34.1-megapixel historical architectural wood engraving \"Ratusz w Wieluniu\" depicting the historic Town Hall and tower of Wieluń; National Library of Poland.",
+			"categories": [
+				"Wieluń",
+				"1861 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous wood engraver (1861)",
+			"date_override": "1861",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Franz Joseph Sandmann after Vogel and Frey - Widok Zamku w Ojcowie Ojcow Castle 115 MP lithograph (Krakow Czas 1830-1850, Polona BJ Graf. I. 11698)",
+			"description_en": "1830–1850 Kraków 115.4-megapixel large-format Romantic landscape lithograph \"Widok Zamku w Ojcowie do roku 1795\" depicting Ojców Castle in the Prądnik Valley, lithographed by Franz Joseph Sandmann (1805–1856) after Zygmunt Vogel and Jan Zachariasz Frey; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Ojców Castle",
+				"Franz Xaver Sandmann",
+				"19th-century lithographs"
+			],
+			"date_override": "1830-1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "Domenico Anderson - Roma Death of St. Servulus by Giuseppe Chiari in Basilica of San Clemente 54 MP photograph (Rome ca. 1890, Polona F-1013)",
+			"description_en": "Ca. 1890 Rome 53.7-megapixel art-documentary albumen photograph \"Roma - Morte di S. Servolo - Chiari - Chiesa di S. Clemente\" reproducing Giuseppe Bartolomeo Chiari's (1654–1727) painting in the Basilica of San Clemente, photographed by Domenico Anderson (1854–1938); KUL University Library.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"Giuseppe Bartolomeo Chiari"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 23,
+			"stem": "Jules Mien - Portrait of Prince Adam Ludwik Czartoryski in traditional Polish attire photograph (Krakow ca. 1890, Polona F.11835)",
+			"description_en": "Ca. 1890 Kraków studio portrait of Prince Adam Ludwik Czartoryski (1872–1937) dressed in stylized traditional Polish nobleman attire, photographed by Juliusz (Jules) Mien (1842–1905, \"J. Mien CRACOVIE\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Juliusz Mien",
+				"Adam Ludwik Czartoryski",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 25,
+			"stem": "Domenico Anderson - Roma Miracle of St. Clement in Crimea by Sebastiano Conca in Basilica of San Clemente 54 MP photograph (Rome ca. 1890, Polona F-1012)",
+			"description_en": "Ca. 1890 Rome 54.2-megapixel art-documentary albumen photograph \"Roma - S. Clemente in Crimea fa sorgere l'acqua - Sebastiano Conca - Chiesa di S. Clemente\" reproducing Sebastiano Conca's (1680–1764) painting in the Basilica of San Clemente, photographed by Domenico Anderson (1854–1938); KUL University Library.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"Sebastiano Conca"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 26,
+			"stem": "Jozef Sebald - Count Andrzej Zamoyski in Polish hussar armor as Jan Skrzetuski 14 MP photograph (Krakow 1884, Polona F.119224-III)",
+			"description_en": "1884 Kraków 13.9-megapixel cabinet theatrical costume portrait of Count Andrzej Zamoyski dressed in 17th-century Polish armored cuirass as Jan Skrzetuski from Henryk Sienkiewicz's \"With Fire and Sword\", photographed by Józef Sebald (1853–1931, \"J. Sebald KRAKÓW\" recto and green ornate verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Józef Sebald",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 27,
+			"stem": "Felix Bonfils - Panoramic view of Damascus Syria 70 MP albumen photograph (ca. 1870, Polona F.20363-AFF.III-54)",
+			"description_en": "Ca. 1870 69.6-megapixel panoramic albumen photograph \"Damas\" looking across historic rooftops, domes, and orchards of Damascus, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Damascus",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Felix Bonfils - Tombeau d'Elie a Jerusalem 70 MP albumen photograph (ca. 1870, Polona F.20341-AFF.III-54)",
+			"description_en": "Ca. 1870 69.6-megapixel architectural albumen photograph \"Tombeau d'Élie à Jérusalem\" depicting a historic domed stone shrine in Jerusalem, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jerusalem",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Alojzy Lipinski - Z glebi duszy Polonaise Op. 61 opening music page (Lviv Kornel Piller ca. 1875, Polona Mus.III.152.092)",
+			"description_en": "Ca. 1875 Lviv 22.5-megapixel engraved opening music page of \"Z głębi duszy: polonez, dz. 61\" for piano by Lviv composer Alojzy Lipiński (1841–1887), lithographed by Kornel Piller; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Alojzy Lipinski - Najnowsze tance karnawalowe Tere-fere polka francuska Op. 110 25 MP title page (Lviv ca. 1885, Polona Mus.III.154.850)",
+			"description_en": "Ca. 1885 Lviv 25.1-megapixel decorative architectural lithographed title page of \"Najnowsze tańce karnawałowe: Tere-fere, polka francuska na fortepian, dz. 110\" by Alojzy Lipiński (1841–1887); National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 31,
+			"stem": "Alojzy Lipinski - Tance na fortepian Filutka polka mazurka Op. 57 title page (Krakow Juliusz Wildt ca. 1877, Polona BJ Muz. 13910 III)",
+			"description_en": "Ca. 1877 Kraków lithographed title page of \"Tańce na fortepian Alojzego Lipińskiego: Filutka, polka mazurka, Op. 57\" by Alojzy Lipiński (1841–1887), published by Juliusz Wildt; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Title pages of sheet music"
+			],
+			"date_override": "ca. 1877"
+		},
+		{
+			"seq": 32,
+			"stem": "Emanuel Kania after Stanislaw Moniuszko - Choeur des Brahmines de l'opera Paria Op. 36 title page (Warsaw 1868-1873, Polona Mus.III.72.671 Cim.)",
+			"description_en": "1868–1873 Warsaw calligraphic title page of \"Choeur des Brahmines de l'opéra Paria de St. Moniuszko: transcription pour piano, Op. 36\" by Polish pianist-composer Emanuel Kania (1827–1887), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1868-1873"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanislaw Moniuszko after Adam Mickiewicz - Widma Les Fantomes scenes lyriques color title page (Warsaw Gebethner & Wolff ca. 1870, Polona Mus.III.98.493 Cim.)",
+			"description_en": "Ca. 1870 Warsaw red-and-green lithographed title page of \"Widma = Les Fantômes: scènes lyriques tirées d'un poème d'Ad. Mickiewicz\" (cantata based on Part II of Adam Mickiewicz's \"Dziady\") by Stanisław Moniuszko (1819–1872), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Adam Mickiewicz",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Alojzy Lipinski - Rywale mazury na fortepian Op. 104 illustrated stage title page (Lviv ca. 1880, Polona BJ Muz. 8760 III)",
+			"description_en": "Ca. 1880 Lviv theatrical illustrated title page of \"Rywale: mazury na fortepian, dz. 104\" (dedicated to Władysław Żeleński) by Alojzy Lipiński (1841–1887); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Title pages of sheet music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
