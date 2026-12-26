@@ -14,7 +14,7 @@ import sys
 import time
 from typing import Any
 
-from PIL import Image
+from PIL import Image, UnidentifiedImageError
 
 import commons_ops
 from polona_client import PolonaClient, parse_search_hit
@@ -96,6 +96,79 @@ def save_receipts(path: Path, receipts: list[dict[str, Any]]) -> None:
 	path.write_text(json.dumps(receipts, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
+def _inspect_valid_image(path: Path) -> tuple[int, int] | None:
+	'''Return `(width, height)` if `path` is a non-empty valid image, else `None`.'''
+	if not path.exists() or path.stat().st_size == 0:
+		return None
+	try:
+		with Image.open(path) as im:
+			dims = im.size
+			im.verify()
+		return dims
+	except (OSError, UnidentifiedImageError, ValueError):
+		return None
+
+
+def download_valid_image(
+	polona: Any,
+	url: str,
+	local_path: Path,
+	*,
+	order: int,
+	total: int,
+	label: str,
+	quiet: bool = False,
+	max_attempts: int = 4,
+	timeout: int = 600,
+) -> tuple[bytes, str, str, int, int]:
+	'''Return valid image bytes, hashes, and dimensions, retrying empty or corrupt IIIF responses.'''
+	cached_dims = _inspect_valid_image(local_path)
+	if cached_dims is not None:
+		raw_bytes = local_path.read_bytes()
+		return (
+			raw_bytes,
+			hashlib.sha1(raw_bytes).hexdigest(),
+			hashlib.sha256(raw_bytes).hexdigest(),
+			cached_dims[0],
+			cached_dims[1],
+		)
+	if local_path.exists():
+		local_path.unlink(missing_ok=True)
+
+	last_error: Exception | None = None
+	for attempt in range(1, max_attempts + 1):
+		t0 = time.monotonic()
+		try:
+			raw_bytes, sha1, sha256 = polona.download_image(url, local_path, timeout=timeout)
+			dims = _inspect_valid_image(local_path)
+			if raw_bytes and dims is not None:
+				if not quiet:
+					print(
+						f'DOWNLOADED [{order:02d}/{total}] {len(raw_bytes) / 1048576:.2f} MiB '
+						f'in {time.monotonic() - t0:.1f}s ({label})',
+						flush=True,
+					)
+				return raw_bytes, sha1, sha256, dims[0], dims[1]
+			raise UnidentifiedImageError(
+				f'Empty or corrupt IIIF image ({len(raw_bytes)} bytes) for {local_path.name}'
+			)
+		except Exception as exc:
+			last_error = exc
+			local_path.unlink(missing_ok=True)
+			if attempt >= max_attempts:
+				break
+			if not quiet:
+				print(
+					f'RETRY DOWNLOAD [{order:02d}/{total}] attempt {attempt}/{max_attempts} '
+					f'failed ({exc}); retrying in {3 * attempt}s',
+					flush=True,
+				)
+			time.sleep(3.0 * attempt)
+
+	assert last_error is not None
+	raise last_error
+
+
 def run_batch(
 	manifest: BatchManifest,
 	*,
@@ -142,22 +215,15 @@ def run_batch(
 
 		tile = rec.tiles[item.page_index]
 		local_path = manifest.full_dir / f'{order:02d}_{oid[:12]}.jpg'
-		if local_path.exists() and local_path.stat().st_size > 10_000:
-			raw_bytes = local_path.read_bytes()
-			sha1 = hashlib.sha1(raw_bytes).hexdigest()
-			sha256 = hashlib.sha256(raw_bytes).hexdigest()
-		else:
-			t0 = time.monotonic()
-			raw_bytes, sha1, sha256 = polona.download_image(tile.image_url('max'), local_path, timeout=600)
-			if not quiet:
-				print(
-					f'DOWNLOADED [{order:02d}/{total}] {len(raw_bytes) / 1048576:.2f} MiB '
-					f'in {time.monotonic() - t0:.1f}s ({rec.call_number})',
-					flush=True,
-				)
-
-		with Image.open(local_path) as im:
-			width, height = im.size
+		raw_bytes, sha1, sha256, width, height = download_valid_image(
+			polona,
+			tile.image_url('max'),
+			local_path,
+			order=order,
+			total=total,
+			label=rec.call_number or oid,
+			quiet=quiet,
+		)
 		if max(width, height) < 800:
 			raise RuntimeError(f'Unexpectedly small full scan for {oid}: {width}x{height}')
 

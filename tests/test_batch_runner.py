@@ -117,3 +117,55 @@ def test_upload_writes_deterministic_receipts_and_skips_sha1_dup(tmp_path: Path,
 	assert receipts[0]['status'] == 'skipped_sha1'
 	assert receipts[0]['existing_titles'] == ['File:Existing.jpg']
 	assert manifest.receipts_path.exists()
+
+
+def test_retries_empty_or_corrupt_iiif_download(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+	'''Runner must retry and recover when Polona IIIF returns a 0-byte or corrupt JPEG body.'''
+	meta_path = tmp_path / 'meta.json'
+	_write_sample_meta(meta_path)
+	mp = _write_manifest(tmp_path, meta_path)
+	manifest = batch_runner.load_manifest(mp)
+	attempts = {'count': 0}
+
+	class FlakyClient:
+		def download_image(self, url: str, dest: Path, timeout: int = 600) -> tuple[bytes, str, str]:
+			attempts['count'] += 1
+			dest.parent.mkdir(parents=True, exist_ok=True)
+			if attempts['count'] == 1:
+				dest.write_bytes(b'')
+				return b'', '0' * 40, '0' * 64
+			Image.new('RGB', (1200, 900), (180, 170, 160)).save(dest, format='JPEG')
+			raw = dest.read_bytes()
+			return raw, 'c' * 40, 'd' * 64
+
+	monkeypatch.setattr(batch_runner.time, 'sleep', lambda _s: None)
+	monkeypatch.setattr(batch_runner.commons_ops, 'check_commons_sha1', lambda sha1: ['File:Existing.jpg'])
+	receipts = batch_runner.run_batch(manifest, dry_run=False, quiet=True, client=FlakyClient())
+	assert attempts['count'] == 2
+	assert len(receipts) == 1
+	assert receipts[0]['status'] == 'skipped_sha1'
+
+
+def test_discards_corrupt_cached_file_and_redownloads(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+	'''Runner must discard a corrupt or truncated cached file on disk and re-download cleanly.'''
+	meta_path = tmp_path / 'meta.json'
+	_write_sample_meta(meta_path)
+	mp = _write_manifest(tmp_path, meta_path)
+	manifest = batch_runner.load_manifest(mp)
+	manifest.full_dir.mkdir(parents=True, exist_ok=True)
+	stale = manifest.full_dir / '01_11111111-222.jpg'
+	stale.write_bytes(b'not-a-valid-jpeg' * 1000)
+	downloaded = {'count': 0}
+
+	class GoodClient:
+		def download_image(self, url: str, dest: Path, timeout: int = 600) -> tuple[bytes, str, str]:
+			downloaded['count'] += 1
+			Image.new('RGB', (1200, 900), (190, 180, 170)).save(dest, format='JPEG')
+			raw = dest.read_bytes()
+			return raw, 'e' * 40, 'f' * 64
+
+	monkeypatch.setattr(batch_runner.commons_ops, 'check_commons_sha1', lambda sha1: ['File:Existing.jpg'])
+	receipts = batch_runner.run_batch(manifest, dry_run=False, quiet=True, client=GoodClient())
+	assert downloaded['count'] == 1
+	assert len(receipts) == 1
+	assert receipts[0]['status'] == 'skipped_sha1'
