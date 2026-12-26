@@ -1,0 +1,362 @@
+{
+	"batch": 149,
+	"summary_title": "Add Polona Batch 149 manifest and receipts",
+	"summary_body": "Crosses 3,900+ live audited Wikimedia Commons files and 40+ GiB! Includes five 1476-1497 incunabula (ca. 1495 Leipzig Arnaldus de Villanova Speculum medicinae lecture woodcut, 1479 Cologne 66 MP William Perault Summa de vitiis, 1496 Venice Giorgio Arrivabene John of Wales Summa collationum sive Communiloquium in Jagiellonian Library, 1497 Venice Pseudo-Duns Scotus Analytica posteriora, ca. 1476 Cologne St. Thomas Aquinas rubricated leaf), two 71-163 MP maps (163 MP 1665 Paris Nicolas Sanson Palatinates of Wilna & Troki Lithuania, 71 MP ca. 1849 Reymann/Handtke Mons Belgium), four historical artworks and prints (102 MP 1841 Jan Feliks Piwarski drawing Three Jews in fur hats, 75 MP 1830 Piwarski after Bacciarelli King Stefan Batory, ca. 1709 Amsterdam Carel Allard after Callot & Bosse Les petites miseres de la guerre frontispiece, 1652 Caspar Merian King John II Casimir), seven 37-107 MP archival photographs (107 MP Carlo Naya photograph of Giovanni Bellini Madonna & Child, and six 37-70 MP ca. 1870-1875 Felix Bonfils Holy Land and Levant views of Tiberias & Sea of Galilee, Baalbek Temple of Jupiter, Baalbek Circular Temple, Olive tree of Gethsemane, Mount Tabor, and Mount Hermon), four 1887-1889 Wikidata-linked Tygodnik Illustrowany front pages incl. No. 332 Oskar Kolberg portrait, and six 1817-1875 scores by Heinrich Wilhelm Ernst (1844 Le Carnaval de Venise, 1842 Variations de bravoure), Friedrich Ernst Fesca (1817 Symphony No. 2, 1821 Symphony No. 3 in D, 1823 Omar & Leila Overture Op. 28), and Ernst Catenhusen (1875 Drei Stucke Op. 3).",
+	"creator_death_years": {
+		"Arnaldus de Villanova (ca 1240-ca 1312) Autor": 1312,
+		"Pseudo-Duns Scotus": 1350,
+		"Tomasz z Akwinu (święty ; 1225-1274) Autor": 1274,
+		"Guillelmus Peraldus": 1271,
+		"Ioannes Gallensis (około 1225-około 1303)": 1303,
+		"Sanson, Nicolas (1600-1667). Autor": 1667,
+		"Reymann, Gottlob Daniel (1759-1837). Autor": 1837,
+		"Piwarski, Jan Feliks (1794-1859) Rysunki": 1859,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Merian, Caspar (1627-1686)": 1686,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Naya, Carlo (1816-1882)": 1882,
+		"Ernst, Heinrich Wilhelm (1814-1865)": 1865,
+		"Fesca, Friedrich Ernst (1789-1826)": 1826,
+		"Catenhusen, Ernst (1833-1918). Kompozytor": 1918
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Arnaldus de Villanova - Speculum medicinae academic lecture woodcut incunabulum title page (Leipzig Martin Landsberg ca. 1495, Polona SD Inc.Qu.27)",
+			"description_en": "Ca. 1495 Leipzig incunabulum title page featuring a university lecture woodcut for \"Speculum medicinae, cum additione Martini Polichii de Mellerstadt\" by medieval physician Arnaldus de Villanova (ca. 1240–1311), printed by Martin Landsberg; National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"Arnaldus de Villanova",
+				"15th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 3,
+			"stem": "Pseudo-Duns Scotus - Quaestiones in Aristotelis Analytica posteriora incunabulum leaf (Venice Matthaeus Campagna 1497, Polona BJ St. Dr. Inc. 103)",
+			"description_en": "1497 Venice 17.8-megapixel incunabulum leaf of \"Quaestiones in Aristotelis Analytica posteriora\" attributed to Pseudo-Duns Scotus, printed by Matthaeus Campagna; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1497 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Pseudo-Duns Scotus (medieval scholastic logician)",
+			"date_override": "1497",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Saint Thomas Aquinas - Quaestiones de potentia Dei rubricated incunabulum leaf (Cologne Johann Koelhoff ca. 1476, Polona SD Inc.F.1464)",
+			"description_en": "Ca. 1476 Cologne 16.6-megapixel rubricated folio incunabulum leaf of \"Quaestiones de potentia Dei\" by Saint Thomas Aquinas (1225–1274), printed by Johann Koelhoff the Elder; National Library of Poland.",
+			"categories": [
+				"1476 books",
+				"Incunabula",
+				"Thomas Aquinas",
+				"National Library of Poland"
+			],
+			"date_override": "1476"
+		},
+		{
+			"seq": 5,
+			"stem": "William Perault - Summa de vitiis 66 MP folio incunabulum spread (Cologne Heinrich Quentell 1479, Polona Inc.62.III)",
+			"description_en": "1479 Cologne 65.8-megapixel folio incunabulum opening spread of \"Summa de vitiis\" by French Dominican moral theologian William Perault (Guillelmus Peraldus, ca. 1190–1271), printed by Heinrich Quentell; Franciscan Library.",
+			"categories": [
+				"1479 books",
+				"Incunabula"
+			],
+			"date_override": "1479"
+		},
+		{
+			"seq": 7,
+			"stem": "John of Wales - Summa collationum sive Communiloquium incunabulum leaf (Venice Giorgio Arrivabene 1496, Polona BJ St. Dr. Inc. 267)",
+			"description_en": "30 July 1496 Venice 13.7-megapixel incunabulum opening leaf of \"Summa collationum sive Communiloquium\" by Welsh Franciscan theologian and moralist John of Wales (Ioannes Gallensis, d. ca. 1285), printed by Giorgio Arrivabene; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1496-07-30"
+		},
+		{
+			"seq": 8,
+			"stem": "Nicolas Sanson - Partie de Lithuanie Palatinates of Wilna and Troki 163 MP map of Lithuania (Paris Pierre Mariette 1665, Polona ZZK 14 618)",
+			"description_en": "1665 Paris 163.1-megapixel hand-colored engraved map \"Partie de Lithuanie, ou sont les palatinats de Wilna et Troki : subdivisés en leurs chastellenies\" depicting the Vilnius and Trakai voivodeships of the Grand Duchy of Lithuania, by Nicolas Sanson (1600–1667), engraved by Abraham Peyrounin and published by Pierre Mariette; National Library of Poland.",
+			"categories": [
+				"1665 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1665"
+		},
+		{
+			"seq": 9,
+			"stem": "Gottlob Daniel Reymann and Friedrich Handtke - Mons Belgium 71 MP topographical map sheet (Glogau Carl Flemming ca. 1849, Polona ZZK S-5 146 A)",
+			"description_en": "Ca. 1849 Glogau 71.1-megapixel engraved topographical map sheet centered on Mons (Hainaut, Belgium) from Reymann's Topographische Special-Karte von Central-Europa, continued by Friedrich Handtke (1815–1879) and published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"1849 maps",
+				"Friedrich Handtke",
+				"Old maps of Belgium",
+				"Mons",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 11,
+			"stem": "Jan Feliks Piwarski - Three Jews in fur hats 102 MP pencil and wash drawing (1841, Polona R.194 II)",
+			"description_en": "1841 101.9-megapixel original drawing \"Trzej Żydzi w nakryciach głowy\" depicting three Jewish men in traditional fur hats and coats in 19th-century Poland, by Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"1841 drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 12,
+			"stem": "Jan Feliks Piwarski after Marcello Bacciarelli - Portrait of King Stefan Batory 75 MP lithograph (1830, Polona G.10529 III)",
+			"description_en": "1830 75.2-megapixel lithographic portrait of King of Poland and Grand Duke of Lithuania Stefan Batory (1533–1586) with facsimile signature, drawn by Jan Feliks Piwarski (1794–1859) after Marcello Bacciarelli (1731–1818); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Stefan Batory",
+				"1830 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 13,
+			"stem": "Carel Allard after Abraham Bosse and Jacques Callot - Les petites miseres de la guerre frontispiece copy etching (Amsterdam ca. 1690-1709, Polona G.2855 Sz.)",
+			"description_en": "Ca. 1690–1709 Amsterdam etched copy of the frontispiece to Jacques Callot's \"Les petites misères de la guerre\" (originally designed by Abraham Bosse), published by Dutch engraver Carel Allard (1648–ca. 1709); National Library of Poland.",
+			"categories": [
+				"Carolus Allard",
+				"Etchings by Jacques Callot",
+				"National Library of Poland"
+			],
+			"author_override": "Carel Allard (1648–ca. 1709) after Abraham Bosse and Jacques Callot",
+			"date_override": "1690-1709",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Caspar Merian - Portrait of King John II Casimir Ioannes Casimirus Rex Poloniae engraving (1652, Polona G.223 Sz.6)",
+			"description_en": "1652 engraved oval portrait \"Ioannes Casimirus Dei Gratia Rex Poloniae\" of King John II Casimir Vasa (1609–1672) by Caspar Merian (1627–1686); National Library of Poland.",
+			"categories": [
+				"Caspar Merian",
+				"John II Casimir of Poland",
+				"1652 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 19,
+			"stem": "Felix Bonfils - Tiberias and Sea of Galilee panorama 69 MP archival photograph (ca. 1875, Polona F.20360 AFF.III-54)",
+			"description_en": "Ca. 1875 69.4-megapixel archival albumen photograph \"Tibériade, panorama lac, Palestine\" showing the walled town of Tiberias and the Sea of Galilee by French photographer Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Tiberias",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 20,
+			"stem": "Felix Bonfils - Portal of the Temple of Jupiter at Baalbek 68 MP archival photograph (ca. 1875, Polona F.20373 AFF.III-54)",
+			"description_en": "Ca. 1875 67.7-megapixel archival albumen photograph \"Balbek, la porte du temple de Jupiter avant le pilier\" showing the monumental Roman doorway at Baalbek (Lebanon) by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 21,
+			"stem": "Felix Bonfils - Ancient olive tree in the Garden of Gethsemane Jerusalem 70 MP archival photograph (ca. 1870, Polona F.20330 AFF.III-54)",
+			"description_en": "Ca. 1870 69.6-megapixel archival albumen photograph \"Olivier du jardin de Gethsémanie, Jérusalem\" showing an ancient gnarled olive tree in Gethsemane, Jerusalem, by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Gethsemane, Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 22,
+			"stem": "Felix Bonfils - Circular Temple of Venus at Baalbek 37 MP archival photograph (ca. 1875, Polona F.73246 IV)",
+			"description_en": "Ca. 1875 37.2-megapixel archival albumen photograph \"Balbek, temple circulaire (Syrie)\" showing the Roman Temple of Venus at Baalbek by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 23,
+			"stem": "Carlo Naya - Photograph of Giovanni Bellini Madonna and Child before landscape 107 MP archival print (Venice before 1882, Polona F.18023 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 106.9-megapixel large-format archival albumen art photograph of Giovanni Bellini's Renaissance painting \"Madonna and Child\" before a landscape, photographed by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Bellini",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 24,
+			"stem": "Felix Bonfils - Mount Tabor and Jezreel Valley Esdraelon plain 68 MP archival photograph (ca. 1875, Polona F.20358 AFF.III-54)",
+			"description_en": "Ca. 1875 68.0-megapixel archival albumen photograph \"Mont Thabor et plaine d'Esdrelon\" showing Mount Tabor rising above the Jezreel Valley in Galilee, by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Mount Tabor",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - Mount Hermon snow-capped range 70 MP archival photograph (ca. 1875, Polona F.20355 AFF.III-54)",
+			"description_en": "Ca. 1875 69.5-megapixel archival albumen photograph \"Le mont Hermon\" showing Mount Hermon in the Anti-Lebanon range by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Mount Hermon",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 13 No. 332 11 May 1889 front page with portrait of Oskar Kolberg (Warsaw 1889, Polona mf. 33585-332)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 13, No. 332 (11 May 1889), published in Warsaw, featuring a wood-engraved portrait of Polish ethnographer and folklorist Oskar Kolberg (1814–1890); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Oskar Kolberg",
+				"1889 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1889-05-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 13 No. 336 8 June 1889 front page (Warsaw 1889, Polona mf. 33585-336)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 13, No. 336 (8 June 1889), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1889 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1889-06-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 14 No. 350 14 September 1889 front page (Warsaw 1889, Polona mf. 33586-350)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 14, No. 350 (14 September 1889), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1889 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1889-09-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 10 No. 254 12 November 1887 front page (Warsaw 1887, Polona mf. 33555-254)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 10, No. 254 (12 November 1887), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1887 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1887-11-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Heinrich Wilhelm Ernst - Le Carnaval de Venise Op. 18 violin 23 MP sheet music opening page (Leipzig Fr. Kistner 1844, Polona Mus.III.151.077)",
+			"description_en": "1844 Leipzig 23.3-megapixel first edition engraved sheet music opening page of \"Le Carnaval de Venise : pour violon principal avec accompagnement de quatuor et de contrebasse ou de piano, op. 18\" by Moravian violinist-composer Heinrich Wilhelm Ernst (1814–1865), published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Heinrich Wilhelm Ernst",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 31,
+			"stem": "Friedrich Ernst Fesca - Ouverture de l'opera Omar & Leila Op. 28 orchestral score title page (Bonn N. Simrock 1822-1823, Polona Mus.III.99.277 Cim.)",
+			"description_en": "1822–1823 Bonn first edition engraved orchestral title page of \"Ouverture de l'opéra Omar & Leila à grand orchestre, op. 28\" by German Romantic composer Friedrich Ernst Fesca (1789–1826), published by Nikolaus Simrock; National Library of Poland.",
+			"categories": [
+				"Friedrich Ernst Fesca",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1822-1823"
+		},
+		{
+			"seq": 32,
+			"stem": "Heinrich Wilhelm Ernst - Variations de bravoure sur l'air national hollandais 22 MP sheet music title page (Vienna P. Mechetti 1842, Polona Mus.III.152.205)",
+			"description_en": "1842 Vienna 22.4-megapixel first edition engraved sheet music title page of \"Variations de bravoure sur l'air national hollandais pour le violon avec accompagnement d'orchestre ou de piano\" by Heinrich Wilhelm Ernst (1814–1865), published by Pietro Mechetti; National Library of Poland.",
+			"categories": [
+				"Heinrich Wilhelm Ernst",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 33,
+			"stem": "Ernst Catenhusen - Drei Stucke fur Violoncell und Pianoforte Op. 3 20 MP sheet music title page (Hamburg H. Pohle 1875, Polona Mus.III.118.899)",
+			"description_en": "1875 Hamburg 20.0-megapixel sheet music title page of \"Drei Stücke für Violoncell mit Begleitung des Pianoforte, Op. 3\" by German conductor and composer Ernst Catenhusen (1833–1918), published by H. Pohle; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 35,
+			"stem": "Friedrich Ernst Fesca - Deuxieme Sinfonie orchestral score title page (Leipzig C. F. Peters 1817, Polona Mus.III.99.276 Cim.)",
+			"description_en": "1817 Leipzig first edition engraved title page of \"Deuxième Sinfonie\" (Symphony No. 2 in D major, Op. 10) for full orchestra by Friedrich Ernst Fesca (1789–1826), published by Bureau de Musique de C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Friedrich Ernst Fesca",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1817"
+		},
+		{
+			"seq": 36,
+			"stem": "Friedrich Ernst Fesca - Troisieme Grande Sinfonie in D orchestral score title page (Leipzig F. Hofmeister 1817-1821, Polona Mus.III.99.278 Cim.)",
+			"description_en": "1817–1821 Leipzig first edition engraved title page of \"Troisième Grande Sinfonie in D\" (Symphony No. 3 in D major, Op. 13) for orchestra by Friedrich Ernst Fesca (1789–1826), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Friedrich Ernst Fesca",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1817-1821"
+		}
+	]
+}
