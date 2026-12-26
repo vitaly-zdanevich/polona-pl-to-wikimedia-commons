@@ -1,0 +1,311 @@
+{
+	"batch": 135,
+	"summary_title": "Add Polona Batch 135 manifest and receipts",
+	"summary_body": "Includes 1481 Venice 50 MP Aristotle Rhetorica with Averroes & Al-Farabi commentaries incunabulum (Jagiellonian Library), 1495 Leipzig Melchior Lotter Venetian Ambassadors orations incunabulum, 1533 Cologne first edition of Heinrich Cornelius Agrippa De occulta philosophia with woodcut portrait title page, 1610 Offenbach Andras Dudith Council of Trent orations, 1613 Hanau royal funeral orations for Kings Sigismund I and Stefan Batory, four 29-164 MP maps (164 MP 1772 Rizzi Zannoni Carte de la Pologne Jablonowski title sheet, three 1707-1739 Herman Moll maps of Poland), 107 MP 1827 Gottlieb Kisling engraving after Titian's Flora, 51 MP 1837 Karol Auer Lviv High Castle from Town Hall Tower, six 43-71 MP Giacomo Brogi and Felix Bonfils photographs (Rome San Paolo fuori le Mura cloister, Piazza del Popolo, Villa Borghese main hall, Pavia San Michele portal, Bonfils portraits of Middle Eastern man with staff and praying dervish), four 1886-1887 Wikidata-linked Tygodnik Illustrowany front pages, and three scores highlighted by 1868 Stanislaw Moniuszko manuscript dedication leaf of Arya z kurantami from Straszny Dwor (The Haunted Manor) for his daughter Jadwiga.",
+	"creator_death_years": {
+		"Agrippa, Henryk Korneliusz (1486-1535)": 1535,
+		"Dudith, András (1533-1589)": 1589,
+		"Moll, Herman (ca 1654-1732). Autor": 1732,
+		"Moll, Herman (ok. 1654-1732) Autor": 1732,
+		"Rizzi Zannoni, Giovanni Antonio (1736-1814). Autor": 1814,
+		"Kisling, Gottlieb (1790-1846). Rytownik": 1846,
+		"Auer, Karol (ok. 1818-po 1858) Rytownik": 1859,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Łodwigowski, Edward Stefan (1815-1895)": 1895,
+		"Moniuszko, Stanisław (1819-1872). Kompozytor": 1872
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Heinrich Cornelius Agrippa - De occulta philosophia libri tres first edition woodcut portrait title page (Cologne Johannes Soter 1533, Polona SD XVI.F.2983 adl.)",
+			"description_en": "July 1533 Cologne first complete edition title page bearing the iconic woodcut author portrait of \"Henrici Cornelii Agrippae ab Nettesheym... De occulta philosophia libri tres\" by Heinrich Cornelius Agrippa (1486–1535), printed by Johannes Soter; National Library of Poland.",
+			"categories": [
+				"1533 books",
+				"16th-century books",
+				"Heinrich Cornelius Agrippa von Nettesheim",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1533-07"
+		},
+		{
+			"seq": 3,
+			"stem": "Orationes funebres in morte pontificum imperatorum regum principum title page (Hanau Wechel 1613, Polona SD XVII.3.5331)",
+			"description_en": "1613 Hanau title page with Wechel winged-horse printer device of \"Orationes funebres in morte pontificum, imperatorum, regum, principum\", compiling classic funeral orations including Stanisław Orzechowski and Marcin Kromer on King Sigismund I and Krzysztof Warszewicki on King Stefan Batory; National Library of Poland.",
+			"categories": [
+				"1613 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Edited by Wechel Press (including Marcin Kromer, Stanisław Orzechowski, and Krzysztof Warszewicki)",
+			"date_override": "1613",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Orationes legatorum Francorum ad Venetos 20 MP incunabulum title page (Leipzig Melchior Lotter 1495, Polona BJ St. Dr. Inc. 162)",
+			"description_en": "1495 Leipzig 20.1-megapixel incunabulum title page of \"Orationes legatorum Francorum ad Venetos etc. cum responsionibus\", printed by Melchior Lotter; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Printed by Melchior Lotter (Leipzig, 1495)",
+			"date_override": "1495",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Andras Dudith - Orationes in Concilio Tridentino habitae title page (Offenbach Konrad Neben 1610, Polona mf. B5709)",
+			"description_en": "1610 Offenbach title page of \"Andreae Dudithii de Herehoviza... Orationes in Concil. Trident. habitae; Apologia ad D. Maximil. II Imp.; Commentarius pro coniugii libertate\" by Hungarian–Croatian humanist bishop András Dudith (1533–1589), edited by Quirinus Reuter; National Library of Poland.",
+			"categories": [
+				"1610 books",
+				"17th-century books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1610"
+		},
+		{
+			"seq": 7,
+			"stem": "Aristotle Averroes and Al-Farabi - Rhetorica and Poetics 50 MP incunabulum leaf (Venice Filippo di Pietro 1481, Polona BJ St. Dr. Inc. 643 III)",
+			"description_en": "1481 Venice 49.6-megapixel folio incunabulum leaf of Aristotle's \"Rhetorica\" paired with Averroes's Middle Commentary on the Poetics (\"Talkhis kitab al-shi'r\") and Al-Farabi's \"Declaratio compendiosa\" on Rhetoric, translated by William of Moerbeke and Hermannus Alemannus, printed by Filippo di Pietro; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1481 books",
+				"Incunabula",
+				"Aristotle",
+				"Averroes",
+				"Al-Farabi",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Aristotle (384–322 BC), Averroes (1126–1198), and Al-Farabi (ca. 870–950)",
+			"date_override": "1481",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Herman Moll - Poland according to ye newest observations 36 MP engraved map (London J. Nicholson 1707, Polona ZZK 18 658)",
+			"description_en": "1707 London 36.1-megapixel engraved map \"Poland: according to ye newest observations\" by London cartographer Herman Moll (ca. 1654–1732), published by John Nicholson; National Library of Poland.",
+			"categories": [
+				"1707 maps",
+				"Old maps of Poland",
+				"Maps by Herman Moll",
+				"National Library of Poland"
+			],
+			"date_override": "1707"
+		},
+		{
+			"seq": 11,
+			"stem": "Herman Moll - Poland hand-colored engraved map (London pre-1732, Polona ZZK 54 303 A)",
+			"description_en": "Pre-1732 London 29.0-megapixel hand-colored engraved map \"Poland\" by Herman Moll (ca. 1654–1732); National Library of Poland.",
+			"categories": [
+				"18th-century maps of Poland",
+				"Maps by Herman Moll",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1732"
+		},
+		{
+			"seq": 13,
+			"stem": "Giovanni Antonio Rizzi Zannoni - Carte de la Pologne 1772 allegorical title cartouche 164 MP engraving (Paris 1772, Polona ZZK 20 745)",
+			"description_en": "1772 Paris 163.5-megapixel allegorical frontispiece engraving of Giovanni Antonio Rizzi Zannoni's (1736–1814) \"Carte de la Pologne divisée par provinces et palatinats\", sponsored by Prince Józef Aleksander Jabłonowski; National Library of Poland.",
+			"categories": [
+				"1772 maps",
+				"Old maps of Poland",
+				"Giovanni Antonio Rizzi Zannoni",
+				"National Library of Poland"
+			],
+			"date_override": "1772"
+		},
+		{
+			"seq": 14,
+			"stem": "Herman Moll - Poland subdivided into its several palatinates 52 MP map (London 1725-1739, Polona ZZK 18 659)",
+			"description_en": "1725–1739 London 51.7-megapixel engraved map \"Poland: subdivided into its several palatinates &c.\" by Herman Moll (ca. 1654–1732); National Library of Poland.",
+			"categories": [
+				"18th-century maps of Poland",
+				"Maps by Herman Moll",
+				"National Library of Poland"
+			],
+			"date_override": "1725-1739"
+		},
+		{
+			"seq": 16,
+			"stem": "Gottlieb Kisling after Titian - La Flore de Titien 107 MP copper engraving (1827, Polona G.31738-WAF.318)",
+			"description_en": "1827 107.2-megapixel copper engraving \"La Flore de Titien\" reproducing Titian's Renaissance masterpiece \"Flora\" (Uffizi Gallery, Florence), engraved by Gottlieb Kisling (1790–1846); National Library of Poland.",
+			"categories": [
+				"Flora (Titian)",
+				"1827 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1827",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Karol Auer - Lviv High Castle and Sand Hill viewed from Town Hall Tower 51 MP lithograph (Lviv Piotr Piller ca. 1837, Polona G.5434-I)",
+			"description_en": "Ca. 1837 Lviv 51.4-megapixel panoramic lithograph \"Widok piaskowej góry i na niej znajdujących się szczątków wysokiego zamku, zdjęte z wieży ratusznej\" depicting Lviv's High Castle hill from the Town Hall Tower, lithographed by Karol Auer (ca. 1818–ca. 1859) and published by Piotr Piller; National Library of Poland.",
+			"categories": [
+				"Karol Auer",
+				"Lviv in art",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1837",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Giacomo Brogi - Roma Basilica di San Paolo fuori le Mura cloister 56 MP albumen photograph (ca. 1870, Polona F.12356-IV)",
+			"description_en": "Ca. 1870 56.3-megapixel architectural albumen photograph \"Roma, basilica di S. Paolo, chiostro\" depicting the medieval Cosmatesque mosaic columns of the cloister of St. Paul Outside the Walls in Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Basilica of Saint Paul Outside the Walls",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Felix Bonfils - Portrait of a Middle Eastern man with staff 71 MP albumen photograph (ca. 1875, Polona F.20410-AFF.III-54)",
+			"description_en": "Ca. 1875 70.5-megapixel studio albumen portrait of a bearded Middle Eastern man holding a wooden staff and satchel, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Felix Bonfils - Portrait of a praying dervish 68 MP albumen photograph (ca. 1875, Polona F.20405-AFF.III-54)",
+			"description_en": "Ca. 1875 68.4-megapixel studio albumen photograph depicting a kneeling dervish in prayer, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Dervishes",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Giacomo Brogi - Pavia Romanesque portal of Basilica di San Michele Maggiore 43 MP albumen photograph (ca. 1875, Polona F.20833-F.T.IV A)",
+			"description_en": "Ca. 1875 43.2-megapixel architectural albumen photograph \"Pavia, porta della chiesa di S. Michele\" depicting the carved Lombard-Romanesque sandstone portal of Basilica di San Michele Maggiore in Pavia, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"San Michele Maggiore (Pavia)",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Giacomo Brogi - Roma Piazza del Popolo and Pincio ascent 55 MP albumen photograph (ca. 1870, Polona F.12491-IV)",
+			"description_en": "Ca. 1870 55.1-megapixel urban albumen photograph \"Roma, Piazza del Popolo e salita del M. Pincio\" showing the Flaminio Obelisk and the monumental terraces rising to the Pincian Hill, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Piazza del Popolo (Rome)",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Giacomo Brogi - Roma Galleria Borghese main hall interior 56 MP albumen photograph (ca. 1870, Polona F.12351-IV)",
+			"description_en": "Ca. 1870 55.7-megapixel interior albumen photograph \"Roma, Museo della Villa Borghese, sala principale\" depicting the frescoed Salone di Mariano Rossi and classical sculptures in Galleria Borghese, Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Galleria Borghese",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 10 No. 239 - 30 July 1887 illustrated front page (Warsaw 1887, Polona mf. 33555)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 10, No. 239, 30 July 1887), featuring a wood-engraved female profile portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1887 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1887-07-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 9 No. 231 - 4 June 1887 illustrated front page (Warsaw 1887, Polona mf. 33560)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 9, No. 231, 4 June 1887), featuring a rural wood engraving \"Przy sianie\"; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1887 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1887-06-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 7 No. 172 - 17 April 1886 illustrated front page (Warsaw 1886, Polona mf. 33553)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 7, No. 172, 17 April 1886), featuring Easter holiday genre vignettes; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1886 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1886-04-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 8 No. 187 - 31 July 1886 illustrated front page (Warsaw 1886, Polona mf. 33554)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 8, No. 187, 31 July 1886), featuring an equestrian wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1886 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1886-07-31",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 37,
+			"stem": "Sigismond Thalberg after Giacomo Meyerbeer - Fantaisie sur Les Huguenots Op. 20 title page (Leipzig Breitkopf & Hartel pre-1845, Polona Mus.III.64.573)",
+			"description_en": "Pre-1845 Leipzig calligraphic title page of \"Fantaisie pour le piano sur un motif de l'opéra Les Huguenots de Meyerbeer, Oeuvre 20\" by piano virtuoso Sigismond Thalberg (1812–1871), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Les Huguenots",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1845"
+		},
+		{
+			"seq": 40,
+			"stem": "Edward Stefan Lodwigowski after Stanislaw Moniuszko - Bouquet de melodies sur Halka Op. 50 No. 2 illustrated title page (Warsaw ca. 1880, Polona Mus.III.163.625)",
+			"description_en": "Ca. 1880 Warsaw floral lithographed title page of \"Bouquet de mélodies sur l'opéra Halka de St. Moniuszko, Op. 50 No. 2\" arranged for piano by Edward Stefan Łodwigowski (1815–1895), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Halka",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 41,
+			"stem": "Stanislaw Moniuszko - Arya z kurantami z opery Straszny Dwor manuscript title leaf for Jadwiga Moniuszko 28 MP (1868, Polona Mus.3593)",
+			"description_en": "1868 27.8-megapixel autograph manuscript dedication title leaf of \"Arya z kurantami z opery Straszny Dwór: Dla Jadwigi Moniuszko ułożone na fortepian\" (The Haunted Manor chime aria arranged for piano for his daughter Jadwiga) by Stanisław Moniuszko (1819–1872); National Library of Poland.",
+			"categories": [
+				"Straszny dwór",
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		}
+	]
+}
