@@ -1,0 +1,450 @@
+{
+	"batch": 112,
+	"summary_title": "Add Polona Batch 112 manifest and receipts",
+	"summary_body": "Includes 1503 Krakow 48 MP Aristotle Physica (Jagiellonian Library), 1529 and 1531 Krakow Mikolaj z Szadka astronomical almanacs (Jagiellonian Library), 1518 Krakow Ioannes de Nova Domo medical treatise, 1553 Basel Aristotle De Caelo, six 8-174 MP 1603-1762 maps (1700 174 MP Johann Lauremberg Epirus/Albania, 1657 130 MP Eilhard Lubin/Janssonius Pomerania, 1603 Vrients/Grodecki Poland-Lithuania, 1647 169 MP Hondius Boulogne/Guines, 1639 161 MP Janssonius Champagne, 1760-1762 Lotter/Lobeck Poland and Silesia), 1857 Chur Cathedral, 1850 31 MP Magdeburg Cathedral, 1842 75 MP Hubert Clerget Pieniaki manor, 1749 Johann Christoph Sysang portrait, 1829 Fryderyk Dietrich Lazienki Amphitheatre, 1670 46 MP Jan van Somer mezzotint of King Michal Korybut Wisniowiecki, six verso-verified 1863-1881 Walery Rzewuski Krakow portraits (incl. Helena Modrzejewska as Ophelia in Hamlet, Roza Potocka, tableaux vivants, 11 MP Tomasz Lipka), four 1871 Wikidata-linked Tygodnik Illustrowany front pages (incl. Samuel Bogumil Linde), and six 1792-1880 Mozart, Camille Schubert, and Robert Schumann editions.",
+	"creator_death_years": {
+		"Mikołaj z Szadka (1489-1564)Ephorinus, Anzelm (?-1566)": 1566,
+		"Ioannes de Nova Domo (?-1418)": 1418,
+		"Aristoteles (384-322 a.C.) ; Périon, Joachim (1499-1559)": 1559,
+		"Mikołaj z Szadka (1489-1564)": 1564,
+		"Lauremberg, Johann (1590-1658)": 1658,
+		"Grodecki, Wacław (ca 1535-1591)": 1591,
+		"Clerget, Hubert (1818-1899). Rytownik": 1899,
+		"Sysang, Johann Christoph (1703-1757). Rytownik": 1757,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Schubert, Camille (1810-1889) Kompozytor": 1889,
+		"Schumann, Robert (1810-1856) Kompozytor": 1856
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Aristotle - Libri octo de physico auditu Krakow early Renaissance Physics 48 MP title page (Krakow Kasper Hochfeder 1503, Polona BJ St. Dr. Cim. 8001)",
+			"description_en": "1503 Kraków 47.9-megapixel early Renaissance title page (printed by Kasper Hochfeder) of Aristotle's (384–322 BCE) \"Physics\" (\"Summi philosophorum principis Aristotelis libri octo de phisico auditu\"); Jagiellonian Library.",
+			"categories": [
+				"1503 books",
+				"Physics (Aristotle)",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Aristotle (384–322 BCE), printed by Kasper Hochfeder (Kraków, 1503)",
+			"date_override": "1503",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Mikolaj z Szadka and Anzelm Ephorinus - Iudicium Astrologicum Cracoviense ad annum 1529 Krakow astronomical almanac 23 MP title page (Krakow Szarfenberg 1528-1529, Polona BJ St. Dr. Cim. 4355)",
+			"description_en": "1528–1529 Kraków 23.0-megapixel Renaissance title page (printed by Maciej & Marek Szarfenberg) of Jagiellonian University astronomer Mikołaj z Szadka's (1489–1564) astronomical almanac \"Iudicium Astrologicum Cracoviense ad annum gratie 1529\" with Latin verse by Anzelm Ephorinus (d. 1566); Jagiellonian Library.",
+			"categories": [
+				"1529 books",
+				"Books about astronomy",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Mikołaj z Szadka (1489–1564) and Anzelm Ephorinus (d. 1566)",
+			"date_override": "1528-1529"
+		},
+		{
+			"seq": 5,
+			"stem": "Ioannes de Nova Domo edited by Rudolf Agricola - Libellus de constitutionibus humani corporis Renaissance medical treatise 18 MP title page (Krakow Hieronim Wietor 15 July 1518, Polona SD XVI.Qu.113)",
+			"description_en": "15 July 1518 Kraków 18.1-megapixel Renaissance woodcut-border title page (printed by Hieronim Wietor, edited by Rudolf Agricola the Younger) of Parisian philosopher Ioannes de Nova Domo's (d. 1418) medical treatise on human temperaments \"Libellus de constitutionibus humani corporis\"; National Library of Poland.",
+			"categories": [
+				"1518 books",
+				"History of medicine",
+				"National Library of Poland"
+			],
+			"date_override": "15 July 1518"
+		},
+		{
+			"seq": 6,
+			"stem": "Aristotle translated by Joachim Perion - De Caelo libri quattuor Renaissance astronomy title page (Basel Johannes Oporinus 1553, Polona BJ St. Dr. 180395 I)",
+			"description_en": "1553 Basel Renaissance printed title page (printed by Johannes Oporinus) of Aristotle's \"On the Heavens\" (\"Aristotelis De Caelo libri quattuor\") translated and annotated by French humanist Joachim Périon (1499–1559); Jagiellonian Library.",
+			"categories": [
+				"1553 books",
+				"Aristotle",
+				"Books about astronomy",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Aristotle (384–322 BCE), translated by Joachim Périon (1499–1559)",
+			"date_override": "1553"
+		},
+		{
+			"seq": 7,
+			"stem": "Mikolaj z Szadka translated by Franciszek Mymer - Practica deutsch auf das 1531 Jahr Krakow astronomical almanac 23 MP title page (Krakow Maciej Szarfenberg 1531, Polona BJ St. Dr. Cim. 4369)",
+			"description_en": "1531 Kraków 22.5-megapixel German-language Renaissance title page (printed by Maciej Szarfenberg, translated by Franciszek Mymer) of Kraków astronomer Mikołaj z Szadka's (1489–1564) \"Practica deutsch... auff das 1531 Jar\"; Jagiellonian Library.",
+			"categories": [
+				"1531 books",
+				"Books about astronomy",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1531"
+		},
+		{
+			"seq": 9,
+			"stem": "Tobias Conrad Lotter and Tobias Lobeck - Poloniae Regnum Ducatusque Magnae Lithuaniae miniature hand-colored map (Augsburg 1760, Polona ZZK 14 698)",
+			"description_en": "1760 Augsburg hand-colored miniature copperplate map \"Poloniae Regnum Ducatusque Magnae Lithuaniae\" depicting the Polish-Lithuanian Commonwealth, drawn by Tobias Lobeck and engraved by Tobias Conrad Lotter (1717–1777); National Library of Poland.",
+			"categories": [
+				"1760 maps",
+				"Maps by Tobias Conrad Lotter",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tobias Conrad Lotter (1717–1777) and Tobias Lobeck",
+			"date_override": "1760",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Johann Lauremberg - Epirus hodie vulgo Albania historical map of Epirus and Albania 174 MP (Amsterdam Janssonius van Waesberge 1700, Polona ZZK 6 310)",
+			"description_en": "1700 Amsterdam 173.5-megapixel copperplate historical map \"Epirus, hodie vulgò Albania\" depicting Albania, Epirus, and Corfu with classical mythological cartouche, by Johann Lauremberg (1590–1658), issued by Janssonius van Waesberge; National Library of Poland.",
+			"categories": [
+				"1700 maps",
+				"Old maps of Albania",
+				"Old maps of Epirus",
+				"National Library of Poland"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 11,
+			"stem": "Eilhard Lubin published by Johannes Janssonius - Nova illustrissimi Ducatus Pomeraniae tabula Duchy of Pomerania 130 MP hand-colored map (Amsterdam 1646-1657, Polona ZZK 23 585)",
+			"description_en": "1646–1657 Amsterdam 130.1-megapixel richly hand-colored Baroque copperplate map \"Nova illustrissimi Ducatus Pomeraniae tabula\" depicting the Duchy of Pomerania, Rügen, and Stettin after Eilhard Lubin (1565–1621), published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"Maps made in the 17th century",
+				"Maps by Jan Janssonius",
+				"Old maps of Pomerania",
+				"National Library of Poland"
+			],
+			"author_override": "Eilhard Lubin (1565–1621), published by Johannes Janssonius (1588–1664)",
+			"date_override": "1646-1657",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Waclaw Grodecki and Andrzej Pograbka published by Jan Baptist Vrients - Poloniae Lituaniaeque descriptio hand-colored 1603 map 36 MP (Antwerp 1603, Polona ZZK 11 843)",
+			"description_en": "1603 Antwerp 35.5-megapixel richly hand-colored copperplate map \"Poloniae, Lituaniaeque descriptio\" issued by Jan Baptist Vrients from Abraham Ortelius's \"Theatrum Orbis Terrarum\", synthesizing Wacław Grodecki (ca. 1535–1591) and Andrzej Pograbka; National Library of Poland.",
+			"categories": [
+				"1603 maps",
+				"Maps by Abraham Ortelius",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1603"
+		},
+		{
+			"seq": 13,
+			"stem": "Jodocus Hondius and Johannes Janssonius - Bolonia et Guines Comitatus Boulogne Calais and English Channel 169 MP map (Amsterdam 1647, Polona ZZK 9 140)",
+			"description_en": "1647 Amsterdam 168.9-megapixel Dutch Golden Age copperplate map \"Bolonia & Guines Comitatus\" depicting Boulogne-sur-Mer, Calais, Guînes, and the Strait of Dover, issued by Jodocus Hondius and Johannes Janssonius; National Library of Poland.",
+			"categories": [
+				"1647 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Pas-de-Calais",
+				"National Library of Poland"
+			],
+			"author_override": "Jodocus Hondius (1563–1612) and Johannes Janssonius (1588–1664)",
+			"date_override": "1647",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Tobias Conrad Lotter and Tobias Lobeck - Ducatus Silesiae Superioris miniature hand-colored map of Upper Silesia (Augsburg 1762, Polona ZZK 46 058)",
+			"description_en": "1762 Augsburg hand-colored miniature copperplate map \"Ducatus Silesiae Superioris\" depicting Upper Silesia, drawn by Tobias Lobeck and published by Tobias Conrad Lotter (1717–1777); National Library of Poland.",
+			"categories": [
+				"1762 maps",
+				"Maps by Tobias Conrad Lotter",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"author_override": "Tobias Conrad Lotter (1717–1777) and Tobias Lobeck",
+			"date_override": "1762",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Johannes Janssonius and Henricus Hondius - Champagne Comitatus Campania France 161 MP map (Amsterdam 1639, Polona ZZK 9 154)",
+			"description_en": "1639 Amsterdam 160.9-megapixel Dutch Golden Age copperplate map \"Champagne = Comitatus Campania\" depicting historical Champagne (Reims, Troyes, Châlons-en-Champagne), published by Johannes Janssonius (1588–1664) and Henricus Hondius; National Library of Poland.",
+			"categories": [
+				"1639 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Champagne",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664) and Henricus Hondius (1597–1651)",
+			"date_override": "1639",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "W. Lang after Ludwig Rohbock - Am Dom zu Chur Chur Cathedral Switzerland steel-engraved title vignette (Darmstadt G. G. Lange 1857, Polona T.VIII-818)",
+			"description_en": "1857 Darmstadt steel-engraved illustrated title plate \"Am Dom zu Chur\" (for \"Der Rhein und die Rheinlande\", published by Gustav Georg Lange) depicting Chur Cathedral in Graubünden, Switzerland, engraved by W. Lang after Ludwig Rohbock (1824–1893); Provincial Public Library in Lublin.",
+			"categories": [
+				"Chur",
+				"Ludwig Rohbock",
+				"1857 prints"
+			],
+			"author_override": "W. Lang (active ca. 1850), after Ludwig Rohbock (1824–1893)",
+			"date_override": "1857",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Der Dom zu Magdeburg Magdeburg Cathedral Gothic west facade 31 MP lithograph (1825-1850, Polona G.61274-I)",
+			"description_en": "1825–1850 30.6-megapixel German architectural lithograph \"Der Dom zu Magdeburg\" depicting the Gothic west facade and twin towers of Magdeburg Cathedral; National Library of Poland.",
+			"categories": [
+				"Magdeburg Cathedral",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (1825–1850)",
+			"date_override": "1825-1850",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Hubert Clerget after Jan Tysiewicz - Widok domu w Pieniakach Pieniaki manor house Galicia Ukraine 75 MP lithograph (Paris Lemercier ca. 1842, Polona G.10890-II)",
+			"description_en": "Ca. 1842 Parisian 74.6-megapixel tinted architectural landscape lithograph (printed by Imprimerie Lemercier) showing the manor estate of Pieniaki (Peniaky, Lviv Oblast, Ukraine), lithographed by Hubert Clerget (1818–1899) after Jan Tysiewicz (1815–1891); National Library of Poland.",
+			"categories": [
+				"Hubert Clerget",
+				"1840s lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1842"
+		},
+		{
+			"seq": 21,
+			"stem": "Johann Christoph Sysang - Portrait of Breslau Lutheran pastor Johann David Raschke engraving (1749, Polona G.25744-I)",
+			"description_en": "1749 Baroque copperplate portrait engraving of Wrocław (Breslau) St. Mary Magdalene Church pastor Johann David Raschke (1676–1760), engraved by Johann Christoph Sysang (1703–1757); National Library of Poland.",
+			"categories": [
+				"Johann Christoph Sysang",
+				"1749 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1749"
+		},
+		{
+			"seq": 22,
+			"stem": "Fryderyk Dietrich - Vue du chateau et l Amphitheatre a Lazienki Palace on the Isle and Amphitheatre Warsaw aquatint (Warsaw Dal Trozzo 1827-1829, Polona G.33968)",
+			"description_en": "1827–1829 Warsaw architectural aquatint \"Vue du château et l'Amphithéâtre à Łazienki = Widok pałacu i amfiteatru w Łazienkach w Warszawie\" depicting the Palace on the Isle and lakeside amphitheatre in Warsaw, by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Palace on the Water",
+				"1820s prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1827-1829"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan van Somer - Portrait of King Michal Korybut Wisniowiecki of Poland-Lithuania 46 MP Baroque mezzotint (1670, Polona G.380-Sz.)",
+			"description_en": "1670 45.7-megapixel Dutch Baroque mezzotint portrait of King Michał Korybut Wiśniowiecki of Poland and Grand Duke of Lithuania (1640–1673) in armor with Order of the Golden Fleece, by Jan van Somer (ca. 1645–ca. 1700); National Library of Poland.",
+			"categories": [
+				"Michał Korybut Wiśniowiecki",
+				"1670 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Jan van Somer (ca. 1645–ca. 1700)",
+			"date_override": "1670",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen portrait of Jozef Wyrobek (Krakow 1872, Polona F.119747-AFF.III-149)",
+			"description_en": "1872 Kraków studio carte-de-visite albumen vignette portrait of Józef Wyrobek (autographed and dated 1872 on ornamental pink verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1872"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Studio albumen portrait of young Countess Roza Potocka (Krakow ca. 1881, Polona F.113802)",
+			"description_en": "Ca. 1881 Kraków studio albumen childhood portrait of Countess Róża Potocka seated in white dress (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1880s portrait photographs of children",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1881"
+		},
+		{
+			"seq": 27,
+			"stem": "Walery Rzewuski - Studio group albumen photograph of eight aristocratic performers in Polish folk costumes (Krakow ca. 1880, Polona F.113800)",
+			"description_en": "Ca. 1880 Kraków studio cabinet albumen group photograph of eight young nobles dressed in traditional Kraków folk costumes for a charity tableau, photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Tableaux vivants Zywe obrazy studio theatrical group albumen photograph (Krakow ca. 1880, Polona F.113798)",
+			"description_en": "Ca. 1880 Kraków studio cabinet albumen theatrical group photograph from the \"Żywe obrazy\" (Tableaux vivants) series, photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Walery Rzewuski - Theatrical studio albumen portrait of Helena Modrzejewska as Ophelia in Shakespeare Hamlet (Krakow ca. 1867, Polona F.587)",
+			"description_en": "Ca. 1867 Kraków studio carte-de-visite albumen theatrical portrait of legendary Polish-American Shakespearean actress Helena Modrzejewska (Helena Modjeska, 1840–1909) as Ophelia in William Shakespeare's \"Hamlet\" (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Helena Modrzejewska",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1867"
+		},
+		{
+			"seq": 30,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen portrait of Tomasz Lipka 11 MP (Krakow 1863, Polona F.6860-AFF.III-31)",
+			"description_en": "1863 Kraków 11.2-megapixel studio carte-de-visite albumen standing portrait of Tomasz Lipka (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1863"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 8 No. 202 11 November 1871 front page with portrait wood engraving 17 MP (Warsaw Jozef Unger 1871, Polona mf. 32400-202)",
+			"description_en": "11 November 1871 Warsaw 17.4-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 8, No. 202, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1871)",
+			"date_override": "11 November 1871",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 7 No. 179 3 June 1871 front page with portrait of Polish lexicographer Samuel Bogumil Linde 19 MP (Warsaw Jozef Unger 1871, Polona mf. 32399-179)",
+			"description_en": "3 June 1871 Warsaw 18.7-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 7, No. 179, published by Józef Unger), featuring a wood-engraved portrait of Polish linguist and dictionary author Samuel Bogumił Linde (1771–1847); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Samuel Bogumił Linde",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1871)",
+			"date_override": "3 June 1871",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 8 No. 200 28 October 1871 front page with mountain valley wood engraving 17 MP (Warsaw Jozef Unger 1871, Polona mf. 32400-200)",
+			"description_en": "28 October 1871 Warsaw 17.1-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 8, No. 200, published by Józef Unger), featuring a mountain valley landscape wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1871)",
+			"date_override": "28 October 1871",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 7 No. 178 27 May 1871 front page with river rapids wood engraving 18 MP (Warsaw Jozef Unger 1871, Polona mf. 32399-178)",
+			"description_en": "27 May 1871 Warsaw 18.3-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 7, No. 178, published by Józef Unger), featuring a river landscape wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1871)",
+			"date_override": "27 May 1871",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Wolfgang Amadeus Mozart - Concert pour le Pianoforte No. 10 Breitkopf and Hartel early edition 20 MP title page (Leipzig 1803, Polona Mus.III.162.048 Cim.)",
+			"description_en": "1803 Leipzig 20.2-megapixel early engraved title page (published by Breitkopf & Härtel) with musical incipit for Wolfgang Amadeus Mozart's (1756–1791) Piano Concerto No. 10; National Library of Poland.",
+			"categories": [
+				"1800s music",
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1803"
+		},
+		{
+			"seq": 36,
+			"stem": "Wolfgang Amadeus Mozart - Werke Serie 1 Messen Partitur Breitkopf and Hartel complete edition 24 MP title page (Leipzig 1878, Polona Mus.III.108.462-1-13-15)",
+			"description_en": "1878 Leipzig 24.3-megapixel critical complete-edition full-score title page (Alte Mozart-Ausgabe, Breitkopf & Härtel) for Serie 1, Messen (Masses) by Wolfgang Amadeus Mozart (1756–1791); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		},
+		{
+			"seq": 37,
+			"stem": "Wolfgang Amadeus Mozart - Funf Favoritarien aus der Oper Die Zauberflote The Magic Flute 1792 early score 25 MP (Offenbach am Main Johann Andre 1792, Polona Mus.III.695)",
+			"description_en": "1792 Offenbach am Main 24.5-megapixel early engraved score opening page (published by Johann André, one year after the Vienna premiere) of \"Fünf Favoritarien aus der Oper Die Zauberflöte\" (opening with Papageno's \"Der Vogelfänger bin ich ja\") by Wolfgang Amadeus Mozart (1756–1791); National Library of Poland.",
+			"categories": [
+				"1790s music",
+				"Die Zauberflöte",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 38,
+			"stem": "Wolfgang Amadeus Mozart - Klavier-Conzerte in Partitur Johann Andre ornate lithographic 23 MP title page (Offenbach am Main 1852-1859, Polona Mus.III.146.305)",
+			"description_en": "1852–1859 Offenbach am Main 23.1-megapixel ornate botanical lithographic title page (published by Johann André, edited by Franz Xaver Gleichauf) for \"W. A. Mozart's Klavier-Conzerte in Partitur\"; National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 39,
+			"stem": "Camille Schubert - Les Colombes Messageres Valses brillantes Op. 169 Warsaw engraved piano duet score 20 MP (Warsaw Ferdynand Hosick ca. 1880, Polona Mus.III.88.397)",
+			"description_en": "Ca. 1880 Warsaw 20.3-megapixel engraved four-hand piano score opening page (published by Ferdynand Hösick) of Camille Schubert's (1810–1889) \"Les Colombes Messagères\", Op. 169; National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 40,
+			"stem": "Robert Schumann - Oeuvres Completes pour le Piano Fantasiestucke Op. 12 Edition Jurgenson 22 MP title page (Moscow P. Jurgenson 1872, Polona Mus.III.88.060)",
+			"description_en": "1872 Moscow 21.8-megapixel lithographic title page (Edition P. Jurgenson, edited by Nikolai Rubinstein and Mily Balakirev) for Robert Schumann's (1810–1856) \"Oeuvres Complètes pour le Piano: Fantasiestücke, Op. 12\"; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		}
+	]
+}
