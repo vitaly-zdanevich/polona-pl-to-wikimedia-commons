@@ -1,0 +1,343 @@
+{
+	"batch": 123,
+	"summary_title": "Add Polona Batch 123 manifest and receipts",
+	"summary_body": "Includes 1481 104 MP Biblia cum glossa ordinaria incunabulum (Jagiellonian Library), 1497 Basel St. Jerome Epistolae calligraphy woodcut title, 1508 Leipzig St. Jerome / Johannes Aesticampianus woodcut, 1491 Speyer Johannes Rode incunabulum (Jagiellonian Library), six 33-152 MP maps (147 MP 1619 Mercator/Hondius Poland, 1797 Rome Giovanni Maria Cassini Poland Sheets 1-3 up to 152 MP, 128 MP 1779 Jacques-Nicolas Bellin Siberia, 111 MP 1777 Bellin North Atlantic/Arctic), 1822 54 MP Friedrich August Tittel Hampelbaude Riesengebirge, 1837-1838 Karol Auer Szymbark Castle and Zhovkva Market Square Ukraine, 66 MP Place des Victoires Paris, 1806 114 MP Jan Zachariasz Frey after Zygmunt Vogel Lobzow Palace, 1839 Carl Wilhelm Ullrich Warsaw panorama with 14 landmark vignettes, 1845 106 MP Jiri Dobler Abu Ghosh near Jerusalem, five 1863-1890 photographs highlighted by 108 MP 1 October 1863 Karol Beyer panorama of Warsaw and Kierbedz Bridge construction, 83 MP Walery Rzewuski photograph of Jan Matejko Stanczyk, Jan Mieczkowski portraits of Jozef Rychter and Stanislaw Jachowicz, and Leslaw Rzewuski portrait of Edward Zelenski, plus Liszt/Rossini, Chopin, and 1843 Warsaw Donizetti Belisario editions.",
+	"creator_death_years": {
+		"Hieronim (święty ; ok. 340-ok. 420) Autor": 420,
+		"Mercator, Gerard (1512-1594). Autor": 1594,
+		"Cassini, Giovanni Maria (1745-1824). Autor": 1824,
+		"Cassini, Giovanni Maria (1745-1824) Autor": 1824,
+		"Bellin, Jacques-Nicolas (1703-1772). Autor": 1772,
+		"Bellin, Jacques-Nicolas (1703-1772) Autor": 1772,
+		"Tittel, Friedrich August (1782-1836) Rytownik": 1836,
+		"Frey, Jan Zachariasz (1769-1829)": 1829,
+		"Ullrich, Carl Wilhelm (1815-1875)": 1875,
+		"Döbler, Jiří (1788-1845) Rytownik": 1845,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Rzewuski, Lesław (ca 1841-1917). Fotografie": 1917,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Donizetti, Gaetano (1797-1848)": 1848
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Biblia cum glossa ordinaria Walafridi Strabonis 104 MP incunabulum leaf (1481, Polona BJ Inc. 3237)",
+			"description_en": "1481 104.2-megapixel folio incunabulum opening leaf of \"Biblia cum glossa ordinaria Walafridi Strabonis aliorumque et interlineari Anselmi Laudunensis\" (Part 3) with red-and-blue rubricated initial D and dense marginal glosses; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1481 books",
+				"Incunabula",
+				"Latin Bibles",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Glossa ordinaria (Walahfrid Strabo and Anselm of Laon)",
+			"date_override": "1481",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Saint Jerome - Epistolae incunabulum calligraphic woodcut title page (Basel Nikolaus Kessler 1497, Polona SD Inc.F.1080)",
+			"description_en": "1497 Basel 19.8-megapixel incunabulum calligraphic woodcut title page of \"Liber Epistolarum Sancti Hieronymi\" by Saint Jerome (ca. 340–420), printed by Nikolaus Kessler; National Library of Poland.",
+			"categories": [
+				"1497 books",
+				"Incunabula",
+				"Saint Jerome",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1497"
+		},
+		{
+			"seq": 6,
+			"stem": "Saint Jerome and Johannes Aesticampianus - Septem divi Hieronymi epistolae woodcut title page (Leipzig Jakob Thanner 1508, Polona SD Inc.Qu.258)",
+			"description_en": "1508 Leipzig title page with Renaissance scholar-and-student woodcut of \"Septem divi Hieronymi epistolae\" accompanied by epistle and Sapphic ode by humanist Johannes Rhagius Aesticampianus (1457–1520), printed by Jakob Thanner; National Library of Poland.",
+			"categories": [
+				"1508 books",
+				"Saint Jerome",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1508"
+		},
+		{
+			"seq": 7,
+			"stem": "Johannes Rode - Tres epistolae ad quosdam studentes Pragenses incunabulum title page (Speyer Peter Drach 1490-1491, Polona BJ Inc. 35)",
+			"description_en": "Ca. 1490–1491 Speyer 19.7-megapixel incunabulum title page of \"Epistole perutiles inter venerabilem virum Johannem Carthusie...\" by Johannes Rode (ca. 1358–1439), printed by Peter Drach, bearing early Collegium Maius Kraków provenance inscription; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1490 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Johannes Rode (ca. 1358–1439), printed by Peter Drach",
+			"date_override": "1490-1491",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Gerardus Mercator and Jodocus Hondius - Polonia et Silesia 147 MP map (Amsterdam 1619, Polona ZZK 6 590)",
+			"description_en": "1619 Amsterdam 146.5-megapixel hand-colored engraved map \"Polonia et Silesia\" by Gerardus Mercator (1512–1594), published by Jodocus Hondius II (1594–1629); National Library of Poland.",
+			"categories": [
+				"1619 maps",
+				"Old maps of Poland",
+				"Old maps of Silesia",
+				"Maps by Gerardus Mercator",
+				"National Library of Poland"
+			],
+			"date_override": "1619"
+		},
+		{
+			"seq": 11,
+			"stem": "Giovanni Maria Cassini - La Polonia Foglio primo northwest sheet 33 MP map (Rome Calcografia Camerale 1797, Polona ZZK 28 612)",
+			"description_en": "1797 Rome 33.4-megapixel hand-colored engraved map \"La Polonia : divisa nelle sue antiche province e delineata sulle ultime osservazioni, Foglio primo\" (northwest sheet: Pomerania, Greater Poland, Prussia) by Italian cartographer Giovanni Maria Cassini (1745–1824); National Library of Poland.",
+			"categories": [
+				"1797 maps",
+				"Old maps of Poland",
+				"Maps by Giovanni Maria Cassini",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 12,
+			"stem": "Jacques-Nicolas Bellin - Carte de la Siberie et des pays voisins 128 MP map (1779, Polona ZZK 845)",
+			"description_en": "1779 128.1-megapixel engraved map \"Carte de la Sibérie et des pays voisins : pour servir à l'Histoire générale des Voyages\" by French royal hydrographer Jacques-Nicolas Bellin (1703–1772); National Library of Poland.",
+			"categories": [
+				"1779 maps",
+				"Old maps of Siberia",
+				"Maps by Jacques-Nicolas Bellin",
+				"National Library of Poland"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 13,
+			"stem": "Giovanni Maria Cassini - La Polonia Foglio secondo northeast sheet Lithuania and Belarus 34 MP map (Rome 1797, Polona ZZK 28 613)",
+			"description_en": "1797 Rome 33.6-megapixel hand-colored engraved map \"La Polonia : divisa nelle sue antiche province e delineata sulle ultime osservazioni, Foglio secondo\" (northeast sheet: Lithuania, Courland, Livonia, Belarus) by Giovanni Maria Cassini (1745–1824); National Library of Poland.",
+			"categories": [
+				"1797 maps",
+				"Old maps of Poland",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Maps by Giovanni Maria Cassini",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 14,
+			"stem": "Jacques-Nicolas Bellin - Carte reduite des Mers du Nord 111 MP North Atlantic and Arctic map (Amsterdam 1777, Polona ZZK 1 501)",
+			"description_en": "1777 Amsterdam 110.9-megapixel engraved maritime map \"Carte réduite des Mers du Nord : pour servir à l'Histoire générale des voyages\" depicting Iceland, Greenland, Scandinavia, and the British Isles by Jacques-Nicolas Bellin (1703–1772), engraved by Abraham van Krevelt; National Library of Poland.",
+			"categories": [
+				"1777 maps",
+				"Old maps of the Atlantic Ocean",
+				"Maps by Jacques-Nicolas Bellin",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 15,
+			"stem": "Giovanni Maria Cassini - La Polonia Foglio terzo southwest sheet Lesser Poland and Galicia 152 MP map (Rome 1797, Polona ZZK 14 871)",
+			"description_en": "1797 Rome 152.4-megapixel hand-colored engraved map \"La Polonia : divisa nelle sue antiche province e delineata sulle ultime osservazioni, Foglio terzo\" (southwest sheet: Silesia, Lesser Poland, Galicia, Carpathians) by Giovanni Maria Cassini (1745–1824); National Library of Poland.",
+			"categories": [
+				"1797 maps",
+				"Old maps of Poland",
+				"Maps by Giovanni Maria Cassini",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 17,
+			"stem": "Friedrich August Tittel - Ansicht bei der Hampelbaude auf dem Riesengebirge in Schlesien 54 MP etching (ca. 1822, Polona G.8989-I)",
+			"description_en": "Ca. 1822 54.2-megapixel mountain landscape etching \"Ansicht bei der Hampelbaude auf dem Riesengebirge in Schlesien\" depicting the Krkonoše / Karkonosze ridge near Strzecha Akademicka (Hampelbaude), by Friedrich August Tittel (1782–1836); National Library of Poland.",
+			"categories": [
+				"Krkonoše in art",
+				"1820s etchings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1822",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 18,
+			"stem": "Karol Auer - Szczatki Zamku Szymbarka Szymbark Castle ruins 41 MP lithograph (Lviv Piotr Piller ca. 1837, Polona G.5433-I)",
+			"description_en": "Ca. 1837 Lviv 41.3-megapixel lithograph \"Szczątki Zamku Szymbarka w Obwodzie Jasielskiem = Ruine Szymbark im Jasloer Kreise\" depicting the Renaissance fortified manor in Szymbark, lithographed by Karol Auer and published by Piotr Piller (1801–1874); National Library of Poland.",
+			"categories": [
+				"Karol Auer",
+				"Szymbark Castle",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Karol Auer (active 1837–1858), published by Piotr Piller",
+			"date_override": "ca. 1837",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Monument de la Place des Victoires in Paris 66 MP engraving (pre-1800, Polona G.53635-II)",
+			"description_en": "Pre-1800 66.0-megapixel copper engraving \"Monument de la Place des Victoires\" depicting Martin Desjardins's original 1686 pedestrian monument of King Louis XIV on Place des Victoires in Paris (destroyed in 1792); National Library of Poland.",
+			"categories": [
+				"Place des Victoires (Paris)",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (18th-century French engraver)",
+			"date_override": "before 1800",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Widok Lobzowa Lobzow Royal Palace 114 MP etching (ca. 1806, Polona G.54556-WAF.1691)",
+			"description_en": "Ca. 1806 113.5-megapixel copper etching \"Widok Łobzowa = Vue de Łobzów\" depicting the Royal Palace in Łobzów near Kraków, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Jan Zachariasz Frey",
+				"Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1806",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Carl Wilhelm Ullrich - Varsovie vue prise de Praga Warsaw panorama with 14 vignettes 27 MP lithograph (Warsaw 1839, Polona G.34019)",
+			"description_en": "1839 Warsaw 27.4-megapixel lithograph \"Varsovie vue prise de Praga\" framing a panoramic view of Warsaw from Praga with fourteen architectural vignettes (Royal Castle, Wilanów, Łazienki, Belweder, Grand Theatre, Saski Garden), by Carl Wilhelm Ullrich (1815–1875), printed at F. Schuster's lithography workshop; National Library of Poland.",
+			"categories": [
+				"Warsaw in art",
+				"1839 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1839",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Auer - Widok rynku w miescie obwodowym Zolkwi Zhovkva Market Square 47 MP lithograph (Lviv Piotr Piller ca. 1838, Polona G.4987-I)",
+			"description_en": "Ca. 1838 Lviv 47.1-megapixel lithograph \"Widok rynku w mieście obwodowym Żółkwi = Ansicht des Platzes der k. Kreisstadt Żółkiew\" depicting the Renaissance market square, Collegiate Church of St. Lawrence, and Castle of Zhovkva (Ukraine), lithographed by Karol Auer and published by Piotr Piller; National Library of Poland.",
+			"categories": [
+				"Karol Auer",
+				"Zhovkva",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Karol Auer (active 1837–1858), published by Piotr Piller",
+			"date_override": "ca. 1838",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Jiri Dobler - Ansicht von Jeremia Abu Ghosh near Jerusalem 106 MP engraving (pre-1845, Polona G.35419-WAF.822)",
+			"description_en": "Pre-1845 105.8-megapixel landscape engraving \"Ansicht von Jeremia, Hauptort des arabischen Stammes Abu-Gosh\" depicting the historic village of Abu Ghosh in the Judean Hills west of Jerusalem, engraved by Jiří Döbler (1788–1845); National Library of Poland.",
+			"categories": [
+				"Abu Ghosh",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "before 1845",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Portrait of actor Jozef Rychter on Goniec Teatralny front page 53 MP photograph (Warsaw 1877, Polona F.120162-IV A)",
+			"description_en": "14 April 1877 Warsaw 53.1-megapixel illustrated theatrical paper \"Goniec Teatralny\" (No. 52) front page with mounted albumen studio portrait of Polish stage actor Józef Rychter (1820–1885), photographed by Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"Józef Rychter",
+				"1877 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1877-04-14"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Portrait of writer Stanislaw Jachowicz (Warsaw ca. 1875, Polona F.2491)",
+			"description_en": "Ca. 1875 Warsaw carte-de-visite portrait of Polish poet, fabulist, and philanthropist Stanisław Jachowicz (1796–1857), published by Jan Mieczkowski (1830–1889, Warsaw Senatorska & Miodowa verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"Stanisław Jachowicz",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Archival photograph of Jan Matejko painting Stanczyk 83 MP photograph (Krakow 1864-1874, Polona F.22303-IV A)",
+			"description_en": "1864–1874 Kraków 82.9-megapixel large-format albumen photograph documenting Jan Matejko's iconic 1862 painting \"Stańczyk\" (taken in Matejko's lifetime shortly after completion), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Stańczyk by Jan Matejko (National Museum in Warsaw)",
+				"National Library of Poland"
+			],
+			"date_override": "1864-1874"
+		},
+		{
+			"seq": 28,
+			"stem": "Leslaw Rzewuski - Portrait of young Edward Zelenski 13 MP cabinet photograph (Krakow ca. 1890, Polona F.1868-W)",
+			"description_en": "Ca. 1890 Kraków 13.0-megapixel cabinet portrait of Edward Żeleński (son of composer Władysław Żeleński and brother of Tadeusz Boy-Żeleński), photographed by Lesław Rzewuski (ca. 1841–1917, Kraków Walery Rzewuski studio Kolejowa 27B recto and verso studio marks and contemporary ink identification verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1890s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Construction of Kierbedz Bridge and Warsaw Panorama 108 MP multi-plate photograph (Warsaw 1 October 1863, Polona F.1-VI)",
+			"description_en": "1 October 1863 Warsaw 108.0-megapixel wide multi-plate albumen panorama documenting the construction of the Kierbedź Bridge across the Vistula River with the Royal Castle and Old Town skyline of Warsaw, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Photographs by Karol Beyer in National Library in Warsaw",
+				"Kierbedź Bridge",
+				"1863 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1863-10-01"
+		},
+		{
+			"seq": 32,
+			"stem": "Franz Liszt after Gioachino Rossini - Soirees musicales No. 7 La partenza opening page (Mainz Schott ca. 1850, Polona Mus.III.96.559)",
+			"description_en": "Ca. 1850 Mainz engraved opening music page of \"Soirées musicales de Rossini, No. 7: La partenza (Canzonetta)\" transcribed for piano by Franz Liszt (1811–1886) after Gioachino Rossini (1792–1868), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Frederic Chopin - Oeuvres de Fr. Chopin Vol. 4 Ballades et Impromptus Fantaisie-Impromptu Op. 66 title page (Warsaw Gebethner & Wolff ca. 1880, Polona Mus.III.118.937)",
+			"description_en": "Ca. 1880 Warsaw illustrated medallion portrait title page of \"Oeuvres de Fr. Chopin, Vol. IV: Ballades et Impromptus\" (Fantaisie-Impromptu, Op. 66), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin ed. Karl Klindworth - 2me Nocturne Op. 9 No. 2 opening music page (Moscow Jurgenson 1880, Polona BJ Muz. 10498 III)",
+			"description_en": "1880 Moscow, St. Petersburg, and Warsaw engraved opening music page of Frédéric Chopin's Nocturne in E-flat major, Op. 9 No. 2, edited by Karl Klindworth (1830–1916) and published by P. Jurgenson; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Gaetano Donizetti - Opera Belisario Cavatina Warsaw anthology title page (Warsaw Ignacy Klukowski 1843, Polona Mus.II.22.531 Cim.)",
+			"description_en": "1843 Warsaw 27.7-megapixel lithographic title page of \"Zbiór ulubionych aryi włoskich z rozmaitych oper wykonywanych w Teatrze Wielkim przez operę włoską\" featuring Gaetano Donizetti's \"Belisario\" Cavatina, published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		}
+	]
+}
