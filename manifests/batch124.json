@@ -1,0 +1,303 @@
+{
+	"batch": 124,
+	"summary_title": "Add Polona Batch 124 manifest and receipts",
+	"summary_body": "Includes 1539 Paris Conrad Neobar Greek editio princeps of Cleomedes Kyklike theoria (On the Circular Motions of the Celestial Bodies), 1490 Milan Leonhard Pachel St. Ambrose Epistolae incunabulum, four 153-187 MP maps (187 MP 1630 Claes Janszoon Visscher Poland & Silesia dedicated to King Sigismund III, 154 MP 1797 Giovanni Maria Cassini Prussia, 153 MP 1797 Cassini Poland Sheet 4, 165 MP 1653 Nicolaes Visscher Asiae Nova Descriptio), 1845 76 MP Panorama de Paris, 1790 76 MP Carl Gottlieb Guttenberg after Jan Potocki Great Pyramids of Giza, six 1845-1890 archival photographs highlighted by 93 MP 1869 Walery Rzewuski photograph of King Casimir III the Great's Wawel tomb crown/sceptre/orb/ring, 54 MP 1865 Rzewuski group portrait of 20 friends of Artur Grottger, 1845-1850 Karol Beyer framed portrait of Teresa & Cecylia Potocka, and three verso-verified Edward Trzemeski Lwow portraits (incl. Paulina Rossini), four 1880 Wikidata-linked Klosy front pages, and six Chopin, Henri Herz/Donizetti, Wilhelm Popp/Bellini, and Stephen Heller/Schubert scores.",
+	"creator_death_years": {
+		"Ambroży (święty ; ok. 337-397) Autor": 397,
+		"Visscher, Claes Janszoon (1587-1652). Autor Druk": 1652,
+		"Cassini, Giovanni Maria (1745-1824). Autor": 1824,
+		"Cassini, Giovanni Maria (1745-1824) Autor": 1824,
+		"Visscher, Nicolaes (1618-1679). Autor Wydawca": 1679,
+		"Guttenberg, Carl (1743-1790). Rytownik": 1790,
+		"Rzewuski, Walery": 1888,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Herz, Henri (1803-1888) Kompozytor": 1888,
+		"Popp, Wilhelm (1828-1903) Kompozytor": 1903,
+		"Heller, Stephen (1813-1888)": 1888
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Cleomedes - Kyklike theoria Greek editio princeps astronomy 20 MP title page (Paris Conrad Neobar 1539, Polona SD XVI.Qu.5164)",
+			"description_en": "30 May 1539 Paris 20.2-megapixel Greek editio princeps (first printed edition) title page of ancient Stoic astronomer Cleomedes's \"Kyklikē theōria eis biblia b'\" (On the Circular Motions of the Celestial Bodies), printed by royal Greek printer Conrad Néobar; National Library of Poland.",
+			"categories": [
+				"1539 books",
+				"Books about astronomy",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Cleomedes (ancient Greek astronomer); printed by Conrad Néobar",
+			"date_override": "1539-05-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Saint Ambrose - Epistolae incunabulum leaf (Milan Leonhard Pachel 1490, Polona SD Inc.F.1500)",
+			"description_en": "18 December 1490 Milan 16.9-megapixel folio incunabulum index leaf of \"Epistolae, Lib. I–X\" by Saint Ambrose of Milan (ca. 337–397), printed by Leonhard Pachel (1451–1511); National Library of Poland.",
+			"categories": [
+				"1490 books",
+				"Incunabula",
+				"Saint Ambrose",
+				"National Library of Poland"
+			],
+			"date_override": "1490-12-18"
+		},
+		{
+			"seq": 8,
+			"stem": "Claes Janszoon Visscher - Haec Tabula nova Poloniae et Silesiae Sigismund III 187 MP carte-a-figures map (Amsterdam 1630, Polona ZZK 40 436)",
+			"description_en": "1630 Amsterdam 186.9-megapixel hand-colored carte-à-figures map \"Haec Tabula nova Poloniae et Silesiae : Sigismondo Tertio, Dei Gratia Regi Poloniae...\" by Claes Janszoon Visscher (1587–1652), engraved by Abraham Goos, bordered by city views (Kraków, Gdańsk, Poznań, Krosno, Sandomierz, Wrocław), portraits of Sigismund III and Władysław IV, and costume vignettes; National Library of Poland.",
+			"categories": [
+				"1630 maps",
+				"Old maps of Poland",
+				"Old maps of Silesia",
+				"Claes Jansz. Visscher",
+				"National Library of Poland"
+			],
+			"date_override": "1630"
+		},
+		{
+			"seq": 10,
+			"stem": "Giovanni Maria Cassini - La Prussia delineata sulle ultime osservazioni 154 MP map (Rome Calcografia Camerale 1797, Polona ZZK 23 208)",
+			"description_en": "1797 Rome 154.3-megapixel hand-colored engraved map \"La Prussia delineata sulle ultime osservazioni\" depicting East and West Prussia with illustrated coastal vignette by Giovanni Maria Cassini (1745–1824); National Library of Poland.",
+			"categories": [
+				"1797 maps",
+				"Old maps of Prussia",
+				"Maps by Giovanni Maria Cassini",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 11,
+			"stem": "Giovanni Maria Cassini - La Polonia Foglio quarto southeast sheet Ukraine and Podolia 153 MP map (Rome 1797, Polona ZZK 14 872)",
+			"description_en": "1797 Rome 153.3-megapixel hand-colored engraved map \"La Polonia : divisa nelle sue antiche province e delineata sulle ultime osservazioni, Foglio quarto\" (southeast sheet: Volhynia, Podolia, Ukraine, Moldavia) by Giovanni Maria Cassini (1745–1824); National Library of Poland.",
+			"categories": [
+				"1797 maps",
+				"Old maps of Poland",
+				"Old maps of Ukraine",
+				"Maps by Giovanni Maria Cassini",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 13,
+			"stem": "Nicolaes Visscher - Asiae Nova Descriptio 165 MP hand-colored carte-a-figures map (Amsterdam 1653, Polona ZZK 10 934)",
+			"description_en": "1653 Amsterdam 164.7-megapixel hand-colored carte-à-figures map \"Asiae nova descriptio\" by Nicolaes Visscher I (1618–1679), bordered by illustrated Asian city views (Jerusalem, Damascus, Goa, Aden, Hormuz, Bantam, Candy, Macao) and regional costume panels; National Library of Poland.",
+			"categories": [
+				"1653 maps",
+				"Old maps of Asia",
+				"Maps by Nicolaes Visscher I",
+				"National Library of Poland"
+			],
+			"date_override": "1653"
+		},
+		{
+			"seq": 22,
+			"stem": "Panorama de Paris view along the Seine 76 MP lithograph (Paris Engelmann ante 1845, Polona WAF.713)",
+			"description_en": "Pre-1845 Paris 75.5-megapixel panoramic lithograph \"Panorama de Paris\" looking along the Seine framed by medieval Parisian towers, produced by Godefroy Engelmann, Jean Jacques Champin, François-Alexandre Pernot, and Charles Gavard; National Library of Poland.",
+			"categories": [
+				"Paris in art",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Jean Jacques Champin, François-Alexandre Pernot, and Godefroy Engelmann",
+			"date_override": "before 1845",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Carl Gottlieb Guttenberg after Jan Potocki - Vue des Piramides de Gissa Great Pyramids of Giza 76 MP engraving (1784-1790, Polona G.23955-II)",
+			"description_en": "1784–1790 76.1-megapixel copper engraving \"Vue des Piramides de Gissa\" depicting the Great Pyramids of Giza with travelers and horses in the foreground, engraved by Carl Gottlieb Guttenberg (1743–1790) after a drawing by Polish traveler and writer Count Jan Potocki (1761–1815); National Library of Poland.",
+			"categories": [
+				"Giza Necropolis",
+				"Jan Potocki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1784-1790",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Group portrait of twenty friends of Artur Grottger Krakow artists and writers 54 MP photograph (Krakow 1865, Polona KUL)",
+			"description_en": "1865 Kraków 54.3-megapixel large-format albumen group photograph of twenty Kraków artists and writers—friends of painter Artur Grottger—posing in a courtyard holding a slate dated \"1865\", photographed by Walery Rzewuski (1837–1888); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1865 in Poland",
+				"1860s portrait photographs"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Crown sceptre orb and ring of King Casimir III the Great from Wawel tomb 93 MP photograph (Krakow 1869, Polona KUL)",
+			"description_en": "1869 Kraków 92.5-megapixel historic archaeological albumen photograph \"Kazimierza Wielkiego Króla Polskiego korona, berło, jabłko i pierścień wyjęte przy otwarciu jego grobu na Wawelu 14 czerwca 1869 r.\", documenting the funeral regalia of King Casimir III the Great immediately after the opening of his Wawel Cathedral tomb on 14 June 1869, photographed by Walery Rzewuski (1837–1888); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Casimir III of Poland",
+				"1869 in Kraków"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Early framed portrait of Teresa and Cecylia Potocka (Warsaw 1845-1850, Polona F.86075)",
+			"description_en": "1845–1850 Warsaw early octagonal framed double portrait of Teresa and Cecylia Potocka, by pioneering Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Photographs by Karol Beyer in National Library in Warsaw",
+				"House of Potocki",
+				"1840s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1845-1850"
+		},
+		{
+			"seq": 28,
+			"stem": "Edward Trzemeski - Portrait of actress Paulina Rossini in evening gown (Lviv 1884, Polona F.609)",
+			"description_en": "1884 Lviv full-length studio portrait of actress Paulina Rossini in a ruffled white evening gown, photographed by Edward Trzemeski (1843–1905, \"E. Trzemeski LEOPOL Hotel d'Europe\" verso studio mark and 1884 dedication verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 29,
+			"stem": "Edward Trzemeski - Triple portrait of Bronislawa Zdanska Maria Bogdanowicz and Zofia Rozwadowska (Lviv and Krynica ca. 1890, Polona F.76329-AFF.III-95)",
+			"description_en": "Ca. 1890 Lviv/Krynica 10.7-megapixel vignette studio triple portrait of Bronisława Zdańska, Maria Bogdanowicz, and Zofia Rozwadowska, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI LWÓW I KRYNICA\" recto and pink ornate verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1890s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 30,
+			"stem": "Edward Trzemeski - Portrait of a young man from the Stadnicki circle (Lviv ca. 1877, Polona F.15051)",
+			"description_en": "Ca. 1877 Lviv carte-de-visite portrait of an unidentified young man from the Stadnicki family circle, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI WE LWOWIE\" recto and ornate verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1877"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 30 No. 769 - 25 March 1880 illustrated front page (Warsaw 1880, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 30, No. 769, 25 March 1880), published by Salomon Lewental, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-03-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 30 No. 761 - 29 January 1880 illustrated front page (Warsaw 1880, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 30, No. 761, 29 January 1880), published by Salomon Lewental, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-01-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy Vol. 30 No. 772 - 15 April 1880 illustrated front page (Warsaw 1880, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 30, No. 772, 15 April 1880), published by Salomon Lewental, featuring a full-width rural genre wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-04-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Klosy Vol. 30 No. 758 - 8 January 1880 illustrated front page (Warsaw 1880, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 30, No. 758, 8 January 1880), published by Salomon Lewental, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-01-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 36,
+			"stem": "Frederic Chopin ed. Karl Klindworth - Valse Op. 69 No. 2 opening music page (Berlin Bote & Bock ca. 1880, Polona BJ Muz. 10594 III 10)",
+			"description_en": "Ca. 1880 Berlin engraved opening music page of Frédéric Chopin's Waltz in B minor, Op. 69 No. 2, edited by Karl Klindworth (1830–1916) and published by Ed. Bote & G. Bock; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Henri Herz after Gaetano Donizetti - Fantaisie brillante sur La Favorite Op. 182 illustrated title page (Mainz Schott ca. 1860, Polona Mus.III.97.296)",
+			"description_en": "Ca. 1860 Mainz 22.7-megapixel ornate theatrical title page of \"Fantaisie brillante pour le piano sur des motifs de La Favorite de Donizetti, Op. 182\" by Henri Herz (1803–1888), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 38,
+			"stem": "Frederic Chopin - Etude VII Op. 25 Heft 2 Chopin Henselt Thalberg title page (Leipzig Breitkopf & Hartel ca. 1860, Polona Mus.III.106.289)",
+			"description_en": "Ca. 1860 Leipzig decorative title page of \"Chopin, Henselt, Thalberg: Etüden für das Pianoforte\" (Frédéric Chopin Étude VII, Op. 25 Heft 2), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 39,
+			"stem": "Wilhelm Popp after Vincenzo Bellini - Le petit repertoire piano four-hands title page (Hamburg Aug. Cranz ca. 1875, Polona Mus.III.93.660)",
+			"description_en": "Ca. 1875 Hamburg 21.5-megapixel decorative title page of \"Le Petit Répertoire: Fantaisies amusantes et très faciles pour le piano à quatre mains sur des opéras favoris\" (after Bellini) by Wilhelm Popp (1828–1903), published by Aug. Cranz; National Library of Poland.",
+			"categories": [
+				"Wilhelm Popp (composer)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 40,
+			"stem": "Frederic Chopin - VII Prelude in A major Op. 28 No. 7 30 MP music sheet (Warsaw Gebethner & Wolff ca. 1880, Polona Mus.III.104.398)",
+			"description_en": "Ca. 1880 Warsaw 30.1-megapixel engraved complete music sheet of Frédéric Chopin's Prelude in A major, Op. 28 No. 7, published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 41,
+			"stem": "Stephen Heller after Franz Schubert - La truite Op. 33 Oeuvres de Piano title page (Berlin Schlesinger ca. 1860, Polona Mus.III.64.580)",
+			"description_en": "Ca. 1860 Berlin title page of \"Oeuvres de Piano de Stephen Heller\" featuring \"La truite de Fr. Schubert: caprice brillant, Op. 33\" by Stephen Heller (1813–1888), published by Schlesinger'sche Buch- und Musikhandlung; National Library of Poland.",
+			"categories": [
+				"Stephen Heller",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
