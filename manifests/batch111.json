@@ -1,0 +1,401 @@
+{
+	"batch": 111,
+	"summary_title": "Add Polona Batch 111 manifest and receipts",
+	"summary_body": "Includes 1578 Frankfurt 22 MP Philipp Lonicer and Marin Barleti Chronicorum Turcicorum with Jost Amman woodcut portrait of Skanderbeg, 1531 Wittenberg Johannes de Sacrobosco De sphaera with Melanchthon preface and armillary sphere woodcut, 1532 Basel Widukind of Corvey Res gestae Saxonicae, 1512 Krakow Jakub z Ilzy Iudicium Cracoviense and 1511 Stanislaw Aurifaber Ephemerides (Jagiellonian Library), seven 88-183 MP 1638-1740 master maps by Johannes Janssonius (1653 Poland, 1638 Caspar Dauthendey Brunswick-Luneburg, 1650 168 MP Baltic Sea nautical chart Pascaart Vande Oost-Zee, and 1657 122-159 MP star-fortress city plans of Torun, Elblag, and Riga) and Isaak Tirion (1740 Poland), 1820 Fryderyk Dietrich Place de Marieville Warsaw, 1750 115 MP Johann Sebastian Muller after Canaletto London Somerset Gardens to Westminster Bridge, 1715 133 MP Nicolas Henri Tardieu after Charles Le Brun Battle of the Milvian Bridge, 1823 123 MP Antoni Lange Olesko Castle, 165 MP L. Sachse chromolithograph of Lazienki Palace Warsaw, six verso-verified 1863-1888 Walery Rzewuski Krakow studio portraits (incl. Katarzyna Potocka with granddaughters, 11 MP Normark in insurgent coat, and Wodzicki/Husarzewska masked ball), and seven 1870-1880 Mendelssohn, Schumann (Kinderscenen Op. 15), Haydn, and Schubert editions.",
+	"creator_death_years": {
+		"Lonicer, Philipp (1543-1599)": 1599,
+		"Sacro Bosco, Joannes de (ca 1195-1256) Autor": 1256,
+		"Widukindus Corbeiensis (925-973)": 973,
+		"Jakub z Iłży (1470-1526)": 1526,
+		"Aurifaber, Stanisław (1487-1541)": 1541,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Müller, Johann Sebastian (ca 1715-1792)": 1792,
+		"Tardieu, Nicolas Henri (1674-1749) Rytownik. Wydawca": 1749,
+		"Lange, Antoni (1774-1842) Rysunki": 1842,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Mendelssohn-Bartholdy, Felix (1809-1847) Kompozytor": 1847,
+		"Mendelssohn-Bartholdy, Felix (1809-1847)": 1847,
+		"Schumann, Robert (1810-1856). Kompozytor": 1856,
+		"Haydn, Joseph (1732-1809). Kompozytor": 1809,
+		"Schubert, Franz (1797-1828). Kompozytor": 1828,
+		"Schubert, Camille (1810-1889) Kompozytor": 1889
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Philipp Lonicer and Marin Barleti illustrated by Jost Amman - Chronicorum Turcicorum Tomus Tertius with woodcut portrait of Skanderbeg 22 MP title page (Frankfurt am Main Feyerabend 1578, Polona SD XVI.F.515 III)",
+			"description_en": "1578 Frankfurt am Main 22.1-megapixel Renaissance folio title page (printed by Johann and Sigmund Feyerabend) of Philipp Lonicer's (1543–1599) \"Chronicorum Turcicorum Tomus Tertius\" containing Marin Barleti's biography of Albanian national hero George Kastrioti Skanderbeg, adorned with a woodcut portrait of Skanderbeg by Jost Amman (1539–1591); National Library of Poland.",
+			"categories": [
+				"1578 books",
+				"Skanderbeg",
+				"Jost Amman",
+				"National Library of Poland"
+			],
+			"date_override": "1578"
+		},
+		{
+			"seq": 2,
+			"stem": "Johannes de Sacrobosco with preface by Philipp Melanchthon - Liber de sphaera armillary sphere woodcut title page (Wittenberg Josef Klug 1531, Polona SD XVI.O.1224)",
+			"description_en": "1531 Wittenberg Renaissance astronomy title page (printed by Josef Klug) with armillary sphere woodcut of medieval astronomer Johannes de Sacrobosco's (ca. 1195–1256) \"Liber de sphaera\", featuring Philipp Melanchthon's preface to Simon Grynaeus; National Library of Poland.",
+			"categories": [
+				"1531 books",
+				"De sphaera mundi",
+				"Books about astronomy",
+				"National Library of Poland"
+			],
+			"date_override": "1531"
+		},
+		{
+			"seq": 3,
+			"stem": "Widukind of Corvey - Witichindi Saxonis Rerum ab Henrico et Ottone I Impp. gestarum libri III Res gestae Saxonicae 19 MP title page (Basel Johann Herwagen March 1532, Polona SD Z.A.106)",
+			"description_en": "March 1532 Basel 19.0-megapixel Renaissance folio title page (printed by Johann Herwagen with his three-faced Hermes printer's mark) of 10th-century Saxon chronicler Widukind of Corvey's (ca. 925–973) \"Res gestae Saxonicae\" (chronicle of Henry the Fowler and Otto the Great); National Library of Poland.",
+			"categories": [
+				"1532 books",
+				"Widukind of Corvey",
+				"National Library of Poland"
+			],
+			"date_override": "March 1532"
+		},
+		{
+			"seq": 6,
+			"stem": "Jakub z Ilzy - Iudicium Cracoviense pro anno 1512 Krakow astronomical almanac with royal coats of arms woodcut 18 MP (Krakow Florian Ungler 1512, Polona BJ St. Dr. Cim. 4001)",
+			"description_en": "1512 Kraków 18.1-megapixel Renaissance woodcut title page (printed by Florian Ungler) of Kraków astronomer Jakub z Iłży's (1470–1526) astrological and astronomical almanac \"Iudicium Cracoviense pro anno 1512\", bearing woodcut coats of arms of Poland, Lithuania, and Kraków; Jagiellonian Library.",
+			"categories": [
+				"1512 books",
+				"Books about astronomy",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1512"
+		},
+		{
+			"seq": 7,
+			"stem": "Stanislaw Aurifaber - Ephemerides anni Christi 1512 Krakow astronomical tables 25 MP title page (Krakow Jan Haller 1511, Polona BJ St. Dr. Cim. 4100)",
+			"description_en": "1511 Kraków 25.0-megapixel blackletter Renaissance title page (printed by Jan Haller) of Jagiellonian University astronomer Stanisław Aurifaber's (1487–1541) astronomical ephemerides \"Ephemerides anni Christi 1512 ad meridianum Cracoviensem\"; Jagiellonian Library.",
+			"categories": [
+				"1511 books",
+				"Books about astronomy",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1511"
+		},
+		{
+			"seq": 8,
+			"stem": "Johannes Janssonius - Novissima Poloniae Regni descriptio Poland-Lithuania 169 MP hand-colored Baroque map (Amsterdam 1653, Polona ZZK 49 591 A)",
+			"description_en": "1653 Amsterdam 169.3-megapixel hand-colored Dutch Golden Age copperplate map \"Novissima Poloniae Regni descriptio\" depicting the Polish-Lithuanian Commonwealth, published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"1653 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664)",
+			"date_override": "1653",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Caspar Dauthendey published by Johannes Janssonius - Ducatus Brunsvicensis fereque Lunaeburgensis Brunswick and Luneburg 183 MP map (Amsterdam 1638, Polona ZZK 2 157)",
+			"description_en": "1638 Amsterdam 183.2-megapixel hand-colored copperplate map \"Ducatus Brunsvicensis fereque Lunaeburgensis\" depicting Lower Saxony (Brunswick, Lüneburg, Hanover, Wolfenbüttel), drawn by architect Caspar Dauthendey and published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"1638 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Lower Saxony",
+				"National Library of Poland"
+			],
+			"author_override": "Caspar Dauthendey (d. 1663), published by Johannes Janssonius (1638)",
+			"date_override": "1638",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Isaak Tirion - Nuova Carta del Regno di Polonia Italian map of Poland-Lithuania 88 MP (Amsterdam and Venice 1740, Polona ZZK 14 661)",
+			"description_en": "1740 Amsterdam & Venice 87.6-megapixel Italian copperplate map \"Nuova Carta del Regno di Polonia: Diviso nei suoi Palatinati\" published by Isaak Tirion (ca. 1705–1769) and Giambattista Albrizzi; National Library of Poland.",
+			"categories": [
+				"1740 maps",
+				"Maps by Isaak Tirion",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Isaak Tirion (ca. 1705–1769)",
+			"date_override": "1740",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Johannes Janssonius - Pascaart Vande Oost-Zee Dutch nautical chart of the Baltic Sea 168 MP hand-colored map (Amsterdam 1650, Polona ZZK 28 126)",
+			"description_en": "1650 Amsterdam 167.5-megapixel hand-colored Dutch Golden Age nautical chart \"Pascaart Vande Oost-Zee\" showing compass rhumb lines across the Baltic Sea, Scandinavia, Prussia, Livonia, and Finland, published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"1650 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of the Baltic Sea",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664)",
+			"date_override": "1650",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Johannes Janssonius after Matthaus Merian - Thorunium Thoren star-fortress bird s-eye plan of Torun 122 MP map (Amsterdam 1657, Polona ZZK 49 683 A)",
+			"description_en": "1657 Amsterdam 121.5-megapixel copperplate star-fortress city plan \"Thorunium = Thoren\" depicting fortified Toruń on the Vistula River during the Northern Wars, published by Johannes Janssonius (1588–1664) after Matthäus Merian (1593–1650); National Library of Poland.",
+			"categories": [
+				"1657 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Toruń",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664), after Matthäus Merian",
+			"date_override": "1657",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Johannes Janssonius - Elbing hand-colored star-fortress plan and panoramic skyline of Elblag 159 MP map (Amsterdam 1657, Polona ZZK 49 680 A)",
+			"description_en": "1657 Amsterdam 159.3-megapixel richly hand-colored Baroque bird's-eye fortress plan and skyline panorama \"Elbing\" depicting Elbląg in Royal Prussia, published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"1657 maps",
+				"Maps by Jan Janssonius",
+				"Elbląg",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664)",
+			"date_override": "1657",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Johannes Janssonius - Riga star-fortress city plan and Daugava River shipping 139 MP Baroque map (Amsterdam 1657, Polona ZZK 23 736)",
+			"description_en": "1657 Amsterdam 138.9-megapixel Baroque bird's-eye star-fortress city plan \"Riga\" depicting fortified Riga and merchant sailing vessels on the Daugava (Duina) River in Latvia, published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"1657 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Riga",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664)",
+			"date_override": "1657",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Friedrich Christoph Dietrich - Vue de la Place de Marieville et du Palais de la Municipalite Warsaw Marywil Square 21 MP aquatint (Warsaw 1820, Polona G.4188-I)",
+			"description_en": "1820 Warsaw 21.1-megapixel architectural aquatint \"Vue de la Place de Marieville et de la façade du Palais de la Municipalité\" showing Warsaw's historic Marywil shopping arcade and Jabłonowski Town Hall prior to the Grand Theatre's construction, by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Marywil",
+				"1820 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1820"
+		},
+		{
+			"seq": 19,
+			"stem": "Johann Sebastian Muller after Canaletto - A View from Somerset Gardens to Westminster Bridge London River Thames 115 MP engraving (London 1 August 1750, Polona G.14565-Sz.)",
+			"description_en": "1 August 1750 London 114.6-megapixel panoramic copperplate engraving \"A View from Somerset Gardens to Westminster Bridge\" showing the River Thames, St. Paul's/Whitehall skyline, and Westminster Bridge after Canaletto (1697–1768), engraved by Johann Sebastian Müller (ca. 1715–1792) and published by Robert Sayer; National Library of Poland.",
+			"categories": [
+				"Canaletto",
+				"Westminster Bridge",
+				"1750 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1 August 1750"
+		},
+		{
+			"seq": 21,
+			"stem": "Nicolas Henri Tardieu after Charles Le Brun - Bataille de Constantin contre le tyran Maxence Battle of the Milvian Bridge 133 MP engraving (Paris 1715, Polona G.30909-WAF.223)",
+			"description_en": "1715 Parisian 132.8-megapixel monumental Baroque copperplate engraving \"Bataille de Constantin contre le tyran Maxence donné le 28 octobre l'an 312\" depicting Emperor Constantine's victory at the Battle of the Milvian Bridge, engraved by Nicolas Henri Tardieu (1674–1749) after Charles Le Brun (1619–1690); National Library of Poland.",
+			"categories": [
+				"Battle of Milvian Bridge",
+				"Charles Le Brun",
+				"1715 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1715"
+		},
+		{
+			"seq": 22,
+			"stem": "Antoni Lange - Vue d Olexinne Olesko Castle hillfort Ukraine 123 MP sepia wash drawing (ca. 1823, Polona R.303-III)",
+			"description_en": "Ca. 1823 123.2-megapixel Romantic sepia-wash architectural landscape drawing \"Vue d'Olexinne ancien château appartenant à Mme la Comtesse Rzyszczewska née Princesse Czartoryska\" depicting the hilltop fortress of Olesko / Oleksyniec in western Ukraine, drawn by Antoni Lange (1774–1842); National Library of Poland.",
+			"categories": [
+				"Antoni Lange",
+				"Castles in Ukraine",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1823"
+		},
+		{
+			"seq": 23,
+			"stem": "L. Sachse Berlin - Lazienki Palace on the Isle Warsaw 165 MP chromolithograph (Berlin 1840-1880, Polona G.28531-III)",
+			"description_en": "1840–1880 Berlin 164.7-megapixel full-color architectural chromolithograph \"Łazienki Palais de la Majesté l'Empereur de toutes les Russies dans les environs de Varsovie\" depicting the Neoclassical Palace on the Isle reflected in Łazienki Park lake, Warsaw, published by Lithographisches Institut L. Sachse & Co.; National Library of Poland.",
+			"categories": [
+				"Palace on the Water",
+				"19th-century chromolithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Lithographisches Institut L. Sachse & Co. (Berlin, 1840–1880)",
+			"date_override": "1840-1880",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen portrait of a young girl named Mina (Krakow ante 1867, Polona F.119828-AFF.III-150)",
+			"description_en": "Pre-1867 Kraków studio carte-de-visite albumen portrait of a young girl named Mina from the Szydłowski and Rogowski family circle (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1860s portrait photographs of children",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1867"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Studio albumen group portrait of Countess Katarzyna Potocka with granddaughters Zofia and Roza (Krakow 1885, Polona F.119364-W)",
+			"description_en": "1885 Kraków studio carte-de-visite albumen family portrait of Countess Katarzyna Potocka née Branicka (1825–1907) with her granddaughters Zofia and Róża Potocka (inscribed 1885 on recto), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Katarzyna Potocka (née Branicka)",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1885"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Studio albumen portrait of Normark in January Uprising white wool coat with saber 11 MP (Krakow 1863, Polona F.6853-AFF.III-31)",
+			"description_en": "1863 Kraków 11.2-megapixel studio albumen portrait of Normark in traditional Polish insurgent sukmana coat, rogatywka cap, and curved saber during the January Uprising (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"January Uprising",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1863"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Studio albumen portrait of Jozef Wodzicki and Karolina Husarzewska at a masked ball (Krakow ca. 1865, Polona F.15091)",
+			"description_en": "Ca. 1865 Kraków studio carte-de-visite albumen portrait of Józef Wodzicki and Karolina Husarzewska née Jabłonowska in masquerade ball attire (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 29,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen vignette portrait of a woman in dark belted blouse (Krakow ante 1867, Polona F.120916-AFF.III-151)",
+			"description_en": "Pre-1867 Kraków studio carte-de-visite albumen vignette portrait of an unidentified woman, photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1867"
+		},
+		{
+			"seq": 30,
+			"stem": "Walery Rzewuski - Studio albumen portrait of a young woman with braided hair holding a flower (Krakow ante 1888, Polona F.120914-AFF.III-151)",
+			"description_en": "Pre-1888 Kraków studio carte-de-visite albumen portrait of an unidentified young woman with long braid holding a rose, photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1888"
+		},
+		{
+			"seq": 31,
+			"stem": "Felix Mendelssohn - Sechs Praludien und sechs Fugen Op. 35 No. 3 Bote and Bock Sammtliche Compositionen 24 MP title page (Berlin ca. 1880, Polona Mus.III.87.035)",
+			"description_en": "Ca. 1880 Berlin & Posen 23.5-megapixel decorative lithographic title page (published by Ed. Bote & G. Bock) for Felix Mendelssohn-Bartholdy's (1809–1847) \"Six Preludes and Fugues\", Op. 35 No. 3 in B minor; National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Robert Schumann - Kinderscenen Op. 15 Warsaw Portefeuille du Pianiste title page (Warsaw Ferdynand Hosick 1872, Polona Mus.III.87.218)",
+			"description_en": "1872 Warsaw lithographic series title page (\"Portefeuille du Pianiste\", published by Ferdynand Hösick) for Robert Schumann's (1810–1856) piano cycle \"Kinderscenen\", Op. 15; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 33,
+			"stem": "Joseph Haydn - Kleinere Stucke fur das Pianoforte Breitkopf and Hartel title page (Leipzig ca. 1880, Polona Mus.III.94.828)",
+			"description_en": "Ca. 1880 Leipzig decorative typographic title page (published by Breitkopf & Härtel) for Joseph Haydn's (1732–1809) \"Kleinere Stücke für das Pianoforte\"; National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Joseph Haydn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Schubert - Menuetto Op. 78 D. 894 Echo Muzyczne Warsaw 28 MP engraved score opening page (Warsaw Wincenty Kruzinski 1878, Polona Mus.III.102.684-1878-3)",
+			"description_en": "1878 Warsaw 27.6-megapixel engraved sheet-music opening page (published in \"Echo Muzyczne\" edited by Wincenty Kruziński) of Franz Schubert's (1797–1828) \"Menuetto\" from Piano Sonata in G major, Op. 78 (D. 894); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Schubert",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		},
+		{
+			"seq": 35,
+			"stem": "Camille Schubert - Le mardi gras aux enfers Ostatni wtorek w piekle Op. 79 illustrated devil lithographic cover 21 MP (Warsaw Julien Muller ca. 1870, Polona Mus.III.96.098)",
+			"description_en": "Ca. 1870 Warsaw 20.6-megapixel illustrated fantastic-devil lithographic sheet-music cover (published by Julien Müller) for French composer Camille Schubert's (1810–1889) \"Le mardi gras aux enfers = Ostatni wtorek w piekle: quadrille fantastique\", Op. 79; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Schubert edited by Karl van Ark - Menuett Fantaisie Op. 78 St. Petersburg Conservatory Repertoire des Pieces 30 MP title page (St. Petersburg B. Bessel ca. 1880, Polona Mus.III.83.646)",
+			"description_en": "Ca. 1880 Saint Petersburg 29.8-megapixel title page (published by B. Bessel & Cie in the Saint Petersburg Conservatory \"Répertoire des Pièces\" edited by Karl van Ark) for Franz Schubert's (1797–1828) \"Menuett (Fantaisie)\", Op. 78 (D. 894); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Felix Mendelssohn - Lied ohne Worte Song Without Words Warsaw engraved score opening page 22 MP (Warsaw J. Kaufmann 1872, Polona Mus.III.151.081)",
+			"description_en": "1872 Warsaw 22.1-megapixel engraved piano score opening page (published by Józef Kaufmann in \"Le Monde Musical\") of Felix Mendelssohn-Bartholdy's (1809–1847) \"Lied ohne Worte\"; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Felix Mendelssohn",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		}
+	]
+}
