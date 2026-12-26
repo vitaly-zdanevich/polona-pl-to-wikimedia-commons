@@ -1,0 +1,388 @@
+{
+	"batch": 132,
+	"summary_title": "Add Polona Batch 132 manifest and receipts",
+	"summary_body": "Includes 1517 Florence Filippo Giunta Greek editio princeps of Aelius Aristides Orationes, 1584 Krakow Stanislaw Niegoszewski epigrams for Jan Kochanowski, 1677 Vilnius Jesuit Academy press edition of Konstantinas Sirvydas trilingual Polish-Latin-Lithuanian Dictionarium trium lingvarum, six 32-192 MP maps (192 MP 1696 Alexis Hubert Jaillot Poland, 185 MP 1710 Gerard & Leonard Valk Poland-Lithuania, 93 MP 1785 Zatta/Rizzi Zannoni Capitanata and Abruzzo, 61 MP 1747 Emanuel Bowen Northeast Germany with Breslau plan, Thomas Kitchin Poland), four Polish castle views (51 MP Sandmann Niedzica & Czorsztyn, Glowacki Pieskowa Skala, 127 MP Pawel Filippi Nowy Wisnicz Castle, 1827 Ojcow Castle), six 49-70 MP 1870-1885 archival photographs by Ignacy Krieger (Wawel entrance, Dominican Church, Sukiennice, St. Catherine high altar) and Felix Bonfils (70 MP Egypt genre scene, 69 MP Daughter of Prince of Lebanon), four 1882-1884 Wikidata-linked Tygodnik Illustrowany front pages, and seven 1819-1870 scores by Franz Liszt, John Field (Concerto No. 6), Luigi Truzzi, Julian Wieniawski, Maria Szymanowska (1819 Caprice dedicated to John Field), and Henryk Wieniawski (1868 Faust Fantasy Op. 20).",
+	"creator_death_years": {
+		"Eliusz Arystydes (ok. 117-ok. 190). Autor": 190,
+		"Niegoszewski, Stanisław (?-1599)": 1599,
+		"Szyrwid, Konstanty (ca 1579-1631)": 1631,
+		"Jaillot, Alexis Hubert (ca 1632-1712)": 1712,
+		"Bowen, Emanuel (ok. 1693-1767)": 1767,
+		"Valk, Gerard (ok. 1650-1726) Autor": 1726,
+		"Kitchin, Thomas (1719-1784)": 1784,
+		"Sandmann, Franz Joseph (1805-1856)": 1856,
+		"Głowacki, Jan Nepomucen (1802-1847)": 1847,
+		"Filippi, Paweł (1803-1860) Rysunki": 1860,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Field, John (1782-1837). Kompozytor": 1837,
+		"Truzzi, Luigi (1799-1864)": 1864,
+		"Wieniawski, Julian (1834-1912)": 1912,
+		"Szymanowska, Maria (1789-1831)": 1831,
+		"Wieniawski, Henryk (1835-1880)": 1880
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Aelius Aristides - Logoi Aristeidou Orationes Aristidis Greek editio princeps title page (Florence Filippo Giunta 1517, Polona SD XVI.F.2048)",
+			"description_en": "22 May 1517 Florence Greek editio princeps title page of \"Logoi Aristeidou = Orationes Aristidis\" by Second Sophistic orator Publius Aelius Aristides (117–ca. 181), printed by Filippo Giunta; National Library of Poland.",
+			"categories": [
+				"1517 books",
+				"Aelius Aristides",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1517-05-22"
+		},
+		{
+			"seq": 3,
+			"stem": "Stanislaw Niegoszewski - Epigrammata Ioanni Kochanovio title page (Krakow Officina Lazari 1584, Polona)",
+			"description_en": "1584 Kraków title page of \"Stanislai Niegossevii ad illustrissimum et reverendissimum Petrum Miscovium... Epigrammata Ioanni Kochanovio\", Latin epigrams honoring Polish Renaissance poet Jan Kochanowski by Stanisław Niegoszewski (d. 1599), printed at the Lazarus Press; National Library of Poland.",
+			"categories": [
+				"1584 books",
+				"Jan Kochanowski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1584"
+		},
+		{
+			"seq": 5,
+			"stem": "Konstantinas Sirvydas - Dictionarium trium lingvarum Polish-Latin-Lithuanian dictionary title page (Vilnius 1677, Polona SD XVII.2.184)",
+			"description_en": "1677 Vilnius Jesuit Academy Press title page of \"Dictionarium trium lingvarum in usum studiosae iuventutis\" (the pioneering Polish–Latin–Lithuanian dictionary) by Jesuit lexicographer Konstantinas Sirvydas (Konstanty Szyrwid, ca. 1579–1631); National Library of Poland.",
+			"categories": [
+				"1677 books",
+				"Konstantinas Sirvydas",
+				"Dictionaries",
+				"National Library of Poland"
+			],
+			"date_override": "1677"
+		},
+		{
+			"seq": 7,
+			"stem": "Alexis Hubert Jaillot - Estats de la Couronne de Pologne 192 MP map (Amsterdam Pierre Mortier 1696, Polona ZZK 14 815)",
+			"description_en": "1696 Amsterdam 192.4-megapixel large engraved map \"Estats de la Couronne de Pologne, presenté à Monseigneur le Duc de Bourgogne\" by Alexis Hubert Jaillot (ca. 1632–1712), published by Pierre Mortier; National Library of Poland.",
+			"categories": [
+				"1696 maps",
+				"Old maps of Poland",
+				"Alexis-Hubert Jaillot",
+				"National Library of Poland"
+			],
+			"date_override": "1696"
+		},
+		{
+			"seq": 9,
+			"stem": "Antonio Zatta after Giovanni Antonio Rizzi Zannoni - La Capitanata Apulia 93 MP map (Venice 1785, Polona ZZK 22 726)",
+			"description_en": "1785 Venice 93.2-megapixel hand-colored engraved regional map \"La Capitanata: tratta dalle Carte del Sig.r Rizzi Zannoni\" depicting northern Apulia and the Gargano Peninsula in southern Italy, published by Antonio Zatta (1730–1804); National Library of Poland.",
+			"categories": [
+				"1785 maps",
+				"Old maps of Italy",
+				"Maps by Antonio Zatta",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Antonio Zatta (1730–1804) after Giovanni Antonio Rizzi Zannoni (1736–1814)",
+			"date_override": "1785",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Antonio Zatta after Giovanni Antonio Rizzi Zannoni - Abruzzo Ulteriore e Citeriore 92 MP map (Venice 1785, Polona ZZK 22 723)",
+			"description_en": "1785 Venice 92.3-megapixel hand-colored engraved regional map \"Abruzzo Ulteriore, e Citeriore: tratta dalle Carte del Sig.r Rizzi Zannoni\" depicting Abruzzo in central Italy, published by Antonio Zatta (1730–1804); National Library of Poland.",
+			"categories": [
+				"1785 maps",
+				"Old maps of Italy",
+				"Maps by Antonio Zatta",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Antonio Zatta (1730–1804) after Giovanni Antonio Rizzi Zannoni (1736–1814)",
+			"date_override": "1785",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Emanuel Bowen - A New and Accurate Map of the North East part of Germany with Breslau inset plan 61 MP map (London 1747, Polona ZZK 22 838)",
+			"description_en": "1747 London 60.8-megapixel engraved map \"A New & Accurate Map of the North East part of Germany\" featuring Brandenburg, Pomerania, Silesia, and a large inset fortification plan of Wrocław (Breslau), by Emanuel Bowen (ca. 1693–1767); National Library of Poland.",
+			"categories": [
+				"1747 maps",
+				"Old maps of Germany",
+				"Old maps of Wrocław",
+				"Maps by Emanuel Bowen",
+				"National Library of Poland"
+			],
+			"date_override": "1747"
+		},
+		{
+			"seq": 13,
+			"stem": "Gerard and Leonard Valk - Regnum Poloniae et Magnus Ducatus Lithuaniae 185 MP hand-colored map (Amsterdam ca. 1710, Polona ZZK 14 854)",
+			"description_en": "Ca. 1710 Amsterdam 185.4-megapixel hand-colored engraved map \"Regnum Poloniae divisum in Magnum Ducatum Lithuaniae, magnam parvamque Poloniam, Prussiam, Albam et Rubram Russiam\" by Gerard Valk (ca. 1650–1726) and Leonard Valk (1675–1755); National Library of Poland.",
+			"categories": [
+				"1710s maps",
+				"Old maps of Poland",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Gerard Valck",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1710"
+		},
+		{
+			"seq": 14,
+			"stem": "Thomas Kitchin - Poland Lithuania and Prussia from the latest authorities 32 MP map (London 1790-1795, Polona ZZK 23 096)",
+			"description_en": "1790–1795 London 31.5-megapixel engraved map \"Poland, Lithuania and Prussia from the latest authorities\" by British cartographer Thomas Kitchin (1719–1784) for William Guthrie's geographical grammar; National Library of Poland.",
+			"categories": [
+				"1790s maps",
+				"Old maps of Poland",
+				"Thomas Kitchin",
+				"National Library of Poland"
+			],
+			"date_override": "1790-1795"
+		},
+		{
+			"seq": 15,
+			"stem": "Franz Joseph Sandmann - Widok zamku Niedzicy i zamku Czorsztyna 51 MP lithograph (Vienna Johann Rauh 1830-1850, Polona BJ Graf. I. 5705)",
+			"description_en": "1830–1850 Vienna 51.3-megapixel Romantic landscape lithograph \"Widok zamku Niedzicy i zamku Czorsztyna\" depicting Niedzica and Czorsztyn Castles overlooking the Dunajec River in the Pieniny Mountains, by Franz Joseph Sandmann (1805–1856); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Niedzica Castle",
+				"Czorsztyn Castle",
+				"Franz Xaver Sandmann",
+				"19th-century lithographs"
+			],
+			"date_override": "1830-1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Nepomucen Glowacki - Widok Zamku Pieskowa Skala watercolor drawing (1824, Polona R.90)",
+			"description_en": "30 July 1824 Romantic watercolor and gouache landscape drawing \"W Obwodzie Olkuskim Widok Zamku Pieskowa Skała\" depicting Pieskowa Skała Castle in the Prądnik Valley, by Polish landscape painter Jan Nepomucen Głowacki (1802–1847); National Library of Poland.",
+			"categories": [
+				"Pieskowa Skała Castle",
+				"Jan Nepomucen Głowacki",
+				"1824 paintings",
+				"National Library of Poland"
+			],
+			"date_override": "1824-07-30",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 17,
+			"stem": "Pawel Filippi - Zamek w Wisniczu Nowy Wisnicz Castle 127 MP watercolor drawing (1840-1845, Polona R.338-III)",
+			"description_en": "1840–1845 127.1-megapixel watercolor architectural drawing of the Renaissance fortified castle in Nowy Wiśnicz, by Paweł Filippi (1803–1860); National Library of Poland.",
+			"categories": [
+				"Nowy Wiśnicz Castle",
+				"1840s drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1840-1845",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "After Jozef Sonntag - Widok zamku w Ojcowie Ojcow Castle lithograph (1827, Polona G.11441-I)",
+			"description_en": "1827 15.9-megapixel Romantic landscape lithograph \"Widok zamku w Ojcowie\" depicting Ojców Castle ruins in the Prądnik Valley, after Józef Sonntag (1784–1834); National Library of Poland.",
+			"categories": [
+				"Ojców Castle",
+				"1827 prints",
+				"National Library of Poland"
+			],
+			"author_override": "After Józef Sonntag (1784–1834)",
+			"date_override": "1827",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Ignacy Krieger - Wejscie na Wawel Entrance to Wawel Hill Krakow 49 MP photograph (Krakow ca. 1870, Polona F.17824-AFF.III-42)",
+			"description_en": "Ca. 1870 Kraków 48.8-megapixel architectural albumen photograph \"Wejście na Wawel\" depicting the approach and defensive towers of Wawel Castle and Cathedral, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel",
+				"Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Ignacy Krieger - Kosciol XX. Dominikanow Holy Trinity Basilica Krakow 49 MP photograph (Krakow ca. 1880, Polona F.17809-AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel architectural albumen photograph \"Kościół XX. Dominikanów\" depicting the Gothic brick facade of the Basilica of the Holy Trinity (Dominican Church) in Kraków, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - Street genre scene in Egypt 70 MP albumen photograph (ca. 1875, Polona F.20409-AFF.III-54)",
+			"description_en": "Ca. 1875 70.0-megapixel albumen photograph depicting an everyday street genre scene in Egypt (two figures by a shaded stall), photographed by pioneering Middle East photographer Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"1870s photographs of Egypt",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Felix Bonfils - Portrait of a Lebanese noblewoman in traditional dress 69 MP albumen photograph (ca. 1880, Polona F.20407-AFF.III-54)",
+			"description_en": "Ca. 1880 68.6-megapixel albumen studio portrait of a Lebanese woman (cataloged as \"Portret córki księcia Libanu\") wearing embroidered traditional dress and coin necklace, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"19th-century photographs of Lebanon",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Ignacy Krieger - Sukiennice Krakow Cloth Hall south side 51 MP photograph (Krakow ca. 1880, Polona F.73011-IV)",
+			"description_en": "Ca. 1880 Kraków 51.2-megapixel architectural albumen photograph \"Sukiennice (strona południowa)\" depicting the Renaissance Kraków Cloth Hall on the Main Market Square, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Sukiennice",
+				"Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Ignacy Krieger - High altar of St. Catherine Church in Kazimierz Krakow 51 MP photograph (Krakow ca. 1885, Polona F.73013-IV)",
+			"description_en": "Ca. 1885 Kraków 51.0-megapixel interior architectural albumen photograph \"Wielki ołtarz w kościele św. Katarzyny\" depicting the Baroque high altar of St. Catherine of Alexandria Church in Kazimierz, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 3 No. 63 - 15 March 1884 illustrated front page (Warsaw 1884, Polona mf. 33541)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 3, No. 63, 15 March 1884), featuring a wood-engraved portrait of Polish pianist Natalia Janotha; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1884-03-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 14 No. 351 - 16 September 1882 illustrated front page (Warsaw 1882, Polona mf. 33000)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 14, No. 351, 16 September 1882), featuring a wood-engraved portrait of Zygmunt Sarnecki; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1882 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1882-09-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 14 No. 361 - 25 November 1882 illustrated front page (Warsaw 1882, Polona mf. 33000)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 14, No. 361, 25 November 1882), featuring a front-page wood-engraved interior genre scene; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1882 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1882-11-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 13 No. 324 - 11 March 1882 illustrated front page (Warsaw 1882, Polona mf. 32999)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 13, No. 324, 11 March 1882), featuring a wood engraving of the Town Hall in Sandomierz; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Sandomierz",
+				"1882 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1882-03-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt after Giacomo Meyerbeer - Illustrations du Prophete No. 3 title page (Leipzig Breitkopf & Hartel ca. 1870, Polona Mus.III.91.472)",
+			"description_en": "Ca. 1870 Leipzig title page of \"Illustrations du Prophète de Giacomo Meyerbeer, No. 3: Pastorale, Appel aux armes\" (S. 414) for piano by Franz Liszt (1811–1886), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Le prophète",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "John Field - Piano Concerto No. 6 Clarinet in C engraved part (Paris M. Schlesinger ca. 1824, Polona Mus.III.83.748 Cim.)",
+			"description_en": "Ca. 1824 Paris 20.9-megapixel early engraved orchestral Clarinet in C part of Piano Concerto No. 6 in C major (H. 49) by Irish composer John Field (1782–1837), published by Maurice Schlesinger; National Library of Poland.",
+			"categories": [
+				"John Field (composer)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1824"
+		},
+		{
+			"seq": 36,
+			"stem": "Luigi Truzzi after Giacomo Meyerbeer and Carl Czerny - Scherzo brillante Op. 25 opening page (Milan G. Canti 1837, Polona Mus.III.162.078 Cim.)",
+			"description_en": "Ca. 1837 Milan engraved opening page of \"Meyerbeer e Czerny: Scherzo brillante, Opera 25\" for piano by Italian composer Luigi Truzzi (1799–1864), published by Giovanni Canti; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 37,
+			"stem": "Luigi Truzzi after Giacomo Meyerbeer and Carl Czerny - Divertimento Op. 24 opening page (Milan G. Canti 1837, Polona Mus.III.162.077 Cim.)",
+			"description_en": "Ca. 1837 Milan engraved opening page of \"Meyerbeer e Czerny: Divertimento, Opera 24\" for piano by Luigi Truzzi (1799–1864), published by Giovanni Canti; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 38,
+			"stem": "Julian Wieniawski - Souvenir de Lublin mazure et polka dedicated to Henryk and Jozef Wieniawski title page (Warsaw ca. 1860, Polona Mus.III.110.017 Cim.)",
+			"description_en": "Ca. 1860 Warsaw 22.2-megapixel lithographed title page of \"Souvenir de Lublin: mazure et polka composées pour le piano et dédiées à ses chers frères Henri et Joseph\" by Julian Wieniawski (1834–1912), published by J. Müller; National Library of Poland.",
+			"categories": [
+				"Julian Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 39,
+			"stem": "Maria Szymanowska - Caprice sur la Romance de Joconde dedicated to John Field title page (Leipzig Breitkopf & Hartel 1819, Polona Mus.III.102.006 Cim.)",
+			"description_en": "1819 Leipzig calligraphic first-edition title page of \"Caprice sur la Romance de Joconde (Et l'on revient toujours) pour le Pianoforte, composé et dédié à Monsieur John Field par Mme Szymanowska née Wołowska\" by Maria Szymanowska (1789–1831), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Maria Agata Szymanowska",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 40,
+			"stem": "Henryk Wieniawski - Fantaisie brillante sur Faust de Gounod Op. 20 25 MP first-edition opening page (Leipzig Fr. Kistner 1868, Polona Mus.III.161.473)",
+			"description_en": "1868 Leipzig 24.8-megapixel first-edition engraved opening page of \"Fantaisie brillante sur des motifs de l'opéra Faust de Gounod, Op. 20\" by Polish violin virtuoso Henryk Wieniawski (1835–1880), published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Henryk Wieniawski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		}
+	]
+}
