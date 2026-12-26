@@ -1,0 +1,425 @@
+{
+	"batch": 144,
+	"summary_title": "Add Polona Batch 144 manifest and receipts",
+	"summary_body": "Includes six 1478-1498 incunabula highlighted by 1478 Strasbourg 44 MP Adolph Rusch Vincent of Beauvais Speculum doctrinale illuminated initial, 1494 Venice 48 MP Speculum historiale, 1481 Bologna 39 MP Antonio Andreas Scriptum in Artem veterem (Jagiellonian Library), 1495 Speyer Peter Drach illuminated Thesaurus Magistri Sententiarum, 1495 Strasbourg Georg Husner Speculum exemplorum, and 1498 Venice Matthaeus Silvaticus Liber pandectarum medicinae, five 34-171 MP maps (171 MP 1655 Nicolas Sanson Germano-Sarmatia, 143 MP 1741 Sanson Masovia & Podlachia, 1679 Frankfurt Polonia & Lithuania, 75 MP 1720 Henri Abraham Chatelain Atlas historique title, 1774 Robert de Vaugondy Volhynia & Podolia), seven 13-148 MP prints by Jan Feliks Piwarski (148 MP 1841 Warsaw Easter Market Baranki! Szynki!, 82 MP Hieronim Radomicki, 62 MP Lukasz Golebiowski, Jozef Chlopicki) and Jean-Pierre Norblin (1775 Mazeppa aetat. 70, 1777 turbaned man, 1787 Orlandini), four 55-58 MP ca. 1870 Giacomo Brogi Rome photographs (Michelangelo Moses in S. Pietro in Vincoli, Colosseum interior, Temple of Vesta, Arch of Titus), four 1863-1864 Wikidata-linked Tygodnik Illustrowany front pages, and seven 1829-1885 scores by Franz Liszt (1838 Mercadante Soirees italiennes), August Wilhelmj (Paganini Italienische Suite), Alexandre Goria (Flotow Martha), Franz Xaver Chotek (Mercadante Elena da Feltre), Charles Voss, Ernst Flugel (1880 gold/red Toccata Op. 31), and 1829 Warsaw Paganini Gallopada.",
+	"creator_death_years": {
+		"Matthaeus Silvaticus (1285-1342) Autor": 1342,
+		"Vincent de Beauvais (1190?-1264) Autor": 1264,
+		"Andres, Antonio (ok. 1280-ok. 1320)": 1320,
+		"Vincentius Bellovacensis": 1264,
+		"Châtelain, Henri Abraham (1684-1743) Autor": 1743,
+		"Sanson, Nicolas (1600-1667)": 1667,
+		"Robert de Vaugondy, Didier (1723-1786). Autor": 1786,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Norblin, Jan Piotr (1745-1830) Rytownik": 1830,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Goria, Alexandre Édouard (1823-1860)": 1860,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Wilhelmj, August (1845-1908)": 1908,
+		"Chotek, Franz Xaver (1800-1852)": 1852,
+		"Voss, Charles (1815-1882)": 1882,
+		"Flügel, Ernst (1844-1912). Kompozytor": 1912
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Matthaeus Silvaticus - Liber pandectarum medicinae incunabulum title page (Venice Bonetus Locatellus 1498, Polona mf. 93183)",
+			"description_en": "11 March 1498 Venice incunabulum title page of \"Liber pandectarum medicinae\" by medieval Italian physician and botanist Matthaeus Silvaticus (ca. 1285–1342), edited by Georgius de Ferrariis and printed by Bonetus Locatellus for Octavianus Scotus; National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Matthaeus Silvaticus",
+				"National Library of Poland"
+			],
+			"date_override": "1498-03-11"
+		},
+		{
+			"seq": 2,
+			"stem": "Vincent of Beauvais - Speculum doctrinale 44 MP illuminated folio incunabulum opening leaf (Strasbourg Adolph Rusch before 1478, Polona SD Inc.F.1533)",
+			"description_en": "Before 11 February 1478 Strasbourg 44.4-megapixel folio incunabulum opening leaf with hand-painted illuminated initial of \"Speculum doctrinale\" (part of the \"Speculum maius\" encyclopedia) by Dominican scholar Vincent of Beauvais (ca. 1190–1264), printed by Adolph Rusch (the R-Printer); National Library of Poland.",
+			"categories": [
+				"1478 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1478"
+		},
+		{
+			"seq": 4,
+			"stem": "Speculum exemplorum incunabulum title page (Strasbourg Georg Husner 1495, Polona SD Inc.F.1465)",
+			"description_en": "4 December 1495 Strasbourg 16.1-megapixel folio incunabulum title page of the medieval sermon exempla anthology \"Speculum exemplorum\", printed by Georg Husner (Printer of the 1483 Jordanus de Quedlinburg); National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (printed by Georg Husner)",
+			"date_override": "1495-12-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Antonio Andreas - Scriptum in Artem veterem et in Divisiones Boethii 39 MP incunabulum leaf (Bologna Petrus de Senis 1481, Polona BJ St. Dr. Inc. 1293 III)",
+			"description_en": "1481 Bologna 39.4-megapixel folio incunabulum opening leaf of \"Scriptum in Artem veterem et in Divisiones Boethii\" by Spanish Franciscan Scotist philosopher Antonio Andreas (Antonius Andreae, ca. 1280–ca. 1320), printed by Petrus de Senis; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1481 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1481"
+		},
+		{
+			"seq": 6,
+			"stem": "Thesaurus Magistri Sententiarum illuminated incunabulum leaf (Speyer Peter Drach 1495, Polona SD Inc.Qu.367)",
+			"description_en": "1495 Speyer quarto incunabulum opening leaf with hand-painted illuminated initial of \"Thesaurus Magistri Sententiarum\" (commentary anthology on Peter Lombard's Sentences), printed by Peter Drach; National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (printed by Peter Drach)",
+			"date_override": "1495",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Vincent of Beauvais - Speculum historiale 48 MP folio incunabulum leaf (Venice Hermann Liechtenstein 1494, Polona Inc.93.IV)",
+			"description_en": "5 September 1494 Venice 47.7-megapixel folio incunabulum leaf of \"Speculum historiale\" (historical encyclopedia forming part of the \"Speculum maius\") by Vincent of Beauvais (ca. 1190–1264), printed by Hermann Liechtenstein; Franciscan Library.",
+			"categories": [
+				"1494 books",
+				"Incunabula"
+			],
+			"date_override": "1494-09-05"
+		},
+		{
+			"seq": 8,
+			"stem": "Henri Abraham Chatelain - Atlas historique 75 MP Baroque engraved title page (Amsterdam 1720, Polona ZZK 0.2 996 a)",
+			"description_en": "1720 Amsterdam 75.1-megapixel Baroque engraved folio title page of \"Atlas historique, ou nouvelle introduction à l'histoire, à la chronologie & à la géographie ancienne & moderne\" by Henri Abraham Châtelain (1684–1743), with text by Nicolas Gueudeville and designs by Bernard Picart; National Library of Poland.",
+			"categories": [
+				"1720 books",
+				"1720 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1720"
+		},
+		{
+			"seq": 9,
+			"stem": "Nicolas Sanson - Germano-Sarmatia 171 MP historical map of ancient Central and Eastern Europe (Paris 1655, Polona ZZK 28 009)",
+			"description_en": "1655 Paris 170.9-megapixel hand-colored engraved historical map \"Germano-Sarmatia in qua Populi maiores Venedi, et Aestiaei, Peucini, et Bastarnae in minores Populos divisi\" by French cartographer Nicolas Sanson (1600–1667), engraved by Jean Somer Pruthenus; National Library of Poland.",
+			"categories": [
+				"1655 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1655"
+		},
+		{
+			"seq": 12,
+			"stem": "Nicolas Sanson - Polonia et Lithuania cum suis Palatinatibus 46 MP map (Frankfurt Johann David Zunner 1679, Polona ZZK 35 890)",
+			"description_en": "1679 Frankfurt am Main 46.3-megapixel engraved map \"Polonia & Lithuania cum suis Palatinatibus\" after Nicolas Sanson (1600–1667), published by Johann David Zunner; National Library of Poland.",
+			"categories": [
+				"1679 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1679"
+		},
+		{
+			"seq": 14,
+			"stem": "Didier Robert de Vaugondy - Partie orientale de La Russie Polonoise Volhynia and Podolia 34 MP map (Paris ca. 1774, Polona ZZK 4 967)",
+			"description_en": "Ca. 1774 Paris 34.0-megapixel hand-colored engraved map \"Partie orientale de La Russie Polonoise : où se trouvent La Basse Volhynie et La Basse Podolie\" by Didier Robert de Vaugondy (1723–1786) and Gilles Robert de Vaugondy (1688–1766); National Library of Poland.",
+			"categories": [
+				"1774 maps",
+				"Maps by Didier Robert de Vaugondy",
+				"Old maps of Ukraine",
+				"Volhynia",
+				"Podolia",
+				"National Library of Poland"
+			],
+			"date_override": "1774"
+		},
+		{
+			"seq": 15,
+			"stem": "Nicolas Sanson - Masovie Duche et Polaquie Palatinates of Czersk Bielsk and Plock 143 MP map (Paris Robert de Vaugondy 1741, Polona ZZK 52 373 A)",
+			"description_en": "1741 Paris 142.5-megapixel hand-colored engraved map \"Masovie Duché, et Polaquie : ou sont les Palatinats de Czersk, Bielsk, et Plocsko\" by Nicolas Sanson (1600–1667), engraved by Abraham Peyrounin and reissued by Gilles Robert de Vaugondy; National Library of Poland.",
+			"categories": [
+				"1741 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Poland",
+				"Duchy of Masovia",
+				"National Library of Poland"
+			],
+			"date_override": "1741"
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Feliks Piwarski - Portrait of Hieronim Radomicki 82 MP lithograph (1841, Polona G.14467 Sz.)",
+			"description_en": "1841 82.3-megapixel lithographic portrait of Polish magnate and Voivode of Inowrocław Hieronim Radomicki (1583–1652, aged 68) by Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Hieronim Radomicki",
+				"1841 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Feliks Piwarski - Portrait of General Jozef Chlopicki 29 MP print (ca. 1825-1850, Polona G.9695)",
+			"description_en": "Ca. 1825–1850 29.3-megapixel portrait print of Polish general and Dictator of the November Uprising Józef Chłopicki (1771–1854) by Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Józef Chłopicki",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1825-1850"
+		},
+		{
+			"seq": 18,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Head of a man in a white turban with pearls 21 MP etching (1777, Polona G.14347)",
+			"description_en": "1777 20.7-megapixel Rembrandt-inspired etching depicting the head of a bearded man wearing a white turban adorned with pearls, by Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1777 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Feliks Piwarski - Portrait of Polish historian Lukasz Golebiowski at age 74 62 MP zincograph (Warsaw 1849, Polona G.160 Sz.)",
+			"description_en": "1849 Warsaw 62.1-megapixel zincographic portrait \"Łukasz Gołębiowski w 74 roku życia\" of Polish historian, ethnographer, and librarian Łukasz Gołębiowski (1773–1849) by Jan Feliks Piwarski (1794–1859), printed at Cynkografia Banku Polskiego; National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Łukasz Gołębiowski",
+				"1849 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 20,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Mazeppa aetat. 70 portrait etching (1775, Polona G.1800)",
+			"description_en": "1775 26.9-megapixel etching \"Mazeppa aetat. 70\" depicting Cossack Hetman Ivan Mazepa at age 70 by Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1775 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1775"
+		},
+		{
+			"seq": 21,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Orlandini portrait etching (1787, Polona G.5779 I)",
+			"description_en": "1787 12.8-megapixel character portrait etching titled \"Orlandini\" by Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Feliks Piwarski - Baranki Szynki Holy Saturday Easter Market behind Iron Gate in Warsaw 148 MP zincograph (Warsaw 1841, Polona G.67009 III)",
+			"description_en": "1841 Warsaw 148.0-megapixel genre zincograph \"Baranki! Szynki! czyli targ Wielko Sobotni za Żelazną Bramą (w Warszawie)\" depicting the bustling Holy Saturday Easter market behind the Iron Gate in Warsaw, by Jan Feliks Piwarski (1794–1859), printed at Cynkografia Banku Polskiego; National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"1841 prints",
+				"Warsaw in art",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 24,
+			"stem": "Giacomo Brogi - Moses by Michelangelo in San Pietro in Vincoli Rome 58 MP archival photograph (ca. 1870, Polona F.12488 IV)",
+			"description_en": "Ca. 1870 57.6-megapixel archival albumen photograph \"Roma, Mosè di Michelangelo chiesa di S. Pietro in Vincoli\" by Italian photographer Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Giacomo Brogi - Colosseum interior entrance view Rome 56 MP archival photograph (ca. 1870, Polona F.12383 IV)",
+			"description_en": "Ca. 1870 56.3-megapixel archival albumen photograph \"Roma, Colosseo interno dell'ingresso\" showing the interior vaulted arcades of the Colosseum in Rome, by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Colosseum",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Giacomo Brogi - Temple of Hercules Victor Temple of Portunus and House of Cola di Rienzo Rome 55 MP photograph (ca. 1870, Polona F.12490 IV)",
+			"description_en": "Ca. 1870 54.6-megapixel archival albumen photograph \"Roma, Tempio di Vesta, Fortuna Virile e Casa di Cola da Rienzo\" showing the Forum Boarium monuments in Rome (Temple of Hercules Victor, Temple of Portunus, and Casa dei Crescenzi), by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Temple of Hercules Victor",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Giacomo Brogi - Arch of Titus south facade Rome 57 MP archival photograph (ca. 1870, Polona F.12385 IV)",
+			"description_en": "Ca. 1870 57.0-megapixel archival albumen photograph \"Roma, arco di Tito, lato meridionale per alto\" showing the Arch of Titus on the Via Sacra in Rome, by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Arch of Titus (Rome)",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Vol. 10 No. 275 31 December 1864 front page with wood-engraved portrait (Warsaw Jozef Unger 1864, Polona mf. 32899-275)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 10, No. 275 (31 December 1864), published in Warsaw by Józef Unger (1817–1874), featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1864-12-31",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Vol. 9 No. 243 21 May 1864 front page with wood-engraved illustration (Warsaw Jozef Unger 1864, Polona mf. 32898-243)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 9, No. 243 (21 May 1864), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1864-05-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Vol. 10 No. 250 9 July 1864 front page with wood-engraved portrait (Warsaw Jozef Unger 1864, Polona mf. 32899-250)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 10, No. 250 (9 July 1864), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1864-07-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 8 No. 210 3 October 1863 front page with wood-engraved illustration (Warsaw Jozef Unger 1863, Polona mf. 32992-210)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 8, No. 210 (3 October 1863), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1863-10-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Alexandre Goria after Friedrich von Flotow - Reminiscences de Martha Op. 90 sheet music title page (Mainz B. Schott ca. 1860, Polona Mus.III.162.848)",
+			"description_en": "Ca. 1860 Mainz engraved sheet music title page of \"Réminiscences de Martha : opéra de Flotow : Fantaisie-caprice pour piano, op. 90\" by Alexandre Édouard Goria (1823–1860) on themes by Friedrich von Flotow (1812–1883), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Friedrich von Flotow",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Franz Liszt after Saverio Mercadante - Soirees italiennes No. 2 Il galop sheet music title page (Mainz B. Schott 1838, Polona Mus.III.80.672 Cim.)",
+			"description_en": "1838 Mainz early edition engraved title page of \"Soirées italiennes : six amusements sur des motifs de Mercadante, Nr 2 : Il galop\" for piano by Franz Liszt (1811–1886) on themes by Saverio Mercadante (1795–1870), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Saverio Mercadante",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 34,
+			"stem": "August Wilhelmj after Niccolo Paganini - Italienische Suite for violin 25 MP sheet music title page (Berlin Schlesinger 1885, Polona Mus.III.162.556)",
+			"description_en": "1885 Berlin 24.7-megapixel sheet music title page of \"Italienische Suite nach Nicolo Paganini für Violine mit Orchester oder Clavier-Begleitung\" by German violinist August Wilhelmj (1845–1908) after Niccolò Paganini (1782–1840), published by Schlesinger; National Library of Poland.",
+			"categories": [
+				"August Wilhelmj",
+				"Sheet music of Niccolò Paganini",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Xaver Chotek after Saverio Mercadante - Funftes Rondinetto on Elena da Feltre sheet music title page (Vienna Diabelli before 1843, Polona Mus.III.94.859)",
+			"description_en": "Pre-1843 Vienna engraved sheet music title page of \"Fünftes Rondinetto für das Piano-Forte zu 4 Händen über beliebte Motive aus der Oper: Elena da Feltre von Mercadante\" by Franz Xaver Chotek (1800–1852) after Saverio Mercadante (1795–1870), published by Anton Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Saverio Mercadante",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 36,
+			"stem": "Charles Voss after Niccolo Paganini - Le carneval de Venise piano capriccio opening page (Warsaw J. Kaufmann ca. 1870, Polona Mus.III.152.076)",
+			"description_en": "Ca. 1870 Warsaw 20.0-megapixel lithographed sheet music opening page of \"Le carneval de Venise : d'après Paganini : capriccio brillant pour le piano\" by Charles Voss (1815–1882) after Niccolò Paganini (1782–1840), published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Sheet music of Niccolò Paganini",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 37,
+			"stem": "Ernst Flugel - Toccata Op. 31 ornamental gold-and-red sheet music cover (Breslau J. Hainauer ca. 1880, Polona Mus.III.94.201)",
+			"description_en": "Ca. 1880 Breslau ornamental gold-and-red chromolithographed sheet music title cover of \"Toccata op. 31\" by German composer Ernst Flügel (1844–1912), published by Julius Hainauer; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Gallopada on themes from Niccolo Paganini concerto for piano and bell sheet music title page (Warsaw A. Brzezina 1829, Polona BJ Muz. 1251 III)",
+			"description_en": "1829 Warsaw early lithographed sheet music title page of \"Gallopada z tematów concertu kawalera Nicolo Paganini : ułożona na fortepian z towarzyszeniem dzwonka\", published during Paganini's historic 1829 Warsaw concert visit by A. Brzezina i Kompania; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Niccolò Paganini",
+				"Title pages of sheet music",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Anonymous arranger after Niccolò Paganini (1782–1840)",
+			"date_override": "1829",
+			"allow_anonymous_override": true
+		}
+	]
+}
