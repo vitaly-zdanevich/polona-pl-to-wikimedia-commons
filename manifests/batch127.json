@@ -1,0 +1,424 @@
+{
+	"batch": 127,
+	"summary_title": "Add Polona Batch 127 manifest and receipts",
+	"summary_body": "Includes 1498-1502 Basel Hugh of Saint-Cher Bible, ca. 1478 Cologne Low German Bible incunabulum, 1544 Leuven Damiao de Gois Aliquot opuscula (early printed Ethiopia and Lapland accounts), 1481 99 MP Biblia cum glossa ordinaria Part 4 (Jagiellonian Library), 9 February 1519 Prague Francysk Skaryna Biblia Ruska leaf, six 12-189 MP maps (189 MP 1677 Jan Amos Comenius/Visscher Moravia, 99 MP 1852 Heinrich Berghaus Brandenburg, 155 MP 1659 Frederick de Wit Denmark, 170 MP 1656 Kaspar Hennenberger Prussia, 1668 Speed/Keere Poland, 1850 Perthes European Turkey & Greece), 1842 Fonville Annonay, 1856 77 MP Maximilians-Getreidehalle Munich, 1826 St. Alexander Church Warsaw, 69 MP Lauvergne Dominican Square Krakow, 46 MP Firmin Gillot Pont Notre-Dame Paris, 81 MP Peschek Messina & Sorrento, Dietrich Lazienki, six verso-verified portraits by Melecjusz Dutkiewicz (incl. Helena Modrzejewska, Maurycy Zamoyski, August Potocki), Ignacy Krieger, Konrad Brandel, and Edward Trzemeski (linguist Stefan Ramult), 1877 Wikidata-linked Klosy No. 619 color scan, and seven Rossini, Liszt, Leybach, Jaell, Burgmuller, and Thalberg editions.",
+	"creator_death_years": {
+		"Góis, Damião de (1502-1574)": 1574,
+		"Komenský, Jan Amos (1592-1670)": 1670,
+		"Berghaus, Heinrich Karl Wilhelm (1797-1884)": 1884,
+		"Hennenberger, Kaspar (1529-1600). Autor": 1600,
+		"Fonville, Nicolas Victor (1805-1856). Rytownik": 1856,
+		"Lauvergne, Barthélémy (1805-1871). Rytownik": 1871,
+		"Gillot, Firmin (1820-1872) Rytownik": 1872,
+		"Peschek, Carl Justus Ludwig (1803-1847). Rytownik": 1847,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Dutkiewicz, Melecjusz (1836-1897)": 1897,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Rossini, Gioacchino (1792-1868). Kompozytor": 1868,
+		"Liszt, Ferenc (1811-1886) Kompozytor": 1886,
+		"Leybach, Ignace Xavier Joseph (1817-1891)": 1891,
+		"Jaëll, Alfred (1832-1882)": 1882,
+		"Burgmüller, Friedrich (1806-1874)": 1874,
+		"Thalberg, Sigismond (1812-1871)": 1871
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Hugh of Saint-Cher - Biblia Latina cum postillis incunabulum leaf (Basel Amerbach for Koberger 1498-1502, Polona SD Inc.F.1310a)",
+			"description_en": "1498–1502 Basel 18.9-megapixel folio incunabulum leaf of \"Biblia Latina cum postillis Hugonis de Sancto Charo\", printed by Johann Amerbach for Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1502 books",
+				"Incunabula",
+				"Latin Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Hugh of Saint-Cher (ca. 1190–1263), printed by Johann Amerbach",
+			"date_override": "1498-1502",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Low German Cologne Bible incunabulum glossed leaf (Cologne Heinrich Quentell ca. 1478, Polona SD Inc.Qu.272)",
+			"description_en": "Ca. 1478 Cologne Low German Bible incunabulum leaf (\"Biblia, in dialecto Germaniae inferioris, cum glossis secundum Postillam Nicolai de Lyra\"), printed by Heinrich Quentell; National Library of Poland.",
+			"categories": [
+				"1478 books",
+				"Incunabula",
+				"German Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Printed by Heinrich Quentell (Cologne, ca. 1478)",
+			"date_override": "ca. 1478",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Damiao de Gois - Aliquot opuscula Fides religio moresque Aethiopum and Lappiae descriptio title page (Leuven Rutger Rescius 1544, Polona SD Z.A.63)",
+			"description_en": "December 1544 Leuven title page of \"Damiani a Goes, equitis Lusitani, Aliquot opuscula\" containing Portuguese humanist Damião de Góis's (1502–1574) landmark early European accounts of Ethiopia (\"Fides, religio moresque Aethiopum\") and Sápmi/Lapland (\"Lappiae descriptio\"), printed by Rutger Rescius; National Library of Poland.",
+			"categories": [
+				"1544 books",
+				"Damião de Góis",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1544-12"
+		},
+		{
+			"seq": 4,
+			"stem": "Biblia cum glossa ordinaria Walafridi Strabonis Part 4 99 MP incunabulum leaf (1481, Polona BJ Inc. 2151)",
+			"description_en": "1481 98.9-megapixel folio incunabulum opening leaf of \"Biblia cum glossa ordinaria\" Part 4 with rubricated red initial B and marginal glosses; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1481 books",
+				"Incunabula",
+				"Latin Bibles",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Glossa ordinaria (Walahfrid Strabo and Anselm of Laon)",
+			"date_override": "1481",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Francysk Skaryna - Biblia Ruska Book of Judith Cyrillic printed leaf (Prague 9 February 1519, Polona mf. 94500)",
+			"description_en": "9 February 1519 Prague Cyrillic printed leaf from the Book of Judith (Chapter 13) in Francysk Skaryna's (ca. 1490–ca. 1540) \"Biblia Ruska\"—the landmark early Ruthenian/Belarusian Bible printed in Prague; National Library of Poland.",
+			"categories": [
+				"1519 books",
+				"Francysk Skaryna",
+				"National Library of Poland"
+			],
+			"author_override": "Francysk Skaryna (ca. 1490–ca. 1540)",
+			"date_override": "1519-02-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Adolf Stieler and Hermann Berghaus - Die europaeische Turkei Griechenland und die Ionischen Inseln 42 MP map (Gotha ca. 1850, Polona ZZK 23 016)",
+			"description_en": "Ca. 1850 Gotha 42.2-megapixel hand-colored engraved map \"Die europaeische Türkei, Griechenland und die Ionischen Inseln\" depicting the Ottoman Balkans, Greece, and the Ionian Islands from Stieler's Hand-Atlas, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Greece",
+				"Old maps of the Balkans",
+				"Maps by Adolf Stieler",
+				"National Library of Poland"
+			],
+			"author_override": "Adolf Stieler (1775–1836) and Hermann Berghaus (1828–1890)",
+			"date_override": "ca. 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Jan Amos Comenius published by Nicolaes Visscher - Moraviae nova et post omnes priores accuratissima delineatio 189 MP map (Amsterdam 1677, Polona ZZK 33 710)",
+			"description_en": "1677 Amsterdam 189.3-megapixel hand-colored engraved map \"Moraviae nova et post omnes priores accuratissima delineatio\" compiled by Czech educator and polymath Jan Amos Comenius (Komenský, 1592–1670), engraved by Abraham Goos and published by Nicolaes Visscher I, topped with four city panoramas (Polná, Olomouc, Brno, Znojmo); National Library of Poland.",
+			"categories": [
+				"1677 maps",
+				"Old maps of Moravia",
+				"Comenius",
+				"Maps by Nicolaes Visscher I",
+				"National Library of Poland"
+			],
+			"date_override": "1677"
+		},
+		{
+			"seq": 10,
+			"stem": "Heinrich Berghaus - Die Provinz Brandenburg 99 MP topographical map (Gotha Justus Perthes 1852, Polona ZZK 2 915)",
+			"description_en": "1852 Gotha 98.6-megapixel hand-colored engraved map \"Die Provinz Brandenburg: bestehend aus den Regierungsbezirken Potsdam und Frankfurt\" by German geographer Heinrich Berghaus (1797–1884), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1852 maps",
+				"Old maps of Brandenburg",
+				"Maps by Heinrich Berghaus",
+				"National Library of Poland"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 11,
+			"stem": "Frederick de Wit - Regni Daniae Accuratissima delineatio Kingdom of Denmark 155 MP map (Amsterdam 1659, Polona ZZK 14 565)",
+			"description_en": "1659 Amsterdam 155.0-megapixel hand-colored engraved map \"Regni Daniae Accuratissima delineatio\" depicting Denmark, Jutland, Zealand, Funen, and Scania by Frederick de Wit (1630–1706); National Library of Poland.",
+			"categories": [
+				"1659 maps",
+				"Old maps of Denmark",
+				"Frederick de Wit",
+				"National Library of Poland"
+			],
+			"author_override": "Frederick de Wit (1630–1706)",
+			"date_override": "1659",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "John Speed and Pieter van den Keere - Polonia miniature engraved map (London 1668, Polona ZZK 16 182)",
+			"description_en": "1668 London miniature engraved map \"Polonia\" after John Speed (1552–1629), engraved by Pieter van den Keere (1571–1646); National Library of Poland.",
+			"categories": [
+				"1668 maps",
+				"Old maps of Poland",
+				"Maps by John Speed",
+				"National Library of Poland"
+			],
+			"author_override": "After John Speed (1552–1629), engraved by Pieter van den Keere (1571–1646)",
+			"date_override": "1668",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Kaspar Hennenberger published by Claes Jansz. Visscher - Tabula Prussiae 170 MP hand-colored map (Amsterdam 1656, Polona ZZK 28 984)",
+			"description_en": "1656 Amsterdam 169.9-megapixel hand-colored engraved map \"Tabula Prussiae\" by Prussian cartographer Kaspar Hennenberger (1529–1600), engraved by Abraham Goos and published by Claes Jansz. Visscher; National Library of Poland.",
+			"categories": [
+				"1656 maps",
+				"Old maps of Prussia",
+				"Claes Jansz. Visscher",
+				"National Library of Poland"
+			],
+			"date_override": "1656"
+		},
+		{
+			"seq": 16,
+			"stem": "Nicolas-Victor Fonville - Vue d'Annonay prise de la route de Tournon Ardeche 49 MP lithograph (1842, Polona G.27545-I)",
+			"description_en": "1842 48.8-megapixel scenic lithograph \"Vue d'Annonay, prise de la route de Tournon\" from \"Galerie de l'Annonéen: Écho de l'Ardèche\" depicting Annonay in southeastern France, by Nicolas-Victor Fonville (1805–1856); National Library of Poland.",
+			"categories": [
+				"Annonay",
+				"1842 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1842",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 17,
+			"stem": "Die Maximilians-Getreidehalle in Munchen Schrannenhalle Munich 77 MP architectural engraving (1856, Polona G.69056-II)",
+			"description_en": "1856 77.4-megapixel architectural elevation and site-plan plate \"Die Maximilians-Getreidehalle in München : Ansicht des Mittelbaues und der beiden Pavillons\" depicting Munich's cast-iron and glass Schrannenhalle market hall; National Library of Poland.",
+			"categories": [
+				"Schrannenhalle (München)",
+				"Architectural drawings",
+				"1856 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (1856 German architectural engraver)",
+			"date_override": "1856",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Vue de l'Eglise de St. Alexandre a Varsovie St. Alexander's Church Warsaw engraving (1822-1826, Polona G.4170-I)",
+			"description_en": "1822–1826 panoramic architectural view \"Vue de l'Église de St. Alexandre à Varsovie\" depicting Chrystian Piotr Aigner's newly built neoclassical rotunda of St. Alexander's Church on Three Crosses Square in Warsaw; National Library of Poland.",
+			"categories": [
+				"Saint Alexander church in Warsaw",
+				"Warsaw in art",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (1822–1826)",
+			"date_override": "1822-1826",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Barthelemy Lauvergne - Vue de la Place des Dominicains a Cracovie Krakow 69 MP hand-colored lithograph (pre-1850, Polona G.62908-III)",
+			"description_en": "Pre-1850 68.8-megapixel hand-colored architectural lithograph \"Vue de la Place des Dominicains à Cracovie\" depicting the Dominican Basilica and All Saints' Square in Kraków, by French artist Barthélémy Lauvergne (1805–1871); National Library of Poland.",
+			"categories": [
+				"Kraków in art",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "before 1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Firmin Gillot after Charles Kreutzberger - Vue de la pompe du Pont Notre-Dame Paris 46 MP print (ca. 1850, Polona G.4474-I)",
+			"description_en": "Ca. 1850 45.8-megapixel architectural print \"Vue de la pompe du Pont Notre-Dame\" depicting the historic hydraulic pump house on Pont Notre-Dame over the Seine in Paris, by Firmin Gillot (1820–1872) after Charles Kreutzberger (1829–1909); National Library of Poland.",
+			"categories": [
+				"Pont Notre-Dame (Paris)",
+				"Paris in art",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "Carl Justus Ludwig Peschek - Harbor of Messina Sorrento Marina and Winter Landscape 81 MP triple engraving (1836, Polona G.11019-II)",
+			"description_en": "1836 81.2-megapixel triple-plate engraving sheet depicting the Harbor of Messina (after Johann Theodor Goldstein), Marina Piccola in Sorrento (after Ernst Ferdinand Oehme), and a Winter Landscape (after Heinrich Bürkel), engraved by Carl Justus Ludwig Peschek (1803–1847); National Library of Poland.",
+			"categories": [
+				"Messina in art",
+				"Sorrento in art",
+				"1836 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1836",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Friedrich Christoph Dietrich - Vue du Chateau et de l'Amphitheatre a Lazienki Warsaw 21 MP aquatint (1820, Polona G.4181-I)",
+			"description_en": "1820 21.2-megapixel aquatint \"Vue du Château et de l'Amphithéâtre à Łazienki\" depicting the Palace on the Isle and neoclassical Amphitheatre in Łazienki Park, Warsaw, by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Palace on the Water",
+				"Warsaw in art",
+				"1820 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1820",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Melecjusz Dutkiewicz - Child portrait of Count Maurycy Zamoyski (Warsaw ca. 1880, Polona F.13877)",
+			"description_en": "Ca. 1880 Warsaw cabinet portrait of young Count Maurycy Klemens Zamoyski (1871–1939), photographed by Melecjusz Dutkiewicz (1836–1897, \"ATELIER PHOTOGRAPHIQUE MELETIUS DUTKIEWICZ VARSOVIE\" recto and ornate medal verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Melecjusz Dutkiewicz",
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Melecjusz Dutkiewicz - Portrait of Count August Potocki holding top hat (Warsaw ca. 1880, Polona F.13871-AFF.I-12)",
+			"description_en": "Ca. 1880 Warsaw cabinet portrait of Count August Potocki holding a top hat, photographed by Melecjusz Dutkiewicz (1836–1897, \"MELETIUS DUTKIEWICZ VARSOVIE\" recto and medal verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Melecjusz Dutkiewicz",
+				"House of Potocki",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Melecjusz Dutkiewicz - Portrait of actress Helena Modrzejewska in fur hat (Warsaw ca. 1879, Polona F.3439)",
+			"description_en": "Ca. 1879 Warsaw cabinet portrait of famed Polish stage actress Helena Modrzejewska (Helena Modjeska, 1840–1909) wearing a fur-trimmed coat and hat, photographed by Melecjusz Dutkiewicz (1836–1897, \"M. DUTKIEWICZ WARSZAWA\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Melecjusz Dutkiewicz",
+				"Helena Modrzejewska",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1879"
+		},
+		{
+			"seq": 28,
+			"stem": "Ignacy Krieger - Oval cabinet portrait of an unidentified bearded gentleman (Krakow 1875-1880, Polona F.72943-G)",
+			"description_en": "1875–1880 Kraków 10.7-megapixel oval cabinet portrait of an unidentified gentleman, photographed by Ignacy Krieger (1820–1889, \"I. KRIEGER w KRAKOWIE\" recto and verso studio stamps verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1875-1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Konrad Brandel - Carte-de-visite portrait of a bearded gentleman (Warsaw ca. 1865, Polona F.119339-W)",
+			"description_en": "Ca. 1865 Warsaw carte-de-visite studio portrait of an unidentified bearded gentleman, photographed by Konrad Brandel (1838–1920, \"KONRAD BRANDEL WARSZAWA\" recto and ornate red verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Edward Trzemeski - Portrait of Kashubian linguist Stefan Ramult (Lviv 1879-1883, Polona F.119764-AFF.III-149)",
+			"description_en": "1879–1883 Lviv cabinet studio portrait of Polish linguist and pioneer Kashubian lexicographer Stefan Ramułt (1859–1913) wearing pince-nez glasses, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI WE LWOWIE\" recto and gold-stamped dark verso verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1879-1883"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 24 No. 619 - 10 May 1877 color-scanned front page (Warsaw 1877, Polona P.35004 A)",
+			"description_en": "24.8-megapixel color scan of the front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 24, No. 619, 10 May 1877), published by Salomon Lewental, featuring a medallion wood engraving of a sculpted head; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1877 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1877-05-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Gioachino Rossini - Duetto Perche mi guardi from Zelmira 28 MP score page (Milan Ricordi ca. 1830, Polona Mus.III.94.746)",
+			"description_en": "Ca. 1830 Milan 27.5-megapixel engraved opening music page of the duet \"Perché mi guardi\" from Gioachino Rossini's opera \"Zelmira\", published by Giovanni Ricordi; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 33,
+			"stem": "Franz Liszt after Franz Schubert - L'eloge des larmes Edition Jurgenson title page (Moscow ca. 1871, Polona Mus.III.88.389)",
+			"description_en": "Ca. 1871 Moscow 21.4-megapixel title page of \"Edition Jurgenson: Compositions Célèbres de Fr. Liszt\" featuring \"L'éloge des larmes (Lob der Thränen)\" after Franz Schubert, published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1871"
+		},
+		{
+			"seq": 34,
+			"stem": "Ignace Leybach after Vincenzo Bellini - Fantaisie brillante sur La Sonnambula Op. 27 title page (Mainz Schott 1852-1859, Polona Mus.III.78.727 Cim.)",
+			"description_en": "1852–1859 Mainz decorative title page of \"Fantaisie brillante sur La Sonnambula, opéra de Bellini, Op. 27\" by Ignace Xavier Joseph Leybach (1817–1891), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt after Giuseppe Verdi - Liszt-Verdi Album Concert Paraphrases title page (Leipzig Edition Peters 1880, Polona Mus.III.97.968)",
+			"description_en": "1880 Leipzig ornamental title page of \"Liszt-Verdi Album: Concert-Paraphrasen über Verdi's Rigoletto, Trovatore, Ernani für Pianoforte von Franz Liszt\", published by J. Schuberth & Co. / Edition Peters; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Giuseppe Verdi",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Alfred Jaell after Giuseppe Verdi - Rigoletto Illustrations Op. 18 title page (Leipzig Bartholf Senff 1850-1851, Polona Mus.III.78.731 Cim.)",
+			"description_en": "1850–1851 Leipzig ornamental title page of \"Rigoletto: Illustrations sur un motif de J. Verdi pour piano, Op. 18\" by Austrian pianist Alfred Jaëll (1832–1882), published by Bartholf Senff; National Library of Poland.",
+			"categories": [
+				"Rigoletto",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850-1851"
+		},
+		{
+			"seq": 37,
+			"stem": "Friedrich Burgmuller after Gioachino Rossini - Fantaisie Op. 96 No. 1 title page (Mainz Schott 1848, Polona Mus.III.129.252)",
+			"description_en": "1848 Mainz 24.8-megapixel title page of \"Fantaisie pour le piano sur une Cavatine favorite de G. Rossini, Op. 96 No. 1\" by German composer Friedrich Burgmüller (1806–1874), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Friedrich Burgmüller",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 38,
+			"stem": "Sigismond Thalberg after Gioachino Rossini - Divertissement sur les Soirees musicales Op. 18 30 MP title page (Mainz Schott ca. 1834, Polona Mus.III.153.824)",
+			"description_en": "Ca. 1834 Mainz 29.7-megapixel calligraphic title page of \"Divertissement pour le piano-forte sur les Soirées musicales de Rossini, Op. 18\" by virtuoso pianist Sigismond Thalberg (1812–1871), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1834"
+		}
+	]
+}
