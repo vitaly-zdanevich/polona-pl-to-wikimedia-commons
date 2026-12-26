@@ -1,0 +1,393 @@
+{
+	"batch": 125,
+	"summary_title": "Add Polona Batch 125 manifest and receipts",
+	"summary_body": "Highlighted by the 1564 Konigsberg 48 MP first printed Latin-Polish dictionary (Jan Maczynski Lexicon Latino-Polonicum, Jagiellonian Library) and 1771 102 MP Pierre Francois Tardieu panoramic engraving of Pont du Gard. Also includes ca. 1487 Cologne Bindus de Senis Aurea biblia incunabulum, seven 36-181 MP maps (181 MP Frederick de Wit/Covens & Mortier Poland, 150 MP 1750 De Wit Russian Empire, 156 MP 1819 St. Petersburg Russian General Staff Battle of the Pruth River 1711 plan, 1635 London Mercator Poland, and three 96-98 MP 1856-1857 Gotha Justus Perthes Stieler maps of Germany/Russia/Scandinavia), three 1837-1838 Karol Auer Galician lithographs (Rymanow, Uherce, Odrzykon Castle ruins), 73 MP Tirpenne/Lauvergne hand-colored Wawel Cathedral Krakow, 1844 Louis Francais environs of Paris, six verso-verified 1862-1889 photographs by Ignacy Krieger, Konrad Brandel, Giorgio Sommer (Naples Chiatamone/Castel dell'Ovo and St. Ferdinando), and Maksymilian Fajans (national mourning dress), four 1879 Wikidata-linked Tygodnik Illustrowany front pages, and five 1810-1870 Ferdinand Ries/Rossini, Charles Voss/Donizetti, Antoni Katski/Verdi, August Eberhard Muller/Czerny, and Chopin editions.",
+	"creator_death_years": {
+		"Mączyński, Jan (około 1515-około 1584)": 1584,
+		"Bindus de Senis (?-1390) Autor": 1390,
+		"Wit, Frederick de (1630-1706) Autor": 1706,
+		"Wit, Frederick de (1630-1706). Autor": 1706,
+		"Tardieu, Pierre François (1711-1771) Rytownik": 1771,
+		"Tirpenne, Jean Louis (1801-1867). Rytownik": 1867,
+		"Français, Louis (1814-1897) Rytownik": 1897,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Brandel, Konrad (1838-1920). Fotografie": 1920,
+		"Sommer, Giorgio (1834-1914)": 1914,
+		"Fajans, Maksymilian (1827-1890)": 1890,
+		"Ries, Ferdinand (1784-1838)": 1838,
+		"Voss, Charles (1815-1882) Kompozytor": 1882,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Müller, August Eberhard (1767-1817)": 1817,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan Maczynski - Lexicon Latino-Polonicum first printed Latin-Polish dictionary 48 MP opening leaf (Konigsberg Jan Daubmann 1564, Polona BJ Cam. B. XII. 22)",
+			"description_en": "1564 Königsberg 48.1-megapixel Renaissance opening leaf (\"Dictionarium Latino-Polonicum\") of Jan Mączyński's (ca. 1515–ca. 1584) \"Lexicon Latino-Polonicum\"—the first printed Latin–Polish dictionary—printed by Jan Daubmann; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1564 books",
+				"Polish dictionaries",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1564"
+		},
+		{
+			"seq": 3,
+			"stem": "Bindus de Senis - Aurea biblia sive Repertorium aureum Bibliorum incunabulum title page (Cologne Ludwig von Renchen ca. 1487, Polona SD Inc.Qu.84)",
+			"description_en": "Ca. 1487 Cologne incunabulum title page of \"Compendium Biblie quod et aureum alias Biblie Repertorium nuncupatur\" (Aurea biblia) by Augustinian scholar Bindus de Senis (d. 1390), printed by Ludwig von Renchen; National Library of Poland.",
+			"categories": [
+				"1487 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1487"
+		},
+		{
+			"seq": 8,
+			"stem": "Frederick de Wit and Covens & Mortier - Reipublicae et Status Generalis Poloniae 181 MP hand-colored map (Amsterdam ca. 1700, Polona ZZK 54 775 A)",
+			"description_en": "Ca. 1700 Amsterdam 181.4-megapixel richly hand-colored engraved map \"Reipublicae et Status Generalis Poloniae Nova Tabula\" by Frederick de Wit (1630–1706), published by Covens & Mortier; National Library of Poland.",
+			"categories": [
+				"1700 maps",
+				"Old maps of Poland",
+				"Frederick de Wit",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1700"
+		},
+		{
+			"seq": 9,
+			"stem": "Frederick de Wit and Covens & Mortier - Imperii Russici sive Moscoviae status generalis 150 MP map (Amsterdam 1750, Polona ZZK 9 432)",
+			"description_en": "1750 Amsterdam 149.9-megapixel engraved map \"Imperii Russici sive Moscoviae status generalis\" by Frederick de Wit (1630–1706) after Nicolaas Witsen (1641–1717), published by Johannes Covens & Cornelis Mortier; National Library of Poland.",
+			"categories": [
+				"1750 maps",
+				"Old maps of Russia",
+				"Frederick de Wit",
+				"National Library of Poland"
+			],
+			"date_override": "1750"
+		},
+		{
+			"seq": 10,
+			"stem": "Battle of the Pruth River 1711 bilingual Russian-French military plan 156 MP map (St. Petersburg 1819, Polona ZZK 1 833)",
+			"description_en": "1819 St. Petersburg 156.0-megapixel bilingual Russian and French military battle plan \"Планъ сраженію при Прутѣ = Plan de l'affaire du Pruth\" depicting Peter the Great's 1711 Pruth River Campaign against the Ottoman Empire, published by the Military Topography Office of the Russian General Staff for Dmitri Buturlin's military history; National Library of Poland.",
+			"categories": [
+				"1819 maps",
+				"Pruth River Campaign",
+				"National Library of Poland"
+			],
+			"author_override": "Russian General Staff Military Topography Office (1819)",
+			"date_override": "1819",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Gerardus Mercator - The Kingdome of Poland English Historia Mundi map leaf (London 1635, Polona ZZK 14 650)",
+			"description_en": "1635 London 36.4-megapixel engraved English-edition map leaf \"The Kingdome of Poland\" from Mercator's \"Historia Mundi\", printed by Thomas Cotes for Michael Sparke and Samuel Cartwright; National Library of Poland.",
+			"categories": [
+				"1635 maps",
+				"Old maps of Poland",
+				"Maps by Gerardus Mercator",
+				"National Library of Poland"
+			],
+			"author_override": "After Gerardus Mercator (1512–1594), printed by Thomas Cotes",
+			"date_override": "1635",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Adolf Stieler and Justus Perthes - Nord-Ostliches Deutschland 96 MP map (Gotha 1856, Polona ZZK 23 052)",
+			"description_en": "1856 Gotha 95.6-megapixel hand-colored engraved map \"Nord-Östliches Deutschland\" depicting Saxony, Brandenburg, Pomerania, Silesia, and Mecklenburg from Stieler's Hand-Atlas, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1856 maps",
+				"Old maps of Germany",
+				"Maps by Adolf Stieler",
+				"National Library of Poland"
+			],
+			"author_override": "Adolf Stieler (1775–1836), published by Justus Perthes",
+			"date_override": "1856",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Adolf Stieler and Justus Perthes - Europaeisches Russland auch Schweden und Norwegen 98 MP map (Gotha 1856, Polona ZZK 23 000)",
+			"description_en": "1856 Gotha 97.8-megapixel hand-colored engraved map \"Europaeisches Russland auch Schweden u. Norwegen\" from Stieler's Hand-Atlas, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1856 maps",
+				"Old maps of Russia",
+				"Old maps of Scandinavia",
+				"Maps by Adolf Stieler",
+				"National Library of Poland"
+			],
+			"author_override": "Adolf Stieler (1775–1836), published by Justus Perthes",
+			"date_override": "1856",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Adolf Stieler and Justus Perthes - Sudwestliches Deutschland Bayern Wurttemberg Baden Schweiz 97 MP map (Gotha 1857, Polona ZZK 23 063)",
+			"description_en": "1857 Gotha 96.8-megapixel hand-colored engraved map \"Südwestliches Deutschland, enth. Bayern, Würtemberg, Baden, Hohenzollern und Schweiz\" from Stieler's Hand-Atlas, engraved by Erich G. Edler and published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1857 maps",
+				"Old maps of Germany",
+				"Old maps of Switzerland",
+				"Maps by Adolf Stieler",
+				"National Library of Poland"
+			],
+			"author_override": "Adolf Stieler (1775–1836), published by Justus Perthes",
+			"date_override": "1857",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Karol Auer after Adam Gorczynski - Widok Rymanowa view of Rymanow 42 MP lithograph (Lviv Piotr Piller ca. 1837, Polona G.5432-I)",
+			"description_en": "Ca. 1837 Lviv 42.1-megapixel lithograph \"Widok Rymanowa w obwodzie Sanockim = Ansicht von Rymanów im Sanoker Kreise\" by Karol Auer after Adam Gorczyński (1805?–1876), published by Piotr Piller; National Library of Poland.",
+			"categories": [
+				"Karol Auer",
+				"Rymanów",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Karol Auer (active 1837–1858) after Adam Gorczyński (1805?–1876)",
+			"date_override": "ca. 1837",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Karol Auer after Teofil Zychowicz - Widok Uherec view of Uherce Mineralne 52 MP lithograph (Lviv Piotr Piller ca. 1837, Polona G.5437-I)",
+			"description_en": "Ca. 1837 Lviv 52.0-megapixel lithograph \"Widok Uherec w obwodzie Sanockim = Ansicht von Uherce im Sanoker Kreise\" depicting Uherce Mineralne in the Bieszczady foothills, lithographed by Karol Auer after Teofil Żychowicz and published by Piotr Piller; National Library of Poland.",
+			"categories": [
+				"Karol Auer",
+				"Uherce Mineralne",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Karol Auer (active 1837–1858), published by Piotr Piller",
+			"date_override": "ca. 1837",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Karol Auer after Adam Gorczynski - Zwaliska w Odrzykoniu Kamieniec Castle ruins 39 MP lithograph (Lviv Piotr Piller 1837-1838, Polona BJ Graf. I. 23245)",
+			"description_en": "1837–1838 Lviv 38.6-megapixel lithograph \"Zwaliska w Odrzykoniu, w obwodzie Jasielskim = Die Ruine in Odrzykoń im Jasloer Kreise\" depicting the cliffside ruins of Kamieniec Castle in Odrzykoń, lithographed by Karol Auer after Adam Gorczyński and published by Piotr Piller; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Karol Auer",
+				"Kamieniec Castle",
+				"1830s lithographs"
+			],
+			"author_override": "Karol Auer (active 1837–1858) after Adam Gorczyński (1805–1876)",
+			"date_override": "1837-1838",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Pierre Francois Tardieu - Vue orientale du Pont du Gard Roman aqueduct 102 MP panoramic engraving (pre-1771, Polona G.32079-WAF.349)",
+			"description_en": "Pre-1771 101.5-megapixel wide panoramic copper engraving \"Vue orientale du Pont du Gard\" depicting the ancient Roman three-tiered aqueduct bridge across the Gardon River in southern France, engraved by Pierre François Tardieu (1711–1771); National Library of Poland.",
+			"categories": [
+				"Pont du Gard",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "before 1771",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Jean Louis Tirpenne after Barthelemy Lauvergne - Vue de la cathedrale de Cracovie Wawel Cathedral 73 MP hand-colored lithograph (pre-1850, Polona G.62907-III)",
+			"description_en": "Pre-1850 73.0-megapixel hand-colored architectural lithograph \"Vue de la cathédrale de Cracovie\" depicting Wawel Cathedral and its towers in Kraków, lithographed by Jean Louis Tirpenne (1801–1867) after Barthélémy Lauvergne (1805–1871); National Library of Poland.",
+			"categories": [
+				"Wawel Cathedral in art",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "before 1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Louis Francais - Vue prise aux environs de Paris woodland landscape 37 MP lithograph (Paris 1844, Polona G.4447-I)",
+			"description_en": "1844 Paris 36.8-megapixel Barbizon-school woodland lithograph \"Vue prise aux environs de Paris\" by French landscape artist François-Louis Français (1814–1897); National Library of Poland.",
+			"categories": [
+				"François-Louis Français",
+				"1844 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1844",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Ignacy Krieger - Child portrait of Filip Iwanowski (Krakow 1865, Polona F.120921-AFF.III-151)",
+			"description_en": "1865 Kraków full-length carte-de-visite portrait of young Filip Iwanowski leaning against a balustrade, photographed by Ignacy Krieger (1820–1889, Kraków Main Square green ornate verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"1865 portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Konrad Brandel - Portrait of an unidentified bearded man 14 MP cabinet photograph (Warsaw 1880-1889, Polona F.29910-W)",
+			"description_en": "1880–1889 Warsaw 14.0-megapixel cabinet studio portrait of an unidentified bearded gentleman, photographed by Konrad Brandel (1838–1920, \"Brandel WARSZAWA Nowy Świat 59\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1889"
+		},
+		{
+			"seq": 26,
+			"stem": "Konrad Brandel - Profile portrait of an unidentified woman 14 MP cabinet photograph (Warsaw 1865-1870, Polona F.29909-W)",
+			"description_en": "1865–1870 Warsaw 13.6-megapixel studio profile portrait of an unidentified woman wearing a lace bonnet, photographed by Konrad Brandel (1838–1920, \"K. BRANDEL i Spa W WARSZAWIE Nowy Świat 1249\" verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1865-1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Giorgio Sommer - Chiatamone e Castello dell'Ovo Napoli albumen photograph (Naples ca. 1865, Polona F.80732-W)",
+			"description_en": "Ca. 1865 Naples albumen view photograph \"Chiatamone e Castello dell'Ovo (Napoli)\" showing the seafront promenade and Castel dell'Ovo, photographed by Giorgio Sommer (1834–1914, \"GEORGES SOMMER Photographe NAPLES\" medal verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Giorgio Sommer",
+				"Castel dell'Ovo (Naples)",
+				"Naples in the 1860s",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 29,
+			"stem": "Giorgio Sommer - Piazza San Ferdinando Napoli albumen photograph (Naples ca. 1865, Polona F.80726-W)",
+			"description_en": "Ca. 1865 Naples albumen urban photograph \"St. Ferdinando (Napoli)\" depicting bustling Piazza San Ferdinando (now Piazza Trieste e Trento), photographed by Giorgio Sommer (1834–1914, \"GEORGES SOMMER Photographe NAPLES\" medal verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Giorgio Sommer",
+				"Naples in the 1860s",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Maksymilian Fajans - Woman in Polish national mourning dress with boy (Warsaw 1862-1868, Polona F.2801-W)",
+			"description_en": "1862–1868 Warsaw albumen studio portrait of a woman in patriotic black Polish national mourning dress (żałoba narodowa) with a boy wearing a czamara tunic, photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE Ulica Długa N° 550\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1862-1868"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 7 No. 172 - 12 April 1879 illustrated front page (Warsaw 1879, Polona mf. 33417)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 7, No. 172, 12 April 1879), published by Józef Unger, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1879 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1879-04-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 8 No. 194 - 13 September 1879 illustrated front page (Warsaw 1879, Polona mf. 33418)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 8, No. 194, 13 September 1879), published by Józef Unger, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1879 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1879-09-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 8 No. 208 - 20 December 1879 Christmas front page (Warsaw 1879, Polona mf. 33418)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 8, No. 208, 20 December 1879), published by Józef Unger, featuring a Christmas Adoration of the Shepherds wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1879 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1879-12-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 7 No. 161 - 25 January 1879 illustrated front page (Warsaw 1879, Polona mf. 33417)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 7, No. 161, 25 January 1879), published by Józef Unger, featuring a historic wood-engraved portrait of Queen Jadwiga; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1879 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1879-01-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Ferdinand Ries after Gioachino Rossini - Polonaise de l'opera Tancred Op. 104 No. 1 title page (Warsaw F. Klukowski 1823, Polona Mus.II.28.879 Cim.)",
+			"description_en": "1823 Warsaw calligraphic engraved title page of \"Polonaise de l'opéra Tancred de Rossini arrangée pour le Piano-Forte par Ferd. Ries, Oeuv. 104 No. 1\" by Ferdinand Ries (1784–1838), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Ferdinand Ries",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1823"
+		},
+		{
+			"seq": 36,
+			"stem": "Charles Voss after Gaetano Donizetti - Grande Fantaisie sur Belisario et Elisire d'Amore Op. 77 title page (Berlin Bote & Bock 1847, Polona Mus.III.94.371)",
+			"description_en": "1847 Berlin 21.8-megapixel ornamental lithographic title page of \"Grande Fantaisie sur Belisario et Elisire d'Amore, Opéras de Donizetti, pour le piano, Oeuv. 77\" by Charles Voss (1815–1882), dedicated to Marie Pleyel and published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 38,
+			"stem": "Antoni Katski after Giuseppe Verdi - Grande fantaisie sur Il Trovatore Op. 157 23 MP ornamental title page (Berlin Bote & Bock 1856-1857, Polona Mus.III.153.989)",
+			"description_en": "1856–1857 Berlin 23.1-megapixel ornate lithographic title page of \"Grande fantaisie sur l'opéra de Verdi Il Trovatore, Op. 157\" by Polish pianist-composer Antoni Kątski (Antoine de Kontski, 1817–1899), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Il trovatore",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1856-1857"
+		},
+		{
+			"seq": 39,
+			"stem": "August Eberhard Muller and Carl Czerny - Grosse Fortepiano-Schule 8th edition title page (Leipzig C. F. Peters ca. 1810, Polona Mus.I.4600 Cim.)",
+			"description_en": "Early 19th-century Leipzig calligraphic title page of \"Grosse Fortepiano-Schule von Aug. Eberh. Müller, 8. Auflage... versehen von Carl Czerny\" by August Eberhard Müller (1767–1817) and Carl Czerny (1791–1857), published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Carl Czerny",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1810"
+		},
+		{
+			"seq": 40,
+			"stem": "Frederic Chopin - Oeuvres de Fr. Chopin Tome VI illustrated title page (Warsaw Gebethner & Wolff ca. 1870, Polona Mus.III.108.464-6)",
+			"description_en": "Ca. 1870 Warsaw 22.9-megapixel illustrated medallion portrait title page of \"Oeuvres de Fr. Chopin, Tome VI\" (Waltzes), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
