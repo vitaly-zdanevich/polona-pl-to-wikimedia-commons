@@ -1,0 +1,396 @@
+{
+	"batch": 110,
+	"summary_title": "Add Polona Batch 110 manifest and receipts",
+	"summary_body": "Includes 1544 Paris Robert Estienne Greek editio princeps of Eusebius Ecclesiasticae historiae, 1615 Konigsberg Polish translation of Johannes Bugenhagen, 1592 Zerbst 41 MP Caspar Schutz first edition Historia Rerum Prussicarum (Czartoryski Library), 1596 Frankfurt Theodor de Bry Pannoniae Historia Chronologica engraved portrait title page (Czartoryski Library), three 30-190 MP 1645-1670 maps by Guillaume Le Vasseur de Beauplan/Blaeu (190 MP Kyiv Palatinate Ukraine), Kaspar Hennenberger/Blaeu (162 MP Prussia), and Olof Hansson Ornehufvud/Janssonius (Gdansk-Elblag Vistula Delta), 1862 74 MP Brunet-Debaines St-Germain-en-Laye, 1846 54 MP Carl August Richter Pulawy Palace, 1802 Pierre-Gabriel Berthault Favras before Notre-Dame, 1798 48 MP Ivan Kolpakov Castrum Doloris of King Stanislaw August at the Marble Palace St. Petersburg, 1838 52 MP Antoni Oleszczynski St. Elizabeth at Wartburg, 1673 Israel Silvestre Tuileries Gardens, 1837 45 MP Karol Auer St. George Cathedral Lviv, six verso-verified 1860-1867 Karol Beyer Warsaw portraits (incl. Superintendent Jozef Spleszynski, January Uprising patriotic mourning dress portrait, and 11 MP Father Joachim Juwenalis), four 1867-1868 Wikidata-linked Klosy front pages, 1882 24 MP Johannes Brahms Piano Concerto No. 2 Op. 83 first-edition full score title page, two Handel editions (incl. 1814 Alexanders Fest arr. Mozart), and three 1845-1879 Felix Mendelssohn editions.",
+	"creator_death_years": {
+		"Euzebiusz z Cezarei (263?-339) Autor": 339,
+		"Bugenhagen, Johann (1485-1558)": 1558,
+		"Schütz, Caspar (ca 1540-1594)": 1594,
+		"Beauplan, Guillaume le Vasseur de (ok. 1600-1675) Autor": 1675,
+		"Hennenberger, Kaspar (1529-1600) Autor": 1600,
+		"Örnehufvud, Olof Hansson (1600-1644)": 1644,
+		"Brunet-Debaines, Alfred-Louis (1845-1939). Rytownik": 1939,
+		"Richter, Carl August (1770-1848) Artysta": 1848,
+		"Berthault, Pierre Gabriel (1737-1831). Rytownik": 1831,
+		"Oleszczyński, Antoni (1794-1879). Rytownik": 1879,
+		"Silvestre, Israël (1621-1691) Rytownik": 1691,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Händel, Georg Friedrich (1685-1759)": 1759,
+		"Mendelssohn-Bartholdy, Felix (1809-1847)": 1847,
+		"Brahms, Johannes (1833-1897). Kompozytor": 1897
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Eusebius of Caesarea - Ecclesiasticae historiae Greek editio princeps 23 MP title page with Robert Estienne olive tree printer mark (Paris Robert Estienne 30 June 1544, Polona SD Z.A.137)",
+			"description_en": "30 June 1544 Parisian 22.8-megapixel Greek editio princeps title page (printed by royal printer Robert Estienne / Stephanus with his olive-tree device) of Eusebius of Caesarea's (ca. 263–339) \"Ecclesiasticae historiae\" and \"De vita Constantini\" together with Socrates Scholasticus, Sozomen, Theodoret, and Evagrius; National Library of Poland.",
+			"categories": [
+				"1544 books",
+				"Robert Estienne",
+				"Eusebius of Caesarea",
+				"National Library of Poland"
+			],
+			"date_override": "30 June 1544"
+		},
+		{
+			"seq": 3,
+			"stem": "Johannes Bugenhagen - Historia o zburzeniu placzliwym miasta Jeruzalem Old Polish Renaissance title page (Konigsberg Jan Fabricius 1615, Polona mf. B3427)",
+			"description_en": "1615 Königsberg ornamental-border Old Polish printed title page (printed by Jan Fabricius) of Lutheran reformer Johannes Bugenhagen's (1485–1558) account of the 70 CE Siege and Destruction of Jerusalem; National Library of Poland.",
+			"categories": [
+				"1615 books",
+				"Johannes Bugenhagen",
+				"National Library of Poland"
+			],
+			"date_override": "1615"
+		},
+		{
+			"seq": 4,
+			"stem": "Caspar Schutz - Historia Rerum Prussicarum first edition 41 MP two-color Renaissance title page (Zerbst Bonaventura Schmidt 1592, Polona 6 III Cim)",
+			"description_en": "1592 Zerbst 41.1-megapixel two-color red-and-black first-edition folio title page (printed by Bonaventura Schmidt) of Danzig secretary Caspar Schütz's (ca. 1540–1594) monumental chronicle \"Historia Rerum Prussicarum\"; Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"1592 books",
+				"History of Prussia",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1592"
+		},
+		{
+			"seq": 5,
+			"stem": "Johann Adam Lonicer engraved by Theodor de Bry - Pannoniae Historia Chronologica Hungarian and Transylvanian rulers portrait title page 20 MP (Frankfurt am Main 1596, Polona 2418 II Cim)",
+			"description_en": "1596 Frankfurt am Main 19.9-megapixel copperplate portrait-medallion title page (engraved and published by Theodor de Bry, 1528–1598) for Johann Adam Lonicer's \"Pannoniae Historia Chronologica\" chronicling Hungary, Transylvania, and the Ottoman Wars; Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"1596 books",
+				"Theodor de Bry",
+				"History of Hungary",
+				"Czartoryski Library in Kraków"
+			],
+			"author_override": "Johann Adam Lonicer and Theodor de Bry (1528–1598)",
+			"date_override": "1596",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Guillaume Le Vasseur de Beauplan published by Joan Blaeu - Ukrainae pars quae Kiovia palatinatus vulgo dicitur Kyiv Palatinate Ukraine 190 MP hand-colored map (Amsterdam ca. 1670, Polona ZZK 1 547)",
+			"description_en": "Ca. 1670 Amsterdam 189.8-megapixel richly hand-colored Baroque copperplate map \"Ukrainae pars quae Kiovia palatinatus vulgo dicitur\" depicting the Kyiv Voivodeship along the Dnieper River in Ukraine, surveyed by Guillaume Le Vasseur de Beauplan (ca. 1600–1675) and published by Joan Blaeu; National Library of Poland.",
+			"categories": [
+				"1670s maps",
+				"Joan Blaeu",
+				"Old maps of Ukraine",
+				"Old maps of Kyiv",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1670"
+		},
+		{
+			"seq": 9,
+			"stem": "Kaspar Hennenberger published by Willem Blaeu - Prussiae nova tabula hand-colored Baroque map of Prussia and Gdansk 162 MP (Amsterdam 1630-1645, Polona ZZK 54 829 A)",
+			"description_en": "1630–1645 Amsterdam 161.6-megapixel richly hand-colored Dutch Golden Age copperplate map \"Prussiae nova tabula\" depicting Royal and Ducal Prussia (Gdańsk, Königsberg, Toruń, Elbląg), after Kaspar Hennenberger (1529–1600) and published by Willem Janszoon Blaeu; National Library of Poland.",
+			"categories": [
+				"Maps made in the 17th century",
+				"Willem Blaeu",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1630-1645"
+		},
+		{
+			"seq": 11,
+			"stem": "Olof Hansson Ornehufvud published by Johannes Janssonius - Tractuum Borussiae circa Gedanum et Elbingam Vistula Delta Gdansk and Elblag 30 MP map (Amsterdam 1645, Polona ZZK 9 368)",
+			"description_en": "1645 Amsterdam 30.3-megapixel copperplate map \"Tractuum Borussiae, circa Gedanum et Elbingam, ab incolis Werder appellati, cum adiuncta Neringia\" depicting the Vistula Delta (Żuławy), Vistula Spit, Gdańsk, and Elbląg, surveyed by Swedish military cartographer Olof Hansson Örnehufvud (1600–1644) and published by Johannes Janssonius; National Library of Poland.",
+			"categories": [
+				"1645 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"date_override": "1645"
+		},
+		{
+			"seq": 13,
+			"stem": "Alfred-Louis Brunet-Debaines after Eugene Millet - Chateau de Saint-Germain-en-Laye chapelle et cote sud en 1855 74 MP architectural etching (Paris 1862, Polona G.41409-II)",
+			"description_en": "1862 Parisian 73.6-megapixel architectural etching depicting the Royal Chapel and south facade of the Château de Saint-Germain-en-Laye in 1855 before Eugène Millet's restoration, etched by Alfred-Louis Brunet-Debaines (1845–1939); National Library of Poland.",
+			"categories": [
+				"Château de Saint-Germain-en-Laye",
+				"Alfred-Louis Brunet-Debaines",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1862"
+		},
+		{
+			"seq": 14,
+			"stem": "Carl August Richter after Joseph Richter - Vue du Chateau de Pulawy Czartoryski Palace courtyard 54 MP engraving (Warsaw Magnus 1828-1846, Polona T. XVIII-7374)",
+			"description_en": "1828–1846 Warsaw 53.5-megapixel architectural view \"Vue du Château de Puławy = Widok Pałacu w Puławach z strony Dziedzińca\" depicting the grand courtyard facade of the Czartoryski Palace in Puławy, by Carl August Richter (1770–1848) after Joseph Richter; Provincial Public Library in Lublin.",
+			"categories": [
+				"Czartoryski Palace in Puławy",
+				"Carl August Richter"
+			],
+			"use_artwork_template": true,
+			"date_override": "1828-1846"
+		},
+		{
+			"seq": 16,
+			"stem": "Pierre-Gabriel Berthault after Jean-Louis Prieur - Marquis de Favras faisant amende honorable devant Notre-Dame de Paris 1790 27 MP etching (Paris 1791-1802, Polona G.63665-II)",
+			"description_en": "1791–1802 Parisian 27.1-megapixel French Revolution historical etching depicting the Marquis de Favras performing public penance before Notre-Dame de Paris on 19 February 1790 (Tableaux historiques de la Révolution française), etched by Pierre-Gabriel Berthault (1737–1831) after Jean-Louis Prieur; National Library of Poland.",
+			"categories": [
+				"Pierre Gabriel Berthault",
+				"French Revolution",
+				"Cathédrale Notre-Dame de Paris in art",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1791-1802"
+		},
+		{
+			"seq": 17,
+			"stem": "Ivan Kolpakov after Vincenzo Brenna - Castrum Doloris of King Stanislaw August Poniatowski at the Marble Palace St. Petersburg 48 MP engraving (1798, Polona G.23328)",
+			"description_en": "1798 47.6-megapixel architectural funerary engraving \"Castrum Doloris érigé dans la salle du Palais de Marbre à St. Pétersbourg\" depicting the neoclassical funeral catafalque of the last Polish king Stanisław August Poniatowski inside the Marble Palace in Saint Petersburg, engraved by Ivan Kolpakov after Vincenzo Brenna (1745–1820) and Joseph Lapeine; National Library of Poland.",
+			"categories": [
+				"Stanislaus II August of Poland",
+				"Marble Palace",
+				"1798 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Ivan Kolpakov, after Vincenzo Brenna (1745–1820) and Joseph Lapeine (1759–1807)",
+			"date_override": "1798",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczynski - Sainte Elisabeth distribue des aumones au chateau de Wartbourg St. Elizabeth of Hungary 52 MP engraving (Paris ca. 1838, Polona G.50005-II)",
+			"description_en": "Ca. 1838 Parisian 51.9-megapixel ornate Romantic copperplate engraving \"Sainte Élisabeth distribue des aumônes à ses pauvres dans l'intérieur du château de Wartbourg\" depicting Saint Elizabeth of Hungary at Wartburg Castle, engraved by Polish master printmaker Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Elisabeth of Hungary, Landgravine of Thuringia",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1838"
+		},
+		{
+			"seq": 19,
+			"stem": "Israel Silvestre - Veue des Jardins du Palais des Thuilleries du coste du Cours de la Reyne Paris 1673 etching (1673, Polona G.45899)",
+			"description_en": "1673 French Baroque architectural etching \"Veüe des Jardins du Palais des Thuilleries, du costé du Cours de la Reyne\" depicting André Le Nôtre's formal parterres at the Tuileries Garden in Paris, by Israël Silvestre (1621–1691); National Library of Poland.",
+			"categories": [
+				"Israël Silvestre",
+				"Jardin des Tuileries",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1673"
+		},
+		{
+			"seq": 20,
+			"stem": "Karol Auer - Kosciol S. Jerzego we Lwowie St. George Cathedral in Lviv 45 MP lithograph (Lviv Piotr Piller 1837, Polona G.5617-I)",
+			"description_en": "1837 Lviv 45.1-megapixel panoramic architectural lithograph \"Kościół Ś. Jerzego we Lwowie = St. Georgs Kirche in Lemberg\" depicting the Rococo hilltop complex of St. George's Cathedral in Lviv, lithographed by Karol Auer and published by Piotr Piller (1801–1874); National Library of Poland.",
+			"categories": [
+				"Saint George cathedral, Lviv",
+				"Karol Auer",
+				"National Library of Poland"
+			],
+			"author_override": "Karol Auer (active 1837–1858), published by Piotr Piller",
+			"date_override": "1837",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Reformed Church Superintendent Jozef Spleszynski (Warsaw 1861-1863, Polona F.2874-W)",
+			"description_en": "1861–1863 Warsaw studio carte-de-visite albumen portrait of Polish Evangelical Reformed Church Superintendent Reverend Józef Spleszyński (1815–1879, inscribed on verso), photographed by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861-1863"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Studio oval albumen vignette portrait of Aleksander Preyss (Warsaw 1865-1867, Polona F.2871-W)",
+			"description_en": "1865–1867 Warsaw studio carte-de-visite albumen vignette portrait of Warsaw philanthropist Aleksander Preyss (inscribed 1867 on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1865-1867"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Aleksandra Mikhailovna Bogayevich (Warsaw ca. 1860, Polona F.27453-W)",
+			"description_en": "Ca. 1860 Warsaw studio carte-de-visite albumen vignette portrait of Aleksandra Mikhailovna Bogayevich (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Jan Popiel in top hat (Warsaw ante 1867, Polona F.2655)",
+			"description_en": "Pre-1867 Warsaw studio carte-de-visite albumen portrait of Jan Popiel wearing a top hat and overcoat from the Józef Ignacy Kraszewski collection (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1867"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of a Polish woman in January Uprising patriotic mourning dress (Warsaw 1861-1863, Polona F.2775)",
+			"description_en": "1861–1863 Warsaw studio carte-de-visite albumen portrait of an unidentified Polish woman wearing the iconic black-and-white patriotic mourning dress and ribboned cap of the January Uprising era, from the Kraszewski collection, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"January Uprising",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861-1863"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Studio albumen portrait of Capuchin friar Father Joachim Juwenalis 11 MP (Warsaw ca. 1861, Polona F.6757-AFF.I-3)",
+			"description_en": "Ca. 1861 Warsaw 11.3-megapixel studio albumen portrait of Capuchin friar Father Joachim Juwenalis in religious habit holding a book (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 6 No. 141 12 March 1868 front page with wood-engraved portrait 22 MP (Warsaw Salomon Lewental 1868, Polona mf. Klosy 1868-141)",
+			"description_en": "12 March 1868 Warsaw 22.2-megapixel front page of the Polish illustrated literary weekly \"Kłosy\" (Vol. 6, No. 141, published by Salomon Lewental); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1868)",
+			"date_override": "12 March 1868",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy Vol. 6 No. 147 23 April 1868 front page with castle landscape wood engraving 25 MP (Warsaw Salomon Lewental 1868, Polona P.35004 A-147)",
+			"description_en": "23 April 1868 Warsaw 24.6-megapixel front page of the Polish illustrated literary weekly \"Kłosy\" (Vol. 6, No. 147, published by Salomon Lewental), featuring a hilltop castle wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1868)",
+			"date_override": "23 April 1868",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 4 No. 102 12 June 1867 front page with triple medallion portrait wood engraving 14 MP (Warsaw Salomon Lewental 1867, Polona P.35004 A-102)",
+			"description_en": "12 June 1867 Warsaw 13.7-megapixel front page of the Polish illustrated literary weekly \"Kłosy\" (Vol. 4, No. 102, published by Salomon Lewental), featuring three oval portrait medallions; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1867)",
+			"date_override": "12 June 1867",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 5 No. 105 4 July 1867 front page with historical Renaissance portrait wood engraving 14 MP (Warsaw Salomon Lewental 1867, Polona P.35004 A-105)",
+			"description_en": "4 July 1867 Warsaw 14.4-megapixel front page of the Polish illustrated literary weekly \"Kłosy\" (Vol. 5, No. 105, published by Salomon Lewental); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1867)",
+			"date_override": "4 July 1867",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "George Frideric Handel edited by Friedrich Chrysander - Georg Friedrich Handels Werke Semele Deutsche Handelgesellschaft title page (Leipzig Breitkopf and Hartel 1860, Polona Mus.III.98.397-7)",
+			"description_en": "1860 Leipzig blackletter title page (published by Breitkopf & Härtel for the Deutsche Händelgesellschaft, edited by Friedrich Chrysander) for Volume 7 (\"Semele\", HWV 58) of George Frideric Handel's (1685–1759) complete works; National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Georg Friedrich Händel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 34,
+			"stem": "George Frideric Handel arranged by Wolfgang Amadeus Mozart - Alexanders Fest oder die Gewalt der Musik engraved title page (Leipzig C. F. Peters 1813-1814, Polona Mus.III.79.487 Cim.)",
+			"description_en": "1813–1814 Leipzig calligraphic engraved title page (published by C. F. Peters) for George Frideric Handel's (1685–1759) cantata \"Alexander's Feast\" (Alexanders Fest oder die Gewalt der Musik, HWV 75, text by John Dryden translated by Karl Wilhelm Ramler) in Wolfgang Amadeus Mozart's orchestration (K. 591); National Library of Poland.",
+			"categories": [
+				"1810s music",
+				"Georg Friedrich Händel",
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1813-1814"
+		},
+		{
+			"seq": 35,
+			"stem": "Felix Mendelssohn - Lied ohne Worte oeuvre posth. No. 2 Warsaw engraved piano score 23 MP (Warsaw J. Kaufmann 1870, Polona Mus.III.162.105 Cim.)",
+			"description_en": "1870 Warsaw 23.3-megapixel engraved piano score opening page (published by Józef Kaufmann) of Felix Mendelssohn-Bartholdy's (1809–1847) posthumous \"Lied ohne Worte\" (Song Without Words); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Felix Mendelssohn",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Johannes Brahms - Piano Concerto No. 2 in B-flat major Op. 83 first edition full orchestral score Partitur 24 MP title page (Berlin N. Simrock 1882, Polona Mus.III.125.578)",
+			"description_en": "1882 Berlin 23.6-megapixel lifetime first-edition full orchestral score (\"Partitur\") title page (published by N. Simrock) of Johannes Brahms's (1833–1897) \"Concert No. 2 für Pianoforte mit Begleitung des Orchesters, B-dur, Op. 83\", dedicated to his teacher Eduard Marxsen; National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Johannes Brahms",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 37,
+			"stem": "Felix Mendelssohn - Capriccio brillant pour le piano Op. 22 St. Petersburg lifetime 25 MP decorative title page (St. Petersburg Au Menestrel ca. 1845, Polona Mus.III.78.787 Cim.)",
+			"description_en": "Ca. 1845 Saint Petersburg 25.3-megapixel lifetime decorative lithographic title page (published by Au Ménestrel) of Felix Mendelssohn-Bartholdy's (1809–1847) \"Capriccio brillant pour le piano\", Op. 22; National Library of Poland.",
+			"categories": [
+				"1840s music",
+				"Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 38,
+			"stem": "Felix Mendelssohn - Kirchenmusik Op. 23 Collection Litolff full score title page (Braunschweig Henry Litolff 1874-1879, Polona Mus.II.27.622)",
+			"description_en": "1874–1879 Braunschweig decorative lithographic title page (Collection Litolff No. 929) for Felix Mendelssohn-Bartholdy's (1809–1847) \"Kirchenmusik für Chor und Solostimmen mit Orgel\", Op. 23; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1874-1879"
+		}
+	]
+}
