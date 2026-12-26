@@ -23,7 +23,7 @@ import wiki_zero_image_guard
 
 USER_AGENT = 'PolonaPreflightHelper/1.0 (https://commons.wikimedia.org/wiki/User:Vitaly_Zdanevich)'
 SOFT_REDIRECT_RE = re.compile(
-	r'\{\{\s*(?:category\s*redirect|cat\s*redir|cat\s*redirect|see\s*cat)\s*\|\s*(?:1\s*=\s*)?(?:Category:)?([^|}\n]+)',
+	r'\{\{\s*(?:category\s*redirect|redirect\s*category|cat\s*redir(?:ect)?|see\s*cat|seecat|categoryredirect|catredirect)\s*\|\s*(?:1\s*=\s*)?(?:Category:)?([^|}\n]+)',
 	re.I,
 )
 HARD_REDIRECT_RE = re.compile(r'^\s*#redirect\s*\[\[\s*:?\s*(?:Category:)?([^|\]]+)', re.I)
@@ -72,9 +72,11 @@ def audit_and_resolve_categories(categories: set[str]) -> dict[str, Any]:
 		data = _commons_api({
 			'action': 'query',
 			'titles': '|'.join(f'Category:{c}' for c in chunk),
-			'prop': 'info|revisions',
+			'prop': 'info|revisions|templates',
 			'rvprop': 'content',
 			'rvslots': 'main',
+			'tltemplates': 'Template:Category redirect',
+			'tllimit': 'max',
 		})
 		for page in data.get('query', {}).get('pages', {}).values():
 			name = str(page['title']).removeprefix('Category:')
@@ -86,7 +88,7 @@ def audit_and_resolve_categories(categories: set[str]) -> dict[str, Any]:
 				continue
 			txt = page.get('revisions', [{}])[0].get('slots', {}).get('main', {}).get('*', '')
 			target = extract_category_redirect_target(txt)
-			if 'redirect' in page or target:
+			if 'redirect' in page or page.get('templates') or target:
 				redirects[name] = target or '<unresolved_redirect>'
 	return {'checked': len(cat_list), 'missing': missing, 'redirects': redirects}
 

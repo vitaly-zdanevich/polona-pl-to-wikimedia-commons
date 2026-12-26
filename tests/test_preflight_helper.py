@@ -11,6 +11,7 @@ def test_extract_category_redirect_targets() -> None:
 	assert preflight_helper.extract_category_redirect_target('#REDIRECT [[Category:Old maps of Sápmi]]') == 'Old maps of Sápmi'
 	assert preflight_helper.extract_category_redirect_target('{{Category redirect|Category:Decretals of Gregory IX}}') == 'Decretals of Gregory IX'
 	assert preflight_helper.extract_category_redirect_target('{{cat redir|1=Watercolor paintings}}') == 'Watercolor paintings'
+	assert preflight_helper.extract_category_redirect_target('{{redirect category|Elisabeth of Hungary, Landgravine of Thuringia}}') == 'Elisabeth of Hungary, Landgravine of Thuringia'
 	assert preflight_helper.extract_category_redirect_target('{{Wikidata Infobox}}\n[[Category:Books]]') is None
 
 
