@@ -1,0 +1,396 @@
+{
+	"batch": 109,
+	"summary_title": "Add Polona Batch 109 manifest and receipts",
+	"summary_body": "Crosses 2,800+ live Commons files. Includes 1532 Strasbourg 42 MP Jakob Ziegler Syria/Palestina/Schondia geography, 1510 Krakow 22 MP Eutropius with woodcut Polish-Lithuanian coats of arms (Jagiellonian Library), 1582 Wittenberg Dionysius Runaw Thirteen Years War in Prussia, 1714 194 MP Johann Peter Nell Postal Map of Germany, 1662 Blaeu Dnieper River Kyiv-Buzhyn, 1592 hand-colored Grodecki/Ortelius Poland, 1735 L Honore Poland, two 70-75 MP Alfred-Louis Brunet-Debaines Chateau de Saint-Germain-en-Laye etchings, 1822 54 MP Zofia Sulkowska Chinese Bridge at Oleksandriia Park Bila Tserkva Ukraine, 1732 76 MP Rastrelli Winter Palace Neva facade, 1749 56 MP Nathaniel Parr View of Paris from Notre Dame, 1836 Jan III Sobieski Monument Lazienki, 1838 Tomb of Casimir III, 1828 Louis Letronne Gothic House in Pulawy, five verso-verified Krakow studio portraits by Awit Szubert (16 MP Dr. Kazimierz Kaden) and Walery Rzewuski (Count Alfred Potocki, Count Jan Zamoyski, 11 MP Kazimierz Hutten-Czapski, 20 MP Gacki family gentleman), four 1863-1864 Wikidata-linked Tygodnik Illustrowany front pages, and six 1860-1882 Franz Liszt editions (Reminiscences de Don Juan, Zapomniany romans, Etudes d execution transcendante, Lebe Wohl, Valse-Impromptu, Hungarian Rhapsody No. 8).",
+	"creator_death_years": {
+		"Ziegler, Jakob (1470-1549)": 1549,
+		"Runaw, Dionysius (15..-1605)": 1605,
+		"Nell, Johann Peter (1672-1743)": 1743,
+		"Grodecki, Wacław (ca 1535-1591)": 1591,
+		"Brunet-Debaines, Alfred-Louis (1845-1939). Rytownik": 1939,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Parr, Nathaniel (?-1751)": 1751,
+		"Letronne, Louis René (1790-1842) Rytownik": 1842,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Liszt, Ferenc (1811-1886)": 1886
+	},
+	"items": [
+		{
+			"seq": 3,
+			"stem": "Jakob Ziegler - Quae intus continentur Syria Palestina Arabia Aegyptus Schondia 42 MP Renaissance geography title page (Strasbourg Peter Schoffer 1532, Polona SD Z.A.91)",
+			"description_en": "1532 Strasbourg 42.0-megapixel Renaissance folio title page (printed by Peter Schöffer the Younger) of Bavarian humanist and cartographer Jakob Ziegler's (ca. 1470–1549) landmark geographical treatise covering Syria, Palestine, Arabia, Egypt, and Scandinavia (\"Schondia\"); National Library of Poland.",
+			"categories": [
+				"1532 books",
+				"Jacob Ziegler",
+				"National Library of Poland"
+			],
+			"date_override": "1532"
+		},
+		{
+			"seq": 5,
+			"stem": "Eutropius - Decem libri historiarum Krakow Jan Haller edition with Polish Eagle and Lithuanian Pahonia woodcut 22 MP title page (Krakow 1510, Polona BJ St. Dr. Cim. 4843)",
+			"description_en": "1510 Kraków 22.1-megapixel Renaissance woodcut title page (printed by Jan Haller, preface by Michael Coccinius) of Roman historian Eutropius's \"Breviarium historiae Romanae\", adorned with a full-page woodcut of the Polish White Eagle, Lithuanian Pahonia, and Kraków coats of arms; Jagiellonian Library.",
+			"categories": [
+				"1510 books",
+				"Eutropius (historian)",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Eutropius (4th century; printed by Jan Haller, Kraków, 1510)",
+			"date_override": "1510",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Dionysius Runaw - Historia und einfeltige beschreibung des grossen dreizehenjerigen Kriegs in Preussen Thirteen Years War two-color title page (Wittenberg 1582, Polona SD XVI.Qu.414)",
+			"description_en": "1582 Wittenberg 17.7-megapixel two-color red-and-black Renaissance title page (printed by Hans Krafft's heirs) of Dionysius Runaw's (d. 1605) chronicle of the Thirteen Years' War (1454–1466) in Prussia between the Prussian Confederation/Poland and the Teutonic Order; National Library of Poland.",
+			"categories": [
+				"1582 books",
+				"Thirteen Years' War (1454–1466)",
+				"History of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1582"
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Peter Nell published by Johann Baptist Homann - Neu vermehrte Post Charte durch gantz Teutschland Germany postal routes 194 MP map (Nuremberg 1714, Polona ZZK 8 607)",
+			"description_en": "1714 Nuremberg 194.1-megapixel hand-colored Baroque copperplate postal map \"Neu vermehrte Post Charte durch gantz Teutschland nach Italien, Franckreich, Niederland, Preußen, Polen und Ungarn\" by Prague postmaster Johann Peter Nell (1672–1743), published by Johann Baptist Homann; National Library of Poland.",
+			"categories": [
+				"1714 maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1714"
+		},
+		{
+			"seq": 12,
+			"stem": "Willem and Joan Blaeu - Tractus Borysthenis vulgo Dniepr et Niepr dicti Dnieper River from Kyiv to Buzhyn Baroque map (Amsterdam 1662, Polona ZZK 22 695)",
+			"description_en": "1662 Amsterdam hand-colored Baroque river map \"Tractus Borysthenis vulgo Dniepr et Niepr dicti: à Kiovia usque ad Bouzin\" tracing the Dnieper River south of Kyiv through Kaniv and Cherkasy (Ukraine), published by Blaeu; National Library of Poland.",
+			"categories": [
+				"1662 maps",
+				"Joan Blaeu",
+				"Old maps of Ukraine",
+				"Old maps of the Dnieper River",
+				"National Library of Poland"
+			],
+			"author_override": "Willem Janszoon Blaeu (1571–1638) and Joan Blaeu (1596–1673)",
+			"date_override": "1662",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Waclaw Grodecki published by Abraham Ortelius - Poloniae finitimarumque locorum descriptio hand-colored 1592 Renaissance map of Poland-Lithuania 36 MP (Antwerp Plantin 1592, Polona ZZK 1 591)",
+			"description_en": "1592 Antwerp 35.8-megapixel richly hand-colored Renaissance copperplate map \"Poloniae finitimarumque locorum descriptio\" from Abraham Ortelius's \"Theatrum Orbis Terrarum\" (Plantin Press), after Polish cartographer Wacław Grodecki (ca. 1535–1591); National Library of Poland.",
+			"categories": [
+				"1592 maps",
+				"Maps by Abraham Ortelius",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1592"
+		},
+		{
+			"seq": 15,
+			"stem": "After Nicolas Sanson published by Francois L Honore - Estats de la Couronne de Pologne Poland-Lithuania 1735 map (Amsterdam 1735, Polona ZZK 7 915)",
+			"description_en": "1735 Amsterdam copperplate map \"Estats de la Couronne de Pologne\" depicting Poland, Lithuania, Prussia, and Ukraine, published by François L'Honoré after Nicolas Sanson; National Library of Poland.",
+			"categories": [
+				"1735 maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by François L'Honoré (1735), after Nicolas Sanson",
+			"date_override": "1735",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Alfred-Louis Brunet-Debaines after Eugene Millet - Chateau de Saint-Germain-en-Laye vue perspective des terrasses 70 MP architectural etching (Paris 1862, Polona G.5710-II)",
+			"description_en": "1862 Parisian 70.1-megapixel architectural etching depicting a perspective view of the Renaissance terraces of the Château de Saint-Germain-en-Laye near Paris during Eugène Millet's restoration, etched by Alfred-Louis Brunet-Debaines (1845–1939); National Library of Poland.",
+			"categories": [
+				"Château de Saint-Germain-en-Laye",
+				"Alfred-Louis Brunet-Debaines",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1862"
+		},
+		{
+			"seq": 17,
+			"stem": "Zofia Sulkowska after Michalina Ilinska - Vue du pont chinois d Alexandrie Chinese Bridge Oleksandriia Park Bila Tserkva Ukraine 54 MP lithograph (Warsaw Louis Letronne 1822, Polona G.11376-II)",
+			"description_en": "1822 Warsaw 53.9-megapixel Romantic landscape lithograph \"Vue du pont chinois d'Alexandrie: jardin de la Comtesse Branicka en Ukraine\" depicting the Chinese Bridge in Oleksandriia Park (Bila Tserkva, Ukraine), lithographed by Zofia Sułkowska after Michalina Ilińska (1797–1858) and published by Louis René Letronne; National Library of Poland.",
+			"categories": [
+				"Bila Tserkva",
+				"1822 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zofia Sułkowska, after Michalina Ilińska (1797–1858), published by Louis René Letronne (1822)",
+			"date_override": "1822",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Bartolomeo Francesco Rastrelli - Copie de la facade du Palais d Hiver du cote de la grande riviere Winter Palace Neva facade 76 MP drawing (1732, Polona R.5291-WAF.86)",
+			"description_en": "1732 75.5-megapixel Baroque architectural elevation drawing \"Copie de la façade du Palais d'Hiver du côté de la grande rivière, No. 3\" showing the Neva riverfront facade of the Winter Palace in Saint Petersburg, by Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Winter Palace",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1732"
+		},
+		{
+			"seq": 19,
+			"stem": "Nathaniel Parr after Jacques Rigaud - A View of Paris from Notre Dame to the Pont de la Tournelle 56 MP engraving (London 19 June 1749, Polona G.14583)",
+			"description_en": "19 June 1749 London 56.2-megapixel panoramic copperplate view \"A View of Paris from the Church of Nostre Dame to the Pont de la Tournelle\" showing the Seine, Île de la Cité, and Notre-Dame Cathedral, engraved by Nathaniel Parr (d. 1751) after Jacques Rigaud and published by John Boydell and Robert Sayer; National Library of Poland.",
+			"categories": [
+				"1749 prints",
+				"Cathédrale Notre-Dame de Paris in art",
+				"Seine River in art",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "19 June 1749"
+		},
+		{
+			"seq": 20,
+			"stem": "Statue equestre de Jean Sobieski sur le Pont de Lazienki a Varsovie King John III Sobieski Monument Warsaw 24 MP lithograph (Paris 1835-1836, Polona G.50043-I)",
+			"description_en": "1835–1836 Parisian 23.5-megapixel lithograph \"Statue équestre de Jean Sobieski sur le Pont de Łazienki, à Varsovie\" (printed by Imprimerie de Leclère) depicting the equestrian monument to King John III Sobieski in Warsaw's Łazienki Park; National Library of Poland.",
+			"categories": [
+				"John III Sobieski Monument in Warsaw",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (printed by Imprimerie de Leclère, Paris, 1835–1836)",
+			"date_override": "1835-1836",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Alfred-Louis Brunet-Debaines after Eugene Millet - Chateau de Saint-Germain-en-Laye vue perspective de la cour 75 MP architectural etching (Paris 1862, Polona G.41410-II)",
+			"description_en": "1862 Parisian 74.8-megapixel architectural etching depicting the inner courtyard of the Château de Saint-Germain-en-Laye near Paris during Eugène Millet's restoration, etched by Alfred-Louis Brunet-Debaines (1845–1939); National Library of Poland.",
+			"categories": [
+				"Château de Saint-Germain-en-Laye",
+				"Alfred-Louis Brunet-Debaines",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1862"
+		},
+		{
+			"seq": 22,
+			"stem": "Tombeau de Kasimir le 1er le Grand dans l Eglise Cathedrale de Krakovie Gothic tomb of Casimir III Wawel lithograph (1837-1838, Polona G.2890)",
+			"description_en": "1837–1838 architectural lithograph \"Tombeau de Kasimir le 1er le Grand dans l'Église Cathédrale de Krakovie\" framing the Gothic tomb of King Casimir III the Great inside Wawel Cathedral, Kraków; National Library of Poland.",
+			"categories": [
+				"Casimir III of Poland",
+				"Wawel Cathedral",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (1837–1838)",
+			"date_override": "1837-1838",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Louis Rene Letronne after Willibald Richter - Dom Gotycki w Pulawach Gothic House Czartoryski museum Pulawy lithograph (Warsaw 1828, Polona T.VI-802)",
+			"description_en": "1828 Warsaw Romantic architectural lithograph \"Dom Gotycki w Puławach\" depicting Princess Izabela Czartoryska's Gothic House museum pavilion in Puławy, lithographed by Louis René Letronne (1790–1842) after Willibald Richter; Provincial Public Library in Lublin.",
+			"categories": [
+				"Gothic House in Puławy",
+				"1828 prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1828"
+		},
+		{
+			"seq": 24,
+			"stem": "Awit Szubert - Studio cabinet albumen portrait of Polish physician Kazimierz Kaden 16 MP (Krakow 1885, Polona F.41398-W)",
+			"description_en": "1885 Kraków 16.2-megapixel studio cabinet albumen portrait of Polish physician Kazimierz Kaden (1861–1917, inscribed 1885 on ornamental red verso), photographed by Kraków master photographer Awit Szubert (1837–1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1885"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Studio seated albumen portrait of a gentleman from the Gacki family circle 20 MP (Krakow 1862-1867, Polona F.46906-AFF.I-39)",
+			"description_en": "1862–1867 Kraków 19.5-megapixel studio albumen portrait of a seated gentleman from the Gacki family circle, photographed by pioneering Kraków photographer Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1862-1867"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen portrait of Austrian Minister-President Count Alfred Jozef Potocki (Krakow 1868, Polona F.2879)",
+			"description_en": "1868 Kraków studio carte-de-visite albumen portrait of Polish nobleman and Austrian statesman Count Alfred Józef Potocki (1822–1889, later Minister-President of Austria and Governor of Galicia; inscribed 1868 on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Alfred Potocki",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1868"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Studio albumen portrait of Count Jan Zamoyski in fur coat and hat (Krakow ca. 1875, Polona F.113813)",
+			"description_en": "Ca. 1875 Kraków studio carte-de-visite albumen portrait of Count Jan Zamoyski in winter fur coat and astrakhan cap (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen portrait of Kazimierz Hutten-Czapski 11 MP (Krakow 1863, Polona F.6852-AFF.III-31)",
+			"description_en": "1863 Kraków 11.2-megapixel studio carte-de-visite albumen portrait of young nobleman Kazimierz Hutten-Czapski in braided czamara jacket (inscribed on recto and verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1863"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 8 No. 219 5 December 1863 front page with historical wood-engraved portrait 18 MP (Warsaw Jozef Unger 1863, Polona mf. 32992-219)",
+			"description_en": "5 December 1863 Warsaw 17.5-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 8, No. 219, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "5 December 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 184 4 April 1863 front page with winter sleigh wood engraving 14 MP (Warsaw Jozef Unger 1863, Polona mf. 32991-184)",
+			"description_en": "4 April 1863 Warsaw 14.4-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 7, No. 184, published by Józef Unger), featuring a genre wood engraving of a horse-drawn sleigh; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "4 April 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 10 No. 253 30 July 1864 front page with wood-engraved portrait 17 MP (Warsaw Jozef Unger 1864, Polona mf. 32899-253)",
+			"description_en": "30 July 1864 Warsaw 17.0-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 10, No. 253, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1864)",
+			"date_override": "30 July 1864",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Vol. 10 No. 251 16 July 1864 front page with wood-engraved portrait 17 MP (Warsaw Jozef Unger 1864, Polona mf. 32899-251)",
+			"description_en": "16 July 1864 Warsaw 16.7-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 10, No. 251, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1864)",
+			"date_override": "16 July 1864",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt - Reminiscences de Don Juan S. 418 revised Schlesinger edition title page (Berlin Schlesinger ca. 1870, Polona Mus.III.91.473)",
+			"description_en": "Ca. 1870 Berlin lifetime revised-edition title page (published by Schlesinger'sche Buch- und Musikhandlung) of Franz Liszt's (1811–1886) virtuoso operatic fantasy \"Réminiscences de Don Juan\" (S. 418, after Mozart); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt - Zapomniany romans Romance oubliee S. 527 Echo Muzyczne Warsaw lifetime score opening page (Warsaw 1881, Polona Mus.III.127.186-24 Cim.)",
+			"description_en": "1881 Warsaw lifetime engraved score opening page (published as a supplement to \"Echo Muzyczne\") of Franz Liszt's (1811–1886) late piece \"Zapomniany romans\" (Romance oubliée, S. 527); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Franz Liszt",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1881"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Liszt - Etudes d execution transcendante S. 139 dedicated to Carl Czerny Breitkopf and Hartel title page (Leipzig 1870, Polona Mus.II.20.906 Cim.)",
+			"description_en": "1870 Leipzig engraved title page (published by Breitkopf & Härtel) of Franz Liszt's (1811–1886) \"Études d'exécution transcendante\" (Transcendental Études, S. 139), dedicated to Carl Czerny; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Franz Liszt arranged by Ernst Rentsch - Lebe Wohl Isten veled Ungarische Romanze 23 MP title page (Leipzig C. F. Kahnt ca. 1882, Polona Mus.III.109.701)",
+			"description_en": "Ca. 1882 Leipzig 23.2-megapixel decorative lithographic title page (published by C. F. Kahnt) of Franz Liszt's (1811–1886) \"Lebe Wohl! (Isten veled): Ungarische Romanze\" arranged for violin and piano by Ernst Rentsch (1844–1886); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1882"
+		},
+		{
+			"seq": 40,
+			"stem": "Franz Liszt - Valse-Impromptu pour le piano S. 213 decorative scrollwork 24 MP title page (Hamburg Leipzig New York Schuberth ca. 1860, Polona Mus.III.127.132 Cim.)",
+			"description_en": "Ca. 1860 Hamburg, Leipzig & New York 23.6-megapixel ornate scrollwork lithographic title page (published by Schuberth & Co.) of Franz Liszt's (1811–1886) \"Valse-Impromptu pour le piano\" (S. 213); National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 41,
+			"stem": "Franz Liszt - Rhapsodies hongroises No. 8 S. 244 Schott engraved title page (Mainz Schott ca. 1860, Polona Mus.III.92.967)",
+			"description_en": "Ca. 1860 Mainz engraved title page (published by Les Fils de B. Schott) of Franz Liszt's (1811–1886) \"Hungarian Rhapsody No. 8\" (Rhapsodies hongroises, S. 244/8); National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
