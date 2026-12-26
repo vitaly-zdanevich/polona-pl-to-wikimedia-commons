@@ -1,0 +1,335 @@
+{
+	"batch": 145,
+	"summary_title": "Add Polona Batch 145 manifest and receipts",
+	"summary_body": "Includes six 1481-1629 incunabula and early prints (1481 Venice 27 MP John Duns Scotus Quaestiones quodlibetales illuminated initial, 1485 Venice 24 MP Hugo Ripelin of Strasbourg Compendium theologicae veritatis, 1495 Leipzig 22 MP Seneca Quaestiones naturales, 1498 Venice Antonio Mancinelli Opuscula, 1499 Venice Pomponio Leto Romanae historiae compendium, 1629 Krakow Jan Kirstein Cerasinus Enchiridion iuris Magdeburgensis), three 44-56 MP maps of the Polish-Lithuanian Commonwealth (1703 Pierre Moullart-Sanson, 1762 Didier Robert de Vaugondy, ca. 1648 Nicolas Sanson), six 16-113 MP artworks and prints highlighted by 1841-1849 33 MP Artur Grottger watercolor portrait of Leopoldyna Zabielska with daughters, 113 MP 1856 Jan Feliks Piwarski portrait of Stanislaw Radwan Sluzewski and 67 MP S. Werner, 1646 Matthaus Merian Lechenich, 1647 Caspar Merian portrait of Queen Marie Louise Gonzaga, and 1787 Jean-Pierre Norblin portrait of his wife, four 1868-1869 Wikidata-linked Klosy front pages (three 25-26 MP color scans), and seven 1834-1862 scores by Henri Vieuxtemps (Op. 18 Norma, Op. 22 No. 3 Reverie & No. 6 L'orage), Saverio Mercadante (1843 Warsaw Il Giuramento, 1862 Warsaw Modlitwa, Il sogno), and 1834 Warsaw Ferdinand Herold Zampa.",
+	"creator_death_years": {
+		"Mancinelli, Antonio (1452-ok. 1505) Autor": 1505,
+		"Leto, Pomponio (1428-1497) Autor": 1497,
+		"Hugo Argentinensis": 1270,
+		"Jan Duns Szkot (błogosławiony ; około 1266-1308)": 1308,
+		"Cerasinus, Ioannes (1507-1561)": 1561,
+		"Seneca, Lucius Annaeus (około 4 p.n.e.-65)": 65,
+		"Sanson, Nicolas (1626?-1648) Autor": 1648,
+		"Sanson, Nicolas (1626?-1648)": 1648,
+		"Robert de Vaugondy, Didier (1723-1786). Autor Wydawca": 1786,
+		"Grottger, Artur (1837-1867)": 1867,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Merian, Matthäus (1593-1650)": 1650,
+		"Merian, Caspar (1627-1686)": 1686,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Vieuxtemps, Henri (1820-1881)": 1881,
+		"Mercadante, Saverio (1795-1870)": 1870,
+		"Hérold, Ferdinand (1791-1833)": 1833
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Antonio Mancinelli - Opuscula incunabulum title page (Venice Giovanni Tacuino 1498, Polona mf. 97076)",
+			"description_en": "9 February 1498 Venice incunabulum title page of \"Opuscula\" by Italian Renaissance humanist and grammarian Antonio Mancinelli (1452–ca. 1505), printed by Giovanni Tacuino; National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Antonio Mancinelli",
+				"National Library of Poland"
+			],
+			"date_override": "1498-02-09"
+		},
+		{
+			"seq": 2,
+			"stem": "Pomponio Leto - Romanae historiae compendium incunabulum title page (Venice Bernardino Vitali 1499, Polona SD Inc.Qu.73)",
+			"description_en": "23 April 1499 Venice first edition incunabulum title page of \"Romanae historiae compendium\" by Italian Renaissance humanist Julius Pomponius Laetus (Pomponio Leto, 1428–1497), printed by Bernardino Vitali; National Library of Poland.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"Pomponio Leto",
+				"National Library of Poland"
+			],
+			"date_override": "1499-04-23"
+		},
+		{
+			"seq": 3,
+			"stem": "Hugo Ripelin of Strasbourg - Compendium theologicae veritatis 24 MP incunabulum opening spread (Venice Gabriel de Grassis 1485, Polona Inc.49.II)",
+			"description_en": "14 June 1485 Venice 24.4-megapixel incunabulum opening spread of \"Compendium theologicae veritatis\" by Alsatian Dominican theologian Hugo Ripelin of Strasbourg (Hugo Argentinensis, ca. 1205–ca. 1270), printed by Gabriel de Grassis; Franciscan Library.",
+			"categories": [
+				"1485 books",
+				"Incunabula"
+			],
+			"date_override": "1485-06-14"
+		},
+		{
+			"seq": 4,
+			"stem": "John Duns Scotus - Quaestiones quodlibetales 27 MP illuminated incunabulum opening leaf (Venice Johann Herbort 1481, Polona BJ St. Dr. Inc. 176)",
+			"description_en": "14 November 1481 Venice 27.2-megapixel incunabulum opening leaf with hand-painted illuminated initial of \"Quaestiones quodlibetales\" by Scottish Franciscan philosopher and theologian John Duns Scotus (ca. 1266–1308), printed by Johann Herbort; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1481 books",
+				"Incunabula",
+				"John Duns Scotus",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1481-11-14"
+		},
+		{
+			"seq": 5,
+			"stem": "Jan Kirstein Cerasinus - Enchiridion aliquot locorum communium iuris Magdeburgensis title page (Krakow Franciszek Cezary 1629, Polona mf. B2551)",
+			"description_en": "1629 Kraków title page of \"Enchiridion aliquot locorum communium iuris Magdeburgensis\" (handbook of Magdeburg municipal law in Poland) by Kraków jurist Jan Kirstein Cerasinus (1507–1561), printed by Franciszek Cezary; National Library of Poland.",
+			"categories": [
+				"1629 books",
+				"National Library of Poland"
+			],
+			"date_override": "1629"
+		},
+		{
+			"seq": 7,
+			"stem": "Seneca - Quaestiones naturales 22 MP incunabulum leaf (Leipzig Arnold von Koln ca. 1495, Polona BJ St. Dr. Inc. 289)",
+			"description_en": "Ca. 1494–1495 Leipzig 22.3-megapixel incunabulum opening leaf of \"Quaestiones naturales\" by Roman Stoic philosopher Lucius Annaeus Seneca (ca. 4 BCE–65 CE), printed by Arnold von Köln; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"Lucius Annaeus Seneca",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1494-1495"
+		},
+		{
+			"seq": 9,
+			"stem": "Nicolas Sanson and Pierre Moullart-Sanson - Les estats de la Couronne de Pologne 52 MP map (Paris 1703, Polona ZZK 54 783 A)",
+			"description_en": "1703 Paris 52.0-megapixel hand-colored engraved map \"Les estats de la Couronne de Pologne : ou sont le Roïaume de Pologne, Duché de Prusse, Duché de Lithuanie, Volhynie, Podolie\" after Nicolas Sanson, updated by Pierre Moullart-Sanson; National Library of Poland.",
+			"categories": [
+				"1703 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1703"
+		},
+		{
+			"seq": 14,
+			"stem": "Didier Robert de Vaugondy - Royaume de Pologne 56 MP hand-colored French map (Paris 1762, Polona ZZK 25 049)",
+			"description_en": "1762 Paris 56.4-megapixel hand-colored engraved map \"Royaume de Pologne\" by French royal geographer Didier Robert de Vaugondy (1723–1786), engraved by J. Arrivet and E. Dussy; National Library of Poland.",
+			"categories": [
+				"1762 maps",
+				"Maps by Didier Robert de Vaugondy",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1762"
+		},
+		{
+			"seq": 15,
+			"stem": "Nicolas Sanson - Estats de la Couronne de Pologne 44 MP map of the Polish-Lithuanian Commonwealth (Paris ca. 1648, Polona ZZK 14 658)",
+			"description_en": "Ca. 1648 Paris 43.6-megapixel engraved map \"Estats de la Couronne de Pologne\" by Nicolas Sanson; National Library of Poland.",
+			"categories": [
+				"17th-century maps of Poland",
+				"Maps by Nicolas Sanson",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1648"
+		},
+		{
+			"seq": 16,
+			"stem": "Artur Grottger - Portrait of Leopoldyna Zabielska with her daughters and stepdaughter 33 MP watercolor drawing (1841-1849, Polona R.1071)",
+			"description_en": "1841–1849 32.7-megapixel childhood watercolor-and-pencil group portrait of Leopoldyna Zabielska with her daughters and stepdaughter by Polish Romantic artist Artur Grottger (1837–1867); National Library of Poland.",
+			"categories": [
+				"Drawings by Artur Grottger",
+				"Artur Grottger",
+				"National Library of Poland"
+			],
+			"date_override": "1841-1849"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Feliks Piwarski - Portrait of Stanislaw Radwan Sluzewski 113 MP lithograph (Warsaw 1856, Polona G.60369 III)",
+			"description_en": "1856 Warsaw 112.5-megapixel lithographic portrait of \"Stanisław Radwan Służewski dawny Towarzysz Kawaleryi Narod. z epoki Stanisława Augusta, urodz. w Galicyi 1757\" by Jan Feliks Piwarski (1794–1859), printed at Cynkografia Banku Polskiego; National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"1856 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Feliks Piwarski - Portrait of S. Werner Director General of the Kingdom of Poland Lottery 67 MP print (1830-1840, Polona G.10631 III)",
+			"description_en": "1830–1840 67.1-megapixel lithographic portrait of \"S. Werner Referendarz Stanu Dyrektor Jeneralny Loteryi w Królestwie Polskiem\" by Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1830-1840"
+		},
+		{
+			"seq": 19,
+			"stem": "Matthaus Merian - View and Siege of Lechenich 36 MP Topographia engraving (1646, Polona G.67629 I)",
+			"description_en": "1646 36.1-megapixel copperplate engraving \"Lechnich\" showing a bird's-eye view of the fortified town and castle of Lechenich (Erftstadt, Rhineland) during the Thirty Years' War, by Matthäus Merian (1593–1650); National Library of Poland.",
+			"categories": [
+				"Engravings by Matthäus Merian",
+				"Lechenich",
+				"1646 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1646"
+		},
+		{
+			"seq": 22,
+			"stem": "Caspar Merian - Portrait of Queen Marie Louise Gonzaga Maria de Nevers Royne de Pologne engraving (1647, Polona G.3280 I)",
+			"description_en": "1647 15.9-megapixel engraved oval portrait \"Maria de Nevers Royne de Pologne\" of Queen Marie Louise Gonzaga (1611–1667), consort of Polish kings Władysław IV Vasa and John II Casimir, by Caspar Merian (1627–1686); National Library of Poland.",
+			"categories": [
+				"Caspar Merian",
+				"Marie Louise Gonzaga",
+				"1647 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1647"
+		},
+		{
+			"seq": 23,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Portrait of the artist's wife 34 MP etching (1787, Polona G.66820)",
+			"description_en": "1787 34.3-megapixel portrait etching of the artist's wife by French-Polish painter and etcher Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 24,
+			"stem": "Klosy Vol. 9 No. 215 12 August 1869 26 MP color front page (Warsaw Salomon Lewental 1869, Polona P.35004 A-215)",
+			"description_en": "26.0-megapixel full-color front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 9, No. 215 (12 August 1869), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1869-08-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy Vol. 9 No. 225 21 October 1869 26 MP color front page (Warsaw Salomon Lewental 1869, Polona P.35004 A-225)",
+			"description_en": "25.5-megapixel full-color front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 9, No. 225 (21 October 1869), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1869-10-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 8 No. 205 3 June 1869 25 MP color front page (Warsaw Salomon Lewental 1869, Polona P.35004 A-205)",
+			"description_en": "24.8-megapixel full-color front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 8, No. 205 (3 June 1869), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1869-06-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 7 No. 164 20 August 1868 illustrated weekly front page (Warsaw Salomon Lewental 1868, Polona mf. Klosy-164)",
+			"description_en": "22.5-megapixel front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 7, No. 164 (20 August 1868), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1868-08-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Henri Vieuxtemps - Sixieme morceau de salon L'orage Op. 22 No. 6 violin and piano sheet music title page (Berlin Bote & Bock ca. 1860, Polona Mus.III.161.290)",
+			"description_en": "Ca. 1860 Berlin 21.4-megapixel sheet music title page of \"Sixième morceau de salon : L'orage : pour le violon avec accompagnement de piano : op. 22 No. 6\" by Belgian composer and violinist Henri Vieuxtemps (1820–1881), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Henri Vieuxtemps",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Henri Vieuxtemps - Fantaisie sur Norma Op. 18 violin sheet music title page (Hamburg Schuberth 1845, Polona Mus.III.161.287)",
+			"description_en": "1845 Hamburg 23.9-megapixel engraved sheet music title page of \"Fantaisie sur 'Norma' : op. 18\" for violin by Henri Vieuxtemps (1820–1881) on themes from Bellini's opera \"Norma\", published by Schuberth & Co.; National Library of Poland.",
+			"categories": [
+				"Henri Vieuxtemps",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 30,
+			"stem": "Saverio Mercadante - Reminiscences de l'opera italien Il Giuramento piano sheet music title page (Warsaw Spiess 1843, Polona Mus.III.128.807 Cim.)",
+			"description_en": "1843 Warsaw 22.4-megapixel lithographed sheet music title page of \"Réminiscences de l'opéra italien Il Giuramento : à Varsovie pour le piano seul\" on themes from the opera by Saverio Mercadante (1795–1870), published by Spiess & Co.; National Library of Poland.",
+			"categories": [
+				"Saverio Mercadante",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 31,
+			"stem": "Saverio Mercadante - Modlitwa Burzami znekane me serce 29 MP sheet music title page (Warsaw G. Sennewald 1862, Polona Mus.III.111.145 Cim.)",
+			"description_en": "1862 Warsaw 28.5-megapixel lithographed sheet music title page of \"Modlitwa : 'Burzami znękane me serce...'\" with music by Saverio Mercadante (1795–1870) and Polish text by Maksymilian Radziszewski, published by Gustaw Sennewald and lithographed by Maksymilian Fajans; National Library of Poland.",
+			"categories": [
+				"Saverio Mercadante",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 32,
+			"stem": "Saverio Mercadante - Il sogno vocal sheet music title page (Milan F. Lucca ca. 1860, Polona Mus.III.150.931)",
+			"description_en": "Ca. 1860 Milan 21.4-megapixel engraved sheet music title page of \"Il sogno\" with music by Saverio Mercadante (1795–1870) and lyrics by Giuseppina Guacci (1807–1848), published by Francesco Lucca; National Library of Poland.",
+			"categories": [
+				"Saverio Mercadante",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Henri Vieuxtemps - Troisieme morceau de salon Reverie Op. 22 No. 3 violin and piano sheet music title page (Berlin Bote & Bock ca. 1860, Polona Mus.III.161.289)",
+			"description_en": "Ca. 1860 Berlin 21.7-megapixel sheet music title page of \"Troisième morceau de salon : 'Rêverie' : adagio pour le violon avec accompagnement de piano : oe. 22 No III\" by Henri Vieuxtemps (1820–1881), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Henri Vieuxtemps",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 34,
+			"stem": "Ferdinand Herold - Zampa czyli Narzeczona marmurowa Duet 28 MP Polish sheet music title page (Warsaw Ignacy Klukowski 1834, Polona Mus.III.111.012 Cim.)",
+			"description_en": "1834 Warsaw 28.2-megapixel early Polish lithographed sheet music title page of \"Zampa : ulubiona opera Zampa czyli Narzeczona marmurowa : Duet z opery\" by French composer Ferdinand Hérold (1791–1833), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Ferdinand Hérold",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		}
+	]
+}
