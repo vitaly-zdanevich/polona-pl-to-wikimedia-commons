@@ -1,0 +1,318 @@
+{
+	"batch": 141,
+	"summary_title": "Add Polona Batch 141 manifest and receipts",
+	"summary_body": "Includes six 1478-1510 incunabula and early prints highlighted by 1478 Basel Michael Wenssler Pope Clement V Constitutiones rubricated red-and-black folio leaf, 1479 Strasbourg and 1495 Reutlingen Roberto Caracciolo Sermones, 1494 Lyon Leonardus de Utino (ed. Josse Bade), 1496 Nuremberg Anton Koberger Pierre de la Palud, and 1510 Haguenau Nicolas Denisse (Jagiellonian Library), four 25-161 MP maps (134 MP Battle of Ostrolenka and 136 MP Passage of the Wkra & Battle of Czarnowo Napoleonic 1806 battle plans by Ambroise Tardieu, 161 MP 1830 Weiland Spain & Portugal, 1835 Weiland Denmark), seven 5-107 MP prints (two 103-107 MP 1835 Achille Deveria hand-colored costume lithographs, pre-1667 42 MP Cornelis de Wael Baroque garden etching, two 1787 Daniel Chodowiecki engravings, 1846 43 MP London Modes de Paris men's fashion plate, 1804 Galerie du Musee Napoleon Vol. 3 title), four 54-68 MP archival photographs (three 54 MP ca. 1890 Domenico Anderson photographs of medieval frescoes in the Hypogeum of Basilica of San Clemente Rome, and 68 MP ca. 1870 Felix Bonfils Jerusalem vaulted street), and four 1875 Wikidata-linked Tygodnik Illustrowany front pages.",
+	"creator_death_years": {
+		"Caracciolus, Robertus (1425-1495)": 1495,
+		"La Palu, Pierre de (1278-1342) Autor": 1342,
+		"Denisse, Nicolas ( -1509)": 1509,
+		"Caraccioli, Roberto (1425-1495) Autor": 1495,
+		"Leonardus de Utino (około 1400-około 1470)": 1470,
+		"Klemens V (papież ; 1265-1314) Autor": 1314,
+		"Tardieu, Ambroise (1788-1841)": 1841,
+		"Weiland, Carl Ferdinand (1782-1847)": 1847,
+		"Devéria, Achille (1800-1857)": 1857,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"De Wael, Cornelis (1592-1667) Rytownik": 1667,
+		"Anderson, Domenico (1854-1938)": 1938,
+		"Bonfils, Félix (1831-1885)": 1885
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Roberto Caracciolo - Sermones de laudibus sanctorum 26 MP incunabulum title page (Reutlingen Michael Greyff ca. 1495, Polona BJ St. Dr. Inc. 292)",
+			"description_en": "Ca. 1495 Reutlingen 26.1-megapixel incunabulum title page of \"Sermones de laudibus sanctorum\" by Roberto Caracciolo of Lecce (1425–1495), printed by Michael Greyff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "ca. 1495"
+		},
+		{
+			"seq": 2,
+			"stem": "Pierre de la Palud - Sermones quadragesimales Thesauri novi incunabulum title page (Nuremberg Anton Koberger 1496, Polona SD Inc.F.1787 adl.)",
+			"description_en": "1496 Nuremberg 18.0-megapixel folio incunabulum title page of \"Sermones quadragesimales Thesauri novi\" attributed to Pierre de la Palud (1278–1342), printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"Anton Koberger",
+				"National Library of Poland"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 4,
+			"stem": "Nicolas Denisse - Sermones Estivales de Tempore 27 MP title page (Haguenau Heinrich Gran 1510, Polona BJ Cam. E. VI. 19)",
+			"description_en": "1510 Haguenau 26.9-megapixel Gothic title page with early provenance inscriptions of \"Sermones Estivales de Tempore\" by French Franciscan Nicolas Denisse (d. 1509), printed by Heinrich Gran for Johann Rynmann; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1510 books",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1510"
+		},
+		{
+			"seq": 5,
+			"stem": "Roberto Caracciolo - Sermones quadragesimales de poenitentia incunabulum leaf (Strasbourg Georg Husner ca. 1479, Polona SD Inc.F.1030)",
+			"description_en": "Ca. 1479 Strasbourg 15.6-megapixel folio incunabulum leaf of \"Sermones quadragesimales de poenitentia\" by Roberto Caracciolo of Lecce (1425–1495), printed by Georg Husner; National Library of Poland.",
+			"categories": [
+				"1479 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1479"
+		},
+		{
+			"seq": 6,
+			"stem": "Leonardus de Utino - Sermones quadragesimales de legibus dicti edited by Josse Bade 26 MP incunabulum title page (Lyon Johann Trechsel 1494, Polona BJ St. Dr. Inc. 269)",
+			"description_en": "1494 Lyon 25.6-megapixel incunabulum title page with extensive Renaissance manuscript annotations of \"Sermones quadragesimales de legibus dicti\" by Leonardus de Utino (ca. 1400–ca. 1470), edited by Josse Bade and printed by Johann Trechsel; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1494 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1494"
+		},
+		{
+			"seq": 7,
+			"stem": "Pope Clement V - Constitutiones cum apparatu Ioannis Andreae rubricated incunabulum opening leaf (Basel Michael Wenssler 1478, Polona SD Inc.F.1040)",
+			"description_en": "2 May 1478 Basel 15.6-megapixel red-and-black folio incunabulum opening leaf with flourished red initial of Pope Clement V's (1265–1314) \"Constitutiones\" (Clementinae) surrounded by Giovanni d'Andrea's canon-law gloss, printed by Michael Wenssler; National Library of Poland.",
+			"categories": [
+				"1478 books",
+				"Incunabula",
+				"Clemens V",
+				"National Library of Poland"
+			],
+			"date_override": "1478-05-02"
+		},
+		{
+			"seq": 8,
+			"stem": "Ambroise Tardieu - Plan du champ de bataille d'Ostrolenka Napoleonic War 134 MP battle map (Paris 1806-1807, Polona ZZK 23 294)",
+			"description_en": "1806–1807 Paris 133.9-megapixel engraved military battle plan \"Plan du champ de bataille d'Ostrolenka\" depicting French and Russian troop deployments along the Narew River at Ostrołęka during the War of the Fourth Coalition, engraved by Ambroise Tardieu (1788–1841) for Mathieu Dumas; National Library of Poland.",
+			"categories": [
+				"1806 maps",
+				"Battle of Ostrołęka (1807)",
+				"Ambroise Tardieu",
+				"National Library of Poland"
+			],
+			"date_override": "1806-1807"
+		},
+		{
+			"seq": 10,
+			"stem": "Carl Ferdinand Weiland - Das Konigreich Daenemark Denmark and Iceland inset 25 MP map (Weimar 1835, Polona ZZK 3 512)",
+			"description_en": "1835 Weimar 24.9-megapixel hand-colored engraved map \"Das Königreich Daenemark mit seinen Nebenländern in Europa\" featuring Jutland, Zealand, Schleswig-Holstein, and insets of Iceland and the Faroe Islands, by Carl Ferdinand Weiland (1782–1847); National Library of Poland.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Denmark",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 12,
+			"stem": "Ambroise Tardieu - Passage de la Wkra et combat de Czarnowo Napoleonic 136 MP battle map (Paris 1806-1807, Polona ZZK 23 293)",
+			"description_en": "1806–1807 Paris 135.9-megapixel engraved military battle plan \"Plan pour l'intelligence du passage de la Wkra et du combat de Czarnowo\" depicting Napoleon's December 1806 crossing of the Wkra River near Modlin and Czarnowo, engraved by Ambroise Tardieu (1788–1841) for Mathieu Dumas; National Library of Poland.",
+			"categories": [
+				"1806 maps",
+				"Battle of Czarnowo",
+				"Ambroise Tardieu",
+				"National Library of Poland"
+			],
+			"date_override": "1806-1807"
+		},
+		{
+			"seq": 13,
+			"stem": "Carl Ferdinand Weiland - Spanien und Portugal 161 MP hand-colored map of Iberia (Weimar 1830, Polona ZZK 3 797)",
+			"description_en": "1830 Weimar 161.4-megapixel hand-colored engraved map \"Spanien und Portugal\" by Carl Ferdinand Weiland (1782–1847), published by Geographisches Institut Weimar; National Library of Poland.",
+			"categories": [
+				"1830 maps",
+				"Old maps of the Iberian Peninsula",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 16,
+			"stem": "Achille Deveria - Costumes historiques de ville ou de theatre Italian peasant costume 103 MP hand-colored lithograph (Paris 1835, Polona WAF.1668)",
+			"description_en": "1835 Paris 102.9-megapixel hand-colored lithograph from \"Costumes historiques, de ville ou de théâtre et travestissemens\" depicting a traditional costumed female figure carrying a basket, by Achille Devéria (1800–1857); National Library of Poland.",
+			"categories": [
+				"Achille Devéria",
+				"1835 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1835",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 17,
+			"stem": "Achille Deveria - Costumes historiques de ville ou de theatre Bernese costume 107 MP hand-colored lithograph (Paris 1835, Polona WAF.1667)",
+			"description_en": "1835 Paris 107.0-megapixel hand-colored lithograph \"Costume Bernois\" from \"Costumes historiques, de ville ou de théâtre et travestissemens\" depicting traditional Bernese Swiss folk attire with black lace headdress, by Achille Devéria (1800–1857); National Library of Poland.",
+			"categories": [
+				"Achille Devéria",
+				"1835 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1835",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Aber wenn er in der Schlacht geblieben ware Mutter copper engraving (Lauenburg 1787, Polona G.1184)",
+			"description_en": "1787 Lauenburg almanac copper engraving \"Aber wenn er in der Schlacht geblieben wäre, Mutter? wie denn?\" by Berlin-Gdańsk illustrator Daniel Nikolaus Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Cornelis de Wael - Elegant company resting in a garden with classical statue 42 MP Baroque etching (pre-1667, Polona G.31259-WAF.261)",
+			"description_en": "Pre-1667 41.7-megapixel Flemish Baroque etching depicting a gathering of figures conversing beside a classical garden statue, by Antwerp-Genoa artist Cornelis de Wael (1592–1667); National Library of Poland.",
+			"categories": [
+				"Cornelis de Wael",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1667",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Ich muss erst wissen ob ich einen Feind oder einen Freund umarme engraving (Lauenburg 1787, Polona G.1184)",
+			"description_en": "1787 Lauenburg almanac copper engraving \"Ich muß erst wißen, ob ich einen Feind oder einen Freund umarme\" by Daniel Nikolaus Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "Modes de Paris Petit Courrier des Dames 1846 men's frock-coat fashion plate 43 MP hand-colored engraving (London S. & J. Fuller 1846, Polona G.43225-I)",
+			"description_en": "1846 London 43.1-megapixel hand-colored fashion plate \"Modes de Paris, Petit Courrier des Dames\" depicting two gentlemen in tailored mid-19th-century frock coats and top hat, published by S. & J. Fuller; National Library of Poland.",
+			"categories": [
+				"1840s fashion",
+				"1846 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Published by S. & J. Fuller (London, 1846)",
+			"date_override": "1846",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Antoine Michel Filhol and Joseph Lavallee - Galerie du Musee Napoleon Tome 3 29 MP title page (Paris 1804, Polona A.1111-G.XIX-II-20)",
+			"description_en": "1804 (An XII) Paris 29.4-megapixel title page of \"Galerie du Musée Napoléon, Tome troisième\" published by Antoine Michel Filhol and Joseph Lavallée, documenting the Louvre art collection under Napoleon I; National Library of Poland.",
+			"categories": [
+				"1804 books",
+				"Musée du Louvre",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Antoine Michel Filhol (1759–1812) and Joseph Lavallée (1747–1816)",
+			"date_override": "1804",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Domenico Anderson - Roma Basilica of San Clemente Hypogeum medieval Crucifixion fresco 54 MP photograph (Rome ca. 1890, Polona F-1008)",
+			"description_en": "Ca. 1890 Rome 53.5-megapixel art-documentary albumen photograph \"Roma - Ipogeo - Gesù in Croce - la Vergine e S. Giovanni - Chiesa di S. Clemente\" documenting the early medieval Crucifixion fresco in the lower Basilica of San Clemente, photographed by Domenico Anderson (1854–1938); KUL University Library.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"1890s photographs of Rome"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 28,
+			"stem": "Domenico Anderson - Roma Basilica of San Clemente Hypogeum 11th-century Translation of St. Clement fresco 54 MP photograph (Rome ca. 1890, Polona F-1005)",
+			"description_en": "Ca. 1890 Rome 53.5-megapixel art-documentary albumen photograph \"Roma - Ipogeo - Traslazione del Corpo di S. Clemente - Sec. XI - Chiesa di S. Clemente\" documenting the 11th-century fresco of the Translation of St. Clement's relics (with Saints Cyril and Methodius), photographed by Domenico Anderson (1854–1938); KUL University Library.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"1890s photographs of Rome"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 29,
+			"stem": "Domenico Anderson - Roma Basilica of San Clemente Hypogeum 9th-century Assumption of the Virgin fresco 54 MP photograph (Rome ca. 1890, Polona F-1004)",
+			"description_en": "Ca. 1890 Rome 53.7-megapixel art-documentary albumen photograph \"Roma - Ipogeo - L'Assunzione della Vergine - Sec. IX - Chiesa di S. Clemente\" documenting the 9th-century Ascension/Assumption fresco of Pope Leo IV in the lower Basilica of San Clemente, photographed by Domenico Anderson (1854–1938); KUL University Library.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"1890s photographs of Rome"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 30,
+			"stem": "Felix Bonfils - Ruelle allant au palais d'Herode vaulted alley in Jerusalem 68 MP albumen photograph (ca. 1870, Polona F.20331-AFF.III-54)",
+			"description_en": "Ca. 1870 68.2-megapixel architectural albumen photograph \"Ruelle allant au palais d'Hérode\" depicting a stone-vaulted medieval lane in the Old City of Jerusalem, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jerusalem",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 15 No. 377 - 20 March 1875 illustrated front page (Warsaw 1875, Polona mf. 32374)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 15, No. 377, 20 March 1875), published by Józef Unger, featuring a dramatic wood-engraved portrait study; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1875 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1875-03-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 15 No. 378 - 27 March 1875 illustrated front page (Warsaw 1875, Polona mf. 32374)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 15, No. 378, 27 March 1875), published by Józef Unger, featuring a winter wildlife wood engraving of ravens and a hare; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1875 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1875-03-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 15 No. 367 - 9 January 1875 illustrated front page (Warsaw 1875, Polona mf. 32374)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 15, No. 367, 9 January 1875), published by Józef Unger, featuring a wood-engraved portrait of Jan Chęciński; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1875 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1875-01-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 15 No. 374 - 27 February 1875 illustrated front page (Warsaw 1875, Polona mf. 32374)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 15, No. 374, 27 February 1875), published by Józef Unger, featuring a front-page wood-engraved male portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1875 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1875-02-27",
+			"allow_anonymous_override": true
+		}
+	]
+}
