@@ -1,0 +1,449 @@
+{
+	"batch": 114,
+	"summary_title": "Add Polona Batch 114 manifest and receipts",
+	"summary_body": "Includes 1584 Frankfurt Alessandro Guagnini Rerum Polonicarum Tomi tres, 1492 49 MP Leipzig Aristotle De caelo incunabulum, 1616 and 1624 Michael Piccart Observationes, 1514 48 MP Nuremberg Claudius Ptolemy Geographia (trans. Johannes Werner), 1484 47 MP Venice Gaetano da Thiene incunabulum (all Jagiellonian Library), four 9-189 MP 1571-1681 maps (1589 Joannes Portantius Livonia, 1681 189 MP Crimea Taurica Chersonesus, 1636 Hennenberger Prussia, 1571 132 MP Ortelius/Grodecki Poland), 1827 68 MP Bilozirka Palace Volhynia Ukraine, 1719 64 MP Krzeszow Abbot House and Warmbrunn spring drawing, 1846 53 MP David Weiss portrait of Countess Potocka, 1710 96 MP Nicolas Chateau portrait after Largilliere, 1829 Fryderyk Dietrich Zamoyski Palace Warsaw, Stanislaw Kostka Potocki architectural plan, 18th-c. Church Slavonic woodcut of Christ with Mary and Martha, seven verso-verified 1863-1887 Krakow studio portraits by Walery Rzewuski (incl. 25 MP Waleria Mycielska as Telimena in Pan Tadeusz) and Awit Szubert, four 1877-1878 Wikidata-linked Tygodnik Illustrowany issues, and six 1842-1880 Mozart, Haydn, J. S. Bach (incl. Mass in B minor BWV 232), Schubert, and Schumann editions.",
+	"creator_death_years": {
+		"Guagnini, Alessandro (1538-1614)": 1614,
+		"Pickart, Michael (1574-1620)": 1620,
+		"Klaudiusz Ptolemeusz (ok. 100-ok. 168)": 168,
+		"Hennenberger, Kaspar (1529-1600)": 1600,
+		"Grodecki, Wacław (ca 1535-1591)": 1591,
+		"Weiss, David (1775-1846)": 1846,
+		"Château, Nicolas (ca 1680-ca 1750) Rytownik": 1750,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Potocki, Stanisław Kostka (1755-1821)": 1821,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Haydn, Joseph (1732-1809). Kompozytor": 1809,
+		"Bach, Johann Sebastian (1685-1750). Kompozytor": 1750,
+		"Bach, Johann Sebastian (1685-1750)": 1750,
+		"Schubert, Franz (1797-1828). Kompozytor": 1828,
+		"Schumann, Robert (1810-1856). Kompozytor": 1856
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Alessandro Guagnini - Rerum Polonicarum Tomi tres Frankfurt Renaissance title page (Frankfurt am Main Wechel and Feyerabend 1584, Polona BJ St. Dr. Cim. 1197)",
+			"description_en": "1584 Frankfurt am Main 17.2-megapixel Renaissance printed title page (printed by Johann Wechel for Sigmund Feyerabend) of Italian-Polish chronicler Alessandro Guagnini's (1538–1614) \"Rerum Polonicarum Tomi tres\" surveying Polish kings from Lech to Stephen Báthory; Jagiellonian Library.",
+			"categories": [
+				"1584 books",
+				"Alessandro Guagnini",
+				"History of Poland",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1584"
+		},
+		{
+			"seq": 2,
+			"stem": "Aristotle - De caelo et mundo On the Heavens 49 MP Leipzig incunabulum title page (Leipzig Martin Landsberg 1492, Polona BJ St. Dr. Inc. 593)",
+			"description_en": "1492 Leipzig 48.9-megapixel incunabulum title leaf (printed by Martin Landsberg) with contemporary manuscript annotations of Aristotle's (384–322 BCE) \"De caelo et mundo\"; Jagiellonian Library.",
+			"categories": [
+				"1492 books",
+				"Incunabula",
+				"Aristotle",
+				"Books about astronomy",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Aristotle (384–322 BCE), printed by Martin Landsberg (Leipzig, 1492)",
+			"date_override": "1492",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Michael Piccart - Observationum Historico-Politicarum Decades sex posteriores Renaissance title page (Amberg Michael Forster 1616, Polona BJ Bien. G. I. 18 b)",
+			"description_en": "1616 Amberg early Baroque printed title page (printed by Michael Forster) of Altdorf philosopher and historian Michael Piccart's (1574–1620) \"Observationum Historico-Politicarum Decades sex posteriores\"; Jagiellonian Library.",
+			"categories": [
+				"1616 books",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1616"
+		},
+		{
+			"seq": 4,
+			"stem": "Michael Piccart - Observationum Historico-Politicarum Decades sex priores Nuremberg second edition title page (Nuremberg Simon Halbmaier 1624, Polona BJ Bien. G. I. 18 a)",
+			"description_en": "1624 Nuremberg printed title page (published by Simon Halbmaier) of Altdorf scholar Michael Piccart's (1574–1620) \"Observationum Historico-Politicarum Decades sex priores\"; Jagiellonian Library.",
+			"categories": [
+				"1624 books",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1624"
+		},
+		{
+			"seq": 5,
+			"stem": "Claudius Ptolemy translated by Johannes Werner - Nova translatio primi libri geographiae 48 MP Nuremberg Renaissance title page (Nuremberg Johann Stuchs 1514, Polona BJ St. Dr. Geogr. 2060)",
+			"description_en": "1514 Nuremberg 47.6-megapixel landmark mathematical-cartography Renaissance title page (printed by Johann Stüchs) of Claudius Ptolemy's Book I of \"Geographia\" in the new translation and map-projection commentary of Nuremberg mathematician Johannes Werner (1468–1528), with Regiomontanus; Jagiellonian Library.",
+			"categories": [
+				"1514 books",
+				"Geography (Ptolemy)",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1514"
+		},
+		{
+			"seq": 7,
+			"stem": "Gaetano da Thiene - Expositio in libros Aristotelis De caelo et mundo 47 MP Venice rubricated incunabulum leaf (Venice Andrea Torresano 1484, Polona BJ St. Dr. Inc. 505 III)",
+			"description_en": "1484 Venetian 47.2-megapixel double-column incunabulum opening leaf (printed by Andrea Torresano) of Paduan philosopher Gaetano da Thiene's (1387–ca. 1465) commentary on Aristotle's \"De caelo et mundo\"; Jagiellonian Library.",
+			"categories": [
+				"1484 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Gaetano da Thiene (1387–ca. 1465), printed by Andrea Torresano (Venice, 1484)",
+			"date_override": "1484",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Joannes Portantius published by Abraham Ortelius - Livoniae nova descriptio hand-colored Renaissance map of Livonia (Antwerp Plantin 1589, Polona ZZK 1 028)",
+			"description_en": "1589 Antwerp richly hand-colored miniature Renaissance copperplate map \"Livoniae nova descriptio\" depicting historical Livonia (Latvia and Estonia), after Joannes Portantius and published by Christophe Plantin and Philippe Galle for Abraham Ortelius; National Library of Poland.",
+			"categories": [
+				"1589 maps",
+				"Maps by Abraham Ortelius",
+				"Old maps of Livonia",
+				"National Library of Poland"
+			],
+			"author_override": "Joannes Portantius (fl. 1573–1598), published by Abraham Ortelius (1589)",
+			"date_override": "1589",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Janssonius-Waesberge and Moses Pitt - Taurica Chersonesus Crimea and Sea of Azov 189 MP hand-colored Baroque map (ante 1681, Polona ZZK 6 669)",
+			"description_en": "Ante 1681 189.0-megapixel hand-colored Baroque copperplate map \"Taurica Chersonesus, hodie Przecopsca, et Gazara dicitur\" depicting the Crimean Peninsula, Sea of Azov, and Black Sea coast, issued by Janssonius van Waesberge and Moses Pitt; National Library of Poland.",
+			"categories": [
+				"Maps made in the 17th century",
+				"Old maps of Crimea",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius van Waesberge (ca. 1616–1681) and Moses Pitt (1641–1697)",
+			"date_override": "ante 1681",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Kaspar Hennenberger published by Johannes Janssonius - Prussia accurate descripta 40 MP hand-colored map (Amsterdam 1636, Polona ZZK 18 625)",
+			"description_en": "1636 Amsterdam 39.9-megapixel hand-colored copperplate map \"Prussia accurate descripta\" depicting Prussia, the Vistula Lagoon, and the Curonian Spit after Kaspar Hennenberger (1529–1600), published by Johannes Janssonius; National Library of Poland.",
+			"categories": [
+				"1636 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1636"
+		},
+		{
+			"seq": 14,
+			"stem": "Waclaw Grodecki published by Abraham Ortelius - Poloniae finitimarumque locorum descriptio 1571 first-generation Renaissance map 132 MP (Antwerp 1571, Polona ZZK 18 612)",
+			"description_en": "1571 Antwerp 132.3-megapixel early copperplate edition of \"Poloniae finitimarumque locorum descriptio\" from Abraham Ortelius's \"Theatrum Orbis Terrarum\" (printed by Gillis Coppens van Diest), based on Wacław Grodecki's (ca. 1535–1591) map of Poland-Lithuania; National Library of Poland.",
+			"categories": [
+				"1571 maps",
+				"Maps by Abraham Ortelius",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1571"
+		},
+		{
+			"seq": 16,
+			"stem": "After Antoni Lange published by Piotr Piller - Bialozurka Chateau du Comte Michel Brzostowski Bilozirka Palace Volhynia Ukraine 68 MP lithograph (Lviv 1825-1827, Polona G.11657-II)",
+			"description_en": "1825–1827 Lviv 68.2-megapixel Romantic architectural lithograph (published by Piotr Piller after Antoni Lange, 1774–1842) depicting Count Michał Brzostowski's palace at Białozórka (Bilozirka, Ternopil Oblast, Volhynia, Ukraine); National Library of Poland.",
+			"categories": [
+				"Antoni Lange",
+				"Palaces in Ukraine",
+				"1820s lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Piotr Piller (1801–1874), after Antoni Lange (1774–1842)",
+			"date_override": "1825-1827",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Abbot House of Krzeszow and Schaffgotsch thermal spring pavilion Cieplice Silesia 64 MP wash drawing (1719, Polona R.15328-II)",
+			"description_en": "1719 64.3-megapixel Baroque architectural wash drawing depicting the Abbot's House of Krzeszów (Grüssau) and the Schaffgotsch thermal spring pavilion in Cieplice Śląskie-Zdrój (Bad Warmbrunn), Lower Silesia; National Library of Poland.",
+			"categories": [
+				"Cieplice Śląskie-Zdrój",
+				"1710s drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (1719)",
+			"date_override": "1719",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "David Weiss after Carl Friedrich Demiani - Portrait of Countess Potocka nee Komorowska 53 MP stipple engraving (1800-1846, Polona G.6711-II)",
+			"description_en": "1800–1846 52.8-megapixel neoclassical oval stipple engraving portrait of Countess Potocka née Komorowska, engraved by Viennese master David Weiss (1775–1846) after Carl Friedrich Demiani (1768–1823); National Library of Poland.",
+			"categories": [
+				"David Weiss",
+				"19th-century portrait prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1800-1846"
+		},
+		{
+			"seq": 20,
+			"stem": "Nicolas Chateau after Nicolas de Largilliere - Baroque portrait of a noblewoman with lapdog and parrot 96 MP engraving (Paris 1710, Polona G.31638-WAF.303)",
+			"description_en": "1710 Parisian 95.9-megapixel Baroque copperplate portrait engraving of an aristocratic lady seated with a lapdog and parrot, engraved by Nicolas Château (ca. 1680–ca. 1750) after French court painter Nicolas de Largillière (1656–1746); National Library of Poland.",
+			"categories": [
+				"Nicolas de Largillière",
+				"1710 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1710"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Dietrich - Widok palacu ordynata hrabi Zamoyskiego Zamoyski Blue Palace Warsaw aquatint (Warsaw Dal Trozzo 1827-1829, Polona G.33970)",
+			"description_en": "1827–1829 Warsaw architectural aquatint \"Widok pałacu ordynata hrabi Zamoyskiego, obok o.o. Reformatów\" depicting the Blue Palace (Pałac Błękitny) of the Zamoyski family on Senatorska Street in Warsaw, by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Blue Palace",
+				"1820s prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1827-1829"
+		},
+		{
+			"seq": 22,
+			"stem": "Stanislaw Kostka Potocki - Architectural floor plans of a Neoclassical merchants inn building (1791-1810, Polona R.4923)",
+			"description_en": "1791–1810 Polish Enlightenment ink-and-wash architectural floor plans for a Neoclassical merchants' inn, drawn by statesman and architect Stanisław Kostka Potocki (1755–1821); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1791-1810"
+		},
+		{
+			"seq": 23,
+			"stem": "Christ in the House of Mary and Martha Eastern Orthodox Church Slavonic woodcut book illustration (1700-1800, Polona G.69132-I)",
+			"description_en": "18th-century Eastern Orthodox Church Slavonic woodcut book illustration depicting Jesus Christ teaching in the house of Mary and Martha of Bethany; National Library of Poland.",
+			"categories": [
+				"Martha and Mary",
+				"18th-century woodcuts",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (18th century)",
+			"date_override": "1700-1800",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen portrait of priest Wojciech Wolek (Krakow ca. 1863, Polona F.6816)",
+			"description_en": "Ca. 1863 Kraków studio carte-de-visite albumen vignette portrait of bearded cleric Wojciech Wołek (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Studio albumen group portrait of Countess Katarzyna Potocka with grandsons Adam Zamoyski and Adam Krasinski (Krakow 1887, Polona F.119363-W)",
+			"description_en": "1887 Kraków studio albumen family group portrait of Countess Katarzyna Potocka née Branicka (1825–1907) flanked by her grandsons Count Adam Zamoyski and Count Adam Krasiński (inscribed 1887 on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Katarzyna Potocka (née Branicka)",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1887"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Studio theatrical albumen portrait of Waleria Mycielska nee Tarnowska as Telimena from Adam Mickiewicz Pan Tadeusz 25 MP (Krakow ca. 1873, Polona F.72776-G)",
+			"description_en": "Ca. 1873 Kraków 25.4-megapixel large-format studio albumen theatrical costume portrait of Countess Waleria Mycielska née Tarnowska in the role of Telimena from Adam Mickiewicz's national epic \"Pan Tadeusz\" (inscribed on recto), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Pan Tadeusz",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 27,
+			"stem": "Awit Szubert - Studio carte-de-visite albumen portrait of Zalasinski (Krakow ca. 1878, Polona F.2540)",
+			"description_en": "Ca. 1878 Kraków studio carte-de-visite albumen portrait of Zalasiński from the Kraszewski collection (inscribed on ornamental red verso), photographed by Kraków master photographer Awit Szubert (1837–1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1878"
+		},
+		{
+			"seq": 28,
+			"stem": "Awit Szubert - Studio cabinet albumen portrait of Feliks Glicksmann 17 MP (Krakow 1885, Polona F.35969-W)",
+			"description_en": "1885 Kraków 17.1-megapixel studio cabinet albumen portrait of Feliks Glicksmann (dated 1885 on ornamental red verso), photographed by Awit Szubert (1837–1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1885"
+		},
+		{
+			"seq": 29,
+			"stem": "Awit Szubert - Studio cabinet albumen portrait of Franciszek Mieczyslaw Gluchowski 17 MP (Krakow 1885, Polona F.35977-W)",
+			"description_en": "1885 Kraków 16.9-megapixel studio cabinet albumen portrait of Franciszek Mieczysław Głuchowski (dated 1885 on ornamental red verso), photographed by Awit Szubert (1837–1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1885"
+		},
+		{
+			"seq": 30,
+			"stem": "Awit Szubert - Studio cabinet albumen double portrait of a seated mother and young daughter 19 MP (Krakow ca. 1880, Polona F.76256-AFF.III-94)",
+			"description_en": "Ca. 1880 Kraków 18.7-megapixel studio cabinet albumen portrait of an unidentified mother seated beside her young daughter, photographed by Awit Szubert (1837–1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 5 No. 108 19 January 1878 front page with village genre wood engraving 17 MP (Warsaw Jozef Unger 1878, Polona mf. 33380-108)",
+			"description_en": "19 January 1878 Warsaw 16.9-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 5, No. 108, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1878 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1878)",
+			"date_override": "19 January 1878",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 5 No. 113 23 February 1878 front page with pine forest chapel wood engraving 17 MP (Warsaw Jozef Unger 1878, Polona mf. 33380-113)",
+			"description_en": "23 February 1878 Warsaw 17.4-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 5, No. 113, published by Józef Unger), featuring a wooded hilltop wayside chapel engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1878 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1878)",
+			"date_override": "23 February 1878",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 4 No. 92 29 September 1877 front page with peasant couple wood engraving 18 MP (Warsaw Jozef Unger 1877, Polona mf. 33383-92)",
+			"description_en": "29 September 1877 Warsaw 17.7-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 4, No. 92, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1877 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1877)",
+			"date_override": "29 September 1877",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 4 No. 81 14 July 1877 front page with Reineke-Lis Reynard the Fox wood engraving 18 MP (Warsaw Jozef Unger 1877, Polona mf. 33383-81)",
+			"description_en": "14 July 1877 Warsaw 17.7-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 4, No. 81, published by Józef Unger), featuring an illustration to Goethe's \"Reynard the Fox\" (\"Do poematu Reineke-Lis\"); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Reynard cycle",
+				"1877 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1877)",
+			"date_override": "14 July 1877",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Wolfgang Amadeus Mozart - Werke Serie 7 Kanons Partitur Breitkopf and Hartel 24 MP title page (Leipzig 1877, Polona Mus.III.108.462-7-2)",
+			"description_en": "1877 Leipzig 24.1-megapixel complete-edition full-score title page (Alte Mozart-Ausgabe, Breitkopf & Härtel) for Serie 7, Zweite Abtheilung: Kanons by Wolfgang Amadeus Mozart (1756–1791); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 36,
+			"stem": "Joseph Haydn - Ochsen-Menuett Echo Muzyczne Warsaw engraved piano score opening page (Warsaw Wincenty Kruzinski 1878, Polona Mus.III.90.843)",
+			"description_en": "1878 Warsaw engraved sheet-music opening page (published in \"Echo Muzyczne\" edited by Wincenty Kruziński) for \"Ochsen-Menuett\" attributed to Joseph Haydn (1732–1809); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Joseph Haydn",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		},
+		{
+			"seq": 37,
+			"stem": "Johann Sebastian Bach - Werke Jahrgang 13.1 Trauungs-Cantaten Bach-Gesellschaft 26 MP title page (Leipzig Breitkopf and Hartel 1864, Polona Mus.III.98.407)",
+			"description_en": "1864 Leipzig 26.4-megapixel blackletter Bach-Gesellschaft complete-edition title page (published by Breitkopf & Härtel, edited by Wilhelm Rust) for Johann Sebastian Bach's (1685–1750) Wedding Cantatas (BWV 195–197, 250–252); National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Johann Sebastian Bach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 38,
+			"stem": "Johann Sebastian Bach - Messe in H-moll Mass in B minor BWV 232 Edition Peters green vocal score cover (Leipzig C. F. Peters ca. 1880, Polona Mus.II.20.608)",
+			"description_en": "Ca. 1880 Leipzig iconic light-green Edition Peters No. 37 vocal score cover (piano reduction by Hugo Ulrich) of Johann Sebastian Bach's (1685–1750) \"Mass in B minor\" (Messe in h-Moll, BWV 232); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Mass in B minor",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 40,
+			"stem": "Franz Schubert - Schwanengesang D. 957 Chant du Cygne Tobias Haslinger title page (Vienna 1842, Polona Mus.III.94.249)",
+			"description_en": "1842 Viennese engraved title page (published by Tobias Haslinger) listing all fourteen songs of Franz Schubert's (1797–1828) posthumous song cycle \"Schwanengesang\" (D. 957); National Library of Poland.",
+			"categories": [
+				"1840s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 41,
+			"stem": "Robert Schumann - Papillons Op. 9 Perles Musicales Breitkopf and Hartel lithographic title page (Leipzig ca. 1860, Polona Mus.III.88.142)",
+			"description_en": "Ca. 1860 Leipzig ornamental-border lithographic series title page (\"Perles Musicales\", published by Breitkopf & Härtel) for Robert Schumann's (1810–1856) piano suite \"Papillons\", Op. 9; National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
