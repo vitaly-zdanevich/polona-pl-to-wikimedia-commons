@@ -1,0 +1,392 @@
+{
+	"batch": 117,
+	"summary_title": "Add Polona Batch 117 manifest and receipts",
+	"summary_body": "Includes 1578 Geneva Girolamo Benzoni Novae Novi Orbis Historiae (Jagiellonian Library), 1629 Cologne 39 MP Antoine d'Averoult Florum Exemplorum (Jagiellonian Library), 1880 Krakow lithographic facsimile of Jan Dlugosz Historya o S. Stanislawie, eight 7-186 MP 18th-century British and American maps of Poland-Lithuania (1798 Philadelphia Mathew Carey/Joseph T. Scott, 186 MP 1766 Emanuel Bowen, 1717 Herman Moll, 129 MP 1774 and 127 MP 1794 Samuel Dunn, 145 MP ca. 1700 Edward Wells, 1744 John Senex, 1792 John Gibson), 1840 45 MP Karol Auer Lviv view, 1612 Crispin de Passe engraving, 1731 98 MP Salomon Kleiner Schloss Seehof view, pre-1800 81 MP Georg Balthasar Probst hand-colored Augsburg vue d'optique, 1765 St. Adalbert of Prague engraving, six 1863-1880 Walery Rzewuski Krakow portraits (incl. January Uprising insurgents Boleslaw Kloczowski and Kazimierz Grudzinski), 1876 Wikidata-linked Wedrowiec Vol. 14 No. 344 front page, and seven 1785-1882 Mozart and Beethoven editions highlighted by 1785 Vienna Artaria 49 MP lifetime first edition of Mozart Piano Concerto No. 13 K. 415, 1804 Vienna first edition of Beethoven Symphony No. 2 Op. 36, and 1808 Bonn Beethoven Coriolan Overture Op. 62.",
+	"creator_death_years": {
+		"Benzoni, Girolamo (1519-ca 1572)": 1572,
+		"Averoult, Antoine d' (1553-1614)": 1614,
+		"Długosz, Jan (1415-1480). Autor": 1480,
+		"Bowen, Emanuel (ok. 1693-1767)": 1767,
+		"Dunn, Samuel (?-1794). Autor": 1794,
+		"Dunn, Samuel (?-1794) Autor": 1794,
+		"Wells, Edward (1667-1727)": 1727,
+		"Passe, Crispin de (1564-1637)": 1637,
+		"Kleiner, Salomon (1700-1761)": 1761,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Girolamo Benzoni - Novae Novi Orbis Historiae 17 MP title page (Geneva Eustache Vignon 1578, Polona BJ Bien. E. III. 1)",
+			"description_en": "1578 Geneva 17.4-megapixel title page of Girolamo Benzoni's \"Novae Novi Orbis Historiae, id est Rerum ab Hispanis in India Occidentali hactenus gestarum libri tres\" (translated and annotated by Urbain Chauveton, with Nicolas Le Challeux's narrative), printed by Eustache Vignon; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1578 books",
+				"Girolamo Benzoni",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1578"
+		},
+		{
+			"seq": 3,
+			"stem": "Antoine d'Averoult - Florum Exemplorum sive Catechismi Historialis Pars IV 39 MP title page (Cologne Johann Kinckius 1629, Polona BJ Bien. L. II. 2)",
+			"description_en": "1629 Cologne 38.8-megapixel title page with Jesuit IHS woodcut device of \"Florum Exemplorum sive Catechismi Historialis Pars IV\" by Antoine d'Averoult (1553–1614), published by Johann Kinckius; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1629 books",
+				"Title pages",
+				"IHS (Christian emblem)",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1629"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan Dlugosz trans. Mikolaj z Wilkowiecka - Historya o S. Stanislawie Biskupie Krakowskim lithographic title page facsimile (Krakow ca. 1880, Polona Podr.SD Mag.F III.118)",
+			"description_en": "Ca. 1880 Kraków lithographic facsimile (printed at A. Pruszyński's lithography workshop) of the 1578 woodcut title page of \"Historya o S. Stanisławie Biskupie Krakowskim Patronie Polskim\" by Jan Długosz (1415–1480), translated into Polish by Mikołaj z Wilkowiecka (ca. 1524–1601); National Library of Poland.",
+			"categories": [
+				"Saint Stanislaus",
+				"Jan Długosz",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 5,
+			"stem": "Joseph T. Scott and Mathew Carey - Poland engraved map (Philadelphia 1798, Polona ZZK 54 826 A)",
+			"description_en": "1798 Philadelphia engraved map of Poland by Joseph T. Scott, published for Mathew Carey's American atlas; National Library of Poland.",
+			"categories": [
+				"1798 maps",
+				"Old maps of Poland",
+				"Mathew Carey",
+				"National Library of Poland"
+			],
+			"author_override": "Joseph T. Scott (engraver), published by Mathew Carey (1760–1839)",
+			"date_override": "1798",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Emanuel Bowen - A new and accurate map of Poland Lithuania &c. 186 MP map (London 1766, Polona ZZK 14 873)",
+			"description_en": "1766 London 185.7-megapixel engraved map \"A new and accurate map of Poland, Lithuania &c. devided into its palatinats : drawn from the best authorities\" by Emanuel Bowen (ca. 1693–1767); National Library of Poland.",
+			"categories": [
+				"1766 maps",
+				"Old maps of Poland",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Maps by Emanuel Bowen",
+				"National Library of Poland"
+			],
+			"date_override": "1766"
+		},
+		{
+			"seq": 7,
+			"stem": "Herman Moll - Veteris et novae Regni Poloniae Magnique Ducatus Lithuaniae 38 MP map (London 1709-1717, Polona ZZK 14 654)",
+			"description_en": "1709–1717 London 38.4-megapixel engraved map \"Veteris et novae Regni Poloniae Magnique Ducatus Lithuaniae cum suis palatinatibus ac confiniis descriptio\", engraved by Herman Moll (ca. 1654–1732) and published by Awnsham and John Churchill; National Library of Poland.",
+			"categories": [
+				"1710s maps",
+				"Old maps of Poland",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Maps by Herman Moll",
+				"National Library of Poland"
+			],
+			"author_override": "Herman Moll (ca. 1654–1732)",
+			"date_override": "1709-1717",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Samuel Dunn - Poland with its divisions before the late partition 129 MP map (London Robert Sayer 1774, Polona ZZK 27 094)",
+			"description_en": "1774 London 129.3-megapixel hand-colored engraved map \"Poland : with its divisions before the late partition\" by Samuel Dunn (d. 1794), printed for Robert Sayer; National Library of Poland.",
+			"categories": [
+				"1774 maps",
+				"Old maps of Poland",
+				"Maps by Samuel Dunn",
+				"National Library of Poland"
+			],
+			"date_override": "1774"
+		},
+		{
+			"seq": 9,
+			"stem": "Edward Wells - A new map of present Poland Hungary Walachia Moldavia Little Tartary 145 MP map (Oxford ca. 1700, Polona ZZK 18 635)",
+			"description_en": "Ca. 1700 Oxford 145.3-megapixel engraved map \"A new map of present Poland, Hungary, Walachia, Moldavia, Little Tartary &c. : shewing their principall divisions, cities, towns, rivers, mountains &c.\" by Edward Wells (1667–1727), engraved by Benjamin Cole; National Library of Poland.",
+			"categories": [
+				"1700 maps",
+				"Old maps of Poland",
+				"Old maps of Hungary",
+				"Maps by Edward Wells (theologian)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1700"
+		},
+		{
+			"seq": 10,
+			"stem": "John Senex attr. - A new Map of Poland from the latest Observations 27 MP hand-colored map (London 1744, Polona ZZK 54 830 A)",
+			"description_en": "1744 London 27.4-megapixel hand-colored engraved map \"A new Map of Poland from the latest Observations\", attributed to John Senex (ca. 1678–1740), published in London by A. Ward, J. & P. Knapton, T. Longman, and partners; National Library of Poland.",
+			"categories": [
+				"1744 maps",
+				"Old maps of Poland",
+				"Maps by John Senex",
+				"National Library of Poland"
+			],
+			"author_override": "Attributed to John Senex (ca. 1678–1740)",
+			"date_override": "1744",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Samuel Dunn - A new map of the Kingdom of Poland with the dismember'd provinces 127 MP map (London Laurie & Whittle 1794, Polona ZZK 31 389 A)",
+			"description_en": "1794 London 127.2-megapixel hand-colored engraved map \"A new map of the Kingdom of Poland : with all its divisions and the dismember'd provinces\" by Samuel Dunn (d. 1794), published by Laurie & Whittle; National Library of Poland.",
+			"categories": [
+				"1794 maps",
+				"Old maps of Poland",
+				"Maps by Samuel Dunn",
+				"National Library of Poland"
+			],
+			"date_override": "1794"
+		},
+		{
+			"seq": 12,
+			"stem": "John Gibson attr. - Poland engraved pocket map (London C.D. Piguenit 1792, Polona ZZK 54 824 A)",
+			"description_en": "1792 London engraved pocket map of Poland with descriptive cartouche, attributed to John Gibson (active 1750–1792) and published by C. D. Piguenit; National Library of Poland.",
+			"categories": [
+				"1792 maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Attributed to John Gibson (active 1750–1792)",
+			"date_override": "1792",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Karol Auer - Widok jednej czesci Lwowa z plantacyami ku krakowskiemu przedmiesciu 45 MP lithograph (Lviv Piotr Piller ca. 1840, Polona G.4046-II)",
+			"description_en": "Ca. 1840 Lviv 45.0-megapixel panoramic lithograph \"Widok jednej części Lwowa z plantacyami ku krakowskiemu przedmieściu, wzięty z domu Penthera\" (View of Lviv promenades toward Krakow Suburb), lithographed by Karol Auer and published by Piotr Piller (1801–1874) in \"Galicyja w obrazach\"; National Library of Poland.",
+			"categories": [
+				"Karol Auer",
+				"Lviv in art",
+				"1840s lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Karol Auer (active 1837–1858), published by Piotr Piller",
+			"date_override": "ca. 1840",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Crispin de Passe the Elder - Deus Pater ex quo omnia angel engraving (Cologne ca. 1569-1612, Polona A.645-G.XVII-III-1)",
+			"description_en": "Ca. 1569–1612 Cologne copper engraving \"Deus Pater ex quo omnia, Dominus Iesus Christus per quem omnia...\" depicting an angel with Latin devotional inscription, engraved by Crispijn van de Passe the Elder (1564–1637); National Library of Poland.",
+			"categories": [
+				"Crispijn van de Passe (I)",
+				"Angels in art",
+				"National Library of Poland"
+			],
+			"date_override": "1569-1612",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 18,
+			"stem": "Salomon Kleiner - Representation exacte du chateau de chasse de Marquardsbourg ou Seehof 98 MP engraving (Augsburg 1731, Polona A.719-G.XVIII-III-5)",
+			"description_en": "1731 Augsburg 97.6-megapixel bird's-eye architectural copper engraving by Salomon Kleiner (1700–1761), published by Jeremias Wolff Erben / Johann Balthasar Probst, depicting Schloss Seehof (Marquardsburg) and its formal Baroque gardens near Bamberg; National Library of Poland.",
+			"categories": [
+				"Schloss Seehof",
+				"Salomon Kleiner",
+				"1731 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1731",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Georg Balthasar Probst - Prospectus Plateae Pictorum Augustae Augsburg street view 81 MP hand-colored vue d'optique (Augsburg pre-1800, Polona G.8874-II)",
+			"description_en": "Pre-1800 Augsburg 80.6-megapixel hand-colored optical perspective print (vue d'optique) \"Prospectus Plateae Pictorum dictae a Perlaico versus Ecclesiam Cathedralis B.V.M. Augustae\", published by Georg Balthasar Probst (1732–1801), looking along the street toward Augsburg Cathedral; National Library of Poland.",
+			"categories": [
+				"Georg Balthasar Probst (1732-1801)",
+				"Historic views of Augsburg",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Georg Balthasar Probst (1732–1801)",
+			"date_override": "before 1800",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Martyrdom of Adalbert Bishop of Prague engraving from Henry Southwell New Book of Martyrs (London 1765, Polona G.68161)",
+			"description_en": "1765 London 12.8-megapixel copper engraving \"Adalbert Bishop of Prague\" depicting the martyrdom of Saint Adalbert of Prague, engraved after Dodd for Henry Southwell's \"The New Book of Martyrs\"; National Library of Poland.",
+			"categories": [
+				"Adalbert of Prague",
+				"1765 prints",
+				"National Library of Poland"
+			],
+			"author_override": "After Dodd, from Henry Southwell (1729–1779)",
+			"date_override": "1765",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Walery Rzewuski - Portrait of the wife of Jozef Badeni in crinoline dress (Krakow ca. 1865, Polona F.15061)",
+			"description_en": "Ca. 1865 Kraków full-length albumen studio portrait of the wife of Józef Badeni in crinoline gown, photographed by Walery Rzewuski (1837–1888, Kraków verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 22,
+			"stem": "Walery Rzewuski - Portrait of January Uprising insurgent Boleslaw Kloczowski with sabre (Krakow 1863, Polona F.6842-AFF.III-31)",
+			"description_en": "1863 Kraków 11.2-megapixel albumen studio portrait of January Uprising insurgent Bolesław Kłoczowski holding a drawn sabre, photographed by Walery Rzewuski (1837–1888), with contemporary 8 September 1863 Kraków autograph dedication on verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"January Uprising",
+				"1863 portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 23,
+			"stem": "Walery Rzewuski - Portrait of January Uprising insurgent Kazimierz Grudzinski (Krakow 1863, Polona F.6839-AFF.III-31)",
+			"description_en": "1863 Kraków 11.2-megapixel albumen studio portrait of January Uprising insurgent Captain Kazimierz Grudziński in uniform, photographed by Walery Rzewuski (1837–1888), with biographical note on the 1863 Battle of Kobylanka on verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"January Uprising",
+				"1863 portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Portrait of Ludwika Turno nee Mycielska (Krakow ca. 1880, Polona F.120067-W)",
+			"description_en": "Ca. 1880 Kraków carte-de-visite portrait of Ludwika Turno née Mycielska, photographed by Walery Rzewuski (1837–1888, Kraków Wesoła recto and verso studio imprints verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Portrait of a young man 12 MP cabinet photograph (Krakow 1870-1879, Polona F.44761-AFF.III-68)",
+			"description_en": "1870–1879 Kraków 11.8-megapixel albumen studio portrait of an unidentified young man, photographed by Walery Rzewuski (1837–1888, Kraków Kolejowa 27B recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1879"
+		},
+		{
+			"seq": 27,
+			"stem": "Walery Rzewuski - Portrait of Henryk Dolkowski standing by a desk (Krakow ante 1867, Polona F.119789-AFF.III-149)",
+			"description_en": "Pre-1867 Kraków full-length carte-de-visite studio portrait tentatively identified as Henryk Dołkowski, photographed by Walery Rzewuski (1837–1888, Kraków Ulica Kopernika 29 verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "before 1867"
+		},
+		{
+			"seq": 28,
+			"stem": "Wedrowiec Series 2 Vol. 14 No. 344 - 3 August 1876 illustrated front page (Warsaw 1876, Polona mf. 31348)",
+			"description_en": "Front page of the Warsaw illustrated geographical and travel weekly \"Wędrowiec\" (Series 2, Vol. 14, No. 344, 3 August 1876), featuring an article and wood engraving on \"Szwajcarya amerykańska\" (the American West); National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1876 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1876-08-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Ludwig van Beethoven - Grande Sinfonie Op. 36 Symphony No. 2 first edition title page (Vienna Bureau d'Arts et d'Industrie 1804, Polona Mus.III.99.303 Cim.)",
+			"description_en": "1804 Vienna 13.0-megapixel first-edition orchestral parts title page of Ludwig van Beethoven's Symphony No. 2 in D major, Op. 36 (\"Grande Sinfonie... composée et dediée à son Altesse Monseigneur le Prince Charles de Lichnowsky\"), published by Bureau d'Arts et d'Industrie; National Library of Poland.",
+			"categories": [
+				"Symphony No. 2 (Beethoven)",
+				"Sheet music of Ludwig van Beethoven",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1804"
+		},
+		{
+			"seq": 30,
+			"stem": "Wolfgang Amadeus Mozart - Grand Concert Oeuvre IV Livre 3 Piano Concerto No. 13 K. 415 49 MP lifetime first edition title page (Vienna Artaria 1785, Polona Mus.III.616)",
+			"description_en": "1785 Vienna 49.4-megapixel engraved lifetime first-edition title page of Wolfgang Amadeus Mozart's Piano Concerto No. 13 in C major, K. 415 (\"Grand Concert pour le Clavecin ou Forte-Piano... Oeuvre IV, Livre 3\"), published in Vienna by Artaria Comp.; National Library of Poland.",
+			"categories": [
+				"Piano Concerto No. 13 (Mozart)",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 31,
+			"stem": "Wolfgang Amadeus Mozart - Oeuvres Complettes Cahier V XXX Gesange title page (Leipzig Breitkopf & Hartel 1799, Polona Mus.III.618-5)",
+			"description_en": "1799 Leipzig 13.1-megapixel title page of \"XXX Gesänge mit Begleitung des Pianoforte von W. A. Mozart\" (Oeuvres Complettes, Cahier V), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1799"
+		},
+		{
+			"seq": 32,
+			"stem": "Wolfgang Amadeus Mozart - Sonates pour le Piano-Forte No. 10 K. 332 25 MP ornamental title page (Berlin Ch. Paes ca. 1820, Polona Mus.II.20.742 Cim.)",
+			"description_en": "Ca. 1820 Berlin 25.4-megapixel ornamental engraved title page of Wolfgang Amadeus Mozart's Piano Sonata No. 12 in F major, K. 332 (\"Sonates pour le Piano-Forte, No. 10\"), published by Ch. Paes; National Library of Poland.",
+			"categories": [
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1820"
+		},
+		{
+			"seq": 33,
+			"stem": "Wolfgang Amadeus Mozart - Mozarts Werke Serie VI Zweiter Band 26 MP decorative cover (Leipzig Breitkopf & Hartel 1882, Polona Mus.III.108.462-6-2)",
+			"description_en": "1882 Leipzig 26.2-megapixel decorative title cover of \"Wolfgang Amadeus Mozarts Werke, Serie VI: Arien, Duette, Terzette und Quartette mit Begleitung des Orchesters, Zweiter Band (Nr. 24–47)\", published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 34,
+			"stem": "Wolfgang Amadeus Mozart - Figaro's Hochzeit Klavierauszug calligraphic title page (Braunschweig G. Meyer ca. 1830, Polona Mus.II.30.844)",
+			"description_en": "Ca. 1830 Braunschweig 15.2-megapixel calligraphic engraved title page of \"Figaro's Hochzeit: Komische Oper in vier Aufzügen von W. A. Mozart\" (vocal score), published by G. M. Meyer; National Library of Poland.",
+			"categories": [
+				"Le nozze di Figaro",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 35,
+			"stem": "Ludwig van Beethoven - Ouverture a Grand Orchestre Coriolan Op. 62 title page (Bonn N. Simrock 1808, Polona Mus.III.99.313 Cim.)",
+			"description_en": "1808 Bonn 12.8-megapixel early lifetime edition title page of Ludwig van Beethoven's Coriolan Overture, Op. 62 (\"Ouverture à Grand Orchestre: Coriolan, Tragédie de Mr. de Collin\"), published by N. Simrock; National Library of Poland.",
+			"categories": [
+				"Coriolan Overture",
+				"Sheet music of Ludwig van Beethoven",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1808"
+		}
+	]
+}
