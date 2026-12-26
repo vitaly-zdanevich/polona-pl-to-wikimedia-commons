@@ -1,0 +1,315 @@
+{
+	"batch": 121,
+	"summary_title": "Add Polona Batch 121 manifest and receipts",
+	"summary_body": "Highlighted by the 1561 Krakow Szarffenberger woodcut title page of Biblia Leopolity (first complete printed Bible in Polish). Also includes 1497 Nuremberg Koberger St. Bruno of Wurzburg Psalterium incunabulum, 1593 Geneva and 1594 Frankfurt Chronicon Carionis editions, four 144-195 MP maps (195 MP Frederick de Wit Poland-Lithuania, 168 MP 1692 Vincenzo Coronelli Lower Silesia, 184 MP Frederick de Wit Grand Duchy of Lithuania, 144 MP 1595 Gerardus Mercator Crimea Taurica Chersonesus), 1793 32 MP hand-colored Torun panorama (Copernicus Library), 1847 Poppel/Lange Gutenberg Monument in Mainz, 1630 47 MP Jacques Callot Vue du Louvre, 1842 Eduard Gurk hand-colored Carlsbad, 1845 107 MP Jiri Dobler Jerusalem from the Valley of Jehoshaphat, 1685 24 MP Kamianets-Podilskyi Fortress Ukraine, 51 MP St. Anthony Chapel altar, four 1862-1889 photographs by Awit Szubert, Karol Beyer (1862 Wilanow Palace), and Walery Rzewuski (40 MP Emanuel Moszynski and Helena Modrzejewska as Countess de Meyran), and five Chopin, Schubert, and Liszt/Donizetti editions.",
+	"creator_death_years": {
+		"Carion, Johann (1499-1537)": 1537,
+		"Wit, Frederick de (1630-1706)": 1706,
+		"Wit, Frederick de (1630-1706). Autor Wydawca": 1706,
+		"Coronelli, Vincenzo (1650-1718)": 1718,
+		"Mercator, Gerhard (1512-1594) Autor": 1594,
+		"Poppel, Johann Gabriel Friedrich (1807-1882) Rytownik": 1882,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Gurk, Eduard (1801-1841)": 1841,
+		"Döbler, Jiří (1788-1845) Rytownik": 1845,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Schubert, Franz (1797-1828)": 1828,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan Leopolita - Biblia Leopolity first complete printed Polish Bible 20 MP woodcut title page (Krakow Szarffenberger 1561, Polona SD XVI.F.654)",
+			"description_en": "1561 Kraków 20.1-megapixel red-and-black Renaissance woodcut title page of \"Biblia, to iest kxięgi Stharego y Nowego Zakonu na polski ięzyk... nowo wyłożona\" (Biblia Leopolity — the first complete printed translation of the Bible into Polish, edited by Jan Leopolita, 1523–1572, and printed by Mikołaj and Stanisław Szarffenberger); National Library of Poland.",
+			"categories": [
+				"1561 books",
+				"Polish Bibles",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Edited by Jan Leopolita (1523–1572), printed by Mikołaj and Stanisław Szarffenberger",
+			"date_override": "1561",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Saint Bruno of Wurzburg - Psalterium incunabulum rubricated opening leaf (Nuremberg Anton Koberger 1497, Polona SD Inc.Qu.259)",
+			"description_en": "1497 Nuremberg incunabulum opening leaf with hand-rubricated red initial of \"Psalterium, Lat.\", edited by Saint Bruno, Bishop of Würzburg (1005–1045) and printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1497 books",
+				"Incunabula",
+				"Psalters",
+				"National Library of Poland"
+			],
+			"author_override": "Edited by Saint Bruno of Würzburg (1005–1045), printed by Anton Koberger",
+			"date_override": "1497",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Carion Philipp Melanchthon and Kaspar Peucer - Chronicon Carionis title page (Frankfurt Johann Feyerabend 1594, Polona SD XVI.O.795)",
+			"description_en": "1594 Frankfurt am Main title page with printer woodcut device of \"Chronicon Carionis expositum et auctum\" by Johann Carion (1499–1537), Philipp Melanchthon (1497–1560), and Kaspar Peucer (1525–1602), printed by Johann Feyerabend; National Library of Poland.",
+			"categories": [
+				"1594 books",
+				"Johann Carion",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1594"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Carion Philipp Melanchthon and Kaspar Peucer - Chronicon Carionis title page (Geneva Jean Le Preux 1593, Polona SD XVI.O.1008)",
+			"description_en": "1593 Geneva title page with printer woodcut emblem of \"Chronicon Carionis expositum et auctum\" by Johann Carion, Philipp Melanchthon, and Kaspar Peucer, printed by Jean Le Preux; National Library of Poland.",
+			"categories": [
+				"1593 books",
+				"Johann Carion",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1593"
+		},
+		{
+			"seq": 8,
+			"stem": "Frederick de Wit - Regni Poloniae et Ducatus Lithuaniae 195 MP hand-colored map (Amsterdam ante 1689, Polona ZZK 14 845)",
+			"description_en": "Pre-1689 Amsterdam 194.6-megapixel hand-colored engraved map \"Regni Poloniae et Ducatus Lithuaniae, Voliniae, Podoliae, Ucraniae, Prussiae, Livoniae et Curlandiae descriptio\" by Frederick de Wit (1630–1706); National Library of Poland.",
+			"categories": [
+				"1680s maps",
+				"Old maps of Poland",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Frederick de Wit",
+				"National Library of Poland"
+			],
+			"date_override": "before 1689"
+		},
+		{
+			"seq": 12,
+			"stem": "Vincenzo Coronelli - Silesia Inferiore 168 MP map of Lower Silesia (Venice 1692, Polona ZZK 18 601)",
+			"description_en": "1692 Venice 167.7-megapixel engraved map \"Silesia Inferiore : dedicata P. Cosmografo Coronelli\" depicting Lower Silesia with ornate heraldic cartouche by Venetian cosmographer Vincenzo Coronelli (1650–1718); National Library of Poland.",
+			"categories": [
+				"1692 maps",
+				"Old maps of Silesia",
+				"Maps by Vincenzo Coronelli",
+				"National Library of Poland"
+			],
+			"date_override": "1692"
+		},
+		{
+			"seq": 14,
+			"stem": "Frederick de Wit - Magni Ducatus Lithuaniae tabula 184 MP hand-colored map (Amsterdam ca. 1690, Polona ZZK 14 622)",
+			"description_en": "Ca. 1690 Amsterdam 184.0-megapixel vibrantly hand-colored engraved map \"Magni Ducatus Lithuaniae tabula : divisa tam in palatinatus, quam in subjacentes castellanias\" by Frederick de Wit (1630–1706) after Joan Blaeu; National Library of Poland.",
+			"categories": [
+				"1690s maps",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Old maps of Belarus",
+				"Frederick de Wit",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1690"
+		},
+		{
+			"seq": 15,
+			"stem": "Gerardus Mercator - Taurica Chersonesus Crimea and Black Sea 144 MP hand-colored map (Duisburg 1595, Polona ZZK 1 631)",
+			"description_en": "1595 Duisburg 144.1-megapixel hand-colored engraved map \"Taurica Chersonesus : Nostra aetate Przecopsa et Gazara dicitur\" depicting Crimea, the Sea of Azov, and southern Ukraine by Gerardus Mercator (1512–1594); National Library of Poland.",
+			"categories": [
+				"1595 maps",
+				"Old maps of Crimea",
+				"Old maps of Ukraine",
+				"Maps by Gerardus Mercator",
+				"National Library of Poland"
+			],
+			"date_override": "1595"
+		},
+		{
+			"seq": 16,
+			"stem": "Thoren eine Zeit 1793 hand-colored panorama of Torun on the Vistula 32 MP engraving (1793, Polona Torun Teka 1-16)",
+			"description_en": "1793 31.9-megapixel hand-colored copper engraving \"Thoren eine Zeit 1793 : Königl. Preußische Festung u. Handelsstadt in Süd Preußen an der Weichsel\" showing a detailed riverside panorama of Toruń and its bridge across the Vistula; Nicolaus Copernicus Library in Toruń.",
+			"categories": [
+				"Toruń in art",
+				"1793 prints"
+			],
+			"author_override": "Anonymous (1793)",
+			"date_override": "1793",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Johann Gabriel Friedrich Poppel after Ludwig Lange - Das Guttenbergs Monument in Mainz steel engraving (Darmstadt ca. 1847, Polona T.VIII-652)",
+			"description_en": "Ca. 1847 Darmstadt 10.8-megapixel steel engraving \"Das Guttenbergs Monument in Mainz = Monument of Guttenberg at Menz\" depicting Bertel Thorvaldsen's Gutenberg Monument and Mainz Cathedral, engraved by Johann Gabriel Friedrich Poppel (1807–1882) after Ludwig Lange (1808–1868); Regional Public Library in Lublin.",
+			"categories": [
+				"Gutenbergdenkmal (Mainz)",
+				"Johann Poppel",
+				"1840s prints"
+			],
+			"date_override": "ca. 1847",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Jacques Callot - Vue du Louvre Paris Seine panorama 47 MP etching (1629-1630, Polona G.2573-Sz.)",
+			"description_en": "1629–1630 47.4-megapixel Baroque etching \"Vue du Louvre\" depicting the Tour de Nesle, river traffic on the Seine, and the Louvre Palace in Paris by French master printmaker Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"Palais du Louvre in art",
+				"1630 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1629-1630",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Eduard Gurk - Carlsbad Aussicht vom Friedrich Wilhelms-Platz hand-colored aquatint (ante 1842, Polona G.35562)",
+			"description_en": "Pre-1842 18.2-megapixel hand-colored scenic view \"Carlsbad Aussicht vom Friedrich Wilhelms-Platz auf die Stadt\" depicting the Bohemian spa town of Karlovy Vary (Carlsbad) in its wooded valley, by Austrian artist Eduard Gurk (1801–1841); National Library of Poland.",
+			"categories": [
+				"Eduard Gurk",
+				"Karlovy Vary in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1842",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Jiri Dobler - Ansicht von Jerusalem vom Thale Josaphat aus 107 MP engraving (pre-1845, Polona G.35420-WAF.822)",
+			"description_en": "Pre-1845 106.8-megapixel landscape engraving \"Ansicht von Jerusalem vom Thale Josaphat aus\" depicting the Old City walls and Dome of the Rock of Jerusalem viewed from the Kidron Valley (Valley of Jehoshaphat), engraved by Jiří Döbler (1788–1845); National Library of Poland.",
+			"categories": [
+				"Jerusalem in art",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "before 1845",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "Der unvergleichlichen Festung Kaminiecz ware Abbildung Kamianets-Podilskyi Fortress 24 MP engraving (1685, Polona G.26260)",
+			"description_en": "1685 24.3-megapixel Baroque copper engraving \"Der unvergleichlichen Festung Kaminiecz ware Abbildung\" depicting the cliffside castle and bridge of Kamianets-Podilskyi (Podolia, Ukraine) during the Polish–Ottoman War; National Library of Poland.",
+			"categories": [
+				"Kamianets-Podilskyi Castle",
+				"1685 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (1685)",
+			"date_override": "1685",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "St. Antoni Capelle Ansicht vom Hochaltar 51 MP interior lithograph (pre-1850, Polona G.5562-I)",
+			"description_en": "Pre-1850 50.5-megapixel architectural interior lithograph \"St. Antoni Capelle : Ansicht vom Hochaltar\" showing a Baroque vaulted chapel interior looking from the high altar; National Library of Poland.",
+			"categories": [
+				"19th-century lithographs",
+				"Chapels in art",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (before 1850)",
+			"date_override": "before 1850",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Awit Szubert - Portrait of an unidentified woman 13 MP photograph (Krakow 1880-1889, Polona F.76294-AFF.III-94)",
+			"description_en": "1880–1889 Kraków 13.0-megapixel albumen studio portrait of an unidentified woman, photographed by Awit Szubert (1837–1919); National Library of Poland.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1889"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Wilanow Palace architectural photograph (Warsaw 1862, Polona F.115616-IV)",
+			"description_en": "1862 Warsaw architectural albumen photograph captioned \"WILANÓW\" depicting the Baroque facade of Wilanów Palace, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Photographs by Karol Beyer in National Library in Warsaw",
+				"Wilanów Palace",
+				"1862 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Hand-tinted oval portrait of Emanuel Moszynski 40 MP photograph (Krakow ca. 1862, Polona F.44881-IV)",
+			"description_en": "Ca. 1862 Kraków 39.5-megapixel hand-tinted oval studio portrait of Emanuel Moszyński, photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1862"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Helena Modrzejewska as Countess de Meyran theatrical portrait 18 MP photograph (Krakow 1866-1867, Polona F.99940-W)",
+			"description_en": "1866–1867 Kraków 17.5-megapixel theatrical albumen portrait of actress Helena Modrzejewska (Helena Modjeska, 1840–1909) holding a fan as Countess de Meyran in Pierre Berton's play \"Ciężka próba\", photographed by Walery Rzewuski (1837–1888, contemporary verso identification verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Helena Modrzejewska",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1866-1867"
+		},
+		{
+			"seq": 31,
+			"stem": "Frederic Chopin ed. Karl Klindworth - Etude Op. 25 No. 8 opening music page (Berlin Bote & Bock ca. 1875, Polona BJ Muz. 10471 III 17)",
+			"description_en": "Ca. 1875 Berlin opening music page of Frédéric Chopin's Étude in D-flat major, Op. 25 No. 8, edited by Karl Klindworth (1830–1916) and published by Ed. Bote & G. Bock; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 32,
+			"stem": "Franz Schubert - Des Madchens Klage Op. 58 Nr 3 D. 191 opening page (Vienna C. A. Spina 1860-1867, Polona Mus.III.65.532)",
+			"description_en": "1860–1867 Vienna engraved song sheet of Franz Schubert's Lied \"Des Mädchens Klage\" (text by Friedrich Schiller, Op. 58 Nr. 3, D. 191), published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 33,
+			"stem": "Franz Liszt after Gaetano Donizetti - Les Soirees Italiennes Il Barcajuolo title page (Mainz Schott 1839, Polona Mus.III.96.556)",
+			"description_en": "1839 Mainz title page of \"Les Soirées Italiennes: Collection de Morceaux transcrits pour le Piano par F. Liszt\" (No. 3, Il Barcajuolo after Gaetano Donizetti), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin - Berceuse Op. 57 29 MP opening music page (Warsaw Gebethner & Wolff ca. 1880, Polona Mus.III.80.015)",
+			"description_en": "Ca. 1880 Warsaw 28.9-megapixel engraved opening music page of Frédéric Chopin's \"Berceuse\" in D-flat major, Op. 57, published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Berceuse (Chopin)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Frederic Chopin - Oeuvres de Fred. Chopin Dziewczyna Mazowiecka illustrated title page (Warsaw Gebethner & Wolff ca. 1880, Polona BJ Muz. 10285 III 11)",
+			"description_en": "Ca. 1880 Warsaw illustrated medallion portrait title page of \"Oeuvres de Fréd. Chopin\" (vocal arrangement \"Dziewczyna Mazowiecka\" by Adam Münchheimer with lyrics by Władysław Maleszewski), published by Gebethner & Wolff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
