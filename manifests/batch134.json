@@ -1,0 +1,355 @@
+{
+	"batch": 134,
+	"summary_title": "Add Polona Batch 134 manifest and receipts",
+	"summary_body": "Includes 1499 Venice Cicero Orationes incunabulum, 1500 Reggio Emilia Bartolomeo Crotti & Matteo Maria Boiardo incunabulum, 1604 Torun Andreas Cotenius edition of Buonaccorso da Montemagno De vera nobilitate, 1653 Konigsberg 27 MP Valentin Thilo Orationes Academicae, five 31-136 MP 1757-1786 Thomas Kitchin maps of Poland and Prussia (136 MP 1784 Poland with its Dismember'd Provinces, 135 MP 1786 French edition, 1757 Prussia, 1759 Seat of War), five 63-161 MP Polish architectural watercolors and views (161 MP 1850 Bogumil Gasiorowski Krakow Main Square & Town Hall Tower, 141 MP Gasiorowski Dominican Church after the 1850 fire, 107 MP 1824 Jan Nepomucen Glowacki Rabsztyn Castle, 125 MP Jan Zachariasz Frey Kazimierz Dolny Castle, 63 MP Frey Ujazd Castle), seven 56-79 MP ca. 1870-1875 Giacomo Brogi Italian albumen photographs (Rome Palazzo Barberini, Bronze Statue of St. Peter, three 78 MP Certosa di Pavia views including Embriachi ivory triptych, Sorrento panorama, Naples with smoking Vesuvius), 1884 27 MP color Wikidata-linked Wedrowiec No. 16, and six 1830-1880 scores by Stanislaw Moniuszko (Trois Valses), Wilhelm Kruger (Le Cosaque opening page), Albert Jungmann, Jozef Damse, Ferdinand Beyer (Robert le Diable), and Alexander Dreyschock (Halka Paraphrase Op. 126).",
+	"creator_death_years": {
+		"Bonagarsus, Dominicus": 1429,
+		"Crotti, Bartolomeo Autor": 1534,
+		"Thilo, Valentin (1607-1662)": 1662,
+		"Kitchin, Thomas (1719-1784) Autor": 1784,
+		"Kitchin, Thomas (1719-1784). Autor": 1784,
+		"Głowacki, Jan Nepomucen (1802-1847) Rysunki": 1847,
+		"Frey, Jan Zachariasz (1769-1829)": 1829,
+		"Gąsiorowski, Bogumił (1819-1887)": 1887,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Jungmann, Albert (1824-1892)": 1892,
+		"Krüger, Wilhelm (1820-1883)": 1883,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Damse, Józef (1789-1852)": 1852,
+		"Beyer, Ferdinand (1803-1863)": 1863,
+		"Dreyschock, Alexander (1818-1869)": 1869
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Buonaccorso da Montemagno - De vera nobilitate orationes duae title page (Torun Andreas Cotenius 1604, Polona SD XVII.3.12093)",
+			"description_en": "1604 Toruń title page of \"De vera nobilitate orationes duae\" by Florentine humanist Buonaccorso da Montemagno (Dominicus Bonagarsus, 1392–1429), adapted by Sixt Birck and Maciej Nizolius, printed by Andreas Cotenius; National Library of Poland.",
+			"categories": [
+				"1604 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1604"
+		},
+		{
+			"seq": 4,
+			"stem": "Bartolomeo Crotti and Matteo Maria Boiardo - Epigrammata et elegiae and Carmen bucolicum incunabulum title page (Reggio Emilia 1500, Polona SD Inc.Qu.65)",
+			"description_en": "1 October 1500 Reggio Emilia incunabulum title page of \"Bartholomei Crotti epigrammatum elegiarumque libellus; Mattheimarie Boiardi bucolicon carmen\" by Bartolomeo Crotti (d. 1534) and Matteo Maria Boiardo (1441?–1494), printed by Ugo Ruggeri; National Library of Poland.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"Matteo Maria Boiardo",
+				"National Library of Poland"
+			],
+			"date_override": "1500-10-01"
+		},
+		{
+			"seq": 5,
+			"stem": "Cicero - Orationes edited by Ludovicus Carbo incunabulum title leaf (Venice Bartolomeo de Zanis 1499, Polona SD Inc.F.1257 adl.)",
+			"description_en": "1499 Venice 19.3-megapixel folio incunabulum title leaf of Marcus Tullius Cicero's \"Orationes\", edited by Ludovicus Carbo and printed by Bartolomeo de Zanis; National Library of Poland.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"Cicero",
+				"National Library of Poland"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BC), edited by Ludovicus Carbo",
+			"date_override": "1499",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Valentin Thilo - Orationes Academicae Varia Occasione Habitae 27 MP title page (Konigsberg Johann Reusner 1653, Polona BJ Bien. H. V. 11. b)",
+			"description_en": "1653 Königsberg 26.9-megapixel title page of \"Val. Thilonis Orationes Academicae Varia Occasione Habitae\" by Königsberg rhetoric professor and hymn writer Valentin Thilo the Younger (1607–1662), printed by Johann Reusner; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1653 books",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1653"
+		},
+		{
+			"seq": 7,
+			"stem": "Thomas Kitchin - Poland with its Dismember'd Provinces 136 MP map (London T. Cadell 1784, Polona ZZK 54 297 A)",
+			"description_en": "26 March 1784 London 136.2-megapixel engraved post-First Partition map \"Poland with its Dismember'd Provinces\" by Thomas Kitchin (1719–1784), published by Thomas Cadell in the Strand; National Library of Poland.",
+			"categories": [
+				"1784 maps",
+				"Old maps of Poland",
+				"Thomas Kitchin",
+				"National Library of Poland"
+			],
+			"date_override": "1784-03-26"
+		},
+		{
+			"seq": 8,
+			"stem": "Thomas Kitchin - Poland Lithuania and Prussia 31 MP engraved map (London 1779-1785, Polona ZZK 14 701)",
+			"description_en": "1779–1785 London 31.3-megapixel engraved map \"Poland, Lithuania and Prussia\" by Thomas Kitchin (1719–1784), published by Charles Dilly and George Robinson; National Library of Poland.",
+			"categories": [
+				"1780s maps",
+				"Old maps of Poland",
+				"Thomas Kitchin",
+				"National Library of Poland"
+			],
+			"date_override": "1779-1785"
+		},
+		{
+			"seq": 9,
+			"stem": "Thomas Kitchin - Carte de la Pologne avec ses demembremens 135 MP hand-colored map (1786, Polona ZZK 5 491)",
+			"description_en": "1786 135.3-megapixel hand-colored French-edition map \"Carte de la Pologne avec ses démembremens\" showing the First Partition borders of Poland-Lithuania, after Thomas Kitchin (1719–1784); National Library of Poland.",
+			"categories": [
+				"1786 maps",
+				"Old maps of Poland",
+				"Thomas Kitchin",
+				"National Library of Poland"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 10,
+			"stem": "Thomas Kitchin - A map of the Kingdom of Prussia and Polish Prussia 37 MP hand-colored map (London 1757, Polona ZZK 14 748)",
+			"description_en": "1757 London 37.1-megapixel hand-colored Seven Years' War map \"A map of the Kingdom of Prussia and Polish Prussia\" by Thomas Kitchin (1719–1784); National Library of Poland.",
+			"categories": [
+				"1757 maps",
+				"Old maps of Prussia",
+				"Thomas Kitchin",
+				"National Library of Poland"
+			],
+			"date_override": "1757"
+		},
+		{
+			"seq": 12,
+			"stem": "Thomas Kitchin - A map of the seat of war in the western part of the Kingdom of Poland 44 MP map (London 1759, Polona ZZK 22 801)",
+			"description_en": "1759 London 43.8-megapixel Seven Years' War engraved map \"A map of the seat of war in the western part of the Kingdom of Poland\" by Thomas Kitchin (1719–1784); National Library of Poland.",
+			"categories": [
+				"1759 maps",
+				"Old maps of Poland",
+				"Thomas Kitchin",
+				"National Library of Poland"
+			],
+			"date_override": "1759"
+		},
+		{
+			"seq": 15,
+			"stem": "Jan Nepomucen Glowacki - Widok Zamku Rabsztyna Rabsztyn Castle 107 MP watercolor drawing (1824, Polona R.89-III)",
+			"description_en": "3 July 1824 106.6-megapixel Romantic landscape watercolor drawing \"Widok Zamku Rabsztyna w Królestwie Polskiem w obwodzie Olkuskim\" depicting the hilltop ruins of Rabsztyn Castle near Olkusz, by Jan Nepomucen Głowacki (1802–1847); National Library of Poland.",
+			"categories": [
+				"Rabsztyn Castle",
+				"Jan Nepomucen Głowacki",
+				"1824 paintings",
+				"National Library of Poland"
+			],
+			"date_override": "1824-07-03",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Widok zamku w Kazimierzu Kazimierz Dolny Castle 125 MP etching (ca. 1806, Polona G.54558-WAF.1691)",
+			"description_en": "Ca. 1806 125.1-megapixel Romantic etching \"Widok zamku w Kazimierzu = Vue du château de Kazimierz\" depicting the ruined castle of Kazimierz Dolny framed through a stone arch, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Kazimierz Dolny Castle",
+				"Jan Zachariasz Frey",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1806",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Bogumil Gasiorowski - Main Market Square and Town Hall Tower in Krakow 161 MP watercolor (Krakow 1850, Polona BJ Graf. I.R. 221)",
+			"description_en": "1850 Kraków 161.2-megapixel architectural watercolor depicting Kraków's Main Market Square viewed from Bracka Street with the Gothic Town Hall Tower and Cloth Hall, by Bogumił Gąsiorowski (1819–1887); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Old Town Market Square in Kraków",
+				"Town Hall Tower in Kraków",
+				"1850 paintings"
+			],
+			"date_override": "1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Bogumil Gasiorowski - Dominican Church and Monastery in Krakow after the 1850 fire 141 MP watercolor (Krakow 1850, Polona BJ Graf. I.R. 4640)",
+			"description_en": "1850 Kraków 141.3-megapixel documentary architectural watercolor depicting the Basilica of the Holy Trinity (Dominican Church) and monastery courtyard in Kraków immediately following the Great Fire of Kraków of July 1850, by Bogumił Gąsiorowski (1819–1887); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Kraków",
+				"Kraków in art",
+				"1850 paintings"
+			],
+			"date_override": "1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Widok wniyscia do zamku ujazdzkiego Krzyztopor Ujazd Castle 63 MP etching (ca. 1806, Polona G.26355-III)",
+			"description_en": "Ca. 1806 62.8-megapixel etching \"Widok wniyścia do zamku ujazdzkiego = Vue de l'entrée du château d'Ujazd\" depicting the monumental Baroque ruins of Krzyżtopór Castle in Ujazd, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Krzyżtopór Castle",
+				"Jan Zachariasz Frey",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1806",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Giacomo Brogi - Roma Palazzo Barberini 56 MP albumen photograph (ca. 1870, Polona F.12374-IV)",
+			"description_en": "Ca. 1870 56.3-megapixel architectural albumen photograph \"Roma, palazzo Barberini\" depicting the Baroque facade and courtyard gates of Palazzo Barberini in Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Palazzo Barberini (Rome)",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Giacomo Brogi - Roma Bronze statue of St. Peter in St. Peter's Basilica 58 MP albumen photograph (ca. 1870, Polona F.12476-IV)",
+			"description_en": "Ca. 1870 57.6-megapixel albumen photograph \"Roma, statua di S. Pietro in bronzo\" depicting the medieval bronze statue of Saint Peter enthroned inside St. Peter's Basilica, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Saint Peter's Basilica",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Giacomo Brogi - Certosa di Pavia facade of the church 78 MP albumen photograph (ca. 1875, Polona F.12866-IV A)",
+			"description_en": "Ca. 1875 78.0-megapixel architectural albumen photograph \"Certosa di Pavia, facciata della chiesa\" depicting the richly sculpted Renaissance marble facade of the Charterhouse of Pavia in Lombardy, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Certosa di Pavia",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Giacomo Brogi - Certosa di Pavia apse and lantern tower rear view 79 MP albumen photograph (ca. 1875, Polona F.12867-IV A)",
+			"description_en": "Ca. 1875 78.5-megapixel architectural albumen photograph \"Certosa di Pavia, parte posteriore della chiesa\" depicting the multi-tiered terracotta apse and crossing tower of the Certosa di Pavia, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Certosa di Pavia",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Giacomo Brogi - Certosa di Pavia Embriachi hippopotamus-ivory triptych 78 MP albumen photograph (ca. 1875, Polona F.12869-IV A)",
+			"description_en": "Ca. 1875 77.6-megapixel art-documentary albumen photograph \"Certosa di Pavia, trittico eseguito in denti d'ippopotamo da Berd. degli Ubbriachi\" depicting Baldassarre Embriachi's Gothic carved bone-and-ivory altarpiece inside the Old Sacristy of the Certosa di Pavia, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Certosa di Pavia",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Giacomo Brogi - Sorrento panorama from Capodimonte 77 MP albumen photograph (ca. 1875, Polona F.12871-IV A)",
+			"description_en": "Ca. 1875 76.7-megapixel panoramic albumen photograph \"Sorrento, panorama da Capodimonte\" overlooking the cliffs and coast of Sorrento and the Bay of Naples, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Sorrento",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Giacomo Brogi - Naples and smoking Mount Vesuvius from Villa Tolentino 77 MP albumen photograph (ca. 1875, Polona F.12857-IV A)",
+			"description_en": "Ca. 1875 77.3-megapixel panoramic albumen photograph \"Napoli, panorama preso dalla Villa Tolentino\" framed by an umbrella pine overlooking the Bay of Naples and smoking Mount Vesuvius, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Naples",
+				"Mount Vesuvius",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Wedrowiec Vol. 22 No. 16 - 17 April 1884 27 MP color front page (Warsaw 1884, Polona P.35011 A)",
+			"description_en": "27.1-megapixel color scan of the front page of the Warsaw weekly \"Wędrowiec\" (Vol. 22, No. 16, 17 April 1884), featuring a wood-engraved portrait and biographical sketch of French historian François Mignet (1796–1884); National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"François-Auguste Mignet",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1884-04-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Albert Jungmann after Giacomo Meyerbeer - Le pardon de Ploermel Morceau elegant title page (Warsaw Julian Muller ca. 1860, Polona Mus.III.104.528 Cim.)",
+			"description_en": "Ca. 1860 Warsaw 19.5-megapixel illustrated pastoral title page of \"Le pardon de Ploërmel, opéra de G. Meyerbeer: Morceau élégant pour piano\" by Albert Jungmann (1824–1892), lithographed by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Dinorah",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Wilhelm Kruger after Stanislaw Moniuszko - Le Cosaque transcription-fantaisie Op. 123 opening music page (Warsaw 1860-1866, Polona Mus.III.98.372)",
+			"description_en": "1860–1866 Warsaw engraved opening music page of \"Le Cosaque: mélodie de Moniuszko, transcription-fantaisie pour piano, Op. 123\" by Wilhelm Krüger (1820–1883), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1866"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanislaw Moniuszko - Trois Valses pour le piano ornate title page (Warsaw Gebethner & Wolff ca. 1880, Polona BJ Muz. 8510 III)",
+			"description_en": "Ca. 1880 Warsaw decorative lithographed title page of \"Trois Valses pour le piano\" (A major, E-flat minor, E-flat major) by Polish composer Stanisław Moniuszko (1819–1872), published by Gebethner & Wolff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Damse after Giacomo Meyerbeer - Bouquet des fleurs de Meyerbeer mazure title page (Warsaw ca. 1830, Polona BJ Muz. 7449 II)",
+			"description_en": "Ca. 1830 Warsaw calligraphic lithographed title page of \"Bouquet des fleurs de Meyerbeer: mazure arrangée pour le piano forte\" by Polish composer Józef Damse (1789–1852); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 35,
+			"stem": "Ferdinand Beyer after Giacomo Meyerbeer - Repertoire des jeunes pianistes Robert le Diable title page (Mainz Schott ca. 1845, Polona Mus.III.75.396-15e)",
+			"description_en": "Ca. 1845 Mainz ornate architectural border title page of \"Répertoire des jeunes pianistes: 15e Suite, Robert le Diable de G. Meyerbeer\" by Ferdinand Beyer (1803–1863), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 36,
+			"stem": "Alexander Dreyschock after Stanislaw Moniuszko - Paraphrase sur Halka Op. 126 title page (Hamburg Aug. Cranz 1860-1867, Polona Mus.III.75.254)",
+			"description_en": "1860–1867 Hamburg ornamental title page of \"Compositions pour piano: Paraphrase sur des motifs de l'opéra Halka de Moniuszko, Op. 126\" by Bohemian piano virtuoso Alexander Dreyschock (1818–1869), published by Aug. Cranz; National Library of Poland.",
+			"categories": [
+				"Halka",
+				"Alexander Dreyschock",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		}
+	]
+}
