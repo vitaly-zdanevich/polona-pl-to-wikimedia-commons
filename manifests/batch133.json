@@ -1,0 +1,401 @@
+{
+	"batch": 133,
+	"summary_title": "Add Polona Batch 133 manifest and receipts",
+	"summary_body": "Includes 1490 Augsburg Erhard Ratdolt 27 MP Pierre d'Ailly Concordantia astronomiae cum theologia incunabulum woodcut (Jagiellonian Library), 1489 Leipzig Marsilio Ficino De philosophia Platonis, 1493 Venice Seneca Tragoediae, 1496 Strasbourg Ramon Sabunde Theologia naturalis, 1528 Basel Henricus Glareanus De geographia woodcut border title, 1531 Freiburg Marbode of Rennes De lapidibus pretiosis, seven 28-195 MP maps (195 MP 1738 Peter Schenk Prussia & Brandenburg, 112 MP 1772 and 123 MP 1762 Rizzi Zannoni Poland, 94 MP 1782 Zatta Vilnius/Livonia/Courland and Poznan/Gniezno/Kalisz, Thomas Kitchin Menorca and Silesia), six views (1806 Gutowski Wawel Castle, 58 MP Karol Auer Lviv City Hall, 47 MP Auer Dabrowa Tarnowska Palace, 36 MP Steczynski Halych Market Square Ukraine, Kielisinski Gothic church, 1800-1850 Baroque monastery), seven 68-70 MP Felix Bonfils albumen photographs (Palestine, Athens Acropolis x2, Theatre of Dionysus, Arch of Hadrian, Choragic Monument of Lysicrates, General View of Athens), 1884 26 MP color Wikidata-linked Klosy Vol. 38 No. 967, and four 1867-1885 scores by Franz Liszt (illustrated L'Africaine cover), Adolf Rzepko (Moniuszko Paria), Stanislaw Mirecki, and Ludwik Dietz d'Arma (Robert le Diable).",
+	"creator_death_years": {
+		"Seneka (ok. 4 p.n.e.-65) Autor": 65,
+		"Marbode de Rennes (ca 1035-1123)": 1123,
+		"Ailly, Pierre d' (1350-1420?)": 1420,
+		"Ficino, Marsilio (1433-1499) ; Niavis, Paulus (1460-ca 1515)": 1515,
+		"Glareanus, Henricus Loriti (1488-1563)": 1563,
+		"Sabunde, Ramòn (1385-1436) Autor": 1436,
+		"Schenk, Peter (1693-1775). Autor Wydawca": 1775,
+		"Rizzi-Zannoni, Giovanni": 1814,
+		"Kitchin, Thomas (1719-1784)": 1784,
+		"Rizzi Zannoni, Giovanni Antonio (1736-1814). Autor": 1814,
+		"Auer, Karol (ok. 1818-po 1858). Rytownik": 1859,
+		"Auer, Karol (ok. 1818-po 1858) Rytownik": 1859,
+		"Stęczyński, Bogusz Zygmunt (1814-1890) Rytownik": 1890,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Rzepko, Adolf (1825-1892)": 1892,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Mirecki, Stanisław (1828-1900)": 1900,
+		"Dietz d'Arma, Ludwik (1850-1936)": 1936
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Seneca - Tragoediae with Marmitta and Caietanus commentaries incunabulum leaf (Venice Matteo Capcasa 1493, Polona SD Inc.F.1218 adl.)",
+			"description_en": "18 July 1493 Venice 20.2-megapixel folio incunabulum opening leaf of Lucius Annaeus Seneca's \"Tragoediae\" with Renaissance humanist commentaries by Gellio Bernardino Marmitta and Daniel Caietanus, printed by Matteo Capcasa; National Library of Poland.",
+			"categories": [
+				"1493 books",
+				"Incunabula",
+				"Lucius Annaeus Seneca",
+				"National Library of Poland"
+			],
+			"date_override": "1493-07-18"
+		},
+		{
+			"seq": 3,
+			"stem": "Marbode of Rennes - De lapidibus pretiosis encheridion title page (Freiburg im Breisgau Johann Faber 1531, Polona SD XVI.O.1267)",
+			"description_en": "1531 Freiburg im Breisgau Renaissance title page of \"Marbodei Galli poetae vetustissimi De lapidibus pretiosis encheridion\" (the medieval lapidary on gemstones by Marbode of Rennes, ca. 1035–1123, edited with scholia by Georg Pictorius), printed by Johann Faber; National Library of Poland.",
+			"categories": [
+				"1531 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1531"
+		},
+		{
+			"seq": 4,
+			"stem": "Pierre d'Ailly - Concordantia astronomiae cum theologia 27 MP Erhard Ratdolt woodcut incunabulum (Augsburg 1490, Polona BJ St. Dr. Inc. 13)",
+			"description_en": "1490 Augsburg 26.8-megapixel incunabulum frontispiece woodcut depicting Theologus and Astronomus beneath a celestial hemisphere in Cardinal Pierre d'Ailly's (1350–1420) \"Concordantia astronomiae cum theologia\", edited by Johannes Angelus and printed by Erhard Ratdolt; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1490 books",
+				"Incunabula",
+				"Pierre d'Ailly",
+				"Erhard Ratdolt",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1490"
+		},
+		{
+			"seq": 5,
+			"stem": "Marsilio Ficino and Paulus Niavis - Liber de philosophia Platonis incunabulum title page (Leipzig Moritz Brandis ca. 1489, Polona BJ St. Dr. Inc. 65)",
+			"description_en": "Ca. 1488–1489 Leipzig 21.5-megapixel incunabulum title page of \"Liber de philosophia Platonis\" with Marsilio Ficino's Argumentum and Paulus Niavis's edition, printed by Moritz Brandis; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1489 books",
+				"Incunabula",
+				"Marsilio Ficino",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "ca. 1489"
+		},
+		{
+			"seq": 6,
+			"stem": "Henricus Glareanus - De geographia liber unus Renaissance woodcut border title page (Basel Johann Faber 1528, Polona SD XVI.Qu.1119 adl.)",
+			"description_en": "1528 Basel architectural woodcut-border title page of Swiss humanist Henricus Glareanus's (Heinrich Loriti, 1488–1563) geographical treatise \"De geographia liber unus\", printed by Johann Faber; National Library of Poland.",
+			"categories": [
+				"1528 books",
+				"16th-century books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1528"
+		},
+		{
+			"seq": 7,
+			"stem": "Ramon Sabunde - Theologia naturalis sive Liber creaturarum incunabulum title page (Strasbourg Martin Flach 1496, Polona SD Inc.F.1273 adl.)",
+			"description_en": "21 January 1496 Strasbourg 14.9-megapixel folio incunabulum title page of \"Theologia naturalis, sive Liber creaturarum\" by Catalan philosopher Ramón Sabunde (Ramon Sibiuda, ca. 1385–1436), printed by Martin Flach; National Library of Poland.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1496-01-21"
+		},
+		{
+			"seq": 8,
+			"stem": "Peter Schenk - Regni Borussiae et Electoratus Brandenburgici 195 MP hand-colored map (Amsterdam ca. 1738, Polona ZZK 50 799 A)",
+			"description_en": "Ca. 1738 Amsterdam 194.6-megapixel hand-colored engraved map \"Regni Borussiae et Electoratus Brandenburgici\" depicting the Kingdom of Prussia, Brandenburg, Pomerania, and neighboring Polish provinces, published by Peter Schenk II (1693–1775); National Library of Poland.",
+			"categories": [
+				"1730s maps",
+				"Old maps of Prussia",
+				"Old maps of Brandenburg",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1738"
+		},
+		{
+			"seq": 9,
+			"stem": "Giovanni Antonio Rizzi Zannoni - Carte de la Pologne 1772 title cartouche and Vistula vignette 112 MP sheet (Paris 1772, Polona A-8445)",
+			"description_en": "1772 Paris 111.5-megapixel richly engraved introductory sheet of Giovanni Antonio Rizzi Zannoni's (1736–1814) monumental \"Carte de la Pologne\" sponsored by Prince Józef Aleksander Jabłonowski, featuring architectural vignettes of Polish royal palaces and Warsaw; KUL University Library.",
+			"categories": [
+				"1772 maps",
+				"Old maps of Poland",
+				"Giovanni Antonio Rizzi Zannoni"
+			],
+			"date_override": "1772"
+		},
+		{
+			"seq": 10,
+			"stem": "Antonio Zatta after Rizzi Zannoni - Li Palatinati di Wilna Troki Inflant Kurlandia e Smudz 94 MP map (Venice 1782, Polona ZZK 22 736)",
+			"description_en": "1782 Venice 94.2-megapixel hand-colored engraved map \"Li Palatinati di Wilna, Troki, Inflant, coi Ducati di Kurlandia, e Smudz\" depicting Vilnius, Trakai, Samogitia, Courland, and Livonia, published by Antonio Zatta (1730–1804) after Giovanni Antonio Rizzi Zannoni; National Library of Poland.",
+			"categories": [
+				"1782 maps",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Maps by Antonio Zatta",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Antonio Zatta (1730–1804) after Giovanni Antonio Rizzi Zannoni (1736–1814)",
+			"date_override": "1782",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Antonio Zatta after Rizzi Zannoni - Li Palatinati di Posnania Gniesno Brzesc Kalisz e Inowroclaw 94 MP map (Venice 1782, Polona ZZK 22 730)",
+			"description_en": "1782 Venice 93.7-megapixel hand-colored engraved map \"Li Palatinati di Posnania, Gniesno, Brzesc, Kalisz, e Inowroclaw\" depicting Greater Poland and Kuyavia, published by Antonio Zatta (1730–1804) after Giovanni Antonio Rizzi Zannoni; National Library of Poland.",
+			"categories": [
+				"1782 maps",
+				"Old maps of Greater Poland",
+				"Maps by Antonio Zatta",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Antonio Zatta (1730–1804) after Giovanni Antonio Rizzi Zannoni (1736–1814)",
+			"date_override": "1782",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Thomas Kitchin - Neueste Charte von der Insel Minorca 34 MP map of Menorca (ca. 1756, Polona ZZK 1 092)",
+			"description_en": "Ca. 1756 34.2-megapixel Seven Years' War German-edition engraved map \"Neueste Charte von der Insel Minorca\" depicting Menorca with Fort St. Philip and Port Mahon, after Thomas Kitchin (1719–1784); National Library of Poland.",
+			"categories": [
+				"1750s maps",
+				"Old maps of Menorca",
+				"Thomas Kitchin",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1756"
+		},
+		{
+			"seq": 13,
+			"stem": "Thomas Kitchin - An accurate map of the Dutchy of Silesia hand-colored map (London R. Baldwin pre-1784, Polona ZZK 25 389)",
+			"description_en": "Pre-1784 London 27.7-megapixel hand-colored engraved map \"An accurate map of the Dutchy of Silesia from best authorities\" by Thomas Kitchin (1719–1784), published by Robert Baldwin; National Library of Poland.",
+			"categories": [
+				"18th-century maps of Silesia",
+				"Thomas Kitchin",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1784"
+		},
+		{
+			"seq": 14,
+			"stem": "Giovanni Antonio Rizzi Zannoni - Carte generale de la Pologne 123 MP map (Paris Jean Lattre 1762, Polona ZZK 16 155)",
+			"description_en": "1762 Paris 123.2-megapixel engraved map \"Carte générale de la Pologne avec tous les États qui en dépendent\" by Italian cartographer Giovanni Antonio Rizzi Zannoni (1736–1814), published by Jean Lattré; National Library of Poland.",
+			"categories": [
+				"1762 maps",
+				"Old maps of Poland",
+				"Giovanni Antonio Rizzi Zannoni",
+				"National Library of Poland"
+			],
+			"date_override": "1762"
+		},
+		{
+			"seq": 16,
+			"stem": "F. Gutowski - Widok zamku krakowskiego od zachodniej strony Wawel Castle drawing (Krakow 1806, Polona BJ Graf. I.R. 1385)",
+			"description_en": "1806 Kraków 23.0-megapixel pen-and-wash architectural drawing \"Widok zamku krakowskiego od zachodniej strony\" depicting Wawel Royal Castle and Cathedral viewed across the Vistula River from the west, signed F. Gutowski; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Wawel in art",
+				"1806 drawings"
+			],
+			"author_override": "F. Gutowski (active 1806)",
+			"date_override": "1806",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Karol Auer - Widok glownego placu z nowym ratuszem we Lwowie Lviv City Hall 58 MP lithograph (Lviv 1837, Polona G.4047-II)",
+			"description_en": "1837 Lviv 58.4-megapixel architectural lithograph \"Widok głównego placu z nowym ratuszem we Lwowie\" depicting Market Square (Rynok) and the newly rebuilt Lviv Town Hall, by Karol Auer (ca. 1818–ca. 1859); National Library of Poland.",
+			"categories": [
+				"Karol Auer",
+				"Lviv in art",
+				"1837 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1837",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Karol Auer after Adam Gorczynski - Pejzaz z widokiem na palac w Dabrowie Tarnowskiej 47 MP lithograph (1830-1840, Polona G.4863-I)",
+			"description_en": "1830–1840 46.5-megapixel Romantic landscape lithograph depicting the Lubomirski Palace in Dąbrowa Tarnowska, lithographed by Karol Auer (ca. 1818–ca. 1859) after Adam Gorczyński (1805?–1876); National Library of Poland.",
+			"categories": [
+				"Karol Auer",
+				"Dąbrowa Tarnowska",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1830-1840",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Anonymous 19th-century artist - Baroque church and monastery among fields 33 MP watercolor (1800-1850, Polona BJ Graf. I.R. 383)",
+			"description_en": "1800–1850 32.6-megapixel architectural watercolor depicting a Baroque church and monastery complex set amidst cultivated fields and gardens; Jagiellonian Library, Kraków.",
+			"categories": [
+				"19th-century watercolor paintings",
+				"Monasteries in art"
+			],
+			"author_override": "Anonymous artist (1800–1850)",
+			"date_override": "1800-1850",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Bogusz Zygmunt Steczynski - Widok Rynku w Haliczu z ruin zamku Halych Ukraine 36 MP lithograph (1848, Polona G.4716-I)",
+			"description_en": "1848 36.1-megapixel lithograph \"Widok Rynku w Haliczu z ruin zamku\" looking down through an archway of Halych Castle ruins toward Halych Market Square in western Ukraine, by Bogusz Zygmunt Stęczyński (1814–1890); National Library of Poland.",
+			"categories": [
+				"Halych",
+				"19th-century prints",
+				"1848 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1848",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Kajetan Wincenty Kielisinski - Gothic church with surrounding wall and gate 27 MP etching (1832, Polona G.22875-I)",
+			"description_en": "1832 26.9-megapixel architectural etching depicting a historic Gothic church enclosed by a stone wall and gateway, by Polish printmaker Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1832 etchings",
+				"National Library of Poland"
+			],
+			"date_override": "1832",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Felix Bonfils - General view of a hillside town in Palestine 69 MP albumen photograph (ca. 1875, Polona F.20352-AFF.III-54)",
+			"description_en": "Ca. 1875 68.6-megapixel panoramic albumen photograph of a hillside town in Palestine (Nazareth), photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Palestine",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - General view of the Acropolis of Athens 70 MP albumen photograph (ca. 1871, Polona F.20385-AFF.III-54)",
+			"description_en": "Ca. 1871 69.8-megapixel albumen photograph depicting a wide view of the Acropolis of Athens with the Parthenon and surrounding lower town, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Acropolis of Athens",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1871"
+		},
+		{
+			"seq": 26,
+			"stem": "Felix Bonfils - Theatre of Dionysus in Athens 70 MP albumen photograph (pre-1885, Polona F.20388-AFF.III-54)",
+			"description_en": "Pre-1885 70.0-megapixel archaeological albumen photograph of the ancient Theatre of Dionysus on the southern slope of the Acropolis of Athens, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Theatre of Dionysus",
+				"Athens",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1885"
+		},
+		{
+			"seq": 27,
+			"stem": "Felix Bonfils - Fragment of Hadrian's Library portico in Athens 68 MP albumen photograph (pre-1885, Polona F.20393-AFF.III-54)",
+			"description_en": "Pre-1885 68.3-megapixel archaeological albumen photograph depicting Corinthian columns of the portico of Hadrian's Library in Athens, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Library of Hadrian (Athens)",
+				"Athens",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1885"
+		},
+		{
+			"seq": 28,
+			"stem": "Felix Bonfils - Choragic Monument of Lysicrates in Athens 68 MP albumen photograph (pre-1885, Polona F.20391-AFF.III-54)",
+			"description_en": "Pre-1885 68.2-megapixel architectural albumen photograph of the 4th-century BC Choragic Monument of Lysicrates in Plaka, Athens, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Choragic Monument of Lysicrates",
+				"Athens",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1885"
+		},
+		{
+			"seq": 29,
+			"stem": "Felix Bonfils - Panoramic general view of Athens and Mount Lycabettus 70 MP albumen photograph (pre-1885, Polona F.20381-AFF.III-54)",
+			"description_en": "Pre-1885 69.5-megapixel panoramic albumen photograph of Athens looking across the city toward Mount Lycabettus and the Royal Palace, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Athens",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1885"
+		},
+		{
+			"seq": 30,
+			"stem": "Felix Bonfils - Acropolis of Athens and Temple of Olympian Zeus 70 MP albumen photograph (pre-1885, Polona F.20382-AFF.III-54)",
+			"description_en": "Pre-1885 69.8-megapixel albumen photograph showing the Temple of Olympian Zeus in the foreground and the Acropolis of Athens rising behind, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Athens",
+				"Acropolis of Athens",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1885"
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 38 No. 967 - 10 January 1884 26 MP illustrated front page (Warsaw 1884, Polona P.35004 A)",
+			"description_en": "25.8-megapixel color scan of the front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 38, No. 967, 10 January 1884), published by Salomon Lewental, featuring \"Duma o Emirze Rzewuskim\" (Powrót ze stepu) illustrated after Juliusz Kossak; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1884-01-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Adolf Rzepko after Stanislaw Moniuszko - Portefeuille des jeunes pianistes Op. 12 No. 8 Paria 25 MP title page (Warsaw ca. 1885, Polona Mus.III.162.648)",
+			"description_en": "Ca. 1885 Warsaw 25.0-megapixel title page of \"Portefeuille des jeunes pianistes, Op. 12 No. 8: Paria de St. Moniuszko\" arranged for piano by Adolf Rzepko (1825–1892, pseudonym R. Adolf), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt after Giacomo Meyerbeer - Illustrations de L'Africaine S. 415 No. 2 Marche Indienne illustrated title page (Berlin 1860-1867, Polona Mus.III.94.925)",
+			"description_en": "1860–1867 Berlin ornate theatrical lithographed title page of \"Illustrations de l'opéra L'Africaine de G. Meyerbeer pour piano (S. 415), No. 2: Marche Indienne\" by Franz Liszt (1811–1886), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"L'Africaine",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 37,
+			"stem": "Stanislaw Mirecki after Giacomo Meyerbeer - L'Africaine Romance variee Op. 22 title page (Krakow Juliusz Wildt ca. 1870, Polona BJ Muz. 13774 III)",
+			"description_en": "Ca. 1870 Kraków title page of \"L'Africaine, opéra de Meyerbeer: romance variée pour le piano, Op. 22\" by Stanisław Mirecki (1828–1900), published by Juliusz Wildt; Jagiellonian Library, Kraków.",
+			"categories": [
+				"L'Africaine",
+				"Title pages of sheet music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Ludwik Dietz d'Arma after Giacomo Meyerbeer - Robert le Diable opening music page (Warsaw Julian Muller ca. 1880, Polona Mus.III.162.741)",
+			"description_en": "Ca. 1880 Warsaw 21.4-megapixel engraved opening music page of \"Robert le Diable, opéra de Meyerbeer\" arranged for piano by Ludwik Dietz d'Arma (1850–1936), published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1880"
+		}
+	]
+}
