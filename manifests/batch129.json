@@ -1,0 +1,352 @@
+{
+	"batch": 129,
+	"summary_title": "Add Polona Batch 129 manifest and receipts",
+	"summary_body": "Includes 1593 Paris Henri Estienne Diogenes Laertius (ed. Isaac Casaubon), 1517 Krakow Francesco Filelfo & Giovanni Pico della Mirandola Renaissance woodcut title, 1491 Venice 41 MP Articella medical incunabulum (Hippocrates, Galen, Hunayn ibn Ishaq, Jagiellonian Library), 1584 Venice St. Augustine Opera Omnia, 1493 and 1497 Nuremberg Anton Koberger Nicholas of Lyra Latin Bibles, six 39-150 MP Gotha Justus Perthes maps (134 MP 1864 Hermann Berghaus Mercator World Postal & Exploration Chart, 1861 August Petermann North Africa/Sahara after Dr. Barth, 1862 Maurice Block Comparative Power of European States, 96 MP Karl von Spruner Poland-Lithuania 1125-1386, Graecia/Macedonia/Thracia, 150 MP 1859 Northern Italy), 114 MP Jan Zachariasz Frey Ujazdow Castle Warsaw, 52 MP Pierre Patte Bourse elevation, 106 MP 1753 John Stevens after Canaletto North View of London, 83 MP 1808 Chapuy Versailles, four Edward Trzemeski Lwow photographs (incl. 67 MP Pidhirtsi Castle Ukraine, historian August Bielowski, and Grottger Le mineur), and seven Czerny, Ries, Litolff, Thalberg, Heinrich Wilhelm Ernst, Ascher, and Kullak editions.",
+	"creator_death_years": {
+		"Pico della Mirandola, Giovanni (1463-1494) ; Filelfo, Francesco (1398-1481)": 1494,
+		"Augustyn (święty ; 354-430)": 430,
+		"Berghaus, Hermann (1828-1890). Autor": 1890,
+		"Petermann, August Heinrich (1822-1878)": 1878,
+		"Block, Maurice (1816-1901) Autor": 1901,
+		"Frey, Jan Zachariasz (1769-1829)": 1829,
+		"Patte, Pierre (1723-1814) Rytownik": 1814,
+		"Chapuy, Nicolas Marie Joseph (1790-1858). Rytownik": 1858,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Czerny, Carl (1791-1857)": 1857,
+		"Ries, Ferdinand (1784-1838)": 1838,
+		"Litolff, Henry (1818-1891)": 1891,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Ernst, Heinrich Wilhelm (1814-1865)": 1865,
+		"Ascher, Joseph (1829-1869)": 1869,
+		"Kullak, Theodor (1818-1882)": 1882
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Diogenes Laertius ed. Isaac Casaubon - Lives of Eminent Philosophers Greek-Latin title page (Paris Henri Estienne 1593, Polona BJ Bien. H. III. 9)",
+			"description_en": "1593 Paris Greek-and-Latin title page of Diogenes Laërtius's \"Lives and Opinions of Eminent Philosophers\" (with Hesychius of Miletus and annotations by Isaac Casaubon, 1559–1614), printed by Henri Estienne; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1593 books",
+				"Diogenes Laërtius",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Diogenes Laërtius; edited by Isaac Casaubon (1559–1614), printed by Henri Estienne",
+			"date_override": "1593",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Francesco Filelfo and Giovanni Pico della Mirandola - Epistolarum liber 21 MP Renaissance woodcut title page (Krakow 1517, Polona BJ Cim. 4131)",
+			"description_en": "1517 Kraków 21.4-megapixel red-and-black Renaissance woodcut border title page of \"Francisci Philelphi Epistolarum summa diligentia excerptarum liber\" accompanied by two letters of Giovanni Pico della Mirandola (1463–1494), edited by Christoph Crassus and printed in Kraków; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1517 books",
+				"Francesco Filelfo",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 3,
+			"stem": "Articella medical incunabulum Hippocrates Galen Hunayn ibn Ishaq 41 MP opening leaf (Venice Filippo Pinzi 1491, Polona BJ Inc. 1025)",
+			"description_en": "1491 Venice 40.5-megapixel medical incunabulum opening leaf of the \"Articella\" (Isagoge of Hunayn ibn Ishaq / Johannitius into Galen's Ars parva, alongside treatises of Hippocrates, Theophilus Protospatharius, and Philaretus, edited by Gregorius a Vulpe), printed by Filippo Pinzi; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1491 books",
+				"Incunabula",
+				"Medicine in the 15th century",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Hunayn ibn Ishaq (Johannitius), Galen, and Hippocrates; printed by Filippo Pinzi",
+			"date_override": "1491",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Saint Augustine - Opera Omnia Tomus Primus 34 MP title page (Venice Damiano Zenaro 1584, Polona BJ Bien. L. II. 6)",
+			"description_en": "1584 Venice 33.7-megapixel title page with salamander woodcut printer device of \"Divi Aurelii Augustini Hipponensis Episcopi Operum Tomus Primus\", printed by Damiano Zenaro; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1584 books",
+				"Augustinus",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1584"
+		},
+		{
+			"seq": 5,
+			"stem": "Nicholas of Lyra - Biblia Latina cum postillis Part 1 incunabulum title page (Nuremberg Anton Koberger 1497, Polona SD Inc.F.1201 I)",
+			"description_en": "6 September 1497 Nuremberg 24.0-megapixel folio incunabulum title page (\"Prima pars Lyre\") of \"Biblia Latina cum postillis Nicolai de Lyra\", printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1497 books",
+				"Incunabula",
+				"Latin Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Nicholas of Lyra (ca. 1270–1349), printed by Anton Koberger",
+			"date_override": "1497-09-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Nicholas of Lyra - Biblia Latina cum postillis Part 3 incunabulum title page (Nuremberg Anton Koberger 1493, Polona SD Inc.F.1200 IIIa)",
+			"description_en": "12 April 1493 Nuremberg 23.5-megapixel folio incunabulum title page (\"Tercia pars\") of \"Biblia Latina cum postillis Nicolai de Lyra\", printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1493 books",
+				"Incunabula",
+				"Latin Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Nicholas of Lyra (ca. 1270–1349), printed by Anton Koberger",
+			"date_override": "1493-04-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Hermann Berghaus - Allgemeine Welt-Karte in Mercators Projection world shipping and exploration 134 MP map (Gotha Justus Perthes 1864, Polona ZZK 529)",
+			"description_en": "1864 Gotha 134.4-megapixel hand-colored Mercator-projection world chart \"Allgemeine Welt-Karte in Mercators Projection zur Uebersicht der Postschifffahrt und neuerer Reisen die Erde\" showing global steamship mail routes and voyages, by Hermann Berghaus (1828–1890), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1864 maps",
+				"Old maps of the world",
+				"Hermann Berghaus",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 10,
+			"stem": "August Heinrich Petermann - Carte de l'Afrique Septentrionale Dr. Heinrich Barth Sahara expeditions 39 MP map (Gotha 1861, Polona Lublin 35-IX)",
+			"description_en": "1861 Gotha 38.6-megapixel hand-colored map \"Carte de l'Afrique Septentrionale d'après les voyages et découvertes du docteur Barth de 1850 et 1855\" charting Heinrich Barth's Sahara, Lake Chad, and Timbuktu expeditions, by August Heinrich Petermann (1822–1878), published by Justus Perthes; Regional Public Library in Lublin.",
+			"categories": [
+				"1861 maps",
+				"Old maps of North Africa",
+				"Maps by August Heinrich Petermann"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 11,
+			"stem": "Maurice Block - Puissance Comparee des divers etats de l'Europe statistical atlas 57 MP cover (Gotha Justus Perthes and Paris 1862, Polona ZZK 0.1 973)",
+			"description_en": "1862 Gotha and Paris 56.5-megapixel title cover of statistical cartographic atlas \"Puissance Comparée des divers états de l'Europe\" by French economist and statistician Maurice Block (1816–1901), published by Justus Perthes and A. Franck; National Library of Poland.",
+			"categories": [
+				"1862 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 12,
+			"stem": "Karl von Spruner - Polen und Lithauen von 1125 bis 1386 historical 96 MP map (Gotha Justus Perthes ca. 1860, Polona ZZK 1 689)",
+			"description_en": "Ca. 1860 Gotha 95.8-megapixel hand-colored historical map \"Polen und Lithauen von 1125 bis zu ihrer Vereinigung 1386\" by Bavarian historical cartographer Karl von Spruner (1803–1892), engraved by Wilhelm Alt for Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1860 maps",
+				"Old maps of Poland",
+				"Karl Spruner von Merz",
+				"National Library of Poland"
+			],
+			"author_override": "Karl von Spruner (1803–1892)",
+			"date_override": "ca. 1860",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Justus Perthes - Graecia Epirus Macedonia Moesia Thracia ancient Balkans 44 MP map (Gotha 1839-1847, Polona ZZK 4 294)",
+			"description_en": "1839–1847 Gotha 43.7-megapixel hand-colored classical antiquity map \"Graecia, Epirus, Macedonia, Moesia, Thracia\", published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Greece",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Justus Perthes (Gotha, 1839–1847)",
+			"date_override": "1839-1847",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Justus Perthes - Ober-Italien Northern Italy 150 MP hand-colored map (Gotha 1859, Polona ZZK 6 762)",
+			"description_en": "1859 Gotha 149.6-megapixel hand-colored Second Italian War of Independence map \"Ober-Italien: Maassstab der Hauptkarte 1:1 850 000\" depicting Piedmont, Lombardy, Venetia, Parma, Modena, and Tuscany, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1859 maps",
+				"Old maps of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Justus Perthes (Gotha, 1859)",
+			"date_override": "1859",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Widok wniyscia do zamku ujazdzkiego Ujazdow Castle Warsaw 114 MP etching (ca. 1806, Polona G.54555-WAF.1691)",
+			"description_en": "Ca. 1806 114.3-megapixel etching \"Widok wniyścia do zamku ujazdzkiego = Vue de l'entrée du château d'Ujazd\" depicting Ujazdów Castle in Warsaw, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Warsaw in art",
+				"Jan Zachariasz Frey",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1806",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 18,
+			"stem": "Pierre Patte - Elevation d'une Bourse pour le commerce 52 MP architectural engraving (Paris pre-1800, Polona G.32062-WAF.349)",
+			"description_en": "Pre-1800 Paris 52.0-megapixel neoclassical architectural elevation engraving \"Élévation d'une Bourse pour le commerce, vue du côté de l'entrée\" by French Enlightenment architect and engraver Pierre Patte (1723–1814); National Library of Poland.",
+			"categories": [
+				"Pierre Patte",
+				"Architectural drawings",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "before 1800",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "John Stevens after Canaletto - A North View of London 106 MP panoramic engraving (London 1753, Polona G.29684-Sz.)",
+			"description_en": "1753 London 106.4-megapixel sweeping panoramic copper engraving \"A North View of London = Vue septentrionale de la ville de Londres\" after Canaletto (1697–1768), engraved by John Stevens and published by Robert Sayer and Henry Overton; National Library of Poland.",
+			"categories": [
+				"London in art",
+				"1753 prints",
+				"National Library of Poland"
+			],
+			"author_override": "John Stevens (active ca. 1750) after Canaletto (1697–1768)",
+			"date_override": "1753",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Nicolas-Marie-Joseph Chapuy - Vue du Palais Imperial de Versailles 83 MP engraving (Paris Esnault 1808, Polona G.9094-II)",
+			"description_en": "1808 Paris 83.4-megapixel architectural engraving \"Vue du Palais Impérial de Versailles du côté de l'Avenue de Paris\" depicting the Palace of Versailles during the First French Empire, engraved by Nicolas-Marie-Joseph Chapuy (1790–1858) after Toussaint; National Library of Poland.",
+			"categories": [
+				"Palace of Versailles",
+				"1808 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1808",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Edward Trzemeski - Oval portrait of a woman from the Ramult family circle (Lviv 1875-1877, Polona F.119801-AFF.III-149)",
+			"description_en": "1875–1877 Lviv carte-de-visite oval portrait of an unidentified woman from the Ramułt family circle, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI WE LWOWIE\" recto and ornate red medal verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1875-1877"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Trzemeski after Artur Grottger - W kopalni Le mineur Silva Rerum 20 MP photograph (Lviv ante 1880, Polona F.22385-III)",
+			"description_en": "Pre-1880 Lviv 19.9-megapixel photographic art plate \"W kopalni = Le mineur\" from \"Silva Rerum z teki Artura Grottgera\" reproducing a drawing by Artur Grottger (1837–1867), photographed by Edward Trzemeski (1843–1905) and published by F. H. Richter; National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"Artur Grottger",
+				"National Library of Poland"
+			],
+			"date_override": "before 1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Edward Trzemeski - Portrait of historian and Ossolineum director August Bielowski (Lviv ca. 1875, Polona F.43031)",
+			"description_en": "Ca. 1875 Lviv cabinet studio portrait of Polish historian, poet, and Ossolineum director August Bielowski (1806–1876), photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI FOTOGRAF WE LWOWIE\" red medal verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"August Bielowski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Edward Trzemeski - Podhorce Pidhirtsi Castle viewed from the north 67 MP large-format photograph (Pidhirtsi ca. 1880, Polona F.20271-IV A)",
+			"description_en": "Ca. 1880 67.1-megapixel large-format architectural albumen photograph \"Podhorce: Zamek od północy\" showing the northern bastion facade of Pidhirtsi Castle in Galicia (Ukraine), photographed by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Carl Czerny after Gioachino Rossini - Second Divertissement Brillant Op. 45 title page (Vienna Tobias Haslinger 1824, Polona Mus.III.111.003 Cim.)",
+			"description_en": "1824 Vienna 21.3-megapixel calligraphic title page of \"Second Divertissement Brillant pour le Pianoforte à 4 mains sur le motif favori de la Cavatine Aure felici de Rossini, Oeuvre 45\" by Carl Czerny (1791–1857), published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Carl Czerny",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 32,
+			"stem": "Ferdinand Ries after Gioachino Rossini - Di piacer mi balza il cor La gazza ladra Op. 98 No. 1 29 MP title page (Vienna ante 1820, Polona Mus.III.104.544 Cim.)",
+			"description_en": "Pre-1820 Vienna 28.6-megapixel title page of \"Di piacer mi balza il cor, cavatine favorite de l'opéra La gazza ladra de Rossini arrangée en Rondeau pour le Pianoforte par Ferd. Ries, Op. 98 No. 1\", published by A. Berka; National Library of Poland.",
+			"categories": [
+				"Ferdinand Ries",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "before 1820"
+		},
+		{
+			"seq": 33,
+			"stem": "Henry Litolff after Gaetano Donizetti - Grand Caprice de Concert sur Lucrezia Borgia Op. 20 title page (Berlin Schlesinger 1846, Polona Mus.III.97.032)",
+			"description_en": "1846 Berlin title page of \"Grand Caprice de Concert sur des motifs de l'Opéra de Donizetti Lucrezia Borgia pour le piano, Op. 20\" by virtuoso pianist and publisher Henry Litolff (1818–1891), published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Henry Litolff",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 34,
+			"stem": "Sigismond Thalberg after Vincenzo Bellini - Fantaisie sur La Straniera Op. 9 title page (Vienna Diabelli 1834, Polona Mus.III.83.185)",
+			"description_en": "1834 Vienna title page of \"Fantaisie sur des motifs de l'Opéra La Straniera de Bellini pour le piano, Oeuvre 9\" by Sigismond Thalberg (1812–1871), published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 35,
+			"stem": "Heinrich Wilhelm Ernst after Vincenzo Bellini - Introduction caprices et finale sur Il Pirata Op. 19 28 MP title page (Hanover Bachmann ca. 1845, Polona Mus.III.152.203)",
+			"description_en": "Ca. 1845 Hanover 28.2-megapixel royal heraldic title page of \"Introduction, caprices et finale sur un thème de l'opéra Il Pirata de V. Bellini pour le violon, Op. 19\" by Moravian violin virtuoso Heinrich Wilhelm Ernst (1814–1865), dedicated to King Ernst August of Hanover and published by C. Bachmann; National Library of Poland.",
+			"categories": [
+				"Heinrich Wilhelm Ernst",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 36,
+			"stem": "Joseph Ascher after Giuseppe Verdi - Grande caprice de concert sur La Traviata Op. 60 title page (Mainz Schott 1852-1859, Polona Mus.III.69.329)",
+			"description_en": "1852–1859 Mainz floral title page of \"Grande caprice de concert pour piano sur La Traviata, opéra de G. Verdi, Op. 60\" by Dutch-born composer Joseph Ascher (1829–1869), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"La traviata",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 37,
+			"stem": "Theodor Kullak after Giuseppe Verdi - I Lombardi fantaisie paraphrase Op. 9 No. 10 title page (Berlin Schlesinger 1846, Polona Mus.III.145.188)",
+			"description_en": "1846 Berlin 22.7-megapixel title page of \"I Lombardi, opéra di Verdi: fantaisie paraphrase pour le piano, Op. 9 No. 10\" by German pianist and pedagogue Theodor Kullak (1818–1882), dedicated to Marie Kalergis and published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Theodor Kullak",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		}
+	]
+}
