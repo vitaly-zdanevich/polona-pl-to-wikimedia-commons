@@ -1,0 +1,350 @@
+{
+	"batch": 128,
+	"summary_title": "Add Polona Batch 128 manifest and receipts",
+	"summary_body": "Includes 1475 Nuremberg 40 MP Sensenschmidt & Frisner Latin Bible incunabulum, 1515 Florence Filippo Giunta Greek Aphthonius Progymnasmata & Hermogenes, 1526 Venice Greek Aristotle De generatione animalium with John Philoponus commentary, 1527 Krakow Desiderius Erasmus epistolary manual, five 26-189 MP maps (141 MP 1695 Mercator/Ptolemy Sarmatia, 1637 London hand-colored Dukedome of Lithuania, 159 MP 1638 Jonas Scultetus Glogow Silesia, 131 MP ca. 1830 Bergen Norwegian map of Central Europe & Poland, 189 MP 1864 August Heinrich Petermann Second Schleswig War Special-Karte von Jutland Denmark), 17th-c. Israel Silvestre Italian town, 53 MP Carl August Richter Marynki Pulawy, 73 MP Brunet-Debaines St-Germain-en-Laye, 123 MP Jan Zachariasz Frey Temple of Diana in Arkadia, five 1855-1880 photographs by Konrad Brandel, Maksymilian Fajans (verso-verified incl. musicologist Maurycy Karasowski), and Ignacy Krieger (49 MP Gothic tomb of King Casimir III at Wawel Cathedral), two 1879 Wikidata-linked Wedrowiec issues, and seven Chopin, Liszt, Czerny, Waldmuller, Willmers, and Kruger scores.",
+	"creator_death_years": {
+		"Erazm z Rotterdamu (1467-1536)": 1536,
+		"Klaudiusz Ptolemeusz (ok. 100-ok. 168)": 168,
+		"Scultetus, Jonas (1603-1664). Autor": 1664,
+		"Petermann, August Heinrich (1822-1878)": 1878,
+		"Richter, Carl August (1770-1848) Artysta": 1848,
+		"Brunet-Debaines, Alfred-Louis (1845-1939). Rytownik": 1939,
+		"Frey, Jan Zachariasz (1769-1829)": 1829,
+		"Brandel, Konrad (1838-1920) Fotografie": 1920,
+		"Fajans, Maksymilian (1827-1890)": 1890,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Waldmüller, Ferdinand (1816-1885)": 1885,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Willmers, Rudolf (1821-1878) Kompozytor": 1878,
+		"Krüger, Wilhelm (1820-1883)": 1883,
+		"Czerny, Carl (1791-1857). Kompozytor": 1857
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Biblia Latina 1475 Nuremberg Sensenschmidt and Frisner 40 MP rubricated incunabulum leaf (Nuremberg 1475, Polona SD Inc.F.1633)",
+			"description_en": "9 December 1475 Nuremberg 39.6-megapixel folio Latin Bible incunabulum opening leaf with hand-rubricated red and blue initials, printed by Johann Sensenschmidt and Andreas Frisner; National Library of Poland.",
+			"categories": [
+				"1475 books",
+				"Incunabula",
+				"Latin Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Printed by Johann Sensenschmidt and Andreas Frisner (Nuremberg, 1475)",
+			"date_override": "1475-12-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Aphthonius of Antioch and Hermogenes of Tarsus - Progymnasmata and Ars rhetorica Greek title page (Florence Filippo Giunta 1515, Polona SD XVI.O.1279)",
+			"description_en": "July 1515 Florence Greek Renaissance title page of Aphthonius of Antioch's \"Progymnasmata\" and Hermogenes of Tarsus's \"Ars rhetorica\", edited by Bernardo Giunta and printed by Filippo Giunta; National Library of Poland.",
+			"categories": [
+				"1515 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Aphthonius of Antioch and Hermogenes of Tarsus; printed by Filippo Giunta",
+			"date_override": "1515-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Aristotle and John Philoponus - De generatione animalium Greek title page (Venice Giovanni Antonio Nicolini da Sabbio 1526, Polona SD XVI.F.3098)",
+			"description_en": "February 1526 Venice Greek Renaissance title page of Aristotle's \"De generatione animalium\" (On the Generation of Animals) accompanied by the commentary of John Philoponus, printed by Giovanni Antonio Nicolini da Sabbio and brothers; National Library of Poland.",
+			"categories": [
+				"1526 books",
+				"Aristotle",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Aristotle (384–322 BC) with commentary by John Philoponus (ca. 490–ca. 570)",
+			"date_override": "1526-02",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Desiderius Erasmus - Brevissima conficiendarum epistolarum formula title page (Krakow Maciej Szarfenberg 1527, Polona SD XVI.O.6498)",
+			"description_en": "1527 Kraków Renaissance title page of \"Brevissima maximeque compendiaria conficiendarum epistolarum formula per Erasmum Roterodamum\" (with letters of Pliny the Younger and Petrus Mosellanus), printed in Kraków by Maciej Szarfenberg; National Library of Poland.",
+			"categories": [
+				"1527 books",
+				"Desiderius Erasmus",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1527"
+		},
+		{
+			"seq": 8,
+			"stem": "Claudius Ptolemy and Gerardus Mercator - Tabula VIII Europae Sarmatia 141 MP map (Franeker and Utrecht 1695, Polona ZZK 14 769)",
+			"description_en": "1695 Franeker and Utrecht 140.8-megapixel engraved Ptolemaic map \"Tab. VIII Europae in qua Sarmatia, Maeotis palus, ac Germaniae, Daciaeque pars\" by Gerardus Mercator after Claudius Ptolemy, printed by François Halma and Leonardus Strick; National Library of Poland.",
+			"categories": [
+				"1695 maps",
+				"Ptolemy maps",
+				"Maps by Gerardus Mercator",
+				"National Library of Poland"
+			],
+			"date_override": "1695"
+		},
+		{
+			"seq": 9,
+			"stem": "Gerardus Mercator and Jodocus Hondius - The Dukedome of Lithuania hand-colored English map (London Michael Sparke 1637, Polona ZZK 14 763)",
+			"description_en": "1637 London 25.8-megapixel hand-colored engraved English-edition map \"The Dukedome of Lithuania\" from Mercator–Hondius's \"Historia Mundi\", published by Michael Sparke, depicting Belarus and Lithuania; National Library of Poland.",
+			"categories": [
+				"1637 maps",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Old maps of Belarus",
+				"Maps by Gerardus Mercator",
+				"National Library of Poland"
+			],
+			"author_override": "After Gerardus Mercator (1512–1594) and Jodocus Hondius, published by Michael Sparke",
+			"date_override": "1637",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Jonas Scultetus - Ducatus Silesiae Glogani Duchy of Glogow 159 MP map (Amsterdam Henricus Hondius 1638, Polona ZZK 48 967 A)",
+			"description_en": "1638 Amsterdam 158.8-megapixel hand-colored engraved map \"Ducatus Silesiae Glogani vera delineatio\" of the Duchy of Głogów in Silesia by Jonas Scultetus (1603–1664), published by Henricus Hondius and Johannes Janssonius; National Library of Poland.",
+			"categories": [
+				"1638 maps",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"date_override": "1638"
+		},
+		{
+			"seq": 11,
+			"stem": "G. C. C. W. Prahl after Adolf Stieler - Det Tydske Forbunds Stater Preussen Osterrike og Polen 131 MP Norwegian map (Bergen ca. 1830, Polona ZZK 41 808 A)",
+			"description_en": "Ca. 1830 Bergen (Norway) 131.0-megapixel Danish–Norwegian engraved map \"Det Tydske Forbunds Stater, den Preusiske Stat, Keiserdömmet Österrige og Kongeriget Polen samt Republiken Krakau\" by Georg Carl Christian Wedel Prahl after Adolf Stieler; National Library of Poland.",
+			"categories": [
+				"1830 maps",
+				"Old maps of Germany",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "G. C. C. W. Prahl after Adolf Stieler (1775–1836)",
+			"date_override": "ca. 1830",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "August Heinrich Petermann - Special-Karte von Jutland Second Schleswig War 189 MP map (Gotha Justus Perthes 1864, Polona ZZK 13 196)",
+			"description_en": "1864 Gotha 189.0-megapixel topographical war map \"Special-Karte von Jütland im Maassstabe 1:400 000\" depicting the Jutland Peninsula during the 1864 Second Schleswig War, by August Heinrich Petermann (1822–1878), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1864 maps",
+				"Old maps of Jutland",
+				"Maps by August Heinrich Petermann",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 20,
+			"stem": "Israel Silvestre - Panorama of an Italian fortified town etching (Paris 1630-1691, Polona G.2819-Sz.)",
+			"description_en": "1630–1691 Paris Baroque etching depicting a panoramic view of a walled Italian town with defensive fortifications, published by Israël Silvestre (1621–1691) and Israël Henriet (ca. 1590–1661); National Library of Poland.",
+			"categories": [
+				"Israël Silvestre",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"author_override": "Israël Silvestre (1621–1691)",
+			"date_override": "1630-1691",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Carl August Richter - Vue de Marynki a Pulawy Marynki Palace 53 MP aquatint (Warsaw Magnus 1828-1846, Polona T.XVIII-7375)",
+			"description_en": "1828–1846 Warsaw 53.2-megapixel aquatint \"Vue de Marynki à Puławy = Widok Marynek w Puławach\" depicting the neoclassical Marynki Palace in Puławy, by Carl August Richter (1770–1848) after Joseph Richter; Regional Public Library in Lublin.",
+			"categories": [
+				"Puławy",
+				"19th-century prints"
+			],
+			"date_override": "1828-1846",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "Alfred-Louis Brunet-Debaines after Eugene Millet - Chateau de Saint-Germain-en-Laye bird's-eye view 73 MP etching (Paris 1862, Polona G.41411-II)",
+			"description_en": "1862 73.3-megapixel architectural bird's-eye etching of Château de Saint-Germain-en-Laye near Paris, etched by Alfred-Louis Brunet-Debaines (1845–1939) after restoration architect Eugène Millet (1819–1879); National Library of Poland.",
+			"categories": [
+				"Château de Saint-Germain-en-Laye",
+				"Alfred-Louis Brunet-Debaines",
+				"1862 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1862",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Widok swiatyni w Arkadii Temple of Diana in Arkadia 123 MP etching (1806, Polona G.54559-WAF.1691)",
+			"description_en": "1806 123.4-megapixel etching \"Widok świątyni w Arkadii = Vue du temple de l'Arcadie\" depicting Helena Radziwiłł's Romantic landscape park at Arkadia near Nieborów, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Arkadia (Poland)",
+				"Jan Zachariasz Frey",
+				"1806 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1806",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Konrad Brandel - Portrait of Kamila Goldsteyn 12 MP photograph (Warsaw 1872, Polona F.119592-AFF.II-167)",
+			"description_en": "1872 Warsaw 11.7-megapixel studio portrait of Kamila Goldsteyn, photographed by Konrad Brandel (1838–1920, \"KONRADA BRANDEL WARSZAWA NOWY ŚWIAT\" green ornate verso studio mark and 1872 ink date verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 26,
+			"stem": "Maksymilian Fajans - Portrait of Boleslaw Wilkonski (Warsaw ca. 1865, Polona F.48074-AFF.III-74)",
+			"description_en": "Ca. 1865 Warsaw carte-de-visite studio portrait of Bolesław Wilkoński, photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE\" recto and ornate verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Maksymilian Fajans - Double portrait of Jozef and Kornelia Paszkowski (Warsaw 1855-1858, Polona F.2798)",
+			"description_en": "1855–1858 Warsaw early albumen double studio portrait of Shakespeare translator Józef Paszkowski and Kornelia Paszkowska, photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE Ulica Długa N° 550\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1850s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1855-1858"
+		},
+		{
+			"seq": 29,
+			"stem": "Maksymilian Fajans - Portrait of musicologist Maurycy Karasowski (Warsaw 1862-1867, Polona F.2585)",
+			"description_en": "1862–1867 Warsaw carte-de-visite portrait of Polish cellist, Chopin biographer, and musicologist Maurycy Karasowski (1823–1892), photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE Ulica Długa N° 550\" ornate verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1862-1867"
+		},
+		{
+			"seq": 30,
+			"stem": "Ignacy Krieger - Tomb of King Casimir III the Great in Wawel Cathedral 49 MP photograph (Krakow ca. 1880, Polona F.17834-AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel architectural albumen photograph \"Pomnik Kazimierza W. w katedrze krakowskiej\" depicting the Gothic canopy tomb of King Casimir III the Great inside Wawel Cathedral, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Casimir III of Poland",
+				"Wawel Cathedral",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Wedrowiec Series 3 Vol. 6 No. 138 - 21 August 1879 front page Pompeii 1879 anniversary (Warsaw 1879, Polona mf. 31322)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Wędrowiec\" (Series 3, Vol. 6, No. 138, 21 August 1879), featuring an 1800th-anniversary essay \"Pompei w r. 79 i 1879\"; National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1879 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1879-08-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Wedrowiec Series 3 Vol. 6 No. 152 - 27 November 1879 illustrated front page (Warsaw 1879, Polona mf. 31322)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Wędrowiec\" (Series 3, Vol. 6, No. 152, 27 November 1879), featuring an ethnographic wood engraving \"Uzbek i Tadżyk\" accompanying a Central Asian travel narrative; National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1879 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1879-11-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Frederic Chopin - Oeuvres de Fr. Chopin Tome II illustrated title page (Warsaw Gebethner & Wolff ca. 1865, Polona Mus.III.110.171-2 Cim.)",
+			"description_en": "Ca. 1865 Warsaw 23.2-megapixel illustrated medallion portrait title page of \"Oeuvres de Fr. Chopin, Tome II\", published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 34,
+			"stem": "Ferdinand Waldmuller after Giuseppe Verdi - Fantaisie sur Ernani Op. 12 title page (Vienna P. Mechetti ca. 1847, Polona Mus.III.153.885)",
+			"description_en": "Ca. 1847 Vienna 24.6-megapixel title page of \"Fantaisie sur des motifs de l'opéra Ernani de Jos. Verdi pour piano, Op. 12\" by Ferdinand Waldmüller (1816–1885), published by Pietro Mechetti; National Library of Poland.",
+			"categories": [
+				"Ernani (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1847"
+		},
+		{
+			"seq": 35,
+			"stem": "Frederic Chopin - Oeuvres de Fr. Chopin Tome V illustrated title page (Warsaw Gebethner & Wolff ca. 1870, Polona Mus.III.108.464-5)",
+			"description_en": "Ca. 1870 Warsaw 23.4-megapixel illustrated medallion portrait title page of \"Oeuvres de Fr. Chopin, Tome V\", published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt after Gioachino Rossini - Soirees musicales Nr 2 La regata Veneziana title page (Mainz Schott ca. 1880, Polona Mus.III.87.093)",
+			"description_en": "Ca. 1880 Mainz title page of \"Soirées musicales de Rossini, Nr 2: La regata Veneziana, Notturno\" transcribed for piano by Franz Liszt (1811–1886), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Rudolf Willmers after Gaetano Donizetti - Sextuor Final de Lucia di Lammermoor Op. 45 title page (Vienna Mechetti 1845, Polona Mus.III.96.025)",
+			"description_en": "1845 Vienna 21.2-megapixel title page of \"Sextuor Final de l'Opéra Lucia di Lammermoor de G. Donizetti pour le Piano, Op. 45\" by virtuoso pianist Rudolf Willmers (1821–1878), published by Pietro Mechetti; National Library of Poland.",
+			"categories": [
+				"Lucia di Lammermoor",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 38,
+			"stem": "Wilhelm Kruger after Giuseppe Verdi - O sommo Carlo final d'Ernani Op. 45 30 MP title page (Leipzig Fr. Kistner ca. 1855, Polona Mus.III.146.262)",
+			"description_en": "Ca. 1855 Leipzig 30.3-megapixel title page of \"O sommo Carlo! Final d'Ernani, opéra de Verdi, pour piano, Op. 45\" by Wilhelm Krüger (1820–1883), published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Ernani (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 39,
+			"stem": "Carl Czerny after Vincenzo Bellini - Le gout moderne piano four-hands 29 MP title page (Vienna Diabelli 1837, Polona Mus.III.89.489)",
+			"description_en": "1837 Vienna 28.5-megapixel calligraphic title page of \"Le goût moderne: nouveau recueil de Rondeaux, Variations et Impromptus pour le Piano-Forte à 4 mains\" (on themes of Bellini) by Carl Czerny (1791–1857), published by A. Diabelli et Comp.; National Library of Poland.",
+			"categories": [
+				"Carl Czerny",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		}
+	]
+}
