@@ -1,0 +1,390 @@
+{
+	"batch": 115,
+	"summary_title": "Add Polona Batch 115 manifest and receipts",
+	"summary_body": "Crosses 3,000+ live audited Wikimedia Commons files! Highlighted by the 1540 Gdansk first edition of Georg Joachim Rheticus Narratio Prima (21 MP, Jagiellonian Library — the first printed announcement of Copernican heliocentrism) and the 1543 Nuremberg first edition of Nicolaus Copernicus De Revolutionibus Orbium Coelestium (Torun University Library). Also includes 1508 Krakow Albertus Magnus, 1491 Leipzig Pseudo-Aquinas incunabulum, 1515 Krakow Florus, 1708 174 MP Pieter Mortier Great Northern War map, 1637 Hondius/Makowski Grand Duchy of Lithuania map, two 1849 architectural plans (incl. Franciszek Maria Lanci), 102 MP Sebastian Sierakowski drawing, 1810 67 MP Nowy Wisnicz Castle, 1789 Daniel Chodowiecki Peter the Great, 1829 35 MP Fryderyk Dietrich Mostowski Palace Warsaw, 1835 118 MP Claude-Francois Fortier Battle of Sediman (1798 Egypt), five verso-verified 1873-1888 Walery Rzewuski Krakow portraits (incl. poet Adam Asnyk and 25 MP Zaleski as Rejent in Pan Tadeusz), four 1863-1864 Wikidata-linked Tygodnik Illustrowany issues, and seven 1792-1877 Mozart (incl. 1800 Magic Flute Overture, 52 MP 1792 Variations, 1877 Requiem K. 626 Partitur) and Schumann (incl. 1840 first edition Myrthen Op. 25) editions.",
+	"creator_death_years": {
+		"Kopernik, Mikołaj (1473-1543)": 1543,
+		"Albert Wielki (święty ; 1193?-1280)": 1280,
+		"Rheticus, Georg Joachim (1514-1576)": 1576,
+		"Lanci, Franciszek Maria (1799-1875)": 1875,
+		"Sierakowski, Sebastian (1743-1824)": 1824,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Fortier, Claude-François (1775-1835). Rytownik": 1835,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Schumann, Gustav (1815-1889). Kompozytor": 1889,
+		"Schumann, Robert (1810-1856). Kompozytor": 1856
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Nicolaus Copernicus - De Revolutionibus Orbium Coelestium first edition 1543 Nuremberg title page (Nuremberg Johannes Petreius 1543, Polona UMK Sd.612.454)",
+			"description_en": "1543 Nuremberg first-edition title page (printed by Johannes Petreius) of Polish astronomer Nicolaus Copernicus's (1473–1543) revolutionary heliocentric treatise \"De Revolutionibus Orbium Coelestium, Libri VI\"; Nicolaus Copernicus University Library in Toruń.",
+			"categories": [
+				"De revolutionibus",
+				"1543 books"
+			],
+			"date_override": "1543"
+		},
+		{
+			"seq": 4,
+			"stem": "Albertus Magnus - Summa philosophiae naturalis Krakow Jan Haller 24 MP Renaissance title page (Krakow 1508, Polona BJ St. Dr. Cim. 4090)",
+			"description_en": "1508 Kraków 24.0-megapixel blackletter early Renaissance title page (printed by Jan Haller) of Albertus Magnus's (ca. 1200–1280) natural-philosophy compendium \"Summa philosophiae naturalis\"; Jagiellonian Library.",
+			"categories": [
+				"1508 books",
+				"Albertus Magnus",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1508"
+		},
+		{
+			"seq": 5,
+			"stem": "Georg Joachim Rheticus - Narratio Prima first printed announcement of Nicolaus Copernicus heliocentric theory 21 MP title page (Gdansk Heinrich Zell 1540, Polona BJ Cim. 5855)",
+			"description_en": "1540 Gdańsk 21.4-megapixel first-edition Renaissance title page (printed by Heinrich Zell) of Georg Joachim Rheticus's (1514–1576) \"Ad Clarissimum Virum D. Ioannem Schonerum, De Libris Revolutionum... Doctoris Nicolai Copernici Torunnaei... Narratio Prima\" — the first printed account of Nicolaus Copernicus's heliocentric model of the solar system, published three years before De Revolutionibus; Jagiellonian Library.",
+			"categories": [
+				"1540 books",
+				"Georg Joachim Rheticus",
+				"Nicolaus Copernicus",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1540"
+		},
+		{
+			"seq": 6,
+			"stem": "Pseudo-Thomas Aquinas - De vitiis et virtutibus sive Quaternarius 23 MP Leipzig incunabulum title page (Leipzig Conrad Kachelofen 1485-1491, Polona BJ St. Dr. Inc. 18)",
+			"description_en": "1485–1491 Leipzig 22.6-megapixel incunabulum title page (printed by Conrad Kachelofen) of the medieval moral treatise \"Libellus sancti Thome de Aquino de vitiis et virtutibus numero quaternario procedens\"; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Pseudo-Thomas Aquinas (printed by Conrad Kachelofen, Leipzig, 1485–1491)",
+			"date_override": "1485-1491",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Florus edited by Valentin Eck - Bellorum Romanorum libri quattuor Krakow Renaissance title page (Krakow Jan Haller 1515, Polona 41201B)",
+			"description_en": "1515 Kraków Renaissance printed title page (printed by Jan Haller, edited by humanist Valentin Eck) of Roman historian Florus's \"Epitome of Roman History\" (\"Lucii Flori Bellorum Romanorum libri quattuor\"); Diocesan Library in Sandomierz.",
+			"categories": [
+				"1515 books",
+				"Ancient Roman historians"
+			],
+			"author_override": "Lucius Annaeus Florus (2nd century), edited by Valentin Eck (1494–1556)",
+			"date_override": "1515",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Pieter Mortier after Nicolas Sanson - Theatre de la guerre des couronnes du Nord Great Northern War Baltic 174 MP hand-colored map (Amsterdam 1698-1708, Polona ZZK 54 249 A)",
+			"description_en": "1698–1708 Amsterdam 173.6-megapixel hand-colored Baroque copperplate military map \"Théâtre de la guerre des couronnes du Nord\" depicting the Baltic theatre of the Great Northern War (Poland, Sweden, Denmark, Prussia, Livonia), published by Pieter Mortier (1661–1712) after Nicolas Sanson; National Library of Poland.",
+			"categories": [
+				"1700s maps",
+				"Great Northern War",
+				"Old maps of the Baltic Sea",
+				"National Library of Poland"
+			],
+			"author_override": "Pieter Mortier (1661–1712), after Nicolas Sanson (1600–1667)",
+			"date_override": "1698-1708",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Henricus Hondius after Tomasz Makowski - Magni Ducatus Lithuaniae Radziwill map of Grand Duchy of Lithuania and Belarus (Amsterdam 1637, Polona ZZK 22 689)",
+			"description_en": "1637 Amsterdam copperplate map \"Magni Ducatus Lithuaniae caeterarumque regionum illi adiacentium exacta descriptio\" depicting the Grand Duchy of Lithuania and Belarus (Vilnius, Hrodna, Minsk, Polotsk, Brest), published by Henricus Hondius (1597–1651) after the Radziwiłł-Makowski survey; National Library of Poland.",
+			"categories": [
+				"1637 maps",
+				"Old maps of the Grand Duchy of Lithuania",
+				"Old maps of Belarus",
+				"National Library of Poland"
+			],
+			"author_override": "Henricus Hondius (1597–1651), after Tomasz Makowski",
+			"date_override": "1637",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Ground plan VI for estate fence gardener cottage and well architectural drawing (1849, Polona R.5573)",
+			"description_en": "1849 hand-colored ink architectural ground plan (\"Grundriss VI\") for a country estate boundary wall, gardener's house, and well; National Library of Poland.",
+			"categories": [
+				"1840s architectural drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (1849)",
+			"date_override": "1849",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Franciszek Maria Lanci - Ground plan III for estate gatehouse fence and caretaker cottage architectural drawing (1849, Polona R.5567)",
+			"description_en": "1849 hand-colored ink architectural ground plan (\"Grundriss III\") for an estate entrance gate, enclosure wall, and caretaker's house, by Italian-Polish architect Franciszek Maria Lanci (1799–1875); National Library of Poland.",
+			"categories": [
+				"Franciszek Maria Lanci",
+				"1840s architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1849"
+		},
+		{
+			"seq": 19,
+			"stem": "Sebastian Sierakowski - Neoclassical single-story house floor plan and cross-section 102 MP architectural watercolor (1800-1824, Polona BJ Graf. I.R. 2657)",
+			"description_en": "1800–1824 102.1-megapixel Polish Neoclassical ink-and-watercolor architectural floor plan and pitched-roof cross-section of a single-story house, by architect and Jagiellonian University rector Sebastian Sierakowski (1743–1824); Jagiellonian Library.",
+			"categories": [
+				"Sebastian Sierakowski",
+				"19th-century architectural drawings",
+				"Books in the Jagiellonian Library"
+			],
+			"use_artwork_template": true,
+			"date_override": "1800-1824"
+		},
+		{
+			"seq": 20,
+			"stem": "Das Furstlich Lubomirskische Schloss zu Wisnicz Nowy Wisnicz Castle 67 MP ink architectural view (1790-1810, Polona BJ Graf. I.R. 442)",
+			"description_en": "1790–1810 67.4-megapixel fine architectural ink drawing \"Das Fürstlich Lubomirskische Schloss zu Wiśnicz im Bochnier Kreis\" depicting the Renaissance bastion fortress of Nowy Wiśnicz Castle in Lesser Poland; Jagiellonian Library.",
+			"categories": [
+				"Nowy Wiśnicz Castle",
+				"18th-century drawings",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Anonymous (1790–1810)",
+			"date_override": "1790-1810",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Peter the Great declares himself head of the Russian Orthodox Church Anecdoten XC 24 MP etching (Berlin 1789, Polona G.1049-Sz.)",
+			"description_en": "1789 23.8-megapixel historical copperplate etching (\"XC. Anecdote: Peter der Grosse erklärt sich zum Haupt der Kirche in seinem Reiche\") depicting Tsar Peter the Great before Russian Orthodox clergy, by Gdańsk-born master printmaker Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Peter I of Russia in art",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1789"
+		},
+		{
+			"seq": 22,
+			"stem": "Friedrich Christoph Dietrich - Widok Palacu Kommisyi Rzadowey Spraw Wewnetrznych Mostowski Palace Warsaw 35 MP aquatint (Warsaw Dal Trozzo 1827-1829, Polona G.28498-I)",
+			"description_en": "1827–1829 Warsaw 34.9-megapixel architectural aquatint \"Widok Pałacu Kommisyi Rządowéy Spraw Wewnętrznych i Policyi w Warszawie\" depicting the Neoclassical Mostowski Palace (rebuilt by Antonio Corazzi) and bustling square in Warsaw, by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Mostowski Palace",
+				"1820s prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1827-1829"
+		},
+		{
+			"seq": 23,
+			"stem": "Claude-Francois Fortier after Naudet - Bataille de Sediman 8 octobre 1798 Napoleon Egyptian Campaign 118 MP engraving (Paris ante 1835, Polona G.30743-WAF.212)",
+			"description_en": "Pre-1835 Parisian 117.9-megapixel panoramic copperplate battle engraving \"Bataille de Sediman: le 8 octobre 1798\" depicting General Louis Desaix's French infantry square engaging Mamluk cavalry during Napoleon's Egyptian Campaign, engraved by Claude-François Fortier (1775–1835) after Naudet; National Library of Poland.",
+			"categories": [
+				"French campaign to Egypt and Syria",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1835"
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen portrait of a young Catholic priest in cassock (Krakow ca. 1885, Polona F.29972-W)",
+			"description_en": "Ca. 1885 Kraków studio carte-de-visite albumen portrait of an unidentified young Catholic priest in cassock (green studio verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Studio albumen portrait of Wojciech Eugeniusz Borkowski in uniform (Krakow ante 1888, Polona F.2646)",
+			"description_en": "Pre-1888 Kraków studio albumen standing portrait of Wojciech Eugeniusz Borkowski in dress uniform from the Kraszewski collection (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1888"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Studio albumen portrait of Polish poet Adam Asnyk in fur-collared coat (Krakow ca. 1873, Polona F.421)",
+			"description_en": "Ca. 1873 Kraków studio albumen portrait of celebrated Polish Positivist poet and dramatist Adam Asnyk (1838–1897) wearing a fur-collared winter coat, photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Adam Asnyk",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 29,
+			"stem": "Walery Rzewuski - Studio theatrical albumen portrait of Zaleski as Rejent Bolesta from Adam Mickiewicz Pan Tadeusz 25 MP (Krakow ca. 1873, Polona F.72775-G)",
+			"description_en": "Ca. 1873 Kraków 25.3-megapixel large-format studio albumen costume portrait of actor Zaleski portraying Rejent Bolesta from Adam Mickiewicz's \"Pan Tadeusz\" (inscribed on recto), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Pan Tadeusz",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 30,
+			"stem": "Walery Rzewuski - Studio carte-de-visite albumen portrait of Klementyna Grodzicka nee Homolacs (Krakow ante 1888, Polona F.120897-AFF.III-151)",
+			"description_en": "Pre-1888 Kraków studio carte-de-visite albumen full-length portrait of Klementyna Grodzicka née Homolacs in Victorian gown (inscribed on verso), photographed by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1888"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 185 11 April 1863 front page with portrait of Polish poet Franciszek Karpinski 15 MP (Warsaw Jozef Unger 1863, Polona mf. 32991-185)",
+			"description_en": "11 April 1863 Warsaw 14.8-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 7, No. 185, published by Józef Unger), featuring a wood-engraved portrait of Polish Enlightenment poet Franciszek Karpiński (1741–1825); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Franciszek Karpiński",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "11 April 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 190 16 May 1863 front page with Chrystus Pan sculpture wood engraving 17 MP (Warsaw Jozef Unger 1863, Polona mf. 32991-190)",
+			"description_en": "16 May 1863 Warsaw 17.0-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 7, No. 190, published by Józef Unger), featuring a wood engraving of a Christ sculpture; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "16 May 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 177 14 February 1863 front page with portrait of Jan Stanislaw Jablonowski 14 MP (Warsaw Jozef Unger 1863, Polona mf. 32991-177)",
+			"description_en": "14 February 1863 Warsaw 14.2-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 7, No. 177, published by Józef Unger), featuring a wood-engraved portrait of Polish statesman and writer Jan Stanisław Jabłonowski (1669–1731); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1863)",
+			"date_override": "14 February 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Vol. 9 No. 237 9 April 1864 front page with Polish Winged Hussars wood engraving 18 MP (Warsaw Jozef Unger 1864, Polona mf. 32898-237)",
+			"description_en": "9 April 1864 Warsaw 17.9-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 9, No. 237, published by Józef Unger), featuring a wood engraving of 17th-century Polish Winged Hussars (\"Dawni husarze i chorągiewni\"); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Hussars of Poland",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1864)",
+			"date_override": "9 April 1864",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Wolfgang Amadeus Mozart arranged by August Eberhard Muller - Ouverture aus der Zauberflote The Magic Flute piano score 29 MP (Berlin Concha ca. 1800, Polona Mus.III.674)",
+			"description_en": "Ca. 1800 Berlin 29.1-megapixel early engraved piano reduction opening page (published by Concha & Comp., arranged by August Eberhard Müller) of Wolfgang Amadeus Mozart's (1756–1791) Overture to \"The Magic Flute\" (Die Zauberflöte, K. 620); National Library of Poland.",
+			"categories": [
+				"1800s music",
+				"Die Zauberflöte",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1800"
+		},
+		{
+			"seq": 36,
+			"stem": "Wolfgang Amadeus Mozart - Collection complette des Variations No. 5 Ein Weib ist das herrlichste Ding K. 613 52 MP title page (Berlin Rellstab 1792, Polona Mus.III.615-5)",
+			"description_en": "1792 Berlin 52.1-megapixel early engraved title page (published by Johann Carl Friedrich Rellstab) of Wolfgang Amadeus Mozart's (1756–1791) \"Eight Variations on Ein Weib ist das herrlichste Ding\" (K. 613); National Library of Poland.",
+			"categories": [
+				"1790s music",
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 37,
+			"stem": "Gustav Schumann - Deux Nocturnes pour le piano Op. 4 dedicated to Marie de Kalergis ornate lithographic cover 20 MP (Berlin Bote and Bock ca. 1870, Polona Mus.III.115.678)",
+			"description_en": "Ca. 1870 Berlin & Posen 19.7-megapixel ornate architectural lithographic cover (published by Ed. Bote & G. Bock) for German composer Gustav Schumann's (1815–1889) \"Deux Nocturnes pour le piano\", Op. 4, dedicated to pianist and patroness Countess Marie Kalergis; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 38,
+			"stem": "Robert Schumann - Myrthen Liederkreis Op. 25 No. 1 Widmung text by Friedrich Ruckert first edition opening score page (Leipzig Fr. Kistner 1840, Polona Mus.III.87.785)",
+			"description_en": "1840 Leipzig lifetime first-edition engraved score opening page (published by Fr. Kistner) of Robert Schumann's (1810–1856) wedding song \"Widmung\" (\"Du meine Seele, du mein Herz\", text by Friedrich Rückert) from \"Myrthen\", Op. 25; National Library of Poland.",
+			"categories": [
+				"1840s music",
+				"Robert Schumann",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 39,
+			"stem": "Robert Schumann - Phantasiestucke Op. 12 No. 1 Des Abends Breitkopf and Hartel engraved piano score opening page (Leipzig ca. 1860, Polona Mus.III.88.061)",
+			"description_en": "Ca. 1860 Leipzig engraved piano score opening page (published by Breitkopf & Härtel) of Robert Schumann's (1810–1856) \"Des Abends\" from \"Fantasiestücke\", Op. 12; National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Robert Schumann",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 40,
+			"stem": "Wolfgang Amadeus Mozart - Werke Serie 24 Supplement Requiem KV 626 Partitur Breitkopf and Hartel 24 MP title page (Leipzig 1877, Polona Mus.III.108.462-24)",
+			"description_en": "1877 Leipzig 23.7-megapixel critical complete-edition full-score title page (Alte Mozart-Ausgabe, Breitkopf & Härtel) for Wolfgang Amadeus Mozart's (1756–1791) \"Requiem in D minor\" (KV 626); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 41,
+			"stem": "Wolfgang Amadeus Mozart - Werke Serie 1 Messen illustrated portrait-medallion complete edition 26 MP front cover (Leipzig Breitkopf and Hartel 1877, Polona Mus.III.108.462-1-3-4)",
+			"description_en": "1877 Leipzig 26.1-megapixel ornate Neoclassical illustrated cover featuring Mozart's portrait medallion and cherubs (Alte Mozart-Ausgabe, Breitkopf & Härtel) for Serie 1, Messen (Masses) by Wolfgang Amadeus Mozart (1756–1791); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		}
+	]
+}
