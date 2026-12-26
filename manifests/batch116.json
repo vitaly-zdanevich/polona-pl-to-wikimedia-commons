@@ -1,0 +1,371 @@
+{
+	"batch": 116,
+	"summary_title": "Add Polona Batch 116 manifest and receipts",
+	"summary_body": "Includes 1570 Granada Hugo de Mena woodcut edition of Jorge Manrique Coplas a la muerte de su padre (Jagiellonian Library), 1500 Venice 53 MP Aulus Gellius Noctes Atticae incunabulum (Jagiellonian Library), 1606 Hanau Bartlomiej Keckermann Praecognitorum logicorum, 1562 Wittenberg Johann Carion / Kaspar Peucer Chronici Carionis, 1584 Antwerp 150 MP Abraham Ortelius Pomerania/Livonia/Oswiecim triple map, 1773 Nuremberg 182 MP Tobias Mayer Mappa geographica Regni Poloniae (First Partition state), 1753 119 MP Bartolomeo Francesco Rastrelli Porcelain Hall architectural elevation of Catherine Palace at Tsarskoye Selo, 1800 37 MP Daniel Chodowiecki Godfrey of Bouillon, 1847 31 MP Feliks Szynalewski Jan Dlugosz Wawel relief lithograph, 1852 Poppel/Lange Aachen Cathedral, Leroux/Chasselat La Fontaine engraving, seven verso-verified 1863-1888 Walery Rzewuski Krakow portraits (incl. Emanuel Moszynski, 24 MP Jozef Zycienski, Artur and Roza Potocki, and Cyganie tableau vivant), four 1868 Wikidata-linked Klosy front pages, and seven Liszt, Mendelssohn (incl. 1850 Heimkehr aus der Fremde Op. 89), and 1850s Kyiv/Kamianets-Podilskyi Beethoven Adelaida Op. 46 editions.",
+	"creator_death_years": {
+		"Encina, Juan del (1468-ca 1530) ; Manrique, Jorge (1440?-1479)": 1530,
+		"Gellius, Aulus (123?-180?)": 180,
+		"Keckermann, Bartłomiej (ok. 1572-1609) Autor": 1609,
+		"Carion, Johann (1499-1537)": 1537,
+		"Mayer, Tobias (1723-1762)": 1762,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Szynalewski, Feliks (1825-1892)": 1892,
+		"Poppel, Johann Gabriel Friedrich (1807-1882) Rytownik": 1882,
+		"Leroux, Jean Marie (1788-1870)": 1870,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Liszt, Ferenc (1811-1886) Kompozytor": 1886,
+		"Mendelssohn-Bartholdy, Felix (1809-1847) Kompozytor": 1847,
+		"Mendelssohn-Bartholdy, Felix (1809-1847). Kompozytor": 1847,
+		"Mendelssohn-Bartholdy, Felix (1809-1847)": 1847,
+		"Beethoven, Ludwig van (1770-1827)": 1827
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jorge Manrique and Juan del Encina - Coplas a la muerte de su padre 21 MP woodcut title page (Granada Hugo de Mena 1570, Polona BJ Cim. E5 Wolski)",
+			"description_en": "1570 Granada 20.6-megapixel Renaissance woodcut title page of \"Ave Maria / Coplas que hizo don Jorge Manrique a la muerte del maestro de Santiago don Rodrigo Manrique su padre\" (with pieces by Juan del Encina, 1468–ca. 1530), printed in Granada by Hugo de Mena; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1570 books",
+				"Jorge Manrique",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1570"
+		},
+		{
+			"seq": 2,
+			"stem": "Aulus Gellius - Noctes Atticae 53 MP incunabulum table leaf (Venice Filippo Pinzi 1500, Polona BJ Inc. 2239)",
+			"description_en": "1500 Venice 53.1-megapixel incunabulum leaf (Tabula) of Aulus Gellius's \"Noctes Atticae\" (Attic Nights, Latin and Greek), printed in Venice by Filippo Pinzi; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"Aulus Gellius",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Aulus Gellius (ca. 125–after 180); printed by Filippo Pinzi",
+			"date_override": "1500"
+		},
+		{
+			"seq": 4,
+			"stem": "Bartlomiej Keckermann - Praecognitorum logicorum tractatus III title page (Hanau Wilhelm Antonius 1606, Polona SD XVII.3.8055)",
+			"description_en": "1606 Hanau title page of \"Praecognitorum logicorum tractatus III\" by Gdańsk philosopher and logician Bartłomiej Keckermann (ca. 1572–1609), second revised edition printed by Wilhelm Antonius; National Library of Poland.",
+			"categories": [
+				"1606 books",
+				"Title pages",
+				"Logic",
+				"National Library of Poland"
+			],
+			"date_override": "1606"
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Carion and Kaspar Peucer - Tertia Pars Chronici Carionis title page (Wittenberg Peter Seitz 1562, Polona BJ Bien. A. VIII. 18)",
+			"description_en": "1562 Wittenberg 13.3-megapixel title page of \"Tertia Pars Chronici Carionis a Carolo Magno, ubi Philippus Melanthon desiit, usque ad Fridericum Secundum\", expanded by Kaspar Peucer (1525–1602) on Johann Carion's chronicle and printed in Wittenberg by Peter Seitz; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1562 books",
+				"Title pages",
+				"Johann Carion",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1562"
+		},
+		{
+			"seq": 8,
+			"stem": "Abraham Ortelius - Pomeraniae Wandalicae regionis typus and Livoniae nova descriptio 150 MP triple map (Antwerp Plantin 1584, Polona ZZK 14 612)",
+			"description_en": "1584 Antwerp 149.7-megapixel engraved triple-map sheet from Abraham Ortelius's \"Theatrum Orbis Terrarum\" (printed by Christophe Plantin), pairing \"Pomeraniae, Wandalicae regionis, typ.\" with Joannes Portantius's \"Livoniae nova descriptio\" and Stanisław Porębski's map of the Duchies of Oświęcim and Zator; National Library of Poland.",
+			"categories": [
+				"1584 maps",
+				"Maps by Abraham Ortelius",
+				"Old maps of Pomerania",
+				"Old maps of Livonia",
+				"National Library of Poland"
+			],
+			"author_override": "Abraham Ortelius (1527–1598), after Joannes Portantius and Stanisław Porębski",
+			"date_override": "1584",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Tobias Mayer - Mappa geographica Regni Poloniae 182 MP First Partition map (Nuremberg Homann Heirs 1773, Polona ZZK 2 901)",
+			"description_en": "1773 Nuremberg 181.5-megapixel hand-colored engraved map \"Mappa geographica Regni Poloniae : ex novissimis quot quot sunt mappis specialibus composita\" by Tobias Mayer (1723–1762), published by Homann Heirs (1773 state reflecting the First Partition of Poland); National Library of Poland.",
+			"categories": [
+				"1773 maps",
+				"Old maps of Poland",
+				"Maps by Tobias Mayer",
+				"National Library of Poland"
+			],
+			"date_override": "1773"
+		},
+		{
+			"seq": 15,
+			"stem": "Bartolomeo Francesco Rastrelli - Decoration de la Salle du milieu du palais de Tsarskoye Selo 119 MP elevation (1753, Polona R.5299-WAF.87)",
+			"description_en": "1753 119.2-megapixel watercolor architectural interior elevation \"Décoration de la Salle du milieu du palais de Sarskezelau ornè de porcelaine du Japon\" by Bartolomeo Francesco Rastrelli (ca. 1700–1771), depicting the Baroque wall elevation of the Central Porcelain Hall at the Catherine Palace in Tsarskoye Selo; National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Catherine Palace",
+				"Tsarskoe Selo",
+				"National Library of Poland"
+			],
+			"date_override": "1753",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Gottfried der Eroberer Jerusalems 37 MP etching (1800, Polona G.27853-II)",
+			"description_en": "1800 37.4-megapixel historical etching by Daniel Chodowiecki (1726–1801) captioned \"Gottfried der Eroberer Jerusalems, wallfahrtet ohne Waffen und baarfuss zur Kirche des heiligen Grabes\", depicting Godfrey of Bouillon making a barefoot pilgrimage to the Church of the Holy Sepulchre; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Godfrey of Bouillon",
+				"1800 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1800",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Feliks Szynalewski - Jan Dlugosz bas-relief on the Psaltery House at Wawel Castle 31 MP lithograph (Krakow 1847, Polona G.50038-I)",
+			"description_en": "1847 Kraków 31.4-megapixel lithograph by Feliks Szynalewski (1825–1892), printed at the Lithographic Workshop of the Kraków Technical Institute, depicting the Gothic votive bas-relief of chronicler Jan Długosz on the Psaltery House (Dom Psałterzystów) in the courtyard of Wawel Castle; National Library of Poland.",
+			"categories": [
+				"Jan Długosz",
+				"Wawel Castle",
+				"1847 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1847",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Johann Gabriel Friedrich Poppel after Ludwig Lange - Der Dom in Aachen steel engraving (1852, Polona T.VIII-764)",
+			"description_en": "1852 10.5-megapixel architectural steel engraving \"Der Dom in Aachen = The cathedral of Aix-la-Chapelle = La cathedrale à Aix-la-Chapelle\", engraved by Johann Gabriel Friedrich Poppel (1807–1882) after a drawing by Ludwig Lange (1808–1868); Regional Public Library in Lublin.",
+			"categories": [
+				"Aachen Cathedral",
+				"Johann Poppel",
+				"1852 prints"
+			],
+			"date_override": "1852",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Jean Marie Leroux after Charles-Abraham Chasselat - Illustration to Jean de La Fontaine 22 MP engraving (ca. 1810-1830, Polona G.68955-I)",
+			"description_en": "Ca. 1810–1830 22.1-megapixel book illustration engraving by Jean Marie Leroux (1788–1870) after Charles-Abraham Chasselat (1782–1843) for the works of Jean de La Fontaine, depicting two men drinking at a table outdoors with a woman nearby; National Library of Poland.",
+			"categories": [
+				"Jean de La Fontaine",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1810-1830",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Walery Rzewuski - Group portrait from the Stadnicki circle of Radawiec Wielki and Osmolice (Krakow ca. 1865, Polona F.15037)",
+			"description_en": "Ca. 1865 Kraków albumen studio group portrait of unidentified sitters from the Stadnicki family circle of Radawiec Wielki and Osmolice, photographed by Walery Rzewuski (1837–1888, Kraków Ulica Kopernika 29 verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Portrait of Emanuel Moszynski in January Uprising insurgent attire (Krakow 1863, Polona F.13849-AFF.I-11)",
+			"description_en": "1863 Kraków 11.1-megapixel albumen studio portrait of Emanuel Moszyński in January Uprising insurgent cloak and cap holding a cane, photographed by Walery Rzewuski (1837–1888, Kraków Ulica Kopernika 29 verso studio mark and contemporary ink inscription verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"January Uprising",
+				"1863 portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Child portrait of Antoni Gorski (Krakow ca. 1870, Polona F.13971)",
+			"description_en": "Ca. 1870 Kraków carte-de-visite portrait of young Antoni Górski, photographed by Walery Rzewuski (1837–1888, Kraków Podwale 71B verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Zywe obrazy tableau vivant Cyganie group photograph (Krakow ca. 1880, Polona F.113294)",
+			"description_en": "Ca. 1880 Kraków cabinet photograph from the \"Żywe obrazy\" (tableaux vivants) series inscribed \"Cyganie\", photographed by Walery Rzewuski (1837–1888, ornate polychrome Kraków Podwale 71B verso studio mark with sitter key verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Walery Rzewuski - Portrait of Jozef Zycienski 24 MP cabinet photograph (Krakow 1870-1875, Polona F.72214-AFF.III-107)",
+			"description_en": "1870–1875 Kraków 24.4-megapixel profile studio portrait of Józef Życieński, photographed by Walery Rzewuski (1837–1888, Kraków Podwale 71B verso studio mark and ink identification verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Profile portrait of a woman from the Ramult family circle (Krakow ante 1888, Polona F.119759-AFF.III-149)",
+			"description_en": "Pre-1888 Kraków carte-de-visite profile portrait of a woman from the Ramułt family circle, photographed by Walery Rzewuski (1837–1888, Kraków Podwale 71B verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "before 1888"
+		},
+		{
+			"seq": 29,
+			"stem": "Walery Rzewuski - Double portrait of Artur Potocki and Roza Potocka nee Lubomirska (Krakow 1877, Polona F.113782)",
+			"description_en": "1877 Kraków cabinet double portrait of Count Artur Władysław Potocki and Countess Róża Potocka née Lubomirska, photographed by Walery Rzewuski (1837–1888, Kraków recto and verso studio imprints verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1877 portrait photographs",
+				"House of Potocki",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 7 No. 183 - 31 December 1868 illustrated front page (Warsaw 1868, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 7, No. 183, 31 December 1868), published by Salomon Lewental, featuring a Gothic cathedral wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-12-31",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 6 No. 152 - 28 May 1868 illustrated front page (Warsaw 1868, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 6, No. 152, 28 May 1868), published by Salomon Lewental, featuring a rural landscape wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-05-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 7 No. 181 - 17 December 1868 illustrated front page (Warsaw 1868, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 7, No. 181, 17 December 1868), published by Salomon Lewental, featuring a ruined hilltop castle wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-12-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy Vol. 6 No. 132 - 9 January 1868 color-scanned front page (Warsaw 1868, Polona P.35004 A)",
+			"description_en": "24.6-megapixel color scan of the front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 6, No. 132, 9 January 1868), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-01-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt after Gioachino Rossini - 2 Transcriptions Air du Stabat Mater title page (Mainz Schott 1853, Polona Mus.III.83.186)",
+			"description_en": "1853 Mainz title page of \"2 Transcriptions d'après Rossini, Nr 1: Air du Stabat Mater pour piano\" by Franz Liszt (1811–1886) after Gioachino Rossini (1792–1868), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt after Charles Gounod - Valse de l'opera Faust de Gounod title page (Berlin Bote & Bock ca. 1880, Polona Mus.III.91.837)",
+			"description_en": "Ca. 1880 Berlin and Posen 21.2-megapixel title page of \"Valse de l'opéra Faust de Gounod pour le piano\" by Franz Liszt (1811–1886) after Charles Gounod (1818–1893), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Faust (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt after Gioachino Rossini - Soirees musicales Nr 1 La promessa 32 MP title page (Mainz Schott 1838, Polona Mus.III.96.555)",
+			"description_en": "1838 Mainz 32.1-megapixel engraved title page of \"Soirées musicales de Rossini, Nr 1: La promessa, Canzonetta\" transcribed for piano by Franz Liszt (1811–1886) after Gioachino Rossini (1792–1868), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 37,
+			"stem": "Felix Mendelssohn - Mendelssohns Werke Serie XI Volkslied Op. 53 No. 5 decorative title page (Leipzig Breitkopf & Hartel ca. 1875, Polona Mus.III.87.011)",
+			"description_en": "Ca. 1875 Leipzig 23.4-megapixel decorative red-and-black title page of \"Mendelssohns Werke, Serie XI: Für Pianoforte allein\" containing Felix Mendelssohn's \"Volkslied\" Op. 53 No. 5 in A minor, published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 38,
+			"stem": "Felix Mendelssohn - Heimkehr aus der Fremde Op. 89 Nr 3 title page (Leipzig Breitkopf & Hartel ca. 1850, Polona Mus.III.94.250)",
+			"description_en": "Ca. 1850 Leipzig title page of \"Heimkehr aus der Fremde: Liederspiel in einem Akt, Op. 89, Nr. 3\" by Felix Mendelssohn Bartholdy (1809–1847), vocal score arranged by the composer and published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 39,
+			"stem": "Ludwig van Beethoven - Adelaida Op. 46 trilingual edition title page (Kyiv and Kamianets-Podilskyi Kocipinski 1852-1859, Polona Mus.III.70.063 Cim.)",
+			"description_en": "1852–1859 Kyiv and Kamianets-Podilskyi title page of Ludwig van Beethoven's song \"Adelaida\" Op. 46 (poetry by Friedrich von Matthisson, Polish translation by Franciszek Kowalski, with Polish, Italian, and German text), published by Antoni Kocipiński (1816–1866); National Library of Poland.",
+			"categories": [
+				"Sheet music of Ludwig van Beethoven",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 40,
+			"stem": "Felix Mendelssohn - Marche nuptiale du Songe d'une nuit d'ete Repertoire title page (Warsaw Gebethner & Wolff ca. 1880, Polona Mus.III.87.301)",
+			"description_en": "Ca. 1880 Warsaw decorative title page of \"Répertoire des pièces classiques et modernes pour piano\" (edited by Rudolf Strobl, 1831–1915), featuring Felix Mendelssohn's Wedding March (\"Marche nuptiale du Songe d'une nuit d'été\", arranged by Fritz Spindler, 1817–1905), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"A Midsummer Night's Dream (Mendelssohn)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
