@@ -1,0 +1,394 @@
+{
+	"batch": 139,
+	"summary_title": "Add Polona Batch 139 manifest and receipts",
+	"summary_body": "Includes 1499 Venice Constitutiones of the Carmelite Order incunabulum (Jagiellonian Library), 1478 Nuremberg Anton Koberger 45 MP Leonardus de Utino Sermones de sanctis rubricated leaf, 1492 Basel Crucifixion woodcut Postilla Guillermi, 1499 Haguenau Paul Wann, 1510 Nicolas Denisse, seven 13-103 MP maps (101 MP 1855 Friedrich Handtke Rosienie / Raseiniai Lithuania, 103 MP 1850 Stolp / Slupsk, Stuttgart, Provins, Sens, 1863 51 MP Heinrich Kiepert Atlas antiquus, 1799 William Faden Poland & Lithuania), five historical views (75 MP ca. 1755 Bartolomeo Francesco Rastrelli color palace gallery drawing, 1838 Antoni Oleszczynski Polish winged hussars, 1831-1846 Georg Benedikt Wunder hand-colored Battle of Praga/Grochow, 1833 Friedrich Salathe Galerie d'Orleans Paris, 1835 Lacauchie St. Gallen costumes), five 56-70 MP Giacomo Brogi and Felix Bonfils photographs (Rome Palazzo Farnese, Trevi Fountain, San Lorenzo fuori le Mura interior, Capitoline Venus, Bedouin women with children), three 1870-1871 Wikidata-linked Klosy issues incl. 24 MP color No. 306, and six 1833-1870 scores by Friedrich Kalkbrenner (Zanetta), Emile Prudent (La Juive), Henri Rosellen (Marco Spada), Charles Gounod (Faust), Christian Rummel (La Muette de Portici), and Jacques Offenbach (illustrated La Grande-Duchesse de Gerolstein).",
+	"creator_death_years": {
+		"Guilelmus Parisiensis (1437-1485) Autor": 1485,
+		"Leonardus de Utino": 1470,
+		"Wann, Paul (ok. 1420-1489) Autor": 1489,
+		"Denisse, Nicolas ( -1509). n 2003083789 397407": 1509,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Kiepert, Heinrich (1818-1899)": 1899,
+		"Faden, William (1749-1836). Autor Wydawca": 1836,
+		"Salathé, Friedrich (1793-1858)": 1858,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Wunder, Georg Benedikt (czynny po 1831)": 1858,
+		"Lacauchie, Alexandre (czynny 1830-1860). Rytownik": 1886,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771). Rysunki": 1771,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Kalkbrenner, Friedrich Wilhelm Michael (1785-1849) Kompozytor": 1849,
+		"Prudent, Emile (1817-1863) Kompozytor": 1863,
+		"Rosellen, Heinrich (1811-1876)": 1876,
+		"Gounod, Charles (1818-1893)": 1893,
+		"Rummel, Christian (1787-1848)": 1848,
+		"Offenbach, Jacques (1819-1880)": 1880
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Constitutiones Fratrum Ordinis Carmelitarum red-and-black incunabulum opening leaf (Venice Johann Emerich 1499, Polona BJ St. Dr. Inc. 175)",
+			"description_en": "29 April 1499 Venice rubricated red-and-black incunabulum opening leaf of \"Constitutiones Fratrum Ordinis Carmelitarum\" edited by Giovanni Maria Polucci and printed by Johann Emerich; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"Carmelites",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Edited by Giovanni Maria Polucci, printed by Johann Emerich (Venice, 1499)",
+			"date_override": "1499-04-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Guilelmus Parisiensis - Postilla super Epistolas et Evangelia Crucifixion woodcut incunabulum title page (Basel Nikolaus Kessler 1492, Polona mf. 97049)",
+			"description_en": "1 October 1492 Basel incunabulum title page with Crucifixion woodcut of \"Postilla Guillermi super Epistolas et Evangelia\", printed by Nikolaus Kessler; National Library of Poland.",
+			"categories": [
+				"1492 books",
+				"Incunabula",
+				"15th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1492-10-01"
+		},
+		{
+			"seq": 4,
+			"stem": "Leonardus de Utino - Sermones de sanctis 45 MP rubricated incunabulum opening leaf (Nuremberg Anton Koberger 1478, Polona Inc.92.IV)",
+			"description_en": "22 January 1478 Nuremberg 45.3-megapixel folio incunabulum opening leaf with hand-rubricated red capitals of \"Sermones de sanctis\" by Dominican preacher Leonardus de Utino (ca. 1400–ca. 1470), printed by Anton Koberger; Franciscan Library.",
+			"categories": [
+				"1478 books",
+				"Incunabula",
+				"Anton Koberger"
+			],
+			"date_override": "1478-01-22"
+		},
+		{
+			"seq": 5,
+			"stem": "Paul Wann - Sermones de tempore incunabulum register leaf (Haguenau Heinrich Gran 1499, Polona SD Inc.F.1833)",
+			"description_en": "16 October 1499 Haguenau 17.0-megapixel folio incunabulum leaf of \"Sermones de tempore\" by Passau theologian Paul Wann (ca. 1420–1489), printed by Heinrich Gran for Johann Rynman; National Library of Poland.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1499-10-16"
+		},
+		{
+			"seq": 6,
+			"stem": "Nicolas Denisse - Sermones Estivales de Tempore Gothic title page (Haguenau Heinrich Gran 1510, Polona BK II 428)",
+			"description_en": "1510 Haguenau blackletter title page of \"Sermones Estivales de Tempore\" by French Franciscan theologian Nicolas Denisse (d. 1509), printed by Heinrich Gran for Johann Rynmann; Diocesan Library in Sandomierz.",
+			"categories": [
+				"1510 books",
+				"Title pages"
+			],
+			"date_override": "1510"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Provins Brie France 66 MP topographical map (Glogow C. Flemming 1850, Polona ZZK S-5 435 A)",
+			"description_en": "1850 Głogów 65.7-megapixel sheet \"Provins\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Provins, Fontainebleau, Montereau, and the Seine valley southeast of Paris; National Library of Poland.",
+			"categories": [
+				"1850 maps",
+				"Old maps of France",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 9,
+			"stem": "Heinrich Kiepert - Atlas antiquus zehn Karten zur alten Geschichte 51 MP title page (Berlin Dietrich Reimer 1863, Polona BJ Kartogr. 452 III Atlasy)",
+			"description_en": "1863 Berlin 50.7-megapixel folio title page of \"Atlas antiquus: zehn Karten zur alten Geschichte\" by German historical cartographer Heinrich Kiepert (1818–1899), published by Dietrich Reimer; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1863 books",
+				"Heinrich Kiepert",
+				"Title pages"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Stuttgart Wurttemberg 71 MP topographical map (Glogow C. Flemming 1869, Polona ZZK S-5 214 A)",
+			"description_en": "1869 Głogów 70.6-megapixel sheet \"Stuttgart\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Stuttgart, Esslingen, Ludwigsburg, Tübingen, and the Neckar valley; National Library of Poland.",
+			"categories": [
+				"1869 maps",
+				"Old maps of Stuttgart",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Rosienie Raseiniai Samogitia Lithuania 101 MP topographical map (Glogow 1855, Polona ZZK S-5 255 A)",
+			"description_en": "1855 Głogów 101.4-megapixel sheet \"Rosienie\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Raseiniai (Rosienie), Šiluva, and western Samogitia in Lithuania; National Library of Poland.",
+			"categories": [
+				"1855 maps",
+				"Old maps of Lithuania",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 13,
+			"stem": "William Faden - A map of the Kingdom of Poland and Grand Duchy of Lithuania 1799 Partition map (London 1799, Polona ZZK 22 864)",
+			"description_en": "1799 London engraved map \"A map of the Kingdom of Poland and Grand Dutchy of Lithuania including Samogitia and Curland, divided according to their dismemberments\" by Royal Geographer William Faden (1749–1836); National Library of Poland.",
+			"categories": [
+				"1799 maps",
+				"Old maps of Poland",
+				"Maps by William Faden",
+				"National Library of Poland"
+			],
+			"date_override": "1799"
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Sens Yonne France 66 MP topographical map (Glogow C. Flemming 1861, Polona ZZK S-5 436 A)",
+			"description_en": "1861 Głogów 65.7-megapixel sheet \"Sens\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Sens, Joigny, and the Yonne valley in Burgundy, France; National Library of Poland.",
+			"categories": [
+				"1861 maps",
+				"Old maps of France",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Stolp Slupsk Pomerania 103 MP topographical map (1850, Polona ZZK S-5 271 A)",
+			"description_en": "1850 103.0-megapixel sheet \"Stolp\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Słupsk (Stolp), Ustka, Sławno, and central Pomerania; National Library of Poland.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Pomerania",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 18,
+			"stem": "Friedrich Salathe after Carlo Gilio - Galerie d'Orleans Palais-Royal Paris aquatint (Paris Tessari ca. 1833, Polona G.54713)",
+			"description_en": "Ca. 1833 Paris architectural aquatint \"Galerie d'Orléans\" depicting the newly constructed glass-roofed shopping arcade of the Palais-Royal in Paris, engraved by Swiss printmaker Friedrich Salathé (1793–1858) after Carlo Gilio (1802–1841); National Library of Poland.",
+			"categories": [
+				"Palais-Royal",
+				"Paris in art",
+				"Friedrich Salathé",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1833",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski - Anciens costumes militaires en Pologne winged hussar steel engraving (1837-1838, Polona G.2010)",
+			"description_en": "1837–1838 historical military costume engraving \"Anciens costumes Militaires en Pologne\" depicting a Polish winged hussar and armored knight, engraved by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1837-1838",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Georg Benedikt Wunder - Die Schlacht vor Praga 25 Februar 1831 Battle of Grochow hand-colored print (Nuremberg Campe 1831-1846, Polona G.65960-II)",
+			"description_en": "1831–1846 Nuremberg hand-colored historical battle print \"Die Schlacht vor Praga den 25 Febr. 1831\" depicting the November Uprising Battle of Olszynka Grochowska outside Warsaw, by Georg Benedikt Wunder (1786–1858), published by Friedrich Campe; National Library of Poland.",
+			"categories": [
+				"Battle of Olszynka Grochowska",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1831-1846",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Alexandre Lacauchie - Costumes du Canton de St. Gall Swiss folk dress lithograph (ca. 1835, Polona G.30860-WAF.217)",
+			"description_en": "Ca. 1835 ethnographic lithograph \"Costumes du Canton de St. Gall\" depicting a couple in traditional Swiss attire from the Canton of St. Gallen, by Alexandre Lacauchie (1814–1886); National Library of Poland.",
+			"categories": [
+				"Alexandre Lacauchie",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1835",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 22,
+			"stem": "Bartolomeo Francesco Rastrelli - Palace gallery interior wall elevation 75 MP watercolor drawing (ca. 1755, Polona R.5379-WAF.100)",
+			"description_en": "Ca. 1755 75.4-megapixel Baroque architectural elevation watercolor depicting an ornate gilded and pastel-tinted imperial gallery interior with arched windows and mirror piers, attributed to Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1755",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Felix Bonfils - Bedouin women carrying children 70 MP albumen photograph (ca. 1875, Polona F.20412-AFF.III-54)",
+			"description_en": "Ca. 1875 69.7-megapixel studio albumen portrait of two Bedouin women carrying young children on their shoulders, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Bedouins",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Giacomo Brogi - Roma Palazzo Farnese facade 56 MP albumen photograph (ca. 1870, Polona F.12377-IV)",
+			"description_en": "Ca. 1870 56.3-megapixel architectural albumen photograph \"Roma, palazzo Farnese, facciata\" depicting Antonio da Sangallo and Michelangelo's High Renaissance Palazzo Farnese in Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Palazzo Farnese (Rome)",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Giacomo Brogi - Roma Fontana di Trevi front view 56 MP albumen photograph (ca. 1870, Polona F.12352-IV)",
+			"description_en": "Ca. 1870 55.5-megapixel architectural albumen photograph \"Roma, fontana di Trevi di fronte\" showing Nicola Salvi's Baroque Trevi Fountain in Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Trevi fountain",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Giacomo Brogi - Roma Basilica di San Lorenzo fuori le Mura interior 56 MP albumen photograph (ca. 1870, Polona F.12364-IV)",
+			"description_en": "Ca. 1870 56.3-megapixel architectural interior albumen photograph \"Roma, S. Lorenzo fuori le mura, interno\" showing the antique colonnaded nave and ciborium prior to 1943 wartime damage, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"San Lorenzo fuori le mura (Rome)",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Giacomo Brogi - Roma Capitoline Museums Capitoline Venus 58 MP albumen photograph (ca. 1870, Polona F.12469-IV)",
+			"description_en": "Ca. 1870 57.6-megapixel sculptural albumen photograph \"Roma, Museo Capitolino, Venere (di faccia)\" depicting the marble Capitoline Venus in Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Capitoline Venus",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 10 No. 254 - 12 May 1870 illustrated front page (Warsaw 1870, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 10, No. 254, 12 May 1870), published by Salomon Lewental, featuring a vaulted monastic corridor wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1870 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1870-05-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy Vol. 13 No. 332 - 9 November 1871 illustrated front page (Warsaw 1871, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 13, No. 332, 9 November 1871), published by Salomon Lewental, featuring a wood engraving of a historic Polish town hall square; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1871-11-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 12 No. 306 - 11 May 1871 24 MP color illustrated front page (Warsaw 1871, Polona P.35004 A)",
+			"description_en": "23.9-megapixel color scan of the front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 12, No. 306, 11 May 1871), published by Salomon Lewental, featuring a wood engraving after painter Józef Simmler; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1871-05-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Friedrich Kalkbrenner after Daniel Auber - Souvenirs de Zanetta Op. 145 25 MP title page (Mainz Schott 1841, Polona Mus.III.95.912)",
+			"description_en": "1841 Mainz 24.6-megapixel calligraphic title page of \"Souvenirs de Zanetta, opéra de D. F. E. Auber: Fantaisie pour le piano, Op. 145\" by Friedrich Kalkbrenner (1785–1849), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Friedrich Kalkbrenner",
+				"Daniel-François-Esprit Auber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 33,
+			"stem": "Emile Prudent after Fromental Halevy - Fantaisie sur La Juive Op. 26 title page (Mainz Schott 1847, Polona Mus.III.88.281)",
+			"description_en": "1847 Mainz ornate geometric-border title page of \"Fantaisie sur l'opéra de F. Halévy La Juive pour piano, Op. 26\" (dedicated to King Frederick William IV of Prussia) by Émile Prudent (1817–1863), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"La Juive",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 34,
+			"stem": "Henri Rosellen after Daniel Auber - Marco Spada Fantaisie Op. 140 title page (Warsaw Bernstein ca. 1860, Polona Mus.III.72.692 Cim.)",
+			"description_en": "Ca. 1860 Warsaw ornamental title page of \"Marco Spada, opéra de D. F. E. Auber: fantaisie pour piano, Op. 140\" by Henri Rosellen (1811–1876), published by Bernstein and lithographed by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Charles Gounod - Faust Morceaux detaches No. 2 Valse 24 MP ornate title page (Warsaw Gebethner & Wolff ca. 1865, Polona Mus.III.163.126)",
+			"description_en": "Ca. 1865 Warsaw 24.2-megapixel ornamental lithographed title page of \"Faust, opéra de Ch. Gounod: morceaux détachés pour le piano, No. 2: Valse\", published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Faust (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 36,
+			"stem": "Christian Rummel after Daniel Auber - Schlummerlied from La Muette de Portici clarinet and piano title page (Mainz Schott 1832-1833, Polona Mus.III.99.400 Cim.)",
+			"description_en": "1832–1833 Mainz title page of \"Schlummerlied: air favori de l'opéra La Muette de Portici de D. F. E. Auber, arrangé pour clarinette et piano\" by Christian Rummel (1787–1848), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"La muette de Portici",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1832-1833"
+		},
+		{
+			"seq": 37,
+			"stem": "Jacques Offenbach and Josef Strauss - La Grande-Duchesse de Gerolstein illustrated title page (Warsaw J. Kaufmann ca. 1870, Polona Mus.III.81.453 Cim.)",
+			"description_en": "Ca. 1870 Warsaw illustrated theatrical lithograph title page of \"La Grande-Duchesse de Gérolstein\" (Quadrille by Josef Strauss on themes by Jacques Offenbach, 1819–1880), published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"La Grande-Duchesse de Gérolstein",
+				"Jacques Offenbach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
