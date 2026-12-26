@@ -1,0 +1,346 @@
+{
+	"batch": 120,
+	"summary_title": "Add Polona Batch 120 manifest and receipts",
+	"summary_body": "Includes six 1481-1498 incunabula (1498 Gripsholm/Mariefred Sweden Alain de la Roche Psalterium, 1481 and 1496 Nuremberg Anton Koberger Pope Pius II Epistolae familiares, 1498 Vienna Latin grammar Czartoryski Library, 1495 Leipzig Paulus Niavis Jagiellonian Library, 1497 Nuremberg Marsilio Ficino Epistolae familiares), three 139-165 MP maps (1652 162 MP Nicolaes Visscher Africae Nova Descriptio, 1585 139 MP Gerardus Mercator Polonia et Silesia, 1651 165 MP Nicolaes Visscher Tabula Russiae), 1842 42 MP Furstenstein Castle ruins, 1781 131 MP Ravenet Il Correggio Parma Cathedral, 1700 73 MP triple panorama of Krakow/Warsaw/Vilnius, 1752 111 MP George Bickham after Canaletto Monument to the Great Fire of London, 38 MP Piazza del Popolo, 1845 105 MP Jiri Dobler View of Gaza, 66 MP Piazza San Pietro, 1885 29 MP Ignacy Krieger Czartoryski Museum Polish hussar armor, 1861 Karol Beyer portrait of Andrzej Zamoyski, four 1865-1866 Wikidata-linked Tygodnik Illustrowany front pages, and five 1870-1880 Chopin, Brinley Richards/Bellini, and Stephen Heller/Schubert scores.",
+	"creator_death_years": {
+		"Alain de la Roche (1428?-1475) Autor": 1475,
+		"Pius II (papież ; 1405-1464) Autor": 1464,
+		"Niavis, Paulus (1460-ca 1515)": 1515,
+		"Ficino, Marsilio (1433-1499) Autor": 1499,
+		"Visscher, Nicolaes (1618-1679)": 1679,
+		"Visscher, Nicolaes (1618-1679). Autor": 1679,
+		"Mercator, Gerard (1512-1594)": 1594,
+		"Ravenet, Simon Jean François (1737-1821) Rytownik": 1821,
+		"Bickham, George (1684-1758)": 1758,
+		"Döbler, Jiří (1788-1845) Rytownik": 1845,
+		"Krieger, Ignacy (1820-1889). Fotografie": 1889,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Richards, Brinley (1817-1885)": 1885,
+		"Heller, Stephen (1813-1888) Kompozytor": 1888
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Alain de la Roche - Psalterium Beatae Virginis Mariae incunabulum title leaf (Mariefred Gripsholm Sweden 1498, Polona SD Inc.Qu.345)",
+			"description_en": "24 March 1498 Swedish incunabulum leaf of \"Psalterium Beatae Virginis Mariae\" by Dominican theologian Alain de la Roche (Alanus de Rupe, ca. 1428–1475), printed at the Carthusian Monastery of Mariefred (Gripsholm) with early provenance annotations; National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1498-03-24"
+		},
+		{
+			"seq": 2,
+			"stem": "Pope Pius II - Epistolae familiares incunabulum quarto title page (Nuremberg Anton Koberger 1496, Polona SD Inc.Qu.124)",
+			"description_en": "17 May 1496 Nuremberg quarto incunabulum title page of \"Epistolae familiares\" by Pope Pius II (Aeneas Silvius Piccolomini, 1405–1464), printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"Pius II",
+				"National Library of Poland"
+			],
+			"date_override": "1496-05-17"
+		},
+		{
+			"seq": 3,
+			"stem": "Pope Pius II - Epistolae familiares incunabulum folio title leaf (Nuremberg Anton Koberger 1481, Polona SD Inc.F.1740)",
+			"description_en": "16 September 1481 Nuremberg 19.5-megapixel folio incunabulum title leaf of \"Epistolae familiares\" by Pope Pius II (1405–1464), printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1481 books",
+				"Incunabula",
+				"Pius II",
+				"National Library of Poland"
+			],
+			"date_override": "1481-09-16"
+		},
+		{
+			"seq": 4,
+			"stem": "Adalbertus quae pars Latin grammar incunabulum leaf 21 MP (Vienna Johann Winterburg ca. 1498, Polona Czartoryski 2382 II Cim)",
+			"description_en": "Ca. 1498 Vienna 20.5-megapixel incunabulum opening leaf with Gothic woodcut initial of the medieval Latin grammar \"Adalbertus quae pars\", printed by Johann Winterburg; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Czartoryski Library in Kraków"
+			],
+			"author_override": "Anonymous (printed by Johann Winterburg)",
+			"date_override": "ca. 1498",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Paulus Niavis - Epistolae breves incunabulum 25 MP title page (Leipzig Martin Landsberg 1495, Polona BJ Inc. 229)",
+			"description_en": "1495 Leipzig 24.6-megapixel incunabulum title page of \"Epistolae breves Magistri Pauli Niavis\" by Saxon humanist Paulus Niavis (Paul Schneevogel, 1460–ca. 1515), printed by Martin Landsberg; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 7,
+			"stem": "Marsilio Ficino - Epistolae familiares incunabulum title page (Nuremberg Anton Koberger 1497, Polona SD Inc.Qu.224)",
+			"description_en": "24 February 1497 Nuremberg incunabulum title page of \"Epistolae Marsilii Ficini Florentini\" by Renaissance Neoplatonist philosopher Marsilio Ficino (1433–1499), printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1497 books",
+				"Incunabula",
+				"Marsilio Ficino",
+				"National Library of Poland"
+			],
+			"date_override": "1497-02-24"
+		},
+		{
+			"seq": 8,
+			"stem": "Nicolaes Visscher - Africae Nova Descriptio 162 MP hand-colored carte-a-figures map (Amsterdam 1652, Polona ZZK 10 935)",
+			"description_en": "1652 Amsterdam 161.9-megapixel hand-colored carte-à-figures map \"Africae Nova Descriptio\" by Nicolaes Visscher I (1618–1679), bordered by illustrated city views (Alexandria, Algiers, Tunis, Tangier, Ceuta, Cairo, Mozambique, Elmina) and regional costume panels; National Library of Poland.",
+			"categories": [
+				"1652 maps",
+				"Old maps of Africa",
+				"Maps by Nicolaes Visscher I",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 10,
+			"stem": "Gerardus Mercator - Polonia et Silesia 139 MP first edition hand-colored map (Duisburg 1585, Polona ZZK 1 602)",
+			"description_en": "1585 Duisburg 139.1-megapixel hand-colored lifetime first-edition engraved map \"Polonia et Silesia\" by Flemish cartographer Gerardus Mercator (1512–1594); National Library of Poland.",
+			"categories": [
+				"1585 maps",
+				"Old maps of Poland",
+				"Old maps of Silesia",
+				"Maps by Gerardus Mercator",
+				"National Library of Poland"
+			],
+			"date_override": "1585"
+		},
+		{
+			"seq": 12,
+			"stem": "Nicolaes Visscher - Tabula Russiae ex mandato Foedor Borissowits 165 MP hand-colored map (Amsterdam 1651, Polona ZZK 28 983 A)",
+			"description_en": "1651 Amsterdam 164.9-megapixel hand-colored engraved map \"Tabula Russiae : ex mandato Foedor Borissowits delineata\" by Nicolaes Visscher (1618–1679) and Claes Janszoon Visscher (1587–1652), featuring an inset plan of Moscow, view of Arkhangelsk, and costume vignettes; National Library of Poland.",
+			"categories": [
+				"1651 maps",
+				"Old maps of Russia",
+				"Maps by Nicolaes Visscher I",
+				"National Library of Poland"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 13,
+			"stem": "Die Ruine Furstenstein Ksiaz Castle ruins 42 MP pencil drawing (1842, Polona R.20270-II)",
+			"description_en": "6 June 1842 41.6-megapixel landscape pencil drawing \"Die Ruine Fürstenstein\" depicting the medieval ruins of Stary Książ (Alte Burg Fürstenstein) in Lower Silesia; National Library of Poland.",
+			"categories": [
+				"Książ castle",
+				"1842 drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (1842)",
+			"date_override": "1842-06-06",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Simon Jean Francois Ravenet - Il Correggio nella Cattedrale di Parma 131 MP engraving (1781, Polona G.3663-III)",
+			"description_en": "1781 131.1-megapixel copper engraving \"Il Correggio: nella Cattedrale\" by Simon Jean François Ravenet (1737–1821) after Antonio da Correggio's frescoes in Parma Cathedral; National Library of Poland.",
+			"categories": [
+				"Correggio",
+				"1781 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1781",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 16,
+			"stem": "Vue de Cracovie Vue de Varsovie Vue de Wilna 73 MP triple cityscape broadside (pre-1700, Polona G.26346-III)",
+			"description_en": "Pre-1700 73.3-megapixel engraved historical chart \"Carte des trois ordres ou classes qui composent l'État de la République de Pologne\", crowned by panoramic views of Kraków (Vue de Cracovie), Warsaw (Vue de Varsovie), and Vilnius (Vue de Wilna); National Library of Poland.",
+			"categories": [
+				"Kraków in art",
+				"Warsaw in art",
+				"Vilnius in art",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (17th-century French engraver)",
+			"date_override": "before 1700",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "George Bickham the Elder after Canaletto - A View of the Monument to the Great Fire of London 111 MP engraving (London 1752, Polona G.29698-Sz.)",
+			"description_en": "1752 London 111.1-megapixel copper engraving \"A View of the Monument erected in Memory of the dreadfull Fire in the Year 1666 : It is 202 Feet high\" after Canaletto (1697–1768), engraved by George Bickham (1684–1758) and published by Robert Sayer and Henry Overton; National Library of Poland.",
+			"categories": [
+				"The Monument to the Great Fire of London",
+				"George Bickham the Elder",
+				"1752 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1752",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 18,
+			"stem": "Piazza del Popolo in Rome 38 MP architectural etching (pre-1800, Polona G.5233-I)",
+			"description_en": "Pre-1800 38.4-megapixel architectural etching \"Piazza del Popolo\" depicting the Flaminio Obelisk and twin churches of Santa Maria in Montesanto and Santa Maria dei Miracoli in Rome; National Library of Poland.",
+			"categories": [
+				"Piazza del Popolo (Rome) in art",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (18th-century engraver)",
+			"date_override": "before 1800",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Jiri Dobler - Ansicht von Gaza 105 MP historic view of Gaza engraving (pre-1845, Polona G.35416-WAF.822)",
+			"description_en": "Pre-1845 105.3-megapixel landscape engraving \"Ansicht von Gaza\" depicting a historic panoramic view of Gaza with minarets and date palms, engraved by Bohemian printmaker Jiří Döbler (1788–1845); National Library of Poland.",
+			"categories": [
+				"Gaza City in art",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "before 1845",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Piazza di San Pietro St. Peter's Square in Rome 66 MP engraving (ca. 1850, Polona G.46125-I)",
+			"description_en": "Ca. 1850 66.1-megapixel architectural engraving \"Piazza di S. Pietro\" showing Bernini's colonnade, the Vatican Obelisk, and St. Peter's Basilica in Rome; National Library of Poland.",
+			"categories": [
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (ca. 1850)",
+			"date_override": "ca. 1850",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Ignacy Krieger - Polish hussar armor and weapons from the Czartoryski Museum 29 MP photograph (Krakow ca. 1885, Polona F.26947-IV)",
+			"description_en": "Ca. 1885 Kraków 29.4-megapixel studio photograph of historic Polish arms, lobster-tailed helmet, breastplate, quiver, and pistols from the Czartoryski Museum collection, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Czartoryski Museum",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Seated portrait of Count Andrzej Zamoyski (Warsaw 1861, Polona F.119168-W)",
+			"description_en": "1861 Warsaw albumen studio portrait of Polish statesman and reformer Count Andrzej Artur Zamoyski (1800–1874), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Photographs by Karol Beyer in National Library in Warsaw",
+				"1861 portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Vol. 12 No. 306 - 5 August 1865 illustrated front page (Warsaw 1865, Polona mf. 32414)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 12, No. 306, 5 August 1865), published by Józef Unger, featuring a wood-engraved portrait on page 1; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-08-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Vol. 11 No. 280 - 4 February 1865 illustrated front page (Warsaw 1865, Polona mf. 32413)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 11, No. 280, 4 February 1865), published by Józef Unger, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-02-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Vol. 13 No. 346 - 12 May 1866 illustrated front page (Warsaw 1866, Polona mf. 32388)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 13, No. 346, 12 May 1866), published by Józef Unger, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1866 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1866-05-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 13 No. 348 - 26 May 1866 illustrated front page (Warsaw 1866, Polona mf. 32388)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 13, No. 348, 26 May 1866), published by Józef Unger, featuring a Renaissance portrait wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1866 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1866-05-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Frederic Chopin - Etude Op. 25 No. 7 opening music page (Warsaw Gebethner & Wolff ca. 1870, Polona BJ Muz. 10489 III 7)",
+			"description_en": "Ca. 1870 Warsaw opening music page of Frédéric Chopin's Étude in C-sharp minor, Op. 25 No. 7 (\"Douze Études, Étude 7\"), published by Gebethner & Wolff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Frederic Chopin ed. Karl Klindworth - Oeuvres de Fr. Chopin Etude Op. 25 No. 6 title page (Berlin Bote & Bock 1870-1880, Polona BJ Muz. 10472 III 15)",
+			"description_en": "1870–1880 Berlin and Moscow title page of \"Oeuvres de Fr. Chopin\" edited by Karl Klindworth (1830–1916) for Étude in G-sharp minor, Op. 25 No. 6, published by Ed. Bote & G. Bock and P. Jurgenson; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music"
+			],
+			"date_override": "1870-1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Henry Brinley Richards after Vincenzo Bellini - La Sonnambula piano transcription opening page (Warsaw J. Kaufmann 1870, Polona Mus.III.162.106 Cim.)",
+			"description_en": "9 October 1870 Warsaw 23.2-megapixel engraved opening music page of \"La Sonnambula de Bellini\" arranged for piano by Welsh composer Henry Brinley Richards (1817–1885), published in Warsaw by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870-10-09"
+		},
+		{
+			"seq": 36,
+			"stem": "Stephen Heller after Franz Schubert - Erlkonig Edition Jurgenson title page (Moscow 1880, Polona Mus.III.88.376)",
+			"description_en": "1880 Moscow 21.9-megapixel title page of \"Edition Jurgenson: Collection de Pièces et Études Modernes pour le Piano\" featuring Stephen Heller's (1813–1888) transcription of Franz Schubert's \"Erlkönig\", published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"Stephen Heller",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Frederic Chopin - Second Concerto Op. 21 piano part opening page (Warsaw Gebethner & Wolff ca. 1880, Polona BJ Muz. 10453 III 2)",
+			"description_en": "Ca. 1880 Warsaw opening music page of Frédéric Chopin's Piano Concerto No. 2 in F minor, Op. 21 (\"Second Concerto\"), published by Gebethner & Wolff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
