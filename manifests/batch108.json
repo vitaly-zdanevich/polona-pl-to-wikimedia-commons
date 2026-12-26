@@ -1,0 +1,385 @@
+{
+	"batch": 108,
+	"summary_title": "Add Polona Batch 108 manifest and receipts",
+	"summary_body": "Includes 1477 Cologne John of Hildesheim Historia trium regum incunabulum, 1502 Venice Giorgio Valla Commentationes in Ptolemaei Quadripartitum, 1532 Cologne Pope Pius II Historia Bohemica, 1615 Krakow Life of Blessed Michal Giedroyc (Jagiellonian Library), 1599 Leipzig 36 MP Caspar Schutz Historia Rerum Prussicarum (Czartoryski Library), 1511 Krakow 21 MP Jan Dlugosz Vita beatissimi Stanislai woodcut title page (Jagiellonian Library), six 42-184 MP 1587-1730 master maps by Johannes Janssonius (Munster), Jonas Scultetus (Glogow Silesia), Guillaume Le Vasseur de Beauplan (Podolia Ukraine), Johann Christoph Muller (Moravia), Johann Majer (Wurttemberg), and Waclaw Grodecki/Ortelius (1587 Poland-Lithuania), 1747 177 MP Rastrelli Peterhof Palace floor plan, 1844 65 MP Philippe Benoist Chateau de Saint-Cloud, 1751 107 MP Nathaniel Parr Windsor Castle, 1862 71 MP Alfred-Louis Brunet-Debaines Chateau de Saint-Germain-en-Laye chapel, 1822 58 MP Zofia Sulkowska Oleksandriia Park Bila Tserkva Ukraine, 1807 Jean-Francois Janinet Tuileries, two verso-verified Karol Beyer photographs (1859 71 MP Krakow Exhibition of Antiquities arms plate and engineer Stanislaw Kierbedz portrait), three 1877-1878 Tygodnik Illustrowany issues (Wikidata-linked), and six 1840-1877 Franz Liszt editions (1849 Glanes de Woronince Ballade Ukraine, Reminiscences des Puritains, Le Rossignol, Grand galop chromatique, 1877 illustrated Elegie, Polonaise S. 223).",
+	"creator_death_years": {
+		"Johannes Hildesheimensis (1310?-1375) Autor": 1375,
+		"Valla, Giorgio (1447-1500) Autor": 1500,
+		"Pius II (papież ; 1405-1464)": 1464,
+		"Jan z Trzciany (ok. 1510-1567)Maciej z Miechowa (ok. 1457-1523)": 1567,
+		"Schütz, Caspar (ca 1540-1594)": 1594,
+		"Długosz, Jan (1415-1480)": 1480,
+		"Scultetus, Jonas (1603-1664)": 1664,
+		"Beauplan, Guillaume le Vasseur de (ok. 1600-1675)": 1675,
+		"Müller, Johann Christoph (1673-1721)": 1721,
+		"Majer, Johann (1608-1674)": 1674,
+		"Grodecki, Wacław (ok. 1535-1591) Autor": 1591,
+		"Benoist, Philippe (1813-ca 1905). Rytownik": 1905,
+		"Parr, Nathaniel (?-1751)": 1751,
+		"Brunet-Debaines, Alfred-Louis (1845-1939). Rytownik": 1939,
+		"Janinet, Jean-François (1752-1814)": 1814,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Liszt, Ferenc (1811-1886)": 1886
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johannes von Hildesheim - Historia beatissimorum trium regum Three Magi incunabulum leaf (Cologne Johann Guldenschaff 1477, Polona mf. 75716)",
+			"description_en": "1477 Cologne double-column incunabulum opening leaf (printed by Johann Guldenschaff) of Carmelite friar John of Hildesheim's (ca. 1310–1375) \"Historia beatissimorum trium regum\" (History of the Three Kings / Magi); National Library of Poland.",
+			"categories": [
+				"1477 books",
+				"Incunabula",
+				"Adoration of the Magi",
+				"National Library of Poland"
+			],
+			"date_override": "1477"
+		},
+		{
+			"seq": 2,
+			"stem": "Giorgio Valla - Commentationes in Ptolemaei Quadripartitum astronomy and Cicero commentaries 18 MP Renaissance leaf (Venice Simone Bevilacqua 10 November 1502, Polona SD Inc.F.1719 adl.)",
+			"description_en": "10 November 1502 Venetian 18.4-megapixel Renaissance folio opening leaf (printed by Simone Bevilacqua for Marco Firmiani) of Italian humanist Giorgio Valla's (1447–1500) \"Commentationes in Ptolemaei Quadripartitum inque Ciceronis Partitiones et Tusculanas quaestiones\"; National Library of Poland.",
+			"categories": [
+				"1502 books",
+				"Books about astronomy",
+				"National Library of Poland"
+			],
+			"date_override": "10 November 1502"
+		},
+		{
+			"seq": 3,
+			"stem": "Pope Pius II Aeneas Silvius Piccolomini - Historia Bohemica history of Bohemia title page (Cologne Gottfried Hittorp 1532, Polona SD XVI.O.6434)",
+			"description_en": "1532 Cologne Renaissance printed title page (published by Gottfried Hittorp) of Pope Pius II's (Aeneas Silvius Piccolomini, 1405–1464) \"Historia Bohemica\" chronicling the origins and history of Bohemia; National Library of Poland.",
+			"categories": [
+				"1532 books",
+				"Pius II",
+				"History of Bohemia",
+				"National Library of Poland"
+			],
+			"date_override": "1532"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan z Trzciany and Maciej z Miechowa - Zywot Blogoslawionego Michala Gedrocia Blessed Michal Giedroyc 23 MP Krakow print (Krakow Andrzej Gronowski 1615, Polona BJ St. Dr. 25893 I)",
+			"description_en": "1615 Kraków 23.2-megapixel early Baroque Polish leaf (printed by Andrzej Gronowski) from Jan z Trzciany (ca. 1510–1567) and Maciej z Miechowa's (ca. 1457–1523) \"Żywot Błogosławionego Michała Gedrocia Xiążęcia Litewskiego\", showing the catalog of Polish and Lithuanian saints; Jagiellonian Library.",
+			"categories": [
+				"1615 books",
+				"Saints of Lithuania",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Jan z Trzciany (ca. 1510–1567) and Maciej z Miechowa (ca. 1457–1523)",
+			"date_override": "1615"
+		},
+		{
+			"seq": 5,
+			"stem": "Caspar Schutz - Historia Rerum Prussicarum Prussian chronicle 36 MP two-color Renaissance title page (Leipzig Henning Grosse 1599, Polona 783 III Cim)",
+			"description_en": "1599 Leipzig 36.0-megapixel two-color red-and-black Renaissance folio title page (published by Henning Grosse, printed by Bartholomäus Hörnig) of Danzig secretary Caspar Schütz's (ca. 1540–1594) monumental Prussian chronicle \"Historia Rerum Prussicarum\", continued by David Chytraeus; Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"1599 books",
+				"History of Prussia",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1599"
+		},
+		{
+			"seq": 7,
+			"stem": "Jan Dlugosz - Vita beatissimi Stanislai Cracoviensis episcopi with woodcut of St. Stanislaus raising Piotrowin 21 MP title page (Krakow Jan Haller 1511, Polona BJ St. Dr. Cim. 4844)",
+			"description_en": "1511 Kraków 21.0-megapixel Renaissance first-edition woodcut title page (printed by Jan Haller) of Polish chronicler Jan Długosz's (1415–1480) \"Vita beatissimi Stanislai Cracoviensis episcopi\", depicting Saint Stanislaus of Szczepanów resurrecting the knight Piotrowin before King Bolesław II; Jagiellonian Library.",
+			"categories": [
+				"1511 books",
+				"Jan Długosz",
+				"Saint Stanislaus",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1511"
+		},
+		{
+			"seq": 8,
+			"stem": "Johannes Janssonius - Monasteriensis Episcopatus Prince-Bishopric of Munster Westphalia 177 MP map (Amsterdam 1612-1664, Polona ZZK 15 143)",
+			"description_en": "1612–1664 Amsterdam 177.0-megapixel Dutch Golden Age copperplate map \"Monasteriensis Episcopatus\" depicting the Prince-Bishopric of Münster in Westphalia, published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"Maps made in the 17th century",
+				"Maps by Jan Janssonius",
+				"Old maps of Westphalia",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664)",
+			"date_override": "1612-1664",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Jonas Scultetus published by Joan Blaeu - Ducatus Silesiae Glogani Duchy of Glogow Silesia 175 MP hand-colored map (Amsterdam 1640, Polona ZZK 8 195)",
+			"description_en": "1640 Amsterdam 174.9-megapixel richly hand-colored copperplate map \"Ducatus Silesiae Glogani Vera Delineatio\" depicting the Duchy of Głogów in Lower Silesia, drawn by Silesian cartographer Jonas Scultetus (1603–1664) and published by Joan Blaeu; National Library of Poland.",
+			"categories": [
+				"1640 maps",
+				"Jonas Scultetus",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"date_override": "1640"
+		},
+		{
+			"seq": 10,
+			"stem": "Guillaume Le Vasseur de Beauplan published by Joan Blaeu - Ukrainae pars quae Podolia palatinatus vulgo dicitur Podolia Ukraine 42 MP map (Amsterdam ca. 1670, Polona ZZK 1 543)",
+			"description_en": "Ca. 1670 Amsterdam 42.4-megapixel hand-colored copperplate map \"Ukrainae pars, quae Podolia palatinatus vulgo dicitur\" depicting historical Podolia in Ukraine along the Dniester and Southern Bug rivers, surveyed by Guillaume Le Vasseur de Beauplan (ca. 1600–1675) and published by Joan Blaeu; National Library of Poland.",
+			"categories": [
+				"1670s maps",
+				"Joan Blaeu",
+				"Podolia",
+				"Old maps of Ukraine",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1670"
+		},
+		{
+			"seq": 12,
+			"stem": "Johann Christoph Muller published by Johann Baptist Homann - Marchionatus Moraviae circulus Hradistiensis Uherske Hradiste Moravia 184 MP map (Nuremberg ca. 1730, Polona ZZK 13 452)",
+			"description_en": "Ca. 1730 Nuremberg 184.3-megapixel Baroque copperplate survey map \"Marchionatus Moraviae circulus Hradistiensis\" depicting eastern Moravia around Uherské Hradiště, surveyed by imperial engineer Johann Christoph Müller (1673–1721) and issued by Johann Baptist Homann; National Library of Poland.",
+			"categories": [
+				"1730s maps",
+				"Johann Christoph Müller",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Moravia",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1730"
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Majer published by Johann Baptist Homann - Ducatus Wurtembergici Duchy of Wurttemberg and Swabia with heraldic shields 176 MP map (Nuremberg 1710, Polona ZZK 1 219)",
+			"description_en": "1710 Nuremberg 176.1-megapixel hand-colored Baroque copperplate map \"Ducatus Würtembergici cum Locis limitaneis\" depicting Württemberg, Baden, and Swabia bordered by regional heraldic coats of arms, drawn by Johann Majer (1608–1674) and published by Johann Baptist Homann; National Library of Poland.",
+			"categories": [
+				"1710 maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of Württemberg",
+				"National Library of Poland"
+			],
+			"date_override": "1710"
+		},
+		{
+			"seq": 14,
+			"stem": "Waclaw Grodecki published by Abraham Ortelius - Poloniae finitimarumque locorum descriptio Poland-Lithuania 129 MP Renaissance map (Antwerp Plantin 1587, Polona ZZK 54 565 A)",
+			"description_en": "1587 Antwerp 128.6-megapixel Renaissance copperplate map \"Poloniae finitimarumque locorum descriptio\" from Abraham Ortelius's \"Theatrum Orbis Terrarum\" (printed by Christophe Plantin), based on Polish cartographer Wacław Grodecki's (ca. 1535–1591) foundational map of Poland and Lithuania; National Library of Poland.",
+			"categories": [
+				"1587 maps",
+				"Maps by Abraham Ortelius",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1587"
+		},
+		{
+			"seq": 16,
+			"stem": "Bartolomeo Francesco Rastrelli - Plans du premier etage du palais de Peterhof Grand Palace floor plan 177 MP architectural drawing (1747, Polona R.5367-WAF.98)",
+			"description_en": "1747 176.8-megapixel pink-wash-and-ink Baroque architectural first-floor plan \"No. 5: Plans du premier étage du palais de Peterhof\" for the Grand Palace at Peterhof near Saint Petersburg, attributed to Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Peterhof",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Bartolomeo Francesco Rastrelli (ca. 1700–1771)",
+			"date_override": "1747",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Philippe Benoist - Les cascades et le chateau de Saint-Cloud park view 65 MP lithograph (Paris 1844, Polona G.5102-II)",
+			"description_en": "1844 Parisian 65.0-megapixel tinted architectural lithograph \"Les cascades et le château (vue prise du parc)\" showing visitors before the Grande Cascade and Château de Saint-Cloud near Paris, by Philippe Benoist (1813–ca. 1905); National Library of Poland.",
+			"categories": [
+				"Château de Saint-Cloud",
+				"Philippe Benoist",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1844"
+		},
+		{
+			"seq": 18,
+			"stem": "Nathaniel Parr after J. Brookes - A View of the Royal Palace of Windsor Windsor Castle across the Thames 107 MP engraving (London 20 August 1751, Polona G.29693-Sz.)",
+			"description_en": "20 August 1751 London 106.5-megapixel copperplate panoramic view \"A View of the Royal Palace of Windsor = Vue du Palais royal de Windsor\" across the River Thames, engraved by Nathaniel Parr (d. 1751) after J. Brookes and published by Robert Sayer and Henry Overton; National Library of Poland.",
+			"categories": [
+				"Windsor Castle",
+				"1751 prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "20 August 1751"
+		},
+		{
+			"seq": 20,
+			"stem": "Alfred-Louis Brunet-Debaines after Eugene Millet - Chateau de Saint-Germain-en-Laye Sainte-Chapelle 71 MP architectural etching (Paris 1862, Polona G.5711-II)",
+			"description_en": "1862 Parisian 71.0-megapixel architectural etching depicting the Gothic Royal Chapel of Saint Louis at the Château de Saint-Germain-en-Laye during Eugène Millet's restoration, etched by Alfred-Louis Brunet-Debaines (1845–1939); National Library of Poland.",
+			"categories": [
+				"Château de Saint-Germain-en-Laye",
+				"Alfred-Louis Brunet-Debaines",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1862"
+		},
+		{
+			"seq": 22,
+			"stem": "Zofia Sulkowska after Michalina Ilinska - Vue du pont rustique d Alexandrie Oleksandriia Park Bila Tserkva Ukraine 58 MP lithograph (Warsaw Louis Letronne 1822, Polona G.11377-II)",
+			"description_en": "1822 Warsaw 58.0-megapixel Romantic landscape lithograph \"Vue du pont rustique d'Alexandrie: jardin de la Comtesse Branicka en Ukraine\" depicting the picturesque rustic bridge in Oleksandriia Dendrological Park (Bila Tserkva, Ukraine), lithographed by Zofia Sułkowska after Michalina Ilińska (1797–1858) and published by Louis René Letronne; National Library of Poland.",
+			"categories": [
+				"Bila Tserkva",
+				"1822 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zofia Sułkowska, after Michalina Ilińska (1797–1858), published by Louis René Letronne (1822)",
+			"date_override": "1822",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Jean-Francois Janinet after Jean-Nicolas-Louis Durand - 1ere vue du chateau des Tuileries pris dans le jardin Paris engraving (Paris Esnault 1807, Polona G.8917)",
+			"description_en": "1807 Parisian architectural engraving \"1ère vue du château des Tuileries pris dans le jardin\" depicting the garden facade of the Tuileries Palace in Paris, by Jean-François Janinet (1752–1814) after Jean-Nicolas-Louis Durand (1760–1834); National Library of Poland.",
+			"categories": [
+				"Palais des Tuileries",
+				"Jean-François Janinet",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1807"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Krakow Exhibition of Antiquities 1858-1859 Plate 24 historical Polish arms and sabers 71 MP albumen photograph (Warsaw 1859, Polona F.120114-V)",
+			"description_en": "1859 70.7-megapixel monumental albumen documentary photograph (Plate 24 from \"Wystawa starożytności i zabytków sztuki w Krakowie 1858/1859\") recording historical Polish sabers, daggers, and firearms at the Kraków Exhibition of Antiquities, photographed by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1859 photographs",
+				"History of Kraków",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1859"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Polish-Russian bridge engineer General Stanislaw Kierbedz (Warsaw ca. 1865, Polona F.88344-W)",
+			"description_en": "Ca. 1865 Warsaw studio carte-de-visite albumen portrait of renowned railway and bridge engineer General Stanisław Kierbedź (1810–1899, builder of Warsaw's Kierbedź Bridge and St. Petersburg's Blagoveshchensky Bridge) in full military uniform with medals (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Stanisław Kierbedź",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 4 No. 103 15 December 1877 front page with hunting departure wood engraving 18 MP (Warsaw Jozef Unger 1877, Polona mf. 33383)",
+			"description_en": "15 December 1877 Warsaw 17.5-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 4, No. 103, published by Józef Unger), featuring a wood engraving of a manor-house hunting departure; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1877 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1877)",
+			"date_override": "15 December 1877",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 4 No. 91 22 September 1877 front page with portrait wood engraving 18 MP (Warsaw Jozef Unger 1877, Polona mf. 33383)",
+			"description_en": "22 September 1877 Warsaw 17.7-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 4, No. 91, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1877 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1877)",
+			"date_override": "22 September 1877",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 5 No. 115 9 March 1878 front page with domestic genre wood engraving 17 MP (Warsaw Jozef Unger 1878, Polona mf. 33380)",
+			"description_en": "9 March 1878 Warsaw 16.7-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 5, No. 115, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1878 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1878)",
+			"date_override": "9 March 1878",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt - Glanes de Woronince Ballade Ukraine Melodies Polonaises Complainte S. 249 first edition title page (Leipzig Fr. Kistner 1849, Polona Mus.III.75.674 Cim.)",
+			"description_en": "1849 Leipzig lifetime first-edition engraved title page (published by Fr. Kistner) of Franz Liszt's (1811–1886) Ukrainian-and-Polish folk suite \"Glanes de Woronince\" (1. Ballade Ukraine – dumka; 2. Mélodies Polonaises; 3. Complainte – dumka, S. 249), dedicated to Princess Marie de Sayn-Wittgenstein; National Library of Poland.",
+			"categories": [
+				"1840s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt - Reminiscences des Puritains Grande Fantaisie Op. 7 after Vincenzo Bellini 30 MP title page (Mainz Schott ca. 1840, Polona Mus.III.104.232)",
+			"description_en": "Ca. 1840 Mainz 29.8-megapixel lifetime calligraphic engraved title page (published by B. Schott's Söhne) of Franz Liszt's (1811–1886) \"Réminiscences des Puritains: Grande Fantaisie pour le piano\", Op. 7 (S. 390, after Vincenzo Bellini's \"I puritani\"); National Library of Poland.",
+			"categories": [
+				"1840s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Liszt after Alexander Alyabyev - Le Rossignol S. 250 No. 1 Warsaw engraved piano score 25 MP (Warsaw B. Heinrich 1875, Polona Mus.III.108.460)",
+			"description_en": "1875 Warsaw 24.7-megapixel engraved piano score opening page (published by B. Heinrich) of Franz Liszt's (1811–1886) celebrated transcription \"Le Rossignol\" (S. 250/1) after Alexander Alyabyev's (1787–1851) Russian romance \"The Nightingale\"; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Liszt",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 39,
+			"stem": "Franz Liszt - Grand galop chromatique Op. 12 S. 219 decorative blue-border lithographic title page (Leipzig Fr. Hofmeister ca. 1850, Polona Mus.III.64.583)",
+			"description_en": "Ca. 1850 Leipzig decorative blue-bordered lithographic title page (published by Fr. Hofmeister) of Franz Liszt's (1811–1886) virtuoso showpiece \"Grand galop chromatique pour le pianoforte\", Op. 12 (S. 219), dedicated to Count Rudolph Apponyi; National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 40,
+			"stem": "Franz Liszt - Elegie Violino et Piano S. 130 dedicated to Marie Moukhanoff 24 MP illustrated angelic lithographic title page (Leipzig C. F. Kahnt 1877, Polona Mus.III.109.700)",
+			"description_en": "1877 Leipzig 23.6-megapixel richly illustrated memorial lithographic title page (published by C. F. Kahnt) with angels and floral wreaths for Franz Liszt's (1811–1886) \"Élégie\" for violin and piano (S. 130), dedicated to the memory of Marie Moukhanoff (née Nesselrode, Countess Kalergis); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 41,
+			"stem": "Franz Liszt - 1. Polonaise pour le piano S. 223 No. 1 Bartholf Senff engraved title page (Leipzig Bartholf Senff ca. 1875, Polona Mus.III.92.231)",
+			"description_en": "Ca. 1875 Leipzig engraved title page (published by Bartholf Senff) of Franz Liszt's (1811–1886) \"Polonaise No. 1 in C minor\" for piano (S. 223/1); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		}
+	]
+}
