@@ -1,0 +1,337 @@
+{
+	"batch": 140,
+	"summary_title": "Add Polona Batch 140 manifest and receipts",
+	"summary_body": "Includes six 1481-1499 incunabula (1495 Rome Eucharius Silber Bullae et constitutiones, 1481 & 1496 Nuremberg Anton Koberger and 1492 Haguenau woodcut Postilla Guillermi, 1499 Paris St. Augustine Sermones ed. Sebastian Brant, 1488 Venice Roberto Caracciolo), three 65-187 MP maps (187 MP 1855 Heinrich Kiepert Asien, 131 MP 1842 Adrien-Hubert Brue Belgium/Netherlands/Luxembourg, 65 MP Handtke St. Die), four historical views (1822 Luigi Rossini Ponte Fabrizio Rome etching, 128 MP 1759 Rastrelli Plan de la Galerie, 106 MP 1835 Achille Deveria hand-colored Marie Taglioni costume lithograph, 1840 Lemaitre Wilanow Gothic Gallery), six 6-57 MP archival photographs (Giacomo Brogi Rome San Paolo fuori le Mura interior, Trajan's Column, Colosseum from S. Francesca Romana, and three verso-verified Paris cabinet portraits by Nadar incl. actress Engalie and ballerina Maria Elzbieta Lambelet), and seven 1819-1850 scores by Daniel Auber (ca. 1830 Vienna Diabelli Die Braut / La fiancee), Gaspare Spontini (1819 La Vestale, 1821 44 MP Marche triomphale, 1823 Olimpia, 1842 Berlin farewell), Fromental Halevy / Dobrzynski (Le Val d'Andorre), and Joseph Lanner (Die Werber-Walzer).",
+	"creator_death_years": {
+		"Guilelmus Parisiensis (1437-1485) Autor": 1485,
+		"Guillermus Parisiensis (1437-1485)": 1485,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Caraccioli, Roberto (1425-1495) Autor": 1495,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Brué, Adrien Hubert (1786-1832)": 1832,
+		"Kiepert, Heinrich (1818-1899) Autor": 1899,
+		"Rossini, Luigi (1790-1857)": 1857,
+		"Devéria, Achille (1800-1857)": 1857,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Nadar (1820-1910)": 1910,
+		"Nadar (1820-1910). Fotografie": 1910,
+		"Auber, Daniel François Esprit (1782-1871)": 1871,
+		"Spontini, Gaspare (1774-1851)": 1851,
+		"Halévy, Fromental (1799-1862)": 1862,
+		"Lanner, Joseph (1801-1843)": 1843
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Bullae et constitutiones Eucharius Silber incunabulum opening leaf (Rome ca. 1495, Polona SD Inc.Qu.41 adl.)",
+			"description_en": "Ca. 1495 Rome incunabulum opening leaf (\"Bulla de beneficiis affectis\") of \"Bullae et constitutiones\", printed in Rome by Eucharius Silber; National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"author_override": "Printed by Eucharius Silber (Rome, ca. 1495)",
+			"date_override": "ca. 1495",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Guilelmus Parisiensis - Postilla super Epistolas et Evangelia incunabulum leaf (Nuremberg Anton Koberger 1481, Polona mf. 95595)",
+			"description_en": "1481 Nuremberg incunabulum leaf of \"Postilla super Epistolas et Evangelia\" by Guilelmus Parisiensis (1437–1485), printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1481 books",
+				"Incunabula",
+				"Anton Koberger",
+				"National Library of Poland"
+			],
+			"date_override": "1481"
+		},
+		{
+			"seq": 4,
+			"stem": "Guilelmus Parisiensis - Postilla super Epistolas et Evangelia incunabulum title page (Nuremberg Anton Koberger 1496, Polona 000115)",
+			"description_en": "23 April 1496 Nuremberg incunabulum title page of \"Postilla domini Guillermi super Epistolas et Evangelia\", printed by Anton Koberger; Diocesan Library in Sandomierz.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"Anton Koberger"
+			],
+			"date_override": "1496-04-23"
+		},
+		{
+			"seq": 5,
+			"stem": "Guilelmus Parisiensis - Postilla super Epistolas et Evangelia woodcut incunabulum title page (Haguenau Heinrich Gran 1492, Polona SD Inc.Qu.284)",
+			"description_en": "8 December 1492 Haguenau incunabulum woodcut title page showing a scholar writing in his study for \"Postilla Guillermi super Epistolas et Evangelia\", printed by Heinrich Gran; National Library of Poland.",
+			"categories": [
+				"1492 books",
+				"Incunabula",
+				"15th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1492-12-08"
+		},
+		{
+			"seq": 6,
+			"stem": "Saint Augustine - Sermones edited by Sebastian Brant woodcut title page (Paris Ulrich Gering and Berthold Rembolt ca. 1499, Polona mf. 91396)",
+			"description_en": "Ca. 1499 Paris incunabulum title page with printer device of Ulrich Gering and Berthold Rembolt for Saint Augustine's \"Sermones\" with additions by humanist Sebastian Brant (1458–1521); National Library of Poland.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"Augustinus",
+				"Sebastian Brant",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1499"
+		},
+		{
+			"seq": 7,
+			"stem": "Roberto Caracciolo - Sermones quadragesimales de peccatis incunabulum leaf (Venice Andrea Torresano 1488, Polona mf. 97188)",
+			"description_en": "27 September 1488 Venice incunabulum opening leaf of \"Sermones quadragesimales de peccatis\" by Italian Franciscan preacher Roberto Caracciolo of Lecce (1425–1495), printed by Andrea Torresano; National Library of Poland.",
+			"categories": [
+				"1488 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1488-09-27"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Saint-Die Vosges France 65 MP topographical map (Glogow C. Flemming 1849, Polona ZZK S-5 437 A)",
+			"description_en": "1849 Głogów 65.4-megapixel sheet \"St. Dié\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Saint-Dié-des-Vosges, Épinal, Lunéville, and the Vosges Mountains in Lorraine; National Library of Poland.",
+			"categories": [
+				"1849 maps",
+				"Old maps of France",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 10,
+			"stem": "Adrien-Hubert Brue - Carte de la Belgique de la Hollande et des Duches de Limbourg et de Luxembourg 131 MP map (Paris 1842, Polona ZZK 12 641)",
+			"description_en": "1842 Paris 130.5-megapixel hand-colored engraved map \"Carte de la Belgique, de la Hollande, et des Duchés de Limbourg et de Luxembourg\" by French cartographer Adrien-Hubert Brué (1786–1832), published by Charles Picquet; National Library of Poland.",
+			"categories": [
+				"1842 maps",
+				"Old maps of the Benelux",
+				"Maps by Adrien-Hubert Brué",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 13,
+			"stem": "Heinrich Kiepert - Asien 187 MP hand-colored wall-scale map of Asia (Berlin Dietrich Reimer 1855, Polona ZZK 3 646)",
+			"description_en": "1855 Berlin 187.3-megapixel hand-colored engraved continental map \"Asien\" by German geographer Heinrich Kiepert (1818–1899), published by Dietrich Reimer; National Library of Poland.",
+			"categories": [
+				"1855 maps",
+				"Old maps of Asia",
+				"Heinrich Kiepert",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 15,
+			"stem": "Luigi Rossini - Veduta di Ponte Fabrizio detto Quattro Capi Rome etching (Rome 1822, Polona G.9164-III)",
+			"description_en": "1822 Rome architectural copper etching \"Veduta di Ponte Fabrizio dal volgo, detto quattro Capi\" depicting the ancient 62 BC Roman Pons Fabricius linking the Tiber Island to the left bank in Rome, by Luigi Rossini (1790–1857); National Library of Poland.",
+			"categories": [
+				"Luigi Rossini",
+				"Ponte Fabricio (Rome)",
+				"1822 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1822",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Bartolomeo Francesco Rastrelli workshop - Plan de la Galerie imperial palace floor plan 128 MP drawing (1759, Polona R.5259-WAF.83)",
+			"description_en": "1759 128.3-megapixel Baroque architectural floor plan \"Plan de la Galerie\" in crimson and yellow wash from the St. Petersburg workshop of Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Workshop of Bartolomeo Francesco Rastrelli (ca. 1700–1771)",
+			"date_override": "1759",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Achille Deveria - Mademoiselle Taglioni in historical stage costume 106 MP hand-colored lithograph (Paris 1835, Polona WAF.1669)",
+			"description_en": "1835 Paris 106.0-megapixel hand-colored theatrical costume lithograph depicting ballerina Marie Taglioni from \"Costumes historiques, de ville ou de théâtre et travestissemens\", by French Romantic artist Achille Devéria (1800–1857); National Library of Poland.",
+			"categories": [
+				"Achille Devéria",
+				"Marie Taglioni",
+				"1835 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1835",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Augustin Francois Lemaitre after Vormser - Galerie gothique a Willanow Wilanow Palace Warsaw engraving (1840, Polona G.4122-I)",
+			"description_en": "1840 architectural engraving \"Galerie gothique à Willanow\" depicting the Neo-Gothic wing of Wilanów Palace in Warsaw, engraved by Augustin François Lemaître (1797–1870) after Vormser; National Library of Poland.",
+			"categories": [
+				"Wilanów Palace",
+				"Warsaw in art",
+				"1840 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Augustin François Lemaître (1797–1870) after Vormser",
+			"date_override": "1840",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Giacomo Brogi - Roma Basilica di San Paolo fuori le Mura nave interior 56 MP albumen photograph (ca. 1870, Polona F.12355-IV)",
+			"description_en": "Ca. 1870 56.3-megapixel architectural interior albumen photograph \"Roma, basilica di S. Paolo, interno\" showing the grand granite colonnades and coffered ceiling of St. Paul Outside the Walls in Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Basilica of Saint Paul Outside the Walls",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 23,
+			"stem": "Giacomo Brogi - Roma Trajan's Column and Santa Maria di Loreto 57 MP albumen photograph (ca. 1870, Polona F.12387-IV)",
+			"description_en": "Ca. 1870 57.0-megapixel architectural albumen photograph \"Roma, Foro Traiano, Colonna sola\" showing Trajan's Column rising beside Santa Maria di Loreto in Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Trajan's Column",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Giacomo Brogi - Roma Colosseum seen from Santa Francesca Romana 56 MP albumen photograph (ca. 1870, Polona F.12382-IV)",
+			"description_en": "Ca. 1870 56.3-megapixel architectural albumen photograph \"Roma, Colosseo preso da S. Francesca Romana\" showing the Colosseum in Rome, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Colosseum",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Nadar - Theatrical portrait of actress Engalie in stage costume (Paris ca. 1878, Polona F.622)",
+			"description_en": "Ca. 1878 Paris cabinet theatrical portrait of actress Engalie in Renaissance-style stage costume, photographed by Félix Nadar (1820–1910, \"NADAR, RUE D'ANJOU ST HONORÉ, 51\" recto and \"MÉDAILLE D'OR 1878 Nadar\" red verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Nadar",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1878"
+		},
+		{
+			"seq": 26,
+			"stem": "Nadar - Portrait of ballerina Maria Elzbieta Lambelet (Paris ca. 1878, Polona F.559)",
+			"description_en": "Ca. 1878 Paris cabinet portrait of ballerina Maria Elżbieta Lambelet, photographed by Félix Nadar (1820–1910, \"NADAR, RUE D'ANJOU ST HONORÉ, 51\" recto and \"MÉDAILLE D'OR 1878 Nadar\" red verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Nadar",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1878"
+		},
+		{
+			"seq": 28,
+			"stem": "Nadar - Vignette portrait of a young gentleman 12 MP photograph (Paris 1860-1869, Polona F.73791-W)",
+			"description_en": "1860–1869 Paris 12.1-megapixel carte-de-visite vignette portrait of an unidentified young gentleman, photographed by Félix Nadar (1820–1910, \"Nadar 35, Boulevard des Capucines PARIS\" red script verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Nadar",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1869"
+		},
+		{
+			"seq": 29,
+			"stem": "Daniel Auber arr. Anton Diabelli - Ballade aus der Oper Die Braut La fiancee 24 MP opening page (Vienna Diabelli ca. 1830, Polona Mus.II.23.661 Cim.)",
+			"description_en": "Ca. 1830 Vienna 24.0-megapixel early engraved vocal-and-piano score \"Ballade aus der Oper: Die Braut (La fiancée)\" by Daniel François Esprit Auber (1782–1871) with libretto by Eugène Scribe, arranged and published by Anton Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Anton Diabelli",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 30,
+			"stem": "Gaspare Spontini - Ouverture zu der grossen Oper Olimpia title page (Berlin A. M. Schlesinger 1823, Polona Mus.III.99.317 Cim.)",
+			"description_en": "1823 Berlin first-edition title page of \"Ouverture zu der grossen Oper Olimpia für das grosse Orchester\" dedicated to King Frederick William III of Prussia by Gaspare Spontini (1774–1851), published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Gaspare Spontini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1823"
+		},
+		{
+			"seq": 31,
+			"stem": "Gaspare Spontini - Ouverture a grand orchestre de l'opera La Vestale title page (Bonn N. Simrock 1819, Polona Mus.III.99.283 Cim.)",
+			"description_en": "1819 Bonn calligraphic title page of \"Ouverture à grand orchestre de l'opéra La Vestale\" by Gaspare Spontini (1774–1851), published by Nikolaus Simrock; National Library of Poland.",
+			"categories": [
+				"Gaspare Spontini",
+				"La vestale (Spontini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 32,
+			"stem": "Fromental Halevy arr. Ignacy Feliks Dobrzynski - Dolina Andorry Le Val d'Andorre 30 MP title page (Warsaw G. Sennewald ca. 1850, Polona Mus.III.151.796)",
+			"description_en": "Ca. 1850 Warsaw 29.9-megapixel floral lithographed title page of \"Wyjątki z opery Halewego pod tytułem Dolina Andorry (Le Val d'Andorre)\" arranged for piano by Ignacy Feliks Dobrzyński (1807–1867), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Jacques Fromental Halévy",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Gaspare Spontini arr. Ignaz Moscheles - Marche triomphale de La Vestale 44 MP Warsaw lithographed title page (Warsaw L. Letronne 1821, Polona Mus.II.28.850 Cim.)",
+			"description_en": "1821 Warsaw 44.1-megapixel calligraphic lithographed title page of \"Marche triomphale de l'opéra La Vestale, musique de Gaspar Spontini, arrangée pour le piano-forte par Moscheles\" commemorating its February 1821 National Theatre Warsaw premiere, printed by Louis Letronne; National Library of Poland.",
+			"categories": [
+				"Gaspare Spontini",
+				"La vestale (Spontini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1821"
+		},
+		{
+			"seq": 34,
+			"stem": "Joseph Lanner - Die Werber-Walzer Warsaw calligraphic 27 MP title page (Warsaw G. Sennewald ca. 1835, Polona Mus.III.128.882 Cim.)",
+			"description_en": "Ca. 1835 Warsaw 26.8-megapixel calligraphic title page of \"Ulubione walce pod tytułem Die Werber-Walzer na piano-forte J. Lannera\" by Viennese waltz master Joseph Lanner (1801–1843), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Joseph Lanner",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1835"
+		},
+		{
+			"seq": 35,
+			"stem": "Gaspare Spontini - Spontini's Lebwohl an seine Freunde in Berlin 23 MP title page (Berlin Trautwein 1842, Polona Mus.III.98.577 Cim.)",
+			"description_en": "1842 Berlin 23.2-megapixel farewell edition title page of \"Spontini's Lebwohl an seine Freunde in Berlin: Gedicht und Musik\" by Gaspare Spontini (1774–1851), published by Trautwein & Co.; National Library of Poland.",
+			"categories": [
+				"Gaspare Spontini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		}
+	]
+}
