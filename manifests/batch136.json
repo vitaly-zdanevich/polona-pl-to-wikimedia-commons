@@ -1,0 +1,210 @@
+{
+	"batch": 136,
+	"summary_title": "Add Polona Batch 136 manifest and receipts",
+	"summary_body": "Includes 1531 Nuremberg Johannes Cochlaeus Rhetorica divina, 1553 Krakow Marek Szarfenberg press Johann Spangenberg De Rhetorica (Jagiellonian Library), 1568 Leipzig Johann Mylius Poemata woodcut border title, 1610 Mainz Giulio Negrone Orationes XXV, three 182-194 MP ca. 1680-1695 Gerard Valk & Petrus Schenk hand-colored maps (194 MP Jonas Scultetus Duchy of Grodkow & Nysa Silesia, 184 MP Bartholomaus Scultetus Lusatia Superior, 182 MP ca. 1680 Spitzberga / Svalbard Arctic whaling map), 141 MP 25 November 1789 C.C. Klopsch engraving of the illuminated Old Town Hall of Warsaw for King Stanislaw August's coronation anniversary, pre-1679 Nicolas-Pierre Loir Flora with Zephyr & Putti etching, 1841-1863 pink-tinted Lazienki Palace Warsaw and Juliusz Volmar Fleck Bruhl Palace lithographs, and five 1858-1880 scores highlighted by 1858 Vilnius Stanislaw Moniuszko Adieux a la Patrie after Prince Michal Oginski, Edward Stefan Lodwigowski Halka Reminiscences, and three Lvov editions by Alojzy Lipinski (1841-1887).",
+	"creator_death_years": {
+		"Spangenberg, Johann (1484-1550)": 1550,
+		"Negrone, Giulio (1553-1625)": 1625,
+		"Mylius, Johann. (?-1575)": 1575,
+		"Cochlaeus, Johannes (1479-1552)": 1552,
+		"Scultetus, Jonas (1603-1664). Autor": 1664,
+		"Scultetus, Bartholomäus (1540-1614)": 1614,
+		"Loir, Nicolas-Pierre (1624-1679) Rytownik": 1679,
+		"Fleck, Juliusz Volmar (ante 1813-1888)": 1888,
+		"Łodwigowski, Edward Stefan (1815-1895)": 1895,
+		"Lipiński, Alojzy": 1887,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Spangenberg - Erotemata De Rhetorica sive Bene dicendi scientia title page (Krakow Szarfenberg 1553, Polona BJ St. Dr. Cim. 239)",
+			"description_en": "1553 Kraków Renaissance title page with woodcut printer mark of \"Erotemata Ioannis Spangenbergii De Rhetorica sive Bene dicendi scientia\" by Lutheran humanist Johann Spangenberg (1484–1550), printed by the heirs of Marek Szarfenberg; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1553 books",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1553"
+		},
+		{
+			"seq": 2,
+			"stem": "Giulio Negrone - Orationes XXV in gratiam studiosorum in Germania editae title page (Mainz Anton Hierat 1610, Polona BJ Bien. F. II. 16)",
+			"description_en": "1610 Mainz red-and-black title page with Jesuit IHS emblem of \"Iulii Nigroni Genuensis, e Societate Iesu, Orationes XXV\" by Genoese Jesuit rhetorician Giulio Negrone (1553–1625), published by Anton Hierat; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1610 books",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1610"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Mylius - Poemata Ioannis Mylii Libenrodensis poetae laureati woodcut title page (Leipzig Jakob Apel 1568, Polona SD XVI.O.344)",
+			"description_en": "1568 Leipzig Renaissance woodcut emblem title page of \"Poemata Ioannis Mylii Libenrodensis, poetae laureati\" by Neo-Latin poet Johann Mylius (d. 1575), printed by Jakob Apel; National Library of Poland.",
+			"categories": [
+				"1568 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1568"
+		},
+		{
+			"seq": 4,
+			"stem": "Johannes Cochlaeus - Rhetorica divina sive ars vincendi haereticos title page (Nuremberg Johann Petreius 1531, Polona SD XVI.O.3045 adl.)",
+			"description_en": "1531 Nuremberg title page of \"Rhetorica divina: sive ars vincendi haereticos Lutheranos ex sacris scripturis\" by Catholic humanist controversialist Johannes Cochlaeus (1479–1552), printed by Johann Petreius; National Library of Poland.",
+			"categories": [
+				"1531 books",
+				"Johannes Cochlaeus",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1531"
+		},
+		{
+			"seq": 9,
+			"stem": "Jonas Scultetus - Ducatus Silesiae Grotganus cum Districtu Episcopali Nissensi 194 MP map (Amsterdam Schenk & Valk ca. 1690, Polona ZZK 8 584)",
+			"description_en": "Ca. 1690 Amsterdam 194.4-megapixel hand-colored engraved map \"Ducatus Silesiae Grotganus cum Districtu Episcopali Nissensi\" depicting the Duchy of Grodków and Bishopric of Nysa in Silesia by Jonas Scultetus (1603–1664), published by Petrus Schenk and Gerard Valk; National Library of Poland.",
+			"categories": [
+				"1690s maps",
+				"Old maps of Silesia",
+				"Gerard Valck",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1690"
+		},
+		{
+			"seq": 10,
+			"stem": "Bartholomaus Scultetus - Lusatia Superior Upper Lusatia 184 MP hand-colored map (Amsterdam Schenk & Valk 1695, Polona ZZK 5 305)",
+			"description_en": "1695 Amsterdam 184.3-megapixel hand-colored engraved map \"Lusatia Superior\" depicting Upper Lusatia (Görlitz, Bautzen, Zittau, Kamenz) by Görlitz mathematician and cartographer Bartholomäus Scultetus (1540–1614), published by Petrus Schenk and Gerard Valk; National Library of Poland.",
+			"categories": [
+				"1695 maps",
+				"Old maps of Lusatia",
+				"Gerard Valck",
+				"National Library of Poland"
+			],
+			"date_override": "1695"
+		},
+		{
+			"seq": 12,
+			"stem": "Gerard Valk and Petrus Schenk - Spitzberga Svalbard Arctic 182 MP hand-colored map (Amsterdam ca. 1680, Polona ZZK 30 861)",
+			"description_en": "Ca. 1680 Amsterdam 182.4-megapixel hand-colored Dutch Arctic sea chart \"Spitzberga\" depicting Spitsbergen (Svalbard) with engraved cartouche featuring whales and Arctic explorers, published by Gerard Valk (ca. 1650–1726) and Petrus Schenk (1660–1711); National Library of Poland.",
+			"categories": [
+				"1680s maps",
+				"Old maps of Svalbard",
+				"Gerard Valck",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Gerard Valk (ca. 1650–1726) and Petrus Schenk (1660–1711)",
+			"date_override": "ca. 1680",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "C. C. Klopsch - Illuminated Old Town Hall of Warsaw on King Stanislaw August's Coronation Day 141 MP engraving (Warsaw 1789, Polona G.34091-WAF.672)",
+			"description_en": "25 November 1789 Warsaw 141.2-megapixel architectural copper engraving \"Widok illuminowanego ratusza miasta starey Warszawy w dzień koronacyi nayjaśniejszego Stanisława Augusta króla\" depicting the festive illumination of Warsaw's historic Old Town Hall (demolished 1817) on the 25th coronation anniversary of King Stanisław August Poniatowski, engraved by C. C. Klopsch; National Library of Poland.",
+			"categories": [
+				"Old Town Hall in Warsaw",
+				"Warsaw in art",
+				"1789 prints",
+				"National Library of Poland"
+			],
+			"author_override": "C. C. Klopsch (active 1789)",
+			"date_override": "1789-11-25",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Nicolas-Pierre Loir - Flora with Zephyr and Putti Baroque etching (pre-1679, Polona G.31069-WAF.242)",
+			"description_en": "Pre-1679 21.3-megapixel Baroque mythological etching depicting Flora surrounded by Zephyr and playful putti carrying garlands of flowers, by French painter-engraver Nicolas-Pierre Loir (1624–1679); National Library of Poland.",
+			"categories": [
+				"Nicolas Loir",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1679",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 18,
+			"stem": "Litografia Franciszka Schustra - Widok Lazienki w Warszawie Palace on the Isle tinted decorative lithograph (Warsaw 1841-1863, Polona G.11515-I)",
+			"description_en": "1841–1863 Warsaw rose-tinted decorative architectural lithograph \"Widok Łazienki w Warszawie\" depicting the Palace on the Isle in Łazienki Park framed by ornate scrollwork, printed by Franciszek Schuster's Lithographic Press; National Library of Poland.",
+			"categories": [
+				"Palace on the Water",
+				"Warsaw in art",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Litografia Franciszka Schustra (Warsaw, 1841–1863)",
+			"date_override": "1841-1863",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Juliusz Volmar Fleck - Palac Brylowski Bruhl Palace in Warsaw lithograph (Warsaw F. Schuster 1841-1868, Polona G.28497)",
+			"description_en": "1841–1868 Warsaw architectural lithograph \"Pałac Brylowski\" depicting the Baroque Brühl Palace on Saxon Square in Warsaw (destroyed 1944), by Juliusz Volmar Fleck (before 1813–1888); National Library of Poland.",
+			"categories": [
+				"Brühl Palace in Warsaw",
+				"Warsaw in art",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1841-1868",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Edward Stefan Lodwigowski after Stanislaw Moniuszko - Reminiscences de l'opera Halka Op. 55 title page (Warsaw ca. 1870, Polona BJ Muz. 9051 III)",
+			"description_en": "Ca. 1870 Warsaw ornamental title page of \"Réminiscences de l'opéra Halka de Stan. Moniuszko arrangées pour le piano à quatre mains, Op. 55\" by Edward Stefan Łodwigowski (1815–1895), published by Gebethner & Wolff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Halka",
+				"Title pages of sheet music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Alojzy Lipinski - Skromniutka mazurka for piano 24 MP title page (Lviv ca. 1880, Polona Mus.III.153.553)",
+			"description_en": "Ca. 1880 Lviv 24.0-megapixel lithographed title page of \"Skromniutka: mazurka na fortepian\" by Lviv composer Alojzy Lipiński (1841–1887); National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Alojzy Lipinski - Tance Narodowe Mazury Hej dzis dzis title page (Lviv Stauropigian Institute ca. 1865, Polona Mus.III.66.418 Cim.)",
+			"description_en": "Ca. 1865 Lviv heraldic title page of \"Tańce Narodowe: Mazury Hej! dziś! dziś! na fortepian\" by Alojzy Lipiński (1841–1887), lithographed at the Stauropigian Institute Press in Lviv; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Alojzy Lipinski - Wsio bery mene lyszy Dumka Kozak i Kolomyjki Op. 77 30 MP title page (Lviv ca. 1870, Polona Mus.III.154.860)",
+			"description_en": "Ca. 1870 Lviv 29.9-megapixel floral lithographed title page of Ukrainian–Galician folk dance suite \"Wsio bery - mene łyszy: dumka, kozak i kołomyjki na fortepian, dz. 77\" by Alojzy Lipiński (1841–1887), published by Seyfarth i Czajkowski; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanislaw Moniuszko after Michal Kleofas Oginski - Adieux a la Patrie Polonaise 24 MP title page (Vilnius Jozef Zawadzki 1858, Polona Mus.III.163.722)",
+			"description_en": "1858 Vilnius 24.2-megapixel lithographed title page of \"Adieux à la Patrie: Polonaise pour le Piano du Prince Michel Ogiński\" transcribed by Stanisław Moniuszko (1819–1872), published by Józef Zawadzki in Vilnius; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Michał Kleofas Ogiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858"
+		}
+	]
+}
