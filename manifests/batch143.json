@@ -1,0 +1,407 @@
+{
+	"batch": 143,
+	"summary_title": "Add Polona Batch 143 manifest and receipts",
+	"summary_body": "Includes 1528 Krakow 24 MP Statuta Provinciae Gnesnensis (Jagiellonian Library) and 1527 Krakow Statuta nova with Renaissance woodcuts of Saints Adalbert & Stanislaus and Archbishop Jan Laski, 1478 Ulm St. Albertus Magnus rubricated incunabulum, 1496 Haguenau 33 MP Servasanctus de Faenza incunabulum, five 75-193 MP maps (193 MP 1852 and 75 MP 1854 Weiland Preussen & Posen, 185 MP 1822 Weiland General Charte von Teutschland, 162 MP 1829 Weiland European Russia, 97 MP 1856 Daniel Volter European Turkey, Greece & Montenegro), six views highlighted by 1849 74 MP Louis-Julien Jacottet after Vasily Sadovnikov hand-colored lithograph of Verkiai (Werki) Palace Winter Garden in Vilnius Lithuania, 1692 Rome 54 MP Gomar Wouters Piazza del Popolo panorama, 145 MP 1786 Piotr Widerlechner Kluczbork Cloth Factory Hospital plan, 142 MP ca. 1830 Jagiellonian University Botanical Garden gate, 1838 Kielisinski Warsaw Botanical Garden chapel, and 1835 Leonard Chodzko prospectus, seven 4-71 MP archival photographs (71 MP Felix Bonfils Jerusalem Walls & Golden Gate, 68 MP Capernaum, 37 MP Baalbek Temple of Jupiter, 58 MP Carlo Naya Bellini Frari Triptych Venice, 54 MP Domenico Anderson San Clemente 11th-c. St. Alexius fresco, and two verso-verified ca. 1865 Giacomo Brogi Florence Duomo & panorama), four 1883-1888 Wikidata-linked Tygodnik Illustrowany front pages incl. Ivan Turgenev, and six 1836-1880 scores by Fromental Halevy, Jacques Offenbach (1861 Orfeusz w piekle illustrated cover), Joseph Lanner (1839 Gitana-Galoppe Op. 142), and Anton Diabelli (Op. 149).",
+	"creator_death_years": {
+		"Albert Wielki (św. ; 1193?-1280) Autor": 1280,
+		"Servasanctus de Faenza": 1300,
+		"Weiland, Carl Ferdinand (1782-1847) Autor": 1847,
+		"Jacottet, Louis-Julien (1806-1880)": 1880,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Wouters, Gomar (1649?-po 1696). Rytownik": 1705,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Naya, Carlo (1816-1882)": 1882,
+		"[Anderson, Domenico (1854-1938)]": 1938,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Halévy, Fromental (1799-1862)": 1862,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Lanner, Joseph (1801-1843)": 1843,
+		"Diabelli, Anton (1781-1858)": 1858
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Jan Laski ed. - Statuta Provinciae Gnesnensis Antiqua et Nova 24 MP Saints Adalbert and Stanislaus woodcut title page (Krakow Marek Szarfenberg 1528, Polona BJ St. Dr. Cim. 4879)",
+			"description_en": "1528 Kraków 23.8-megapixel Polish Renaissance title page with woodcut depicting Saint Adalbert and Saint Stanislaus flanking the heraldic arms of Primate Jan Łaski (1456–1531), for \"Statuta Provinciae Gnesnensis Antiqua et Nova\", printed by Marek Szarfenberg; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1528 books",
+				"Jan Łaski",
+				"16th-century woodcuts",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Issued by Archbishop Jan Łaski (1456–1531), printed by Marek Szarfenberg",
+			"date_override": "1528",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Jan Laski and Mikolaj Traba - Statuta nova inclitae provinciae Gnesnensis Renaissance woodcut title page (Krakow Maciej Szarfenberg 1527, Polona SD XVI.Qu.889 adl.)",
+			"description_en": "1527 Kraków Renaissance title page with double-saint woodcut of \"Statuta nova inclitae provinciae Gnesnensis\", compiled under Primate Jan Łaski (1456–1531) and Archbishop Mikołaj Trąba (1358–1422), printed by Maciej Szarfenberg; National Library of Poland.",
+			"categories": [
+				"1527 books",
+				"Jan Łaski",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"author_override": "Issued by Archbishop Jan Łaski (1456–1531), printed by Maciej Szarfenberg",
+			"date_override": "1527",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Saint Albertus Magnus - Sermones de tempore et de sanctis rubricated incunabulum register leaf (Ulm Johann Zainer ca. 1478-1480, Polona SD Inc.F.1001)",
+			"description_en": "Ca. 1478–1480 Ulm rubricated red-and-black folio incunabulum register leaf of \"Sermones de tempore et de sanctis\" by Doctor of the Church Saint Albertus Magnus (ca. 1193–1280), printed by Johann Zainer; National Library of Poland.",
+			"categories": [
+				"1478 books",
+				"Incunabula",
+				"Albertus Magnus",
+				"National Library of Poland"
+			],
+			"date_override": "1478-1480"
+		},
+		{
+			"seq": 5,
+			"stem": "Servasanctus of Faenza - Sermones de tempore et de sanctis 33 MP incunabulum opening spread (Haguenau Heinrich Gran 1496, Polona Inc.30.II)",
+			"description_en": "9 January 1496 Haguenau 33.2-megapixel incunabulum opening spread of \"Sermones de tempore et de sanctis\" by medieval Franciscan preacher Servasanctus of Faenza (ca. 1220–ca. 1300), printed by Heinrich Gran; Franciscan Library.",
+			"categories": [
+				"1496 books",
+				"Incunabula"
+			],
+			"date_override": "1496-01-09"
+		},
+		{
+			"seq": 9,
+			"stem": "Carl Ferdinand Weiland - Provinzen Preussen und Posen nebst dem Konigreiche Polen 193 MP map (Weimar 1852, Polona ZZK 3 110)",
+			"description_en": "1852 Weimar 192.5-megapixel hand-colored engraved map \"Karte von den Königl. Preussischen Provinzen Preussen und Posen nebst dem Kaiserlich Russischen Königreiche Polen\" by Carl Ferdinand Weiland (1782–1847), engraved by Karl Joseph Mädel; National Library of Poland.",
+			"categories": [
+				"1852 maps",
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 10,
+			"stem": "Carl Ferdinand Weiland - General Charte von Teutschland 185 MP hand-colored map of Germany (Weimar 1822, Polona ZZK 232)",
+			"description_en": "1822 Weimar 185.1-megapixel hand-colored engraved map \"General Charte von Teutschland nach den vorzüglichsten Hülfsmitteln bearbeitet\" by Carl Ferdinand Weiland (1782–1847), engraved by Karl Joseph Mädel; National Library of Poland.",
+			"categories": [
+				"1822 maps",
+				"Old maps of Germany",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 13,
+			"stem": "Carl Ferdinand Weiland - Das Europaeische Russland 162 MP hand-colored map of European Russia (Weimar 1829, Polona ZZK 839)",
+			"description_en": "1829 Weimar 162.1-megapixel hand-colored engraved map \"Das Europaeische Russland\" depicting the European governorates of the Russian Empire, Poland, Finland, Ukraine, and the Caucasus, by Carl Ferdinand Weiland (1782–1847); National Library of Poland.",
+			"categories": [
+				"1829 maps",
+				"Old maps of Russia",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Volter - Karte von der Europaischen Turkei Griechenland Montenegro und den Ionischen Inseln 97 MP map (Esslingen 1856, Polona ZZK 826)",
+			"description_en": "1856 Esslingen 97.4-megapixel hand-colored lithographed map \"Professor Daniel Völter's Karte von der Europäischen Türkei, Griechenland, Montenegro und den jonischen Inseln\" compiled by Daniel Völter (1814–1865) using surveys by Heinrich Kiepert and Auguste Viquesnel; National Library of Poland.",
+			"categories": [
+				"1856 maps",
+				"Old maps of the Balkans",
+				"Old maps of Greece",
+				"National Library of Poland"
+			],
+			"author_override": "Daniel Völter (1814–1865) after Heinrich Kiepert and Auguste Viquesnel",
+			"date_override": "1856",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Carl Ferdinand Weiland - Provinzen Preussen und Posen nebst dem Konigreiche Polen 1854 75 MP map (Weimar 1854, Polona 160-VIII)",
+			"description_en": "1854 Weimar 74.6-megapixel hand-colored engraved map \"Karte von den Königl. Preussischen Provinzen Preussen und Posen nebst dem Kaiserlich Russischen Königreiche Polen\" by Carl Ferdinand Weiland (1782–1847); Regional Public Library in Lublin.",
+			"categories": [
+				"1854 maps",
+				"Old maps of Poland",
+				"Carl Ferdinand Weiland"
+			],
+			"date_override": "1854"
+		},
+		{
+			"seq": 18,
+			"stem": "Piotr Widerlechner - Kluczbork Cloth Factory Hospital second floor architectural plan 145 MP watercolor drawing (1786, Polona BJ Graf. I.R. 3265)",
+			"description_en": "1786 145.0-megapixel 18th-century Silesian architectural floor plan \"Planta, Prospekt sytuacyi szpitalu fabryki sukienny w Kluczborku drugi kondygnacy\" in crimson wash by Piotr Widerlechner; Jagiellonian Library, Kraków.",
+			"categories": [
+				"18th-century architectural drawings",
+				"Kluczbork"
+			],
+			"author_override": "Piotr Widerlechner (active 1786)",
+			"date_override": "1786",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Louis-Julien Jacottet after Vasily Sadovnikov - Werki Verkiai Palace Winter Garden Vilnius 74 MP hand-colored lithograph (Paris Lemercier 1848-1849, Polona G.42458-III)",
+			"description_en": "1848–1849 Paris 73.6-megapixel gold-bordered hand-colored architectural lithograph \"Werki, ogród zimowy = Werki, jardin d'hiver\" depicting the lush palm-filled conservatory of Verkiai Palace near Vilnius, Lithuania, lithographed by Louis-Julien Jacottet (1806–1880) after Vasily Sadovnikov (1800–1879) and printed by Lemercier; National Library of Poland.",
+			"categories": [
+				"Verkiai Palace",
+				"Vilnius in art",
+				"Louis-Julien Jacottet",
+				"National Library of Poland"
+			],
+			"date_override": "1848-1849",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Kajetan Kielisinski - Temple of Divine Providence ruins in Warsaw Botanical Garden etching (1838, Polona BJ Graf. I. 8871)",
+			"description_en": "1838 Romantic architectural etching depicting the unfinished Chapel of Divine Providence inside the University of Warsaw Botanical Garden, by Kajetan Wincenty Kielisiński (1808–1849); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Warsaw in art",
+				"1838 prints"
+			],
+			"date_override": "1838",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Jagiellonian University Botanical Garden Krakow entrance gate architectural elevation 142 MP drawing (Krakow ca. 1830, Polona BJ Graf. I.R. 1764)",
+			"description_en": "Ca. 1830 Kraków 141.8-megapixel neoclassical architectural elevation drawing for the inscribed entrance archway of the Jagiellonian University Botanical Garden in Kraków; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Kraków",
+				"19th-century architectural drawings"
+			],
+			"author_override": "Anonymous architect (Kraków, ca. 1830)",
+			"date_override": "ca. 1830",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Leonard Chodzko - La Pologne historique litteraire monumentale et pittoresque 40 MP publisher prospectus (Paris ca. 1835, Polona G.29118-I)",
+			"description_en": "Ca. 1835 Paris 40.0-megapixel engraved publisher prospectus featuring the heraldic Eagle and Pahonia coat of arms for Leonard Chodźko's Great Emigration compendium \"La Pologne historique, littéraire, monumentale et pittoresque\"; National Library of Poland.",
+			"categories": [
+				"Leonard Chodźko",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"author_override": "Bureau Central, Paris (ca. 1835)",
+			"date_override": "ca. 1835",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Gomar Wouters - La Piazza del Popolo and panoramic view of Baroque Rome 54 MP etching (Rome Domenico de Rossi 1692, Polona G.29215)",
+			"description_en": "1692 Rome 53.9-megapixel Baroque panoramic urban etching \"La Piazza del Popolo abbellita con li nuovi edifici et veduta della città di Roma come si trova al presente\" showing the twin churches Santa Maria in Montesanto and Santa Maria dei Miracoli and the Flaminio Obelisk, etched by Flemish artist Gomar Wouters (active 1680s–1690s) and published by Domenico de Rossi; National Library of Poland.",
+			"categories": [
+				"Piazza del Popolo (Rome)",
+				"Rome in art",
+				"1692 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1692",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Felix Bonfils - Jerusalem eastern walls and Golden Gate 71 MP albumen photograph (ca. 1870, Polona F.20327-AFF.III-54)",
+			"description_en": "Ca. 1870 70.9-megapixel architectural albumen photograph \"Jérusalem, murs et porte dorée\" showing the eastern Old City ramparts, historic cemetery, and sealed Golden Gate of Jerusalem, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Golden Gate (Jerusalem)",
+				"Jerusalem",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - Capernaum synagogue ruins by the Sea of Galilee 68 MP albumen photograph (ca. 1875, Polona F.20362-AFF.III-54)",
+			"description_en": "Ca. 1875 68.3-megapixel archaeological albumen photograph \"Capharnaum\" depicting carved ancient limestone blocks and ruins at Capernaum beside the Sea of Galilee, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Capernaum",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Felix Bonfils - Baalbek Temple of Bacchus and Jupiter monumental portal interior 37 MP albumen photograph (ca. 1875, Polona F.73245-IV)",
+			"description_en": "Ca. 1875 37.1-megapixel archaeological albumen photograph \"Intérieur de la porte, temple de Jupiter, Balbek\" showing the carved Roman stone masonry and monumental portal at Baalbek in Lebanon, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"19th-century photographs of Lebanon",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Carlo Naya - Giovanni Bellini Frari Triptych in Venice 58 MP albumen photograph (Venice ca. 1870, Polona F.12494-IV)",
+			"description_en": "Ca. 1870 Venice 57.6-megapixel art-documentary albumen photograph \"Madonna e santi, sacristia dei Frari, Venezia\" reproducing Giovanni Bellini's 1488 Renaissance Frari Triptych in Santa Maria Gloriosa dei Frari, photographed by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Santa Maria Gloriosa dei Frari (Venice)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Domenico Anderson - Roma Basilica of San Clemente Hypogeum 11th-century Life of St. Alexius fresco 54 MP photograph (Rome ca. 1890, Polona F-1007)",
+			"description_en": "Ca. 1890 Rome 54.1-megapixel art-documentary albumen photograph \"Roma - Ipogeo - Vita, riconoscimento e morte di S. Alessio - Sec. XI - Chiesa di S. Clemente\" documenting the 11th-century narrative fresco of Saint Alexius in the lower Basilica of San Clemente, photographed by Domenico Anderson (1854–1938); KUL University Library.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"1890s photographs of Rome"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 29,
+			"stem": "Giacomo Brogi - Florence Cathedral Santa Maria del Fiore and Giotto's Campanile photograph (Florence ca. 1865, Polona F.80710-W)",
+			"description_en": "Ca. 1865 Florence carte-de-visite architectural photograph depicting Florence Cathedral (Santa Maria del Fiore) with Brunelleschi's dome and Giotto's Campanile prior to Emilio De Fabris's neo-Gothic marble facade, photographed by Giacomo Brogi (1822–1881, \"GIACOMO BROGI FOTOGRAFO FIRENZE\" verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Santa Maria del Fiore (Florence)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Giacomo Brogi - Panoramic view of Florence with Duomo and Palazzo Vecchio photograph (Florence ca. 1865, Polona F.80711-W)",
+			"description_en": "Ca. 1865 Florence carte-de-visite panoramic architectural photograph overlooking the skyline of Florence with Santa Maria del Fiore and Palazzo Vecchio, photographed by Giacomo Brogi (1822–1881, \"GIACOMO BROGI FOTOGRAFO FIRENZE\" verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Florence",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 12 No. 306 - 10 November 1888 front page (Warsaw 1888, Polona mf. 33584)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 12, No. 306, 10 November 1888), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1888 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1888-11-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 2 No. 30 - 28 July 1883 illustrated front page (Warsaw 1883, Polona mf. 33540)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 2, No. 30, 28 July 1883), featuring a front-page wood engraving of a peasant woman and child in a forest; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1883 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1883-07-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 2 No. 49 - 8 December 1883 illustrated front page (Warsaw 1883, Polona mf. 33540)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 2, No. 49, 8 December 1883), featuring a winter domestic wood engraving of a mother and child; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1883 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1883-12-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 2 No. 37 - 15 September 1883 Ivan Turgenev obituary front page (Warsaw 1883, Polona mf. 33540)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 2, No. 37, 15 September 1883), featuring an obituary essay and wood-engraved portrait of Russian novelist Ivan Turgenev (1818–1883); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Ivan Turgenev",
+				"1883 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1883-09-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Fromental Halevy - Spiewka Lejoyeux Co za wyborne wino opening vocal score page (Warsaw Ig. Klukowski ca. 1860, Polona BJ Muz. 14375 III 4)",
+			"description_en": "Ca. 1860 Warsaw engraved opening vocal-and-piano page of \"Śpiewka Lejoyeux: Co za wyborne wino\" from Fromental Halévy (1799–1862) with Polish translation by Leopold Matuszyński, published by Ignacy Klukowski; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jacques Fromental Halévy",
+				"Sheet music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 36,
+			"stem": "Fromental Halevy - 5 Quadrilles Francais sur Le Val d'Andorre title page (Warsaw J. Bernstein ca. 1849, Polona BJ Muz. 14341 III)",
+			"description_en": "Ca. 1849 Warsaw lithographed title page of \"5 Quadrilles Français sur Le Val d'Andorre, opéra de F. Halévy\" (1799–1862), published by J. Bernstein; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jacques Fromental Halévy",
+				"Title pages of sheet music"
+			],
+			"date_override": "ca. 1849"
+		},
+		{
+			"seq": 37,
+			"stem": "Jacques Offenbach - Najpiekniejsze spiewy z opery Orfeusz w piekle illustrated title page (Warsaw J. Kaufmann 1861, Polona Mus.III.112.598-2 Cim.)",
+			"description_en": "1861 Warsaw 23.0-megapixel illustrated mythological lithographed title page of \"Najpiękniejsze śpiewy z opery J. Offenbacha Orfeusz w piekle\" (Orpheus in the Underworld) with Polish lyrics, published by J. Kaufmann i Spółka; National Library of Poland.",
+			"categories": [
+				"Orphée aux Enfers",
+				"Jacques Offenbach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 39,
+			"stem": "Joseph Lanner - Turbillon- und Gitana-Galoppe Op. 142 26 MP first-edition title page (Vienna P. Mechetti 1839, Polona Mus.II.21.818 Cim.)",
+			"description_en": "1839 Vienna 25.6-megapixel lifetime first-edition title page of \"Tourbillon- und Gitana-Galoppe für das Piano-Forte von Joseph Lanner, 142-stes Werk\" (1801–1843), published by Pietro Mechetti; National Library of Poland.",
+			"categories": [
+				"Joseph Lanner",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 40,
+			"stem": "Fromental Halevy - Ulubione spiewy z opery Blyskawica L'Eclair No. 4 title page (Warsaw Ig. Klukowski 1836, Polona Mus.III.99.332 Cim.)",
+			"description_en": "1836 Warsaw calligraphic first-year Polish-and-French title page of \"Ulubione śpiewy z opery Błyskawica (L'Éclair) z muzyką F. Haléwego, No. 4: Romans\" by Fromental Halévy (1799–1862), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Jacques Fromental Halévy",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 41,
+			"stem": "Anton Diabelli - Vingt-huit lecons melodiques Op. 149 piano four-hands opening music page (Warsaw Gebethner & Wolff ca. 1880, Polona Mus.III.115.122-1)",
+			"description_en": "Ca. 1880 Warsaw engraved opening four-hand music page of \"Leçons mélodiques à quatre mains, Op. 149\" (28 Melodious Pieces on five notes) by Viennese composer-publisher Anton Diabelli (1781–1858), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Anton Diabelli",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1880"
+		}
+	]
+}
