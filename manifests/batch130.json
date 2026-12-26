@@ -1,0 +1,278 @@
+{
+	"batch": 130,
+	"summary_title": "Add Polona Batch 130 manifest and receipts",
+	"summary_body": "Includes 1510 and 1515 Strasbourg Matthias Schurer editions of Julius Pomponius Laetus Opera (1515 with Renaissance woodcut title border), 1613 Rakow Polish Brethren Press edition of Fausto Sozzini De baptismo aquae disputatio, two 1498 Basel Johann Froben Biblia cum glossa ordinaria incunabula leaves, 1751 107 MP Nathaniel Parr Front View of Kensington Palace London, 1837 60 MP John Woods Monument and St Magnus Church London, 1820 Dietrich Krakowskie Przedmiescie Warsaw, ca. 1810 80 MP Johan Fredrik Martin hand-colored aquatint of Stockholm and Lake Malaren, 1841 Eugene Ciceri Haras de Meudon, four verso-verified 1862-1872 Maksymilian Fajans Warsaw studio portraits (incl. Antoni Polkowski and A. Mierzynski), 1881 Wikidata-linked Klosy Vol. 32 No. 828 front page, and six 1817-1870 scores by Wilhelm Popp, Franz Liszt (6 Chants polonais Op. 74 after Chopin), Emile Prudent, C.F. Peters Rossini Potpourri, 1817 Vienna Mauro Giuliani guitar/piano Tancredi variations Op. 79, and Theodor Dohler Macbeth.",
+	"creator_death_years": {
+		"Leto, Pomponio (1428-1497)": 1497,
+		"Socyn, Faust (1539-1604)": 1604,
+		"Parr, Nathaniel (?-1751)": 1751,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Martin, Johan Fredrik (1755-1816)": 1816,
+		"Cicéri, Eugène (1813-1890) Rytownik": 1890,
+		"Fajans, Maksymilian (1827-1890)": 1890,
+		"Popp, Wilhelm (1828-1903)": 1903,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Prudent, Emile (1817-1863). Kompozytor": 1863,
+		"Giuliani, Mauro (1781-1829)": 1829,
+		"Döhler, Theodor (1814-1856)": 1856
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Julius Pomponius Laetus - Opera Pomponii Laeti Romanae historiae compendium title page (Strasbourg Matthias Schurer 1510, Polona SD XVI.Qu.3832)",
+			"description_en": "January 1510 Strasbourg title page of \"Opera Pomponii Laeti: Romanae historiae compendium\" by Italian Renaissance humanist Julius Pomponius Laetus (Pomponio Leto, 1428–1497), with biography by Marcantonio Sabellico, printed by Matthias Schürer; National Library of Poland.",
+			"categories": [
+				"1510 books",
+				"Pomponio Leto",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1510-01"
+		},
+		{
+			"seq": 2,
+			"stem": "Julius Pomponius Laetus - Opera Pomponii Laeti Renaissance woodcut border title page (Strasbourg Matthias Schurer 1515, Polona SD XVI.Qu.6407)",
+			"description_en": "October 1515 Strasbourg title page with ornate Renaissance architectural woodcut border of \"Opera Pomponii Laeti: Romanae historiae compendium\" by Julius Pomponius Laetus (1428–1497), printed by Matthias Schürer; National Library of Poland.",
+			"categories": [
+				"1515 books",
+				"Pomponio Leto",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1515-10"
+		},
+		{
+			"seq": 3,
+			"stem": "Fausto Sozzini - De baptismo aquae disputatio Polish Brethren press title page (Rakow Sebastian Sternacki 1613, Polona SD XVII.2.768)",
+			"description_en": "1613 Raków title page of \"De baptismo aquae disputatio Fausti Socini Senensis\" by Italian Reformer and founder of Socinianism Fausto Sozzini (Faustus Socinus, 1539–1604), printed at the Polish Brethren Academy press in Raków by Sebastian Sternacki; National Library of Poland.",
+			"categories": [
+				"1613 books",
+				"Fausto Sozzini",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1613"
+		},
+		{
+			"seq": 4,
+			"stem": "Biblia Latina cum glossa ordinaria Prologue to Joshua incunabulum leaf (Basel Johann Froben and Johann Petri 1498, Polona SD Inc.F.1310)",
+			"description_en": "1 December 1498 Basel 20.1-megapixel folio incunabulum leaf (\"Prologus in librum Josue\") of \"Biblia Latina cum glossa ordinaria\" edited by Sebastian Brant (1458–1521) and printed by Johann Froben and Johann Petri; National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Latin Bibles",
+				"Johannes Froben",
+				"National Library of Poland"
+			],
+			"author_override": "Edited by Sebastian Brant (1458–1521), printed by Johann Froben and Johann Petri",
+			"date_override": "1498-12-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Biblia Latina cum glossa ordinaria Secunda pars incunabulum title page (Basel Johann Froben and Johann Petri 1498, Polona SD Inc.F.1756)",
+			"description_en": "1 December 1498 Basel 20.0-megapixel folio incunabulum title page (\"Secunda pars huius operis\") of \"Biblia Latina cum glossa ordinaria\" edited by Sebastian Brant and printed by Johann Froben and Johann Petri; National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Latin Bibles",
+				"Johannes Froben",
+				"National Library of Poland"
+			],
+			"author_override": "Edited by Sebastian Brant (1458–1521), printed by Johann Froben and Johann Petri",
+			"date_override": "1498-12-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Nathaniel Parr - A Front View of the Royal Palace of Kensington London 107 MP engraving (London 1751, Polona G.29691-Sz.)",
+			"description_en": "20 August 1751 London 106.6-megapixel architectural copper engraving \"A Front View of the Royal Palace of Kensington = Vue en front du Palais royal de Kensington\", engraved by Nathaniel Parr (d. 1751) and published by Henry Overton and Robert Sayer; National Library of Poland.",
+			"categories": [
+				"Kensington Palace in art",
+				"1751 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1751-08-20",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 16,
+			"stem": "John Woods after Thomas Hosmer Shepherd - The Monument and St Magnus Church London 60 MP steel engraving (London 1837, Polona G.65483-I)",
+			"description_en": "1837 London 59.7-megapixel architectural steel engraving \"Woods's Views in London, Westminster, and their Vicinities: Monument and St Magnus Church\", engraved by John Woods after Thomas Hosmer Shepherd (1793–1864) and published by W. S. Orr & Co.; National Library of Poland.",
+			"categories": [
+				"The Monument to the Great Fire of London",
+				"London in art",
+				"1837 prints",
+				"National Library of Poland"
+			],
+			"author_override": "John Woods (active ca. 1836) after Thomas Hosmer Shepherd (1793–1864)",
+			"date_override": "1837",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Friedrich Christoph Dietrich - Vue du faubourg dit de Cracovie a Varsovie Krakowskie Przedmiescie engraving (1820, Polona G.4148-I)",
+			"description_en": "1820 aquatint engraving \"Vue du faubourg dit de Cracovie à Varsovie = Widok Krakowskiego Przedmieścia w Warszawie\" looking toward Sigismund's Column and the Royal Castle along Krakowskie Przedmieście, by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Krakowskie Przedmieście Street in Warsaw",
+				"Warsaw in art",
+				"1820 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1820",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 18,
+			"stem": "Johan Fredrik Martin - Vue de Stockholm vers le Lac Malaren Kungsholmen 80 MP hand-colored aquatint (ca. 1810, Polona R.4386-WAF.19)",
+			"description_en": "Ca. 1810 80.1-megapixel hand-colored aquatint \"Vue de Stockholm vers le Lac Mälaren, prise sur l'Île Kungsholmen\" depicting Stockholm's waterfront and spires from Kungsholmen, by Swedish printmaker Johan Fredrik Martin (1755–1816); National Library of Poland.",
+			"categories": [
+				"Johan Fredrik Martin",
+				"Stockholm in art",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1810",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Eugene Ciceri - Le Haras de Meudon Bois de Fleury 25 MP lithograph (Paris 1841, Polona G.4919-I)",
+			"description_en": "1841 25.2-megapixel pastoral lithograph \"Le Haras de Meudon, vue prise sous le Bois de Fleury\" depicting the royal stud farm and park at Meudon near Paris, by French landscape lithographer Eugène Cicéri (1813–1890); National Library of Poland.",
+			"categories": [
+				"Eugène Cicéri",
+				"Meudon",
+				"1841 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1841",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Maksymilian Fajans - Portrait of Antoni Polkowski (Warsaw ca. 1862, Polona F.2515)",
+			"description_en": "Ca. 1862 Warsaw studio portrait of Antoni Polkowski, photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE Krakowskie Przedmieście N° 52\" recto and medal verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1862"
+		},
+		{
+			"seq": 21,
+			"stem": "Maksymilian Fajans - Vignette portrait of A. Mierzynski (Warsaw 1868, Polona F.6874)",
+			"description_en": "1868 Warsaw studio vignette portrait of A. Mierzyński, photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE Ulica Długa N° 550\" recto and verso studio marks with 1868 ink dedication verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 23,
+			"stem": "Maksymilian Fajans - Oval portrait of an unidentified gentleman (Warsaw 20 April 1872, Polona F.119358-W)",
+			"description_en": "20 April 1872 Warsaw oval carte-de-visite portrait of an unidentified gentleman, photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE Krakowskie Przedmieście N° 52\" medal verso studio mark and 1872 date verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1872-04-20"
+		},
+		{
+			"seq": 24,
+			"stem": "Maksymilian Fajans - Seated portrait of a bearded gentleman (Warsaw 1862-1868, Polona F.2701-W)",
+			"description_en": "1862–1868 Warsaw carte-de-visite seated studio portrait of an unidentified bearded gentleman, photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE Ulica Długa N° 550\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1862-1868"
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 32 No. 828 - 12 May 1881 illustrated front page (Warsaw 1881, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 32, No. 828, 12 May 1881), published by Salomon Lewental, featuring a wood-engraved portrait of British Prime Minister Benjamin Disraeli, Earl of Beaconsfield; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"Benjamin Disraeli",
+				"1881 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1881-05-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Wilhelm Popp after Giuseppe Verdi - La moisson d'or Op. 8 title page (Hamburg Aug. Cranz 1860-1867, Polona Mus.III.79.343-8)",
+			"description_en": "1860–1867 Hamburg 22.0-megapixel floral decorative title page of \"La Moisson d'Or: petites fantaisies instructives et très faciles sur des thèmes d'opéras, Op. 8\" by Wilhelm Popp (1828–1903, published under pseudonym H. Alberti), published by Aug. Cranz; National Library of Poland.",
+			"categories": [
+				"Wilhelm Popp (composer)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 29,
+			"stem": "Franz Liszt after Frederic Chopin - 6 Chants polonais Op. 74 23 MP title page (Berlin Schlesinger ca. 1870, Polona Mus.III.146.371)",
+			"description_en": "Ca. 1870 Berlin 23.3-megapixel title page of \"6 Chants polonais Op. 74 de Fr. Chopin transcrits pour le Piano par F. Liszt\" (dedicated to Princess Marie von Hohenlohe), published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Emile Prudent after Vincenzo Bellini - Caprice-Etude de Concert sur I Puritani Op. 24 28 MP title page (Mainz Schott 1846, Polona Mus.III.127.017 Cim.)",
+			"description_en": "1846 Mainz 28.2-megapixel ornamental title page of \"Caprice-Étude de Concert sur I Puritani de Bellini pour Piano, Op. 24\" by French pianist-composer Émile Prudent (1817–1863), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"I puritani",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 31,
+			"stem": "Potpourri pour le Piano-Forte Nr. 1 sur des themes de Rossini 30 MP title page (Leipzig C. F. Peters 1820, Polona Mus.III.111.553 Cim.)",
+			"description_en": "1820 Leipzig 30.4-megapixel calligraphic title page of \"Potpourri pour le Piano-Forte Nr. 1 sur des thèmes de J. Rossini\", published by Bureau de Musique de C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"author_override": "After Gioachino Rossini (1792–1868), published by C. F. Peters",
+			"date_override": "1820",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Mauro Giuliani after Gioachino Rossini - Cavatine Di tanti palpiti Tancredi Op. 79 guitar or piano title page (Vienna Artaria 1817, Polona Mus.III.112.528 Cim.)",
+			"description_en": "1817 Vienna calligraphic title page of \"Cavatine Di tanti palpiti de l'Opéra Tancred de G. Rossini variée pour le Chant avec accompagnement de Guitare ou Piano-Forte, Op. 79\" by Italian guitar virtuoso Mauro Giuliani (1781–1829), published by Artaria e Comp.; National Library of Poland.",
+			"categories": [
+				"Mauro Giuliani",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1817"
+		},
+		{
+			"seq": 34,
+			"stem": "Theodor Dohler after Giuseppe Verdi - Deux fantaisies sur Macbeth Op. 72 No. 2 title page (Vienna Diabelli 1851, Polona Mus.III.87.076)",
+			"description_en": "1851 Vienna calligraphic title page of \"Deux fantaisies sur des thèmes de l'opéra Macbeth de G. Verdi pour le piano, Oeuvre 72 No. 2\" by Theodor Döhler (1814–1856), published by A. Diabelli et Comp.; National Library of Poland.",
+			"categories": [
+				"Macbeth (Verdi)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1851"
+		}
+	]
+}
