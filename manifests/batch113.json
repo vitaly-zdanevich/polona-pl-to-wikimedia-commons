@@ -1,0 +1,276 @@
+{
+	"batch": 113,
+	"summary_title": "Add Polona Batch 113 manifest and receipts",
+	"summary_body": "Includes 1511 Leipzig Melchior Lotter Juvencus Evangeliorum libri, 1615 Krakow Jan z Trzciany Life of Blessed Michal Giedroyc title page, 1562 Venice 26 MP Claudius Ptolemy Geographia, 1602 hand-colored Stanislaw Porebski Oswiecim and Zator map, 1639 165 MP Johannes Janssonius La Perche map, 1662 186 MP Jerzy Freudenhamer/Joan Blaeu Palatinatus Posnaniensis (Poznan Voivodeship), 1840 64 MP House of Perkunas in Kaunas Lithuania (Jagiellonian Library), 1845 97 MP Waleria Stokowska landscape drawing, ca. 1807 58 MP Gaetano Zancon hand-colored Italian landscape, three verso-verified 1860-1865 Karol Beyer Warsaw portraits, two 23 MP 1872 Wikidata-linked Klosy front pages, and seven 1858-1880 Schumann, Mendelssohn, J. S. Bach, and Franz Liszt editions (incl. 1859 Breitkopf Dante Symphony introduction and Rossini Soirees musicales).",
+	"creator_death_years": {
+		"Jan z Trzciany (ca 1510-1567)": 1567,
+		"Ptolemaeus, Claudius (ca 100-ca 168)": 168,
+		"Porębski, Stanisław (ok. 1539-1581)": 1581,
+		"Stokowska, Waleria (1830-1908) Rysunki": 1908,
+		"Zancon, Gaetano (1771-1816). Rytownik": 1816,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Schumann, Robert (1810-1856) Kompozytor": 1856,
+		"Mendelssohn-Bartholdy, Felix (1809-1847)": 1847,
+		"Bach, Johann Sebastian (1685-1750)": 1750,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Juvencus - Immensam Evangelicae legis maiestatem heroicis versibus concludens Leipzig Renaissance title page (Leipzig Melchior Lotter 1511, Polona mf. B275)",
+			"description_en": "1511 Leipzig 16.6-megapixel Renaissance printed title page (printed by Melchior Lotter, bearing a 1670 aristocratic provenance inscription) of 4th-century Christian Latin poet Gaius Vettius Aquilinus Juvencus's Gospel epic \"Evangeliorum libri\"; National Library of Poland.",
+			"categories": [
+				"1511 books",
+				"Juvencus",
+				"National Library of Poland"
+			],
+			"author_override": "Gaius Vettius Aquilinus Juvencus (4th century; printed by Melchior Lotter, 1511)",
+			"date_override": "1511",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Jan z Trzciany - Zywot blogoslawionego Michala Gedrocia Blessed Michal Giedroyc ornamental title page (Krakow Szymon Kempini 1615, Polona SD W.1.1021)",
+			"description_en": "1615 Kraków ornamental-border early Baroque Polish title page (printed by Szymon Kempini, published by Andrzej Gronowski) of Jan z Trzciany's (ca. 1510–1567) biography of Lithuanian Augustinian canon Blessed Michał Giedroyć; National Library of Poland.",
+			"categories": [
+				"1615 books",
+				"Saints of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1615"
+		},
+		{
+			"seq": 7,
+			"stem": "Claudius Ptolemy translated by Willibald Pirckheimer - Geographia Venice Valgrisi edition 26 MP title page (Venice Vincenzo Valgrisi 1562, Polona ST 000245 Zb. Spec.)",
+			"description_en": "1562 Venetian 25.7-megapixel Renaissance printed title page (published by Vincenzo Valgrisi with his serpent-and-cross woodcut printer's device) of Claudius Ptolemy's \"Geographia\", translated by Willibald Pirckheimer and edited by Giuseppe Moleti; Municipal Public Library in Kalisz.",
+			"categories": [
+				"1562 books",
+				"Geography (Ptolemy)"
+			],
+			"date_override": "1562"
+		},
+		{
+			"seq": 9,
+			"stem": "Stanislaw Porebski published by Abraham Ortelius - Oswiecz et Zator Duchies of Oswiecim and Zator hand-colored map (Antwerp 1602, Polona ZZK 1 026)",
+			"description_en": "1602 Antwerp richly hand-colored miniature copperplate map \"Oswiecz, et Zator\" (Duchies of Oświęcim and Zator in southern Poland) after Polish cartographer Stanisław Porębski (ca. 1539–1581), from Abraham Ortelius's pocket atlas; National Library of Poland.",
+			"categories": [
+				"1602 maps",
+				"Maps by Abraham Ortelius",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1602"
+		},
+		{
+			"seq": 13,
+			"stem": "Johannes Janssonius and Henricus Hondius - Perchensis Comitatus La Perche Compte Normandy France 165 MP map (Amsterdam 1639, Polona ZZK 9 155)",
+			"description_en": "1639 Amsterdam 164.9-megapixel Dutch Golden Age copperplate map \"Perchensis Comitatus = La Perche Comté\" depicting the historic Perche region of northern France, published by Johannes Janssonius (1588–1664) and Henricus Hondius; National Library of Poland.",
+			"categories": [
+				"1639 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Normandy",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664) and Henricus Hondius (1597–1651)",
+			"date_override": "1639",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Jerzy Freudenhamer published by Joan Blaeu - Palatinatus Posnaniensis Poznan Voivodeship Greater Poland 186 MP hand-colored map (Amsterdam 1662, Polona ZZK 14 781)",
+			"description_en": "1662 Amsterdam 186.2-megapixel richly hand-colored Baroque copperplate map \"Palatinatus Posnaniensis in Maiori Polonia primarii nova delineatio\" depicting Poznań Voivodeship in Greater Poland with Polish White Eagle and coats of arms, drawn by Jerzy Freudenhamer and published by Joan Blaeu; National Library of Poland.",
+			"categories": [
+				"1662 maps",
+				"Joan Blaeu",
+				"Old maps of Greater Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Jerzy Freudenhamer (d. 1656), published by Joan Blaeu (1662)",
+			"date_override": "1662",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "House of Perkunas in Kaunas Kowno Gothic brick facade 64 MP architectural pencil drawing (Kaunas 1840, Polona BJ Graf. I.R. 1092)",
+			"description_en": "1840 Kaunas 63.5-megapixel architectural pencil drawing documenting the Late Gothic flamboyant brick gable facade of the House of Perkūnas in Kaunas, Lithuania; Jagiellonian Library.",
+			"categories": [
+				"House of Perkūnas",
+				"1840s drawings",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Anonymous (Kaunas, 1840)",
+			"date_override": "1840",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Waleria Stokowska - Landscape with rustic wooden house on stilts 97 MP pencil drawing (1845, Polona R.524-II)",
+			"description_en": "1845 97.1-megapixel finely shaded Romantic pencil landscape drawing depicting a rustic timber hillside house on stilts, by Polish artist Waleria Stokowska (1830–1908); National Library of Poland.",
+			"categories": [
+				"1845 drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1845"
+		},
+		{
+			"seq": 23,
+			"stem": "Gaetano Zancon after Pietro Marchioretto - Italian river landscape with stone cottage 58 MP hand-colored etching (ca. 1807, Polona G.64837-I)",
+			"description_en": "Ca. 1807 57.8-megapixel hand-colored Venetian picturesque landscape etching depicting an Italian countryside road, bridge, and cottage beneath trees, engraved by Gaetano Zancon (1771–1816) after Pietro Marchioretto (1761–1828); National Library of Poland.",
+			"categories": [
+				"1800s prints",
+				"Landscapes of Italy in art",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1807"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of a bearded gentleman seated in profile (Warsaw 1860-1865, Polona F.2661-W)",
+			"description_en": "1860–1865 Warsaw studio carte-de-visite albumen portrait of an unidentified bearded gentleman seated beside a carved table, from the Józef Ignacy Kraszewski collection, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860-1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen vignette portrait of a bearded gentleman resting chin on hand (Warsaw 1860-1865, Polona F.2669-W)",
+			"description_en": "1860–1865 Warsaw studio carte-de-visite albumen vignette portrait of an unidentified bearded gentleman from the Józef Ignacy Kraszewski collection, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860-1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of a lady from the Stadnicki family circle (Warsaw ca. 1865, Polona F.15111)",
+			"description_en": "Ca. 1865 Warsaw studio carte-de-visite albumen standing portrait of a lady in dark coat and hat from the Stadnicki family circle (Radawiec Wielki / Osmolice), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 14 No. 354 11 April 1872 front page with Burza storm landscape wood engraving 23 MP (Warsaw Salomon Lewental 1872, Polona mf. Klosy 1872-354)",
+			"description_en": "11 April 1872 Warsaw 22.6-megapixel front page of the Polish illustrated literary weekly \"Kłosy\" (Vol. 14, No. 354, published by Salomon Lewental), featuring the dramatic landscape wood engraving \"Burza\" (Storm); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1872)",
+			"date_override": "11 April 1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 14 No. 363 13 June 1872 front page with nocturnal Gothic gateway wood engraving 23 MP (Warsaw Salomon Lewental 1872, Polona mf. Klosy 1872-363)",
+			"description_en": "13 June 1872 Warsaw 22.9-megapixel front page of the Polish illustrated literary weekly \"Kłosy\" (Vol. 14, No. 363, published by Salomon Lewental), featuring a romantic nocturnal wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1872)",
+			"date_override": "13 June 1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Robert Schumann - Lieder und Gesange Frulingsnacht Op. 39 No. 12 Gustav Heinze edition 22 MP title page (Leipzig 1858, Polona Mus.III.88.161)",
+			"description_en": "1858 Leipzig 22.4-megapixel lithographic title page (published by Gustav Heinze) for Robert Schumann's (1810–1856) \"Lieder und Gesänge mit Pianofortebegleitung\" including \"Frühlingsnacht\" from Liederkreis, Op. 39 No. 12; National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 34,
+			"stem": "Felix Mendelssohn - Kirchenmusik Op. 23 No. 1 Aus tiefer Noth Soprano vocal score opening page (Braunschweig Henry Litolff 1874-1879, Polona Mus.II.27.623)",
+			"description_en": "1874–1879 Braunschweig engraved vocal score opening page (published by Henry Litolff) for Felix Mendelssohn-Bartholdy's (1809–1847) \"Kirchenmusik, Op. 23: No. 1 Aus tiefer Noth schrei' ich zu dir\"; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Felix Mendelssohn",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1874-1879"
+		},
+		{
+			"seq": 35,
+			"stem": "Felix Mendelssohn - Andante cantabile and Presto agitato for the Pianoforte London Novello Ewer 22 MP title page (London ca. 1870, Polona Mus.III.145.883)",
+			"description_en": "Ca. 1870 London 21.8-megapixel calligraphic lithographic title page (published by Novello, Ewer & Co.) for Felix Mendelssohn-Bartholdy's (1809–1847) \"Andante cantabile and Presto agitato\" in B major (WoO 6); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Johann Sebastian Bach arranged by Sara Heinze - Auserlesene Stucke aus den Violin und Violoncell Solo-Sonaten C. F. Peters 25 MP title page (Leipzig ca. 1880, Polona Mus.III.144.712)",
+			"description_en": "Ca. 1880 Leipzig 24.5-megapixel printed title page (published by C. F. Peters) for Johann Sebastian Bach's (1685–1750) \"Auserlesene Stücke aus den Violin- und Violoncell-Solo-Sonaten\" arranged for piano by Sara Heinze (1836–1901); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Johann Sebastian Bach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Johann Sebastian Bach arranged by Camille Saint-Saens - Gavotte Le Salon Warsaw red-printed title page (Warsaw Ferdynand Hosick ca. 1880, Polona Mus.III.109.534)",
+			"description_en": "Ca. 1880 Warsaw red-printed lithographic series title page (\"Le Salon\", published by Ferdynand Hösick) for Johann Sebastian Bach's (1685–1750) \"Gavotte\" arranged for piano by Camille Saint-Saëns (1835–1921); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Johann Sebastian Bach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Liszt with introduction by Richard Pohl - Eine Symphonie zu Dantes Divina Commedia Dante Symphony Breitkopf and Hartel opening leaf (Leipzig 1859, Polona Mus.II.28.189)",
+			"description_en": "1859 Leipzig lifetime printed introduction leaf (written by Richard Pohl, published by Breitkopf & Härtel) from the first edition of Franz Liszt's (1811–1886) \"Eine Symphonie zu Dante's Divina Commedia\" (Dante Symphony, S. 109); National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Franz Liszt",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 39,
+			"stem": "Franz Liszt after Gioachino Rossini - Soirees musicales No. 2 La regata Veneziana Schott decorative lithographic cover (Mainz ca. 1880, Polona Mus.III.92.965)",
+			"description_en": "Ca. 1880 Mainz decorative Art-Nouveau-era botanical lithographic cover (published by B. Schott's Söhne) for Franz Liszt's (1811–1886) \"Soirées musicales de Rossini: No. 2 La regata Veneziana\" (S. 424/2); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
