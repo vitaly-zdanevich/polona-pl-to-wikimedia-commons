@@ -1,0 +1,299 @@
+{
+	"batch": 146,
+	"summary_title": "Add Polona Batch 146 manifest and receipts",
+	"summary_body": "Includes six 1474-1556 incunabula and Renaissance prints (1525 Krakow Hieronim Wietor Johann Eck Enchiridion locorum communium woodcut border in Jagiellonian Library, 1529 Haguenau Alcuin In Genesim quaestiones woodcut title, 1556 Venice Benedetto Vittori Commentaria in Hippocratis Aphorismos, 1474 Augsburg Monastery of SS. Ulrich & Afra Vincent of Beauvais Speculum historiale, 1475 Strasbourg 29 MP Giovanni d'Andrea Additiones, ca. 1500 Paris Jean Petit Speculum sapientiae dual woodcut title), six 12-37 MP artworks and prints highlighted by ca. 1862 26 MP Jan Matejko pencil drawing Jan Kochanowski mourning Urszula, 1841 Vilnius Adolf Piwarski portrait of Franciszek Smuglewicz, 1844 37 MP Jan Feliks Piwarski portrait of Pawel Gluszynski and 1841 D J, 1631 Jacques Callot Saint Thomas, and 1646 32 MP Matthaus Merian Hofheim & Klingenberg, four 1872 Wikidata-linked Tygodnik Illustrowany front pages, and seven 1834-1885 scores by Pablo de Sarasate (1883 Serenade andalouse Op. 28, 1885 Ballade Op. 31), Henri Vieuxtemps (Op. 35 No. 3), Friedrich von Flotow (1846 Warsaw Alessandro Stradella Zeszyt 2), Charles-Auguste de Beriot (Op. 2), Friedrich Berr (1834 Herold Le Pre aux clercs), and Frederic Chopin (ca. 1875 Klindworth Op. 12 Variations brillantes).",
+	"creator_death_years": {
+		"Eck, Johann (1486-1543)": 1543,
+		"Vittori, Benedetto (1481-1561). Autor": 1561,
+		"Alcuin (735-804)": 804,
+		"Wincenty z Beauvais (ok. 1190-1264) Autor": 1264,
+		"Giovanni d'Andrea (ok. 1270-1348) Autor": 1348,
+		"Cirillus Episcopus": 1300,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Piwarski, Adolf (1817-1870)": 1870,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Matejko, Jan (1838-1893)": 1893,
+		"Merian, Matthäus (1593-1650)": 1650,
+		"Vieuxtemps, Henri (1820-1881). Kompozytor": 1881,
+		"Flotow, Friedrich von (1812-1883)": 1883,
+		"Sarasate, Pablo de (1844-1908)": 1908,
+		"Bériot, Charles de (1802-1870)": 1870,
+		"Berr, Friedrich (1794-1838)": 1838,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Eck - Enchiridion locorum communium adversus Lutheranos woodcut border title page (Krakow Hieronim Wietor 1525, Polona BJ St. Dr. Cim. 386)",
+			"description_en": "1525 Kraków Renaissance title page with architectural woodcut border of \"Enchiridion locorum communium aduersus Lutheranos\" by German Catholic theologian Johann Eck (1486–1543), printed by Hieronim Wietor; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1525 books",
+				"Johannes Eck",
+				"16th-century woodcuts",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1525"
+		},
+		{
+			"seq": 2,
+			"stem": "Benedetto Vittori - Commentaria in Hippocratis Aphorismos title page (Venice Vincenzo Valgrisi 1556, Polona SD Z.A.80)",
+			"description_en": "1556 Venice Renaissance title page with printer's device of \"Benedicti Victorii Fauentini Commentaria in Hippocratis Aphorismos nunc primum in lucem edita\" by Italian physician Benedetto Vittori of Faenza (1481–1561), printed at the Officina Erasmiana of Vincenzo Valgrisi; National Library of Poland.",
+			"categories": [
+				"1556 books",
+				"National Library of Poland"
+			],
+			"date_override": "1556"
+		},
+		{
+			"seq": 3,
+			"stem": "Alcuin - In Genesim quaestiones Renaissance woodcut title page (Haguenau Johann Setzer 1529, Polona SD XVI.O.2300 adl.)",
+			"description_en": "March 1529 Haguenau Renaissance title page with decorative woodcut frame of \"D. Albini Caroli illius Magni olim praeceptoris in Genesim quaestiones\" by Carolingian scholar Alcuin of York (ca. 735–804), edited by Menrad Molther and printed by Johann Setzer; National Library of Poland.",
+			"categories": [
+				"1529 books",
+				"Alcuin",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1529-03"
+		},
+		{
+			"seq": 4,
+			"stem": "Vincent of Beauvais - Speculum historiale 21 MP incunabulum leaf (Augsburg Monastery of Saints Ulrich and Afra 1474, Polona mf. 76386)",
+			"description_en": "1474 Augsburg 20.5-megapixel early folio incunabulum leaf of \"Speculum historiale\" by Vincent of Beauvais (ca. 1190–1264), printed at the Benedictine Monastery of Saints Ulrich and Afra in Augsburg; National Library of Poland.",
+			"categories": [
+				"1474 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1474"
+		},
+		{
+			"seq": 5,
+			"stem": "Giovanni d'Andrea - Additiones ad Durantis Speculum iudiciale 29 MP incunabulum leaf (Strasbourg Georg Husner before 1475, Polona SD Inc.F.1627)",
+			"description_en": "Before 25 March 1475 Strasbourg 29.4-megapixel early folio incunabulum leaf of \"Additiones ad Durantis Speculum iudiciale\" by Italian canon lawyer Giovanni d'Andrea (ca. 1270–1348), printed by Georg Husner; National Library of Poland.",
+			"categories": [
+				"1475 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1475"
+		},
+		{
+			"seq": 7,
+			"stem": "Pseudo-Cyril - Speculum sapientiae dual woodcut incunabulum title page (Paris Jean Petit ca. 1500, Polona 7359-7362 I 2)",
+			"description_en": "Ca. 1500 Paris incunabulum opening spread with dual woodcuts of \"Speculum sapientiae : Alias quadripartitus apologieticus vocatus\" (medieval Latin fable collection attributed to Bishop Cyril / Pseudo-Cyril), published by Jean Petit I; Franciscan Library.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"15th-century woodcuts"
+			],
+			"author_override": "Attributed to Cyril (Pseudo-Cyril, medieval fabulist)",
+			"date_override": "1500",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Jan Feliks Piwarski - Portrait monogrammed D J zincograph (Warsaw 1841, Polona G.10056)",
+			"description_en": "1841 Warsaw 13.1-megapixel zincographic portrait inscribed \"D J\" by Polish graphic artist Jan Feliks Piwarski (1794–1859), printed at Cynkografia Banku Polskiego; National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"1841 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 9,
+			"stem": "Adolf Piwarski - Portrait of painter Franciszek Smuglewicz 24 MP lithograph (Vilnius Jozef Ozieblowski 1841, Polona G.63882 I)",
+			"description_en": "1841 Vilnius 24.0-megapixel lithographic portrait of Polish-Lithuanian neoclassical painter Franciszek Smuglewicz (1745–1807) by Adolf Piwarski (1817–1870), printed at Józef Oziębłowski's lithographic workshop in Vilnius; National Library of Poland.",
+			"categories": [
+				"Adolf Piwarski",
+				"Franciszek Smuglewicz",
+				"1841 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 11,
+			"stem": "Jacques Callot - Saint Thomas from Les Grands Apotres etching (Paris Israel Henriet 1631, Polona G.2477 Sz.)",
+			"description_en": "1631 Paris 12.4-megapixel etching depicting Saint Thomas the Apostle from the series \"Les Grands Apôtres\" by Lorraine master printmaker Jacques Callot (1592–1635), published by Israël Henriet; National Library of Poland.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"1631 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1631"
+		},
+		{
+			"seq": 12,
+			"stem": "Jan Matejko - Jan Kochanowski mourning the loss of Urszula 26 MP pencil drawing (ca. 1862, Polona R.1675)",
+			"description_en": "Ca. 1862 26.0-megapixel original pencil drawing \"Jan Kochanowski po stracie Urszuli\" depicting Polish Renaissance poet Jan Kochanowski grieving over his young daughter Urszula (study related to the famous 1862 painting), by Jan Matejko (1838–1893); National Library of Poland.",
+			"categories": [
+				"Drawings by Jan Matejko",
+				"Jan Kochanowski",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 13,
+			"stem": "Jan Feliks Piwarski - Portrait of Pawel Gluszynski 37 MP zincograph (Warsaw 1844, Polona G.9839 III)",
+			"description_en": "1844 Warsaw 37.0-megapixel zincographic portrait of Paweł Głuszyński by Jan Feliks Piwarski (1794–1859), printed at Cynkografia Banku Polskiego; National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"1844 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 15,
+			"stem": "Matthaus Merian - Views of Hofheim and Klingenberg 32 MP Topographia engraving (1646, Polona G.67615 I)",
+			"description_en": "1646 32.3-megapixel copperplate engraving showing twin panoramic views of Hofheim and Klingenberg am Main from \"Topographia Germaniae\", by Matthäus Merian (1593–1650); National Library of Poland.",
+			"categories": [
+				"Engravings by Matthäus Merian",
+				"Hofheim am Taunus",
+				"Klingenberg am Main",
+				"1646 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1646"
+		},
+		{
+			"seq": 18,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 10 No. 251 19 October 1872 front page (Warsaw Jozef Unger 1872, Polona mf. 33070-251)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 10, No. 251 (19 October 1872), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1872-10-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 10 No. 257 30 November 1872 front page (Warsaw Jozef Unger 1872, Polona mf. 33070-257)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 10, No. 257 (30 November 1872), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1872-11-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 9 No. 229 18 May 1872 front page (Warsaw Jozef Unger 1872, Polona mf. 33069-229)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 9, No. 229 (18 May 1872), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1872-05-18",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 9 No. 230 25 May 1872 front page (Warsaw Jozef Unger 1872, Polona mf. 33069-230)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 9, No. 230 (25 May 1872), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1872-05-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Henri Vieuxtemps - Six Morceaux de salon No. 3 Romance-Sicilienne Op. 35 29 MP sheet music title page (Philadelphia J. Schuberth ca. 1880, Polona Mus.III.121.146 3)",
+			"description_en": "Ca. 1880 28.7-megapixel sheet music title page of \"Six Morceaux de salon pour violon avec piano, No. 3: Romance-Sicilienne, op. 35\" by Henri Vieuxtemps (1820–1881), published by J. Schuberth & Co.; National Library of Poland.",
+			"categories": [
+				"Henri Vieuxtemps",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Friedrich von Flotow - Alessandro Stradella Polish vocal selections Book 2 28 MP sheet music title page (Warsaw Ignacy Klukowski 1846, Polona Mus.II.22.518 Cim.)",
+			"description_en": "1846 Warsaw 27.9-megapixel lithographed sheet music title page of \"Wybór śpiewów z opery Alessandro Stradella z towarzyszeniem fortepianu, Zeszyt 2-gi, No. 4\" by Friedrich von Flotow (1812–1883), arranged by Tomasz Napoleon Nidecki and published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Friedrich von Flotow",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 24,
+			"stem": "Pablo de Sarasate - Serenade andalouse Op. 28 violin and piano sheet music title page (Berlin N. Simrock 1883, Polona Mus.III.96.074)",
+			"description_en": "1883 Berlin first edition sheet music title page of \"Sérénade andalouse pour violon avec accompagnement de piano, oeuv. 28\" by Spanish virtuoso violinist and composer Pablo de Sarasate (1844–1908), published by N. Simrock; National Library of Poland.",
+			"categories": [
+				"Pablo de Sarasate",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1883"
+		},
+		{
+			"seq": 25,
+			"stem": "Charles-Auguste de Beriot - Air varie Op. 2 violin sheet music title page (Mainz B. Schott ca. 1870, Polona Mus.III.76.088)",
+			"description_en": "Ca. 1870 Mainz 22.0-megapixel sheet music title page of \"Air varié pour le violon avec accompagnement d'orchestre ou de quatuor ou de piano, op. 2\" by Belgian violinist and composer Charles-Auguste de Bériot (1802–1870), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Charles-Auguste de Bériot",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Friedrich Berr after Ferdinand Herold - 12e fantaisie on Le Pre aux clercs for piano and clarinet title page (Mainz B. Schott 1833-1834, Polona Mus.III.99.392 Cim.)",
+			"description_en": "1833–1834 Mainz engraved sheet music title page of \"12e fantaisie pour piano et clarinette sur les motifs du Pré aux clercs de F. Hérold\" by clarinetist Friedrich Berr (1794–1838) and Alexandre Fessy on themes by Ferdinand Hérold (1791–1833), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Ferdinand Hérold",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1833-1834"
+		},
+		{
+			"seq": 27,
+			"stem": "Frederic Chopin - Variations brillantes Op. 12 on Je vends des scapulaires opening music page (Berlin Bote & Bock ca. 1875, Polona BJ Muz. 10475 III 2)",
+			"description_en": "Ca. 1875 Berlin & Moscow engraved sheet music opening page of \"Variations brillantes sur le Rondeau favori 'Je vends des scapulaires' de Ludovic, de Hérold et Halévy, Op. 12\" by Frédéric Chopin (1810–1849), edited by Karl Klindworth (1830–1916); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Pablo de Sarasate - Ballade Op. 31 violin and piano sheet music title page (Paris Durand Schoenewerk 1885, Polona Mus.III.162.541)",
+			"description_en": "1885 Paris 22.4-megapixel first edition sheet music title page of \"Ballade pour violon avec accompagnement de piano, op. 31\" by Pablo de Sarasate (1844–1908), published by Durand, Schœnewerk & Cie; National Library of Poland.",
+			"categories": [
+				"Pablo de Sarasate",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		}
+	]
+}
