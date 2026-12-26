@@ -1,0 +1,321 @@
+{
+	"batch": 147,
+	"summary_title": "Add Polona Batch 147 manifest and receipts",
+	"summary_body": "Includes four 1474-1532 incunabula and Polish Renaissance woodcuts highlighted by 1532 Krakow Florian Ungler Szymon z Lowicza Enchiridion chiromantie palmistry woodcut title, 1519 Krakow Jan Haller 32 MP Mikolaj z Blonia Tractatus sacerdotalis de sacramentis woodcut title, 1499 Venice 20 MP Pomponio Leto Romanae historiae compendium (Jagiellonian Library), and 1474 Nuremberg St. Thomas Aquinas Quaestiones de duodecim quodlibet, four 21-163 MP Sanson/Jaillot/Rossi maps (163 MP 1666 Nicolas Sanson Minsk & Mscislaw Belarus, 154 MP 1688 Rome Giovanni Giacomo Rossi Stati della Corona di Polonia, 1685 Jaillot Poland, 1708-1710 Sanson Poland), five prints by Jacques Callot (Les Mysteres de la Passion), Jean-Pierre Norblin (1777 Shepherd boy, 1781 Rat-poison vendor, 1776 Smiling Jew), and Jan Feliks Piwarski (1836 L. Lempicki), six verso-verified archival portraits and Venice views (27 MP ca. 1863 Etienne Carjat portrait of Mieczyslaw Kwilecki, 16 MP ca. 1870 Nadar portrait of neurologist Guillaume-Benjamin Duchenne de Boulogne, ca. 1865 Pierre-Louis Pierson portrait of Prince Witold Czartoryski, and three ca. 1865 Carlo Ponti Venice photographs of Piazza San Marco, San Giorgio Maggiore, and Doge's Palace), and six 1846-1882 scores by Robert Schumann (1860 Das Gluck von Edenhall), Domenico Scarlatti / Rudolf Strobl (1882 Warsaw Sonata), Charles-Auguste de Beriot & Edward Wolff (1846 Op. 50), and Friedrich von Flotow (1846 Alessandro Stradella Zeszyt 3, ca. 1850 & ca. 1880 Marta).",
+	"creator_death_years": {
+		"Laetus Pomponius, Julius (1428-1497)": 1497,
+		"Szymon z Łowicza (ok. 1512-1554) Autor": 1554,
+		"Nicolaus de Błonie": 1450,
+		"Tomasz z Akwinu (święty ; 1225-1274) Autor": 1274,
+		"Sanson, Nicolas (1626?-1648)": 1648,
+		"Sanson, Guillaume (1633-1703)": 1703,
+		"Sanson, Nicolas (1600-1667). Autor": 1667,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Carjat, Étienne (1828-1906)": 1906,
+		"Ponti, Carlo (1820-1893)": 1893,
+		"Nadar (1820-1910). Fotografie": 1910,
+		"Pierson, Louis (1822-1913)": 1913,
+		"Schumann, Robert (1810-1856)": 1856,
+		"Scarlatti, Domenico (1685-1757) Kompozytor": 1757,
+		"Bériot, Charles de (1802-1870)": 1870,
+		"Flotow, Friedrich von (1812-1883)": 1883
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pomponio Leto - Romanae historiae compendium 20 MP incunabulum leaf (Venice Bernardino Vitali 1499, Polona BJ St. Dr. Inc. 186)",
+			"description_en": "1499 Venice 19.9-megapixel incunabulum opening leaf of \"Romanae historiae compendium\" by Italian humanist Julius Pomponius Laetus (Pomponio Leto, 1428–1497), with biographical preface by Marcantonio Sabellico, printed by Bernardino Vitali; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"Pomponio Leto",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1499"
+		},
+		{
+			"seq": 2,
+			"stem": "Szymon z Lowicza - Enchiridion chiromantie compendiosum palmistry woodcut title page (Krakow Florian Ungler 1532, Polona mf. B752)",
+			"description_en": "1532 Kraków Polish Renaissance title page featuring an anatomical palmistry hand woodcut for \"Enchiridion chiromantie compendiosum\" by Polish physician and botanist Szymon z Łowicza (ca. 1512–1538/1554), printed by Florian Ungler; National Library of Poland.",
+			"categories": [
+				"1532 books",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1532"
+		},
+		{
+			"seq": 6,
+			"stem": "Mikolaj z Blonia - Tractatus sacerdotalis de sacramentis 32 MP Renaissance woodcut title page (Krakow Jan Haller 1519, Polona Inc.255.II adl.)",
+			"description_en": "1519 Kraków 32.3-megapixel Polish Renaissance title page with woodcut border of \"Tractatus sacerdotalis de sacramentis\" by Polish medieval canonist and theologian Mikołaj z Błonia (Nicolaus de Błonie, fl. 1414–1438), printed by Jan Haller; Franciscan Library.",
+			"categories": [
+				"1519 books",
+				"16th-century woodcuts"
+			],
+			"author_override": "Mikołaj z Błonia (Nicolaus de Błonie, fl. 1414–1438)",
+			"date_override": "1519",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Saint Thomas Aquinas - Quaestiones de duodecim quodlibet incunabulum leaf (Nuremberg Johann Sensenschmidt and Andreas Frisner 1474, Polona mf. 91625)",
+			"description_en": "15 April 1474 Nuremberg early incunabulum leaf of \"Quaestiones de duodecim quodlibet\" by Saint Thomas Aquinas (1225–1274), printed by Johann Sensenschmidt and Andreas Frisner; National Library of Poland.",
+			"categories": [
+				"1474 books",
+				"Incunabula",
+				"Thomas Aquinas",
+				"National Library of Poland"
+			],
+			"date_override": "1474-04-15"
+		},
+		{
+			"seq": 9,
+			"stem": "Nicolas Sanson - Estats de la Couronne de Pologne 41 MP map engraved by Anthoni de Winter (1708-1710, Polona ZZK 14 657)",
+			"description_en": "1708–1710 41.1-megapixel engraved map \"Estats de la Couronne de Pologne\" after Nicolas Sanson, engraved by Dutch cartographic engraver Anthoni de Winter (1653–ca. 1707); National Library of Poland.",
+			"categories": [
+				"1700s maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1708-1710"
+		},
+		{
+			"seq": 10,
+			"stem": "Guillaume Sanson and Alexis-Hubert Jaillot - Estats de Pologne subdivises suivant l'estendue des palatinats map (Paris 1685, Polona ZZK 14 787)",
+			"description_en": "1685 Paris 21.3-megapixel engraved map \"Estats de Pologne subdivisés suivant l'estendue des palatinats\" by Guillaume Sanson (1633–1703), published by Alexis-Hubert Jaillot and engraved by François Chauveau; National Library of Poland.",
+			"categories": [
+				"1685 maps",
+				"Maps by Guillaume Sanson",
+				"Maps by Alexis-Hubert Jaillot",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1685"
+		},
+		{
+			"seq": 11,
+			"stem": "Guillaume Sanson and Giovanni Giacomo Rossi - Stati della Corona di Polonia 154 MP Italian map (Rome 1688, Polona ZZK 13 994)",
+			"description_en": "1688 Rome 153.5-megapixel hand-colored engraved Italian map \"Stati della Corona di Polonia : divisa nelle sue principali provincie, e palatinati\" after Guillaume Sanson (1633–1703), published by Giovanni Giacomo De Rossi and engraved by Giorgio Widman; National Library of Poland.",
+			"categories": [
+				"1688 maps",
+				"Maps by Guillaume Sanson",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1688"
+		},
+		{
+			"seq": 12,
+			"stem": "Nicolas Sanson - Partie de Lithuanie Palatinates of Minsk and Mscislaw 163 MP map of Belarus (Paris Pierre Mariette 1666, Polona ZZK 14 620)",
+			"description_en": "1666 Paris 162.6-megapixel hand-colored engraved map \"Partie de Lithuanie ou sont en partie les palatinats de Minsk, et Mseislaw : et les Seign.ries ou terres de Rohaczow, Rzeczyca\" depicting eastern Belarus and the Grand Duchy of Lithuania, by Nicolas Sanson (1600–1667), engraved by Abraham Peyrounin and published by Pierre Mariette; National Library of Poland.",
+			"categories": [
+				"1666 maps",
+				"Maps by Nicolas Sanson",
+				"Old maps of Belarus",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1666"
+		},
+		{
+			"seq": 16,
+			"stem": "Jacques Callot - Les Mysteres de la Passion Scene 6 Christ Falling Under the Cross etching (1629-1631, Polona G.2363 Sz.)",
+			"description_en": "1629–1631 miniature etching \"Les Mystères de la Passion\", Scene 6 (Christ Falling Under the Cross), by Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"1630s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1629-1631"
+		},
+		{
+			"seq": 20,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Shepherd boy 25 MP etching (1777, Polona G.66824)",
+			"description_en": "1777 24.6-megapixel pastoral etching \"Pastuszek\" (Shepherd Boy) by Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1777 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 21,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Rat-poison vendor etching (1781, Polona G.67033)",
+			"description_en": "1781 genre etching \"Przekupień trucizny na szczury większy\" (Rat-poison vendor) by Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1781 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1781"
+		},
+		{
+			"seq": 22,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Smiling Jew character etching (1776, Polona G.67028)",
+			"description_en": "1776 character study etching \"Uśmiechnięty Żyd\" by Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1776 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Feliks Piwarski - Portrait of L. Lempicki print (1836, Polona G.348)",
+			"description_en": "1836 15.4-megapixel portrait print titled \"L. Łempicki\" by Polish artist Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"1836 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 24,
+			"stem": "Etienne Carjat - Portrait of Mieczyslaw Kwilecki 27 MP archival photograph (Paris ca. 1863, Polona F.88350 W)",
+			"description_en": "Ca. 1863 Paris 26.6-megapixel verso-verified albumen carte-de-visite portrait of Polish landowner and politician Mieczysław Kwilecki (1833–1918) by French portrait photographer Étienne Carjat (1828–1906); National Library of Poland.",
+			"categories": [
+				"Photographs by Étienne Carjat",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Carlo Ponti - Piazza San Marco Venice archival photograph (ca. 1865, Polona F.80738 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph of Piazza San Marco in Venice by pioneering Italian photographer Carlo Ponti (ca. 1823–1893); National Library of Poland.",
+			"categories": [
+				"Photographs by Carlo Ponti",
+				"Piazza San Marco",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Carlo Ponti - Isola di San Giorgio Maggiore Venice archival photograph (ca. 1865, Polona F.80737 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph of the island and Basilica of San Giorgio Maggiore in Venice by Carlo Ponti (ca. 1823–1893); National Library of Poland.",
+			"categories": [
+				"Photographs by Carlo Ponti",
+				"San Giorgio Maggiore",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Carlo Ponti - Palazzo Ducale Doge's Palace Venice archival photograph (ca. 1865, Polona F.80747 W)",
+			"description_en": "Ca. 1865 verso-verified archival albumen photograph of the Doge's Palace (Palazzo Ducale) in Venice by Carlo Ponti (ca. 1823–1893); National Library of Poland.",
+			"categories": [
+				"Photographs by Carlo Ponti",
+				"Doge's Palace (Venice)",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Nadar - Portrait of French neurologist Guillaume-Benjamin Duchenne de Boulogne 16 MP photograph (Paris ca. 1870, Polona F.40181 W)",
+			"description_en": "Ca. 1870 Paris 16.4-megapixel verso-verified albumen portrait photograph of pioneering French neurologist Guillaume-Benjamin Duchenne de Boulogne (1806–1875) by Nadar (Gaspard-Félix Tournachon, 1820–1910); National Library of Poland.",
+			"categories": [
+				"Photographs by Nadar",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Mayer and Pierson - Portrait of Prince Witold Czartoryski archival photograph (Paris 1864-1865, Polona F.2877)",
+			"description_en": "1864–1865 Paris verso-verified albumen carte-de-visite portrait of Polish nobleman Prince Witold Czartoryski (1822–1865) by studio Mayer & Pierson (Pierre-Louis Pierson, 1822–1913, and Léopold-Ernest Mayer, 1822–1895); National Library of Poland.",
+			"categories": [
+				"Photographs by Pierre Louis Pierson",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1864-1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Robert Schumann - Das Gluck von Edenhall Ballade Op. 143 23 MP sheet music title page (Winterthur Rieter-Biedermann 1860, Polona Mus.III.146.570)",
+			"description_en": "1860 Winterthur 22.5-megapixel first edition sheet music title page of \"Das Glück von Edenhall : Ballade nach L. Uhland bearb. von R. Hasenclever : für Männerstimmen, Soli u. Chor, mit Begleitung des Orchesters\" (Op. 143) by Robert Schumann (1810–1856), published by J. Rieter-Biedermann; National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Domenico Scarlatti ed. Rudolf Strobl - Sonata 22 MP Warsaw sheet music title page (Warsaw Louis Polak 1882, Polona Mus.III.95.720)",
+			"description_en": "1882 Warsaw 21.7-megapixel sheet music title page of \"Sonata\" by Baroque composer Domenico Scarlatti (1685–1757), edited by pianist Rudolf Strobl (1831–1915) and published by Louis Polak; National Library of Poland.",
+			"categories": [
+				"Domenico Scarlatti",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 33,
+			"stem": "Charles-Auguste de Beriot and Edward Wolff - La soiree Deux duos concertants Op. 50 No. 2 30 MP sheet music title page (Mainz B. Schott 1846, Polona Mus.III.163.526)",
+			"description_en": "1846 Mainz 29.7-megapixel sheet music title page of \"La soirée : deux duos concertants pour piano et violon, op. 50, No. 2 Impromptu\" by Charles-Auguste de Bériot (1802–1870) and Polish pianist-composer Edward Wolff (1816–1880), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Charles-Auguste de Bériot",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 34,
+			"stem": "Friedrich von Flotow - Alessandro Stradella Polish vocal selections Book 3 sheet music title page (Warsaw Ignacy Klukowski 1846, Polona Mus.III.111.029 3 Cim.)",
+			"description_en": "1846 Warsaw lithographed sheet music title page of \"Wybór śpiewów z opery Alessandro Stradella z towarzyszeniem fortepianu, Zeszyt 3-ci, No. 5 Wstęp i hymn\" by Friedrich von Flotow (1812–1883), arranged by Tomasz Napoleon Nidecki and published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Friedrich von Flotow",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 36,
+			"stem": "Friedrich von Flotow - Szesc spiewow z opery Marta Polish sheet music title page (Warsaw Ignacy Klukowski ca. 1850, Polona Mus.III.111.030 Cim.)",
+			"description_en": "Ca. 1850 Warsaw early Polish lithographed sheet music title page of \"Sześć śpiewów z opery Marta z towarzyszeniem fortepianu\" by Friedrich von Flotow (1812–1883), translated by Jan Tomasz Seweryn Jasiński (1806–1879) and published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Friedrich von Flotow",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 37,
+			"stem": "Friedrich von Flotow - Martha No. 3 Tak od pierwszych dni rozwoju opening music page (Warsaw Gebethner i Wolff ca. 1880, Polona Mus.III.104.244)",
+			"description_en": "Ca. 1880 Warsaw engraved sheet music opening page of \"Martha, No. 3: Tak od pierwszych dni rozwoju\" (Polish vocal edition of \"Ach! so fromm\" / \"M'appari tutt'amor\") by Friedrich von Flotow (1812–1883), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Friedrich von Flotow",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "1880"
+		}
+	]
+}
