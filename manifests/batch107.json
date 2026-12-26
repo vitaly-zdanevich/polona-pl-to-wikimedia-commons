@@ -1,0 +1,439 @@
+{
+	"batch": 107,
+	"summary_title": "Add Polona Batch 107 manifest and receipts",
+	"summary_body": "Includes 1548 Krakow Pedro Ruiz de Moros (Piotr Roizjusz) Historia funebris for King Sigismund I with Polish Eagle woodcut, 1542 Basel Bassiano Landi De humana historia, 1550 Old Polish Alexander Romance (Krakow Helena Unglerowa), 1530 Strasbourg Gerard Geldenhouwer Historia Batavica, 1478 Augsburg German Alexander Romance incunabulum, 1510 Paris Justin Historia (Jagiellonian Library), 1511 Paris Josse Bade Pseudo-Hegesippus Historia de bello Iudaico, four 169-189 MP 1635-1735 master maps by Matthaus Seutter (185 MP Gdansk plan and skyline), Willem and Joan Blaeu (1635 Brandenburg/Pomerania, 1663 189 MP Dwina Fluvius / Daugava), and Johann Christoph Homann (182 MP Saxony/Magdeburg), two 63-114 MP Bartolomeo Francesco Rastrelli Winter Palace architectural drawings, 1670 Israel Silvestre Tuileries, 1806 Jean Duplessi-Bertaux Battle of Arcole, pre-1850 40 MP Konigsberg Castle across Schlossteich, 114 MP Wilanow Palace facade, 1837 Karol Auer Pidhirtsi Castle, five verso-verified 1860-1870 Karol Beyer portraits (Andrzej Zamoyski, painter Karol Marconi, conductor Hans von Bulow at the piano, Walentyna and Kazimierz Brzezinski, Joanna Mniewska), three 22-23 MP 1872 Klosy issues (Wikidata-linked), and seven 1841-1880 Liszt and Schubert Warsaw/Leipzig editions.",
+	"creator_death_years": {
+		"Ruiz de Moros, Pedro (ok. 1506-1571)": 1571,
+		"Noviomagus, Gerardus (1482-1542)": 1542,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Silvestre, Israël (1621-1691) Rytownik": 1691,
+		"Duplessi Bertaux, Jean (1747-1819). Rytownik": 1819,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Schubert, Franz (1797-1828)": 1828,
+		"Schubert, Camille (1810-1889)": 1889
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pedro Ruiz de Moros Piotr Roizjusz - Historia funebris in obitu divi Sigismundi Sarmatiarum regis with Polish Eagle woodcut title page (Krakow Helena Unglerowa 1 August 1548, Polona SD XVI.Qu.967 adl.)",
+			"description_en": "1 August 1548 Kraków Renaissance printed title page (printed by Helena Unglerowa) with crowned Polish Eagle woodcut of Spanish-Polish royal jurist and poet Pedro Ruiz de Moros / Piotr Roizjusz's (ca. 1506–1571) funeral elegy \"Historia funebris in obitu divi Sigismundi Sarmatiarum regis\" upon the death of King Sigismund I the Old; National Library of Poland.",
+			"categories": [
+				"1548 books",
+				"Sigismund I of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1 August 1548"
+		},
+		{
+			"seq": 2,
+			"stem": "Bassiano Landi - De humana historia vel singularum hominis partium cognitione Renaissance anatomy title page (Basel Johannes Oporinus March 1542, Polona SD XVI.O.4646 adl.)",
+			"description_en": "March 1542 Basel Renaissance printed title page (printed by Johannes Oporinus) of Paduan medical professor Bassiano Landi's anatomical treatise \"De humana historia vel singularum hominis partium cognitione libri duo\"; National Library of Poland.",
+			"categories": [
+				"1542 books",
+				"History of anatomy",
+				"National Library of Poland"
+			],
+			"author_override": "Bassiano Landi (printed by Johannes Oporinus, 1542)",
+			"date_override": "March 1542",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Historia o ziwocie y znamienitich sprawach Alexandra Wielkiego Old Polish Alexander Romance Renaissance woodcut border title page (Krakow Helena Unglerowa 1550, Polona SD XVI.O.109)",
+			"description_en": "1550 Kraków 10.3-megapixel Old Polish Renaissance woodcut-border title page (printed by Helena Unglerowa) of the Alexander Romance \"Historia o żywocie y znamienitych sprawach Aleksandra Wielkiego króla macedońskiego\"; National Library of Poland.",
+			"categories": [
+				"1550 books",
+				"Alexander the Great in literature",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (printed by Helena Unglerowa, Kraków, 1550)",
+			"date_override": "1550",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Gerardus Geldenhouwer Noviomagus - Historia Batavica with woodcut coat of arms title page (Strasbourg Christian Egenolff January 1530, Polona SD XVI.Qu.1470 adl.)",
+			"description_en": "January 1530 Strasbourg Renaissance printed title page (printed by Christian Egenolff) with heraldic woodcut of Dutch humanist Gerard Geldenhouwer / Gerardus Noviomagus's (1482–1542) \"Historia Batavica cum appendice de vetustissima nobilitate, regibus ac gestis Germanorum\"; National Library of Poland.",
+			"categories": [
+				"1530 books",
+				"History of the Netherlands",
+				"National Library of Poland"
+			],
+			"date_override": "January 1530"
+		},
+		{
+			"seq": 5,
+			"stem": "Johannes Hartlieb - Historia Alexandri Magni Germanica Die histori von den grossen Alexander 17 MP incunabulum leaf (Augsburg Anton Sorg 8 June 1478, Polona SD Inc.F.1448)",
+			"description_en": "8 June 1478 Augsburg 17.0-megapixel German incunabulum text leaf (printed by Anton Sorg) of Johannes Hartlieb's (ca. 1410–1468) German vernacular Alexander Romance \"Die histori von den grossen Allexander\"; National Library of Poland.",
+			"categories": [
+				"1478 books",
+				"Incunabula",
+				"Alexander the Great in literature",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Hartlieb (ca. 1410–1468), printed by Anton Sorg (1478)",
+			"date_override": "8 June 1478",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Marcus Junianus Justinus - Justini Historia ex Trogo Pompeio et Lucii Flori Epithomata woodcut printer mark title page (Paris Francois Regnault 1510, Polona BJ Bien. G. I. 7 a)",
+			"description_en": "1510 Parisian 16.5-megapixel Renaissance printed title page (published by François Regnault with his woodcut printer's device) of Roman historian Justin's \"Historia ex Trogo Pompeio\" and Florus's \"Epitomata\"; Jagiellonian Library.",
+			"categories": [
+				"1510 books",
+				"Ancient Roman historians",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Marcus Junianus Justinus (published by François Regnault, 1510)",
+			"date_override": "1510",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Pseudo-Hegesippus edited by Jacques Lefevre d Etaples - Historia de bello Iudaico 19 MP Renaissance title page with Josse Bade printing press woodcut (Paris 1511, Polona SD XVI.F.1786)",
+			"description_en": "1511 Parisian 19.4-megapixel Renaissance printed title page (printed by Josse Bade / Jodocus Badius Ascensius, bearing his famous woodcut of an early printing workshop) of Pseudo-Hegesippus's \"Historia de bello Iudaico\", edited by Jacques Lefèvre d'Étaples; National Library of Poland.",
+			"categories": [
+				"1511 books",
+				"Josse Bade",
+				"National Library of Poland"
+			],
+			"author_override": "Pseudo-Hegesippus, edited by Jacques Lefèvre d'Étaples (printed by Josse Bade, 1511)",
+			"date_override": "1511",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Matthaus Seutter - Dantiscum s. Gedanum fortified plan and panoramic skyline of Gdansk 185 MP hand-colored Baroque map (Augsburg ca. 1735, Polona ZZK 28 833)",
+			"description_en": "Ca. 1735 Augsburg 184.5-megapixel richly hand-colored Baroque copperplate fortification plan and full-width skyline panorama \"Dantiscum s. Gedanum celeberrimum spatiosum et munitum Emporium ac Hanseatica Civitas ad Ostia Vistulae\" (Gdańsk), by imperial geographer Matthäus Seutter (1678–1756); National Library of Poland.",
+			"categories": [
+				"1730s maps",
+				"Maps by Matthäus Seutter",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"author_override": "Matthäus Seutter (1678–1756)",
+			"date_override": "ca. 1735",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Willem and Joan Blaeu - Brandenburgum Marchionatus cum Ducatibus Pomeraniae et Mekelenburgi 169 MP hand-colored map (Amsterdam 1635, Polona ZZK 2 923)",
+			"description_en": "1635 Amsterdam 169.4-megapixel hand-colored Dutch Golden Age copperplate map \"Brandenburgum Marchionatus cum Ducatibus Pomeraniae et Mekelenburgi\" (Brandenburg, Pomerania, and Mecklenburg), published by Willem Janszoon Blaeu (1571–1638) and Joan Blaeu (1596–1673); National Library of Poland.",
+			"categories": [
+				"1635 maps",
+				"Willem Blaeu",
+				"Old maps of Brandenburg",
+				"Old maps of Pomerania",
+				"National Library of Poland"
+			],
+			"author_override": "Willem Janszoon Blaeu (1571–1638) and Joan Blaeu (1596–1673)",
+			"date_override": "1635",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Christoph Homann - Saxoniae tractus Ducatum Magdeburgensem Saxony Magdeburg and Anhalt 182 MP hand-colored map (Nuremberg 1724-1730, Polona ZZK 3 071)",
+			"description_en": "1724–1730 Nuremberg 181.9-megapixel richly hand-colored Baroque copperplate map \"Saxoniae tractus Ducatum Magdeburgensem cum suo Circulo Salico, Princ. Anhaltinum, Halberstadiensem...\" issued by Johann Christoph Homann (1703–1730); National Library of Poland.",
+			"categories": [
+				"1720s maps",
+				"Old maps of Saxony",
+				"Old maps of Magdeburg",
+				"National Library of Poland"
+			],
+			"author_override": "Johann Christoph Homann (1703–1730)",
+			"date_override": "1724-1730",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Joan Blaeu - Dwina Fluvius Western Dvina Daugava river from Vitebsk and Polotsk to Riga 189 MP Baroque map (Amsterdam 1663, Polona ZZK 22 694)",
+			"description_en": "1663 Amsterdam 189.4-megapixel three-strip hand-colored Baroque river map \"Dwina Fluvius\" tracing the Western Dvina / Daugava river course across Vitebsk, Polotsk, Daugavpils, and Riga, published by Joan Blaeu (1596–1673); National Library of Poland.",
+			"categories": [
+				"1663 maps",
+				"Joan Blaeu",
+				"Old maps of Belarus",
+				"Old maps of Latvia",
+				"National Library of Poland"
+			],
+			"author_override": "Joan Blaeu (1596–1673)",
+			"date_override": "1663",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Bartolomeo Francesco Rastrelli - Profille de la decoration de la Grande Escalier de Parade Winter Palace 63 MP architectural elevation (1757, Polona R.5275-WAF.84)",
+			"description_en": "1757 62.9-megapixel pink-wash-and-ink Baroque architectural cross-section \"Profille de la décoration de la Grande Escalier de Parade du nouveau Palais d'Hiver\" (Jordan Staircase of the Winter Palace in Saint Petersburg), by Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Winter Palace",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1757"
+		},
+		{
+			"seq": 17,
+			"stem": "Israel Silvestre - Veue du Palais et des Jardins des Thuilleries Tuileries Palace Paris 1670 etching (1670, Polona G.45901)",
+			"description_en": "1670 French Baroque architectural etching \"Veüe du Palais et des Jardins des Thuilleries\" showing the Tuileries Palace and Seine waterfront in Paris, by Israël Silvestre (1621–1691); National Library of Poland.",
+			"categories": [
+				"Israël Silvestre",
+				"Palais des Tuileries",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1670"
+		},
+		{
+			"seq": 18,
+			"stem": "Jean Duplessi-Bertaux after Carle Vernet - Bataille d Arcole 1796 Napoleonic battle at the Bridge of Arcole 31 MP etching (Paris ca. 1806, Polona G.61336-II)",
+			"description_en": "Ca. 1806 Parisian 31.2-megapixel copperplate battle etching \"Bataille d'Arcole, les 25, 26 et 27 Brumaire An 5\" depicting Napoleon leading troops at the Bridge of Arcole (November 1796), etched by Jean Duplessi-Bertaux (1747–1819) and Edme Bovinet after Carle Vernet; National Library of Poland.",
+			"categories": [
+				"Battle of Arcole",
+				"Jean Duplessis-Bertaux",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1806"
+		},
+		{
+			"seq": 19,
+			"stem": "Franz Abresch after Bernhard Peters - Das Konigliche Schloss zu Konigsberg vom Schlossteich Konigsberg Castle 40 MP engraving (ante 1850, Polona G.14847-I)",
+			"description_en": "Pre-1850 39.5-megapixel German architectural view \"Das Königliche Schloss zu Königsberg vom Schlossteich gesehen\" showing Königsberg Castle reflected in the Schlossteich pond, engraved by Franz Abresch after Bernhard Peters (1817–1866); National Library of Poland.",
+			"categories": [
+				"Königsberg Castle",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"author_override": "Franz Abresch (engraver), after Bernhard Peters (1817–1866)",
+			"date_override": "ante 1850",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "After Wincenty Kasprzycki - Facade du chateau de Willanow Wilanow Palace Warsaw 114 MP aquatint (1801-1850, Polona G.3887-III)",
+			"description_en": "1801–1850 114.0-megapixel architectural aquatint \"Façade du château de Willanów = Widok Zamku Willanowskiego\" showing the Baroque courtyard facade of Wilanów Palace in Warsaw with horse-drawn carriage, after Wincenty Kasprzycki (1802–1849); National Library of Poland.",
+			"categories": [
+				"Wilanów Palace",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"author_override": "After Wincenty Kasprzycki (1802–1849)",
+			"date_override": "1801-1850",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Bartolomeo Francesco Rastrelli - Decoration de la facade interieure de la Grande Salle du Palais d Hiver 114 MP architectural drawing (1732-1736, Polona R.5268-WAF.84)",
+			"description_en": "1732–1736 113.6-megapixel pink-wash-and-ink Baroque architectural elevation \"Décoration, copie de la façade intérieure de la Grande Salle du Palais d'Hiver\" in Saint Petersburg, by Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Winter Palace",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1732-1736"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Auer - Zamek w Podhorcach Das Schloss zu Podhorce Pidhirtsi Castle Galicia lithograph (Lviv Piotr Piller ca. 1837, Polona G.5385)",
+			"description_en": "Ca. 1837 Lviv panoramic architectural lithograph \"Zamek w Podhorcach, w cyrkule Złoczowskim / Das Schloss zu Podhorce im Zloczower Kreise\" depicting Pidhirtsi Castle in western Ukraine, lithographed by Karol Auer and published by Piotr Piller (1801–1874); National Library of Poland.",
+			"categories": [
+				"Pidhirtsi Castle",
+				"Karol Auer",
+				"National Library of Poland"
+			],
+			"author_override": "Karol Auer (active 1837–1858), published by Piotr Piller",
+			"date_override": "ca. 1837",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen double portrait of Walentyna and Kazimierz Brzezinski (Warsaw 1860, Polona F.50003-W)",
+			"description_en": "1860 Warsaw studio carte-de-visite albumen double portrait of Kazimierz Brzeziński and Walentyna Brzezińska née Sasinowska (inscribed 1860 on verso), photographed by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Studio oval albumen portrait of Polish statesman Count Andrzej Artur Zamoyski (Warsaw ca. 1861, Polona F.37897-W)",
+			"description_en": "Ca. 1861 Warsaw studio carte-de-visite oval albumen portrait of Polish statesman and Agricultural Society founder Count Andrzej Artur Zamoyski (1800–1874), inscribed on verso, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Andrzej Zamoyski",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Polish painter Karol Antoni Marconi (Warsaw ante 28 March 1864, Polona F.96075-W)",
+			"description_en": "Pre-March 1864 Warsaw studio carte-de-visite albumen portrait of Polish painter and architect Karol Antoni Marconi (1826–1864), inscribed with biographical note on verso, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Karol Marconi",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 28 March 1864"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of German conductor and pianist Hans von Bulow at the piano (Warsaw ante 1870, Polona F.678)",
+			"description_en": "Pre-1870 Warsaw studio carte-de-visite albumen portrait of celebrated German Romantic conductor and virtuoso pianist Hans von Bülow (1830–1894) seated at a grand piano, photographed by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Hans von Bülow",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Joanna Mniewska nee Slubicka (Warsaw ca. 1861, Polona F.13864-AFF.I-12)",
+			"description_en": "Ca. 1861 Warsaw studio carte-de-visite albumen portrait of Joanna Mniewska née Słubicka in dark Victorian crinoline dress (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 14 No. 359 16 May 1872 illustrated Polish weekly front page 22 MP (Warsaw Salomon Lewental 1872, Polona mf. Klosy 1872-359)",
+			"description_en": "16 May 1872 Warsaw 22.4-megapixel front page of the Polish illustrated weekly \"Kłosy\" (Vol. 14, No. 359, published by Salomon Lewental), featuring a genre wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1872)",
+			"date_override": "16 May 1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 14 No. 341 11 January 1872 front page with portrait of Polish historian Aleksander Przezdziecki 23 MP (Warsaw Salomon Lewental 1872, Polona mf. Klosy 1872-341)",
+			"description_en": "11 January 1872 Warsaw 22.8-megapixel front page of the Polish illustrated weekly \"Kłosy\" (Vol. 14, No. 341, published by Salomon Lewental), featuring a memorial wood-engraved portrait of historian Aleksander Przezdziecki (1814–1871); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"Aleksander Przezdziecki",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1872)",
+			"date_override": "11 January 1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy Vol. 14 No. 365 27 June 1872 front page with Polish folk wood engraving 23 MP (Warsaw Salomon Lewental 1872, Polona mf. Klosy 1872-365)",
+			"description_en": "27 June 1872 Warsaw 22.6-megapixel front page of the Polish illustrated weekly \"Kłosy\" (Vol. 14, No. 365, published by Salomon Lewental); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1872 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Kłosy (published by Salomon Lewental, 1872)",
+			"date_override": "27 June 1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt - O lieb Lied after Ferdinand Freiligrath S. 298 Liebestraum 29 MP engraved title page (Leipzig Fr. Kistner ca. 1860, Polona Mus.III.146.522)",
+			"description_en": "Ca. 1860 Leipzig 29.1-megapixel lifetime engraved title page (published by Fr. Kistner) of Franz Liszt's (1811–1886) song \"O lieb\" (S. 298, text by Ferdinand Freiligrath, later famous as Liebestraum No. 3); National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Schubert - Dziewcze i Smierc Der Tod und das Madchen Op. 7 No. 3 Warsaw Arion edition 22 MP title page (Warsaw G. Sennewald ca. 1880, Polona Mus.III.115.682)",
+			"description_en": "Ca. 1880 Warsaw 22.2-megapixel lithographic title page (published by Gustaw Sennewald in Wilhelm Troschla's Arion series, Polish translation by Jan Chęciński) for Franz Schubert's (1797–1828) Lied \"Der Tod und das Mädchen\" (D. 531); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Schubert - Serenada Standchen Polish edition decorative lithographic title page (Warsaw R. Friedlein ca. 1860, Polona BJ Muz. 3349 III)",
+			"description_en": "Ca. 1860 Warsaw ornamental lithographic title page (published by Rudolf Friedlein, Polish lyrics by Jan Chęciński) for Franz Schubert's (1797–1828) \"Serenada\" (Ständchen); Jagiellonian Library.",
+			"categories": [
+				"1860s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Schubert - Glos teschnoty Standchen Warsaw early Polish vocal edition 28 MP title page (Warsaw Ignacy Klukowski ca. 1845, Polona Mus.II.22.525 Cim.)",
+			"description_en": "Ca. 1845 Warsaw 27.7-megapixel engraved landscape-format title page (published by Ignacy Klukowski, Polish text by Justyn Wojewódzki) for Franz Schubert's (1797–1828) \"Ständchen\" (Głos tęschnoty); National Library of Poland.",
+			"categories": [
+				"1840s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 39,
+			"stem": "Camille Schubert - Le Mardi gras aux enfers quadrille fantastique Op. 79 Warsaw 20 MP title page (Warsaw Ignacy Klukowski ca. 1850, Polona Mus.II.21.803 Cim.)",
+			"description_en": "Ca. 1850 Warsaw 19.8-megapixel engraved title page (published by Ignacy Klukowski) for French composer Camille Schubert's (1810–1889) \"Le Mardi gras aux enfers: quadrille fantastique\", Op. 79; National Library of Poland.",
+			"categories": [
+				"1850s music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 40,
+			"stem": "Franz Schubert - Gwiazda milosci Warsaw ornamental architectural lithographic title page (Warsaw 1841, Polona Mus.III.94.836)",
+			"description_en": "1841 Warsaw ornate architectural-frame lithographic title page for a Polish vocal edition of Franz Schubert's (1797–1828) \"Gwiazda miłości\"; National Library of Poland.",
+			"categories": [
+				"1840s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 41,
+			"stem": "Franz Schubert - Ave Maria Perles Musicales Warsaw illustrated lithographic cover (Warsaw Jozef Kaufmann ca. 1870, Polona Mus.III.78.039)",
+			"description_en": "Ca. 1870 Warsaw illustrated lithographic title page (published by Józef Kaufmann in the Perles Musicales series) for Franz Schubert's (1797–1828) \"Ave Maria\"; National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
