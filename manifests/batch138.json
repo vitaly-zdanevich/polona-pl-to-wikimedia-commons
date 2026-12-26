@@ -1,0 +1,410 @@
+{
+	"batch": 138,
+	"summary_title": "Add Polona Batch 138 manifest and receipts",
+	"summary_body": "Crosses 3,600+ live audited Wikimedia Commons files! Includes 1499 Basel Decreta of the Council of Basel (ed. Sebastian Brant, Jagiellonian Library), 1498 Lyon Olivier Maillard Sermones, 1500 Statuta provincialia Gnesnensia incunabulum, 1494 Augsburg Crucifixion woodcut Postilla Guillermi, 1627 Paris Thomas Stapleton, six 68-71 MP 1864-1880 Friedrich Handtke / Reymann topographical sheets (Namur, Aabenraa, Landsberg, Ellwangen, Regensburg, Eichstatt), five views (1704 56 MP Johann Peter Demleutner Waldeck fortress plan, 1824 hand-colored Costumes Parisiens, Ranieri Grassi Lucca Cathedral interior, Costumes islandais, Alexandre Lacauchie), seven 56-76 MP Giacomo Brogi and Felix Bonfils photographs (58 MP Michelangelo Pieta in St. Peter's, 58 MP Vatican Laocoon and His Sons, 56 MP Tomb of Caecilia Metella, 76 MP Naples from San Martino, 68 MP Athens Erechtheion, 69 MP Jordan River, portrait of man with spear), four 1861 Wikidata-linked Tygodnik Illustrowany issues, and five 1844-1870 scores by Franz Liszt (Gounod La Reine de Saba), Charles Gounod (Faust Valse), Alexandre Fessy (Auber La Sirene), Ludwik Grossman, and Ignace Leybach.",
+	"creator_death_years": {
+		"Maillard, Olivier (1430-1502)": 1502,
+		"Stapleton, Thomas (1535–1598)": 1598,
+		"Guilelmus Parisiensis (1437-1485) Autor": 1485,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Demleutner, Johann Peter (1677-1726). Ryt": 1726,
+		"Grassi, Ranieri Rytownik": 1850,
+		"Lacauchie, Alexandre (czynny 1830-1860). Rytownik": 1886,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893,
+		"Fessy, Alexandre (1804-1856) Kompozytor": 1856,
+		"Grossman, Ludwik (1835-1915). Kompozytor": 1915,
+		"Leybach, Ignace Xavier Joseph (1817-1891)": 1891
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Council of Basel - Decreta concilii Basiliensis edited by Sebastian Brant incunabulum title page (Basel 1499, Polona BJ St. Dr. Inc. 174)",
+			"description_en": "1499 Basel 18.5-megapixel incunabulum title page of \"Decreta concilii Basiliensis\" with prefatory epigram by humanist Sebastian Brant (1458–1521); Jagiellonian Library, Kraków.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"Council of Basel",
+				"Sebastian Brant",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Council of Basel (1431–1449), edited by Sebastian Brant (1458–1521)",
+			"date_override": "1499",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Olivier Maillard - Sermones de adventu red-printed incunabulum title page (Lyon Jean de Vingle 1498, Polona BJ St. Dr. Inc. 276)",
+			"description_en": "1498 Lyon 19.1-megapixel rubricated red-ink incunabulum title page of \"Sermones de adventu\" by French Franciscan preacher Olivier Maillard (ca. 1430–1502), printed by Jean de Vingle; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1498"
+		},
+		{
+			"seq": 5,
+			"stem": "Thomas Stapleton - Promptuarium Morale super Evangelia Dominicalia title page (Paris 1627, Polona 7844 I)",
+			"description_en": "1627 Paris engraved title page of \"Promptuarium Morale super Evangelia Dominicalia totius anni\" by English Catholic theologian Thomas Stapleton (1535–1598), published by Nicolas du Fossé and Pierre Hury; Franciscan Library.",
+			"categories": [
+				"1627 books",
+				"Title pages"
+			],
+			"date_override": "1627"
+		},
+		{
+			"seq": 6,
+			"stem": "Statuta provincialia Gnesnensia Archdiocese of Gniezno incunabulum title page (Strasbourg or Speyer ca. 1500, Polona BJ St. Dr. Inc. 3081)",
+			"description_en": "Ca. 1500 19.2-megapixel incunabulum title page of \"Statuta provincialia toti provinciae Gnesnensi valentia\", the earliest printed codification of Polish provincial synodal statutes of the Archdiocese of Gniezno (Strasbourg/Speyer, Johann Prüss or Peter Drach); Jagiellonian Library, Kraków.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Archdiocese of Gniezno (printed ca. 1500)",
+			"date_override": "ca. 1500",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Guilelmus Parisiensis - Postilla super Epistolas et Evangelia Crucifixion woodcut incunabulum title page (Augsburg Johann Schonsperger 1494, Polona mf. 99376)",
+			"description_en": "25 January 1494 Augsburg incunabulum woodcut title page depicting the Crucifixion for \"Postilla Guillermi super Epistolas et Evangelia\", printed by Johann Schönsperger; National Library of Poland.",
+			"categories": [
+				"1494 books",
+				"Incunabula",
+				"15th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1494-01-25"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Namur Belgium 70 MP topographical map (Glogow C. Flemming 1865-1880, Polona ZZK S-5 147 A)",
+			"description_en": "1865–1880 Głogów 69.7-megapixel sheet \"Namur\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879) and published by Carl Flemming, detailing Namur, Charleroi, and the Meuse/Sambre valleys in Belgium; National Library of Poland.",
+			"categories": [
+				"19th-century maps of Belgium",
+				"Namur",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1865-1880"
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Apenrade Aabenraa Jutland 71 MP topographical map (Glogow C. Flemming 1864, Polona ZZK S-4 976 A)",
+			"description_en": "1864 Głogów 70.8-megapixel sheet \"Apenrade\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Aabenraa, Haderslev, Als, and northern Schleswig during the 1864 war; National Library of Poland.",
+			"categories": [
+				"1864 maps",
+				"Old maps of Denmark",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Landsberg am Lech Bavaria 68 MP topographical map (Glogow C. Flemming 1869, Polona ZZK S-5 235 A)",
+			"description_en": "1869 Głogów 68.3-megapixel sheet \"Landsberg\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Landsberg am Lech, Ammersee, Starnberger See, and Upper Bavaria; National Library of Poland.",
+			"categories": [
+				"1869 maps",
+				"Old maps of Bavaria",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Ellwangen Wurttemberg 71 MP topographical map (Glogow C. Flemming 1869, Polona ZZK S-5 215 A)",
+			"description_en": "1869 Głogów 70.5-megapixel sheet \"Ellwangen\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Ellwangen, Aalen, Schwäbisch Hall, and eastern Württemberg; National Library of Poland.",
+			"categories": [
+				"1869 maps",
+				"Old maps of Germany",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Regensburg Bavaria 71 MP topographical map (Glogow C. Flemming 1869, Polona ZZK S-5 217 A)",
+			"description_en": "1869 Głogów 70.6-megapixel sheet \"Regensburg\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Regensburg, Straubing, and the Danube valley in Bavaria; National Library of Poland.",
+			"categories": [
+				"1869 maps",
+				"Old maps of Bavaria",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich Handtke and Gottlob Daniel Reymann - Eichstatt Ingolstadt Bavaria 71 MP topographical map (Glogow C. Flemming 1869, Polona ZZK S-5 216 A)",
+			"description_en": "1869 Głogów 70.6-megapixel sheet \"Eichstädt\" from Reymann's Topographische Special-Karte von Central-Europa, drawn by Friedrich Handtke (1815–1879), depicting Eichstätt, Ingolstadt, and the Altmühl/Danube valleys in Bavaria; National Library of Poland.",
+			"categories": [
+				"1869 maps",
+				"Old maps of Bavaria",
+				"Friedrich Handtke",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 15,
+			"stem": "Costumes islandais traditional Icelandic dress 19th-century engraving (1831-1870, Polona G.34609)",
+			"description_en": "1831–1870 ethnographic engraving \"Costumes islandais\" depicting five Icelandic men, women, and children in traditional Nordic dress before turf houses; National Library of Poland.",
+			"categories": [
+				"19th-century prints",
+				"Iceland in art",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous engraver (1831–1870)",
+			"date_override": "1831-1870",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Johann Peter Demleutner - Grundriss von Waldeck Upper Palatinate fortress plan 56 MP engraving (1704, Polona BJ Graf. I. 23721)",
+			"description_en": "1704 56.4-megapixel War of the Spanish Succession military fortification plan \"Grundriss von Waldeck\" depicting the hilltop fortress of Waldeck in the Upper Palatinate with numbered legend, engraved by Johann Peter Demleutner (1677–1726); Jagiellonian Library, Kraków.",
+			"categories": [
+				"1704 prints",
+				"War of the Spanish Succession",
+				"Old maps of Bavaria"
+			],
+			"date_override": "1704",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 17,
+			"stem": "Costumes Parisiens 1824 hand-colored Regency women's fashion plate (Paris 1824, Polona G.61305-I)",
+			"description_en": "1824 Paris 20.3-megapixel hand-colored fashion engraving \"Costumes Parisiens\" depicting two Parisian women in 1824 evening and promenade gowns with floral bonnets; National Library of Poland.",
+			"categories": [
+				"1820s fashion",
+				"1824 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous fashion engraver (Paris, 1824)",
+			"date_override": "1824",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Ranieri Grassi after Lorenzo Bandoni - Veduta dell'interno della Cattedrale di Lucca engraving (1820-1850, Polona G.9186-I)",
+			"description_en": "1820–1850 architectural copper engraving \"Veduta dell'interno della Cattedrale di Lucca\" depicting the Gothic nave and colonnades of Lucca Cathedral (San Martino), engraved by Ranieri Grassi (1750–1850) after Lorenzo Bandoni; National Library of Poland.",
+			"categories": [
+				"Duomo (Lucca)",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1820-1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Alexandre Lacauchie - Costumes de paysans Swiss rural dress lithograph (ca. 1835, Polona G.30858-WAF.217)",
+			"description_en": "Ca. 1835 ethnographic genre lithograph \"Costumes de paysans\" depicting a seated rural couple and child in traditional Alpine attire, by French lithographer Alexandre Lacauchie (1814–1886); National Library of Poland.",
+			"categories": [
+				"Alexandre Lacauchie",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1835",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Felix Bonfils - Erechtheion on the Acropolis of Athens 68 MP albumen photograph (pre-1885, Polona F.20400-AFF.III-54)",
+			"description_en": "Pre-1885 68.2-megapixel archaeological albumen photograph depicting the Ionic portico and ruins of the Erechtheion on the Acropolis of Athens, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Erechtheum",
+				"Acropolis of Athens",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1885"
+		},
+		{
+			"seq": 24,
+			"stem": "Giacomo Brogi - Napoli panorama from Certosa di San Martino with Mount Vesuvius 76 MP albumen photograph (ca. 1875, Polona F.20294-IV A)",
+			"description_en": "Ca. 1875 76.0-megapixel sweeping urban albumen photograph \"Napoli, panorama preso da San Martino\" looking across the rooftops of Naples and the Bay toward Mount Vesuvius, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Naples",
+				"Mount Vesuvius",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - Portrait of a Middle Eastern man holding a spear 69 MP albumen photograph (ca. 1875, Polona F.20411-AFF.III-54)",
+			"description_en": "Ca. 1875 68.9-megapixel studio albumen portrait of a Middle Eastern man holding a spear, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Giacomo Brogi - Roma Michelangelo Pieta in St. Peter's Basilica 58 MP albumen photograph (ca. 1870, Polona F.12471-IV)",
+			"description_en": "Ca. 1870 57.6-megapixel sculptural albumen photograph \"Roma, Pietà di Michelangelo, in S. Pietro (Vaticano)\" depicting Michelangelo's Renaissance marble Pietà inside St. Peter's Basilica, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Saint Peter's Basilica",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Giacomo Brogi - Roma Vatican Museums Laocoon and His Sons 58 MP albumen photograph (ca. 1870, Polona F.12477-IV)",
+			"description_en": "Ca. 1870 57.6-megapixel sculptural albumen photograph \"Roma, Museo Vaticano, Cortile Ottagono, Laocoonte\" showing the Hellenistic marble group Laocoön and His Sons in the Octagonal Courtyard of the Vatican Museums, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Vatican Museums",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Felix Bonfils - Le Jourdain Jordan River and encampment 69 MP albumen photograph (ca. 1870, Polona F.20346-AFF.III-54)",
+			"description_en": "Ca. 1870 68.8-megapixel landscape albumen photograph \"Le Jourdain\" depicting travelers and tents along the banks of the Jordan River, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jordan River",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Giacomo Brogi - Roma Via Appia Tomb of Caecilia Metella 56 MP albumen photograph (ca. 1870, Polona F.12381-IV)",
+			"description_en": "Ca. 1870 56.3-megapixel architectural albumen photograph \"Roma, Via Appia, sepolcro di Cecilia Metella\" showing the cylindrical 1st-century BC Roman mausoleum along the Appian Way, photographed by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Mausoleum of Cecilia Metella (Rome)",
+				"1870s photographs of Rome",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 97 - 3 August 1861 illustrated front page (Warsaw 1861, Polona mf. 32897)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 4, No. 97, 3 August 1861), published by Józef Unger, featuring a wood-engraved portrait of Archbishop Antoni Fijałkowski; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-08-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 70 - 26 January 1861 illustrated front page (Warsaw 1861, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 3, No. 70, 26 January 1861), published by Józef Unger, featuring a wood-engraved portrait of Karol Marcinkowski; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Karol Marcinkowski",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-01-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 104 - 21 September 1861 illustrated front page (Warsaw 1861, Polona mf. 32897)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 4, No. 104, 21 September 1861), published by Józef Unger, featuring a historical wood engraving of King John III Sobieski meeting Emperor Leopold I after Vienna (1683); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-09-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 115 - 7 December 1861 illustrated front page (Warsaw 1861, Polona mf. 32897)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 4, No. 115, 7 December 1861), published by Józef Unger, featuring a rural market wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-12-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt after Charles Gounod - Berceuse de La Reine de Saba S. 408 title page (Mainz Schott 1865, Polona Mus.III.96.892)",
+			"description_en": "1865 Mainz first-edition title page of \"Berceuse de l'opéra La Reine de Saba de Gounod pour piano\" (S. 408) by Franz Liszt (1811–1886), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Charles Gounod",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 35,
+			"stem": "Charles Gounod arr. August Conradi - Valse No. 2 from Faust opening music page (Warsaw Gebethner & Wolff ca. 1870, Polona Mus.III.85.264)",
+			"description_en": "Ca. 1870 Warsaw 25.9-megapixel engraved opening music page of \"No. 2: Valse de l'Opéra Faust de Gounod\" arranged for piano by August Conradi (1821–1873), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Faust (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Alexandre Fessy after Daniel Auber - La Sirene Overture piano four-hands 33 MP title page (Paris Troupenas 1844, Polona Mus.III.97.015)",
+			"description_en": "1844 Paris 32.7-megapixel first-year title page of \"La Sirène, opéra de D. F. E. Auber: Ouverture arrangée pour le piano à quatre mains par A. Fessy\" (1804–1856), published by Maison Troupenas; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 37,
+			"stem": "Ludwik Grossman after Johann Strauss - Valse favorite de Jean Strauss illustrated portrait title page (Warsaw G. Sennewald ca. 1860, Polona Mus.III.95.952)",
+			"description_en": "Ca. 1860 Warsaw lithographed portrait title page of \"Valse favorite de Jean Strauss arrangée pour chant avec accompagnement de piano\" dedicated to Julie Benati by Polish composer Ludwik Grossman (1835–1915), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 38,
+			"stem": "Ignace Leybach after Charles Gounod - Fantaisie elegante sur Faust Op. 35 opening music page (Warsaw 1860-1866, Polona Mus.III.80.166)",
+			"description_en": "1860–1866 Warsaw engraved opening music page of \"Opéra Faust de Gounod: Fantaisie élégante, Op. 35\" by Ignace Leybach (1817–1891), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Faust (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "1860-1866"
+		}
+	]
+}
