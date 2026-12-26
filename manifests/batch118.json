@@ -1,0 +1,342 @@
+{
+	"batch": 118,
+	"summary_title": "Add Polona Batch 118 manifest and receipts",
+	"summary_body": "Includes 1533 Paris Simon de Colines Flavio Biondo De Roma Triumphante (Jagiellonian Library), 1565 Krakow Lazarz Andrysowicz Marcin Siennik Polish translation of the Decrees of the Council of Trent, 1675 Amsterdam 171 MP Jodocus Hondius/Janssonius Poloniae Nova et Acurata Descriptio, 1742 Paris 187 MP Georges-Louis Le Rouge Le Royaume de Prusse, 1785 Daniel Chodowiecki Peregrine Pickle etching, 1812 Paris 51 MP Aaron Martinet hand-colored theatrical costume plate, 1829 Georg Brunner Pulawy Orangerie, three 1774-1788 architectural drawings of the Zaluski Library in Warsaw by Piotr Aigner, Stanislaw Zawadzki, and Szymon Bogumil Zug, six 1863-1888 Walery Rzewuski Krakow portraits (incl. January Uprising insurgents group portrait with named verso roster, Karol Balasitz, and 74 MP Agenor Goluchowski), four 1873 Wikidata-linked Tygodnik Illustrowany front pages, and seven 1822-1880 Mendelssohn (1833 Ottetto Op. 20), Handel (1860 Polish Modlitwa za Kraj), J.S. Bach (1850 first edition of Orchestral Suite No. 2 BWV 1067, 1865 St. John Passion, Peters Organ Works Vol. 8), and 1822 Beethoven Kurfurstensonaten WoO 47 editions.",
+	"creator_death_years": {
+		"Biondo, Flavio (1392-1463)": 1463,
+		"Hondius, Jodocus (1594-1629) Autor": 1629,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Brunner, Georg (1804-1882)": 1882,
+		"Aigner, Piotr (1756-1841)": 1841,
+		"Zawadzki, Stanisław (1743-1806)": 1806,
+		"Zug, Szymon Bogumił (1733-1807)": 1807,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Mendelssohn-Bartholdy, Felix (1809-1847) Kompozytor": 1847,
+		"Händel, Georg Friedrich (1685-1759). Kompozytor": 1759,
+		"Bach, Johann Sebastian (1685-1750)": 1750,
+		"Beethoven, Ludwig van (1770-1827)": 1827
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Flavio Biondo - De Roma Triumphante Libri Decem opening leaf with woodcut initial (Paris Simon de Colines 1533, Polona BJ Cim. 954)",
+			"description_en": "1533 Paris 17.4-megapixel Renaissance opening leaf with historiated woodcut initial R of \"Blondi Flavii Forliviensis De Roma Triumphante Libri Decem\" by humanist historian Flavio Biondo (1392–1463), printed by Simon de Colines; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1533 books",
+				"Flavio Biondo",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1533"
+		},
+		{
+			"seq": 2,
+			"stem": "Marcin Siennik - Koncilium Trydentskiego nowoskonczonego wyroki y ustawy title page (Krakow Lazarz Andrysowicz 1565, Polona SD XVI.O.6214)",
+			"description_en": "1565 Kraków title page of \"Koncilium Trydentskiego nowoskończonego wyroki y ustawy\" (first Polish translation of the Decrees of the Council of Trent by Marcin Siennik, d. ca. 1588), printed in Kraków by Łazarz Andrysowicz; National Library of Poland.",
+			"categories": [
+				"1565 books",
+				"Council of Trent",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Translated by Marcin Siennik (d. ca. 1588), printed by Łazarz Andrysowicz",
+			"date_override": "1565",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Jodocus Hondius - Poloniae Nova et Acurata Descriptio 171 MP map (Amsterdam Janssonius Heirs 1675, Polona ZZK 54 312)",
+			"description_en": "1675 Amsterdam 170.9-megapixel engraved map \"Poloniae Nova et Acurata Descriptio\" by Jodocus Hondius II (1594–1629), published by the heirs of Johannes Janssonius; National Library of Poland.",
+			"categories": [
+				"1675 maps",
+				"Old maps of Poland",
+				"Maps by Jodocus Hondius",
+				"National Library of Poland"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 10,
+			"stem": "Georges-Louis Le Rouge - Le Royaume de Prusse suivant les Nouvelles Observations 187 MP map (Paris 1742, Polona ZZK 7 893)",
+			"description_en": "1742 Paris 186.7-megapixel engraved map \"Le Royaume de Prusse : suivant les Nouvelles Observations\" by French royal cartographer Georges-Louis Le Rouge (ca. 1712–ca. 1790); National Library of Poland.",
+			"categories": [
+				"1742 maps",
+				"Old maps of Prussia",
+				"Georges-Louis Le Rouge",
+				"National Library of Poland"
+			],
+			"author_override": "Georges-Louis Le Rouge (ca. 1712–ca. 1790)",
+			"date_override": "1742",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Illustration to Tobias Smollett Peregrine Pickle etching (1785, Polona G.1091-Sz.)",
+			"description_en": "1785 copper etching by Daniel Chodowiecki (1726–1801) illustrating Tobias Smollett's novel \"The Adventures of Peregrine Pickle\" (Part I, Chapter 20, captioned \"Ich Euch plagen, dass dich! ich glaube es ist nicht richtig in Eurem Oberstübchen\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1785 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1785",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 14,
+			"stem": "Aaron Martinet - Banage dans Dodinot de la famille Venitienne 51 MP hand-colored theatre costume engraving (Paris 1812, Polona G.8111-I)",
+			"description_en": "19 June 1812 Paris 51.4-megapixel hand-colored theatrical costume engraving \"Banage dans Dodinot de la famille Vénitienne, mélodrame, Théâtre des Jeunes Artistes\", published by Aaron Martinet (1762–1841); National Library of Poland.",
+			"categories": [
+				"1812 prints",
+				"Theatrical costumes",
+				"Hand-colored engravings",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Aaron Martinet (1762–1841)",
+			"date_override": "1812-06-19",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Georg Brunner after H. Brauer - Orangerie in Pulawy lithograph (Leipzig P. G. Kummer 1829, Polona G.29779-I)",
+			"description_en": "1829 Leipzig lithograph \"Orangerie\" depicting the Classical Orangery at Puławy Park, lithographed by Georg Brunner (1804–1882) after H. Brauer for Eugen von Gutschmid's \"Erinnerungen an Pulawy\" (published by P. G. Kummer); National Library of Poland.",
+			"categories": [
+				"Puławy",
+				"1829 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1829",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 16,
+			"stem": "Piotr Aigner - Planta generalna planu i zabudowan Biblioteki Rzplitey Zaluskich architectural plan (Warsaw 1788, Polona R.4833)",
+			"description_en": "1788 architectural site plan \"Planta generalna planu i zabudowań Biblioteki Rzplitey Załuskich zwaney\" of the Załuski Library complex in Warsaw, drawn by Polish neoclassical architect Chrystian Piotr Aigner (1756–1841); National Library of Poland.",
+			"categories": [
+				"Załuski Library",
+				"Chrystian Piotr Aigner",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1788",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 17,
+			"stem": "Stanislaw Zawadzki - Planta Biblioteki Rzplitey Zaluskich architectural plan (Warsaw 1774-1788, Polona R.4834)",
+			"description_en": "1774–1788 architectural floor plan \"Planta Biblioteki Rźplitey Załuskich zwaney podług ktorey roboty rozpoczęte\" for the Załuski Library in Warsaw, drawn by architect Stanisław Zawadzki (1743–1806); National Library of Poland.",
+			"categories": [
+				"Załuski Library",
+				"Stanisław Zawadzki (architect)",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1774-1788",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Szymon Bogumil Zug - Elevation de la Bibliotheque de la Republique Zaluski Library watercolor elevation (Warsaw 1774, Polona R.4836)",
+			"description_en": "1774 watercolor architectural facade elevation \"Élévation de la Bibliothèque de la République\" for the Załuski Library in Warsaw, drawn by architect Szymon Bogumił Zug (1733–1807); National Library of Poland.",
+			"categories": [
+				"Załuski Library",
+				"Simon Gottlieb Zug",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1774",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 20,
+			"stem": "Walery Rzewuski - January Uprising insurgents group portrait 19 MP photograph (Krakow 1863, Polona F.6880-AFF.III-31)",
+			"description_en": "1863 Kraków 18.9-megapixel albumen group photograph of fourteen Polish January Uprising insurgents in uniform with rifles and sabres, photographed by Walery Rzewuski (1837–1888), with contemporary handwritten roster of names on verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"January Uprising",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 21,
+			"stem": "Walery Rzewuski - Portrait of a woman in white gown with floral bouquet (Krakow ante 1888, Polona F.120940-AFF.III-151)",
+			"description_en": "Pre-1888 Kraków studio portrait of an unidentified woman in a white gown holding a floral bouquet, photographed by Walery Rzewuski (1837–1888, Kraków Wesoła recto and verso studio imprints verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "before 1888"
+		},
+		{
+			"seq": 22,
+			"stem": "Walery Rzewuski - Portrait of a seated woman in dark dress (Krakow ante 1867, Polona F.120936-AFF.III-151)",
+			"description_en": "Pre-1867 Kraków carte-de-visite portrait of an unidentified seated woman, photographed by Walery Rzewuski (1837–1888, Kraków Ulica Kopernika 29 verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "before 1867"
+		},
+		{
+			"seq": 23,
+			"stem": "Walery Rzewuski - Portrait of Karol Balasitz in uniform (Krakow ca. 1870, Polona F.120922-AFF.III-151)",
+			"description_en": "Ca. 1870 Kraków full-length carte-de-visite studio portrait of Karol Balasitz in uniform leaning on a pedestal, photographed by Walery Rzewuski (1837–1888, Kraków Podwale 71B verso studio mark and ink identification verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Portrait of Count Agenor Goluchowski 74 MP large-format photograph (Krakow ca. 1875, Polona F.15462-IV A)",
+			"description_en": "Ca. 1875 73.7-megapixel large-format studio portrait of Count Agenor Romuald Gołuchowski (1812–1875), Austrian statesman and Viceroy of Galicia, photographed by Walery Rzewuski (1837–1888) and distributed by A. Bogdanowicz in Lviv; National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Agenor Romuald Gołuchowski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Portrait of a woman from the Stanislaw Zelenski family circle (Krakow 1880-1888, Polona F.43043)",
+			"description_en": "1880–1888 Kraków cabinet portrait of an unidentified woman holding a book, from the family circle of Stanisław Żeleński, photographed by Walery Rzewuski (1837–1888, Kraków recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1888"
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 12 No. 291 - 26 July 1873 illustrated front page (Warsaw 1873, Polona mf. 32462)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 12, No. 291, 26 July 1873), published by Józef Unger, featuring a domestic genre wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1873-07-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 12 No. 313 - 27 December 1873 Christmas Nativity front page (Warsaw 1873, Polona mf. 32462)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 12, No. 313, 27 December 1873), published by Józef Unger, featuring a Christmas Adoration of the Shepherds wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1873-12-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 11 No. 287 - 28 June 1873 illustrated front page (Warsaw 1873, Polona mf. 32461)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 11, No. 287, 28 June 1873), published by Józef Unger, featuring a mountain valley and castle wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1873-06-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 11 No. 275 - 5 April 1873 illustrated front page (Warsaw 1873, Polona mf. 32461)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 11, No. 275, 5 April 1873), published by Józef Unger, featuring a seated child wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1873-04-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Felix Mendelssohn - Lieder ohne Worte No. 41 in A major 25 MP title page (Bonn N. Simrock ca. 1851, Polona Mus.III.87.002)",
+			"description_en": "Ca. 1851 Bonn 24.5-megapixel decorative title page of Felix Mendelssohn's \"Lieder ohne Worte für das Pianoforte\" (No. 41 in A major), published by N. Simrock; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1851"
+		},
+		{
+			"seq": 32,
+			"stem": "Felix Mendelssohn - Ottetto Op. 20 piano four-hands arrangement 23 MP title page (Leipzig Breitkopf & Hartel 1833, Polona Mus.III.96.252-1)",
+			"description_en": "1833 Leipzig 22.7-megapixel calligraphic title page of Felix Mendelssohn's String Octet Op. 20 arranged for piano four hands by the composer (\"Ottetto Oeuv. 20... dédié à son ami Edouard Ritz\"), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 33,
+			"stem": "George Frideric Handel and Tomasz August Olizarowski - Modlitwa za Kraj Polish emigre music print (Paris ca. 1860, Polona Mus.II.19.195 Cim.)",
+			"description_en": "Ca. 1860 Paris Polish émigré music print \"Modlitwa za Kraj : Na solo i chór z towarzyszeniem organów\", setting patriotic Polish lyrics by Tomasz August Olizarowski (1811–1879) to music by George Frideric Handel (1685–1759); National Library of Poland.",
+			"categories": [
+				"Georg Friedrich Händel",
+				"Polish-language sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Sebastian Bach - Compositionen fur die Orgel Band 8 24 MP title page (Leipzig C. F. Peters ca. 1880, Polona Mus.III.147.021-8)",
+			"description_en": "Ca. 1880 Leipzig 23.6-megapixel title page with engraved pipe-organ vignette of \"Johann Sebastian Bach's Compositionen für die Orgel, Band 8\", critically edited by Friedrich Conrad Griepenkerl (1782–1849) and Ferdinand Roitzsch (1805–1889), published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Sheet music of Johann Sebastian Bach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Johann Sebastian Bach - Johannes-Passion BWV 245 vocal score title page (Berlin Bote & Bock 1865, Polona Mus.II.20.609)",
+			"description_en": "1865 Berlin and Posen title page of Johann Sebastian Bach's St. John Passion, BWV 245 (\"Johannes-Passion\"), vocal score arranged by Julius Stern (1820–1883) and published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Sheet music of Johann Sebastian Bach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 36,
+			"stem": "Johann Sebastian Bach - Ouverture ou suite en si mineur BWV 1067 first edition title page (Leipzig C. F. Peters 1850, Polona Mus.III.145.808)",
+			"description_en": "Ca. 1850 Leipzig 21.9-megapixel calligraphic title page of the first published edition of Johann Sebastian Bach's Orchestral Suite No. 2 in B minor, BWV 1067 (\"Ouverture ou suite en si mineur... publiée pour la première fois d'après le manuscrit original par S. W. Dehn\"), edited by Siegfried Wilhelm Dehn (1799–1858) and published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Sheet music of Johann Sebastian Bach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 37,
+			"stem": "Ludwig van Beethoven - Sonate geschrieben im 10-ten Lebensjahre WoO 47 Nr 1 opening page (Vienna Tobias Haslinger 1822, Polona Mus.III.110.002 Cim.)",
+			"description_en": "1822 Vienna 14.6-megapixel lifetime edition opening music page of Ludwig van Beethoven's Kurfürstensonate No. 1 in E-flat major, WoO 47 No. 1 (\"Sonate geschrieben im 10-ten Lebensjahre\"), published by Tobias Haslinger (1787–1842); National Library of Poland.",
+			"categories": [
+				"Sheet music of Ludwig van Beethoven",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		}
+	]
+}
