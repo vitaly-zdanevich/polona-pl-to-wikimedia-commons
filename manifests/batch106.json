@@ -1,0 +1,380 @@
+{
+	"batch": 106,
+	"summary_title": "Add Polona Batch 106 manifest and receipts",
+	"summary_body": "Includes 1546 Leipzig Leonardo Bruni Historia rerum gestarum in Graecia, 1514 Krakow Piotr Gaszowiec Computus novus, 1519 Augsburg Filippo Buonaccorsi Callimachus Historia de rege Vladislao, 1500 Venice Appian Historia Romana incunabulum, 1567 Basel 56 MP Olaus Magnus Historia de gentibus septentrionalibus (Jagiellonian Library), 1715 192 MP Johann Baptist Homann Theatrum belli Rhenani, 1807 132 MP Alexandre Berthier Carte topographique des environs de Versailles, 1752 52 MP London map of Prussia and Poland, 1738 38 MP Prospect of Uzice Serbia (Jagiellonian Library), 1759 56 MP Bartolomeo Francesco Rastrelli Wooden Winter Palace plan, 1825 31 MP Jean Bosq Battle of Austerlitz, pre-1800 93 MP Pont Neuf Paris architectural elevation, 1840 Tomb of Casimir the Great in Krakow, five verso-verified 1861-1865 Karol Beyer portraits (poet Wincenty Pol, Countess Dowgiallowa nee Potocka, Marcelina Borkowska, Father Jozef Stecki, unidentified gentleman), four 1871-1873 Tygodnik Illustrowany issues (Wikidata-linked), and seven 1836-1884 Franz Liszt editions (Deuxieme valse oubliee, Soirees musicales, La serenata et l orgia, Warsaw illustrated Rakoczy March, Rhapsodies Hongroises, 6 Chants polonais after Chopin).",
+	"creator_death_years": {
+		"Bruni, Leonardo (ok. 1370-1444)": 1444,
+		"Gaszowiec, Piotr (ca 1430-1474)": 1474,
+		"Kallimach Buonaccorsi, Filip (1437-1496)": 1496,
+		"Appianus Alexandrinus (ca 100-ca 180) Autor": 180,
+		"Olaus Magnus (1490-1557)": 1557,
+		"Homann, Johann Baptista (1664-1724). Autor Wydawca": 1724,
+		"Berthier, Alexandre (1753-1815)": 1815,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Liszt, Ferenc (1811-1886)": 1886
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Leonardo Bruni - Historia rerum gestarum in Graecia Xenophon interpretation title page (Leipzig Valentin Bapst 5 February 1546, Polona SD XVI.O.6320)",
+			"description_en": "5 February 1546 Leipzig Renaissance printed title page (printed by Valentin Bapst, edited by Joachim Camerarius) of Italian humanist Leonardo Bruni's (ca. 1370–1444) \"Historia rerum gestarum in Graecia\" based on Xenophon; National Library of Poland.",
+			"categories": [
+				"1546 books",
+				"Leonardo Bruni",
+				"National Library of Poland"
+			],
+			"date_override": "5 February 1546"
+		},
+		{
+			"seq": 3,
+			"stem": "Piotr Gaszowiec - Computus novus et ecclesiasticus with woodcut royal coats of arms 20 MP title page (Krakow Florian Ungler and Wolfgang Lern 1514, Polona mf. B139)",
+			"description_en": "1514 Kraków 20.2-megapixel Renaissance woodcut title page (printed by Florian Ungler and Wolfgang Lern) of Jagiellonian University rector Piotr Gaszowiec's (ca. 1430–1474) astronomical manual \"Computus novus et ecclesiasticus\", featuring woodcut shields of Poland, Lithuania, and Kraków; National Library of Poland.",
+			"categories": [
+				"1514 books",
+				"Books about astronomy",
+				"National Library of Poland"
+			],
+			"date_override": "1514"
+		},
+		{
+			"seq": 4,
+			"stem": "Filippo Buonaccorsi Callimachus - Historia de rege Vladislao seu clade Varnensi Renaissance woodcut border 19 MP title page (Augsburg Grimm and Wirsung 30 May 1519, Polona SD XVI.Qu.87)",
+			"description_en": "30 May 1519 Augsburg 19.1-megapixel two-color Renaissance woodcut-border title page (printed by Sigmund Grimm and Marx Wirsung) of Polish-Italian humanist Filippo Buonaccorsi Callimachus's (1437–1496) \"Historia de rege Vladislao, seu clade Varnensi\" chronicling King Władysław III of Poland and the Battle of Varna; National Library of Poland.",
+			"categories": [
+				"1519 books",
+				"Filippo Buonaccorsi",
+				"Battle of Varna",
+				"National Library of Poland"
+			],
+			"date_override": "30 May 1519"
+		},
+		{
+			"seq": 5,
+			"stem": "Appian of Alexandria translated by Pier Candido Decembrio - Historia Romana 20 MP incunabulum title page (Venice Cristoforo de Pensi 20 November 1500, Polona SD Inc.F.1337 adl.)",
+			"description_en": "20 November 1500 Venetian 19.8-megapixel incunabulum title page (printed by Cristoforo de Pensi) of Appian of Alexandria's (ca. 95–ca. 165) \"Historia Romana\" in the Renaissance Latin translation of Pier Candido Decembrio; National Library of Poland.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"Appian",
+				"National Library of Poland"
+			],
+			"date_override": "20 November 1500"
+		},
+		{
+			"seq": 6,
+			"stem": "Olaus Magnus - Historia de Gentium Septentrionalium variis conditionibus 56 MP Renaissance folio title page (Basel Sebastian Henricpetri 1567, Polona BJ St. Dr. Cim. 8796)",
+			"description_en": "1567 Basel 56.2-megapixel Renaissance folio title page (published by Sebastian Henricpetri) of Archbishop Olaus Magnus's (1490–1557) monumental Nordic ethnography and natural history \"Historia de gentium septentrionalium variis conditionibus\"; Jagiellonian Library.",
+			"categories": [
+				"1567 books",
+				"Olaus Magnus",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1567"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Baptist Homann - Theatrum belli Rhenani Upper Rhine War of the Spanish Succession 192 MP hand-colored map (Nuremberg ante 1715, Polona ZZK 582)",
+			"description_en": "Ante 1715 Nuremberg 192.3-megapixel hand-colored Baroque copperplate military theatre map \"Theatrum belli Rhenani\" depicting the Upper Rhine frontier (Alsace, Palatinate, Baden, Breisgau) during the War of the Spanish Succession, by Johann Baptist Homann (1664–1724); National Library of Poland.",
+			"categories": [
+				"1710s maps",
+				"Maps by Johann Baptist Homann",
+				"Old maps of the Rhine",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1715"
+		},
+		{
+			"seq": 9,
+			"stem": "Alexandre Berthier - Carte topographique des environs de Versailles dite des Chasses Imperiales Napoleonic title sheet 132 MP (Paris Depot de la Guerre 1807, Polona ZZK 20 850)",
+			"description_en": "1807 Parisian 131.6-megapixel copperplate engraved title sheet of Marshal Louis-Alexandre Berthier's (1753–1815) \"Carte topographique des environs de Versailles dite des Chasses Impériales\", published under Emperor Napoleon by the Dépôt de la Guerre; National Library of Poland.",
+			"categories": [
+				"1807 maps",
+				"Old maps of Versailles",
+				"Louis-Alexandre Berthier",
+				"National Library of Poland"
+			],
+			"date_override": "1807"
+		},
+		{
+			"seq": 10,
+			"stem": "A new and accurate map of the Kingdom of Prussia and Polish Prussia after Didier Robert de Vaugondy 52 MP hand-colored map (London 1752, Polona ZZK 14 750)",
+			"description_en": "1752 London 52.1-megapixel hand-colored English copperplate map \"A new & accurate map of the Kingdom Prussia and Polish Prussia: from the Sieur Robert's atlas\", engraved by John Gibson after Didier Robert de Vaugondy and Thomas Salmon; National Library of Poland.",
+			"categories": [
+				"1752 maps",
+				"Old maps of Prussia",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "John Gibson (engraver), after Didier Robert de Vaugondy and Thomas Salmon (1752)",
+			"date_override": "1752",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Prospect der Stadt und Schloss Uschitza in Servien 1738 siege view of Uzice Serbia 38 MP engraving (1738, Polona BJ Graf. I. 23419)",
+			"description_en": "1738 38.0-megapixel Baroque military siege engraving \"Prospect der Stadt u. Schloß Uschitza in Servien\" depicting the hilltop fortress and town of Užice in Serbia during the Austro-Turkish War (1737–1739); Jagiellonian Library.",
+			"categories": [
+				"Užice",
+				"1738 prints",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Anonymous (1738)",
+			"date_override": "1738",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Bartolomeo Francesco Rastrelli - Palais de bois batis en 4 mois temporary Wooden Winter Palace St. Petersburg 56 MP architectural plan (1750-1759, Polona R.5363-WAF.97)",
+			"description_en": "1750–1759 55.9-megapixel hand-colored Baroque architectural ground plan \"Palais de bois bâtis en 4 mois par l'Impératrice Élisabeth\" showing Empress Elizabeth's temporary wooden Winter Palace in Saint Petersburg, by Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1750-1759"
+		},
+		{
+			"seq": 19,
+			"stem": "Jean Bosq after Carle Vernet - Bataille d Austerlitz 1805 Napoleonic Wars battle 31 MP engraving (1801-1825, Polona G.61335-II)",
+			"description_en": "1801–1825 31.0-megapixel French copperplate battle engraving \"Bataille d'Austerlitz commandée par S. M. l'Empereur\" depicting Napoleon at the Battle of Austerlitz (2 December 1805), engraved by Jean Bosq after Carle Vernet (1758–1836); National Library of Poland.",
+			"categories": [
+				"Battle of Austerlitz",
+				"Carle Vernet",
+				"National Library of Poland"
+			],
+			"author_override": "Jean Bosq (engraver), after Carle Vernet (1758–1836)",
+			"date_override": "1801-1825",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Developpement du Pont Neuf a Paris architectural elevation and plan of Pont Neuf 93 MP engraving (ante 1800, Polona G.32066-WAF.349)",
+			"description_en": "Pre-1800 93.4-megapixel French architectural elevation, cross-section, and pier plan \"Développement du Pont Neuf à Paris, commencé à bâtir en 1578\" documenting the historic Pont Neuf across the Seine in Paris; National Library of Poland.",
+			"categories": [
+				"Pont Neuf",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (before 1800)",
+			"date_override": "ante 1800",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Augustin-Francois Lemaitre - Tombeau de Kasimir le Grand tomb of King Casimir III the Great in Wawel Cathedral Krakow engraving (1840, Polona G.23596)",
+			"description_en": "1840 French architectural steel engraving \"Tombeau de Kasimir le Grand, dans l'Église de Krakovie\" depicting the Gothic marble sarcophagus and canopy of King Casimir III the Great in Wawel Cathedral, Kraków, directed by Augustin-François Lemaître (1797–1870); National Library of Poland.",
+			"categories": [
+				"Casimir III of Poland",
+				"Wawel Cathedral",
+				"1840 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Augustin-François Lemaître (1797–1870), after Vormser",
+			"date_override": "1840",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Polish poet and geographer Wincenty Pol (Warsaw ca. 1861, Polona F.88338-W)",
+			"description_en": "Ca. 1861 Warsaw studio carte-de-visite albumen portrait of Polish Romantic poet and geographer Wincenty Pol (1807–1872), inscribed on verso, photographed by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Wincenty Pol",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of a young gentleman with folded arms (Warsaw 1860-1865, Polona F.2674-W)",
+			"description_en": "1860–1865 Warsaw studio carte-de-visite albumen portrait of an unidentified young gentleman from the Józef Ignacy Kraszewski collection, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860-1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Countess Dowgiallowa nee Potocka (Warsaw ca. 1863, Polona F.13933)",
+			"description_en": "Ca. 1863 Warsaw studio carte-de-visite albumen portrait of Countess Dowgiałłowa née Potocka in dark silk crinoline gown (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Marcelina Borkowska (Warsaw ca. 1865, Polona F.2769)",
+			"description_en": "Ca. 1865 Warsaw studio carte-de-visite albumen portrait of Marcelina Borkowska née Grocholska from the Józef Ignacy Kraszewski collection (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Studio carte-de-visite albumen portrait of Father Jozef Stecki (Warsaw 1861, Polona F.119170-W)",
+			"description_en": "1861 Warsaw studio carte-de-visite albumen portrait of Polish Catholic priest Father Józef Stecki (inscribed on verso), photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861"
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 7 No. 173 22 April 1871 front page with sculpture engraving 19 MP (Warsaw Jozef Unger 1871, Polona mf. 32399)",
+			"description_en": "22 April 1871 Warsaw 18.6-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 7, No. 173, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1871)",
+			"date_override": "22 April 1871",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 8 No. 199 21 October 1871 front page with castle landscape wood engraving 17 MP (Warsaw Jozef Unger 1871, Polona mf. 32400)",
+			"description_en": "21 October 1871 Warsaw 17.1-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 8, No. 199, published by Józef Unger), featuring a full-width wood engraving of a hillside castle and pastures; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1871)",
+			"date_override": "21 October 1871",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 7 No. 172 15 April 1871 front page with wood-engraved portrait 18 MP (Warsaw Jozef Unger 1871, Polona mf. 32399)",
+			"description_en": "15 April 1871 Warsaw 17.9-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 7, No. 172, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1871)",
+			"date_override": "15 April 1871",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 11 No. 263 11 January 1873 front page with coastal cliff wood engraving 18 MP (Warsaw Jozef Unger 1873, Polona mf. 32461)",
+			"description_en": "11 January 1873 Warsaw 17.9-megapixel front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 11, No. 263, published by Józef Unger); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (published by Józef Unger, 1873)",
+			"date_override": "11 January 1873",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt - Deuxieme Valse oubliee S. 215 No. 2 lifetime first edition score opening page (Berlin Bote and Bock 1884, Polona Mus.III.91.467)",
+			"description_en": "1884 Berlin lifetime first-edition engraved score opening page (published by Ed. Bote & G. Bock) of Franz Liszt's (1811–1886) late piano work \"Deuxième Valse oubliée\" (S. 215/2); National Library of Poland.",
+			"categories": [
+				"1880s music",
+				"Franz Liszt",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt - Soirees musicales de Rossini transcrites pour le piano dedicated to Countess Julie Samoyloff 34 MP title page (Mainz Schott 1838, Polona Mus.III.146.453)",
+			"description_en": "1838 Mainz 34.1-megapixel lifetime calligraphic engraved title page (published by B. Schott's Söhne) of Franz Liszt's (1811–1886) \"Soirées musicales de Rossini transcrites pour le piano\" (S. 424), dedicated to Countess Julie Samoyloff; National Library of Poland.",
+			"categories": [
+				"1830s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt - La serenata et l orgia Grande fantaisie sur les Soirees musicales de Rossini 30 MP title page (Mainz Schott 1836, Polona Mus.III.146.449)",
+			"description_en": "1836 Mainz & Antwerp 30.2-megapixel lifetime first-edition engraved title page (published by B. Schott) of Franz Liszt's (1811–1886) \"La serenata et l'orgia: Grande fantaisie pour le piano sur des motifs des Soirées musicales de Rossini\", Op. 8 (S. 422); National Library of Poland.",
+			"categories": [
+				"1830s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Liszt - Rakoczy marsz Hungarian March illustrated mounted hussar Warsaw lithographic cover (Warsaw J. Kaufmann ca. 1860, Polona Mus.III.162.198 Cim.)",
+			"description_en": "Ca. 1860 Warsaw illustrated lithographic sheet-music cover (published by J. Kaufmann i Spółka) depicting a mounted Hungarian hussar for Franz Liszt's (1811–1886) \"Rakoczy marsz (marsz węgierski)\" for piano; National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Liszt - 3me Serie des Rhapsodies Hongroises No. 12 Schlesinger edition title page (Berlin Schlesinger ca. 1870, Polona Mus.III.96.899)",
+			"description_en": "Ca. 1870 Berlin printed title page (published by Schlesinger'sche Buch- und Musikhandlung / Rob. Lienau) for Franz Liszt's (1811–1886) \"3me Série des Rhapsodies Hongroises\" (including Rhapsody No. 12 dedicated to Joseph Joachim and Rakoczy March); National Library of Poland.",
+			"categories": [
+				"1870s music",
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Franz Liszt after Fryderyk Chopin - 6 Chants polonais Op. 74 first edition 29 MP lithographic title page (Berlin A. M. Schlesinger 1860, Polona Mus.III.63.680)",
+			"description_en": "1860 Berlin 29.1-megapixel lifetime first-edition tinted lithographic title page (published by A. M. Schlesinger) of Franz Liszt's (1811–1886) celebrated piano transcriptions \"6 Chants polonais, Op. 74 de Fr. Chopin\" (S. 480), dedicated to Princess Marie zu Hohenlohe; National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Liszt",
+				"Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 40,
+			"stem": "Franz Liszt - Rhapsodie hongroise No. 2 engraved piano score opening page 22 MP (Warsaw Ferdynand Hosick ca. 1865, Polona Mus.III.106.329)",
+			"description_en": "Ca. 1865 Warsaw 22.3-megapixel engraved piano score opening page (published by Ferdynand Hösick) of Franz Liszt's (1811–1886) \"Hungarian Rhapsody No. 2\" (S. 244/2); National Library of Poland.",
+			"categories": [
+				"1860s music",
+				"Franz Liszt",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		}
+	]
+}
