@@ -1,0 +1,401 @@
+{
+	"batch": 126,
+	"summary_title": "Add Polona Batch 126 manifest and receipts",
+	"summary_body": "Highlighted by the 13 December 1468 Rome 35 MP Conrad Sweynheym & Arnold Pannartz incunabulum of St. Jerome Epistolae (one of the earliest books printed in Italy). Also includes 1494 Venice Strabo Geographia incunabulum, 1545 Rome Greek editio princeps of Claudius Aelianus Varia Historia, 1575 Krakow 2nd edition Biblia Leopolity woodcut, seven 38-192 MP maps (185 MP Nicolaes Visscher Electorate of Cologne, 1817 Arrowsmith Russia and Germany, 1824 Stieler Eastern Hemisphere, 1857 Perthes Bohemia/Moravia/Silesia and Italy, and 192 MP 1855 August Heinrich Petermann Crimean War Southwest Crimea map), 1785 Christian August Gunther Plauen, Jakob Alt Burshtyn Ukraine, 1788 Christian von Mechel Ochakiv & Kinburn Siege Ukraine, 1810 80 MP Johan Fredrik Martin Trollhattan Falls Sweden, six verso-verified 1873-1890 Edward Trzemeski Lwow photographs (incl. Stanislaw Dobrzanski and Pidhirtsi), four 1865-1867 Wikidata-linked Tygodnik Illustrowany front pages, and five Iwan Muller/Rossini, 1838 Liszt/Schubert Der Wanderer, Heller, Leybach, and Chopin editions.",
+	"creator_death_years": {
+		"Hieronim (święty ; ok. 340-ok. 420) Autor": 420,
+		"Strabon (ok. 68 p.n.e.-ok. 26) Autor": 26,
+		"Klaudiusz Elian (ok. 170-ok. 235). Autor": 235,
+		"Petermann, August Heinrich (1822-1878)": 1878,
+		"Günther, Christian August (1760-1824)": 1824,
+		"Alt, Jakob (1789-1872)": 1872,
+		"Mechel, Christian von (1737-1817)": 1817,
+		"Martin, Johan Fredrik (1755-1816)": 1816,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Müller, Iwan (1786-1854)": 1854,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Heller, Stephen (1813-1888)": 1888,
+		"Leybach, Ignace Xavier Joseph (1817-1891)": 1891,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Saint Jerome - Epistolae 1468 Rome Sweynheym and Pannartz 35 MP incunabulum leaf (Rome 1468, Polona SD Inc.F.1514)",
+			"description_en": "13 December 1468 Rome 35.0-megapixel folio incunabulum leaf of Saint Jerome's \"Epistolae\" (edited by Giovanni Andrea Bussi), printed in Rome by Conrad Sweynheym (d. 1477) and Arnold Pannartz (d. 1476)—one of the earliest printed books produced in Italy; National Library of Poland.",
+			"categories": [
+				"1468 books",
+				"Incunabula",
+				"Saint Jerome",
+				"National Library of Poland"
+			],
+			"date_override": "1468-12-13"
+		},
+		{
+			"seq": 4,
+			"stem": "Claudius Aelianus - Varia Historia Greek editio princeps title page (Rome Antonio Blado 1545, Polona SD Z.A.81)",
+			"description_en": "January 1545 Rome title page with woodcut Kairos printer emblem of the Greek editio princeps (first printed edition) of Claudius Aelianus's \"Poikile historia\" (Varia Historia) together with Heraclides Lembus and Polemon, printed by Antonio Blado (1516–1567); National Library of Poland.",
+			"categories": [
+				"1545 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1545-01"
+		},
+		{
+			"seq": 5,
+			"stem": "Strabo - Geographia incunabulum index leaf (Venice Giovanni Rosso 1494-1495, Polona SD Inc.F.1082)",
+			"description_en": "28 January 1494/95 Venice 16.7-megapixel incunabulum index leaf of Strabo's \"Geographia\" (translated by Guarino of Verona and Gregorio Tifernate, edited by Antonio Mancinelli), printed by Giovanni Rosso (Ioannes Rubeus); National Library of Poland.",
+			"categories": [
+				"1494 books",
+				"Incunabula",
+				"Strabo",
+				"National Library of Poland"
+			],
+			"author_override": "Strabo (ca. 64 BC–ca. 24 AD), translated by Guarino of Verona",
+			"date_override": "1494"
+		},
+		{
+			"seq": 6,
+			"stem": "Jan Leopolita - Biblia Leopolity 1575 second edition Genesis Creation woodcut leaf 25 MP (Krakow Mikolaj Szarfenberger 1575, Polona SD XVI.F.102)",
+			"description_en": "1575 Kraków 25.4-megapixel illustrated opening leaf of Genesis with Renaissance woodcut of the Creation of Eve from the second edition of \"Biblia Leopolity\" (edited by Jan Leopolita, printed by Mikołaj Szarfenberger); National Library of Poland.",
+			"categories": [
+				"1575 books",
+				"Polish Bibles",
+				"National Library of Poland"
+			],
+			"author_override": "Edited by Jan Leopolita (1523–1572), printed by Mikołaj Szarfenberger",
+			"date_override": "1575",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Nicolaes Visscher - Regionum Coloniense Electoratu et Archiepiscopatu Electorate of Cologne 185 MP map (Amsterdam ante 1679, Polona ZZK 12 165)",
+			"description_en": "Pre-1679 Amsterdam 184.9-megapixel hand-colored engraved map \"Regionum Coloniense Electoratu et Archiepiscopatu subditarum peraccurata tabula\" depicting the Electorate and Archbishopric of Cologne along the Rhine, published by Nicolaes Visscher I (1618–1679); National Library of Poland.",
+			"categories": [
+				"1670s maps",
+				"Old maps of Germany",
+				"Maps by Nicolaes Visscher I",
+				"National Library of Poland"
+			],
+			"author_override": "Nicolaes Visscher I (1618–1679)",
+			"date_override": "before 1679",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Aaron Arrowsmith - Russia in Europe north part 40 MP map (Edinburgh A. Constable 1817, Polona ZZK 22 901)",
+			"description_en": "1817 Edinburgh 40.1-megapixel engraved map \"Russia in Europe: north part\" by English cartographer Aaron Arrowsmith (1750–1823), engraved by Sidney Hall and published by Archibald Constable & Co.; National Library of Poland.",
+			"categories": [
+				"1817 maps",
+				"Old maps of Russia",
+				"Maps by Aaron Arrowsmith",
+				"National Library of Poland"
+			],
+			"author_override": "Aaron Arrowsmith (1750–1823), engraved by Sidney Hall",
+			"date_override": "1817",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Adolf Stieler - Schul-Atlas Eastern Hemisphere Ostliche Halbkugel 38 MP map (Gotha Justus Perthes 1824, Polona ZZK 0.2 751)",
+			"description_en": "1824 Gotha 38.3-megapixel hand-colored Eastern Hemisphere world map (\"Östliche Halbkugel\") from \"Schul-Atlas der neuern Erdbeschreibung in 20 Karten\" after Adolf Stieler, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1824 maps",
+				"Old maps of the world",
+				"Maps by Adolf Stieler",
+				"National Library of Poland"
+			],
+			"author_override": "Adolf Stieler (1775–1836), published by Justus Perthes",
+			"date_override": "1824",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Aaron Arrowsmith - Germany N. E. part 41 MP map (Edinburgh A. Constable 1817, Polona ZZK 22 899)",
+			"description_en": "1817 Edinburgh 41.3-megapixel engraved map \"Germany: N. E. part\" by Aaron Arrowsmith (1750–1823), engraved by Sidney Hall and published by Archibald Constable & Co.; National Library of Poland.",
+			"categories": [
+				"1817 maps",
+				"Old maps of Germany",
+				"Maps by Aaron Arrowsmith",
+				"National Library of Poland"
+			],
+			"author_override": "Aaron Arrowsmith (1750–1823), engraved by Sidney Hall",
+			"date_override": "1817",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Adolf Stieler and Hermann Berghaus - Ostliches Deutschland Bohmen Mahren und Schlesien 99 MP map (Gotha Justus Perthes 1857, Polona ZZK 23 062)",
+			"description_en": "1857 Gotha 98.9-megapixel hand-colored engraved map \"Östliches Deutschland oder Böhmen, Mähren und Schlesien\" compiled by Hermann Berghaus (1828–1890) for Stieler's Hand-Atlas, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1857 maps",
+				"Old maps of Bohemia",
+				"Old maps of Silesia",
+				"Maps by Adolf Stieler",
+				"National Library of Poland"
+			],
+			"author_override": "Hermann Berghaus (1828–1890) and Adolf Stieler (1775–1836)",
+			"date_override": "1857",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "August Heinrich Petermann - Kriegskarten No 5 Special-Karte des Sud-Westl. Theils der Krim Eupatoria Simferopol 192 MP map (Gotha 1855, Polona ZZK 18 548)",
+			"description_en": "1855 Gotha 192.4-megapixel Crimean War topographical map \"Kriegskarten N.o 5: A. Petermann's Special-Karte des Süd-Westl. Theils der Krim bis Eupatoria & Simferopol\" by German cartographer August Heinrich Petermann (1822–1878), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1855 maps",
+				"Old maps of Crimea",
+				"Maps of the Crimean War",
+				"Maps by August Heinrich Petermann",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich von Stulpnagel and Adolf Stieler - Italien 94 MP hand-colored map (Gotha Justus Perthes 1857, Polona ZZK 23 023)",
+			"description_en": "1857 Gotha 93.6-megapixel hand-colored engraved map \"Italien\" compiled by Friedrich von Stülpnagel (1786–1865) for Stieler's Hand-Atlas, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"1857 maps",
+				"Old maps of Italy",
+				"Maps by Adolf Stieler",
+				"National Library of Poland"
+			],
+			"author_override": "Friedrich von Stülpnagel (1786–1865) and Adolf Stieler (1775–1836)",
+			"date_override": "1857",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "17th-century coastal port city panorama 58 MP copper engraving (1600-1700, Polona G.2851-Sz.)",
+			"description_en": "17th-century 57.8-megapixel wide panoramic copper engraving of a European walled city seen from its harbor with sailing ships in the foreground; National Library of Poland.",
+			"categories": [
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (17th-century engraver)",
+			"date_override": "1600-1700",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Christian August Gunther - Quatrieme vue de Reisewitz pres de Plauen near Dresden 31 MP etching (1785, Polona G.35201-WAF.790)",
+			"description_en": "1785 30.9-megapixel landscape etching \"Quatrième vue de Reisewitz près de Plauen\" depicting the Baroque garden fountains of Reisewitz near Plauen (Dresden), by Saxon printmaker Christian August Günther (1760–1824); National Library of Poland.",
+			"categories": [
+				"Dresden in art",
+				"1785 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1785",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 19,
+			"stem": "Jakob Alt - Vue du Jardin de Burstin en Galicie Burshtyn 32 MP lithograph (Vienna 1825-1850, Polona G.3799)",
+			"description_en": "1825–1850 Vienna 32.1-megapixel lithograph \"Vue du Jardin de Burstin en Galicie\" depicting the estate park and church of Burshtyn (Galicia, Ukraine), by Austrian landscape painter Jakob Alt (1789–1872); National Library of Poland.",
+			"categories": [
+				"Jakob Alt",
+				"Burshtyn",
+				"National Library of Poland"
+			],
+			"date_override": "1825-1850",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 21,
+			"stem": "Christian von Mechel after Francesco Casanova and Carl Schutz - Prospect von Oczakow und Kinburn 1788 Siege 34 MP hand-colored engraving (1788, Polona G.4370)",
+			"description_en": "1788 34.1-megapixel hand-colored battle panorama \"Prospect von Oczakow und Kinburn = Vue d'Oczakow et de Kinburn\" depicting the Russo–Turkish War siege and naval bombardment of Ochakiv and Kinburn on the Black Sea coast (Ukraine), engraved by Christian von Mechel (1737–1817) after Francesco Casanova and Carl Schütz; National Library of Poland.",
+			"categories": [
+				"Siege of Ochakov (1788)",
+				"Christian von Mechel",
+				"1788 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1788",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 23,
+			"stem": "Johan Fredrik Martin - Vue des Cataractes a Trollhattan and Ekeblad Lock Sweden 80 MP hand-colored aquatint (ca. 1810, Polona R.4389-WAF.19)",
+			"description_en": "Ca. 1810 80.1-megapixel hand-colored aquatint \"Vue de Cataractes à Trollhättan & de l'Écluse Ekeblad\" depicting the waterfalls and canal lock at Trollhättan in western Sweden, by Swedish printmaker Johan Fredrik Martin (1755–1816); National Library of Poland.",
+			"categories": [
+				"Johan Fredrik Martin",
+				"Trollhättan",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1810",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 24,
+			"stem": "Edward Trzemeski - Vignette portrait of Jadwiga Jaskolska (Lviv and Krynica ca. 1890, Polona F.76386-AFF.III-95)",
+			"description_en": "Ca. 1890 Lviv/Krynica carte-de-visite vignette portrait of Jadwiga Jaskólska, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI LWÓW I KRYNICA\" recto and pink verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1890s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Trzemeski - Full-length portrait of Eugenie Guerard (Lviv 1879, Polona F.611)",
+			"description_en": "1879 Lviv full-length studio portrait of Eugénie Guérard in white evening dress, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI WE LWOWIE\" recto and verso studio marks with 1879 French dedication verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 27,
+			"stem": "Edward Trzemeski - Stanislaw Dobrzanski and actor in theatrical comedy costume (Lviv ca. 1873, Polona F.3372)",
+			"description_en": "Ca. 1873 Lviv theatrical studio portrait of Polish dramatist and actor Stanisław Dobrzański (1847–1880) with a colleague in period comedy costume, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI WE LWOWIE\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 28,
+			"stem": "Edward Trzemeski - Podhorce Pidhirtsi Castle garden and church avenue (Pidhirtsi ca. 1880, Polona F.20272)",
+			"description_en": "Ca. 1880 architectural landscape photograph \"Podhorce: Ogród z kościołem\" looking down the formal garden avenue toward St. Joseph Church at Pidhirtsi Castle (Ukraine), photographed by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Edward Trzemeski - Portrait of an unidentified gentleman in polka-dot bow tie (Lviv ca. 1875, Polona F.6721)",
+			"description_en": "Ca. 1875 Lviv studio portrait of an unidentified gentleman with moustache and polka-dot bow tie, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI WE LWOWIE ul. Kopernika\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Edward Trzemeski - Portrait of Zofia Roguska nee Tyszkowska (Lviv and Krynica ca. 1890, Polona F.76347-AFF.III-95)",
+			"description_en": "Ca. 1890 Lviv/Krynica carte-de-visite vignette portrait of Zofia Roguska, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI LWÓW I KRYNICA\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1890s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 15 No. 400 - 25 May 1867 illustrated front page (Warsaw 1867, Polona mf. 32398)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 15, No. 400, 25 May 1867), published by Józef Unger, featuring a dramatic mountain eagle wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-05-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 16 No. 429 - 14 December 1867 illustrated front page (Warsaw 1867, Polona mf. 32460)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 16, No. 429, 14 December 1867), published by Józef Unger, featuring a hunting party wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-12-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 15 No. 398 - 11 May 1867 illustrated front page (Warsaw 1867, Polona mf. 32398)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 15, No. 398, 11 May 1867), published by Józef Unger, featuring a fortified town landscape wood engraving; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-05-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Vol. 12 No. 323 - 2 December 1865 illustrated front page (Warsaw 1865, Polona mf. 32414)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Vol. 12, No. 323, 2 December 1865), published by Józef Unger, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-12-02",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Iwan Muller after Gioachino Rossini - Troisieme Fantaisie pour la clarinette title page (Braunschweig J. P. Spehr ca. 1820, Polona Mus.III.99.403 Cim.)",
+			"description_en": "Ca. 1820 Braunschweig calligraphic title page of \"Troisième Fantaisie pour la Clarinette avec accompagnement de Pianoforte ou Harpe sur la cavatine du Barbier de Séville de Rossini\" by clarinet virtuoso and inventor Iwan Müller (1786–1854), published by J. P. Spehr; National Library of Poland.",
+			"categories": [
+				"Iwan Müller",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1820"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt after Franz Schubert - Der Wanderer No. 11 title page (Vienna Diabelli 1838, Polona Mus.III.80.673-11 Cim.)",
+			"description_en": "1838 Vienna early edition title page of \"Lieder von Fr. Schubert für das Piano-Forte übertragen von Fr. Liszt, No. 11: Der Wanderer\", published by A. Diabelli und Comp.; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 37,
+			"stem": "Stephen Heller after Franz Schubert - Dreissig Lieder Nr. 19 Des Madchens Klage opening page (Cologne M. Schloss ca. 1860, Polona Mus.III.74.429-19)",
+			"description_en": "Ca. 1860 Cologne opening music page of Stephen Heller's (1813–1888) piano transcription of Franz Schubert's \"Des Mädchens Klage\" (Dreissig Lieder von Franz Schubert, Nr. 19), published by M. Schloss; National Library of Poland.",
+			"categories": [
+				"Stephen Heller",
+				"Franz Schubert",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 39,
+			"stem": "Ignace Leybach after Giuseppe Verdi - La Traviata Fantaisie brillante Op. 160 title page (Mainz Schott 1874-1879, Polona Mus.III.77.527)",
+			"description_en": "1874–1879 Mainz lithographic title page of \"La Traviata, Opéra de Verdi: Fantaisie brillante pour piano, Op. 160\" by French pianist-composer Ignace Xavier Joseph Leybach (1817–1891), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"La traviata",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1874-1879"
+		},
+		{
+			"seq": 41,
+			"stem": "Frederic Chopin - Oeuvres de Fr. Chopin Tome III illustrated title page (Warsaw Gebethner & Wolff ca. 1870, Polona Mus.III.108.464-3)",
+			"description_en": "Ca. 1870 Warsaw 22.7-megapixel illustrated medallion portrait title page of \"Oeuvres de Fr. Chopin, Tome III\" (Polonaises and Mazurkas), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
