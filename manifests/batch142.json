@@ -1,0 +1,350 @@
+{
+	"batch": 142,
+	"summary_title": "Add Polona Batch 142 manifest and receipts",
+	"summary_body": "Crosses 3,700+ live audited Wikimedia Commons files! Includes 1528 Krakow Maciej Szarfenberg Statuta Vilnensis diocesis of Bishop Jan z Ksiazat Litewskich, 1642 Krakow Stefan Damalewicz Vitae Vladislaviensium episcoporum, five 1485-1500 incunabula (Pierre de la Palud 1489 & 1493, Corona Beatae Mariae Virginis 1485, Michael de Hungaria 1498, Paratus 1500), four 30-184 MP Carl Ferdinand Weiland maps (184 MP 1824 Spain & Portugal, 159 MP 1849 Das Koenigreich Galizien, 163 MP 1831 Deutschland, 1837 Frankreich), 189 MP 1757 Bartolomeo Francesco Rastrelli Gostiny Dvor on Nevsky Prospekt architectural plan, 65 MP 1818 Geneva early lithograph Storm in a garden, 1804 Galerie du Musee Napoleon Vol. 2 Parmigianino engraving, six 12-111 MP archival photographs (105 MP & 111 MP Carlo Naya Venice art photographs of Domenichino and Vittore Carpaccio, verso-verified Paris Nadar portrait of Iwaszkiewicz, and three 59-69 MP Felix Bonfils views of Jordan River, Cedars of Lebanon, and Nazareth Church of the Annunciation), two 1874 Wikidata-linked Klosy front pages, and six 1818-1870 scores by Luigi Boccherini (1818 Paris Six Quintetti Op. 13), Joseph Lanner (Le Reveil du Lion, 32 MP Pesther Walzer Op. 93, 1837 Der Zapfenstreich), Jacques Offenbach (Les Bavards), and Fromental Halevy / Dobrzynski.",
+	"creator_death_years": {
+		"La Palu, Pierre de (1278-1342) Autor": 1342,
+		"Damalewicz, Stefan (ca 1600-1673)": 1673,
+		"Michael de Hungaria (?-1482) Autor": 1482,
+		"Weiland, Carl Ferdinand (1782-1847)": 1847,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Nadar (1820-1910). Fotografie": 1910,
+		"Lanner, Joseph (1801-1843)": 1843,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Halévy, Fromental (1799-1862)": 1862,
+		"Boccherini, Luigi (1743-1805)": 1805
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pierre de la Palud - Sermones Thesauri novi de tempore incunabulum table leaf (Strasbourg Martin Flach 1489, Polona SD Inc.F.1209 adl.)",
+			"description_en": "1489 Strasbourg 17.5-megapixel folio incunabulum opening leaf (\"Tabula sermonum\") of \"Sermones Thesauri novi de tempore\" attributed to Pierre de la Palud (1278–1342), printed by Martin Flach; National Library of Poland.",
+			"categories": [
+				"1489 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1489"
+		},
+		{
+			"seq": 2,
+			"stem": "Pierre de la Palud - Sermones Thesauri novi de sanctis incunabulum title page (Strasbourg Martin Flach 1493, Polona SD Inc.F.1271)",
+			"description_en": "1493 Strasbourg 16.7-megapixel folio incunabulum title page of \"Sermones Thesauri novi de sanctis\" attributed to Pierre de la Palud (1278–1342), printed by Martin Flach; National Library of Poland.",
+			"categories": [
+				"1493 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1493"
+		},
+		{
+			"seq": 3,
+			"stem": "Paratus - Sermones de tempore et de sanctis incunabulum table leaf (Strasbourg Martin Flach ca. 1495-1500, Polona mf. 97215)",
+			"description_en": "Ca. 1495–1500 Strasbourg incunabulum \"Tabula sermonum\" leaf of the medieval sermon collection \"Paratus: Sermones de tempore et de sanctis\", printed by Martin Flach; National Library of Poland.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"author_override": "Paratus (14th century), printed by Martin Flach (Strasbourg, ca. 1495–1500)",
+			"date_override": "1495-1500",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Stefan Damalewicz - Vitae Vladislaviensium episcoporum first edition title page (Krakow Franciszek Cezary 1642, Polona mf. B3473)",
+			"description_en": "1642 Kraków first-edition title page of \"Vitae Vladislaviensium episcoporum\" (biographies of the Bishops of Włocławek / Kuyavia) by Polish historian Stefan Damalewicz (ca. 1600–1673), printed by Franciszek Cezary under the patronage of Archbishop Maciej Łubieński; National Library of Poland.",
+			"categories": [
+				"1642 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1642"
+		},
+		{
+			"seq": 5,
+			"stem": "Michael de Hungaria - Sermones praedicabiles per totum annum incunabulum title page (Cologne Martin von Werden 1498, Polona SD Inc.Qu.222)",
+			"description_en": "16 May 1498 Cologne incunabulum title page of \"Sermones tredecim Michaelis de Hungaria praedicabiles per totum annum\" by Hungarian preacher Michael de Hungaria (d. 1482), printed at the Retro Minores press (Martin von Werden); National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1498-05-16"
+		},
+		{
+			"seq": 6,
+			"stem": "Jan z Ksiazat Litewskich - Statuta Vilnensis diocesis Vilnius Synod statutes index title leaf (Krakow Maciej Szarfenberg 1528, Polona mf. B171)",
+			"description_en": "1528 Kraków Renaissance leaf (\"Index Titulorum de quibus in hoc opere statuitur\") of \"Statuta Vilnensis diocesis\", the first printed synodal statutes of the Diocese of Vilnius issued by Bishop Jan z Książąt Litewskich (1499–1538, son of King Sigismund I) and printed by Maciej Szarfenberg; National Library of Poland.",
+			"categories": [
+				"1528 books",
+				"16th-century books",
+				"National Library of Poland"
+			],
+			"author_override": "Issued by Bishop Jan z Książąt Litewskich (1499–1538), printed by Maciej Szarfenberg",
+			"date_override": "1528",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Corona Beatae Mariae Virginis incunabulum title leaf (Strasbourg ca. 1485, Polona SD Inc.F.1236 adl.)",
+			"description_en": "Ca. 1485 Strasbourg 16.8-megapixel folio incunabulum title leaf with early manuscript ownership inscriptions of \"Corona Beatae Mariae Virginis\"; National Library of Poland.",
+			"categories": [
+				"1485 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"author_override": "Printed in Strasbourg (Printer of the 1483 Vitas Patrum / Paludanus, ca. 1485)",
+			"date_override": "ca. 1485",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Carl Ferdinand Weiland - Spanien und Portugal 184 MP hand-colored map of Iberia (Weimar 1824, Polona ZZK 1 878)",
+			"description_en": "1824 Weimar 183.8-megapixel hand-colored engraved map \"Spanien und Portugal\" by Carl Ferdinand Weiland (1782–1847), published by Geographisches Institut Weimar; National Library of Poland.",
+			"categories": [
+				"1824 maps",
+				"Old maps of the Iberian Peninsula",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 10,
+			"stem": "Carl Ferdinand Weiland - Das Koenigreich Galizien Kingdom of Galicia and Lodomeria 159 MP map (Weimar 1849, Polona ZZK 8 783)",
+			"description_en": "1849 Weimar 158.8-megapixel hand-colored engraved map \"Das Koenigreich Galizien\" depicting Kraków, Lviv, Przemyśl, Tarnów, Bukovina, and Carpathian passes, by Carl Ferdinand Weiland (1782–1847); National Library of Poland.",
+			"categories": [
+				"1849 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 11,
+			"stem": "Carl Ferdinand Weiland - Frankreich 30 MP hand-colored map of France (Weimar 1837, Polona ZZK 3 513)",
+			"description_en": "1837 Weimar 30.0-megapixel hand-colored engraved departmental map \"Frankreich\" with Corsica inset by Carl Ferdinand Weiland (1782–1847); National Library of Poland.",
+			"categories": [
+				"1837 maps",
+				"Old maps of France",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 14,
+			"stem": "Carl Ferdinand Weiland - Deutschland 163 MP hand-colored map of the German Confederation (Weimar 1831, Polona ZZK 7 546)",
+			"description_en": "1831 Weimar 162.7-megapixel hand-colored engraved map \"Deutschland\" depicting the states of the German Confederation, Austria, Bohemia, and Prussia, by Carl Ferdinand Weiland (1782–1847); National Library of Poland.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Germany",
+				"Carl Ferdinand Weiland",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 15,
+			"stem": "Galerie du Musee Napoleon Tome 2 - Parmigianino La Ste Famille copper engraving (Paris Filhol 1804, Polona A.1111-G.XIX-II-20)",
+			"description_en": "1804 Paris copper engraving \"Parmesan: La Ste Famille\" from \"Galerie du Musée Napoléon, Tome 2\", published by Antoine Michel Filhol and Joseph Lavallée; National Library of Poland.",
+			"categories": [
+				"1804 prints",
+				"Parmigianino",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Antoine Michel Filhol (1759–1812) after Parmigianino (1503–1540)",
+			"date_override": "1804",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Societe Lithographique de Geneve - Romantic garden rotunda during a storm 65 MP early lithograph (Geneva 1818, Polona G.11370-II)",
+			"description_en": "1818 Geneva 65.4-megapixel early Swiss Romantic landscape lithograph depicting figures hurrying through a classical park rotunda during a windstorm, printed by Société lithographique de Genève; National Library of Poland.",
+			"categories": [
+				"1818 prints",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"author_override": "Société lithographique de Genève (1818)",
+			"date_override": "1818",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Bartolomeo Francesco Rastrelli workshop - Gostiny Dvor on Nevsky Prospekt St. Petersburg central tower floor plan 189 MP drawing (1757, Polona R.5318-WAF.90)",
+			"description_en": "1757 189.2-megapixel Baroque architectural floor plan in crimson wash for the central tower and arcade bays of Gostiny Dvor on Nevsky Prospekt in St. Petersburg, from the workshop of Bartolomeo Francesco Rastrelli (ca. 1700–1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Gostiny Dvor (Saint Petersburg)",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Workshop of Bartolomeo Francesco Rastrelli (ca. 1700–1771)",
+			"date_override": "1757",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Carlo Naya - Martyrdom of Saint Peter of Verona by Domenichino 105 MP albumen photograph (Venice pre-1882, Polona F.18066-AFF.IV-4)",
+			"description_en": "Pre-1882 105.3-megapixel art-documentary albumen photograph reproducing Domenichino's (1581–1641) Baroque altarpiece \"The Martyrdom of St. Peter of Verona\", photographed by Venetian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Domenichino",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1882"
+		},
+		{
+			"seq": 24,
+			"stem": "Carlo Naya - The Ten Thousand Martyrs of Mount Ararat by Vittore Carpaccio 111 MP albumen photograph (Venice pre-1882, Polona F.18031-AFF.IV-4)",
+			"description_en": "Pre-1882 110.9-megapixel art-documentary albumen photograph reproducing Vittore Carpaccio's (ca. 1465–1525/1526) Venetian Renaissance painting \"The Ten Thousand Martyrs of Mount Ararat\" (Gallerie dell'Accademia, Venice), photographed by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Vittore Carpaccio",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1882"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - Cours du Jourdain The Course of the Jordan 59 MP albumen photograph (ca. 1875, Polona F.22687-IV A)",
+			"description_en": "Ca. 1875 58.9-megapixel landscape albumen photograph \"Cours du Jourdain = The course of the Jordan\" depicting two travelers on the wooded bank of the Jordan River, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jordan River",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Nadar - Portrait of Iwaszkiewicz 12 MP studio photograph (Paris 1860-1869, Polona F.73870-W)",
+			"description_en": "1860–1869 Paris 11.8-megapixel carte-de-visite seated portrait of a gentleman identified on verso as Iwaszkiewicz, photographed by Félix Nadar (1820–1910, \"PHOTOGRAPHIE DU GRAND HÔTEL Nadar 35 Boulevard des Capucines\" red verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Nadar",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1869"
+		},
+		{
+			"seq": 28,
+			"stem": "Felix Bonfils - Cedars of Lebanon forest grove 68 MP albumen photograph (ca. 1875, Polona F.20378-AFF.III-54)",
+			"description_en": "Ca. 1875 68.1-megapixel botanical landscape albumen photograph \"Groupe de cèdres dans la forêt du Liban (Syrie)\" depicting ancient Cedars of God in Mount Lebanon, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Cedrus libani",
+				"19th-century photographs of Lebanon",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Felix Bonfils - Nazareth Church of the Annunciation interior 69 MP albumen photograph (ca. 1875, Polona F.20357-AFF.III-54)",
+			"description_en": "Ca. 1875 69.2-megapixel architectural interior albumen photograph \"Nazareth, église de l'Annonciation\" showing the historic 18th-century church interior and Grotto stairs prior to 20th-century rebuilding, photographed by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Nazareth",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 18 No. 462 - 7 May 1874 illustrated front page (Warsaw 1874, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 18, No. 462, 7 May 1874), published by Salomon Lewental, featuring a pastoral wood engraving of a young girl by a rustic fence; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1874 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1874-05-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 18 No. 454 - 12 March 1874 illustrated front page (Warsaw 1874, Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Kłosy\" (Vol. 18, No. 454, 12 March 1874), published by Salomon Lewental, featuring a genre wood engraving of children gathered in a street scene; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1874 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1874-03-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Joseph Lanner after Antoni Katski - Le Reveil du Lion Galopp 29 MP title page (Berlin and Poznan Bote & Bock 1839-1841, Polona Mus.III.151.814)",
+			"description_en": "1839–1841 Berlin & Poznań 28.9-megapixel title page of \"Le Réveil du Lion: Caprice Héroïque pour le Piano par Antoine de Kontski / Galopp\" arranged after Antoni Kątski (1817–1899), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839-1841"
+		},
+		{
+			"seq": 33,
+			"stem": "Joseph Lanner - Pesther Walzer Op. 93 32 MP engraved opening music page (Warsaw F. Hosick pre-1870, Polona Mus.III.149.119)",
+			"description_en": "Pre-1870 Warsaw 31.9-megapixel engraved opening music page of Viennese composer Joseph Lanner's (1801–1843) \"Pesther Walzer, Op. 93\", published by Ferdynand Hösick; National Library of Poland.",
+			"categories": [
+				"Joseph Lanner",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Jacques Offenbach - Cavatina from Les Bavards Gaduly Polish edition 26 MP title page (Warsaw J. Muller ca. 1870, Polona Mus.III.105.217)",
+			"description_en": "Ca. 1870 Warsaw 26.1-megapixel lithographed title page of \"Cavatina śpiewana w operze Gaduły (Les Bavards) przez Pannę Grätz, muzyka Offenbacha, słowa L. Matuszyńskiego\" by Jacques Offenbach (1819–1880), published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Jacques Offenbach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Fromental Halevy arr. Ignacy Feliks Dobrzynski - Spiew Jakoba from Le Val d'Andorre opening page (Warsaw ca. 1860, Polona BJ Muz. 14375 III 5)",
+			"description_en": "Ca. 1860 Warsaw engraved opening vocal-and-piano page of \"Śpiew Jakóba: Każde podejrzenie rani\" from Fromental Halévy's (1799–1862) opera \"Le Val d'Andorre\", arranged by Ignacy Feliks Dobrzyński with Polish text by Wilhelm Troszel; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jacques Fromental Halévy",
+				"Sheet music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Joseph Lanner - Der Zapfenstreich Ulubiona galopada 26 MP Warsaw calligraphic title page (Warsaw Ig. Klukowski 1837, Polona Mus.II.17.882 Cim.)",
+			"description_en": "1837 Warsaw 25.5-megapixel calligraphic lithographed title page of \"Ulubiona galopada pod tytułem Der Zapfenstreich skomponowana na piano-forte przez J. Lannera\" by Joseph Lanner (1801–1843), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Joseph Lanner",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 38,
+			"stem": "Luigi Boccherini - Six Quintetti pour deux violons alto et deux violoncelles Oeuvre 13 Liv. 2 title page (Paris Janet et Cotelle 1818, Polona Mus.III.145.932)",
+			"description_en": "1818 Paris 22.5-megapixel calligraphic engraved title page of \"Six Quintetti pour deux violons, alto et deux violoncelles, Oeuvre 13, Liv. 2 (Violoncello primo)\" by Italian Classical master Luigi Boccherini (1743–1805), published by Janet et Cotelle; National Library of Poland.",
+			"categories": [
+				"Luigi Boccherini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1818"
+		}
+	]
+}
