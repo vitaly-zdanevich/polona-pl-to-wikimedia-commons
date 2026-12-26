@@ -28,6 +28,36 @@ WARNING_SUBSTRINGS = (
 )
 
 
+def post_api_json(
+	params: dict[str, str],
+	headers: dict[str, str],
+	*,
+	max_attempts: int = 6,
+	timeout: int = 40,
+) -> dict[str, object]:
+	'''POST to Wikimedia Commons API with retry/backoff on HTTP 429, 5xx, network errors, or empty JSON.'''
+	last_error: Exception | None = None
+	for attempt in range(1, max_attempts + 1):
+		try:
+			resp = requests.post(API_URL, headers=headers, data=params, timeout=timeout)
+			if resp.status_code in {429, 500, 502, 503, 504}:
+				retry_after = resp.headers.get('Retry-After')
+				delay = float(retry_after) if retry_after and retry_after.isdigit() else min(30.0, 2.0 * attempt)
+				last_error = RuntimeError(f'Wikimedia Commons API HTTP {resp.status_code}')
+				if attempt < max_attempts:
+					time.sleep(delay)
+					continue
+				raise last_error
+			return resp.json()
+		except (requests.RequestException, ValueError) as exc:
+			last_error = exc
+			if attempt >= max_attempts:
+				break
+			time.sleep(min(30.0, 2.0 * attempt))
+	assert last_error is not None
+	raise last_error
+
+
 def main() -> None:
 	'''Execute full local and live Wikimedia Commons audit across all Polona batches.'''
 	headers = {'User-Agent': USER_AGENT}
@@ -85,7 +115,7 @@ def main() -> None:
 		}
 		per_file_cats: dict[str, set[str]] = {}
 		while True:
-			res = requests.post(API_URL, headers=headers, data=params, timeout=40).json()
+			res = post_api_json(params, headers)
 			for p in res['query']['pages'].values():
 				t = p['title']
 				if 'missing' in p:
@@ -132,7 +162,7 @@ def main() -> None:
 			'tllimit': 'max',
 		}
 		while True:
-			res = requests.post(API_URL, headers=headers, data=params, timeout=40).json()
+			res = post_api_json(params, headers)
 			for p in res['query']['pages'].values():
 				ct = p['title']
 				if 'missing' in p:
