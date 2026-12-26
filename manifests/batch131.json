@@ -1,0 +1,361 @@
+{
+	"batch": 131,
+	"summary_title": "Add Polona Batch 131 manifest and receipts",
+	"summary_body": "Crosses 3,400+ live audited Commons files! Highlighted by the 1556 Krakow first Catholic Polish New Testament (Nowy Testament polskim iezykiem wylozony, Jagiellonian Library), 1548 Krakow Istvan Szekely Hungarian Psalter (Soltar konu, Florian Ungler), 1566 Paris 59 MP Ambrogio Catarino Politi (Bernard Turrisan Aldine anchor mark), and 1574 Antwerp Christophe Plantin Benito Arias Montano Psalmi. Also includes 1531 Krakow Niccolo Perotti Grammatica, 1502 Venice Cicero Epistolae, 189 MP 1663 Nicolaes Visscher Kingdom of Hungary map, 92 MP Jan Zachariasz Frey Wislica, 107 MP 1753 Thomas Bowles after Canaletto Northumberland House Charing Cross London, 112 MP 1829 Julius Tempeltey Buchwald Silesia, Dietrich Lazienki, seven verso-verified 1862-1890 photographs by Ignacy Krieger, Maksymilian Fajans, Awit Szubert (incl. 45 MP 1878 Tatra Mountains Koscieliska Valley and 24 MP Birtus siblings), and Edward Trzemeski, four 1880-1881 Wikidata-linked Tygodnik Illustrowany issues, and six 1814-1875 scores by Muzio Clementi, Theodor Dohler, Bellini/Troschel, Luigi Truzzi, and 1837 Breitkopf & Hartel lifetime first edition of Chopin Etude Op. 25 No. 2.",
+	"creator_death_years": {
+		"Perotti, Niccolò (1430-1480)": 1480,
+		"Politi, Ambrosio Catarino (1483-1553)": 1553,
+		"Frey, Jan Zachariasz (1769-1829)": 1829,
+		"Tempeltey, Julius (1802-1870) Rytownik": 1870,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Fajans, Maksymilian (1827-1890)": 1890,
+		"Szubert, Awit (1837-1919)": 1919,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Döhler, Theodor (1814-1856)": 1856,
+		"Clementi, Muzio (1752-1832)": 1832,
+		"Bellini, Vincenzo (1801-1835)": 1835,
+		"Truzzi, Luigi (1799-1864)": 1864,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Niccolo Perotti - Grammatica Renaissance woodcut border title page (Krakow Szarfenberg 1531, Polona BJ Cim. 160)",
+			"description_en": "1531 Kraków Renaissance woodcut border title page of \"Nicolai Perotti Episcopi Sipontini Grammatica denuo castigata\" by Italian humanist Niccolò Perotti (1430–1480), printed in Kraków by Marek and Maciej Szarfenberg; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1531 books",
+				"Niccolò Perotti",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1531"
+		},
+		{
+			"seq": 3,
+			"stem": "Cicero - Epistolarum familiarium libri XVI Renaissance title page (Venice Albertinus de Lisona 1502, Polona SD Inc.F.1318)",
+			"description_en": "1502 Venice 18.8-megapixel title page of Marcus Tullius Cicero's \"Epistolarum familiarium libri sexdecim\" with Renaissance commentaries by Ubertino da Crescentino, Angelo Poliziano, Martino Filetico, and Giorgio Merula, printed by Albertinus de Lisona; National Library of Poland.",
+			"categories": [
+				"1502 books",
+				"Cicero",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BC), edited with Renaissance commentaries",
+			"date_override": "1502",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Ambrogio Catarino Politi - In Omnes Divi Pauli Apostoli Epistolas 59 MP Aldine anchor title page (Paris Bernard Turrisan 1566, Polona BJ Teol. 12205)",
+			"description_en": "1566 Paris 59.4-megapixel folio title page bearing the Aldine dolphin-and-anchor printer mark of \"In Omnes Divi Pauli Apostoli, et Alias Septem Canonicas Epistolas\" by Italian Dominican theologian Ambrogio Catarino Politi (Ambrosius Catharinus, 1483–1553), published by Bernard Turrisan; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1566 books",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1566"
+		},
+		{
+			"seq": 5,
+			"stem": "Nowy Testament polskim iezykiem wylozony first Catholic Polish New Testament 23 MP woodcut title page (Krakow Stanislaw Szarfenberger 1556, Polona BJ Cim. 4686)",
+			"description_en": "1556 Kraków 23.1-megapixel red-and-black Renaissance woodcut border title page of \"Nowy Testament polskim ięzykiem wyłożony\" (Szarfenberg New Testament—the first complete printed Catholic translation of the New Testament into Polish), printed by Stanisław Szarfenberger with preface by Mikołaj Szarfenberger; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1556 books",
+				"Polish Bibles",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Printed by Stanisław Szarfenberger (Kraków, 1556)",
+			"date_override": "1556",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Istvan Szekely - Soltar konu Hungarian Psalter Renaissance woodcut title page (Krakow Florian Ungler 1548, Polona BJ Cim. 148)",
+			"description_en": "1548 Kraków Renaissance red-and-black woodcut title page of \"Soltar könü\" (Hungarian Psalter translated by Reformer István Székely, ca. 1500–ca. 1563), printed in Kraków by Florian Ungler's press; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1548 books",
+				"Psalters",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Translated by István Székely (ca. 1500–ca. 1563), printed in Kraków by Florian Ungler",
+			"date_override": "1548",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Benito Arias Montano - Davidis Regis ac Prophetae Psalmi 23 MP Plantin title page (Antwerp Christophe Plantin 1574, Polona BJ Bien. K. IV. 11)",
+			"description_en": "1574 Antwerp 22.5-megapixel title page with Christophe Plantin's golden compass printer mark of \"Davidis Regis ac Prophetae aliorumque sacrorum vatum Psalmi\" translated from Hebrew into Latin verse by Spanish humanist Benito Arias Montano (1527–1598), printed by Christophe Plantin; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1574 books",
+				"Benito Arias Montano",
+				"Christophe Plantin",
+				"Title pages",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Translated by Benito Arias Montano (1527–1598), printed by Christophe Plantin",
+			"date_override": "1574",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Nicolaes Visscher - Totius Regni Hungariae 189 MP map of the Kingdom of Hungary (Amsterdam 1663, Polona ZZK 15 144)",
+			"description_en": "1663 188.6-megapixel engraved map \"Totius Regni Hungariae una cum adjacentibus et finitimis regionibus delineatio\" published by Nicolaes Visscher I (1618–1679), depicting Hungary, Slovakia, Transylvania, Croatia, and the Danube basin; National Library of Poland.",
+			"categories": [
+				"1663 maps",
+				"Old maps of Hungary",
+				"Maps by Nicolaes Visscher I",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Nicolaes Visscher I (1618–1679)",
+			"date_override": "1663",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Jan Zachariasz Frey after Zygmunt Vogel - Widok kaplicy S. Ducha w Wislicy 92 MP etching (ca. 1806, Polona G.54552-WAF.1691)",
+			"description_en": "Ca. 1806 91.5-megapixel etching \"Widok kaplicy Ś. Ducha w Wiślicy = La vue de la Chapelle du St. Esprit à Wiślica\" depicting the medieval Holy Spirit Chapel in Wiślica, engraved by Jan Zachariasz Frey (1769–1829) after Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Wiślica",
+				"Jan Zachariasz Frey",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1806",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 12,
+			"stem": "Thomas Bowles after Canaletto - A View of Northumberland House Charing Cross London 107 MP engraving (London 1753, Polona G.29697-Sz.)",
+			"description_en": "1753 London 106.9-megapixel architectural copper engraving \"A View of Northumberland House Charing Cross &c. = Vue de la maison de Northumberland à Charing Cross\" after Canaletto (1697–1768), engraved by Thomas Bowles and published by Robert Sayer and Henry Overton; National Library of Poland.",
+			"categories": [
+				"Northumberland House, Strand, Westminster",
+				"Charing Cross",
+				"1753 prints",
+				"National Library of Poland"
+			],
+			"author_override": "Thomas Bowles (active 1753) after Canaletto (1697–1768)",
+			"date_override": "1753",
+			"use_artwork_template": true,
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Julius Tempeltey after Samuel Rosel - Ein Blick auf die Abtei in Buchwald Bukowiec Silesia 112 MP lithograph (Berlin ca. 1829, Polona G.9013-II)",
+			"description_en": "Ca. 1829 Berlin 112.0-megapixel Romantic landscape lithograph \"Ein Blick auf die Abtei in Buchwald vom Sara Steine\" depicting the English landscape park and abbey folly at Bukowiec (Buchwald) in the Karkonosze foothills of Lower Silesia, lithographed by Julius Tempeltey (1802–1870) after Samuel Rösel (1768–1843); National Library of Poland.",
+			"categories": [
+				"Bukowiec, Lower Silesian Voivodeship",
+				"1820s lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1829",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich Christoph Dietrich - Vue du chateau et l'Amphitheatre a Lazienki 35 MP aquatint (Warsaw Dal Trozzo 1827-1829, Polona G.5212-I)",
+			"description_en": "1827–1829 Warsaw 35.2-megapixel aquatint \"Vue du château et l'Amphithéâtre à Łazienki = Widok pałacu i amfiteatru w Łazienkach w Warszawie\" by Friedrich Christoph Dietrich (1779–1847), published by Antoni Dal Trozzo; National Library of Poland.",
+			"categories": [
+				"Palace on the Water",
+				"Warsaw in art",
+				"1820s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1827-1829",
+			"use_artwork_template": true
+		},
+		{
+			"seq": 17,
+			"stem": "Ignacy Krieger - Portrait of a mother holding her infant (Krakow 1875-1880, Polona F.89081-W)",
+			"description_en": "1875–1880 Kraków carte-de-visite portrait of an unidentified mother holding her baby, photographed by Ignacy Krieger (1820–1889, \"I. KRIEGER FOTOGRAF W KRAKOWIE\" recto and pink ornate verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875-1880"
+		},
+		{
+			"seq": 18,
+			"stem": "Ignacy Krieger - Photograph of 1825 view of St. John's Archcathedral in Warsaw (Krakow ca. 1880, Polona F.7938-G)",
+			"description_en": "Ca. 1880 Kraków cabinet photograph reproducing a historic 1825 view of St. John's Archcathedral in Warsaw prior to its Gothic Revival reconstruction, photographed by Ignacy Krieger (1820–1889, \"I. KRIEGER w KRAKOWIE\" recto and verso studio stamps verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"St. John's Cathedral, Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 19,
+			"stem": "Maksymilian Fajans - Portrait of a woman in black dress by balustrade (Warsaw 1862-1868, Polona F.2800)",
+			"description_en": "1862–1868 Warsaw carte-de-visite studio portrait of an unidentified woman in black crinoline dress resting her arm on a stone balustrade, photographed by Maksymilian Fajans (1827–1890, \"MAXYMILIANA FAJANSA w WARSZAWIE Ulica Długa N° 550\" recto and verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1862-1868"
+		},
+		{
+			"seq": 20,
+			"stem": "Awit Szubert - Studio portrait of a young boy seated on rocks (Krakow ca. 1875, Polona F.113808)",
+			"description_en": "Ca. 1875 Kraków cabinet studio portrait of an unidentified young boy seated on rustic rocks holding a stick, photographed by Awit Szubert (1837–1919, \"A. SZUBERT W KRAKOWIE Ulica Krupnicza N° 17\" recto and ornate medal verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 21,
+			"stem": "Awit Szubert - Group portrait of the Birtus siblings 24 MP cabinet photograph (Krakow 1880-1889, Polona F.88672-G)",
+			"description_en": "1880–1889 Kraków 23.9-megapixel cabinet family group portrait of five Birtus siblings, photographed by Awit Szubert (1837–1919, \"A. SZUBERT W KRAKOWIE\" red ornate verso studio mark verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1889"
+		},
+		{
+			"seq": 22,
+			"stem": "Awit Szubert - Kominy Dudowe in Koscieliska Valley Tatra Mountains 45 MP alpine photograph (1876-1878, Polona F.12737-IV)",
+			"description_en": "1876–1878 44.9-megapixel large-format alpine albumen photograph \"Kominy Dudowe w Dolinie Kościeliskiej\" depicting the limestone peaks and gorge of the Kościeliska Valley in the Western Tatra Mountains, photographed by pioneering Tatra photographer Awit Szubert (1837–1919); National Library of Poland.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"Dolina Kościeliska",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1876-1878"
+		},
+		{
+			"seq": 23,
+			"stem": "Edward Trzemeski - Double vignette portrait of Stanislawa Pinska and Helena Bykowska (Lviv ca. 1890, Polona F.76391-AFF.III-95)",
+			"description_en": "Ca. 1890 Lviv carte-de-visite vignette double portrait of two young girls, Stanisława Pińska and Helena Bykowska, photographed by Edward Trzemeski (1843–1905, \"E. TRZEMESKI LWÓW Ulica Trzeciego Maja 7\" recto and blue ornate verso studio marks verified); National Library of Poland.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"1890s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 24,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 12 No. 295 - 20 August 1881 illustrated front page (Warsaw 1881, Polona mf. 33422)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 12, No. 295, 20 August 1881), published by Józef Unger, featuring a front-page wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1881 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1881-08-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 11 No. 281 - 14 May 1881 illustrated front page (Warsaw 1881, Polona mf. 33421)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 11, No. 281, 14 May 1881), published by Józef Unger, featuring a wood-engraved portrait of Prince Roman Sanguszko; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1881 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1881-05-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 10 No. 247 - 18 September 1880 illustrated front page (Warsaw 1880, Polona mf. 33420)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 10, No. 247, 18 September 1880), published by Józef Unger, featuring a wood engraving of the Gothic Castle of Prince Czartoryski in Gołuchów; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Gołuchów Castle",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-09-18",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 10 No. 248 - 25 September 1880 illustrated front page (Warsaw 1880, Polona mf. 33420)",
+			"description_en": "Front page of the Warsaw illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 10, No. 248, 25 September 1880), published by Józef Unger, featuring a portrait wood engraving of Bishop Michał Mniszech; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-09-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Theodor Dohler after Gioachino Rossini - Grande fantaisie sur Guillaume Tell Op. 28 title page (Mainz Schott 1838, Polona Mus.III.94.363)",
+			"description_en": "1838 Mainz calligraphic title page of \"Grande fantaisie et variations sur des thèmes favoris de l'opéra Guillaume Tell de Rossini pour le piano, Op. 28\" by Theodor Döhler (1814–1856), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"William Tell (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 30,
+			"stem": "Muzio Clementi - Preludes et exercices doigtes Liv. 2 calligraphic title page (Leipzig C. F. Peters 1813-1814, Polona Mus.II.19.918-2 Cim.)",
+			"description_en": "1813–1814 Leipzig calligraphic engraved title page of \"Préludes et exercices doigtés dans tous les tons majeurs et mineurs pour le pianoforte, Liv. 2\" by Muzio Clementi (1752–1832), published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Muzio Clementi",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1813-1814"
+		},
+		{
+			"seq": 31,
+			"stem": "Vincenzo Bellini arr. Wilhelm Troschel - I Puritani A te o cara opening music page (Warsaw G. Sennewald ca. 1858, Polona Mus.III.111.115 Cim.)",
+			"description_en": "Ca. 1858 Warsaw 21.4-megapixel engraved opening page of \"I Puritani: wyjątek z kwartetu A te o cara\" by Vincenzo Bellini (1801–1835), arranged for mezzo-soprano and piano by Wilhelm Troschel (1823–1887) and published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"I puritani",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1858"
+		},
+		{
+			"seq": 32,
+			"stem": "Luigi Truzzi after Frederic Chopin and Henri Herz - Chopin ed Herz pot-pourri Op. 21 opening page (Milan Gio. Canti ca. 1837, Polona Mus.III.162.074 Cim.)",
+			"description_en": "Ca. 1837 Milan engraved opening page of \"Chopin ed Herz: pot-pourri per pianoforte, Op. 21\" arranged by Italian composer Luigi Truzzi (1799–1864) on themes by Frédéric Chopin, Henri Herz, and Karol Kurpiński, published by Giovanni Canti; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1837"
+		},
+		{
+			"seq": 33,
+			"stem": "Frederic Chopin - Etude Op. 25 No. 2 in F minor 1837 lifetime first edition opening music page (Leipzig Breitkopf & Hartel 1837, Polona Mus.III.99.385 Cim.)",
+			"description_en": "1837 Leipzig lifetime first-edition engraved opening music page of Frédéric Chopin's Étude in F minor, Op. 25 No. 2 (\"Presto\"), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "1837"
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin - 4me Ballade Op. 52 piano four-hands Oeuvres title page (Leipzig Breitkopf & Hartel ca. 1875, Polona Mus.III.146.152)",
+			"description_en": "Ca. 1875 Leipzig title page of \"Oeuvres de Frédéric Chopin pour le Piano à quatre mains\" (Ballade No. 4 in F minor, Op. 52, arranged by Franz Louis Schubert), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		}
+	]
+}
