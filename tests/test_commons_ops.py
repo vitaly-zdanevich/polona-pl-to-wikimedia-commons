@@ -1,0 +1,102 @@
+'''Unit tests for Wikimedia Commons upload retry behavior in `commons_ops`.'''
+
+from pathlib import Path
+import sys
+from types import ModuleType, SimpleNamespace
+
+import pytest
+
+import commons_ops
+
+
+class _FakeAPIError(Exception):
+	'''Minimal mock for `pywikibot.exceptions.APIError`.'''
+
+	def __init__(self, code: str, info: str = '') -> None:
+		super().__init__(f'{code}: {info}')
+		self.code = code
+		self.info = info
+
+
+def _install_fake_pywikibot(monkeypatch: pytest.MonkeyPatch, upload_outcomes: list[object]) -> dict[str, int]:
+	'''Install an in-memory mock `pywikibot` module without network or external dependencies.'''
+	calls = {'upload': 0, 'sleep': 0}
+
+	class _FakeFilePage:
+		def __init__(self, _site: object, title: str) -> None:
+			self._title = title
+			self.latest_file_info = SimpleNamespace(
+				sha1='a' * 40,
+				size=12345,
+				width=1000,
+				height=800,
+			)
+
+		def exists(self) -> bool:
+			return False
+
+		def title(self) -> str:
+			return self._title
+
+		def full_url(self) -> str:
+			return f'https://commons.wikimedia.org/wiki/{self._title}'
+
+	class _FakeSite:
+		def login(self) -> None:
+			return None
+
+		def upload(self, *_args: object, **_kwargs: object) -> bool:
+			idx = calls['upload']
+			calls['upload'] += 1
+			outcome = upload_outcomes[idx]
+			if isinstance(outcome, Exception):
+				raise outcome
+			return bool(outcome)
+
+	fake_pwb = ModuleType('pywikibot')
+	fake_pwb.config = SimpleNamespace(usernames={'commons': {}})
+	fake_pwb.Site = lambda *_a, **_kw: _FakeSite()
+	fake_pwb.FilePage = _FakeFilePage
+	fake_pwb.exceptions = SimpleNamespace(APIError=_FakeAPIError)
+
+	monkeypatch.setitem(sys.modules, 'pywikibot', fake_pwb)
+	monkeypatch.setattr(commons_ops.time, 'sleep', lambda _s: calls.__setitem__('sleep', calls['sleep'] + 1))
+	return calls
+
+
+def test_upload_to_commons_retries_uploadstash_exception(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+	'''Transient Swift `uploadstash-exception` errors must be retried instead of aborting.'''
+	img = tmp_path / 'sample.jpg'
+	img.write_bytes(b'jpeg-bytes')
+	calls = _install_fake_pywikibot(
+		monkeypatch,
+		[
+			_FakeAPIError('uploadstash-exception', 'Could not store upload in local-swift-eqiad'),
+			True,
+		],
+	)
+
+	res = commons_ops.upload_to_commons(img, 'Sample.jpg', '== desc ==', 'summary', max_attempts=3)
+
+	assert res['title'] == 'File:Sample.jpg'
+	assert calls['upload'] == 2
+	assert calls['sleep'] == 1
+
+
+def test_upload_to_commons_does_not_retry_non_transient_api_error(
+	tmp_path: Path,
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	'''Permanent API errors like `verification-error` must fail immediately without retries.'''
+	img = tmp_path / 'bad.jpg'
+	img.write_bytes(b'jpeg-bytes')
+	calls = _install_fake_pywikibot(
+		monkeypatch,
+		[_FakeAPIError('verification-error', 'File extension does not match MIME type')],
+	)
+
+	with pytest.raises(_FakeAPIError):
+		commons_ops.upload_to_commons(img, 'Bad.jpg', '== desc ==', 'summary', max_attempts=3)
+
+	assert calls['upload'] == 1
+	assert calls['sleep'] == 0

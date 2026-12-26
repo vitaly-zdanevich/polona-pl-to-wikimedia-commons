@@ -194,7 +194,17 @@ RETRYABLE_UPLOAD_ERROR_CODES = frozenset({
 	'backend-fail-internal',
 	'internal_api_error',
 	'uploadstash-file-not-found',
+	'uploadstash-exception',
+	'maxlag',
+	'readonly',
+	'ratelimited',
 })
+
+RETRYABLE_UPLOAD_ERROR_PREFIXES = (
+	'internal_api_error',
+	'uploadstash-',
+	'backend-fail-',
+)
 
 
 def upload_to_commons(
@@ -203,13 +213,13 @@ def upload_to_commons(
 	wikitext: str,
 	summary: str,
 	pywikibot_dir: Path = DEFAULT_PYWIKIBOT_DIR,
-	max_attempts: int = 3,
+	max_attempts: int = 4,
 ) -> dict[str, Any]:
 	'''Upload a verified image to Wikimedia Commons via Pywikibot and return live metadata.
 
 	Retries bounded transient Wikimedia storage-backend errors (such as Swift
-	`stashfailed` during chunked uploads) while verifying that the target page
-	was not already created before re-attempting.
+	`stashfailed` and `uploadstash-exception` during chunked uploads) while
+	verifying that the target page was not already created before re-attempting.
 	'''
 	os.environ.setdefault('PYWIKIBOT_DIR', str(pywikibot_dir))
 	import pywikibot
@@ -239,7 +249,10 @@ def upload_to_commons(
 			break
 		except pywikibot.exceptions.APIError as exc:
 			code = str(getattr(exc, 'code', '') or '').lower()
-			is_retryable = code in RETRYABLE_UPLOAD_ERROR_CODES or code.startswith('internal_api_error')
+			is_retryable = (
+				code in RETRYABLE_UPLOAD_ERROR_CODES
+				or code.startswith(RETRYABLE_UPLOAD_ERROR_PREFIXES)
+			)
 			if not is_retryable or attempt == max_attempts:
 				raise
 			if pywikibot.FilePage(site, f'File:{target_filename}').exists():
