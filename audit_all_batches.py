@@ -11,7 +11,9 @@ Verifies:
 import json
 from pathlib import Path
 import time
-import requests
+import urllib.error
+import urllib.parse
+import urllib.request
 
 
 USER_AGENT = 'polona-commons-uploader/1.0 (https://commons.wikimedia.org/wiki/Category:Files_from_Polona)'
@@ -35,21 +37,24 @@ def post_api_json(
 	max_attempts: int = 6,
 	timeout: int = 40,
 ) -> dict[str, object]:
-	'''POST to Wikimedia Commons API with retry/backoff on HTTP 429, 5xx, network errors, or empty JSON.'''
+	'''POST to Wikimedia Commons API using stdlib urllib with retry/backoff on HTTP 429/5xx, network errors, or empty JSON.'''
+	encoded = urllib.parse.urlencode(params).encode('utf-8')
 	last_error: Exception | None = None
 	for attempt in range(1, max_attempts + 1):
+		req = urllib.request.Request(API_URL, data=encoded, headers=headers, method='POST')
 		try:
-			resp = requests.post(API_URL, headers=headers, data=params, timeout=timeout)
-			if resp.status_code in {429, 500, 502, 503, 504}:
-				retry_after = resp.headers.get('Retry-After')
+			with urllib.request.urlopen(req, timeout=timeout) as resp:
+				raw = resp.read().decode('utf-8')
+			return json.loads(raw)
+		except urllib.error.HTTPError as exc:
+			last_error = exc
+			if exc.code in {429, 500, 502, 503, 504} and attempt < max_attempts:
+				retry_after = exc.headers.get('Retry-After') if exc.headers else None
 				delay = float(retry_after) if retry_after and retry_after.isdigit() else min(30.0, 2.0 * attempt)
-				last_error = RuntimeError(f'Wikimedia Commons API HTTP {resp.status_code}')
-				if attempt < max_attempts:
-					time.sleep(delay)
-					continue
-				raise last_error
-			return resp.json()
-		except (requests.RequestException, ValueError) as exc:
+				time.sleep(delay)
+				continue
+			raise
+		except (urllib.error.URLError, OSError, ValueError) as exc:
 			last_error = exc
 			if attempt >= max_attempts:
 				break
