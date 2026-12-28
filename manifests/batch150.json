@@ -1,0 +1,449 @@
+{
+	"batch": 150,
+	"summary_title": "Add Polona Batch 150 manifest and receipts",
+	"summary_body": "Includes seven 1485-1505 incunabula and early prints highlighted by 1494 Rome Stephan Plannck Missale Romanum hand-colored full-page Crucifixion woodcut, 1505 Krakow 53 MP Missale Wratislaviense woodcut by Lucas Cranach the Elder & Konrad Baumgarten (Jagiellonian Library), 1485 Strasbourg Breviarium Wratislaviense liturgical calendar, 1497 Venice 31 MP Serapion Breviarium medicinae, 1497 Arnaldus de Villanova, 1496 Hugues de Saint-Cher, and 1503 Antonio Cermisone, seven 8-191 MP maps (191 MP pre-1851 Rudolph Gross German Railways & Post Roads, 1691 Nicolas de Fer Kamieniec Podolski fortress plan, 1705/1717/1754 Nicolas de Fer Poland, 1773 Georges-Louis Le Rouge Poland, 1846 Brussels Chemin de Fer du Nord), four prints by Seweryn Oleszczynski (76 MP 1841 portrait of Antoni & Wladyslaw Oleszczynski), Daniel Chodowiecki (1777 personal exlibris), Christian Gottlieb Geyser, and Karl Traugott Riedel, seven archival photographs (101 MP ca. 1885 Ignacy Krieger Wawel Castle Kurza Stopa, three 49 MP ca. 1880 Krieger Krakow views of St. Mary's Basilica and Wawel royal tombs, and three 1861-1863 Karol Beyer photographs), four 1861 Wikidata-linked Tygodnik Illustrowany front pages, and six 1830-1870 scores by Johann Strauss I (1847 Herz-Tone Op. 203), Johann Strauss II (Ein Herz ein Sinn Op. 323), Wilhelm Czerwinski (ca. 1870 Jagiellonian Library), Henry Litolff, Henri Herz, and Friedrich Wilhelm Kucken.",
+	"creator_death_years": {
+		"Cermisone, Antonio (?-1441) Autor": 1441,
+		"Hugues de Saint-Cher (ok. 1190-1263) Autor": 1263,
+		"Arnaldus de Villanova (ca 1240-ca 1312) Autor": 1312,
+		"Gross, Rudolph (1808-1865)": 1865,
+		"Fer, Nicolas de (1646-1720)": 1720,
+		"Fer, Nicolas de (1646-1720). Autor": 1720,
+		"Fer, Nicolas de (1646-1720) Autor": 1720,
+		"Le Rouge, Georges-Louis (1712-179.) Autor": 1790,
+		"Geyser, Christian Gottlieb (1742-1803)": 1803,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Riedel, Karl Traugott (1769-nie przed 1832)": 1832,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Strauss, Johann (1804-1849) Kompozytor": 1849,
+		"Czerwiński, Wilhelm (1837-1893)": 1893,
+		"Litolff, Henry (1818-1891)": 1891,
+		"Herz, Henri (1803-1888)": 1888,
+		"Kücken, Friedrich Wilhelm (1810-1882)": 1882,
+		"Strauss, Johann (1825-1899) Kompozytor": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Missale Romanum hand-colored full-page Crucifixion woodcut incunabulum leaf (Rome Stephan Plannck 1494, Polona SD Inc.Qu.503 adl.)",
+			"description_en": "27 October 1494 Rome incunabulum leaf featuring a hand-colored full-page Crucifixion woodcut from \"Missale Romanum\", printed by Stephan Plannck (1457–1501); National Library of Poland.",
+			"categories": [
+				"1494 books",
+				"Incunabula",
+				"Roman missal",
+				"15th-century woodcuts",
+				"National Library of Poland"
+			],
+			"author_override": "Catholic Church (printed by Stephan Plannck)",
+			"date_override": "1494-10-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Antonio Cermisone and Gentile da Foligno - Consilia medica Renaissance medical title page (Venice Bonetus Locatellus ca. 1503, Polona mf. 72199)",
+			"description_en": "Ca. 1502–1503 Venice early Renaissance medical title page of \"Consilia medica\" by Paduan physician Antonio Cermisone (d. 1441), with medical treatises by Gentile da Foligno (d. 1348) and Francesco Cavalli, printed by Bonetus Locatellus for the heirs of Octavianus Scotus; National Library of Poland.",
+			"categories": [
+				"1503 books",
+				"National Library of Poland"
+			],
+			"date_override": "1502-1503"
+		},
+		{
+			"seq": 3,
+			"stem": "Missale Wratislaviense 53 MP Renaissance woodcut title page by Lucas Cranach and Konrad Baumgarten (Krakow Jan Haller 1505, Polona BJ St. Dr. Cim. 8737)",
+			"description_en": "1505 Kraków 53.0-megapixel Renaissance title page of \"Missale Wratislaviense\" (Wrocław Diocese Missal) featuring a full-page two-color woodcut with Saints John the Baptist and Vincent attributed to Lucas Cranach the Elder (1472–1553) and Konrad Baumgarten, printed by Sebastian Hyber and Jan Haller; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1505 books",
+				"Missals",
+				"Lucas Cranach (I)",
+				"16th-century woodcuts",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Diocese of Wrocław; woodcut by Lucas Cranach the Elder and Konrad Baumgarten (printed by Jan Haller)",
+			"date_override": "1505",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Hugh of Saint-Cher - Postilla super Psalterium incunabulum table leaf (Venice Johannes and Gregorius de Gregoriis 1496, Polona mf. 73900)",
+			"description_en": "12 November 1496 Venice incunabulum table leaf with woodcut initial of \"Postilla super Psalterium\" by French Dominican cardinal and biblical exegete Hugh of Saint-Cher (Hugues de Saint-Cher, ca. 1190–1263), printed by Johannes and Gregorius de Gregoriis; National Library of Poland.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1496-11-12"
+		},
+		{
+			"seq": 5,
+			"stem": "Arnaldus de Villanova - Breviarium practicae medicinae incunabulum title page (Venice Otinus de Luna 1497, Polona SD Inc.F.1046)",
+			"description_en": "21 October 1497 Venice 16.0-megapixel folio incunabulum title page of \"Breviarium practicae medicinae\" by medieval Catalan physician Arnaldus de Villanova (ca. 1240–1311), printed by Otinus de Luna; National Library of Poland.",
+			"categories": [
+				"1497 books",
+				"Incunabula",
+				"Arnaldus de Villanova",
+				"National Library of Poland"
+			],
+			"date_override": "1497-10-21"
+		},
+		{
+			"seq": 6,
+			"stem": "Serapion the Elder - Breviarium medicinae 31 MP incunabulum title spread (Venice Bonetus Locatellus 1497, Polona Inc.72.III adl.)",
+			"description_en": "16 December 1497 Venice 30.7-megapixel incunabulum title spread of \"Breviarium medicinae\" by 9th-century Syriac physician Serapion the Elder (Yahya ibn Sarafyun), translated into Latin by Gerard of Cremona and printed by Bonetus Locatellus for Octavianus Scotus; Franciscan Library.",
+			"categories": [
+				"1497 books",
+				"Incunabula"
+			],
+			"author_override": "Serapion the Elder (Yahya ibn Sarafyun, 9th century), trans. Gerard of Cremona",
+			"date_override": "1497-12-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Breviarium Wratislaviense red-and-black liturgical calendar incunabulum leaf (Strasbourg Johann Gruninger ca. 1485, Polona SD Inc.F.1326)",
+			"description_en": "Ca. 1485 Strasbourg 18.6-megapixel red-and-black liturgical calendar folio incunabulum leaf from \"Breviarium Wratislaviense\" (Wrocław Diocese Breviary), printed by Johann Grüninger (1455–1531); National Library of Poland.",
+			"categories": [
+				"1485 books",
+				"Incunabula",
+				"Breviaries",
+				"National Library of Poland"
+			],
+			"author_override": "Diocese of Wrocław (printed by Johann Grüninger)",
+			"date_override": "1485",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Rudolph Gross - Karte der Eisenbahnen und Haupt-Poststrassen Deutschlands 191 MP railway map (Stuttgart Metzler before 1851, Polona ZZK 10 148)",
+			"description_en": "Pre-1851 Stuttgart 190.9-megapixel hand-colored engraved map \"Karte der Eisenbahnen und Haupt-Poststraßen Deutschlands = Carte des chemins de fer et des principales routes de l'Allemagne\" showing early Central European rail networks, by Rudolph Gross (1808–1865), published by J. B. Metzler; National Library of Poland.",
+			"categories": [
+				"1851 maps",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1851"
+		},
+		{
+			"seq": 10,
+			"stem": "Nicolas de Fer - Estats de la Couronne de Pologne 64 MP engraved French map (Paris 1717, Polona ZZK 14 659)",
+			"description_en": "1717 Paris 64.0-megapixel engraved map \"Estats de la Couronne de Pologne\" depicting the Polish-Lithuanian Commonwealth by French royal geographer Nicolas de Fer (1646–1720); National Library of Poland.",
+			"categories": [
+				"1717 maps",
+				"Maps by Nicolas de Fer",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1717"
+		},
+		{
+			"seq": 11,
+			"stem": "Nicolas de Fer - Kamieniec Podolski fortress city plan 42 MP engraving (Paris 1691, Polona ZZK 1 320)",
+			"description_en": "1691 Paris 42.2-megapixel copperplate fortified city plan \"Kamieniec Podolski : Ville forte des Estats de Pologne, et de la Haute Podolie\" depicting Kamianets-Podilskyi Fortress on the Smotrych canyon, by Nicolas de Fer (1646–1720); National Library of Poland.",
+			"categories": [
+				"1691 maps",
+				"Maps by Nicolas de Fer",
+				"Maps of Kamianets-Podilskyi",
+				"Kamianets-Podilskyi",
+				"National Library of Poland"
+			],
+			"date_override": "1691"
+		},
+		{
+			"seq": 12,
+			"stem": "Chemin de Fer du Nord de Paris a la frontiere belge railway map cover (Brussels D. Raes 1846, Polona ZZK 19 274)",
+			"description_en": "1846 Brussels early railway map cover \"Chemin de Fer du Nord : de Paris à la frontière belge\" with steam locomotive vignette, published by Établissement D. Raes for Belgian State Railways; National Library of Poland.",
+			"categories": [
+				"1846 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Chemins de fer de l'État belge / Établissement D. Raes",
+			"date_override": "1846",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Georges-Louis Le Rouge - Etat present du Royaume de Pologne First Partition 50 MP map (Paris Crepy 1773, Polona ZZK 54 788 A)",
+			"description_en": "1773 Paris 50.4-megapixel hand-colored engraved map \"État présent du Royaume de Pologne : avec les Possessions nouvelles de l'Empereur, de l'Impératrice de Russie, et du Roi de Prusse\" documenting the First Partition of Poland, by Georges-Louis Le Rouge (1712–ca. 1790), published by Jean-Baptiste Crépy; National Library of Poland.",
+			"categories": [
+				"1773 maps",
+				"Georges-Louis Le Rouge",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1773"
+		},
+		{
+			"seq": 14,
+			"stem": "Nicolas de Fer - Les Etats de la Couronne de Pologne 46 MP map engraved by Charles Inselin (Paris 1705, Polona ZZK 23 305)",
+			"description_en": "1705 Paris 46.3-megapixel hand-colored engraved map \"Les États de la Couronne de Pologne\" by Nicolas de Fer (1646–1720), engraved by Charles Inselin; National Library of Poland.",
+			"categories": [
+				"1705 maps",
+				"Maps by Nicolas de Fer",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1705"
+		},
+		{
+			"seq": 15,
+			"stem": "Nicolas de Fer - Estats de la Couronne de Pologne 46 MP hand-colored map (Paris Desbois 1754, Polona ZZK 54 787 A)",
+			"description_en": "1754 Paris 46.1-megapixel hand-colored engraved map \"Estats de la Couronne de Pologne\" after Nicolas de Fer (1646–1720), reissued by Pierre-Jean Desbois; National Library of Poland.",
+			"categories": [
+				"1754 maps",
+				"Maps by Nicolas de Fer",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1754"
+		},
+		{
+			"seq": 18,
+			"stem": "Christian Gottlieb Geyser after Adrian Zingg - Medallion portrait of Daniel Chodowiecki engraving (1791-1800, Polona G.26411)",
+			"description_en": "1791–1800 engraved oval medallion portrait of Polish-German artist Daniel Chodowiecki (1726–1801) by Christian Gottlieb Geyser (1742–1803) after Adrian Zingg (1734–1816); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1791-1800"
+		},
+		{
+			"seq": 19,
+			"stem": "Seweryn Oleszczynski - Double portrait of brothers Antoni and Wladyslaw Oleszczynski 76 MP lithograph (1841, Polona G.10821 III)",
+			"description_en": "1841 76.1-megapixel experimental lithographic double portrait of Polish engraver Antoni Oleszczyński (1794–1879) and sculptor Władysław Oleszczyński (1808–1866) drawn by their brother Seweryn Oleszczyński (1801–1876); National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Antoni Oleszczyński",
+				"1841 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Personal exlibris bookplate etching (1777, Polona E.87)",
+			"description_en": "1777 19.5-megapixel personal exlibris bookplate etching by Daniel Chodowiecki (1726–1801) depicting an allegorical mother-and-children vignette; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1777 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 21,
+			"stem": "Karl Traugott Riedel after Anton Graff - Portrait of Daniel Chodowiecki 51 MP stipple engraving (Zwickau 1801-1810, Polona G.3007 I)",
+			"description_en": "1801–1810 Zwickau 51.1-megapixel stipple-engraved portrait of Daniel Chodowiecki (1726–1801) by Karl Traugott Riedel (1769–1832) after Anton Graff (1736–1813), published by Gebrüder Schumann; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1800s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1801-1810"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of H. Starzynski archival carte-de-visite photograph (Warsaw ca. 1863, Polona F.119293 W)",
+			"description_en": "Ca. 1863 Warsaw verso-verified albumen carte-de-visite portrait of H. Starzyński photographed by Polish photography pioneer Karol Beyer (1818–1877), distributed by J. Kaufmann i Spółka; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Ignacy Krieger - Wawel Castle Kurza Stopa pavilion Krakow 101 MP archival photograph (ca. 1885, Polona F.20802 F.T.IV-2)",
+			"description_en": "Ca. 1885 Kraków 101.2-megapixel large-format archival albumen photograph \"Zamek krakowski (Kurza stopa)\" showing Wawel Castle and the Gothic Kurza Stopa pavilion, by Kraków photographer Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel Castle",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Portrait of Antoni Slonski archival carte-de-visite photograph (Warsaw 1861, Polona F.119283 W)",
+			"description_en": "1861 Warsaw albumen carte-de-visite full-length portrait of Antoni Słoński by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 27,
+			"stem": "Ignacy Krieger - Tomb of King Casimir IV Jagiellon by Veit Stoss in Wawel Cathedral 49 MP photograph (Krakow ca. 1880, Polona F.17835 AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel archival albumen photograph of the late-Gothic red marble tomb of King Casimir IV Jagiellon sculpted by Veit Stoss (Wit Stwosz) in Wawel Cathedral, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel Cathedral",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Bernardine St. Anne's Church in Warsaw archival photograph (1862, Polona F.115627 IV)",
+			"description_en": "1862 Warsaw archival albumen photograph \"Kościół Bernardynów\" depicting the Baroque facade of St. Anne's (former Bernardine) Church on Krakowskie Przedmieście in Warsaw, by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 29,
+			"stem": "Ignacy Krieger - Entrance to St. Mary's Basilica from St. Barbara Church Krakow 49 MP photograph (ca. 1880, Polona F.17823 AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel archival albumen photograph \"Wchód do kościoła N. Panny Maryi od strony kościoła św. Barbary\" showing the historic south portal of St. Mary's Basilica in Kraków, by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Saint Mary Basilica in Kraków",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Ignacy Krieger - Tomb of King Wladyslaw II Jagiello in Wawel Cathedral 49 MP archival photograph (Krakow ca. 1880, Polona F.17831 AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel archival albumen photograph of the royal sarcophagus of King Władysław II Jagiełło in Wawel Cathedral, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel Cathedral",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 105 28 September 1861 front page (Warsaw Jozef Unger 1861, Polona mf. 32897-105)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 4, No. 105 (28 September 1861), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1861-09-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 100 24 August 1861 front page (Warsaw Jozef Unger 1861, Polona mf. 32897-100)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 4, No. 100 (24 August 1861), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1861-08-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 87 25 May 1861 front page (Warsaw Jozef Unger 1861, Polona Tyg-1861-87)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 3, No. 87 (25 May 1861), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1861-05-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 103 11 September 1861 front page (Warsaw Jozef Unger 1861, Polona mf. 32897-103)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 4, No. 103 (11 September 1861), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1861-09-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 36,
+			"stem": "Johann Strauss I - Herz-Tone Walzer Op. 203 engraved sheet music title page (Vienna Tobias Haslinger 1847, Polona Mus.III.94.555)",
+			"description_en": "1847 Vienna 19.3-megapixel first edition engraved title page of \"Herz-Töne : Walzer für das Piano-forte, 203-tes Werk\" by Johann Strauss I (1804–1849), dedicated to Vienna medical students and published by Tobias Haslinger's Witwe u. Sohn; National Library of Poland.",
+			"categories": [
+				"Johann Strauss I",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 37,
+			"stem": "Wilhelm Czerwinski - Gesange und Lieder Du bist wie eine Blume sheet music title page (Vienna ca. 1870, Polona BJ Muz. 9061 III 4,5)",
+			"description_en": "Ca. 1870 Vienna lithographed sheet music title page of \"Gesänge und Lieder für eine Singstimme mit Begleitung des Pianoforte\" (including settings of Heinrich Heine's \"Du bist wie eine Blume\" and Friedrich Bodenstedt's \"Mein Herz schmückt sich mit dir\") by Polish composer Wilhelm Czerwiński (1837–1893); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 38,
+			"stem": "Henry Litolff - O Herz lass ab zu zagen Polish-German vocal sheet music opening page (Warsaw G. Sennewald ca. 1865, Polona Mus.III.154.691)",
+			"description_en": "Ca. 1865 Warsaw 21.4-megapixel engraved sheet music opening page of \"O Herz, lass ab zu zagen = Z tych walk wyjdź serce śmiało\" by Henry Litolff (1818–1891) on text by Emanuel Geibel translated into Polish by Jan Chęciński, published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Henry Litolff",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 39,
+			"stem": "Henri Herz - Introduction variations et rondeau brillantes Op. 16 26 MP sheet music title page (Saint Petersburg Paez ca. 1830, Polona Mus.III.117.346)",
+			"description_en": "Ca. 1830 Saint Petersburg 25.6-megapixel engraved sheet music title page of \"Introduction, variations et rondeau brillantes arrangées pour le piano seul, oeuv. 16\" by Austrian-French pianist-composer Henri Herz (1803–1888), published by Paez; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 40,
+			"stem": "Friedrich Wilhelm Kucken - Wo still ein Herz von Liebe gluht Op. 47 No. 2 opening music page (Leipzig Fr. Kistner ca. 1850, Polona Mus.III.64.363)",
+			"description_en": "Ca. 1850 Leipzig 21.7-megapixel engraved vocal sheet music opening page of \"Wo still ein Herz von Liebe glüht, Op. 47 No. 2\" by German composer Friedrich Wilhelm Kücken (1810–1882) on lyrics by Emanuel Geibel, published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Friedrich Wilhelm Kücken",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 41,
+			"stem": "Johann Strauss II - Ein Herz ein Sinn Polka-Mazur Op. 323 22 MP sheet music title page (Vienna C. A. Spina ca. 1870, Polona Mus.III.94.534)",
+			"description_en": "Ca. 1870 Vienna 21.6-megapixel lithographed sheet music title page of \"Ein Herz, ein Sinn : Polka-Mazur, Op. 323\" for piano by Johann Strauss II (1825–1899), published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		}
+	]
+}
