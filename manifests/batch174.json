@@ -1,0 +1,463 @@
+{
+	"batch": 174,
+	"summary_title": "Add Polona Batch 174 manifest and receipts",
+	"summary_body": "Adds 34 curated full-resolution public-domain scans from Polona.pl: five 1494-1602 incunabula and Renaissance prints highlighted by 1497 Strasbourg Johann Gruninger 22 MP Gothic woodcut Hieronymus Baldung Aphorismi compunctionis theologicales (Franciscan Library), 1598 Krakow Officina Lazari 19 MP Krzysztof Warszewicki Paradoxa, ca. 1494 Venice Giovanni Rosso Thomas of Ireland Manipulus florum incunabulum, 1494 Leipzig 32 MP Balthasar de Porta (BJ), and 1602 Basel Johann Kopp, eight 1571-1822 historic maps highlighted by 188 MP Blaeu/Hessel Gerritsz Tabula Russiae, 169 MP 1641 Jonas Scultetus/Janssonius Ducatus Breslanus (3.4x higher resolution than existing Commons scan), 136 MP 1822 Warsaw Beauplan/Willem Hondius Delineatio specialis Ukrainae, 107 MP 1739 Venice Isaak Tirion Poland, 91 MP 1782 Antonio Zatta Bavaria, 77 MP 1680 London Richard Blome/Nicolas Sanson Poland, 33 MP 1571 Waclaw Grodecki/Ortelius Poland, and 1731 Vienna Matthias Rothe Seutter Atlas General-Index, six 1774-1843 prints (Antoni Oleszczynski Jan Kilinski & Jan Spiski/Zapolya, Adolf Piwarski Fryderyk Skarbek, three Jean-Pierre Norblin etchings), four 1865-1880 verso-verified Vienna studio photographs (Victor & Ludwig Angerer: Casimir de Vaux, Egon Maximilian von Thurn und Taxis with children, Tekla Walewska & Celestyna Wodzicka, Leon Mniszech & Karol Lanckoronski), four 1867-1869 Wikidata-linked Tygodnik Illustrowany issues, and seven 1837-1880 scores (Adolf Rzepko after Chopin, four Jozef Stefani Warsaw/BJ editions, Tekla Badarzewska, and 1847 Warsaw Vincenzo Bellini I Capuleti e i Montecchi).",
+	"creator_death_years": {
+		"Warszewicki, Krzysztof (1543-1603)": 1603,
+		"Kopp, Johann (1562-1611)": 1611,
+		"Balthasar de Porta ( -ca 1500)": 1500,
+		"Grodecki, Wacław (ca 1535-1591)": 1591,
+		"Beauplan, Guillaume le Vasseur de (ok. 1600-1675) Autor": 1675,
+		"Rothe, Matthias (1642-1727) Autor": 1727,
+		"Scultetus, Jonas (1603-1664). Autor": 1664,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Piwarski, Adolf (1817-1870)": 1870,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Norblin, Jan Piotr (1745-1830)": 1830,
+		"Angerer, Victor (1839-1894)": 1894,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Rzepko, Adolf (1825-1892)": 1892,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Bądarzewska, Tekla (1834-1861)": 1861,
+		"Bellini, Vincenzo (1801-1835)": 1835
+	},
+	"items": [
+		{
+			"seq": 1,
+			"page_index": 1,
+			"stem": "Hieronymus Baldung - Aphorismi compunctionis theologicales Gothic woodcut incunabulum leaf 22 MP (Strasbourg Johann Gruninger 1497, Polona Inc.38.II adl.)",
+			"description_en": "1497 Strasbourg 22.4-megapixel Gothic woodcut incunabulum title page of \"Aphorismi compunctionis theologicales\" by Strasbourg physician Hieronymus Baldung (b. ca. 1459, fl. 1497), printed by Johann Grüninger on 6 January 1497; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"15th-century woodcuts",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Hieronymus Baldung (b. ca. 1459, fl. 1497)",
+			"date_override": "1497-01-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Krzysztof Warszewicki - Paradoxa 19 MP Renaissance title page (Krakow Officina Lazari 1598, Polona SD XVI.Qu.462 adl.)",
+			"description_en": "1598 Kraków 19.0-megapixel Renaissance title page of \"Christophori Varsevicii Paradoxa, quae etiam diversis locis et temporibus, semel et iterum prodierunt\" by Polish Renaissance writer, historian, and diplomat Krzysztof Warszewicki (1543–1603), printed by Officina Lazari (Drukarnia Łazarzowa); National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1598"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Kopp - Conclusiones de purgatione Renaissance medical thesis title page (Basel Konrad von Waldkirch 1602, Polona SD XVI.Qu.1300 adl.)",
+			"description_en": "1602 Basel 9.9-megapixel early modern medical disputation title page of \"Conclusiones de purgatione\" by Johann Kopp (1562–1611), printed by Konrad von Waldkirch; National Library of Poland.",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"National Library of Poland"
+			],
+			"date_override": "1602"
+		},
+		{
+			"seq": 5,
+			"stem": "Thomas of Ireland - Manipulus florum seu Sententiae Patrum incunabulum title page (Venice Giovanni Rosso ca. 1494, Polona SD Inc.Qu.106)",
+			"description_en": "Ca. 1494 Venice 9.2-megapixel incunabulum title page of \"Manipulus florum, seu Sententiae Patrum\" compiled by medieval Irish scholastic theologian Thomas of Ireland (Thomas Hibernicus, fl. 1295–1338), printed by Giovanni Rosso (Ioannes Rubeus); National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Thomas of Ireland (Thomas Hibernicus, fl. 1295–1338)",
+			"date_override": "1494",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Balthasar de Porta - Conclusiones contra quorundam Bohemorum errores incunabulum 32 MP title page (Leipzig Gregor Bottiger 1494, Polona BJ St. Dr. Inc. 251)",
+			"description_en": "1494 Leipzig 31.5-megapixel incunabulum title page of \"Conclusiones contra quorundam Bohemorum errores\" by theologian Balthasar de Porta (d. ca. 1500), printed by Gregor Böttiger; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1494"
+		},
+		{
+			"seq": 8,
+			"stem": "Antonio Zatta - Elettorato della Baviera 91 MP hand-colored map (Venice 1782, Polona ZZK 22 716)",
+			"description_en": "1782 Venice 90.9-megapixel hand-colored copperplate map \"Elettorato della Baviera : divisa ne suoi stati\" published by Antonio Zatta (1730–1804), engraved by Giovanni Zuliani (1730–ca. 1814) and Giovanni Marco Pitteri (1702–1786); National Library of Poland.",
+			"categories": [
+				"Antonio Zatta",
+				"Old maps of Bavaria",
+				"18th-century maps of Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Antonio Zatta (1730–1804), engraved by Giovanni Zuliani and Giovanni Marco Pitteri",
+			"date_override": "1782",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Waclaw Grodecki and Abraham Ortelius - Poloniae finitimarumque locorum descriptio 33 MP map (Antwerp 1571, Polona ZZK 18 611)",
+			"description_en": "1571 Antwerp 33.0-megapixel copperplate map \"Poloniae finitimarumque locorum descriptio\" by Polish cartographer Wacław Grodecki (ca. 1535–1591), published in Abraham Ortelius's Theatrum Orbis Terrarum and printed by Gillis Coppens van Diest; National Library of Poland.",
+			"categories": [
+				"Wacław Grodziecki",
+				"Abraham Ortelius",
+				"16th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1571"
+		},
+		{
+			"seq": 10,
+			"stem": "Guillaume Le Vasseur de Beauplan and Willem Hondius - Delineatio specialis et accurata Ukrainae 136 MP map (Warsaw N. Glucksberg 1822, Polona ZZK 3 314)",
+			"description_en": "1822 Warsaw 136.4-megapixel map \"Delineatio specialis et accurata Ukrainae cum suis palatinatibus ac districtibus\" after Guillaume Le Vasseur de Beauplan (ca. 1600–1675) and Willem Hondius (after 1597–1652), printed by Natan Glücksberg; National Library of Poland.",
+			"categories": [
+				"Willem Hondius",
+				"Old maps of Ukraine",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 11,
+			"stem": "Matthias Rothe and Matthaus Seutter - General-Index uber den in 50 Seutterischen geographischen Mappen title page (Vienna J. P. van Ghelen 1731, Polona ZZK 0.2 718)",
+			"description_en": "1731 Vienna title page of \"General-Index über den in 50 Seutterischen geographischen Mappen und so viel Spezial-Indicibus bestehenden neuen Atlas\" by Matthias Rothe (1642–1727) for Matthäus Seutter (1678–1756), printed by Johann Peter van Ghelen; National Library of Poland.",
+			"categories": [
+				"Matthäus Seutter",
+				"18th-century books",
+				"German-language books",
+				"Books from Austria",
+				"National Library of Poland"
+			],
+			"date_override": "1731"
+		},
+		{
+			"seq": 12,
+			"stem": "Jonas Scultetus and Johannes Janssonius - Ducatus Breslanus sive Wratislaviensis 169 MP hand-colored map (Amsterdam 1641, Polona ZZK 23 313)",
+			"description_en": "1641 Amsterdam 168.6-megapixel hand-colored copperplate map \"Ducatus Breslanus sive Wratislaviensis\" by Silesian cartographer Jonas Scultetus (1603–1664), published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"Jonas Scultetus",
+				"Jan Janssonius",
+				"Old maps of Silesia",
+				"Old maps of Wrocław",
+				"National Library of Poland"
+			],
+			"date_override": "1641"
+		},
+		{
+			"seq": 13,
+			"stem": "Richard Blome and Nicolas Sanson - A mapp of the estates of the Crowne of Poland 77 MP map (London 1680, Polona ZZK 14 726)",
+			"description_en": "1680 London 77.1-megapixel copperplate map \"A mapp of the estates of the Crowne of Poland\" published by Richard Blome (1641–1705) after Nicolas Sanson (1600–1667), engraved by Francis Lamb; National Library of Poland.",
+			"categories": [
+				"Richard Blome",
+				"Nicolas Sanson",
+				"17th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Richard Blome (1641–1705) after Nicolas Sanson (1600–1667), engraved by Francis Lamb",
+			"date_override": "1680",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Hessel Gerritsz and Willem Blaeu - Tabula Russiae 188 MP map (Amsterdam 1634-1667, Polona ZZK 10 937)",
+			"description_en": "1634–1667 Amsterdam 187.9-megapixel copperplate map \"Tabula Russiae : ex autographo, quod delineandum curavit Foedor filius Tzaris Boris desumta\" with Moscow city inset plan by Hessel Gerritsz (1581–1632), published by Willem Janszoon Blaeu (1571–1638); National Library of Poland.",
+			"categories": [
+				"Willem Blaeu",
+				"Hessel Gerritsz",
+				"Old maps of Russia",
+				"National Library of Poland"
+			],
+			"author_override": "Hessel Gerritsz (1581–1632), published by Willem Janszoon Blaeu (1571–1638)",
+			"date_override": "1667",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Isaak Tirion - Nuova Carta del Regno di Polonia 107 MP map (Venice G. B. Albrizzi 1739, Polona ZZK 54 292 A)",
+			"description_en": "1739 Venice 106.6-megapixel copperplate map \"Nuova Carta del Regno di Polonia : Diviso nei suoi Palatinati\" by Isaak Tirion (ca. 1705–1769), printed by Giovanni Battista Albrizzi (1698–1777); National Library of Poland.",
+			"categories": [
+				"Isaak Tirion",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Isaak Tirion (ca. 1705–1769), printed by Giovanni Battista Albrizzi (1698–1777)",
+			"date_override": "1739",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczynski - Jean Kilinski portrait engraving (1832-1833, Polona G.13984)",
+			"description_en": "1832–1833 copperplate portrait engraving \"Jean Kilinski\" depicting Warsaw shoemaker and 1794 Kościuszko Uprising leader Jan Kiliński by Polish engraver Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Jan Kiliński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 18,
+			"stem": "Adolf Piwarski - Fryderyk Skarbek portrait lithograph (Warsaw W. Bulakowski 1837, Polona G.6205)",
+			"description_en": "1837 Warsaw lithographed portrait \"Fred:Hr:Skarbek\" of Polish economist, novelist, and social reformer Fryderyk Skarbek by Adolf Piwarski (1817–1870), printed by Walenty Bułakowski; National Library of Poland.",
+			"categories": [
+				"Adolf Piwarski",
+				"Fryderyk Skarbek",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1837"
+		},
+		{
+			"seq": 19,
+			"stem": "Jean-Pierre Norblin - The Chronicler etching (1774-1800, Polona G.67049)",
+			"description_en": "1774–1800 etching \"Kronikarz\" (The Chronicler) by French-Polish painter and printmaker Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1800"
+		},
+		{
+			"seq": 20,
+			"stem": "Jean-Pierre Norblin - Bust of a man in a cap etching (1784, Polona G.67037)",
+			"description_en": "1784 portrait etching \"Popiersie mężczyzny w czapce\" (Bust of a man in a cap) by French-Polish painter and printmaker Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1784"
+		},
+		{
+			"seq": 22,
+			"stem": "Jean-Pierre Norblin - Bust of an old man etching (1774-1800, Polona G.67051)",
+			"description_en": "1774–1800 etching \"Popiersie starca\" (Bust of an old man) by French-Polish painter and printmaker Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1800"
+		},
+		{
+			"seq": 23,
+			"stem": "Antoni Oleszczynski - King John Zapolya of Hungary in exile in Poland engraving (1832-1843, Polona G.1953)",
+			"description_en": "1832–1843 historical copperplate engraving depicting exiled King John Zápolya of Hungary (Jan Spiski) and his family in Poland by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1843"
+		},
+		{
+			"seq": 26,
+			"stem": "Victor Angerer - Casimir de Vaux portrait photograph (Vienna 1879, Polona F.17892 AFF.II-17)",
+			"description_en": "1879 Vienna studio carte-de-visite portrait photograph of Casimir de Vaux by Austrian photographer Victor Angerer (1839–1894); National Library of Poland.",
+			"categories": [
+				"1870s portrait photographs of men",
+				"Vienna",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 27,
+			"stem": "Victor Angerer - Egon Maximilian von Thurn und Taxis with children portrait photograph (Vienna ca. 1880, Polona F.17898 AFF.II-17)",
+			"description_en": "Ca. 1880 Vienna studio cabinet-card family portrait photograph of Prince Egon Maximilian von Thurn und Taxis with his children by Austrian photographer Victor Angerer (1839–1894); National Library of Poland.",
+			"categories": [
+				"1880s portrait photographs",
+				"Vienna",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Ludwig Angerer - Tekla Walewska and Celestyna Wodzicka portrait photograph (Vienna before 1865, Polona F.15083)",
+			"description_en": "Pre-1865 Vienna studio carte-de-visite portrait photograph of Tekla Walewska (née Masłowska) and Celestyna Wodzicka by Austrian photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Ludwig Angerer - Leon Mniszech and Karol Lanckoronski portrait photograph (Vienna 1869, Polona F.15142)",
+			"description_en": "1869 Vienna studio carte-de-visite portrait photograph of Leon Mniszech and Polish art collector Count Karol Lanckoroński by Austrian photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"Karol Antoni Lanckoroński",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 4, nr 89 (11 September 1869) front page (Warsaw Jozef Unger, Polona mf. 33064)",
+			"description_en": "11 September 1869 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 4, no. 89), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1869 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1869-09-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 4, nr 94 (16 October 1869) front page (Warsaw Jozef Unger, Polona mf. 33064)",
+			"description_en": "16 October 1869 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 4, no. 94), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1869 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1869-10-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 2, nr 39 (26 September 1868) front page (Warsaw Jozef Unger, Polona mf. 32477)",
+			"description_en": "26 September 1868 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 2, no. 39), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1868-09-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany T. 16, nr 420 (12 October 1867) front page (Warsaw Jozef Unger, Polona mf. 32460)",
+			"description_en": "12 October 1867 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 16, no. 420), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1867-10-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Adolf Rzepko after Frederic Chopin - Fleurs melodiques No. 2 Le Desir 25 MP sheet music (Warsaw Gebethner and Wolff 1872, Polona Mus.III.162.621)",
+			"description_en": "1872 Warsaw 24.8-megapixel piano four-hands sheet music title page of \"Fleurs melodiques. No. 2, Le Désir\" arranged by Adolf Rzepko (1825–1892) after Frédéric Chopin (1810–1849), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Adolf Rzepko",
+				"Frédéric Chopin",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 36,
+			"stem": "Jozef Stefani - Introdukcya i polka z baletu Diabel Rozkochany sheet music (Warsaw R. Friedlein ca. 1860, Polona Mus.III.69.253 Cim)",
+			"description_en": "Ca. 1860 Warsaw piano sheet music title page of \"Introdukcya i polka : z baletu Diabeł Rozkochany\" by Polish composer Józef Stefani (1800–1876), published by Rudolf Friedlein; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Jozef Stefani - Mazur dedicated to Ignacy Abramowicz sheet music (Warsaw G. Sennewald ca. 1840, Polona Mus.II.17.838 Cim.)",
+			"description_en": "Ca. 1840 Warsaw piano sheet music title page of \"Mazur : skomponowany na wielką orkiestrę, ułożony na fortepian i ofiarowany Ignacemu Abramowiczowi\" by Polish composer Józef Stefani (1800–1876), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 38,
+			"stem": "Jozef Stefani - Nowa galopada z baletu Mimili sheet music (Warsaw Pietrzykowski and Marszycki 1837, Polona BJ Muz. 6951 II)",
+			"description_en": "1837 Warsaw lithographed sheet music title page of \"Nowa galopada z tematów ulubionego baletu Mimili czyli Styryiczykowie\" by Polish composer Józef Stefani (1800–1876); Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 39,
+			"stem": "Tekla Badarzewska - Douce reverie et mazourka pour piano sheet music (Offenbach J. Andre ca. 1880, Polona Mus.III.68.735)",
+			"description_en": "Ca. 1880 Offenbach piano sheet music title page of \"Douce rêverie et mazourka : pour piano. [3], Mazourka\" by Polish composer Tekla Bądarzewska (1834–1861), published by Johann André; National Library of Poland.",
+			"categories": [
+				"Tekla Bądarzewska",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 40,
+			"stem": "Jozef Stefani - Nowy mazur-obertas na fortepian 29 MP sheet music (Warsaw R. Friedlein ca. 1860, Polona Mus.III.153.738)",
+			"description_en": "Ca. 1860 Warsaw 29.2-megapixel piano sheet music title page of \"Nowy mazur-obertas : ułożony na fortepian\" by Polish composer Józef Stefani (1800–1876), published by Rudolf Friedlein; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 41,
+			"stem": "Vincenzo Bellini - I Montecchi et Capuleti No. 1 Romanza 26 MP sheet music (Warsaw I. Klukowski ca. 1847, Polona Mus.II.20.878 Cim.)",
+			"description_en": "Ca. 1847 Warsaw 26.3-megapixel vocal-piano sheet music title page of \"I Montechi et Capuleti. No. 1, Romanza\" by Italian opera composer Vincenzo Bellini (1801–1835), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		}
+	]
+}
