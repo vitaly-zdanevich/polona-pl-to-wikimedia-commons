@@ -1,0 +1,369 @@
+{
+	"batch": 156,
+	"summary_title": "Add Polona Batch 156 manifest and receipts",
+	"summary_body": "Includes five 1495-1650 scientific and philosophical incunabula and early prints (1552 Frankfurt Hartmann Beyer De sphaera armillary sphere woodcut, ca. 1495 Leipzig Johannes de Sacrobosco Sphaera mundi, 1500 Leipzig Aristotle Ethica ad Nicomachum, 1632 Leipzig Johann Scharf Physica recognita, 1650 Rostock Michael Watson), seven 23-74 MP French maps (four 1852-1853 Victor Adolphe Malte-Brun hand-colored French department maps: Pas-de-Calais, Loire-Inferieure, Cher, Bas-Rhin; 1787 74 MP Rigobert Bonne Royaume de Pologne & Lithuanie, 1780 52 MP Bonne Germany/Bohemia/Hungary, 1840 48 MP Vuillemin Central Europe), four 43-111 MP architectural drawings and prints (1771 104 MP Luigi Trezza neoclassical villa drawing, pre-1812 111 MP colonnaded villa floor plan, 1827 43 MP Antoni Oleszczynski portrait of Tomasz Treter, pre-1845 56 MP Gallerie Francaise after Robert Nanteuil), three archival photographs (49 MP ca. 1875 Ignacy Krieger Collegium Maius courtyard of Jagiellonian Library, 49 MP ca. 1880 Krieger Wlodzimierz Potocki monument by Thorvaldsen in Wawel Cathedral, 1866-1867 Walery Rzewuski Helena Modrzejewska as Countess de Meyran), four 1868 Wikidata-linked Tygodnik Illustrowany front pages, and six 1840-1873 scores by Joseph Ascher (illustrated La favorite Op. 74 & Sans Souci Op. 83), Friedrich Burgmuller (Op. 68), and Julius Schulhoff (Souvenir de Varsovie Op. 30 & Op. 53).",
+	"creator_death_years": {
+		"Watson, Michael (1623-1665)": 1665,
+		"Scharf, Johann (1595-1660)": 1660,
+		"Beyer, Hartmann (1516-1577)": 1577,
+		"Sacro Bosco, Joannes de (ok. 1195-1256) Autor": 1256,
+		"Malte-Brun, Victor Adolphe (1816-1889)": 1889,
+		"Vuillemin, Alexandre Aimé (1812-1886)": 1886,
+		"Bonne, Rigobert (1727-1795). Autor": 1795,
+		"Bonne, Rigobert (1727-1795)": 1795,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Trezza, Luigi Rysunki": 1823,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Ascher, Joseph (1829-1869)": 1869,
+		"Burgmüller, Friedrich (1806-1874)": 1874,
+		"Schulhoff, Julius (1825-1898)": 1898
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Michael Watson and Martin Schoeder - Theses Aristotelicae de philosophia et dialectica title page (Rostock Nikolaus Keil 1650, Polona mf. B4690)",
+			"description_en": "February 1650 Rostock university philosophical disputation title page \"Theses Aristotelicae de philosophia et dialectica\" chaired by Michael Watson (1623–1665) with respondent Martin Schröder, printed by Nikolaus Keil; National Library of Poland.",
+			"categories": [
+				"1650 books",
+				"National Library of Poland"
+			],
+			"date_override": "1650-02"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Scharf - Physica recognita ex antiquioribus philosophis title page (Leipzig Gregor Ritzsch 1632, Polona mf. 109131)",
+			"description_en": "1632 Leipzig natural philosophy title page with decorative typographic border of \"Physica recognita, ex antiquioribus philosophis\" by Wittenberg philosopher Johann Scharf (1595–1660), printed by Gregor Ritzsch; National Library of Poland.",
+			"categories": [
+				"1632 books",
+				"National Library of Poland"
+			],
+			"date_override": "1632"
+		},
+		{
+			"seq": 4,
+			"stem": "Hartmann Beyer - Quaestiones in libellum De sphaera Ioannis de Sacrobosco armillary sphere woodcut title (Frankfurt 1552, Polona SD XVI.O.1213)",
+			"description_en": "1552 Frankfurt am Main Renaissance astronomy title page with armillary sphere woodcut of \"Quaestiones in libellum De sphaera Ioannis de Sacro Busto\" by German mathematician and theologian Hartmann Beyer (1516–1577), printed by Peter Braubach; National Library of Poland.",
+			"categories": [
+				"1552 books",
+				"Johannes de Sacrobosco",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1552"
+		},
+		{
+			"seq": 5,
+			"stem": "Aristotle ed. Arnold Woestefeld - Ethica ad Nicomachum incunabulum title page (Leipzig Jakob Thanner 1500, Polona mf. 38246)",
+			"description_en": "1500 Leipzig incunabulum title page of \"Summa philosophiae moralis\" / \"Ethica ad Nicomachum\" by Aristotle (384–322 BCE), abridged by Arnold Woestefeld and printed by Jakob Thanner; National Library of Poland.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"Aristotle",
+				"National Library of Poland"
+			],
+			"author_override": "Aristotle (384–322 BCE), abridged by Arnold Woestefeld",
+			"date_override": "1500",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Johannes de Sacrobosco - Sphaera mundi with commentary by Wenceslaus Fabri incunabulum title page (Leipzig Martin Landsberg ca. 1495, Polona mf. 97122)",
+			"description_en": "Ca. 1495 Leipzig astronomical incunabulum title page of \"Opusculum Johannis de Sacrobusto spericum\" (\"Sphaera mundi\") by medieval astronomer Johannes de Sacrobosco (ca. 1195–1256) with commentary by Wenceslaus Fabri de Budweis (1455–1520), printed by Martin Landsberg; National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"Johannes de Sacrobosco",
+				"National Library of Poland"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 7,
+			"stem": "Victor Adolphe Malte-Brun - Departement du Pas-de-Calais 24 MP hand-colored map (Paris Bineteau 1852, Polona Lublin 67 VIII)",
+			"description_en": "1852 Paris 23.7-megapixel hand-colored engraved French department map \"Département du Pas de Calais\" by French geographer Victor Adolphe Malte-Brun (1816–1889), engraved by Georges Erhard Schièble and published by Gustave Barba; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1852 maps",
+				"Victor Adolphe Malte-Brun",
+				"Old maps of France"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 8,
+			"stem": "Victor Adolphe Malte-Brun - Departement de la Loire-Inferieure 23 MP hand-colored map (Paris Bineteau 1853, Polona Lublin 63 VIII)",
+			"description_en": "1853 Paris 22.8-megapixel hand-colored engraved French department map \"Département de la Loire Inférieure\" (Loire-Atlantique) by Victor Adolphe Malte-Brun (1816–1889), engraved by Georges Erhard Schièble; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1853 maps",
+				"Victor Adolphe Malte-Brun",
+				"Old maps of France"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 9,
+			"stem": "Victor Adolphe Malte-Brun - Departement du Cher 23 MP hand-colored map (Paris Bineteau 1852, Polona Lublin 60 VIII)",
+			"description_en": "1852 Paris 22.7-megapixel hand-colored engraved French department map \"Département du Cher\" by Victor Adolphe Malte-Brun (1816–1889), engraved by Georges Erhard Schièble; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1852 maps",
+				"Victor Adolphe Malte-Brun",
+				"Old maps of France"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 10,
+			"stem": "Victor Adolphe Malte-Brun - Departement du Bas-Rhin Alsace 23 MP hand-colored map (Paris Bineteau 1852, Polona Lublin 68 VIII)",
+			"description_en": "1852 Paris 23.3-megapixel hand-colored engraved French department map \"Département du Bas-Rhin\" (Strasbourg and northern Alsace) by Victor Adolphe Malte-Brun (1816–1889), engraved by Georges Erhard Schièble; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1852 maps",
+				"Victor Adolphe Malte-Brun",
+				"Old maps of France"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 11,
+			"stem": "Alexandre Vuillemin - Europe centrale ou Allemagne 48 MP hand-colored engraved map (Paris 1840, Polona ZZK 6 569)",
+			"description_en": "1840 Paris 48.2-megapixel hand-colored engraved map \"Europe centrale ou Allemagne\" by French cartographer Alexandre Aimé Vuillemin (1812–1886), published by J. Langlumé et Peltier; National Library of Poland.",
+			"categories": [
+				"1840 maps",
+				"Alexandre Vuillemin",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 13,
+			"stem": "Rigobert Bonne - Royaume de Pologne et Duche de Lithuanie 74 MP engraved map (Paris Hotel de Thou 1787, Polona ZZK 22 789)",
+			"description_en": "1787 Paris 74.0-megapixel engraved map \"Royaume de Pologne, et Duché de Lithuanie\" from the \"Atlas encyclopédique\" by French royal hydrographer Rigobert Bonne (1727–1795), engraved by Gaspard André; National Library of Poland.",
+			"categories": [
+				"1787 maps",
+				"Maps by Rigobert Bonne",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 14,
+			"stem": "Rigobert Bonne - L'Allemagne la Boheme et la Hongrie avec une partie de la Pologne 52 MP map (Geneva 1780, Polona ZZK 14 731)",
+			"description_en": "1780 Geneva 52.1-megapixel engraved map \"L'Allemagne, la Bohême, et la Hongrie : avec une partie de la Pologne\" by Rigobert Bonne (1727–1795), published by J. L. Pellet; National Library of Poland.",
+			"categories": [
+				"1780 maps",
+				"Maps by Rigobert Bonne",
+				"Old maps of Germany",
+				"Old maps of Bohemia",
+				"National Library of Poland"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 16,
+			"stem": "Neoclassical villa with colonnade floor plan 111 MP architectural ink wash drawing (before 1812, Polona R.5152 WAF.75)",
+			"description_en": "Pre-1812 111.0-megapixel neoclassical architectural floor plan ink-and-wash drawing of a colonnaded villa with circular hall; National Library of Poland.",
+			"categories": [
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous neoclassical architect (before 1812)",
+			"date_override": "1812",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczynski - Portrait of Renaissance engraver and writer Tomasz Treter 43 MP engraving (1827, Polona G.6931 I)",
+			"description_en": "1827 43.3-megapixel engraved portrait of Polish Renaissance humanist, canon, and engraver Tomasz Treter (1547–1610) dedicated to Józef Oleszkiewicz and Aleksander Orłowski, by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Tomasz Treter",
+				"1827 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 19,
+			"stem": "Luigi Trezza - Neoclassical Italian villa elevation and floor plans 104 MP architectural drawing (1771, Polona R.5044 WAF.69)",
+			"description_en": "1771 103.8-megapixel neoclassical architectural ink-and-wash drawing showing front facade elevation and two floor plans of a Palladian-style villa, by Veronese architect Luigi Trezza (1752–1823); National Library of Poland.",
+			"categories": [
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1771"
+		},
+		{
+			"seq": 20,
+			"stem": "Robert Nanteuil - Gallerie Francaise 17th-century French state official portrait 56 MP print (before 1845, Polona WAF.180)",
+			"description_en": "Pre-1845 55.7-megapixel mounted portrait engraving from the collection \"Gallerie Française : Fonctionaires d'État Inconnus par Nanteuil\" after Robert Nanteuil (1623–1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"National Library of Poland"
+			],
+			"author_override": "Robert Nanteuil (1623–1678)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Full-length portrait of Helena Modrzejewska as Countess de Meyran 18 MP photograph (Krakow 1866-1867, Polona F.99941 W)",
+			"description_en": "1866–1867 Kraków 17.5-megapixel verso-verified albumen theatrical portrait of Polish-American actress Helena Modrzejewska (Helena Modjeska, 1840–1909) as Countess de Meyran in Pierre Berton's play, by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Helena Modrzejewska",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1866-1867"
+		},
+		{
+			"seq": 25,
+			"stem": "Ignacy Krieger - Monument to Wlodzimierz Potocki by Bertel Thorvaldsen in Wawel Cathedral 49 MP photograph (Krakow ca. 1880, Polona F.17811 AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel archival albumen photograph of the neoclassical marble monument to Colonel Włodzimierz Potocki sculpted by Bertel Thorvaldsen in Wawel Cathedral, photographed by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel Cathedral",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Ignacy Krieger - Gothic arcaded courtyard of Collegium Maius Jagiellonian Library Krakow 49 MP photograph (ca. 1875, Polona F.17807 AFF.III-42)",
+			"description_en": "Ca. 1875 Kraków 48.8-megapixel archival albumen photograph \"Dziedziniec Biblioteki Jagiellońskiej\" showing the 15th-century Gothic arcaded courtyard of Collegium Maius in Kraków, by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Collegium Maius (Kraków)",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 2 No. 51 19 December 1868 front page (Warsaw Jozef Unger 1868, Polona mf. 32477-51)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 2, No. 51 (19 December 1868), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1868-12-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 1 No. 22 30 May 1868 front page (Warsaw Jozef Unger 1868, Polona mf. 32476-22)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 1, No. 22 (30 May 1868), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1868-05-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 2 No. 49 5 December 1868 front page (Warsaw Jozef Unger 1868, Polona mf. 32477-49)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 2, No. 49 (5 December 1868), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1868-12-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 1 No. 5 1 February 1868 front page (Warsaw Jozef Unger 1868, Polona mf. 32476-5)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 1, No. 5 (1 February 1868), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1868-02-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Joseph Ascher after Gaetano Donizetti - La favorite Morceau de concert Op. 74 illustrated title page (Mainz B. Schott 1858-1861, Polona Mus.III.145.156)",
+			"description_en": "1858–1861 Mainz 21.0-megapixel illustrated lithographed title page of \"La favorite de Donizetti : morceau de concert pour piano, op. 74\" by Dutch-French composer Joseph Ascher (1829–1869), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858-1861"
+		},
+		{
+			"seq": 33,
+			"stem": "Joseph Ascher - Sans Souci Galop de bravoure Op. 83 illustrated title page (Mainz B. Schott ca. 1873, Polona Mus.III.88.278)",
+			"description_en": "Ca. 1873 Mainz 20.8-megapixel illustrated lithographed sheet music cover of \"Sans Souci : galop de bravoure pour piano, op. 83\" by Joseph Ascher (1829–1869), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 35,
+			"stem": "Friedrich Burgmuller - La corbeille de roses Op. 68 No. 4 Rondino alla polacca 28 MP title page (Mainz B. Schott ca. 1840, Polona Mus.III.108.168)",
+			"description_en": "Ca. 1840 Mainz 28.3-megapixel engraved sheet music title page of \"La corbeille de roses : 4 morceaux brillants et faciles pour piano, op. 68 No. 4 Rondino alla polacca\" by Friedrich Burgmüller (1806–1874), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Friedrich Burgmüller",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 36,
+			"stem": "Julius Schulhoff - Souvenir de Varsovie Mazurka Op. 30 opening piano score page (Vienna C. A. Spina ca. 1850, Polona Mus.III.72.576)",
+			"description_en": "Ca. 1850 Vienna engraved sheet music opening page of \"Souvenir de Varsovie : Mazurka pour piano, op. 30\" by Bohemian-Austrian pianist-composer Julius Schulhoff (1825–1898), published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 37,
+			"stem": "Julius Schulhoff - Souvenir de Varsovie Mazurka Op. 30 Warsaw title page (Warsaw R. Friedlein ca. 1850, Polona BJ Muz. 1050 III)",
+			"description_en": "Ca. 1850 Warsaw lithographed title page of \"Souvenir de Varsovie : mazurka pour piano, Op. 30\" by Julius Schulhoff (1825–1898), published by Rudolf Friedlein; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 38,
+			"stem": "Julius Schulhoff - Six morceaux de musique intime Op. 53 24 MP illustrated title page (Mainz B. Schott 1865-1866, Polona Mus.III.152.898)",
+			"description_en": "1865–1866 Mainz 23.8-megapixel ornamental lithographed title page of \"Six morceaux de musique intime pour piano, op. 53, 2me cahier\" by Julius Schulhoff (1825–1898), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865-1866"
+		}
+	]
+}
