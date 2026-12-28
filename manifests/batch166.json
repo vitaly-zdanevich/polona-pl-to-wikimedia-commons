@@ -1,0 +1,405 @@
+{
+	"batch": 166,
+	"summary_title": "Add Polona Batch 166 manifest and receipts",
+	"summary_body": "Adds 30 curated full-resolution public-domain scans from Polona.pl: four 1513-1609 Renaissance prints highlighted by 1513 Strasbourg 24 MP Jakob Wimpfeling & Johannes Adelphus Hymni de tempore et de sanctis woodcut title (Jagiellonian Library), 1609 Gdansk Jan Herburt Chronica sive Historiae Polonicae, 1593 Torun Andreas Cotenius nuptial print (Czartoryski Library), and 1575 Wroclaw Crispin Scharffenberg nuptial print, eight 10-127 MP historic maps highlighted by 1693 78 MP Isidoro Affaitati & Caspar Merian Siege of Krakow 1657, 1717 64 MP Plan of Pultusk (Battle of 1703), 1680 45 MP Merian Riga fortification plan, ca. 1665 Andreas Cellarius Smolenskum, 1694 65 MP Philipp Cluver Prussia, and three 126-127 MP 1634 Bertius/Tassin/Tavernier French provincial maps (Orleans, Guyenne & Nivernois), three prints (133 MP Jazet after Carle Vernet hunting aquatint, 34 MP 1836 Kielisinski after Michal Plonski bearded man, and Kielisinski portrait of Tomasz Kulczycki), seven archival photographs (five 28-108 MP Carlo Naya Venetian art reproductions of Tiepolo, Giulio Romano Palazzo Te, Antonello da Messina & Leonardo da Vinci, 27 MP Charles Reutlinger Suzanne Czartoryska, and Hanns Hanfstaengl Dresden portrait), two 1878-1879 Wikidata-linked Klosy issues, and six 1815-1870 scores by Heinrich Marschner, Daniel Steibelt, Johann Peter Pixis, Eugene Ketterer (illustrated Gaetana), and Jean Henri Ravina.",
+	"creator_death_years": {
+		"Wimpfeling, Jakob (1450-1528) ; Adelphus, Johannes (1485-1523)": 1528,
+		"Herburt, Jan (post 1524-1577)": 1577,
+		"Affaitati, Isidoro (1622-ca 1684)": 1684,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Reutlinger, Carl (1816-1888). Fotografie": 1888,
+		"Naya, Carlo (1816-1882). Fotografie": 1882,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Hanfstaengl, Hanns (1820-1885). Fotografie": 1885,
+		"Marschner, Heinrich August (1795-1861)": 1861,
+		"Steibelt, Daniel (1765-1823). Kompozytor": 1823,
+		"Pixis, Johann Peter (1788-1874)": 1874,
+		"Ketterer, Eugène (1831-1870). Kompozytor": 1870,
+		"Ravina, Jean Henri (1818-1906)": 1906
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Carmina gratulatoria in nuptias Adami Thobolii nuptial print (Torun Andreas Cotenius 1593, Polona Czartoryski 66 III Cim)",
+			"description_en": "1593 Toruń 19.6-megapixel Renaissance wedding poetry title page \"Carmina gratulatoria in nuptias [...] Adami Thobolii\" by Ulryk Schober (1559–1598), Franciszek Tidicaeus (1554–1617), and Kasper Friese (ca. 1551–1623), printed by Andrzej Koteniusz; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"author_override": "Ulryk Schober (1559–1598), Franciszek Tidicaeus (1554–1617), Kasper Friese (ca. 1551–1623)",
+			"date_override": "1593",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Jakob Wimpfeling and Johannes Adelphus - Hymni de tempore et de sanctis 24 MP woodcut title page (Strasbourg Johann Knobloch 1513, Polona BJ Cam. E. VII. 21)",
+			"description_en": "1513 Strasbourg 24.2-megapixel Renaissance title page with ornate architectural woodcut border of \"Hymni de tempore et de sanctis. Sequentiarum luculenta interpretatio\" edited by Alsatian humanists Jakob Wimpfeling (1450–1528) and Johannes Adelphus (ca. 1485–1523), printed by Johann Knobloch; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from France",
+				"Jakob Wimpfeling"
+			],
+			"date_override": "1513"
+		},
+		{
+			"seq": 4,
+			"stem": "Johannes Gigas and Caspar Pridmann - Carmina gratulatoria in nuptias Nicolai Ludovici title page (Wroclaw Crispin Scharffenberg 1575, Polona SD XVI.Qu.1787 adl.)",
+			"description_en": "1575 Wrocław Renaissance nuptial poetry title page \"Carmina gratulatoria in nuptias [...] Nicolai Ludovici Glogoviensis\" by Johannes Gigas (1514–1581), Caspar Pridmann (ca. 1535–1598), and Johann Pelargus (1533?–1599), printed by Kryspin Szarfenberg; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Gigas (1514–1581), Caspar Pridmann (ca. 1535–1598), and Johann Pelargus (1533?–1599)",
+			"date_override": "1575",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Jan Herburt - Chronica sive Historiae Polonicae compendiosa descriptio title page (Gdansk 1609, Polona SD XVII.3.4633)",
+			"description_en": "1609 Gdańsk title page of \"Chronica sive Historiae Polonicae compendiosa ac per certa librorum capita ad facilem memoriam recens facta descriptio\" by Polish jurist and historian Jan Herburt (after 1524–1577); National Library of Poland.",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"Jan Herburt",
+				"National Library of Poland"
+			],
+			"date_override": "1609"
+		},
+		{
+			"seq": 8,
+			"stem": "Plan von der Stadt Pultusk 1703 Great Northern War battle 64 MP engraving (Frankfurt am Main 1717, Polona ZZK 14 740)",
+			"description_en": "1717 Frankfurt am Main 63.6-megapixel engraved battle plan \"Plan, von der Stadt Pultusk, alwo der König von Schweden Carl der XII. den Saxischen Feld-marchall Steinau, überfallen und geschlagen\" depicting the 1703 Battle of Pułtusk, engraved by C. Albrecht for the Merian workshop; National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"Pułtusk",
+				"National Library of Poland"
+			],
+			"author_override": "C. Albrecht (fl. 1717), Merian workshop",
+			"date_override": "1717",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Petrus Bertius Christophe Tassin and Melchior Tavernier - Carte du Duche d Orleans 126 MP map (1634, Polona ZZK 10 542)",
+			"description_en": "1634 126.0-megapixel copperplate map \"Carte du Duché d'Orléans\" by Petrus Bertius (1565–1629) and Christophe Tassin (d. 1660), published by Melchior Tavernier (1564–1641); National Library of Poland.",
+			"categories": [
+				"Petrus Bertius",
+				"Christophe Tassin",
+				"Melchior Tavernier",
+				"Old maps of Orléans",
+				"Old maps of France",
+				"National Library of Poland"
+			],
+			"author_override": "Petrus Bertius (1565–1629), Christophe Tassin (d. 1660), and Melchior Tavernier (1564–1641)",
+			"date_override": "1634",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Andreas Cellarius - Smolenskum panoramic view of Smolensk engraving (before 1665, Polona ZZK 18 666)",
+			"description_en": "Pre-1665 10.2-megapixel copperplate bird's-eye view \"Smolenskum\" depicting the fortress walls of Smolensk on the Dnieper (\"Borysthenes Flu.\"), attributed to Andreas Cellarius (1596–1665); National Library of Poland.",
+			"categories": [
+				"Andreas Cellarius",
+				"Old maps of Smolensk",
+				"National Library of Poland"
+			],
+			"author_override": "Attributed to Andreas Cellarius (1596–1665)",
+			"date_override": "1665",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Philipp Cluver - Prussiae nova tabula 65 MP copperplate map (Wolfenbuttel 1694, Polona ZZK 9 394)",
+			"description_en": "1694 Wolfenbüttel 65.1-megapixel copperplate map \"Prussiae nova tabula\" after German historical geographer Philipp Clüver (1580–1622); National Library of Poland.",
+			"categories": [
+				"Philipp Clüver",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"author_override": "After Philipp Clüver (1580–1622)",
+			"date_override": "1694",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Matthaus Merian Heirs - Riga fortification plan 45 MP engraving (Frankfurt am Main ca. 1680, Polona ZZK 1 710)",
+			"description_en": "Ca. 1680 Frankfurt am Main 45.0-megapixel engraved bird's-eye fortification plan \"Riga\" showing the star ramparts and Daugava riverfront, published by the Heirs of Matthäus Merian; National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Old maps of Riga",
+				"National Library of Poland"
+			],
+			"author_override": "Heirs of Matthäus Merian (ca. 1680)",
+			"date_override": "1680",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Petrus Bertius Christophe Tassin and Melchior Tavernier - Carte generale de Guyenne 127 MP map (1634, Polona ZZK 12 999)",
+			"description_en": "1634 126.8-megapixel copperplate map \"Carte générale de Guyenne\" by Petrus Bertius (1565–1629) and Christophe Tassin (d. 1660), published by Melchior Tavernier (1564–1641); National Library of Poland.",
+			"categories": [
+				"Petrus Bertius",
+				"Christophe Tassin",
+				"Melchior Tavernier",
+				"Old maps of Aquitaine",
+				"Old maps of France",
+				"National Library of Poland"
+			],
+			"author_override": "Petrus Bertius (1565–1629), Christophe Tassin (d. 1660), and Melchior Tavernier (1564–1641)",
+			"date_override": "1634",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Petrus Bertius Christophe Tassin and Melchior Tavernier - Carte de Nivernois 127 MP map (1634, Polona ZZK 13 000)",
+			"description_en": "1634 127.2-megapixel copperplate map \"Carte de Nivernois\" by Petrus Bertius (1565–1629) and Christophe Tassin (d. 1660), published by Melchior Tavernier (1564–1641); National Library of Poland.",
+			"categories": [
+				"Petrus Bertius",
+				"Christophe Tassin",
+				"Melchior Tavernier",
+				"Nivernais",
+				"Old maps of France",
+				"National Library of Poland"
+			],
+			"author_override": "Petrus Bertius (1565–1629), Christophe Tassin (d. 1660), and Melchior Tavernier (1564–1641)",
+			"date_override": "1634",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Isidoro Affaitati and Caspar Merian - Siege of Krakow August 1657 Delin. obsidionis Cracoviae 78 MP plan (Frankfurt 1693, Polona ZZK 18 652)",
+			"description_en": "1693 Frankfurt 77.8-megapixel copperplate siege plan \"Delin. obsidionis Cracoviae, à polonis et austriacis formatae ac consumatae Augusto M.DC.LVII. = Belägerung Cracau\" documenting the August 1657 Polish-Austrian siege of Kraków during the Swedish Deluge, drawn by royal military engineer Isidoro Affaitati (1622–ca. 1684) and engraved by Caspar Merian (1627–1686); National Library of Poland.",
+			"categories": [
+				"Isidoro Affaitati",
+				"Caspar Merian",
+				"17th-century maps of Poland",
+				"Old maps of Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "1693"
+		},
+		{
+			"seq": 17,
+			"stem": "Kajetan Wincenty Kielisinski - Portrait of Tomasz Kulczycki etching (before 1849, Polona G.23460)",
+			"description_en": "Pre-1849 9.0-megapixel etched portrait of Tomasz Kulczycki by Polish printmaker Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1849"
+		},
+		{
+			"seq": 20,
+			"stem": "Kajetan Wincenty Kielisinski after Michal Plonski - Bearded man bust 34 MP etching (1836, Polona G.23737 I)",
+			"description_en": "1836 34.2-megapixel character etching of a bearded man by Kajetan Wincenty Kielisiński (1808–1849) after Polish painter and printmaker Michał Płoński (1778–1812); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Michał Płoński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1836"
+		},
+		{
+			"seq": 21,
+			"stem": "Jean-Pierre-Marie Jazet after Carle Vernet - Sujets de chasses equestrian hunting 133 MP aquatint (before 1845, Polona WAF.446)",
+			"description_en": "Pre-1845 133.4-megapixel equestrian hunting aquatint from \"Sujets de chasses par Carl Vernet\", engraved by Jean-Pierre-Marie Jazet (1788–1871) after Carle Vernet (1758–1836); National Library of Poland.",
+			"categories": [
+				"Carle Vernet",
+				"Jean-Pierre Marie Jazet",
+				"Horses in art",
+				"Aquatint",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "Jean-Pierre-Marie Jazet (1788–1871) after Carle Vernet (1758–1836)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Charles Reutlinger - Studio portrait of Suzanne Czartoryska nee Caraman 27 MP cabinet photograph (Paris ca. 1870, Polona F.105733 W)",
+			"description_en": "Ca. 1870 Paris 27.1-megapixel cabinet studio portrait of Princess Suzanne Czartoryska née de Riquet de Caraman by French photographer Charles Reutlinger (1816–1888); National Library of Poland.",
+			"categories": [
+				"Charles Reutlinger",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Carlo Naya - Giovanni Battista Tiepolo Il trionfo della Fede Chiesa della Pieta Venice 29 MP photograph (ca. 1870, Polona F.17569 AFF.III-38)",
+			"description_en": "Ca. 1870 Venice 28.5-megapixel albumen photograph reproducing Giovanni Battista Tiepolo's ceiling fresco \"Il trionfo della Fede\" in the Chiesa della Pietà, Venice, by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Battista Tiepolo",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Carlo Naya - Giulio Romano Zeus fresco in Palazzo Te Mantua 107 MP albumen photograph (1870, Polona F.18060 AFF.IV-4)",
+			"description_en": "1870 106.6-megapixel albumen photograph reproducing Giulio Romano's fresco depicting Jupiter (Zeus) and Olympias in Palazzo Te, Mantua, by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giulio Romano",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Hanns Hanfstaengl - Studio carte-de-visite portrait of an unidentified lady (Dresden 1860-1865, Polona F.2829)",
+			"description_en": "1860–1865 Dresden carte-de-visite studio portrait of an unidentified lady in crinoline dress by German photographer Hanns Hanfstaengl (1820–1885); National Library of Poland.",
+			"categories": [
+				"Hanns Hanfstaengl",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Carlo Naya - Antonello da Messina Virgin Annunciate 108 MP albumen photograph (before 1882, Polona F.18021 AFF.IV-4)",
+			"description_en": "Pre-1882 107.8-megapixel albumen photograph reproducing Antonello da Messina's \"Virgin Annunciate\" by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Antonello da Messina",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 29,
+			"stem": "Carlo Naya - Giovanni Battista Tiepolo Santa Teresa in gloria Chiesa degli Scalzi Venice 28 MP photograph (ca. 1870, Polona F.17570 AFF.III-38)",
+			"description_en": "Ca. 1870 Venice 28.0-megapixel albumen photograph reproducing Giovanni Battista Tiepolo's ceiling fresco \"Santa Teresa in gloria\" in the Chiesa degli Scalzi, Venice, by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Battista Tiepolo",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Carlo Naya - Leonardo da Vinci grotesque head drawing 34 MP albumen photograph (Venice before 1882, Polona F.73733 II)",
+			"description_en": "Pre-1882 Venice 34.0-megapixel albumen photograph reproducing a grotesque profile drawing after Leonardo da Vinci (plate no. 22) by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Leonardo da Vinci",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 28 No. 725 (22 May 1879, Warsaw Salomon Lewental, Polona mf.)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 28, No. 725 (22 May 1879), featuring an architectural view of Nowy Sącz Castle ruins, published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1879-05-22",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 26 No. 671 (9 May 1878, Warsaw Salomon Lewental, Polona mf.)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 26, No. 671 (9 May 1878), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1878-05-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Heinrich Marschner - Grand Trio Op. 138 violoncello part printed score (ca. 1845, Polona Mus.III.80.700 Cim.)",
+			"description_en": "Ca. 1845 18.8-megapixel engraved chamber music part for \"Grand Trio : Op. 138\" by German Romantic composer Heinrich August Marschner (1795–1861); National Library of Poland.",
+			"categories": [
+				"Heinrich Marschner",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 34,
+			"stem": "Heinrich Marschner - Grand Trio Op. 121 violoncello part printed score (ca. 1845, Polona Mus.III.80.701 Cim.)",
+			"description_en": "Ca. 1845 18.8-megapixel engraved chamber music part for \"Grand Trio : Op. 121\" by German Romantic composer Heinrich August Marschner (1795–1861); National Library of Poland.",
+			"categories": [
+				"Heinrich Marschner",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 35,
+			"stem": "Daniel Steibelt - The Favorite Polacca in The Cabinet arranged as a Rondo piano score (ca. 1825, Polona Mus.III.127.249 Cim.)",
+			"description_en": "Ca. 1825 23.9-megapixel engraved piano score of \"The Favorite Polacca in The Cabinet, arranged as a Rondo\" by German composer Daniel Steibelt (1765–1823); National Library of Poland.",
+			"categories": [
+				"Daniel Steibelt",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 36,
+			"stem": "Johann Peter Pixis - Sonate pour le Pianoforte avec flute ou violon Op. 17 sheet music title (Vienna J. Riedl ca. 1815, Polona Mus.II.22.571 Cim.)",
+			"description_en": "Ca. 1815 Vienna 31.0-megapixel engraved title page of \"Sonate : pour le Pianoforte avec accompagnement d'une Flûte ou Violon : Op. 17\" by German pianist-composer Johann Peter Pixis (1788–1874), published by J. Riedl; National Library of Poland.",
+			"categories": [
+				"Johann Peter Pixis",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1815"
+		},
+		{
+			"seq": 38,
+			"stem": "Eugene Ketterer - Gaetana Mazurka Op. 101 illustrated piano sheet music cover (Warsaw J. Muller ca. 1870, Polona Mus.III.88.815)",
+			"description_en": "Ca. 1870 Warsaw 13.6-megapixel illustrated lithograph title page of \"Gaëtana : Mazurka : op. 101 : pour piano\" by French composer Eugène Ketterer (1831–1870), published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Eugène Ketterer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Jean Henri Ravina - Dernier souvenir Op. 31 printed piano score (ca. 1870, Polona Mus.III.84.624)",
+			"description_en": "Ca. 1870 11.2-megapixel engraved piano score of \"Dernier souvenir : Op. 31\" by French pianist-composer Jean Henri Ravina (1818–1906); National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		}
+	]
+}
