@@ -1,0 +1,327 @@
+{
+	"batch": 170,
+	"summary_title": "Add Polona Batch 170 manifest and receipts",
+	"summary_body": "Adds 24 curated full-resolution public-domain scans from Polona.pl: five 1495-1576 incunabula and Renaissance prints (ca. 1495 Leipzig Joachim Doring incunabulum in BJ, 1509 Leipzig Filippo Beroaldo, 1510 Vienna Giovanni Antonio Modesti printed by Hieronim Wietor, 1511 Vienna 25 MP Giovanni Battista Pallavicino anthology, and 1576 Leipzig Petrus Lotichius Secundus), seven 66-103 MP Friedrich Handtke & Daniel Gottlob Reymann topographic maps (103 MP 1850 Strasbourg, 71 MP The Hague, 70 MP Stolp/Slupsk, 70 MP Elblag, 70 MP Potsdam, 66 MP Wurzburg, 66 MP Verdun), six verso-verified archival photographs (Konrad Brandel portrait of poet Jadwiga Luszczewska Deotyma, three ca. 1890 Edward Trzemeski Lwow portraits, and two ca. 1865 Giacomo Brogi Florence landmarks: Ponte Vecchio/Arno bridges & Benvenuto Cellini's Perseus), and six 1843-1887 scores (1867 Henryk Wieniawski Kuyawiak in BJ, Robert Schumann Werke Serie 13 ed. Clara Schumann, two Sigismond Thalberg Les Huguenots fantasies, Edward Wolff Grand Duo Op. 75, and Wilhelm Popp Robert le Diable).",
+	"creator_death_years": {
+		"Lotichius, Peter (1528-1560)": 1560,
+		"Pallavicino, Giovanni Battista (1480-1524)": 1524,
+		"Beroaldo, Filippo (1453-1505)": 1505,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Schumann, Robert (1810-1856). Kompozytor": 1856,
+		"Wieniawski, Henryk (1835-1880)": 1880,
+		"Wolff, Edward (1816-1880)": 1880,
+		"Popp, Wilhelm (1828-1903)": 1903
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Joachim Doring - Carmen Sapphicum Leipzig incunabulum 21 MP title page (Leipzig Martin Landsberg ca. 1495, Polona BJ St. Dr. Inc. 62)",
+			"description_en": "Ca. 1495 Leipzig 21.3-megapixel incunabulum title page of a Latin Sapphic poem by Joachim Doring (fl. ca. 1490–1495), printed by Martin Landsberg; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Joachim Doring (fl. 1490–1495)",
+			"date_override": "1495",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Petrus Lotichius Secundus - Poemata cum praefatione Ioachimi Camerarii woodcut title page (Leipzig Hans Steinman 1576, Polona XVI.O.6487)",
+			"description_en": "1576 Leipzig Renaissance title page with Ernst Vögelin woodcut printer's mark for \"Poemata Petri Lotichii II Solitariensis\" by German neo-Latin poet Petrus Lotichius Secundus (1528–1560), prefaced by Joachim Camerarius (1500–1574); National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Petrus Lotichius Secundus",
+				"National Library of Poland"
+			],
+			"date_override": "1576"
+		},
+		{
+			"seq": 4,
+			"stem": "Giovanni Battista Pallavicino - De flenda cruce anthology 25 MP title page (Vienna Hieronim Wietor and Johann Singriener 1511, Polona SD XVI.Qu.922 adl.)",
+			"description_en": "1511 Vienna 25.4-megapixel Renaissance anthology title page \"Is liber continet: De flenda cruce Baptistae Rhegensis episcopi\" featuring Latin Christian poems by Giovanni Battista Pallavicino (1480–1524), Lactantius, and Giovanni Pico della Mirandola, printed by Hieronim Wietor and Johann Singriener; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1511-04-05"
+		},
+		{
+			"seq": 5,
+			"stem": "Filippo Beroaldo - De die Dominicae Passionis carmen annotated Renaissance title page (Leipzig Jakob Thanner 1509, Polona mf. B278)",
+			"description_en": "1509 Leipzig 16.5-megapixel annotated Renaissance title page of \"Philippi Beroaldi De die Dominice Passionis carmen\" by Bolognese humanist Filippo Beroaldo (1453–1505), printed by Jakob Thanner; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Filippo Beroaldo",
+				"National Library of Poland"
+			],
+			"date_override": "1509"
+		},
+		{
+			"seq": 6,
+			"stem": "Giovanni Antonio Modesti - Oratio de amicitia 21 MP Renaissance title page (Vienna Hieronim Wietor 1510, Polona SD XVI.Qu.6955)",
+			"description_en": "1510 Vienna 20.7-megapixel Renaissance title page of \"Ioanantonii Modesti Umbri Oratio de amicitia\" by Italian humanist Giovanni Antonio Modesti (fl. 1510), printed by Hieronim Wietor on 28 September 1510; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"author_override": "Giovanni Antonio Modesti (fl. 1510)",
+			"date_override": "1510-09-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Elbing Elblag topographic map sheet 70 MP (Glogau C. Flemming 1853, Polona ZZK S-4 985 A)",
+			"description_en": "1853 Glogau 70.3-megapixel topographic map sheet \"Elbing\" (Elbląg and Vistula Lagoon) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Old maps of Prussia",
+				"Elbląg",
+				"National Library of Poland"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Verdun France topographic map sheet 66 MP (Glogau C. Flemming 1848, Polona ZZK S-5 431 A)",
+			"description_en": "1848 Glogau 65.7-megapixel topographic map sheet \"Verdun\" (Lorraine / Meuse, France) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of France",
+				"Old maps of France",
+				"Verdun",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Potsdam Brandenburg topographic map sheet 70 MP (Glogau C. Flemming 1847, Polona ZZK S-5 065 A)",
+			"description_en": "1847 Glogau 69.9-megapixel topographic map sheet \"Potsdam\" (Brandenburg / Berlin environs) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Brandenburg",
+				"Potsdam",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Wurzburg Franconia topographic map sheet 66 MP (Glogau C. Flemming 1869, Polona ZZK S-5 190 A)",
+			"description_en": "1869 Glogau 65.7-megapixel topographic map sheet \"Würzburg\" (Lower Franconia / Bavaria) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Bavaria",
+				"Würzburg",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Stolp Slupsk Pomerania topographic map sheet 70 MP (Glogau C. Flemming 1850-1870, Polona ZZK S-4 983 A)",
+			"description_en": "1850–1870 Glogau 70.4-megapixel topographic map sheet \"Stolp\" (Słupsk, Pomerania) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Old maps of Pomerania",
+				"Słupsk",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Haag The Hague North Sea coast topographic map sheet 71 MP (Glogau C. Flemming 1861, Polona ZZK S-5 056 A)",
+			"description_en": "1861 Glogau 70.8-megapixel topographic map sheet \"Haag\" (The Hague and South Holland coast) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of the Netherlands",
+				"Old maps of the Netherlands",
+				"The Hague",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Strassburg Strasbourg Alsace topographic map sheet 103 MP (Glogau C. Flemming 1850, Polona ZZK S-5 391 A)",
+			"description_en": "1850 Glogau 102.8-megapixel topographic map sheet \"Strassburg\" (Strasbourg and Upper Rhine) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of France",
+				"Old maps of Alsace",
+				"Strasbourg",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 23,
+			"stem": "Konrad Brandel - Studio portrait of Polish poet Jadwiga Luszczewska Deotyma (Warsaw ca. 1865, Polona F.6719)",
+			"description_en": "Ca. 1865 Warsaw studio carte-de-visite portrait of Polish poet and salonnière Jadwiga Łuszczewska (Deotyma, 1834–1908) by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"Jadwiga Łuszczewska",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Edward Trzemeski - Studio portrait of M. Szczuka (Lwow ca. 1890, Polona F.76364 AFF.III-95)",
+			"description_en": "Ca. 1890 Lwów studio cabinet vignette portrait of M. Szczuka by Polish photographer Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Trzemeski - Studio profile portrait of St. Kwiatkowska (Lwow ca. 1890, Polona F.76375 AFF.III-95)",
+			"description_en": "Ca. 1890 Lwów studio portrait of St. Kwiatkowska by Polish photographer Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 26,
+			"stem": "Edward Trzemeski - Studio portrait of Norette Miaczynska (Lwow ca. 1890, Polona F.76370 AFF.III-95)",
+			"description_en": "Ca. 1890 Lwów studio portrait of Norette Miączyńska by Polish photographer Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 28,
+			"stem": "Giacomo Brogi - Ponte Vecchio and bridges over the Arno Florence photograph (ca. 1865, Polona F.80716 W)",
+			"description_en": "Ca. 1865 Florence studio albumen photograph \"Firenze, veduta dei Ponti\" showing Ponte Vecchio and the Arno bridges by Italian photographer Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Ponte Vecchio",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 29,
+			"stem": "Giacomo Brogi - Benvenuto Cellini Perseus in Loggia dei Lanzi Florence photograph (ca. 1865, Polona F.80715 W)",
+			"description_en": "Ca. 1865 Florence studio albumen photograph \"Firenze, il Perseo del Cellini\" showing Benvenuto Cellini's bronze statue of Perseus in the Loggia dei Lanzi by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Loggia dei Lanzi",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Sigismond Thalberg after Giacomo Meyerbeer - Fantaisie sur Les Huguenots Op. 20 title (Leipzig Breitkopf and Hartel 1857-1858, Polona Mus.III.145.974)",
+			"description_en": "1857–1858 Leipzig 22.5-megapixel engraved title page of \"Fantaisie pour le piano sur les motifs de l'opéra Les Huguenots de Meyerbeer : op. 20\" by Sigismond Thalberg (1812–1871), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 32,
+			"stem": "Robert Schumann - Werke Serie 13 Vocal Songs edited by Clara Schumann gilt cover (Leipzig Breitkopf and Hartel 1882-1887, Polona Mus.III.82.712 13 2 Cim.)",
+			"description_en": "1882–1887 Leipzig green-and-gold embossed cover of \"Robert Schumann's Werke. Serie 13, für eine Singstimme mit Begleitung des Pianoforte, Band 2\" by Robert Schumann (1810–1856), edited by Clara Schumann (1819–1896), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Clara Schumann",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1887"
+		},
+		{
+			"seq": 33,
+			"stem": "Henryk Wieniawski - Kuyawiak 2de mazourka ornamental blue title page (Moscow Jurgenson and Hamburg Cranz 1865-1867, Polona BJ Muz. 1330 III)",
+			"description_en": "1865–1867 Moscow & Hamburg 15.6-megapixel blue floral lithograph score title page of \"Kuyawiak : danse nationale polonaise : 2de mazourka\" for violin and piano by Polish virtuoso Henryk Wieniawski (1835–1880), piano accompaniment by Józef Wieniawski (1837–1912); Jagiellonian Library.",
+			"categories": [
+				"Henryk Wieniawski",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 34,
+			"stem": "Edward Wolff after Giacomo Meyerbeer - Grand Duo sur Les Huguenots Op. 75 title (Mainz B. Schott ca. 1845, Polona Mus.III.75.745)",
+			"description_en": "Ca. 1845 Mainz 11.4-megapixel engraved title page of \"Grand Duo sur l'Opéra Les Huguenots de Meyerbeer à quatre mains pour le piano : op. 75\" by Polish pianist-composer Edward Wolff (1816–1880), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Edward Wolff",
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 35,
+			"stem": "Wilhelm Popp H. Alberti after Giacomo Meyerbeer - Robert le Diable piano fantasy score (Hamburg A. Cranz ca. 1870, Polona Mus.III.93.626 5)",
+			"description_en": "Ca. 1870 Hamburg 17.7-megapixel engraved piano score of \"Robert le Diable\" from \"Le petit artiste = Der kleine Virtuose, Op. 10 No. 5\" by German composer Wilhelm Popp (1828–1903, under pseudonym H. Alberti) after Giacomo Meyerbeer (1791–1864); National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Sigismond Thalberg after Giacomo Meyerbeer - 2me grande fantaisie sur Les Huguenots Op. 43 title (Mainz B. Schott 1842-1843, Polona Mus.III.153.832)",
+			"description_en": "1842–1843 Mainz 21.7-megapixel engraved title page of \"2-me grande fantaisie pour le piano sur des motifs de l'opéra Les Huguenots de Meyerbeer : op. 43\" by Sigismond Thalberg (1812–1871), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		}
+	]
+}
