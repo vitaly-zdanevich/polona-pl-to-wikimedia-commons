@@ -1,0 +1,338 @@
+{
+	"batch": 169,
+	"summary_title": "Add Polona Batch 169 manifest and receipts",
+	"summary_body": "Adds 25 curated full-resolution public-domain scans from Polona.pl: six 1483-1600 incunabula and Renaissance prints (1483 Rome Petrus Terasse, 1492 Rome Niccolo Tegrimi, 1495 Leipzig Cicero In Catilinam in BJ, 1529 Cologne Christophe de Longueil, 1595 Legnica Balthasar Hiller, and 1600 Rostock Christoph Sturcius Oratio memoriae Davidis Chytraei ornate woodcut title), five 64-102 MP Friedrich Handtke & Daniel Gottlob Reymann topographic maps (102 MP Landshut, 73 MP Dzialoszyce, 69 MP Brest, 69 MP Berent/Koscierzyna, 64 MP Memmingen), seven archival photographs (two 54 MP ca. 1890 Domenico Anderson San Clemente Rome medieval frescoes in KUL, Giorgio Sommer Naples Largo Palazzo & Sant'Elmo, Konrad Brandel Boleslaw Leszczynski as Othello & Aleksander Rozmanith, and Ludwig Angerer Vienna portraits of Archduke Karl Ludwig of Austria & Count Eltz), four 1867-1868 Wikidata-linked Klosy front pages, and three 1850-1880 scores (Johann & Josef Strauss Pizzicato-Polka, Franz Xaver Chwatal Nouvelles confitures musicales, and Frederic Chopin Chant du tombeau ed. Julian Fontana).",
+	"creator_death_years": {
+		"Longolius, Christophorus (1488-1522) Autor": 1522,
+		"Terasse, Petrus (?-1511)": 1511,
+		"Tegrimi, Niccolò (1448?-1527)": 1527,
+		"Hiller, Balthasar": 1627,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Sommer, Giorgio (1834-1914)": 1914,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Anderson, Domenico (1854-1938)": 1938,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Strauss, Johann (1825-1899). Kompozytor": 1899,
+		"Chwatal, Franz Xaver (1808-1879)": 1879,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Christophe de Longueil - Ad Luterianos iam damnatos oratio woodcut title page (Cologne Johann Gymnich 1529, Polona SD XVI.O.1230)",
+			"description_en": "1529 Cologne Renaissance title page with woodcut printer's device for \"Christophori Longolii viri doctissimi ad Luterianos iam damnatos oratio\" by French Ciceronian humanist Christophe de Longueil (1488–1522), printed by Johann Gymnich; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Christophe de Longueil",
+				"National Library of Poland"
+			],
+			"date_override": "1529"
+		},
+		{
+			"seq": 2,
+			"stem": "Petrus Terasse - Oratio de divina providentia Roman incunabulum leaf (Rome Eucharius Silber 1483, Polona BJ St. Dr. Inc. 2840)",
+			"description_en": "1483 Rome 19.5-megapixel incunabulum leaf of \"Oratio de divina providentia\" delivered before Pope Sixtus IV by Petrus Terasse (d. 1511), printed by Eucharius Silber; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy"
+			],
+			"date_override": "1483"
+		},
+		{
+			"seq": 3,
+			"stem": "Christoph Sturcius - Oratio memoriae Davidis Chytraei ornate woodcut title page (Rostock 1600, Polona TNP XVI 79 adl.)",
+			"description_en": "1600 Rostock 15.9-megapixel Renaissance title page with ornate architectural woodcut border for \"Oratio memoriae [...] Davidis Chytraei\" by Rostock professor Christoph Sturcius (1557–1602); Płock Scientific Society.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Christoph Sturcius (1557–1602)",
+			"date_override": "1600",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Cicero - In Catilinam oratio I Leipzig incunabulum 25 MP title page (Leipzig Martin Landsberg ca. 1495, Polona BJ St. Dr. Inc. 224)",
+			"description_en": "Ca. 1495 Leipzig 25.0-megapixel incunabulum title page of Marcus Tullius Cicero's (106–43 BCE) \"In Catilinam oratio I\" with preface by Paulus Niavis (1460–ca. 1515), printed by Martin Landsberg; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Cicero"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BCE), edited by Paulus Niavis (1460–ca. 1515)",
+			"date_override": "1495",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Niccolo Tegrimi - Oratio pro oboedientia praestanda Roman incunabulum leaf (Rome Stephan Plannck 1492, Polona BJ St. Dr. Inc. 113)",
+			"description_en": "1492 Rome 18.5-megapixel incunabulum leaf of \"Oratio pro oboedientia praestanda\" delivered before Pope Alexander VI by Italian diplomat and historian Niccolò Tegrimi (ca. 1448–1527), printed by Stephan Plannck; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy"
+			],
+			"date_override": "1492"
+		},
+		{
+			"seq": 7,
+			"stem": "Balthasar Hiller - De Amarantho flore nobilissimo carmen woodcut border title page (Legnica Nikolaus Schneider 1595, Polona SD XVI.Qu.1291a adl.)",
+			"description_en": "1595 Legnica Renaissance title page with ornamental typographical border for \"De Amarantho flore nobilissimo carmen\" by Silesian humanist Balthasar Hiller (1572–1627), printed by Nikolaus Schneider; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1595"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Dzialoszyce topographic map sheet 73 MP (Glogau C. Flemming 1854, Polona ZZK S-30 815 A)",
+			"description_en": "1854 Glogau 73.2-megapixel topographic map sheet \"Działoszyce\" (Lesser Poland / Świętokrzyskie region) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Old maps of Poland",
+				"Działoszyce",
+				"National Library of Poland"
+			],
+			"date_override": "1854"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Berent Koscierzyna topographic map sheet 69 MP (1850-1874, Polona ZZK S-5 272 A)",
+			"description_en": "1850–1874 68.9-megapixel topographic map sheet \"Berent\" (Kościerzyna, Kashubia / Pomerania) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Old maps of Pomerania",
+				"Kościerzyna",
+				"National Library of Poland"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Brzesc Brest topographic map sheet 69 MP (Glogau ca. 1850, Polona ZZK S-5 307 A)",
+			"description_en": "Ca. 1850 Glogau 69.1-megapixel topographic map sheet \"Brześć\" (Brest on the Bug River) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Maps of Brest (Belarus)",
+				"Brest (Belarus)",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Memmingen topographic map sheet 64 MP (Glogau C. Flemming 1869-1874, Polona ZZK S-5 444 A)",
+			"description_en": "1869–1874 Glogau 63.5-megapixel topographic map sheet \"Memmingen\" (Swabia / Bavaria) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Bavaria",
+				"Memmingen",
+				"National Library of Poland"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Landshut Bavaria topographic map sheet 102 MP (Glogau C. Flemming 1857, Polona ZZK S-5 393 A)",
+			"description_en": "1857 Glogau 102.2-megapixel topographic map sheet \"Landshut\" (Lower Bavaria) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Bavaria",
+				"Landshut",
+				"National Library of Poland"
+			],
+			"date_override": "1857"
+		},
+		{
+			"seq": 21,
+			"stem": "Giorgio Sommer - Largo Palazzo Piazza del Plebiscito and Castel Sant Elmo Naples photograph (ca. 1865, Polona F.80731 W)",
+			"description_en": "Ca. 1865 Naples albumen studio photograph \"Largo Palazzo e S. Elmo (Napoli)\" showing Piazza del Plebiscito colonnades and Castel Sant'Elmo by German-Italian photographer Giorgio Sommer (1834–1914); National Library of Poland.",
+			"categories": [
+				"Giorgio Sommer",
+				"Piazza del Plebiscito",
+				"Naples",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 22,
+			"stem": "Konrad Brandel - Actor Boleslaw Leszczynski in costume as Shakespeare Othello photograph (Warsaw 1875-1882, Polona F.45025 W)",
+			"description_en": "1875–1882 Warsaw studio portrait photograph of Polish tragedian Bolesław Leszczyński (1837–1918) in the title role of William Shakespeare's \"Othello\" by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"Bolesław Leszczyński",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 23,
+			"stem": "Konrad Brandel - Studio carte-de-visite portrait of Aleksander Rozmanith (Warsaw ca. 1866, Polona F.119080 AFF.III-148)",
+			"description_en": "Ca. 1866 Warsaw studio carte-de-visite portrait of Aleksander Rozmanith by Polish photographer Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1866"
+		},
+		{
+			"seq": 24,
+			"stem": "Domenico Anderson - Basilica of San Clemente Rome 10th-century Saint Clement fresco 54 MP photograph (Rome ca. 1890, Polona KUL F-1014)",
+			"description_en": "Ca. 1890 Rome 54.0-megapixel archival photograph \"Roma - Effigie di S. Clemente e una storia del medesimo - Sec. X - Chiesa di S. Clemente\" by Italian photographer Domenico Anderson (1854–1938); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"1880s photographs"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 25,
+			"stem": "Domenico Anderson - Basilica of San Clemente Rome 11th-century Mass of Saint Clement and Sisinnius fresco 54 MP photograph (Rome ca. 1890, Polona KUL F-1010)",
+			"description_en": "Ca. 1890 Rome 54.0-megapixel archival photograph \"Roma - Ipogeo - Messa di S. Clemente e accecamento di Sisinio - Sec. XI - Chiesa di S. Clemente\" documenting the famous early Italian inscription fresco by Domenico Anderson (1854–1938); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"1880s photographs"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig Angerer - Studio carte-de-visite portrait of Count Eltz (Vienna 1860-1869, Polona F.15239 AFF.I-15)",
+			"description_en": "1860–1869 Vienna studio carte-de-visite portrait of Count Eltz in uniform by Austrian imperial photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 27,
+			"stem": "Ludwig Angerer - Seated studio portrait of Archduke Karl Ludwig of Austria (Vienna ca. 1875, Polona F.15228 AFF.I-15)",
+			"description_en": "Ca. 1875 Vienna carte-de-visite studio portrait of Archduke Karl Ludwig of Austria (1833–1896) by Austrian imperial photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"Archduke Karl Ludwig of Austria",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 6 No. 151 (21 May 1868, Warsaw Salomon Lewental, Polona P.35004 A)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 6, No. 151 (21 May 1868), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1868-05-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy Vol. 7 No. 182 (24 December 1868, Warsaw Christmas Eve issue, Polona mf.)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 7, No. 182 (24 December 1868), Christmas Eve \"Kolęda\" illustrated issue published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1868-12-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 5 No. 112 (22 August 1867, Warsaw Salomon Lewental, Polona P.35004 A)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 5, No. 112 (22 August 1867), featuring a portrait of Queen Marie Leszczyńska, published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1867-08-22",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 5 No. 107 (18 July 1867, Warsaw Salomon Lewental, Polona mf.)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 5, No. 107 (18 July 1867), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1867-07-18",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Strauss II and Josef Strauss - Pizzicato-Polka for pianoforte printed score (Hamburg Aug. Cranz ca. 1880, Polona Mus.III.86.367)",
+			"description_en": "Ca. 1880 Hamburg 24.2-megapixel printed piano score of the \"Pizzicato-Polka\" by Johann Strauss II (1825–1899) and Josef Strauss (1827–1870), published by August Cranz; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Josef Strauss",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Xaver Chwatal - Nouvelles confitures musicales on Rossini themes 31 MP sheet music title (Magdeburg Heinrichshofen ca. 1850, Polona Mus.III.104.469)",
+			"description_en": "Ca. 1850 Magdeburg 30.8-megapixel printed score title page of \"Nouvelles confitures musicales\" for piano by Czech composer Franz Xaver Chwatal (1808–1879) on melodies by Gioachino Rossini (1792–1868); National Library of Poland.",
+			"categories": [
+				"Franz Xaver Chwatal",
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 37,
+			"stem": "Frederic Chopin - Chant du tombeau edited by Julian Fontana sheet music title (Berlin Schlesinger ca. 1880, Polona Mus.III.113.142)",
+			"description_en": "Ca. 1880 Berlin 13.7-megapixel printed score title page of \"Oeuvres de piano de Fréd. Chopin publiées sur manuscrits originaux par Jules Fontana: Chant du tombeau\", arranged by Rudolf Hasert (1826–1877) after Frédéric Chopin (1810–1849), published by Schlesinger (Lienau); National Library of Poland.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		}
+	]
+}
