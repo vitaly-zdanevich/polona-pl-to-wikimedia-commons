@@ -1,0 +1,490 @@
+{
+	"batch": 154,
+	"summary_title": "Add Polona Batch 154 manifest and receipts",
+	"summary_body": "Includes seven 1483-1571 incunabula and Renaissance prints (1557 Basel 43 MP Seneca Opera omnia ed. Celio Secondo Curione, 1571 Antwerp 43 MP Cardinal Stanislaw Hozjusz Opera omnia in Princes Czartoryski Library, 1563 Krakow Pedro Ruiz de Moros Decisiones Lithuanicae, 1483 Venice Virgil Opera cum commento Servii, 1484 Cologne Jean Gerson Opera rubricated leaf, 1490 Venice Lactantius Opera, 1501 Venice Ausonius Opera), six 33-91 MP maps (1783 49 MP Daniel Friedrich Sotzmann Grundriss der Stadt Dantzig / Gdansk city plan, 1775 Gussefeld West Prussia, 1807 65 MP Gussefeld Charte von Polen, 1808 91 MP Streit Konigreich Westphalen, 1841 Streit Asien & Konigreich Hannover), eight prints by Daniel Chodowiecki, Antoni Oleszczynski (1843 King Przemysl II & Ludgarda, 1833 Tomb of Queen Catherine Opalinska in Nancy, 56 MP 1857 Tadeusz Czacki memorial medal), and Seweryn Oleszczynski (35 MP Jan Wincenty Bandtkie), seven verso-verified archival photographs (two 46-47 MP 1880 Juliusz Dutkiewicz Pokuttya views of Rakovets Castle and Chernelytsia Castle manor house, Fritz Luckhardt Vienna portrait of Dr. Heinrich Bamberger, two Ludwig Angerer and two Josef Lowy Vienna portraits), four 1873 Wikidata-linked Klosy front pages incl. 26 MP color No. 427 Prince Jozef Poniatowski, and seven 1820-1880 scores highlighted by 49 MP ca. 1860 Paris Georges Bizet Tarentelle illustrated cover, Franz Hunten (1820 La Donna del Lago, 1830 Elisabetta, Warsaw Szkola na fortepian), Henri Herz, and Sigismond Thalberg.",
+	"creator_death_years": {
+		"Seneka (ok. 4 p.n.e.-65)": 65,
+		"Ruiz de Moros, Pedro (ok. 1506-1571)": 1571,
+		"Laktancjusz (ca 250-ca 330) Autor": 330,
+		"Hozjusz, Stanisław (1504-1579)": 1579,
+		"Gerson, Jean (1363-1429) Autor": 1429,
+		"Auzoniusz (ok. 310-ok. 395)": 395,
+		"Güssefeld, Franz Ludwig (1744-1807)": 1807,
+		"Güssefeld, Franz Ludwig (1744-1807). Autor": 1807,
+		"Streit, Friedrich Wilhelm (1772-1839)": 1839,
+		"Sotzmann, Daniel Friedrich (1754-1840)": 1840,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Oleszczyński, Antoni (1794-1879). Rytownik": 1879,
+		"Chodowiecki, Daniel (1726-1801) Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Luckhardt, Fritz (1843-1894)": 1894,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Dutkiewicz, Juliusz": 1908,
+		"Löwy, Josef (1834-1902)": 1902,
+		"Herz, Henri (1803-1888)": 1888,
+		"Hünten, Franz (1793-1878)": 1878,
+		"Bizet, Georges (1838-1875)": 1875,
+		"Thalberg, Sigismond (1812-1871). Kompozytor": 1871
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Seneca - L. Annaei Senecae philosophi opera quae extant omnia 43 MP title page (Basel Johann Herwagen 1557, Polona SD XVI.F.1053)",
+			"description_en": "August 1557 Basel 43.2-megapixel Renaissance folio title page with printer's device of \"L. Annaei Senecae philosophi opera quae extant omnia\" edited by Italian humanist Celio Secondo Curione (1503–1569) and printed by Johann Herwagen and Bernhard Brand; National Library of Poland.",
+			"categories": [
+				"1557 books",
+				"Lucius Annaeus Seneca",
+				"National Library of Poland"
+			],
+			"date_override": "1557-08"
+		},
+		{
+			"seq": 2,
+			"stem": "Pedro Ruiz de Moros - Decisiones Petri Royzii Maurei de rebus in sacro auditorio Lituanico title page (Krakow Mateusz Siebeneicher 1563, Polona SD XVI.Qu.1566)",
+			"description_en": "April 1563 Kraków Renaissance title page of \"Decisiones Petri Royzii Maurei Alcagnicensis regii iureconsulti de rebus in sacro auditorio Litvanico ex appellatione iudicatis\" (Lithuanian royal court legal decisions dedicated to King Sigismund II Augustus) by Spanish-Polish humanist jurist Pedro Ruiz de Moros (Piotr Roizjusz, ca. 1506–1571), printed by Mateusz Siebeneicher; National Library of Poland.",
+			"categories": [
+				"1563 books",
+				"National Library of Poland"
+			],
+			"date_override": "1563-04"
+		},
+		{
+			"seq": 3,
+			"stem": "Lactantius - Opera edited by Giovanni Andrea Bussi 20 MP incunabulum leaf (Venice Theodorus de Ragazonibus 1490, Polona SD Inc.F.1127 adl.)",
+			"description_en": "21 April 1490 Venice 19.5-megapixel folio incunabulum leaf of \"Opera\" by Lactantius (ca. 250–ca. 330), printed by Theodorus de Ragazonibus; National Library of Poland.",
+			"categories": [
+				"1490 books",
+				"Incunabula",
+				"Lucius Caecilius Firmianus Lactantius",
+				"National Library of Poland"
+			],
+			"date_override": "1490-04-21"
+		},
+		{
+			"seq": 4,
+			"stem": "Cardinal Stanislaw Hozjusz - D. Stanislai Hosii Opera omnia 43 MP folio title page (Antwerp Theodorus Lyndanus 1571, Polona Czartoryski 1217 III Cim)",
+			"description_en": "1571 Antwerp 43.3-megapixel Counter-Reformation folio title page of \"D. Stanislai Hosii Opera omnia\" by Polish Cardinal and Prince-Bishop of Warmia Stanisław Hozjusz (Stanislaus Hosius, 1504–1579), dedicated to King Sigismund II Augustus and printed by Theodorus Lyndanus; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"1571 books",
+				"Stanisław Hozjusz"
+			],
+			"date_override": "1571"
+		},
+		{
+			"seq": 5,
+			"stem": "Virgil - Opera cum commento Servii incunabulum opening leaf (Venice Battista Torti 1483, Polona mf. 76364)",
+			"description_en": "1 October 1483 Venice incunabulum opening leaf (\"Maronis Vita\") of \"Opera, cum commento Servii\" by Roman poet Virgil (70–19 BCE), printed by Battista Torti; National Library of Poland.",
+			"categories": [
+				"1483 books",
+				"Incunabula",
+				"Virgil",
+				"National Library of Poland"
+			],
+			"author_override": "Virgil (Publius Vergilius Maro, 70–19 BCE), commentary by Servius",
+			"date_override": "1483-10-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Jean Gerson - Opera Parts I-IV rubricated incunabulum leaf (Cologne Johann Koelhoff 1483-1484, Polona SD Inc.F.1352 adl.)",
+			"description_en": "1483–1484 Cologne 16.7-megapixel rubricated two-column folio incunabulum leaf of \"Opera\" by French scholar and Chancellor of the University of Paris Jean Gerson (1363–1429), printed by Johann Koelhoff the Elder; National Library of Poland.",
+			"categories": [
+				"1484 books",
+				"Incunabula",
+				"Jean Gerson",
+				"National Library of Poland"
+			],
+			"date_override": "1483-1484"
+		},
+		{
+			"seq": 7,
+			"stem": "Ausonius - Opera Ausonii nuper reperta early Renaissance title page (Venice Simone Bevilacqua 1501, Polona SD XVI.O.3422 adl.)",
+			"description_en": "30 October 1501 Venice Renaissance title page with 16th-century Polish provenance inscription of \"Opera Ausonii nuper reperta\" by Ausonius (ca. 310–ca. 395), edited by Taddeo Ugoleto and printed by Simone Bevilacqua; National Library of Poland.",
+			"categories": [
+				"1501 books",
+				"Ausonius",
+				"National Library of Poland"
+			],
+			"date_override": "1501-10-30"
+		},
+		{
+			"seq": 8,
+			"stem": "Franz Ludwig Gussefeld - Charte von Polen 65 MP Napoleonic-era map of Poland (Weimar Geographisches Institut 1807, Polona ZZK 27 970)",
+			"description_en": "1807 Weimar 65.4-megapixel hand-colored engraved map \"Charte von Polen\" by Franz Ludwig Güssefeld (1744–1807), published by the Geographisches Institut in Weimar; National Library of Poland.",
+			"categories": [
+				"1807 maps",
+				"Maps by Franz Ludwig Güssefeld",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1807"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Wilhelm Streit - Asien 53 MP hand-colored engraved map of Asia (Leipzig Hinrichs 1841, Polona Lublin 39 XII)",
+			"description_en": "1841 Leipzig 53.4-megapixel hand-colored engraved map \"Asien\" by Friedrich Wilhelm Streit (1772–1839), engraved by Heinrich Leutemann and published by J. C. Hinrichs; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1841 maps",
+				"Friedrich Wilhelm Streit",
+				"Old maps of Asia"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 10,
+			"stem": "Daniel Friedrich Sotzmann - Grundriss der Stadt Dantzig Gdansk fortified city plan 49 MP map (1783, Polona ZZK 3 572)",
+			"description_en": "1783 48.8-megapixel hand-colored engraved city plan \"Grundriss der Stadt Dantzig : nebst ihren umliegenden Gegenden und dem Ausfluss der Weichsel in die Ostsee\" depicting Gdańsk, its star bastions, and the Vistula mouth on the Baltic Sea, by Daniel Friedrich Sotzmann (1754–1840), engraved by Carl Christian Glassbach; National Library of Poland.",
+			"categories": [
+				"1783 maps",
+				"Daniel Friedrich Sotzmann",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Wilhelm Streit - Charte von dem Konigreiche Westphalen 91 MP Napoleonic map (Weimar 1808, Polona ZZK 455)",
+			"description_en": "1808 Weimar 90.5-megapixel hand-colored engraved map \"Charte von dem Königreiche Westphalen\" depicting the Napoleonic Kingdom of Westphalia by Friedrich Wilhelm Streit (1772–1839), published by the Geographisches Institut; National Library of Poland.",
+			"categories": [
+				"1808 maps",
+				"Friedrich Wilhelm Streit",
+				"Old maps of Westphalia",
+				"National Library of Poland"
+			],
+			"date_override": "1808"
+		},
+		{
+			"seq": 12,
+			"stem": "Franz Ludwig Gussefeld - Borussiae Occidentalis tabula West Prussia 33 MP map (Nuremberg Homann Heirs 1775, Polona ZZK 9 376)",
+			"description_en": "1775 Nuremberg 33.0-megapixel hand-colored engraved map \"Borussiae Occidentalis tabula\" depicting West Prussia and Royal Prussia after the First Partition, by Franz Ludwig Güssefeld (1744–1807), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"1775 maps",
+				"Maps by Franz Ludwig Güssefeld",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1775"
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich Wilhelm Streit - Koenigreich Hanover Oldenburg and Brunswick 53 MP map (Leipzig Hinrichs 1841, Polona Lublin 151 VIII)",
+			"description_en": "1841 Leipzig 53.2-megapixel hand-colored engraved map \"Koenigreich Hanover, Grossherzogthum Oldenburg, Herzogthum Braunschweig\" by Friedrich Wilhelm Streit (1772–1839), engraved by Heinrich Leutemann and published by J. C. Hinrichs; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1841 maps",
+				"Friedrich Wilhelm Streit",
+				"Old maps of the Kingdom of Hanover"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczynski - King Przemysl II of Poland and Queen Ludgarda engraving (1843, Polona G.14041)",
+			"description_en": "1843 historical engraving depicting King Przemysł II of Poland (crowned 1295) with his consort Ludgarda of Mecklenburg, by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Przemysł II of Poland",
+				"1843 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - O mein theurer Vater literary almanac engraving (Gottingen Dieterich 1787, Polona G.1209)",
+			"description_en": "1787 Göttingen literary almanac engraving \"O mein theurer Vater, verfahrt nicht so rasch und strenge mit ihm\" by Daniel Chodowiecki (1726–1801), published by Johann Christian Dieterich; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Ach ich bitte dich arbeite nicht so eifrig almanac engraving (Gottingen Dieterich 1787, Polona G.1212)",
+			"description_en": "1787 Göttingen literary almanac engraving \"Ach! ich bitte dich arbeite nicht so eifrig\" by Daniel Chodowiecki (1726–1801), published by Johann Christian Dieterich; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Gebt mir eure Hande literary almanac engraving (Gottingen Dieterich 1787, Polona G.1218)",
+			"description_en": "1787 Göttingen literary almanac engraving \"Gebt mir eure Hände!\" by Daniel Chodowiecki (1726–1801), published by Johann Christian Dieterich; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 20,
+			"stem": "Seweryn Oleszczynski - Portrait of Polish legal historian Jan Wincenty Bandtkie 35 MP lithograph (1801-1850, Polona G.9620)",
+			"description_en": "First half of the 19th century 35.0-megapixel lithographic portrait of Polish jurist and University of Warsaw legal historian Jan Wincenty Bandtkie (1783–1846) by Seweryn Oleszczyński (1801–1876); National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Jan Wincenty Bandtkie",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1801-1850"
+		},
+		{
+			"seq": 21,
+			"stem": "Antoni Oleszczynski - Tomb of Queen Catherine Opalinska in Notre-Dame-de-Bonsecours Nancy engraving (1832-1833, Polona G.14033)",
+			"description_en": "1832–1833 engraving depicting the Baroque marble funerary monument of Polish Queen Catherine Opalińska (1680–1747) sculpted by Nicolas-Sébastien Adam in Nancy, engraved by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Katarzyna Leszczyńska (née Opalińska)",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1832-1833"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Lauenburger Genealogischer Kalender 1779 allegory engraving (1778, Polona G.1262 Sz.)",
+			"description_en": "1778 engraving for the \"Lauenburger Genealogischer Kalender auf das Jahr 1779\" inscribed \"Zwölf Bücher, tief in Staub verscharrt...\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 23,
+			"stem": "Antoni Oleszczynski - Memorial medal of Tadeusz Czacki Volhynian educator 56 MP engraving (1857, Polona G.86 Sz.)",
+			"description_en": "1857 55.5-megapixel engraved commemorative plate \"Memoriae posteritates Thadaeum Czacki grati cives Volhyniae produnt\" honoring Polish historian and Krzemieniec Lyceum founder Tadeusz Czacki (1765–1813), by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Tadeusz Czacki",
+				"1857 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1857"
+		},
+		{
+			"seq": 24,
+			"stem": "Fritz Luckhardt - Portrait of Viennese physician Heinrich von Bamberger archival photograph (Vienna ca. 1880, Polona F.6784)",
+			"description_en": "Ca. 1880 Vienna verso-verified albumen carte-de-visite portrait of Austrian pathologist and University of Vienna professor Heinrich von Bamberger (1822–1888) by court photographer Fritz Luckhardt (1843–1894); National Library of Poland.",
+			"categories": [
+				"Fritz Luckhardt",
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Ludwig Angerer - Cabinet portrait of child on toy velocipede horse archival photograph (Vienna ca. 1875, Polona F.113807)",
+			"description_en": "Ca. 1875 Vienna verso-verified albumen cabinet portrait of a child seated on a toy velocipede horse by Imperial Court photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Juliusz Dutkiewicz - Pokucie Rakovets Castle ruins on the Dniester 46 MP archival photograph (Kolomyia 1880, Polona F.12721 IV)",
+			"description_en": "1880 Kołomyja 46.2-megapixel archival albumen photograph \"Pokucie, powiat horodeński : widok na zamek Rakowiecki\" published for the 1880 Kołomyja Ethnographic Exhibition, photographed by Juliusz Dutkiewicz (ca. 1834–ca. 1908); National Library of Poland.",
+			"categories": [
+				"Juliusz Dutkiewicz",
+				"Rakovets, Horodenka Raion",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Juliusz Dutkiewicz - Pokucie manor house inside Chernelytsia Castle 47 MP archival photograph (Kolomyia 1880, Polona F.12720 IV)",
+			"description_en": "1880 Kołomyja 47.1-megapixel archival albumen photograph \"Pokucie, powiat horodeński : widok domu mieszkalnego wewnątrz zamku Czernelickiego w którym Król Jan III jako Hetman przebywał\" published for the 1880 Kołomyja Ethnographic Exhibition, photographed by Juliusz Dutkiewicz (ca. 1834–ca. 1908); National Library of Poland.",
+			"categories": [
+				"Juliusz Dutkiewicz",
+				"Chernelytsia",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Josef Lowy - Signed carte-de-visite male portrait archival photograph (Vienna 1871, Polona F.6716)",
+			"description_en": "1871 Vienna verso-verified albumen carte-de-visite male portrait by Austrian photographer Josef Löwy (1834–1902); National Library of Poland.",
+			"categories": [
+				"Josef Löwy",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 29,
+			"stem": "Josef Lowy - Portrait of Carl Wilhelm Carsten Due archival photograph (Vienna ca. 1865, Polona F.15163 AFF.II-6)",
+			"description_en": "Ca. 1865 Vienna verso-verified albumen portrait photograph of Carl Wilhelm Carsten Due by Austrian photographer Josef Löwy (1834–1902); National Library of Poland.",
+			"categories": [
+				"Josef Löwy",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Ludwig Angerer - Portrait of Eltz in Austrian uniform archival photograph (Vienna 1860-1869, Polona F.17928 AFF.II-17)",
+			"description_en": "1860–1869 Vienna verso-verified albumen carte-de-visite full-length portrait of an officer of the Eltz family by Imperial Court photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1869"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 17 No. 427 4 September 1873 26 MP color front page with Prince Jozef Poniatowski (Warsaw Salomon Lewental 1873, Polona P.35004 A-427)",
+			"description_en": "25.5-megapixel full-color front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 17, No. 427 (4 September 1873), published in Warsaw by Salomon Lewental (1839–1902), featuring a wood-engraved portrait of Prince Józef Poniatowski; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1873-09-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 17 No. 429 18 September 1873 front page (Warsaw Salomon Lewental 1873, Polona Klosy-1873-429)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 17, No. 429 (18 September 1873), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1873-09-18",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy Vol. 17 No. 425 21 August 1873 front page (Warsaw Salomon Lewental 1873, Polona Klosy-1873-425)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 17, No. 425 (21 August 1873), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1873-08-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Klosy Vol. 17 No. 418 3 July 1873 front page (Warsaw Salomon Lewental 1873, Polona Klosy-1873-418)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 17, No. 418 (3 July 1873), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1873-07-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Henri Herz and Charles Philippe Lafont - Variations brillantes sur Moise Op. 42 23 MP title page (Warsaw Brzezina ca. 1840, Polona Mus.III.128.725 Cim.)",
+			"description_en": "Ca. 1840 Warsaw 23.2-megapixel lithographed sheet music title page of \"Variations brillantes pour piano et violon sur la marche favorite de Moïse, oeuvre 42\" by Henri Herz (1803–1888) and Charles Philippe Lafont (1781–1839), published by A. Brzezina; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Hunten - Szkola na fortepian Methode de piano Polish edition title page (Warsaw Gebethner i Wolff 1870-1880, Polona BJ Muz. 13006 III)",
+			"description_en": "1870–1880 Warsaw ornamental title page of \"Szkoła na fortepian = Méthode de piano\" (3rd Polish edition) by Franz Hünten (1793–1878), published by Gebethner i Wolff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1870-1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Henri Herz - Recreations musicales Op. 71 piano sheet music title page (Mainz B. Schott ca. 1830, Polona Mus.III.85.997)",
+			"description_en": "Ca. 1830 Mainz & Antwerp engraved title page of \"Récréations musicales : rondeaux, variations, fantaisies pour le piano, oeuvre 71\" by Henri Herz (1803–1888), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Hunten after Gioachino Rossini - Fantaisie sur La donna del lago Op. 24 title page (Leipzig Hofmeister 1820, Polona Mus.III.99.887 Cim.)",
+			"description_en": "1820 Leipzig early engraved title page of \"Fantaisie pour le piano-forte sur les thèmes favoris de La donna del lago de Rossini, oeuvre 24\" by Franz Hünten (1793–1878), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 39,
+			"stem": "Georges Bizet - Tarentelle for voice and piano 49 MP illustrated lithograph cover (Paris Choudens ca. 1860, Polona Mus.III.118.826)",
+			"description_en": "Ca. 1860 Paris 48.9-megapixel illustrated lithographed sheet music cover of \"Tarentelle pour chant et piano\" (sung by Swedish soprano Christine Nilsson) by French composer Georges Bizet (1838–1875) on lyrics by Édouard Pailleron, published by Choudens Fils; National Library of Poland.",
+			"categories": [
+				"Georges Bizet",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 40,
+			"stem": "Franz Hunten after Gioachino Rossini - Rondo on Elisabetta for piano four hands title page (Vienna Joseph Czerny 1830, Polona Mus.II.23.710 Cim.)",
+			"description_en": "1830 Vienna engraved title page of \"Rondo pour le Piano-Forte à quatre mains sur un thème de l'Opéra Elisabeth de Rossini\" by Franz Hünten (1793–1878), published by Joseph Czerny; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 41,
+			"stem": "Sigismond Thalberg after Giacomo Meyerbeer - Choeur des conjures from Il Crociato Op. 70 23 MP title page (Leipzig Breitkopf & Hartel 1852-1859, Polona Mus.III.82.534)",
+			"description_en": "1852–1859 Leipzig 23.2-megapixel engraved title page of \"L'Art du Chant au Piano : Choeur des conjurés de l'opéra Il Crociato de Meyerbeer, Op. 70\" by Sigismond Thalberg (1812–1871), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		}
+	]
+}
