@@ -1,0 +1,310 @@
+{
+	"batch": 177,
+	"summary_title": "Add Polona Batch 177 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution public-domain scans from Polona.pl: three 1514-1649 early modern prints (1514 Vienna 25 MP Palaephatus in BJ, 1649 Gdansk 20 MP Johann Neisser & praeses Heinrich Nicolai Gymnasii Ethici Exercitatio XIII in BJ, and 1541 Isny 22 MP Paul Fagius Hebrew-Latin Pirkei Avot Sententiae Vere Elegantes with woodcut tree in Czartoryski Library), three 62-168 MP 18th-century maps (168 MP 1751 & 62 MP 1752 Johann Ignaz von Felbiger Homann Heirs Carte du Diocese de Breslau, plus 147 MP 1796 London Samuel Dunn Kingdom of Poland), seven 1816-1850 prints and original drawings highlighted by 121 MP Jean-Pierre Norblin original drawing Death of Prince Jozef Poniatowski, 131 MP Oeuvres de Dietrich after C. W. E. Dietrich, 96 MP Seweryn Oleszczynski Jozef Karol Skrodzki & Stanislaw Soltyk, Antoni Oleszczynski Resuscitatio B. Petravini & Franciszek Lekszycki, and Friedrich Christoph Dietrich W Arkadyi, four 1870-1890 verso-verified archival photographs (1877 Edward Trzemeski Lwow National Exhibition Prince Sapieha Pavilion, Archbishop Seweryn Morawski & Maria Krynska, plus Maksymilian Fajans Antoni Edward Odyniec), and six 1822-1865 scores (two early Warsaw/BJ Jozef Damse editions, two Antoni Katski editions, and two Jozef Stefani Warsaw editions including Mazur in Lazienki Orangery Theatre).",
+	"creator_death_years": {
+		"Dunn, Samuel (?-1794). Autor": 1794,
+		"Felbiger, Johann Ignatz von (1724-1788). Autor": 1788,
+		"Felbiger, Johann Ignatz von (1724-1788)": 1788,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Norblin, Jan Piotr (1745-1830). Rysunki": 1830,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Fajans, Maksymilian (1827-1890)": 1890,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Damse, Józef (1789-1852)": 1852,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Palaephatus - Libellus Palaephati Graeci Authoris 25 MP Renaissance title page (Vienna Alantsee 1514, Polona BJ St. Dr. Inc. 2785 c)",
+			"description_en": "1514 Vienna 25.2-megapixel Renaissance title page of \"Libellus Palaephati Graeci Authoris\" (On Unbelievable Tales by ancient Greek mythographer Palaephatus, 4th century BCE), translated by Angelo Cospi and published by Lukas and Leonhard Alantsee; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Austria",
+				"Palaephatus"
+			],
+			"author_override": "Palaephatus (4th century BCE), translated by Angelo Cospi",
+			"date_override": "1514",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Heinrich Nicolai and Johann Neisser - Gymnasii Ethici Exercitatio XIII De Semivirtutibus 20 MP title page (Gdansk Georg Rhete Heirs 1649, Polona BJ St. Dr. Neolat. 937-1-48)",
+			"description_en": "1649 Gdańsk 19.7-megapixel Baroque academic disputation title page of \"Gymnasii Ethici Exercitatio XIII : De Semivirtutibus\", defended by Johann Neisser under praeses Heinrich Nicolai (1605–1660), professor of philosophy at the Academic Gymnasium in Gdańsk, printed by the Widow and Heirs of Georg Rhete; Jagiellonian Library.",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"author_override": "Heinrich Nicolai (1605–1660, praeses) and Johann Neisser (respondent)",
+			"date_override": "1649",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Paul Fagius - Sententiae Vere Elegantes Pirkei Avot Hebrew-Latin woodcut title page 22 MP (Isny 1541, Polona Czartoryski 2359 II Cim)",
+			"description_en": "1541 Isny im Allgäu 21.5-megapixel Renaissance Hebrew-Latin title page with printer's woodcut tree of \"Sententiae Vere Elegantes, Piae, Mireque...\" (Pirkei Avot, Ethics of the Fathers) translated, annotated, and printed by German Hebraist Paul Fagius (1504–1549); Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Hebrew-language books",
+				"Latin-language books",
+				"Books from Germany",
+				"Paul Fagius"
+			],
+			"author_override": "Paul Fagius (1504–1549, translator and printer)",
+			"date_override": "1541",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Samuel Dunn - A new map of the Kingdom of Poland 147 MP hand-colored map (London Laurie and Whittle 1796, Polona ZZK 27 902)",
+			"description_en": "1796 London 146.7-megapixel hand-colored copperplate map \"A new map of the Kingdom of Poland : with all its divisions and the dismember'd provinces\" by English mathematician and cartographer Samuel Dunn (d. 1794), published by Laurie & Whittle; National Library of Poland.",
+			"categories": [
+				"Samuel Dunn",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1796"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Ignaz von Felbiger - Carte du Diocese de Breslau 168 MP hand-colored map (Nuremberg Homann Heirs 1751, Polona ZZK 9 078)",
+			"description_en": "1751 Nuremberg 168.4-megapixel hand-colored copperplate ecclesiastical map \"Carte du Diocese de Breslav : avec ses IV Archidiaconats subdivisés en ses Cercles Archipresbyteriales\" by Johann Ignaz von Felbiger (1724–1788), published by Homann Heirs (Homanniani Heredes); National Library of Poland.",
+			"categories": [
+				"Johann Ignaz von Felbiger",
+				"Maps by Homannsche Erben",
+				"Old maps of Silesia",
+				"Old maps of Wrocław",
+				"National Library of Poland"
+			],
+			"date_override": "1751"
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Ignaz von Felbiger - Carte du Diocese de Breslau parish table plate 62 MP (Nuremberg Homann Heirs 1752, Polona ZZK 23 995)",
+			"description_en": "1752 Nuremberg 62.0-megapixel companion engraved parish-index plate to \"Carte du Diocese de Breslav\" by Johann Ignaz von Felbiger (1724–1788), published by Homann Heirs (Homanniani Heredes); National Library of Poland.",
+			"categories": [
+				"Johann Ignaz von Felbiger",
+				"Maps by Homannsche Erben",
+				"Old maps of Silesia",
+				"Old maps of Wrocław",
+				"National Library of Poland"
+			],
+			"date_override": "1752"
+		},
+		{
+			"seq": 9,
+			"stem": "Antoni Oleszczynski - Resuscitatio B. Petravini illuminated manuscript initial engraving (1843, Polona G.14027)",
+			"description_en": "1843 copperplate engraving \"Resuscitatio B. Petravini per interces. S. Stanislai cir. A. D. 1076\" reproducing a medieval Polish illuminated manuscript initial by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1843"
+		},
+		{
+			"seq": 10,
+			"stem": "Jean-Pierre Norblin - Death of Prince Jozef Poniatowski 121 MP original drawing (ca. 1816, Polona R.240 Sz.)",
+			"description_en": "Ca. 1816 120.8-megapixel original drawing \"Śmierć księcia Józefa Poniatowskiego\" depicting the death of Prince Józef Poniatowski at the White Elster River during the Battle of Leipzig by Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Józef Antoni Poniatowski",
+				"19th-century drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1816"
+		},
+		{
+			"seq": 12,
+			"stem": "After Christian Wilhelm Ernst Dietrich - Oeuvres de Dietrich 1 Cahier 131 MP title plate (before 1845, Polona WAF.250)",
+			"description_en": "Pre-1845 131.3-megapixel folio cover and print plate \"Oeuvres de Dietrich. 1 Cahier\" after German painter and printmaker Christian Wilhelm Ernst Dietrich (1712–1774); National Library of Poland.",
+			"categories": [
+				"Christian Wilhelm Ernst Dietrich",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "After Christian Wilhelm Ernst Dietrich (1712–1774)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Antoni Oleszczynski - Franciszek Lekszycki portrait engraving (1832-1833, Polona G.13963)",
+			"description_en": "1832–1833 copperplate portrait engraving \"Francois Lexicki\" depicting Polish Baroque Bernardine painter Franciszek Lekszycki by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 14,
+			"stem": "Seweryn Oleszczynski - Stanislaw Soltyk portrait lithograph (1825-1850, Polona G.28116)",
+			"description_en": "1825–1850 lithographed portrait of Polish statesman and senator Stanisław Sołtyk by Seweryn Oleszczyński (1801–1876); National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Stanisław Sołtyk",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich Christoph Dietrich - W Arkadyi romantic park view aquatint (ca. 1835, Polona G.816 Sz.)",
+			"description_en": "Ca. 1835 aquatint view \"W Arkadyi\" depicting Helena Radziwiłł's romantic English landscape garden at Arkadia near Łowicz by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Park in Arkadia",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1835"
+		},
+		{
+			"seq": 16,
+			"stem": "Seweryn Oleszczynski - Jozef Karol Skrodzki 96 MP portrait lithograph (1825-1850, Polona G.512 Sz.6)",
+			"description_en": "1825–1850 95.8-megapixel lithographed portrait of Polish physicist and Rector of the University of Warsaw Józef Karol Skrodzki by Seweryn Oleszczyński (1801–1876); National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Józef Skrodzki",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 18,
+			"stem": "Maksymilian Fajans - Antoni Edward Odyniec portrait photograph (Warsaw before 1870, Polona F.114821 W)",
+			"description_en": "Pre-1870 Warsaw studio carte-de-visite portrait photograph of Polish Romantic poet and translator Antoni Edward Odyniec by Maksymilian Fajans (1827–1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"Antoni Edward Odyniec",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 19,
+			"stem": "Edward Trzemeski - Maria Krynska portrait photograph (Lwow ca. 1890, Polona F.76372 AFF.III-95)",
+			"description_en": "Ca. 1890 Lwów studio carte-de-visite portrait photograph of Maria Kryńska by Polish photographer Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1890s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 20,
+			"stem": "Edward Trzemeski - Archbishop Seweryn Tytus Morawski portrait photograph (Lwow ca. 1885, Polona F.87475)",
+			"description_en": "Ca. 1885 Lwów studio portrait photograph of Latin Archbishop of Lwów Seweryn Tytus Morawski by Polish photographer Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Seweryn Morawski",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 21,
+			"stem": "Edward Trzemeski - Wystawa Krajowa we Lwowie 1877 Prince Sapieha Pavilion photograph (Lwow 1877, Polona F.7788 G)",
+			"description_en": "1877 Lwów 10.8-megapixel albumen architectural photograph \"Wystawa Krajowa we Lwowie r 1877\" showing Prince Sapieha's exhibition pavilion at the 1877 Galician National Exhibition by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Lviv",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 25,
+			"stem": "Jozef Damse - Taniec polski na fortepiano sheet music (Warsaw 1822, Polona Mus.II.17.303 Cim.)",
+			"description_en": "1822 Warsaw early piano sheet music title page of \"Taniec polski : z orgiestry przełożony na fortepiano\" by Polish composer Józef Damse (1789–1852); National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 26,
+			"stem": "Jozef Damse - Polonez i mazurek sheet music (Warsaw A. Brzezina ca. 1823, Polona BJ Muz. 18387 III)",
+			"description_en": "Ca. 1823 Warsaw piano sheet music title page of \"Polonez i mazurek\" by Polish composer Józef Damse (1789–1852), published by Antoni Brzezina; Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1823"
+		},
+		{
+			"seq": 27,
+			"stem": "Antoni Katski - Souvenir de Cracovie Krakowiak sheet music (Krakow J. Wildt 1852-1859, Polona Mus.III.69.265 Cim.)",
+			"description_en": "1852–1859 Kraków piano sheet music title page of \"Souvenir de Cracovie : improvisation sur les Krakowiak Nationaux\" by Polish pianist and composer Antoni Kątski (1817–1899), published by Juliusz Wildt; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 29,
+			"stem": "Antoni Katski - Le Rameau Op. 93 pour le piano sheet music (Berlin Schlesinger ca. 1865, Polona Mus.III.75.665 Cim.)",
+			"description_en": "Ca. 1865 Berlin piano sheet music title page of \"Le Rameau : op. 93 : méditations pour le piano\" by Polish composer Antoni Kątski (1817–1899), published by Schlesinger; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Jozef Stefani - Wielki mazur z baletu Hrabina i wiesniaczka illustrated sheet music (Warsaw I. Klukowski 1846-1850, Polona Mus.III.111.044 Cim.)",
+			"description_en": "1846–1850 Warsaw illustrated piano sheet music title page of \"Wielki mazur : pas de huit : z baletu Hrabina i wieśniaczka\" by Polish composer Józef Stefani (1800–1876), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 31,
+			"stem": "Jozef Stefani - Mazur grany w Teatrze Pomaranczarni w Lazienkach Krolewskich sheet music (Warsaw G. Sennewald ca. 1850, Polona Mus.III.111.045 Cim.)",
+			"description_en": "Ca. 1850 Warsaw piano sheet music title page of \"Mazur grany w Teatrze Pomarańczarni w Łazienkach Królewskich\" by Polish composer Józef Stefani (1800–1876), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		}
+	]
+}
