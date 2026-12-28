@@ -1,0 +1,420 @@
+{
+	"batch": 155,
+	"summary_title": "Add Polona Batch 155 manifest and receipts",
+	"summary_body": "Crosses 4,100+ live audited Wikimedia Commons files! Includes six 1496-1613 incunabula and Renaissance landmarks highlighted by two volumes (Vols. II & IV) of the 1495-1498 Venice Aldus Manutius Greek Editio Princeps of Aristotle Opera Graece, 1578 Venice 49 MP Jacopo Zabarella Opera Logica dedicated to King Stefan Batory (Princes Czartoryski Library), 1613 Leiden 23 MP Theophrastus Opera omnia Greek-Latin ed. Daniel Heinsius, 1496 Basel Petrarch Opera Latina ed. Sebastian Brant, and 1573 Venice Cardinal Stanislaw Hozjusz Opera omnia, four 128-184 MP hand-colored maps (184 MP 1815 Daniel Friedrich Sotzmann Prussia/Poland/Posen/Free City of Krakow, 179 MP 1804 Gussefeld Thuringia, 170 MP 1792 Gussefeld Uckermark, 128 MP 1837 Streit Poland & Free City of Krakow), five engravings by Antoni Oleszczynski (1830 orientalist Franciszek Mesgnien-Meninski, 1832 Tomb of Wladyslaw the White in Dijon) and Daniel Chodowiecki (1794 Storch St. Petersburg frontispiece, 1778 Lauenburger Calendar), seven verso-verified 1860s-1882 archival photographs by Konrad Brandel (ca. 1873 Nowy Swiat Street Warsaw, Paulina Galecka), Ludwig Angerer (Emperor Franz Joseph I, Mrs. Eltz, De Vaux Family Album), and Victor Angerer (Casimir de Vaux), four 1884 Wikidata-linked Tygodnik Illustrowany front pages, and seven 1832-1879 scores highlighted by 1863 23 MP Louis Moreau Gottschalk L'Union American concert paraphrase, Franz Hunten illustrated Melodies de Loisa Puget, 32 MP Henri Herz Rossini Variations & Louise Farrenc arrangement, and Joachim Raff.",
+	"creator_death_years": {
+		"Hozjusz, Stanisław (1504-1579)": 1579,
+		"Petrarca, Francesco (1304-1374) Autor": 1374,
+		"Zabarella, Giacomo (1532-1589)": 1589,
+		"Güssefeld, Franz Ludwig (1744-1807)": 1807,
+		"Streit, Friedrich Wilhelm (1772-1839)": 1839,
+		"Sotzmann, Daniel Friedrich (1754-1840) Autor": 1840,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Angerer, Victor (1839-1894)": 1894,
+		"Herz, Henri (1803-1888) Kompozytor": 1888,
+		"Herz, Henri (1803-1888). Kompozytor": 1888,
+		"Hünten, Franz (1793-1878). Kompozytor": 1878,
+		"Gottschalk, Louis Moreau (1829-1869). Kompozytor": 1869,
+		"Raff, Joseph Joachim (1822-1882)": 1882
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Cardinal Stanislaw Hozjusz - Opera omnia 23 MP Renaissance title page (Venice Francesco de Franceschi 1573, Polona SD XVI.F.285)",
+			"description_en": "1573 Venice 22.8-megapixel Renaissance folio title page with woodcut device of \"Stanislai Hosii S.R.E. cardinalis Opera omnia\" by Polish Cardinal Stanisław Hozjusz (1504–1579), published by Francesco de Franceschi; National Library of Poland.",
+			"categories": [
+				"1573 books",
+				"Stanisław Hozjusz",
+				"National Library of Poland"
+			],
+			"date_override": "1573"
+		},
+		{
+			"seq": 3,
+			"stem": "Aristotle - Opera Graece Vol. II Aldus Manutius Greek editio princeps incunabulum title page (Venice 1495-1498, Polona SD Inc.F.1063 II)",
+			"description_en": "1495–1498 Venice 17.5-megapixel Greek incunabulum title leaf of Volume II of the landmark Aldine editio princeps of \"Aristotle, Opera Graece\", printed in Greek type by Aldus Manutius (ca. 1450–1515); National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Aristotle",
+				"Aldus Manutius",
+				"National Library of Poland"
+			],
+			"author_override": "Aristotle (384–322 BCE), printed by Aldus Manutius",
+			"date_override": "1495-1498",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Petrarch - Opera Latina edited by Sebastian Brant incunabulum title page (Basel Johann Amerbach 1496, Polona SD Inc.F.1400)",
+			"description_en": "1496 Basel folio incunabulum title leaf of the first collected Latin works \"Opera Latina\" of Italian Renaissance humanist Francesco Petrarca (Petrarch, 1304–1374), edited by Sebastian Brant (1458–1521) and printed by Johann Amerbach; National Library of Poland.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"Francesco Petrarca",
+				"National Library of Poland"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 5,
+			"stem": "Theophrastus - Opera omnia Graece et Latine edited by Daniel Heinsius 23 MP title spread (Leiden 1613, Polona SD XVI.F.2345 adl.)",
+			"description_en": "1613 Leiden 23.2-megapixel Greek-and-Latin folio title spread of \"Theophrastou tou Eresiou Hapanta = Theophrasti Eresii Graece et Latine Opera omnia\" by ancient Greek philosopher and botanist Theophrastus (ca. 371–ca. 287 BCE), edited by Dutch humanist Daniel Heinsius (1580–1655) and printed by Henrick van Haestens; National Library of Poland.",
+			"categories": [
+				"1613 books",
+				"Theophrastus",
+				"National Library of Poland"
+			],
+			"author_override": "Theophrastus (ca. 371–ca. 287 BCE), ed. Daniel Heinsius",
+			"date_override": "1613",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Aristotle - Opera Graece Vol. IV Aldus Manutius Greek editio princeps incunabulum title page (Venice 1495-1498, Polona SD Inc.F.1063 IV)",
+			"description_en": "1495–1498 Venice 16.7-megapixel Greek incunabulum contents leaf of Volume IV (Theophrastus & Aristotle natural philosophy) of the landmark Aldine editio princeps of \"Opera Graece\", printed by Aldus Manutius (ca. 1450–1515); National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Aristotle",
+				"Aldus Manutius",
+				"National Library of Poland"
+			],
+			"author_override": "Aristotle (384–322 BCE) and Theophrastus, printed by Aldus Manutius",
+			"date_override": "1495-1498",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Jacopo Zabarella - Opera Logica dedicated to King Stefan Batory 49 MP title page (Venice Paolo Meietti 1578, Polona Czartoryski 1708 III Cim)",
+			"description_en": "1578 Venice 49.3-megapixel first edition Renaissance folio title page of \"Iacobi Zabarellae Patavini Opera Logica : Ad Serenissimum Stephanum Poloniae Regem\" by Italian Aristotelian philosopher Jacopo Zabarella (1532–1589), dedicated to King Stefan Batory of Poland and printed by Paolo Meietti; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"1578 books",
+				"Jacopo Zabarella",
+				"Stefan Batory"
+			],
+			"date_override": "1578"
+		},
+		{
+			"seq": 8,
+			"stem": "Franz Ludwig Gussefeld - Charte uber die Laender des Herzoglich Sachsen-Ernestinischen Hauses 179 MP map (Weimar 1804, Polona ZZK 1 160)",
+			"description_en": "1804 Weimar 178.7-megapixel hand-colored engraved map \"Charte über die Laender des Herzoglich Sachsen-Ernestinischen Hauses\" depicting the Ernestine duchies of Thuringia, by Franz Ludwig Güssefeld (1744–1807), published by the Geographisches Institut; National Library of Poland.",
+			"categories": [
+				"1804 maps",
+				"Maps by Franz Ludwig Güssefeld",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1804"
+		},
+		{
+			"seq": 12,
+			"stem": "Franz Ludwig Gussefeld - Charte von der Ucker Mark Brandenburg 170 MP map (Nuremberg Homann Heirs 1792, Polona ZZK 5 253)",
+			"description_en": "1792 Nuremberg 170.0-megapixel hand-colored engraved map \"Charte von der Ucker Mark\" depicting the Uckermark region of Brandenburg by Franz Ludwig Güssefeld (1744–1807), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"1792 maps",
+				"Maps by Franz Ludwig Güssefeld",
+				"Old maps of Brandenburg",
+				"National Library of Poland"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich Wilhelm Streit - Das Konigreich Polen und Freistaat Krakau 128 MP map (Leipzig Hinrichs 1837, Polona ZZK 9 915)",
+			"description_en": "1837 Leipzig 127.9-megapixel hand-colored engraved map \"Das Königreich Polen und Freistaat Krakau\" depicting Congress Poland and the Free City of Kraków, by Friedrich Wilhelm Streit (1772–1839), engraved by Heinrich Leutemann and published by J. C. Hinrichs; National Library of Poland.",
+			"categories": [
+				"1837 maps",
+				"Friedrich Wilhelm Streit",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Friedrich Sotzmann - Charte von den Konigreichen Preussen und Polen Posen and Freie Stadt Krakau 184 MP map (Weimar 1815, Polona ZZK 14 533)",
+			"description_en": "1815 Weimar 183.6-megapixel Congress of Vienna hand-colored engraved map \"Charte von den Königreichen Preussen und Polen, dem Grossherzogtum Posen nebst dem Gebiete der freien Stadt Krakau\" by Daniel Friedrich Sotzmann (1754–1840), published by the Geographisches Institut; National Library of Poland.",
+			"categories": [
+				"1815 maps",
+				"Daniel Friedrich Sotzmann",
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1815"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczynski - Classical male marble sculpture bust front view engraving (1817-1850, Polona G.1995)",
+			"description_en": "1817–1850 neoclassical engraving of an antique Roman bearded male marble bust by Polish engraver Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1817-1850"
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczynski - Portrait of orientalist Franciszek Mesgnien-Meninski engraving (1830, Polona G.33689)",
+			"description_en": "1830 engraved portrait of Polish-Lorraine orientalist and Ottoman Turkish lexicographer Franciszek Mesgnien-Meniński (1623–1698) by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"1830 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Frontispiece for Heinrich Friedrich von Storch Gemahlde von St. Petersburg engraving (1794, Polona G.965 Sz.)",
+			"description_en": "1794 interior genre frontispiece engraving for Part I of Heinrich Friedrich von Storch's \"Gemählde von St. Petersburg\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1794 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1794"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski - Tomb of Piast Duke Wladyslaw the White in Saint-Benigne Dijon engraving (Paris 1832, Polona G.14006)",
+			"description_en": "1832 Paris engraving \"Le tombeau de Vladislas Le Blanc conservé dans l'église de St. Bénigne à Dijon\" depicting the medieval tomb slab of Polish Piast Duke Władysław the White (d. 1388) in Dijon, by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Władysław the White",
+				"1832 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Lauenburger Genealogischer Kalender 1779 Die Kinder des Kummers engraving (1778, Polona G.1264 Sz.)",
+			"description_en": "1778 engraving for the \"Lauenburger Genealogischer Kalender auf das Jahr 1779\" inscribed \"Die Kinder des Kummers durchreisen...\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 24,
+			"stem": "Konrad Brandel - West frontage of Nowy Swiat Street in Warsaw archival photograph (ca. 1873, Polona F.110037 G)",
+			"description_en": "Ca. 1873 Warsaw archival albumen street photograph showing the west frontage of Nowy Świat Street in Warsaw by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"Nowy Świat Street in Warsaw",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 25,
+			"stem": "Ludwig Angerer - Portrait of Emperor Franz Joseph I of Austria archival photograph (Vienna ca. 1865, Polona F.119392 W)",
+			"description_en": "Ca. 1865 Vienna verso-verified albumen carte-de-visite portrait of Emperor Franz Joseph I of Austria (1830–1916) in military uniform by Imperial Court photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"Franz Joseph I of Austria",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Konrad Brandel - Portrait of Paulina Galecka archival albumen photograph (Warsaw 1865-1870, Polona F.76419 AFF.III-96)",
+			"description_en": "1865–1870 Warsaw archival oval albumen portrait of Paulina Gałecka (née Miłkowska) by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865-1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Victor Angerer - Standing portrait of Casimir de Vaux archival photograph (Vienna ca. 1882, Polona F.15203)",
+			"description_en": "Ca. 1882 Vienna verso-verified albumen carte-de-visite portrait of Casimir de Vaux by Austrian photographer Victor Angerer (1839–1894); National Library of Poland.",
+			"categories": [
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 28,
+			"stem": "Ludwig Angerer - Full-length portrait of Mrs. Eltz archival photograph (Vienna 1860-1869, Polona F.15240 AFF.I-15)",
+			"description_en": "1860–1869 Vienna verso-verified albumen carte-de-visite full-length crinoline portrait of Mrs. Eltz by Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1869"
+		},
+		{
+			"seq": 29,
+			"stem": "Victor Angerer - Portrait of Casimir de Vaux in festive costume archival photograph (Vienna 1879, Polona F.15202)",
+			"description_en": "1879 Vienna verso-verified albumen carte-de-visite portrait of Casimir de Vaux in ceremonial uniform by Austrian photographer Victor Angerer (1839–1894); National Library of Poland.",
+			"categories": [
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 30,
+			"stem": "Ludwig Angerer - De Vaux Family Album portrait page archival photograph (Vienna ca. 1860-1870, Polona AFF.I-15)",
+			"description_en": "Ca. 1860–1870 Vienna albumen portrait mounted in the De Vaux Family Album by Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 4 No. 83 2 August 1884 front page (Warsaw 1884, Polona mf. 33542-83)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 4, No. 83 (2 August 1884), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1884-08-02",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 4 No. 101 6 December 1884 front page (Warsaw 1884, Polona mf. 33542-101)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 4, No. 101 (6 December 1884), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1884-12-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 3 No. 72 17 May 1884 front page (Warsaw 1884, Polona mf. 33541-72)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 3, No. 72 (17 May 1884), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1884-05-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 4 No. 99 22 November 1884 front page (Warsaw 1884, Polona mf. 33542-99)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 4, No. 99 (22 November 1884), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1884-11-22",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Henri Herz - Variations brillantes alla militare Op. 48 32 MP engraved title page (Vienna Mollo before 1832, Polona Mus.III.97.011)",
+			"description_en": "Pre-1832 Vienna 32.2-megapixel engraved sheet music title page of \"Variations brillantes avec Introduction et Finale (alla militare) pour le Pianoforte, Op. 48\" by Henri Herz (1803–1888), published by Tranquillo Mollo; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 36,
+			"stem": "Henri Herz - L'Ecume de mer Marche et Valse brillante Op. 168 title page (Warsaw Bernstein ca. 1870, Polona Mus.III.94.577)",
+			"description_en": "Ca. 1870 Warsaw ornamental lithographed title page of \"L'Écume de mer : Marche et Valse brillante pour piano, Op. 168\" by Henri Herz (1803–1888), published by Bernstein; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 37,
+			"stem": "Henri Herz and Charles Philippe Lafont - Duo et variations concertans Op. 18 22 MP title page (Leipzig C. F. Peters 1832, Polona Mus.III.95.955)",
+			"description_en": "1832 Leipzig 22.2-megapixel engraved sheet music title page of \"Duo et variations concertans pour Piano & Violon, Op. 18\" by Henri Herz (1803–1888) and Charles Philippe Lafont (1781–1839), published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Hunten after Loisa Puget - Melodies de L. Puget Livre 4 illustrated lithograph cover (Mainz B. Schott ca. 1870, Polona Mus.III.96.792)",
+			"description_en": "Ca. 1870 Mainz illustrated lithographed title page of \"Mélodies de L. Puget, Livre 4 (No. 19–24)\" arranged for piano by Franz Hünten (1793–1878) after French composer Loïsa Puget (1810–1889), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Louis Moreau Gottschalk - L'Union Paraphrase de Concert on American national airs Op. 48 23 MP title page (Mainz B. Schott 1863, Polona Mus.III.119.607)",
+			"description_en": "1863 Mainz 22.8-megapixel first European edition lithographed title page with American eagle emblem of \"L'Union : paraphrase de concert sur les airs nationaux américains (Star Spangled Banner, Yankee Doodle & Hail Columbia), Op. 48\" dedicated to General George B. McClellan by American composer Louis Moreau Gottschalk (1829–1869), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Louis Moreau Gottschalk",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 40,
+			"stem": "Joachim Raff - Apres le coucher du soleil Meditation Op. 75 No. 5 Warsaw sheet music opening page (Warsaw Echo Muzyczne 1879, Polona Mus.III.162.146 Cim.)",
+			"description_en": "2 August 1879 Warsaw engraved sheet music opening page of \"Après le coucher du soleil : méditation, op. 75 No. 5\" by German-Swiss composer Joachim Raff (1822–1882), published in Warsaw by Echo Muzyczne; National Library of Poland.",
+			"categories": [
+				"Joachim Raff",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1879-08-02"
+		},
+		{
+			"seq": 41,
+			"stem": "Henri Herz arr. Louise Farrenc - Variations on Rossini's La Cenerentola Op. 60 25 MP title page (Mainz B. Schott 1839, Polona Mus.III.97.004)",
+			"description_en": "1839 Mainz 24.7-megapixel engraved title page of \"Variations pour le Pianoforte sur une Cavatine de La Cenerentola, Op. 60\" by Henri Herz (1803–1888), arranged for piano four hands by French composer Louise Farrenc (1804–1875) and published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		}
+	]
+}
