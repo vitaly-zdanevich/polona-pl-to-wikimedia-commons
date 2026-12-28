@@ -1,0 +1,358 @@
+{
+	"batch": 178,
+	"summary_title": "Add Polona Batch 178 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution public-domain scans from Polona.pl: 1649 Gdansk 19 MP Johann Knispel & praeses Heinrich Nicolai Gymnasii Ethici Exercitatio XI (BJ), five 24-195 MP historic maps highlighted by 195 MP 1748 Tobias Mayer Regni Bohemiae Silesiae Moraviae, 177 MP 1798 Franz Ludwig Gussefeld Charte von dem Konigreich Preussen, 167 MP ca. 1739 Homann Heirs Das belagerte Danzig, 165 MP 1747 Tobias Mayer La Comte de Glatz, and 1628 Rouen 24 MP Pedro de Medina/Nicolas de Nicolay celestial-spheres woodcut, four 1830-1861 prints (80 MP 1861 Antoni Oleszczynski Andrzej hrabia Zamoyski, 50 MP 1830 Francois Mesgnien Meninski & 1833 Martinus Leopolita, plus ca. 1831 Friedrich Christoph Dietrich after Jan Feliks Piwarski Polish border customs officer), six 1862-1882 archival photographs (three 106-110 MP Carlo Naya Venetian Renaissance masterwork photographs after Perugino, Paris Bordone & Il Pordenone, 29 MP Konrad Brandel Wanda Ostrowska with boy, plus Maksymilian Fajans actor Jozef Rychter & Polish national mourning portrait), four 1880-1882 Wikidata-linked Klosy issues, and seven 1822-1880 scores (47 MP 1822 Warsaw Jozef Damse Polonez i mazurek, two Antoni Katski scores including Op. 115 & Op. 108 in BJ, three Warsaw/BJ Giuseppe Verdi editions including 1849 Macbeth, Un ballo in maschera & I vespri siciliani, and Vincenzo Bellini La sonnambula).",
+	"creator_death_years": {
+		"Mayer, Tobias (1723-1762)": 1762,
+		"Güssefeld, Franz Ludwig (1744-1807). Autor": 1807,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Fajans, Maksymilian (1827-1890)": 1890,
+		"Brandel, Konrad (1838-1920). Fotografie": 1920,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Damse, Józef (1789-1852)": 1852,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Kątski, Antoni (1817-1889)": 1899,
+		"Verdi, Giuseppe (1813-1901)": 1901,
+		"Bellini, Vincenzo (1801-1835)": 1835
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Heinrich Nicolai and Johann Knispel - Gymnasii Ethici Exercitatio XI De Justitia Particulari 19 MP title page (Gdansk Georg Rhete Heirs 1649, Polona BJ St. Dr. Neolat. 937-1-46)",
+			"description_en": "1649 Gdańsk 19.1-megapixel Baroque academic disputation title page of \"Gymnasii Ethici Exercitatio XI : De Justitia Particulari\", defended by Johann Knispel (fl. 1649–1656) under praeses Heinrich Nicolai (1605–1660), printed by the Widow and Heirs of Georg Rhete; Jagiellonian Library.",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"author_override": "Heinrich Nicolai (1605–1660, praeses) and Johann Knispel (respondent)",
+			"date_override": "1649",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Homann Heirs - Das belagerte Danzig Siege of Gdansk 167 MP hand-colored map (Nuremberg ca. 1739, Polona ZZK 1 189)",
+			"description_en": "Ca. 1739 Nuremberg 166.5-megapixel hand-colored copperplate siege map \"Das belagerte Danzig eine Weltberühmte Haupt- und Handelstatt des Polnischen Preussens\" illustrating the 1734 Siege of Danzig with panoramic view inset, published by Homann Heirs (Homanniani Heredes); National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"author_override": "Homann Heirs (Homanniani Heredes)",
+			"date_override": "1739",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Pedro de Medina and Nicolas de Nicolay - Premier livre du monde celestial spheres 24 MP woodcut page (Rouen M. de Preaulx 1628, Polona ZZK 28 501)",
+			"description_en": "1628 Rouen 23.8-megapixel Renaissance cosmographical woodcut leaf \"Premier livre du monde, de ses ordonnances et compositions\" from L'Art de naviguer by Spanish cosmographer Pedro de Medina (1493?–1567?), translated into French by Nicolas de Nicolay (1517–1583) and printed by Manassès de Préaulx; National Library of Poland.",
+			"categories": [
+				"Pedro de Medina",
+				"17th-century books",
+				"French-language books",
+				"National Library of Poland"
+			],
+			"author_override": "Pedro de Medina (1493?–1567?), translated by Nicolas de Nicolay (1517–1583)",
+			"date_override": "1628",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Tobias Mayer - Regni Bohemiae Ducatus Silesiae Marchionatuum Moraviae et Lusatiae 195 MP hand-colored map (Nuremberg Homann Heirs 1748, Polona ZZK 6 662)",
+			"description_en": "1748 Nuremberg 194.6-megapixel hand-colored copperplate map \"Regni Bohemiae Duc. Silesiae Marchionatuum Moraviae et Lusatiae tabula generalis\" by German cartographer Tobias Mayer (1723–1762) based on surveys of Johann Christoph Müller and Johann Wolfgang Wieland, published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Tobias Mayer",
+				"Maps by Homannsche Erben",
+				"Old maps of Bohemia",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"date_override": "1748"
+		},
+		{
+			"seq": 8,
+			"stem": "Franz Ludwig Gussefeld - Charte von dem Konigreich Preussen 177 MP hand-colored map (Nuremberg Homann Heirs 1798, Polona ZZK 33 498)",
+			"description_en": "1798 Nuremberg 176.6-megapixel hand-colored copperplate map \"Charte von dem Königreich Preussen : Nach Seiner Hauptabtheilung in Ost-, West-, Süd- und Neu-Ost-Preussen\" by Franz Ludwig Güssefeld (1744–1807), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Franz Ludwig Güssefeld",
+				"Maps by Homannsche Erben",
+				"Old maps of Prussia",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1798"
+		},
+		{
+			"seq": 10,
+			"stem": "Tobias Mayer - La Comte de Glatz avec le Principaute de Munsterberg 165 MP hand-colored map (Nuremberg Homann Heirs 1747, Polona ZZK 7 359)",
+			"description_en": "1747 Nuremberg 164.9-megapixel hand-colored copperplate map \"La Comté de Glatz avec le Principauté de Munsterberg\" (Kłodzko County and Ziębice Principality in Lower Silesia) by Tobias Mayer (1723–1762), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Tobias Mayer",
+				"Maps by Homannsche Erben",
+				"Maps of Kłodzko",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"date_override": "1747"
+		},
+		{
+			"seq": 12,
+			"stem": "Antoni Oleszczynski - Martinus Leopolita portrait engraving (1832-1833, Polona G.369)",
+			"description_en": "1832–1833 copperplate portrait engraving \"Martinus Leopolita, Martin de Léopol musicien\" depicting Polish Renaissance composer Marcin Leopolita by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich Christoph Dietrich after Jan Feliks Piwarski - Polish border customs officer in uniform print (ca. 1831, Polona G.23902)",
+			"description_en": "Ca. 1831 13.3-megapixel costume engraving \"Nadstrażnik celno-graniczny w mundurze\" (Border customs officer in uniform) by Friedrich Christoph Dietrich (1779–1847) after a drawing by Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1831"
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczynski - Francois Mesgnien Meninski 50 MP portrait engraving (1830, Polona G.10204 III)",
+			"description_en": "1830 50.1-megapixel copperplate portrait engraving \"Francois R. Meniński né en 1623 mort 1698 Gentilhomme Polonais\" depicting Ottoman-Turkish lexicographer and Polish royal diplomat François Mesgnien Meninski by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1830"
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczynski - Count Andrzej Zamoyski 80 MP portrait engraving (Paris Drouart 1861, Polona G.641 Sz.)",
+			"description_en": "1861 Paris 80.1-megapixel copperplate portrait engraving of Polish statesman and Agricultural Society president Count Andrzej Artur Zamoyski by Antoni Oleszczyński (1794–1879), printed by Drouart; National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Andrzej Zamoyski",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1861"
+		},
+		{
+			"seq": 21,
+			"stem": "Maksymilian Fajans - Actor Jozef Rychter in stage costume portrait photograph (Warsaw ca. 1880, Polona F.697 W)",
+			"description_en": "Ca. 1880 Warsaw studio portrait photograph of Polish theatrical actor Józef Rychter (1820–1885) in stage costume by Maksymilian Fajans (1827–1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"Józef Rychter",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 22,
+			"stem": "Maksymilian Fajans - Woman in Polish national mourning dress with boy portrait photograph (Warsaw 1862-1868, Polona F.2799)",
+			"description_en": "1862–1868 Warsaw studio carte-de-visite portrait photograph of an unidentified woman wearing Polish January Uprising national mourning dress alongside a boy by Maksymilian Fajans (1827–1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 23,
+			"stem": "Konrad Brandel - Wanda Ostrowska with boy 29 MP portrait photograph (Warsaw ca. 1873, Polona F.91824 W)",
+			"description_en": "Ca. 1873 Warsaw 28.9-megapixel studio portrait photograph of Wanda Ostrowska with a young boy by Polish photographer Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 24,
+			"stem": "Carlo Naya - Madonna in Glory with Saints after Perugino 106 MP albumen photograph (Venice before 1882, Polona F.18063 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 106.1-megapixel archival albumen art reproduction photograph of Pietro Perugino's Renaissance painting \"Madonna in Glory Adored by Saints\" by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Pietro Perugino",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 25,
+			"stem": "Carlo Naya - Fisherman Presenting the Ring to the Doge after Paris Bordone 110 MP albumen photograph (Venice before 1882, Polona F.18043 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.0-megapixel archival albumen art reproduction photograph of Paris Bordone's Renaissance painting \"The Presentation of the Ring to the Doge\" (Gallerie dell'Accademia, Venice) by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Paris Bordone",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 26,
+			"stem": "Carlo Naya - Saint Lawrence Giustiniani with Saints after Il Pordenone 110 MP albumen photograph (Venice before 1882, Polona F.18041 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.3-megapixel archival albumen art reproduction photograph of Il Pordenone's Renaissance altarpiece \"Saint Lawrence Giustiniani with Saints\" (Gallerie dell'Accademia, Venice) by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Il Pordenone",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy T. 30, nr 770 (1 April 1880) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "1 April 1880 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 30, no. 770), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1880 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1880-04-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy T. 30, nr 763 (12 February 1880) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "12 February 1880 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 30, no. 763), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1880 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1880-02-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy T. 30, nr 776 (13 May 1880) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "13 May 1880 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 30, no. 776), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1880 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1880-05-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy T. 35, nr 892 (3 August 1882) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "3 August 1882 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 35, no. 892), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1882 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1882-08-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Jozef Damse - Polonez i mazurek na piano-forte 47 MP sheet music (Warsaw 1822, Polona Mus.II.28.853 Cim.)",
+			"description_en": "1822 Warsaw 46.7-megapixel early piano sheet music title page of \"Polonez i mazurek : na piano-forte\" by Polish composer Józef Damse (1789–1852); National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 32,
+			"stem": "Antoni Katski - Reveil du lion Op. 115 23 MP sheet music (Berlin A. M. Schlesinger 1856-1857, Polona Mus.III.79.358)",
+			"description_en": "1856–1857 Berlin 23.0-megapixel piano sheet music title page of \"Réveil du lion = Erwachen des Löwen : caprice héroïque, op. 115\" by Polish pianist Antoni Kątski (1817–1899), arranged by Ernst David Wagner (1806–1883) and published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1857"
+		},
+		{
+			"seq": 33,
+			"stem": "Antoni Katski - Le crepuscule Op. 108 sheet music (Leipzig F. Hofmeister 1851, Polona BJ Muz. 4321 III)",
+			"description_en": "1851 Leipzig piano sheet music title page of \"Le crépuscule : méditation pour piano, op. 108\" by Polish pianist and composer Antoni Kątski (1817–1899), published by Friedrich Hofmeister; Jagiellonian Library.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"author_override": "Antoni Kątski (1817–1899)",
+			"date_override": "1851"
+		},
+		{
+			"seq": 34,
+			"stem": "Giuseppe Verdi - Bal maskowy Un ballo in maschera 27 MP sheet music (Warsaw G. Sennewald ca. 1870, Polona Mus.III.95.873)",
+			"description_en": "Ca. 1870 Warsaw 27.1-megapixel Polish-edition vocal sheet music title page of \"Bal maskowy\" (Un ballo in maschera, Act III) by Giuseppe Verdi (1813–1901), arranged by Wilhelm Troschel (1823–1887) with Polish translation by Jan Chęciński (1826–1874), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Giuseppe Verdi - Macbeth Si colmi il calice 28 MP sheet music (Warsaw G. Sennewald 1849, Polona Mus.II.22.521 Cim.)",
+			"description_en": "1849 Warsaw 27.9-megapixel early Polish vocal-piano sheet music title page of \"Macbeth. No. 1, Si colmi il calice\" by Giuseppe Verdi (1813–1901), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 36,
+			"stem": "Giuseppe Verdi - Nieszpory sycylijskie I vespri siciliani sheet music (Warsaw G. Sennewald ca. 1865, Polona BJ Muz. 9285 III 41)",
+			"description_en": "Ca. 1865 Warsaw Polish-edition vocal sheet music title page of \"Nieszpory sycylijskie : romans\" (I vespri siciliani) by Giuseppe Verdi (1813–1901), arranged by Wilhelm Troschel (1823–1887) and published by Gustaw Sennewald; Jagiellonian Library.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 37,
+			"stem": "Vincenzo Bellini - Lunatyczka La sonnambula 25 MP sheet music (Warsaw G. Sennewald ca. 1880, Polona Mus.III.147.745)",
+			"description_en": "Ca. 1880 Warsaw 25.1-megapixel Polish-edition vocal sheet music title page of \"Lunatyczka : romans\" (La sonnambula) by Vincenzo Bellini (1801–1835), arranged by Wilhelm Troschel (1823–1887) and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		}
+	]
+}
