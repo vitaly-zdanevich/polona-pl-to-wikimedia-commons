@@ -1,0 +1,309 @@
+{
+	"batch": 175,
+	"summary_title": "Add Polona Batch 175 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution public-domain scans from Polona.pl: three 1516-1541 Renaissance prints (1516 Krakow Jan Haller Cicero Paradoxa, 1540 Wroclaw Andrzej Winkler Michele Verino & Joachim Sterck van Ringelbergh in BJ, 1541 Basel Robert Winter Aristotle Sententiae), four 1602-1688 historic maps highlighted by 188 MP 1688 Peter Willer Dantzig in plano anno 1687 (7.2x higher resolution than existing Commons scan), 187 MP 1681 hand-colored Jonas Scultetus Silesiae Ducatus, 182 MP 1680 Isaac Massa Moscoviae pars australis, and 1602 Antwerp Ortelius/Coignet Prussia, three 1778-1857 prints (55 MP Antoni Oleszczynski Tadeusz Czacki medal plate & 1833 Lew Sapieha, plus 1778 Jean-Pierre Norblin profile etching), five 1876-1890 archival photographs (58 MP Jozef Sebald photograph of architect Zygmunt Hendel's Tenczyn Castle restoration section, 33 MP Konrad Brandel Adwokat po sprawie after Franciszek Kostrzewski & 29 MP Karol Swiacki, Karl Anderson Karolina Pisarska, Melecjusz Dutkiewicz Ludwik Wodzicki), three 1872-1873 Wikidata-linked Klosy issues, and five 1818-1880 scores (1848 Jozef Stefani illustrated Polka druciarzy, 1841 Jozef Damse Trilby, Stephen Heller Aux manes de Chopin Op. 71 in BJ, 1839 Jozef Wladyslaw Krogulski Quatuor Op. 2 in BJ, and 1818 Franciszek Ksawery Oginski Trois polonaises in BJ).",
+	"creator_death_years": {
+		"Verino, Michele (1469-1487)Ringelbergh, Joachim Sterck van (ok. 1499-ok. 1531)": 1531,
+		"Massa, Isaac (1586-1643). Autor": 1643,
+		"Willer, Peter (czynny 1651-1700). Autor": 1700,
+		"Scultetus, Jonas (1603-1664)": 1664,
+		"Oleszczyński, Antoni (1794-1879). Rytownik": 1879,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Norblin, Jan Piotr (1745-1830)": 1830,
+		"Sebald, Józef (1853-1931)": 1931,
+		"Anderson Karl Karlovič (?-1888)": 1888,
+		"Dutkiewicz, Melecjusz (1836-1897)": 1897,
+		"Brandel, Konrad (1838-1920). Fotografie": 1920,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Damse, Józef (1789-1852)": 1852,
+		"Heller, Stephen (1813-1888)": 1888,
+		"Krogulski, Józef Władysław (1815-1842)": 1842,
+		"Ogiński, Franciszek Ksawery (1801-1837)": 1837
+	},
+	"items": [
+		{
+			"seq": 3,
+			"stem": "Aristotle - Aristotelis et philosophorum sententiae Renaissance title page (Basel Robert Winter 1541, Polona SD Z.A.5 adl.)",
+			"description_en": "1541 Basel Renaissance title page of \"Aristotelis et philosophorum complurium aliorum sententiae omnes\" (works of Aristotle, 384–322 BCE), printed in the officina of Robert Winter in September 1541; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Aristotle",
+				"National Library of Poland"
+			],
+			"author_override": "Aristotle (384–322 BCE)",
+			"date_override": "1541-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Cicero - Paradoxa Graecis early Polish Renaissance title page (Krakow Jan Haller 1516, Polona SD XVI.Qu.215)",
+			"description_en": "1516 Kraków early Renaissance title page of \"M.T.C. Paradoxa Graecis\" by Roman statesman Marcus Tullius Cicero (106–43 BCE), printed by Jan Haller on 20 May 1516; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"Cicero",
+				"National Library of Poland"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BCE)",
+			"date_override": "1516-05-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Michele Verino and Joachim Sterck van Ringelbergh - Disticha de moribus Renaissance title page (Wroclaw Andrzej Winkler 1540, Polona BJ St. Dr. Cim. 1124)",
+			"description_en": "1540 Wrocław 10.1-megapixel Renaissance title page of \"Michaelis Verini Hispani Poetae Ac Iuvenis doctiss. Disticha de moribus\" with appended maxims by Michele Verino (1469–1487) and Joachim Sterck van Ringelbergh (ca. 1499–ca. 1531), printed by Andrzej Winkler; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"Joachim Sterck van Ringelbergh"
+			],
+			"author_override": "Michele Verino (1469–1487) and Joachim Sterck van Ringelbergh (ca. 1499–ca. 1531)",
+			"date_override": "1540"
+		},
+		{
+			"seq": 8,
+			"stem": "Isaac Massa - Moscoviae pars australis 182 MP map (Oxford Janssonius-Waesberge and Moses Pitt 1680, Polona ZZK 7 891)",
+			"description_en": "1680 Oxford 181.5-megapixel copperplate map \"Moscoviae pars australis\" by Dutch traveler and cartographer Isaac Massa (1586–1643), published by Johannes Janssonius van Waesberge and Moses Pitt; National Library of Poland.",
+			"categories": [
+				"Isaac Massa",
+				"Old maps of Russia",
+				"Old maps of Ukraine",
+				"National Library of Poland"
+			],
+			"date_override": "1680"
+		},
+		{
+			"seq": 10,
+			"stem": "Peter Willer - Dantzig in plano anno 1687 188 MP Gdansk city plan (Amsterdam and Gdansk 1688, Polona ZZK 1 192)",
+			"description_en": "1688 188.4-megapixel large-format engraved city plan \"Dantzig in plano : anno 1687\" of Gdańsk with fortifications and street grid by Peter Willer (fl. 1651–1700), published for Reinhold Curicke's chronicle of Danzig; National Library of Poland.",
+			"categories": [
+				"Peter Willer",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"date_override": "1688"
+		},
+		{
+			"seq": 12,
+			"stem": "Jonas Scultetus - Silesiae Ducatus accurata et vera delineatio 187 MP hand-colored map (Oxford Janssonius-Waesberge and Moses Pitt 1681, Polona ZZK 8 588)",
+			"description_en": "1681 Oxford 187.3-megapixel hand-colored copperplate map \"Silesiae Ducatus accurata et vera delineatio\" by Silesian cartographer Jonas Scultetus (1603–1664), published by Johannes Janssonius van Waesberge, Moses Pitt, and Steven Swart; National Library of Poland.",
+			"categories": [
+				"Jonas Scultetus",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"date_override": "1681"
+		},
+		{
+			"seq": 13,
+			"stem": "Abraham Ortelius and Michel Coignet - Prussia miniature atlas map (Antwerp Jan van Keerberghen 1602, Polona ZZK 1 029)",
+			"description_en": "1602 Antwerp 13.7-megapixel copperplate map \"Prussia\" from the Epitome of Abraham Ortelius (1527–1598) with text by Michel Coignet (1549–1623), engraved by Ambrose and Ferdinand Arsenius and published by Jan van Keerberghen; National Library of Poland.",
+			"categories": [
+				"Abraham Ortelius",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"author_override": "Abraham Ortelius (1527–1598) and Michel Coignet (1549–1623)",
+			"date_override": "1602",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski - Tadeusz Czacki commemorative medals 55 MP engraving (1857, Polona G.87 Sz.)",
+			"description_en": "1857 54.5-megapixel copperplate engraving \"Memoriae posteritates Thadaeum Czacki grati cives Volhyniae produnt\" depicting commemorative medals of Polish historian and Krzemieniec Lyceum founder Tadeusz Czacki by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Tadeusz Czacki",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1857"
+		},
+		{
+			"seq": 22,
+			"stem": "Antoni Oleszczynski - Lew Sapieha portrait engraving (1832-1833, Polona G.13977)",
+			"description_en": "1832–1833 copperplate portrait engraving \"Leo Sapieha\" depicting Grand Chancellor and Great Hetman of Lithuania Lew Sapieha by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Lew Sapieha",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 23,
+			"stem": "Jean-Pierre Norblin - Male head in left profile etching (1778, Polona G.67030)",
+			"description_en": "1778 etching \"Głowa męska profilem w lewo\" (Male head in left profile) by French-Polish painter and printmaker Jean-Pierre Norblin de La Gourdaine (1745–1830); National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1778"
+		},
+		{
+			"seq": 25,
+			"stem": "Jozef Sebald after Zygmunt Hendel - Tenczyn Castle restoration architectural section 58 MP photograph (Krakow ca. 1890, Polona F.3475 IVA)",
+			"description_en": "Ca. 1890 Kraków 57.7-megapixel archival photograph by Józef Sebald (1853–1931) reproducing architect Zygmunt Hendel's (1862–1929) architectural cross-section restoration project for Tenczyn Castle in Rudno; National Library of Poland.",
+			"categories": [
+				"Józef Sebald",
+				"Tenczyn Castle",
+				"1890s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 26,
+			"stem": "Karl Anderson - Karolina Pisarska portrait photograph (Saint Petersburg ca. 1880, Polona F.32807)",
+			"description_en": "Ca. 1880 Saint Petersburg studio portrait photograph of Karolina Pisarska by Russian imperial court photographer Karl Karlovich Anderson (d. 1888); National Library of Poland.",
+			"categories": [
+				"1880s portrait photographs of women",
+				"Saint Petersburg",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Melecjusz Dutkiewicz - Ludwik Wodzicki portrait photograph (Warsaw ca. 1880, Polona F.113780)",
+			"description_en": "Ca. 1880 studio portrait photograph of Galician politician and Marshal of the Diet of Galicia Count Ludwik Wodzicki by Melecjusz Dutkiewicz (1836–1897); National Library of Poland.",
+			"categories": [
+				"Melecjusz Dutkiewicz",
+				"Ludwik Wodzicki",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Konrad Brandel - Karol Swiacki 29 MP portrait photograph (Warsaw 1876, Polona F.33922 W)",
+			"description_en": "1876 Warsaw 28.7-megapixel studio portrait photograph of Karol Świacki by Polish photographer Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 29,
+			"stem": "Konrad Brandel after Franciszek Kostrzewski - Adwokat po sprawie 33 MP photograph (Warsaw Altenberg and Robitschek 1876, Polona F.57002 G)",
+			"description_en": "1876 Warsaw 33.4-megapixel albumen art reproduction photograph \"Adwokat po sprawie\" (The Lawyer after the Trial) by Konrad Brandel (1838–1920) after a satirical genre drawing by Franciszek Kostrzewski (1826–1911), published by Altenberg i Robitschek; National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy t. 17, nr 432 (9 October 1873) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "9 October 1873 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 17, no. 432), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1873-10-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy t. 14, nr 344 (1 February 1872) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "1 February 1872 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 14, no. 344), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1872 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1872-02-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy t. 17, nr 426 (28 August 1873) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "28 August 1873 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 17, no. 426), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1873-08-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Stefani - Polka druciarzy z baletu Panorama Warszawy illustrated sheet music (Warsaw G. Sennewald 1848, Polona Mus.III.80.780 Cim)",
+			"description_en": "1848 Warsaw lithographed illustrated piano sheet music title page of \"Polka druciarzy : z baletu Panorama Warszawy\" by Polish composer Józef Stefani (1800–1876), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Damse - Spiewka przy kolowrotku z komedyo opery Trilby 28 MP sheet music (Warsaw I. Klukowski 1841, Polona Mus.II.22.514 Cim.)",
+			"description_en": "1841 Warsaw 27.8-megapixel sheet music title page of \"Śpiewka przy kołowrotku z komedyo opery Trilby\" by Polish composer Józef Damse (1789–1852), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 36,
+			"stem": "Stephen Heller - Aux manes de Chopin Op. 71 sheet music (Paris C. Joubert ca. 1880, Polona BJ Muz. 6128 IV)",
+			"description_en": "Ca. 1880 Paris piano sheet music title page of \"Aux mânes de Chopin : élégie et marche funèbre, Op. 71\" by Hungarian composer Stephen Heller (1813–1888), published by C. Joubert / Brandus et Cie; Jagiellonian Library.",
+			"categories": [
+				"Stephen Heller",
+				"Frédéric Chopin",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Jozef Wladyslaw Krogulski - Quatuor Op. 2 dedicated to Joseph Elsner sheet music (Leipzig F. Hofmeister 1839, Polona BJ Muz. 12286 III)",
+			"description_en": "1839 Leipzig chamber sheet music title page of \"Quatuor pour le pianoforte, violon, alto et violoncelle, Oe. 2\" dedicated to Józef Elsner by Polish composer Józef Władysław Krogulski (1815–1842), published by Friedrich Hofmeister; Jagiellonian Library.",
+			"categories": [
+				"Józef Władysław Krogulski",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 39,
+			"stem": "Franciszek Ksawery Oginski - Trois polonaises dedicated to Michal Kleofas Oginski sheet music (Warsaw F. Klukowski 1818, Polona BJ Muz. 6088 IV)",
+			"description_en": "1818 Warsaw early piano sheet music title page of \"Trois polonaises : pour le forte-piano\" dedicated to Prince Michał Kleofas Ogiński by Franciszek Ksawery Ogiński (1801–1837), published by F. Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1818"
+		}
+	]
+}
