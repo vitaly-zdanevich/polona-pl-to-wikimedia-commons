@@ -1,0 +1,430 @@
+{
+	"batch": 167,
+	"summary_title": "Add Polona Batch 167 manifest and receipts",
+	"summary_body": "Adds 32 curated full-resolution public-domain scans from Polona.pl (approaching 4,500 live audited Wikimedia Commons files!): four 1521-1587 Renaissance prints highlighted by 1521 Krakow Jan Haller 18 MP color Maciej z Miechowa Descriptio Sarmatiarum Asianae et Europianae woodcut title page, 1554 Venice Aldine Press Giovita Ravizza De numero oratorio, 1573 Paris Federic Morel Jacob von Falckenburg De Polonia (Jagiellonian Library), and 1587 Wroclaw nuptial print, seven 57-90 MP historic maps (1699 77 MP Caspar Merian Siege of Stavyshche 1664, 1628 90 MP & 1552 57 MP & 1558 71 MP Sebastian Munster Poland/Hungary/Germany woodcut maps, 1729 65 MP Philipp Cluver Poland & Lithuania, and 1652 76-79 MP Merian & Martin Zeiller Pillau & Prussia), eight 9-135 MP drawings and prints (135 MP Jazet after Carle Vernet oriental horsemen, 105 MP Kajetan Kielisinski archaeological weaponry watercolor, 21 MP Kielisinski after Jerzy Glogowski Pinczow Castle Gate watercolor, Kielisinski Balthasar Behem Codex & Jerzy Samuel Bandtkie portraits, and three Juste-Francois Boucher neoclassical prints including 63 MP sarcophagus design), two 110 MP Carlo Naya Venetian Master photographs (Giovanni Bellini & Bonifacio de' Pitati), four 1881-1883 Wikidata-linked Tygodnik Illustrowany issues, and seven 1822-1883 scores by Heinrich Lichner (incl. illustrated Figurinen Op. 57 & 1864 Breslau Rondo Capriccioso Op. 1), Stanislaw Mirecki, and Jozef Stefani.",
+	"creator_death_years": {
+		"Maciej z Miechowa (ok. 1457-1523)": 1523,
+		"Ravizza, Giovita (1476-1553)": 1553,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Boucher, Juste-François (1736-1782). Rytownik": 1782,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Mirecki, Stanisław (1828-1900)": 1900,
+		"Lichner, Heinrich (1829-1898)": 1898,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Maciej z Miechowa - Descriptio Sarmatiarum Asianae et Europianae 18 MP woodcut title page (Krakow Jan Haller 1521, Polona SD XVI.Qu.92)",
+			"description_en": "1521 Kraków 18.1-megapixel Renaissance title page with battle woodcut border of \"Descriptio Sarmatiarum Asianae et Europianae et eorum, quae in eis continentur\" by Polish scholar, physician, and historian Maciej z Miechowa (Miechowita, ca. 1457–1523), printed by Jan Haller; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland",
+				"Maciej Miechowita",
+				"National Library of Poland"
+			],
+			"date_override": "1521"
+		},
+		{
+			"seq": 2,
+			"stem": "Carmina cum solenni votorum nuncupatione nuptial print for Tobias Fischer (Wroclaw Johann Scharffenberg Heirs 1587, Polona SD XVI.Qu.2746 adl.)",
+			"description_en": "1587 Wrocław Renaissance nuptial poetry title page \"Carmina cum solenni votorum nuncupatione\" celebrating the wedding of physician Tobias Fischer and Ludmilla, printed by the Heirs of Johann Scharffenberg on 22 September 1587; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (printed by Heirs of Johann Scharffenberg, 1587)",
+			"date_override": "1587-09-22",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Jacob von Falckenburg - De Polonia in Henrici Valois electionem title page (Paris Federic Morel 1573, Polona BJ St. Dr. Cim. 690)",
+			"description_en": "1573 Paris 10.8-megapixel Renaissance Latin title page of \"De Polonia\" celebrating the election of Henry of Valois to the Polish throne, by German neo-Latin poet Jacob von Falckenburg (fl. 1573–1590), printed by Fédéric Morel; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from France"
+			],
+			"author_override": "Jacob von Falckenburg (fl. 1573–1590)",
+			"date_override": "1573",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Giovita Ravizza Iovita Rapicius - De numero oratorio Aldine Press title page (Venice Paolo Manuzio 1554, Polona SD XVI.F.2984 adl.)",
+			"description_en": "1554 Venice 9.6-megapixel Aldine Press folio title page with the anchor-and-dolphin printer's device for \"Iovitae Rapicii Brixiani de numero oratorio libri quinque\" dedicated to Cardinal Reginald Pole by Italian humanist Giovita Ravizza (1476–1553), printed by Paolo Manuzio (1512–1574); National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Aldus Manutius",
+				"Paolo Manuzio",
+				"National Library of Poland"
+			],
+			"date_override": "1554"
+		},
+		{
+			"seq": 5,
+			"stem": "Caspar Merian - Siege of Stavyshche 1664 Belagerte Statt Stawischze 77 MP engraving (Frankfurt am Main 1699, Polona ZZK 18 653)",
+			"description_en": "1699 Frankfurt am Main 77.1-megapixel copperplate siege plan \"Eigentliche Abbildung der belägerten Stadt Stawischze\" depicting Polish Hetman Stefan Czarniecki's 1664 siege of Stavyshche, engraved by Caspar Merian (1627–1686) for Matthäus Merian's Heirs; National Library of Poland.",
+			"categories": [
+				"Caspar Merian",
+				"Matthäus Merian",
+				"17th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Caspar Merian (1627–1686)",
+			"date_override": "1699",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Sebastian Munster - Landtafel des Ungerlands Polands Reussen Littaw 90 MP woodcut map (Basel Henricpetri 1628, Polona ZZK 14 642)",
+			"description_en": "1628 Basel 89.5-megapixel Cosmographia woodcut map \"Landtafel des Ungerlands, Polands, Reussen, Littaw, Walachey und Bulgarey\" by Sebastian Münster (1488–1552), printed by the Henricpetri press; National Library of Poland.",
+			"categories": [
+				"Sebastian Münster",
+				"Maps by Sebastian Münster",
+				"17th-century maps of Poland",
+				"Old maps of Poland",
+				"Old maps of Hungary",
+				"National Library of Poland"
+			],
+			"author_override": "Sebastian Münster (1488–1552)",
+			"date_override": "1628",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Sebastian Munster - Germanicae Nationis Descriptio 57 MP woodcut map (Basel Heinrich Petri 1552, Polona ZZK 10 159)",
+			"description_en": "1552 Basel 56.7-megapixel Renaissance woodcut map \"Germanicae Nationis Descriptio\" by German cosmographer Sebastian Münster (1488–1552), published by Heinrich Petri; National Library of Poland.",
+			"categories": [
+				"Sebastian Münster",
+				"Maps by Sebastian Münster",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Sebastian Münster (1488–1552)",
+			"date_override": "1552",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Sebastian Munster - Nuoua descrizzione della Polonia et dell Ungaria 71 MP Italian woodcut map (Basel Heinrich Petri 1558, Polona ZZK 14 641)",
+			"description_en": "1558 Basel 70.5-megapixel Italian-edition Cosmographia woodcut map \"Nuoua descrizzione della Polonia, & dell'Ungaria\" by Sebastian Münster (1488–1552), published by Heinrich Petri; National Library of Poland.",
+			"categories": [
+				"Sebastian Münster",
+				"Maps by Sebastian Münster",
+				"16th-century maps of Poland",
+				"Old maps of Poland",
+				"Old maps of Hungary",
+				"National Library of Poland"
+			],
+			"author_override": "Sebastian Münster (1488–1552)",
+			"date_override": "1558",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Philipp Cluver - Veteris et novae Regni Poloniae Magnique Ducatus Lithuaniae 65 MP map (Amsterdam Pieter de Coup 1729, Polona ZZK 14 655)",
+			"description_en": "1729 Amsterdam 64.7-megapixel copperplate map \"Veteris et novae Regni Poloniae Magnique Ducatus cum suis palatinatibus ac confiniis descriptio\" after Philipp Clüver (1580–1622), published by Pieter de Coup (1684–1731); National Library of Poland.",
+			"categories": [
+				"Philipp Clüver",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "After Philipp Clüver (1580–1622), published by Pieter de Coup (1684–1731)",
+			"date_override": "1729",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Matthaus Merian Heirs and Martin Zeiller - Pillav Pillau Baltiysk 76 MP bird s-eye view (Frankfurt am Main 1652, Polona ZZK 7 051)",
+			"description_en": "1652 Frankfurt am Main 76.2-megapixel copperplate bird's-eye view \"Pillav\" showing the Vistula Spit fortress and strait of Pillau (modern Baltiysk), from Martin Zeiller (1589–1661) and Matthäus Merian Heirs' \"Topographia Electoratus Brandenburgici et Ducatus Pomeraniae\"; National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Martin Zeiller",
+				"Old maps of Prussia",
+				"Baltiysk",
+				"National Library of Poland"
+			],
+			"author_override": "Matthäus Merian Heirs and Martin Zeiller (1589–1661)",
+			"date_override": "1652",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Matthaus Merian Heirs and Martin Zeiller - Prussiae nova tabula 79 MP map (Frankfurt am Main 1652, Polona ZZK 4 375)",
+			"description_en": "1652 Frankfurt am Main 78.9-megapixel copperplate map \"Prussiae nova tabula\" from Martin Zeiller (1589–1661) and Matthäus Merian Heirs' \"Topographia Electoratus Brandenburgici et Ducatus Pomeraniae\"; National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Martin Zeiller",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"author_override": "Matthäus Merian Heirs and Martin Zeiller (1589–1661)",
+			"date_override": "1652",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Kajetan Wincenty Kielisinski - Bearded bell-founder after Balthasar Behem Codex 28 MP etching (before 1849, Polona G.22859 I)",
+			"description_en": "Pre-1849 27.6-megapixel etching of a bearded man copied from the \"Bell-Founders\" (Ludwisarze) miniature of the 1505 Balthasar Behem Codex by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1849"
+		},
+		{
+			"seq": 14,
+			"stem": "Juste-Francois Boucher - Neoclassical arabesque panel G.31919 engraving (Paris Chereau before 1782, Polona G.31919 WAF.338)",
+			"description_en": "Pre-1782 Paris 17.5-megapixel neoclassical ornament engraving from the \"Arabesques\" series (plate G.31919) by French architect and engraver Juste-François Boucher (1736–1782), published by Jacques-François Chéreau; National Library of Poland.",
+			"categories": [
+				"Ornament prints",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1782"
+		},
+		{
+			"seq": 15,
+			"stem": "Juste-Francois Boucher - Neoclassical arabesque urn panel G.31914 engraving (Paris Chereau before 1782, Polona G.31914 WAF.338)",
+			"description_en": "Pre-1782 Paris 18.8-megapixel neoclassical ornament engraving from the \"Arabesques\" series (plate G.31914) by French architect and engraver Juste-François Boucher (1736–1782), published by Jacques-François Chéreau; National Library of Poland.",
+			"categories": [
+				"Ornament prints",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1782"
+		},
+		{
+			"seq": 16,
+			"stem": "Kajetan Wincenty Kielisinski after Jerzy Glogowski - Brama zamku Pinczowskiego Gate of Pinczow Castle watercolor drawing (1834-1839, Polona R.126 I)",
+			"description_en": "1834–1839 20.8-megapixel hand-tinted architectural drawing \"Brama zamku Pińczowskiego\" (Gate of Pińczów Castle) by Kajetan Wincenty Kielisiński (1808–1849) after Jerzy Głogowski (1777–1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jerzy Głogowski",
+				"Pińczów",
+				"19th-century drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1839"
+		},
+		{
+			"seq": 17,
+			"stem": "Jean-Pierre-Marie Jazet after Carle Vernet - Chevaux et Cavaliers Orientaux 135 MP aquatint (before 1845, Polona WAF.436)",
+			"description_en": "Pre-1845 135.4-megapixel equestrian aquatint \"Chevaux et Cavaliers Orientaux\" engraved by Jean-Pierre-Marie Jazet (1788–1871) after Carle Vernet (1758–1836); National Library of Poland.",
+			"categories": [
+				"Carle Vernet",
+				"Jean-Pierre Marie Jazet",
+				"Horses in art",
+				"Aquatint",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "Jean-Pierre-Marie Jazet (1788–1871) after Carle Vernet (1758–1836)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Juste-Francois Boucher - Neoclassical sarcophagus and obelisk monument design 63 MP engraving (1755-1768, Polona G.31972 WAF.342)",
+			"description_en": "1755–1768 62.9-megapixel neoclassical architectural engraving depicting a monumental sarcophagus, garlands, and obelisk by French architect Juste-François Boucher (1736–1782); National Library of Poland.",
+			"categories": [
+				"Architectural drawings",
+				"Sarcophagi",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1768"
+		},
+		{
+			"seq": 19,
+			"stem": "Kajetan Wincenty Kielisinski - Ancient weaponry excavated near Wielka Kamionka 105 MP watercolor drawing (1839-1849, Polona R.132 I)",
+			"description_en": "1839–1849 105.0-megapixel archaeological watercolor drawing \"Szczątki Starożytnego Uzbrojenia i różne żelaziwo znalezione [...] w lesie pod wsią Wielką Kamionką\" by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1849"
+		},
+		{
+			"seq": 20,
+			"stem": "Kajetan Wincenty Kielisinski - Portrait of historian Jerzy Samuel Bandtkie etching (1826-1850, Polona G.5971)",
+			"description_en": "1826–1850 8.7-megapixel etched portrait of Polish bibliographer, linguist, and historian Jerzy Samuel Bandtkie (1768–1835) by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jerzy Samuel Bandtkie",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 21,
+			"stem": "Carlo Naya - Giovanni Bellini San Giobbe Altarpiece Venice 110 MP albumen photograph (before 1882, Polona F.18030 AFF.IV-4)",
+			"description_en": "Pre-1882 109.7-megapixel albumen photograph reproducing Giovanni Bellini's \"Madonna and Child Enthroned with Saints\" (San Giobbe Altarpiece) in Venice by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Bellini",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 22,
+			"stem": "Carlo Naya - Bonifacio de Pitati Adoration of the Magi detail 110 MP albumen photograph (before 1882, Polona F.18044 AFF.IV-4)",
+			"description_en": "Pre-1882 110.0-megapixel albumen photograph reproducing a detail of Bonifacio de' Pitati's \"Adoration of the Magi\" in Venice by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Bonifacio de' Pitati",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 23,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 11 No. 270 (26 February 1881, Warsaw Jozef Unger, Polona mf. 33421)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 3, Vol. 11, No. 270 (26 February 1881), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany editorial board (Warsaw, 1881)",
+			"date_override": "1881-02-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 11 No. 280 (7 May 1881, Warsaw Jozef Unger, Polona mf. 33421)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 3, Vol. 11, No. 280 (7 May 1881), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany editorial board (Warsaw, 1881)",
+			"date_override": "1881-05-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 1 No. 12 (24 March 1883, Warsaw Raphael 400th anniversary, Polona mf. 33539)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 1, No. 12 (24 March 1883), commemorating the 400th birth anniversary of Raphael (1483–1883); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Raphael",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany editorial board (Warsaw, 1883)",
+			"date_override": "1883-03-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 2 No. 32 (11 August 1883, Warsaw street scene, Polona mf. 33540)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 2, No. 32 (11 August 1883), depicting a summer street scene on Widok Street in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany editorial board (Warsaw, 1883)",
+			"date_override": "1883-08-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Stanislaw Mirecki after Giuseppe Apolloni - Meste d incerto reggio from L Ebreo Op. 5 sheet music title (Milan Casa Ricordi ca. 1856, Polona BJ Muz. 13980 III)",
+			"description_en": "Ca. 1856 Milan 13.9-megapixel engraved title page of \"'Meste d'incerto reggio' Romanza nell'Opera L'Ebreo del Maestro Apolloni : Op. 5\" transcribed for piano by Stanisław Mirecki (1828–1900) after Giuseppe Apolloni (1822–1889), published by Casa Ricordi; Jagiellonian Library.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanislaw Mirecki - Trois pieces de salon Op. 21 No. 3 Tristesse de Campana sheet music title (Krakow J. Wildt ca. 1876, Polona BJ Muz. 13776 III 3)",
+			"description_en": "Ca. 1876 Kraków 14.0-megapixel printed score title page of \"Trois pièces de salon : pour le piano : op. 21. No. 3, Tristesse de Campana\" by Polish composer Stanisław Mirecki (1828–1900), published by Juliusz Wildt; Jagiellonian Library.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 29,
+			"stem": "Heinrich Lichner - Polonaise in G major Melodische Tonstucke sheet music title (Berlin and New York Ries and Erler 1883, Polona Mus.III.66.726)",
+			"description_en": "1883 Berlin & New York 24.0-megapixel printed title page of \"Polonaise : G-dur\" in the series \"Melodische Tonstücke für das Pianoforte\" by German composer Heinrich Lichner (1829–1898), published by Ries & Erler / G. Schirmer; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1883"
+		},
+		{
+			"seq": 30,
+			"stem": "Heinrich Lichner - Rondo Capriccioso Op. 1 for pianoforte sheet music title (Breslau C. F. Hientzsch 1864, Polona Mus.III.143.086)",
+			"description_en": "1864 Breslau (Wrocław) 23.7-megapixel ornamental lithograph title page of \"Rondo Capriccioso : für Pianoforte : op. 1\" by Silesian German composer Heinrich Lichner (1829–1898), published by C. F. Hientzsch; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 31,
+			"stem": "Heinrich Lichner - Le chamois mazourka de salon Op. 12 sheet music title (Breslau C. F. Hientzsch 1864, Polona Mus.III.143.094)",
+			"description_en": "1864 Breslau (Wrocław) 23.9-megapixel ornamental lithograph title page of \"Le chamois : mazourka de salon pour piano : oeuvre 12\" by German composer Heinrich Lichner (1829–1898), published by C. F. Hientzsch; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 32,
+			"stem": "Heinrich Lichner - Figurinen leichte und melodische Tanzweisen Op. 57 No. 1 illustrated sheet music cover (Warsaw J. Muller ca. 1870, Polona Mus.III.70.492 1)",
+			"description_en": "Ca. 1870 Warsaw 11.5-megapixel illustrated lithograph title page of \"'Figurinen' : leichte und melodische Tanzweisen : für das Pianoforte : op. 57. No. 1, Polonaise\" by Silesian German composer Heinrich Lichner (1829–1898), published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Stefani - Polonaise pour le piano-forte dedicated to Lse Dmuszewska sheet music title (Warsaw F. Klukowski 1822, Polona BJ Muz. 6093 IV)",
+			"description_en": "1822 Warsaw 15.9-megapixel engraved title page of \"Polonaise : pour le piano-forte composée et dédiée à Mademoiselle Lse Dmuszewska\" by Polish composer Józef Stefani (1800–1876), published by Franciszek Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1822"
+		}
+	]
+}
