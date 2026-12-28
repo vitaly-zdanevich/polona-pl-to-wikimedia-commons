@@ -1,0 +1,335 @@
+{
+	"batch": 159,
+	"summary_title": "Add Polona Batch 159 manifest and receipts",
+	"summary_body": "Includes four 1590-1650 early philosophical and academic treatises (1590 Neustadt Fortunatus Crellius Isagoge Logica in Jagiellonian Library, 1622 Wittenberg Johann Muller, 1636 Gdansk Georg Martini, 1650 Rostock Samuel Forberger), three 40-70 MP maps and atlases (1817 Edinburgh Aaron Arrowsmith Prussia, 1847 Paris 70 MP Ambroise Tardieu Atlas universel title in BJ, 1866 Paris 66 MP Auguste Henri Dufour Vistula to Pregel), six 6-71 MP architectural drawings and Old Master portraits (three 40-71 MP 1778 Vincenzo Brenna villa plans & rear elevation, 1796 Stanislaw Kostka Potocki villa plans, pre-1700 58 MP Gerard Edelinck after Andrzej Stech portrait of Gdansk physician Christophorus Gottwaldt, ca. 1678 Edelinck Nicolas Le Fevre), seven verso-verified archival photographs (1867 Charles Reutlinger Paris portrait of opera diva Adelina Patti & ca. 1865 Elzbieta Salkowska, 1877 53 MP Jan Mieczkowski portrait of Polish tenor Daniel Filleborn, 1873 Josef Lowy Vienna World's Fair Schwarzenberg Pavilion & 1868 Carlos de Vaux, and Ludwig Angerer Vienna portraits of Leon Mniszech & 1869 Archbishop of Athens / Apostolic Nuncio), and seven 1850-1880 scores by Antoni Katski (45 MP 1870 Warsaw La nuit au bord de la mer Op. 163, 29 MP Sur Mer Op. 56, Feuilles volantes Op. 139, Polka nationale), Muzio Clementi (ornamental Gradus ad Parnassum Vol. 3), Henri Cramer (26 MP Mendelssohn Wedding March paraphrase), and Joseph Ascher (29 MP Fanfare militaire Op. 40).",
+	"creator_death_years": {
+		"Müller, Johann (1598-1672)": 1672,
+		"Crell, Fortunatus (?-1605)": 1605,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Potocki, Stanisław Kostka (1755-1821)": 1821,
+		"Edelinck, Gérard (1640-1707)": 1707,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Löwy, Josef (1834-1902)": 1902,
+		"Reutlinger, Carl (1816-1888)": 1888,
+		"Kątski, Antoni (1817-1889)": 1899,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Cramer, Henri (1818-1877)": 1877,
+		"Ascher, Joseph (1829-1869)": 1869,
+		"Clementi, Muzio (1752-1832)": 1832
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Muller and Georg Schroer - Disputatio politica de nobilibus thematibus practicis title page (Wittenberg 1622, Polona mf. B3992)",
+			"description_en": "May 1622 Wittenberg academic political disputation title page chaired by Johann Müller (1598–1672) with Silesian respondent Georg Schröer, printed by Christian Tham; National Library of Poland.",
+			"categories": [
+				"1622 books",
+				"National Library of Poland"
+			],
+			"date_override": "1622-05"
+		},
+		{
+			"seq": 2,
+			"stem": "Georg Martini and Piotr Lossius - Disputatio X ethica de virtutibus homiliticis Gdansk Gymnasium title page (Gdansk Georg Rhete 1636, Polona mf. B6199)",
+			"description_en": "Pre-August 1636 Gdańsk Academic Gymnasium ethical disputation title page by Georg Martini under professor Piotr Lossius (1588–1639), printed by Georg Rhete; National Library of Poland.",
+			"categories": [
+				"1636 books",
+				"National Library of Poland"
+			],
+			"author_override": "Georg Martini (fl. 1636), praeses Piotr Lossius",
+			"date_override": "1636",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Fortunatus Crellius - Isagoge Logica in duas partes distributa 3rd edition title page (Neustadt Matthaus Harnisch 1590, Polona BJ Bien. B. IX. 15 b)",
+			"description_en": "1590 Neustadt an der Haardt 3rd edition Renaissance logic textbook title page with printer's emblem of \"Fortunati Crellii Isagoge Logica\" by German logician Fortunatus Crellius (d. 1605), printed by Matthäus Harnisch; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1590 books",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1590"
+		},
+		{
+			"seq": 4,
+			"stem": "Samuel Forberger and Michael Watson - Disputatio politica theses Aristotelicas de societatibus title page (Rostock Johann Richel 1650, Polona mf. B4692)",
+			"description_en": "April 1650 Rostock political philosophy disputation title page defended by Samuel Forberger under Michael Watson (1623–1665), printed by Johann Richel; National Library of Poland.",
+			"categories": [
+				"1650 books",
+				"National Library of Poland"
+			],
+			"author_override": "Samuel Forberger (fl. 1650), praeses Michael Watson",
+			"date_override": "1650-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Aaron Arrowsmith - Prussia engraved map 40 MP (Edinburgh Archibald Constable 1817, Polona ZZK 22 900)",
+			"description_en": "1817 Edinburgh 39.7-megapixel engraved map \"Prussia\" depicting the Kingdom of Prussia after the Congress of Vienna, drawn by Aaron Arrowsmith (1750–1823), engraved by Sidney Hall, and published by A. Constable & Co.; National Library of Poland.",
+			"categories": [
+				"1817 maps",
+				"Aaron Arrowsmith",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"author_override": "Aaron Arrowsmith (1750–1823), engraved by Sidney Hall",
+			"date_override": "1817",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Ambroise Tardieu - Atlas universel de geographie ancienne et moderne 70 MP title page (Paris Furne 1847, Polona BJ Kartogr. 314 IV)",
+			"description_en": "1847 Paris 69.8-megapixel folio title page with terrestrial globe vignette of \"Atlas universel de géographie ancienne et moderne\" by French cartographer Ambroise Tardieu (1788–1841), published by Furne; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1847 maps",
+				"Ambroise Tardieu",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Ambroise Tardieu (1788–1841)",
+			"date_override": "1847",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Auguste Henri Dufour - Carte du pays compris entre la Vistule et la Pregel 66 MP map (Paris Lheureux 1866, Polona ZZK 26 521)",
+			"description_en": "1866 Paris 66.3-megapixel engraved historical campaign map \"Carte du pays compris entre la Vistule et la Prégel\" covering East Prussia and Warmia between the Vistula and Pregolya rivers for Adolphe Thiers's history, drawn by Auguste Henri Dufour (1798–1865); National Library of Poland.",
+			"categories": [
+				"1866 maps",
+				"Auguste Henri Dufour",
+				"Old maps of Prussia",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Auguste Henri Dufour (1798–1865) and Thunot Duvotenay (1796–1875)",
+			"date_override": "1866",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Vincenzo Brenna and Giuseppe Mannocchi - Floor plan of neoclassical villa dining room 40 MP architectural drawing (1777-1778, Polona R.5007)",
+			"description_en": "1777–1778 40.2-megapixel neoclassical architectural ink-and-wash floor plan of an apsidal colonnaded dining room wing by Vincenzo Brenna (1745–1820) and Giuseppe Mannocchi; National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 16,
+			"stem": "Vincenzo Brenna - Rear facade elevation of neoclassical villa with central dome 71 MP architectural drawing (1777-1778, Polona R.5002)",
+			"description_en": "1777–1778 71.1-megapixel neoclassical architectural ink-and-wash rear elevation of a grand colonnaded villa crowned with a central dome, by Vincenzo Brenna (1745–1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 17,
+			"stem": "Stanislaw Kostka Potocki - Four-column portico villa dual floor plans drawing (1796, Polona R.4885)",
+			"description_en": "1796 neoclassical architectural sketch showing two rectangular floor plan variants for a four-column porticoed villa by Stanisław Kostka Potocki (1755–1821); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1796"
+		},
+		{
+			"seq": 18,
+			"stem": "Vincenzo Brenna - Complete ground floor plan of neoclassical courtyard villa 68 MP architectural drawing (1777-1778, Polona R.5000)",
+			"description_en": "1777–1778 67.9-megapixel neoclassical architectural ground plan of a grand rectangular villa with central courtyard and apsidal galleries, by Vincenzo Brenna (1745–1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 19,
+			"stem": "Gerard Edelinck after Andrzej Stech - Portrait of Gdansk physician and naturalist Christophorus Gottwaldt 58 MP engraving (before 1700, Polona G.30348 WAF.162)",
+			"description_en": "Pre-1700 58.0-megapixel Baroque copperplate portrait engraving \"Christophorus Gottvaldt M. D. Phys. Civ. Gedan.\" depicting Gdańsk physician and cabinet-of-curiosities collector Christoph Gottwaldt (1636–1700), engraved by Gérard Edelinck (1640–1707) after Gdańsk painter Andrzej Stech (1635–1697); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"17th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 20,
+			"stem": "Gerard Edelinck - Portrait of French scholar Nicolas Le Fevre engraving (ca. 1678, Polona G.1990)",
+			"description_en": "Ca. 1678 oval copperplate portrait engraving of French humanist scholar Nicolas Le Fèvre (1544–1612) by Flemish-French engraver Gérard Edelinck (1640–1707); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"17th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1678"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of Polish opera tenor Daniel Filleborn mounted on Goniec Teatralny 53 MP photograph (Warsaw 1877, Polona F.120159 IV A)",
+			"description_en": "Pre-June 1877 Warsaw 52.9-megapixel archival albumen portrait of Polish opera tenor Daniel Filleborn (1841–1904) photographed by Jan Mieczkowski (1830–1889) and mounted in an ornamental Goniec Teatralny frontispiece frame; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 23,
+			"stem": "Ludwig Angerer - Portrait of Polish aristocrat and painter Leon Mniszech cabinet photograph (Vienna 1870-1879, Polona F.15135 AFF.II-6)",
+			"description_en": "1870–1879 Vienna verso-verified albumen cabinet portrait of Polish count and painter Leon Mniszech by Imperial Court photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1879"
+		},
+		{
+			"seq": 24,
+			"stem": "Josef Lowy - Portrait of Carlos de Vaux archival carte-de-visite photograph (Vienna 1868, Polona F.15200)",
+			"description_en": "1868 Vienna verso-verified albumen carte-de-visite standing portrait of Carlos de Vaux in uniform by Austrian photographer Josef Löwy (1834–1902); National Library of Poland.",
+			"categories": [
+				"Josef Löwy",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 25,
+			"stem": "Josef Lowy - Vienna World's Fair 1873 Pavillon des Fursten Schwarzenberg archival photograph (Vienna 1873, Polona F.119880 AFF.III-150)",
+			"description_en": "1873 Vienna archival albumen photograph \"Weltausstellung 1873, Nr. 461: Pavillon des Fürsten Schwarzenberg\" documenting the Prince Schwarzenberg Pavilion at the 1873 Vienna World's Fair, by Josef Löwy (1834–1902); National Library of Poland.",
+			"categories": [
+				"Josef Löwy",
+				"1873 Vienna World's Fair",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig Angerer - Portrait of the Titular Archbishop of Athens and Apostolic Nuncio in Vienna photograph (Vienna 1869, Polona F.15181)",
+			"description_en": "1869 Vienna verso-verified albumen carte-de-visite full-length portrait of the Titular Archbishop of Athens and Apostolic Nuncio in Vienna (Mariano Falcinelli Antoniacci), photographed by Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 27,
+			"stem": "Charles Reutlinger - Portrait of opera soprano Adelina Patti archival carte-de-visite photograph (Paris 1867, Polona F.40755)",
+			"description_en": "1867 Paris verso-verified albumen carte-de-visite vignette portrait of famed Italian-born operatic soprano Adelina Patti (1843–1919) by Paris portrait photographer Charles Reutlinger (Carl Reutlinger, 1816–1888); National Library of Poland.",
+			"categories": [
+				"Charles Reutlinger",
+				"Adelina Patti",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 28,
+			"stem": "Charles Reutlinger - Portrait of Elzbieta Salkowska archival carte-de-visite photograph (Paris ca. 1865, Polona F.120041 W)",
+			"description_en": "Ca. 1865 Paris verso-verified albumen carte-de-visite vignette portrait of Elżbieta Sałkowska by Paris photographer Charles Reutlinger (1816–1888); National Library of Poland.",
+			"categories": [
+				"Charles Reutlinger",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Antoni Katski - Feuilles volantes pour le pianoforte Op. 139 No. 6 Je l'amais title page (Berlin Trautwein ca. 1850, Polona BJ Muz. 13906 III 6)",
+			"description_en": "Ca. 1850 Berlin ornamental lithographed sheet music title page of \"Feuilles volantes pour le pianoforte, op. 139, No. 6: Je l'amais\" by Polish pianist-composer Antoni Kątski (Antoine de Kontski, 1817–1899), published by T. Trautwein; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 32,
+			"stem": "Henri Cramer after Felix Mendelssohn - Paraphrase uber Mendelssohn's Hochzeitsmarsch 26 MP opening page (Warsaw Unger et Banarski 1874-1875, Polona Mus.III.143.064)",
+			"description_en": "1874–1875 Warsaw 26.4-megapixel engraved sheet music opening page of \"Paraphrase über Mendelssohn's Hochzeitsmarsch\" (Wedding March from A Midsummer Night's Dream) arranged for piano by Henri Cramer (1818–1877), published by Unger & Banarski; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1874-1875"
+		},
+		{
+			"seq": 33,
+			"stem": "Joseph Ascher - Fanfare militaire en forme de marche Op. 40 29 MP title page (Paris Henry Lemoine ca. 1860, Polona Mus.III.97.222)",
+			"description_en": "Ca. 1860 Paris 28.8-megapixel engraved title page of \"Fanfare militaire en forme de marche pour piano, op. 40\" by Joseph Ascher (1829–1869), published by Henry Lemoine; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 34,
+			"stem": "Antoni Katski - Sur Mer Meditation pour piano Op. 56 29 MP illustrated title page (Berlin Bote & Bock 1852-1859, Polona Mus.III.66.760)",
+			"description_en": "1852–1859 Berlin 29.1-megapixel maritime-illustrated lithographed title page of \"Sur Mer : méditation pour piano, oeuv. 56\" by Antoni Kątski (1817–1899), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 35,
+			"stem": "Antoni Katski - La nuit au bord de la mer Meditation Op. 163 45 MP opening piano score page (Warsaw J. Kaufmann 1870, Polona Mus.III.162.094 Cim.)",
+			"description_en": "1870 Warsaw 44.9-megapixel engraved sheet music opening page of \"La nuit au bord de la mer : méditation, op. 163\" by Antoni Kątski (1817–1899), published by Józef Kaufmann; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Muzio Clementi - Gradus ad Parnassum Vol. 3 ornamental classical title page (Leipzig C. F. Peters ca. 1880, Polona Mus.II.23.305)",
+			"description_en": "Ca. 1880 Leipzig ornamental classical lithographed title page of \"Gradus ad Parnassum ou l'art de jouer le Pianoforte, Vol. 3\" by Muzio Clementi (1752–1832), published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Muzio Clementi",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Antoni Katski - Polka nationale variee pour le piano title page (Berlin M. Bahn 1852-1859, Polona Mus.III.69.923)",
+			"description_en": "1852–1859 Berlin lithographed sheet music title page of \"Polka nationale variée pour le piano\" by Antoni Kątski (1817–1899), published by M. Bahn; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		}
+	]
+}
