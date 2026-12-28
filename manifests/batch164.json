@@ -1,0 +1,328 @@
+{
+	"batch": 164,
+	"summary_title": "Add Polona Batch 164 manifest and receipts",
+	"summary_body": "Adds 25 curated full-resolution public-domain scans from Polona.pl: four 1578-1626 Renaissance prints (1580 & 1578 Frankfurt/Oder Michael Haslob woodcut lyric poems, 1626 Frankfurt Jan Turnowski De aeterna Dei praedestinatione, and 1588 Torun 34 MP Andreas Cotenius nuptial verses in Czartoryski Library), three 60-192 MP landmark maps (192 MP 1600 Georg Braun & Frans Hogenberg Gdansk panorama, 149 MP 1807 Paris Mentelle & Chanlaire United States map, and 60 MP 1765 Louis Brion de La Tour Poland & Lithuania), five 1838-1850 etchings and lithographs (four Kajetan Kielisinski works including Batowski, Pawlikowski & Los bookplates, plus Adam Pilinski portrait of Tadeusz Czacki), six archival photographs (83 MP Ludwig Angerer Vienna reproduction of Siegmund l'Allemand's Battle of Custoza, ca. 1868 Ludwig Angerer portrait of Maria Potulicka & Jadwiga Husarzewska, three 70-71 MP Felix Bonfils albumen prints of Jerusalem Valley of Gehenna, Sea of Galilee & Hebron, and Giacomo Brogi Florence Lungarno degli Acciaiuoli), 1874 Wikidata-linked Wedrowiec No. 221, and six 1820-1870 scores by Jozef Damse (including illustrated ca. 1870 Wesele w Ojcowie with Karol Kurpinski), Emile Prudent, and Eugene Ketterer.",
+	"creator_death_years": {
+		"Haslob, Michael (1540-1589)": 1589,
+		"Turnowski, Jan": 1629,
+		"Braun, Georg (ca 1540-1622)": 1622,
+		"Brion de La Tour, Louis (czynny 1756-1803) Autor": 1803,
+		"Kielisiński, Kajetan Wincenty (1808-1849) Rytownik": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Piliński, Adam (1810-1887)": 1887,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Damse, Józef (1789-1852)": 1852,
+		"Prudent, Emile (1817-1863)": 1863,
+		"Ketterer, Eugène (1831-1870)": 1870
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Michael Haslob - De S. Spiritu Deo Opt. Max. duo carmina lyrica woodcut title page (Frankfurt an der Oder Andreas Eichorn 1580, Polona SD XVI.Qu.6227 adl.)",
+			"description_en": "1580 Frankfurt (Oder) Renaissance title page with emblematic woodcut medallion of \"De S. Spiritu Deo Opt. Max. duo carmina lyrica\" by German humanist poet Michael Haslob (1540–1589), printed by Andreas Eichorn; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1580"
+		},
+		{
+			"seq": 2,
+			"stem": "Jan Turnowski - De aeterna Dei praedestinatione assertio et confessio title page (Frankfurt Michael Koch 1626, Polona)",
+			"description_en": "1626 Frankfurt title page of \"Johan. Turnovi De aeterna Dei praedestinatione, P.P. assertio et confessio\" by Polish theologian, poet, and Senior of the Bohemian Brethren in Toruń Jan Turnowski (1567–1629), printed by Michael Koch; National Library of Poland.",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1626"
+		},
+		{
+			"seq": 6,
+			"stem": "Michael Haslob - Honori Henrici Anselmi baronis a Promnitz title page (Frankfurt an der Oder Johann Eichorn 1578, Polona SD XVI.Qu.6229 adl.)",
+			"description_en": "1578 Frankfurt (Oder) Renaissance title page with ornamental woodcut vignette of \"Honori, illustris et generosi [...] Henrici Anselmi, baronis a Promnitz\" by German humanist poet Michael Haslob (1540–1589), printed by Johann Eichorn; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1578"
+		},
+		{
+			"seq": 7,
+			"stem": "Carmina in honorem Andreae Gretschii 34 MP nuptial print (Torun Andreas Cotenius 1588, Polona Czartoryski 72 III Cim)",
+			"description_en": "1588 Toruń 34.4-megapixel Renaissance nuptial poetry title page \"Carmina in honorem [...] Andreae Gretschii Junioris\" with contributions by Ulryk Schober (1559–1598), Franciszek Tidicaeus (1554–1617), and Kasper Friese (ca. 1551–1623), printed by Andrzej Koteniusz; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"author_override": "Ulryk Schober (1559–1598), Franciszek Tidicaeus (1554–1617), Kasper Friese (ca. 1551–1623) et al.",
+			"date_override": "1588",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Georg Braun and Frans Hogenberg - Gdansk Danzig 16th-century 192 MP panoramic view (Cologne 1600, Polona ZZK 0.35)",
+			"description_en": "1600 191.6-megapixel engraved panoramic view of Gdańsk (Danzig) with foreground figures from \"Civitates orbis terrarum\" by Georg Braun (1541–1622) and Frans Hogenberg (1535–1590); National Library of Poland.",
+			"categories": [
+				"Georg Braun",
+				"Frans Hogenberg",
+				"17th-century maps of Poland",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"date_override": "1600"
+		},
+		{
+			"seq": 14,
+			"stem": "Louis Brion de La Tour - Etats de Pologne et de Lithuanie 60 MP map (Paris Desnos 1765, Polona ZZK 54 275 A)",
+			"description_en": "1765 Paris 59.6-megapixel hand-colored copperplate map \"Etats de Pologne et de Lithuanie : divisés en leurs provinces et palatinats\" by Louis Brion de La Tour (1743–1803), published by Louis Charles Desnos (1725–1805); National Library of Poland.",
+			"categories": [
+				"Louis Brion de La Tour",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1765"
+		},
+		{
+			"seq": 15,
+			"stem": "Edme Mentelle and Pierre-Gregoire Chanlaire - Carte generale des Etats Unis de l Amerique Septentrionale 149 MP map (Paris 1807, Polona ZZK 5 047)",
+			"description_en": "1807 Paris 148.7-megapixel copperplate map \"Carte générale des Etats Unis de l'Amérique Septentrionale\" by French geographers Edme Mentelle (1730–1815) and Pierre-Grégoire Chanlaire (1758–1817), engraved by Antoine-François Tardieu (1757–1822); National Library of Poland.",
+			"categories": [
+				"Edme Mentelle",
+				"Antoine-François Tardieu",
+				"Old maps of the United States",
+				"National Library of Poland"
+			],
+			"author_override": "Edme Mentelle (1730–1815) and Pierre-Grégoire Chanlaire (1758–1817), engraved by Antoine-François Tardieu (1757–1822)",
+			"date_override": "1807",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris for Aleksander Konstanty Batowski collection etching (1850, Polona E.19)",
+			"description_en": "1850 19.4-megapixel etched heraldic bookplate \"Ze zbioru Alex. Konst. Batowskiego\" by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 17,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris for Gwalbert Pawlikowski library E.450 etching (1834-1839, Polona E.450)",
+			"description_en": "1834–1839 19.5-megapixel etched architectural bookplate \"Z biblioteki Gwalberta Pawlikowskiego\" (plate E.450) by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1839"
+		},
+		{
+			"seq": 18,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris for Count Ignacy Los library etching (1826-1850, Polona E.337)",
+			"description_en": "1826–1850 19.5-megapixel etched heraldic bookplate \"Z biblioteki Ignacego hr. Łosia\" by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 21,
+			"stem": "Kajetan Wincenty Kielisinski - Woman in a fur-collared cloak etching (7 July 1841, Polona G.1654 Sz.)",
+			"description_en": "1841 9.6-megapixel genre etching of a woman wearing a fur-collared cloak by Polish printmaker Kajetan Wincenty Kielisiński (1808–1849), dated 7 July 1841; National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841-07-07"
+		},
+		{
+			"seq": 22,
+			"stem": "Adam Pilinski - Tadeusz Czacki 1765-1813 lithograph portrait (1837-1838, Polona G.5816)",
+			"description_en": "1837–1838 4.5-megapixel lithograph portrait \"Thadé Czacki 1765–1813\" of Polish historian and educator Tadeusz Czacki by Adam Piliński (1810–1887); National Library of Poland.",
+			"categories": [
+				"Adam Piliński",
+				"Tadeusz Czacki",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1838"
+		},
+		{
+			"seq": 25,
+			"stem": "Ludwig Angerer - Photographic reproduction of Siegmund l Allemand Der Siegestag von Custozza 83 MP albumen print (Vienna before 1879, Polona F.22367 IV A)",
+			"description_en": "Pre-1879 Vienna 82.9-megapixel albumen photograph reproducing Austrian battle painter Siegmund l'Allemand's (1840–1910) painting \"Der Siegestag von Custozza\" (Battle of Custoza, 1866) by imperial photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"Battle of Custoza (1866)",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig Angerer - Studio portrait of Maria Potulicka nee Husarzewska and Jadwiga Husarzewska (Vienna ca. 1868, Polona F.13900)",
+			"description_en": "Ca. 1868 Vienna studio carte-de-visite double portrait of Maria Potulicka née Husarzewska and Jadwiga Husarzewska by Austrian imperial photographer Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 27,
+			"stem": "Felix Bonfils - Jerusalem jardin de roi vallee de Gehenne 71 MP albumen print (ca. 1870, Polona F.20320 AFF.III-54)",
+			"description_en": "Ca. 1870 71.2-megapixel albumen print \"Jérusalem, jardin de roi, Rois XX-4, vallée de Gehenne, Palestine\" showing the Hinnom/Kidron junction below Jerusalem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Felix Bonfils - Mer de Galilee Sea of Galilee Palestine 70 MP albumen print (ca. 1875, Polona F.20361 AFF.III-54)",
+			"description_en": "Ca. 1875 70.0-megapixel albumen print \"Mer de Gallilée, Palestine\" showing the shore of the Sea of Galilee and Tiberias by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Sea of Galilee",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Felix Bonfils - Vue generale de Hebron Palestine 71 MP albumen print (ca. 1870, Polona F.20343 AFF.III-54)",
+			"description_en": "Ca. 1870 71.2-megapixel albumen print \"Vue générale de Hébron, Palestine\" showing a panoramic view of Hebron and surrounding olive groves by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Hebron",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Giacomo Brogi - Lungarno degli Acciaiuoli Florence photograph (ca. 1865, Polona F.80718 W)",
+			"description_en": "Ca. 1865 Florence studio photograph \"Firenze, Lung' Arno Acciajoli\" showing the Arno riverfront palaces by Italian photographer Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Lungarno degli Acciaiuoli",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Wedrowiec Series 2 Vol. 9 No. 221 (14 March 1874, Warsaw Jozef Unger, Polona mf. 31313)",
+			"description_en": "Front page of Polish illustrated geographical and cultural weekly \"Wędrowiec\", Series 2, Vol. 9, No. 221 (14 March 1874), featuring a portrait of Louis de Rouvroy, duc de Saint-Simon, published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1874-03-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Damse - Mazurek ze spiewu pani Campi sheet music title (Warsaw Letronne ca. 1820, Polona BJ Muz. 1177 III)",
+			"description_en": "Ca. 1820 Warsaw 8.9-megapixel lithographed score title page of \"Mazurek : ze śpiewu pani Campi\" for pianoforte by Polish composer Józef Damse (1789–1852), printed by Ludwik Letronne; Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Damse - Polski taniec for pianoforte sheet music title (Warsaw Fr. Klukowski 1825, Polona Mus.II.28.885 Cim.)",
+			"description_en": "1825 Warsaw 11.4-megapixel engraved score title page of \"Polski taniec\" for pianoforte by Polish composer Józef Damse (1789–1852), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 34,
+			"stem": "Karol Kurpinski and Jozef Damse - Wesele w Ojcowie illustrated ballet score cover (Warsaw Julian Muller ca. 1870, Polona BJ Muz. 1096 III)",
+			"description_en": "Ca. 1870 Warsaw 13.3-megapixel illustrated lithograph score title page of the Polish national ballet \"Wesele w Ojcowie\" composed by Karol Kurpiński (1785–1857) and Józef Damse (1789–1852), arranged by Romuald Zientarski (1829–1874), published by Julian Müller; Jagiellonian Library.",
+			"categories": [
+				"Karol Kurpiński",
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Emile Prudent - 6 etudes de genre Op. 16 No. 5 Ballade piano sheet music title (Mainz B. Schott ca. 1850, Polona Mus.III.127.136 5 Cim.)",
+			"description_en": "Ca. 1850 Mainz 23.6-megapixel engraved title page of \"6 études de genre : pour le piano : op. 16. No. 5, Ballade\" by French pianist-composer Émile Prudent (1817–1863), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Émile Prudent",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 36,
+			"stem": "Eugene Ketterer - Oh dites lui Op. 66 romance favorite de Tamberlick illustrated score title (Warsaw ca. 1870, Polona Mus.III.153.990)",
+			"description_en": "Ca. 1870 Warsaw 26.6-megapixel botanical lithograph title page of \"Oh! dites lui = (O! powiedz mu) : romance favorite de Tamberlick : op. 66\" for piano by French composer Eugène Ketterer (1831–1870); National Library of Poland.",
+			"categories": [
+				"Eugène Ketterer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 38,
+			"stem": "Jozef Damse - Mazur in D major for pianoforte printed score (Warsaw ca. 1835, Polona Mus.II.17.874 Cim.)",
+			"description_en": "Ca. 1835 Warsaw 31.1-megapixel engraved piano score of \"Mazur\" in D major by Polish composer Józef Damse (1789–1852); National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		}
+	]
+}
