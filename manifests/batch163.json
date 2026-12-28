@@ -1,0 +1,420 @@
+{
+	"batch": 163,
+	"summary_title": "Add Polona Batch 163 manifest and receipts",
+	"summary_body": "Adds 32 curated full-resolution public-domain scans from Polona.pl: three 1550-1647 landmark Renaissance and Scientific Revolution prints highlighted by 1647 Gdansk 51 MP Johannes Hevelius Selenographia sive Lunae descriptio (Jagiellonian Library), ca. 1550 Krakow Pietro Illicino Carmina printed by Widow of Florian Ungler, and 1567 Basel Johann Oporinus Gregory of Nazianzus Greek-Latin poems, five 14-139 MP historic maps (1552 66 MP & 1628 71 MP Sebastian Munster Silesia woodcut maps, 1616 Petrus Bertius Prussia, 1782 91 MP Antonio Zatta Munster & Osnabruck, and 1766 139 MP Louis Brion de La Tour Poland & Lithuania side-text edition), seven 5-142 MP prints (142 MP Jazet after Carle Vernet horses, 115 MP 1722 Wolfgang Philipp Kilian portrait of Friedrich Roth-Scholtz, 1837 Kajetan Kielisinski self-portrait after Rafal Hadziewicz, and four Kielisinski ex-libris bookplates for Dzieduszycki Museum & Gwalbert Pawlikowski), seven archival photographs (three 68-71 MP Felix Bonfils views of Kidron Valley, Smyrna & Grotto of the Agony in Jerusalem, two 26-27 MP ca. 1880 Josef Lowy Vienna Imperial Gallery photographs of Titian & Raphael, Charles Reutlinger Adelina Patti, and 1882 Victor Angerer Casimir de Vaux), four 1868-1869 Wikidata-linked Klosy issues, and six 1807-1875 scores by Daniel Steibelt, Jozef Damse (47 MP Taniec polski), Ferdinand Ries, Eugene Ketterer, and Stanislaw Mirecki.",
+	"creator_death_years": {
+		"Grzegorz z Nazjanzu (święty ; ok. 330-390)": 390,
+		"Illicino, Pietro (ca 1504-1582)": 1582,
+		"Heweliusz, Jan (1611-1687)": 1687,
+		"Münster, Sebastian (1488-1552)": 1552,
+		"Bertius, Petrus (1565-1629)": 1629,
+		"Brion de La Tour, Louis (1765?-1823). Autor": 1823,
+		"Kilian, Wolfgang Philipp (1654-1732) Rytownik": 1732,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849) Rytownik": 1849,
+		"Reutlinger, Carl (1816-1888). Fotografie": 1888,
+		"Löwy, Josef (1834-1902). Fotografie": 1902,
+		"Angerer, Victor (1839-1894)": 1894,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Steibelt, Daniel (1765-1823)": 1823,
+		"Damse, Józef (1789-1852)": 1852,
+		"Ries, Ferdinand (1784-1838)": 1838,
+		"Ketterer, Eugène (1831-1870)": 1870,
+		"Mirecki, Stanisław (1828-1900)": 1900
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Gregory of Nazianzus - Graeca quaedam et sancta Carmina translated by Jan Lang title page (Basel Johann Oporinus 1567, Polona SD XVI.O.4083)",
+			"description_en": "1567 Basel Renaissance title page of \"Divi Gregorii Nazanzeni episcopi theologi Graeca quaedam et sancta Carmina\" by Saint Gregory of Nazianzus (ca. 330–390) with Latin translation and poems by Silesian humanist Jan Lang (1503–1567), printed by Johann Oporinus; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Gregory of Nazianzus",
+				"National Library of Poland"
+			],
+			"date_override": "1567-03"
+		},
+		{
+			"seq": 2,
+			"stem": "Pietro Illicino - Carmina et praefationes aliquot woodcut title page (Krakow Widow of Florian Ungler ca. 1550, Polona SD XVI.O.1174 adl.)",
+			"description_en": "Ca. 1550 Kraków Renaissance title page of \"Petri Illicini iure consulti carmina et praefationes aliquot\" by Italian-born Kraków jurist and humanist Pietro Illicino (ca. 1504–1582), printed by Helena Unglerowa (Widow of Florian Ungler); National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1550"
+		},
+		{
+			"seq": 4,
+			"stem": "Johannes Hevelius - Selenographia sive Lunae descriptio 51 MP first edition title page (Gdansk Andreas Hunefeld 1647, Polona BJ St. Dr. 58567 III)",
+			"description_en": "1647 Gdańsk 51.3-megapixel first-edition red-and-black folio title page of \"Johannis Hevelii Selenographia: sive, Lunae descriptio\", the foundational lunar atlas by Polish-German astronomer Johannes Hevelius (1611–1687), printed by Andreas Hünefeld; Jagiellonian Library.",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"Johannes Hevelius",
+				"Selenographia"
+			],
+			"date_override": "1647"
+		},
+		{
+			"seq": 6,
+			"stem": "Sebastian Munster - Silesiae Descriptio XV Nova Tabula 66 MP woodcut map (Basel Heinrich Petri 1552, Polona ZZK 16 159)",
+			"description_en": "1552 Basel 65.5-megapixel Renaissance woodcut map \"Silesiae Descriptio XV Nova Tabula\" by German cosmographer Sebastian Münster (1488–1552), published by Heinrich Petri; National Library of Poland.",
+			"categories": [
+				"Sebastian Münster",
+				"Maps by Sebastian Münster",
+				"16th-century maps of Poland",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"date_override": "1552"
+		},
+		{
+			"seq": 7,
+			"stem": "Petrus Bertius - Prussia hand-colored copperplate miniature map (Amsterdam Jodocus Hondius 1616, Polona ZZK 1 027)",
+			"description_en": "1616 Amsterdam 14.1-megapixel hand-colored copperplate map \"Prussia\" by Flemish cartographer Petrus Bertius (1565–1629), published by Jodocus Hondius's workshop; National Library of Poland.",
+			"categories": [
+				"Petrus Bertius",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1616"
+		},
+		{
+			"seq": 11,
+			"stem": "Sebastian Munster - Schlesia nach aller Gelegenheit 71 MP woodcut map of Silesia (Basel Henricpetri 1628, Polona ZZK 14 755)",
+			"description_en": "1628 Basel 70.7-megapixel woodcut map \"Schlesia nach aller Gelegenheit in Stetten, Waessern und Bergen\" from Sebastian Münster's (1488–1552) \"Cosmographia\", printed by the Henricpetri press; National Library of Poland.",
+			"categories": [
+				"Sebastian Münster",
+				"Maps by Sebastian Münster",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"date_override": "1628"
+		},
+		{
+			"seq": 12,
+			"stem": "Antonio Zatta - I Vescovati di Munster e d Osnabruk con la Frisia Orientale 91 MP map (Venice 1782, Polona ZZK 22 722)",
+			"description_en": "1782 Venice 91.4-megapixel hand-colored copperplate map \"I Vescovati di Munster, e d'Osnabruk con la Frisia Orientale e le Contee d'Oldenburg, e Delmenhorst\" published by Antonio Zatta (1730–1804), engraved by Giovanni Zuliani and Giovanni Marco Pitteri; National Library of Poland.",
+			"categories": [
+				"Antonio Zatta",
+				"Old maps of Lower Saxony",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Antonio Zatta (1730–1804), engraved by Giovanni Zuliani (1730–ca. 1814) and Giovanni Marco Pitteri (1702–1786)",
+			"date_override": "1782",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Louis Brion de La Tour - Etats de Pologne et de Lithuanie side-text frame 139 MP map (Paris Desnos 1766, Polona ZZK 18 636)",
+			"description_en": "1766 Paris 138.6-megapixel hand-colored copperplate map with flanking engraved geographic descriptions \"Etats de Pologne et de Lithuanie : divisés par Palatinats et Provinces Ecclésiastiques\" by Louis Brion de La Tour, published by Louis Charles Desnos (1725–1805); National Library of Poland.",
+			"categories": [
+				"Louis Brion de La Tour",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1766"
+		},
+		{
+			"seq": 14,
+			"stem": "Wolfgang Philipp Kilian - Friedrich Roth-Scholtz Nuremberg bookseller 115 MP portrait engraving (1722, Polona G.30211 WAF.144)",
+			"description_en": "1722 114.8-megapixel copperplate portrait \"Fridericus Roth-Scholtz Herrnstadio Silesius Civis et Bibliopola Norimbergensis\" of Silesian-born Nuremberg publisher Friedrich Roth-Scholtz (1687–1736) by Augsburg engraver Wolfgang Philipp Kilian (1654–1732); National Library of Poland.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"Friedrich Roth-Scholtz",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1722"
+		},
+		{
+			"seq": 16,
+			"stem": "Jean-Pierre-Marie Jazet after Carle Vernet - Horses in a stable 142 MP aquatint (before 1845, Polona WAF.438)",
+			"description_en": "Pre-1845 142.1-megapixel equestrian aquatint showing two horses and a groom in a stable from \"Chevaux par Carle Vernet\", engraved by Jean-Pierre-Marie Jazet (1788–1871) after Carle Vernet (1758–1836); National Library of Poland.",
+			"categories": [
+				"Carle Vernet",
+				"Jean-Pierre Marie Jazet",
+				"Horses in art",
+				"Aquatint",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "Jean-Pierre-Marie Jazet (1788–1871) after Carle Vernet (1758–1836)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Kajetan Wincenty Kielisinski after Rafal Hadziewicz - Self-portrait etching (1837, Polona G.5850)",
+			"description_en": "1837 7.2-megapixel etched self-portrait of Polish printmaker Kajetan Wincenty Kielisiński (1808–1849) after a drawing by Rafał Hadziewicz (1803–1886); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1837"
+		},
+		{
+			"seq": 18,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris of the Dzieduszycki Museum Library in Lwow etching (1836, Polona E.17579 Kot.)",
+			"description_en": "1836 13.3-megapixel etched heraldic bookplate \"Z Biblioteki Muzeum im. Dzieduszyckich we Lwowie\" by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1836"
+		},
+		{
+			"seq": 19,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris for Gwalbert Pawlikowski map collection E.456 etching (before 1849, Polona E.456)",
+			"description_en": "Pre-1849 19.7-megapixel etched bookplate \"Zbiór map Gwalberta Pawlikowskiego\" (plate E.456) by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1849"
+		},
+		{
+			"seq": 20,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris for Gwalbert Pawlikowski map collection E.458 etching (before 1849, Polona E.458)",
+			"description_en": "Pre-1849 5.3-megapixel etched bookplate \"Zbiór map Gwalberta Pawlikowskiego\" (plate E.458) by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1849"
+		},
+		{
+			"seq": 21,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris for Gwalbert Pawlikowski collection E.459 etching (before 1849, Polona E.459)",
+			"description_en": "Pre-1849 7.0-megapixel etched heraldic bookplate \"Zbiór Gwal: Pawlikowskiego\" (plate E.459) by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1849"
+		},
+		{
+			"seq": 22,
+			"stem": "Charles Reutlinger - Vignette portrait of soprano Adelina Patti carte-de-visite (Paris ca. 1875, Polona F.6774)",
+			"description_en": "Ca. 1875 Paris carte-de-visite vignette portrait of opera soprano Adelina Patti (1843–1919) by Charles Reutlinger (1816–1888); National Library of Poland.",
+			"categories": [
+				"Charles Reutlinger",
+				"Adelina Patti",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 23,
+			"stem": "Josef Lowy - Titian Holy Family Imperial Picture Gallery Vienna 26 MP photograph (Vienna ca. 1880, Polona F.17534 AFF.III-38)",
+			"description_en": "Ca. 1880 Vienna 25.5-megapixel albumen photograph \"Kais. Gemälde-Galerie, Wien, 490, Tiziano : Die heilige Familie Kirchen Madonna\" reproducing Titian's painting by Austrian court photographer Josef Löwy (1834–1902); National Library of Poland.",
+			"categories": [
+				"Photographs by Josef Löwy",
+				"Titian",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 24,
+			"stem": "Josef Lowy - Raphael Madonna of the Meadow Imperial Picture Gallery Vienna 27 MP photograph (Vienna ca. 1880, Polona F.17587 AFF.III-38)",
+			"description_en": "Ca. 1880 Vienna 26.5-megapixel albumen photograph \"Kais. Gemälde-Galerie, Wien, 360, Raffaello Santi : Madonna im Grünen\" reproducing Raphael's painting by Josef Löwy (1834–1902); National Library of Poland.",
+			"categories": [
+				"Photographs by Josef Löwy",
+				"Raphael",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Victor Angerer - Full-length studio portrait of Casimir de Vaux (Vienna 1882, Polona F.17913 AFF.II-17)",
+			"description_en": "1882 Vienna studio portrait photograph of Casimir de Vaux by Austrian photographer Victor Angerer (1839–1894); National Library of Poland.",
+			"categories": [
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 26,
+			"stem": "Felix Bonfils - Vallee de Josaphat Kidron Valley Jerusalem 70 MP albumen print (ca. 1870, Polona F.20339 AFF.III-54)",
+			"description_en": "Ca. 1870 69.7-megapixel albumen print \"Vallée de Josaphat\" showing the Kidron Valley and ancient rock-cut tombs in Jerusalem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Wadi al-Nar",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Felix Bonfils - Smyrne vue generale Izmir 68 MP albumen print (ca. 1875, Polona F.20380 AFF.III-54)",
+			"description_en": "Ca. 1875 68.3-megapixel albumen print \"Smyrne, vue générale\" showing a panoramic view over Smyrna (İzmir) and its harbor by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"İzmir",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Felix Bonfils - Jerusalem grotte de l agonie Gethsemane 71 MP albumen print (ca. 1870, Polona F.20336 AFF.III-54)",
+			"description_en": "Ca. 1870 71.4-megapixel albumen print \"Jérusalem, grotte de l'agonie\" showing the interior of the Grotto of Gethsemane by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy Vol. 9 No. 229 (18 November 1869, Warsaw Salomon Lewental, Polona P.35004 A)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 9, No. 229 (18 November 1869), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1869-11-18",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 8 No. 198 (15 April 1869, Warsaw Salomon Lewental, Polona P.35004 A)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 8, No. 198 (15 April 1869), featuring a wood engraving after Artur Grottger, published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1869-04-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 7 No. 166 (3 September 1868, Warsaw Salomon Lewental, Polona mf.)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 7, No. 166 (3 September 1868), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1868-09-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 6 No. 150 (14 May 1868, Warsaw Salomon Lewental, Polona mf.)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 6, No. 150 (14 May 1868), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1868-05-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Daniel Steibelt - Sonate pour le fortepiano avec violon Op. 40 sheet music title (Leipzig A. Kuhnel 1807, Polona Mus.III.127.315 Cim.)",
+			"description_en": "1807 Leipzig 23.7-megapixel engraved title page of \"Sonate : pour le fortepiano avec accomp. de violon (ad libitum) : oeuvre 40\" by German composer Daniel Steibelt (1765–1823), published by A. Kühnel; National Library of Poland.",
+			"categories": [
+				"Daniel Steibelt",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1807"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Damse - Taniec polski Warsaw Carnival 47 MP sheet music title (Warsaw Fr. Klukowski ca. 1825, Polona Mus.II.28.852 Cim.)",
+			"description_en": "Ca. 1825 Warsaw 46.6-megapixel engraved score title page of \"Taniec polski : rozpoczynający pierwszą i ostatnią redutę teraźniejszego karnawału\" arranged for piano by Polish composer Józef Damse (1789–1852), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Damse - Polonez grany dnia 11 maja 1825 sheet music title (Warsaw F. Klukowski 1825, Polona BJ Muz. 7419 II)",
+			"description_en": "1825 Warsaw 11.7-megapixel engraved score title page of \"Polonez : grany dnia 11 maja r. 1825 w czasie benefisu Józefa Damse\" by Polish composer Józef Damse (1789–1852); Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 36,
+			"stem": "Ferdinand Ries - Quintetto Op. 107 for flute violin two violas and cello sheet music title (Paris Richault ca. 1825, Polona Mus.III.154.498)",
+			"description_en": "Ca. 1825 Paris 23.6-megapixel engraved title page of \"Quintetto : pour flûte, violon, deux altos & violoncelle : oeuv. 107\" by German composer Ferdinand Ries (1784–1838), published by Simon Richault; National Library of Poland.",
+			"categories": [
+				"Ferdinand Ries",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 37,
+			"stem": "Eugene Ketterer - L argentine fantaisie-mazurka Op. 21 sheet music title (Moscow W. Greiner ca. 1875, Polona Mus.III.152.421)",
+			"description_en": "Ca. 1875 Moscow 24.7-megapixel printed score title page of \"L'argentine : fantaisie-mazurka : op. 21\" by French pianist-composer Eugène Ketterer (1831–1870), published by W. Greiner; National Library of Poland.",
+			"categories": [
+				"Eugène Ketterer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 38,
+			"stem": "Stanislaw Mirecki - Arietta in chiave di sol on Metastasio text sheet music title (Milan Casa Ricordi 1854, Polona BJ Muz. 643 III)",
+			"description_en": "1854 Milan 13.3-megapixel ornamental lithograph score title page of \"Arietta in chiave di sol con accompagnamento di pianoforte\" by Polish composer Stanisław Mirecki (1828–1900) on lyrics by Pietro Metastasio (1698–1782), published by Casa Ricordi; Jagiellonian Library.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1854"
+		}
+	]
+}
