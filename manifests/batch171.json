@@ -1,0 +1,343 @@
+{
+	"batch": 171,
+	"summary_title": "Add Polona Batch 171 manifest and receipts",
+	"summary_body": "Crosses 4,600+ live audited Wikimedia Commons files! Adds 25 curated full-resolution public-domain scans from Polona.pl: six 1475-1579 incunabula and Renaissance prints (1475 Rome Ulrich Han Franciscus de Toleto incunabulum in BJ, 1505 Wittenberg Heinrich Fischer Aquilonipolensis, 1505 Erfurt Dominico Piccolomini woodcut title, 1517 Vienna Battista Mantovano, 1561 Krakow Lazarz Andrysowic Aurelio Lippo Brandolini, and 1579 Frankfurt/Oder Lorenz Heland), four 66-105 MP Friedrich Handtke & Daniel Gottlob Reymann topographic maps (105 MP Polaniec, 105 MP Lubeck, 73 MP Bruges, 66 MP Melun), five archival photographs (four 59-72 MP Felix Bonfils albumen prints of Jerusalem Western Wall, Holy Sepulchre interior, Jaffa from the sea & Baalbek Temple of Jupiter, plus Giacomo Brogi Loggia dei Lanzi Florence), four 1860-1867 Wikidata-linked Tygodnik Illustrowany issues, and six 1820-1887 scores highlighted by 1833 Leipzig first-edition Frederic Chopin Douze grandes etudes Op. 10 dedicated to Franz Liszt, ca. 1820 Offenbach Michal Kleofas Oginski Polonoise favorite, 1837 Warsaw Karol Kurpinski Robert Diabel Polonaise, Robert Schumann Werke Serie 5 ed. Clara Schumann, Emile Prudent, and Theodor Kullak.",
+	"creator_death_years": {
+		"Fischer, Heinrich (?-1514)": 1514,
+		"Toleto, Franciscus de (1423-1479)": 1479,
+		"Spagnoli, Giovanni Battista (1448-1516)": 1516,
+		"Brandolini, Aurelio Lippo (1454-1497)": 1497,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Chopin, Fryderyk (1810-1849) Kompozytor": 1849,
+		"Ogiński, Michał Kleofas (1765-1833)": 1833,
+		"Schumann, Robert (1810-1856). Kompozytor": 1856,
+		"Prudent, Emile (1817-1863)": 1863,
+		"Kullak, Theodor (1818-1882)": 1882,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Heinrich Fischer Aquilonipolensis - Carmen de arte metrica Wittenberg title page (Wittenberg Hermann Trebelius 1505, Polona SD XVI.Qu.722 adl.)",
+			"description_en": "1505 Wittenberg 17.1-megapixel early Renaissance title page of \"Carmen de arte metrica magistri Henrici Aquilonipolensis\" by German humanist Heinrich Fischer (d. 1514), printed by Hermann Trebelius (1475–1521); National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1505"
+		},
+		{
+			"seq": 2,
+			"stem": "Franciscus de Toleto - Oratio in funere Leonardi de Robore Roman incunabulum 19 MP leaf (Rome Ulrich Han 1475, Polona BJ St. Dr. Inc. 2648)",
+			"description_en": "1475 Rome 19.1-megapixel incunabulum leaf of \"Oratio in funere Leonardi de Robore\" (funeral oration for Leonardo della Rovere) by Bishop Franciscus de Toleto (1423–1479), printed by Ulrich Han; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1470s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy"
+			],
+			"date_override": "1475"
+		},
+		{
+			"seq": 3,
+			"stem": "Lorenz Heland - Elegiacum carmen de sanctis angelis title page (Frankfurt an der Oder Andreas Eichorn 1579, Polona SD XVI.Qu.6242 adl.)",
+			"description_en": "1579 Frankfurt (Oder) Renaissance title page of \"Elegiacum carmen de sanctis angelis, Dei ministris et hominum custodibus\" by Lorenz Heland (fl. 1579), printed by Andreas Eichorn; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Lorenz Heland (fl. 1579)",
+			"date_override": "1579",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Battista Mantovano Giovanni Battista Spagnoli - Contra poetas impudice loquentes carmen title page (Vienna Johann Singriener 1517, Polona SD XVI.Qu.6454 adl.)",
+			"description_en": "1517 Vienna Renaissance title page of \"Fratris Baptistae Mantuani [...] Contra poetas impudice loquentes carmen elegantissimum\" by Italian Carmelite poet Battista Mantovano (1448–1516), printed by Johann Singriener; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Baptista Mantuanus",
+				"National Library of Poland"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 6,
+			"stem": "Dominico Piccolomini - De laudibus liberalium disciplinarum oratio woodcut initial title page (Erfurt Wolfgang Schenck 1505, Polona SD Inc.Qu.71)",
+			"description_en": "1505 Erfurt early Renaissance title page with gothic woodcut initial for \"De laudibus liberalium disciplinarum oratio luculentissima\" by Dominico Piccolomini (fl. 1505), printed by Wolfgang Schenck (d. 1510); National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Dominico Piccolomini (fl. 1505)",
+			"date_override": "1505",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Aurelio Lippo Brandolini - Oratio de passione Domini edited by Jakub Gorski title page (Krakow Lazarz Andrysowic 1561, Polona SD XVI.O.961)",
+			"description_en": "1561 Kraków Renaissance title page with woodcut border of \"Aurelii Lippi Oratio de passione Domini\" by Florentine humanist Aurelio Lippo Brandolini (1454–1497), edited by Jakub Górski (1525–1585) with poems by Andrzej Krzycki and Sebastian z Felsztyna, printed by Łazarz Andrysowic; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"Andrzej Krzycki",
+				"National Library of Poland"
+			],
+			"date_override": "1561"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Polaniec Vistula region topographic map sheet 105 MP (Glogau C. Flemming ca. 1855, Polona ZZK S-5 353 A)",
+			"description_en": "Ca. 1855 Glogau 104.8-megapixel topographic map sheet \"Polaniec\" (Połaniec and Vistula Valley, southern Poland) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Old maps of Poland",
+				"Połaniec",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Lubeck Baltic coast topographic map sheet 105 MP (Glogau C. Flemming 1865-1870, Polona ZZK S-5 275 A)",
+			"description_en": "1865–1870 Glogau 104.9-megapixel topographic map sheet \"Lübeck\" (Lübeck Bay and Schleswig-Holstein) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Schleswig-Holstein",
+				"Lübeck",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Brugge Bruges Flanders topographic map sheet 73 MP (Glogau C. Flemming 1863-1868, Polona ZZK S-5 098 A)",
+			"description_en": "1863–1868 Glogau 72.8-megapixel topographic map sheet \"Brügge\" (Bruges, West Flanders, Belgium) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Belgium",
+				"Old maps of Belgium",
+				"Bruges",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Melun Ile-de-France topographic map sheet 66 MP (Glogau C. Flemming 1850, Polona ZZK S-5 434 A)",
+			"description_en": "1850 Glogau 65.6-megapixel topographic map sheet \"Melun\" (Seine-et-Marne / Fontainebleau, France) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of France",
+				"Old maps of France",
+				"Melun",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 20,
+			"stem": "Felix Bonfils - Interieur du Saint-Sepulcre XIV station Jerusalem 59 MP albumen print (ca. 1875, Polona F.22678 IV A)",
+			"description_en": "Ca. 1875 58.6-megapixel albumen print \"Intérieur du St. Sépulcre XIV station\" showing the interior tomb chamber of the Church of the Holy Sepulchre in Jerusalem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Holy Sepulchre",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 21,
+			"stem": "Felix Bonfils - Jerusalem Western Wall worshippers 71 MP albumen print (ca. 1870, Polona F.20342 AFF.III-54)",
+			"description_en": "Ca. 1870 70.7-megapixel albumen print \"Jérusalem, mur où les Juifs vont pleurer\" documenting worshippers at the Western Wall in Jerusalem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Western Wall",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 22,
+			"stem": "Felix Bonfils - Jaffa vue de la mer 72 MP albumen print (1867-1870, Polona F.20317 AFF.III-54)",
+			"description_en": "1867–1870 72.2-megapixel albumen print \"Jaffa, vue de la mer\" documenting the fortified harbor town of Jaffa from the Mediterranean by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jaffa",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 23,
+			"stem": "Felix Bonfils - Temple of Jupiter Baalbek exterior colonnade 70 MP albumen print (ca. 1875, Polona F.20367 AFF.III-54)",
+			"description_en": "Ca. 1875 69.6-megapixel albumen print \"Temple de Jupiter, Baalbek\" showing the surviving Roman Corinthian columns and pediment of Baalbek by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Giacomo Brogi - Loggia dei Lanzi Loggia dell Orcagna Florence photograph (ca. 1865, Polona F.80712 W)",
+			"description_en": "Ca. 1865 Florence studio albumen photograph \"Firenze, Loggia dell'Orgagna\" showing the sculptures and arches of the Loggia dei Lanzi by Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Loggia dei Lanzi",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Vol. 2 No. 60 (17 November 1860, Warsaw Jozef Unger, Polona mf. 32895)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 2, No. 60 (17 November 1860), featuring a portrait of composer Karol Kurpiński, published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Karol Kurpiński",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1860-11-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 73 (16 February 1861, Warsaw Jozef Unger, Polona)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 3, No. 73 (16 February 1861), featuring a portrait of Grand Hetman Krzysztof Radziwiłł, published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1861-02-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Vol. 16 No. 413 (24 August 1867, Warsaw Jozef Unger, Polona mf. 32460)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 16, No. 413 (24 August 1867), featuring a portrait of Karol Widmann, published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1867-08-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Vol. 16 No. 412 (17 August 1867, Warsaw Jozef Unger, Polona mf. 32460)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 16, No. 412 (17 August 1867), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1867-08-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Frederic Chopin - Douze grandes etudes Op. 10 Liv. 2 dedicated to Franz Liszt first German edition title (Leipzig Fr. Kistner 1833, Polona Mus.III.94.366)",
+			"description_en": "1833 Leipzig 23.2-megapixel first German edition title page of \"Douze grandes études pour le pianoforte : oeuvre 10. Liv. 2\" composed and dedicated \"à son ami F. Liszt\" by Frédéric Chopin (1810–1849), published by Friedrich Kistner; National Library of Poland.",
+			"categories": [
+				"Frédéric Chopin",
+				"Franz Liszt",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 33,
+			"stem": "Michal Kleofas Oginski - Polonoise favorite pour piano forte 26 MP sheet music title (Offenbach J. Andre ca. 1820, Polona Mus.III.128.820 Cim.)",
+			"description_en": "Ca. 1820 Offenbach 26.0-megapixel engraved score title page of \"Polonoise favorite pour piano forté\" by Polish composer and diplomat Michał Kleofas Ogiński (1765–1833), published by Johann André; National Library of Poland.",
+			"categories": [
+				"Michał Kleofas Ogiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 34,
+			"stem": "Robert Schumann - Werke Serie 5 Duos edited by Clara Schumann title page (Leipzig Breitkopf and Hartel 1880-1887, Polona Mus.III.82.712 5 3 Cim.)",
+			"description_en": "1880–1887 Leipzig printed title page of \"Robert Schumann's Werke. Serie 5, für Pianoforte und andere Instrumente, Band 3 : Duos\" by Robert Schumann (1810–1856), edited by Clara Schumann (1819–1896), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Clara Schumann",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1887"
+		},
+		{
+			"seq": 35,
+			"stem": "Emile Prudent after Gaetano Donizetti - Fantaisie sur Lucie de Lammermoor Op. 8 title (Mainz B. Schott ca. 1850, Polona Mus.III.127.135 Cim.)",
+			"description_en": "Ca. 1850 Mainz 23.8-megapixel engraved title page of \"Fantaisie sur Lucie de Lammermoor de Donizetti pour le piano : op. 8\" dedicated to Sigismond Thalberg by French composer Émile Prudent (1817–1863); National Library of Poland.",
+			"categories": [
+				"Émile Prudent",
+				"Gaetano Donizetti",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 36,
+			"stem": "Theodor Kullak after Giacomo Meyerbeer - Le Prophete Sept transcriptions de concert Op. 60 32 MP title (Leipzig Breitkopf and Hartel 1850, Polona Mus.III.146.260)",
+			"description_en": "1850 Leipzig 32.2-megapixel engraved title page of \"Le Prophète de G. Meyerbeer : sept transcriptions de concert pour le piano : op. 60\" by German pianist-composer Theodor Kullak (1818–1882), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Theodor Kullak",
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 37,
+			"stem": "Karol Kurpinski after Giacomo Meyerbeer - Polonez z tematow opery Robert Diabel green-ink title (Warsaw G. Sennewald ca. 1837, Polona BJ Muz. 18406 III)",
+			"description_en": "Ca. 1837 Warsaw 12.7-megapixel green-ink engraved title page of \"Polonez na pianoforte z tematów opery Robert Diabeł\" by Polish composer Karol Kurpiński (1785–1857) after Giacomo Meyerbeer, published by Gustaw Sennewald; Jagiellonian Library.",
+			"categories": [
+				"Karol Kurpiński",
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1837"
+		}
+	]
+}
