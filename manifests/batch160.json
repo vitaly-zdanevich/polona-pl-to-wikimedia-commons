@@ -1,0 +1,338 @@
+{
+	"batch": 160,
+	"summary_title": "Add Polona Batch 160 manifest and receipts",
+	"summary_body": "Includes three 1500-1589 incunabula and Renaissance prints (1500 Venice Rhetorica ad C. Herennium & Cicero De inventione incunabulum, 1574 Krakow Mateusz Siebeneicher Benedykt Herbest Arithmetica linearis, 1589 Heidelberg Fortunatus Crellius Institutio Logica in Jagiellonian Library), two 19th-c. French atlas titles (1863 Ambroise Tardieu / Vuillemin Atlas universel, 1822 Louis-Philippe de Segur / Pierre Antoine Tardieu Atlas pour l'histoire universelle), seven 6-94 MP Old Master engravings (1694 94 MP Gerard Edelinck after Andrzej Stech portrait of Gdansk consul Daniel Schrader, ca. 1700 66 MP Edelinck Marechal Antoine III de Gramont, 1646 36 MP Jeremias Falck after Adolf Boy Gdansk Royal Triumphal Arch for Queen Marie Louise Gonzaga, 1656 Falck Hamburg theologian Johannes Muller, 1594 23 MP Raphael Sadeler Saint Chariton in BJ, ca. 1582 Justus Sadeler Winter allegory, 1783 Daniel Chodowiecki), seven verso-verified archival photographs (70 MP Jericho and 59 MP Jordan River by Felix Bonfils, 1861-1865 Jan Mieczkowski Krakowskie Przedmiescie Street in Warsaw, ca. 1865 Ludwig Angerer portrait of playwright Jan Aleksander Fredro, Victor Angerer Mina de Vaux, Fritz Luckhardt & Ludwig Angerer Vienna portraits), two 1882 Wikidata-linked Klosy front pages incl. 25 MP color No. 879, and six 1840-1870 scores by Friedrich Burgmuller (29 MP Paris illustrated Les yeux bleus, 24 MP Warsaw La Traviata Valse), Julius Schulhoff (34 MP 1855 & 22 MP 1870 illustrated Kyiv/Dnipro Souvenir de Kieff Op. 39, 30 MP 2e Valse brillante Op. 20), and Joseph Ascher.",
+	"creator_death_years": {
+		"Crell, Fortunatus (?-1605)": 1605,
+		"Herbest, Benedykt (ca 1531-1598)": 1598,
+		"Ségur, Louis Philippe de (1753-1830). Autor": 1830,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Sadeler, Justus (1583?-1620). Rytownik": 1620,
+		"Sadeler, Raphael (1584-1632). Ryt": 1632,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Angerer, Victor (1839-1894)": 1894,
+		"Mieczkowski, Jan (1830-1889) Fotografie": 1889,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Luckhardt, Fritz (1843-1894)": 1894,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Ascher, Joseph (1829-1869)": 1869,
+		"Burgmüller, Friedrich (1806-1874)": 1874,
+		"Schulhoff, Julius (1825-1898)": 1898
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Fortunatus Crellius - Institutio Logica Renaissance woodcut device title page (Heidelberg 1589, Polona BJ Bien. B. IX. 15 a)",
+			"description_en": "1589 Heidelberg Renaissance title page with woodcut printer's device of \"Fortunati Crellii Institutio Logica\" by Fortunatus Crellius (d. 1605), printed by Abraham Smesmann; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1589 books",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1589"
+		},
+		{
+			"seq": 2,
+			"stem": "Pseudo-Cicero and Cicero - Rhetorica ad C. Herennium and De inventione incunabulum title page (Venice Filippo Pinzi 1500, Polona SD Inc.F.1111)",
+			"description_en": "12 September 1500 Venice folio incunabulum title page of \"Rhetorica ad C. Herennium\" and Cicero's \"De inventione\" with commentaries by Francesco Maturanzio and Antonio Mancinelli, printed by Filippo Pinzi; National Library of Poland.",
+			"categories": [
+				"1500 books",
+				"Incunabula",
+				"Rhetorica ad Herennium",
+				"Cicero",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (Pseudo-Cicero) and Marcus Tullius Cicero (106–43 BCE)",
+			"date_override": "1500-09-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Benedykt Herbest - Arithmetica linearis Polish Renaissance mathematics textbook title page (Krakow Mateusz Siebeneicher 1574, Polona mf. B1023)",
+			"description_en": "1574 Kraków Renaissance mathematics and prosody textbook title page of \"Benedicti Herbesti Neapolitani Arithmetica linearis\" by Polish humanist, pedagogue, and Jesuit Benedykt Herbest (ca. 1531–1598), printed by Mateusz Siebeneicher; National Library of Poland.",
+			"categories": [
+				"1574 books",
+				"Benedykt Herbest",
+				"National Library of Poland"
+			],
+			"date_override": "1574"
+		},
+		{
+			"seq": 8,
+			"stem": "Ambroise Tardieu and Alexandre Vuillemin - Atlas universel de geographie ancienne et moderne 29 MP title page (Paris Furne 1863, Polona Lublin A.17)",
+			"description_en": "1863 Paris 29.1-megapixel folio title page of \"Atlas universel de géographie ancienne et moderne\" by Ambroise Tardieu (1788–1841), revised by Alexandre Vuillemin and Théophile Lavallée, published by Furne et Cie; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1863 maps",
+				"Ambroise Tardieu",
+				"Alexandre Vuillemin"
+			],
+			"author_override": "Ambroise Tardieu (1788–1841) and Alexandre Vuillemin (1812–1886)",
+			"date_override": "1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Louis-Philippe de Segur and Pierre Antoine Tardieu - Atlas pour l'histoire universelle 32 MP title page (Paris Alexis Eymery 1822, Polona ZZK 0.1 044)",
+			"description_en": "1822 Paris 32.0-megapixel folio title page of \"Atlas pour l'histoire universelle : partie ancienne, romaine et du Bas-Empire\" by Louis-Philippe de Ségur (1753–1830) with maps engraved by Pierre Antoine Tardieu (1784–1869), published by Alexis Eymery; National Library of Poland.",
+			"categories": [
+				"1822 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 12,
+			"stem": "Jeremias Falck after Gerd Dittmers - Portrait of Hamburg theologian Johannes Muller engraving (1656, Polona G.68108)",
+			"description_en": "1656 Baroque copperplate portrait engraving of Hamburg Lutheran senior pastor Johannes Müller (1598–1672) by Gdańsk master engraver Jeremias Falck (ca. 1610–1677) after Gerd Dittmers; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"1656 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1656"
+		},
+		{
+			"seq": 13,
+			"stem": "Gerard Edelinck - Portrait of Marshal Antoine III de Gramont 66 MP copperplate engraving (ca. 1700, Polona G.24871 II)",
+			"description_en": "Ca. 1700 65.7-megapixel Baroque copperplate oval portrait engraving of French diplomat and Marshal of France Antoine III de Gramont (1604–1678) by Gérard Edelinck (1640–1707); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Antoine III de Gramont",
+				"17th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 14,
+			"stem": "Gerard Edelinck after Andrzej Stech - Portrait of Gdansk consul Daniel Schrader 94 MP engraving (1694, Polona G.25604 II)",
+			"description_en": "1694 94.0-megapixel Baroque copperplate portrait engraving of Gdańsk city councillor Daniel Schrader by Gérard Edelinck (1640–1707) after Gdańsk Baroque painter Andrzej Stech (1635–1697); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"1694 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1694"
+		},
+		{
+			"seq": 15,
+			"stem": "Justus Sadeler after Dirck Barendsz - Hyems Winter allegory of old man warming by fire engraving (ca. 1582, Polona G.58200)",
+			"description_en": "Ca. 1582 Flemish Mannerist allegorical engraving \"Hyems\" (Winter) depicting an elderly bearded man warming his hands beside a hearth with cats, by Justus Sadeler after Dirck Barendsz (1534–1592); National Library of Poland.",
+			"categories": [
+				"Justus Sadeler",
+				"16th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1582"
+		},
+		{
+			"seq": 16,
+			"stem": "Jeremias Falck after Adolf Boy - Gdansk Royal Triumphal Arch on Dluga Street for Queen Marie Louise Gonzaga 36 MP engraving (1646, Polona G.1516)",
+			"description_en": "1646 35.9-megapixel Baroque architectural copperplate engraving \"Arcus circa festivitatem Regiarum nuptiarum in medio Longae Plateae civitatis Gedanensis erectus\" depicting the festive triumphal arch erected on Długa Street in Gdańsk for the 1646 royal entry of Queen Marie Louise Gonzaga, engraved by Jeremias Falck (ca. 1610–1677) after Adolf Boy; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"1646 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1646"
+		},
+		{
+			"seq": 18,
+			"stem": "Raphael Sadeler after Marten de Vos - Saint Chariton the Confessor desert hermit 23 MP engraving (Munich 1594, Polona BJ Graf. I. 17501)",
+			"description_en": "1594 Munich 22.7-megapixel Flemish copperplate engraving depicting early Christian hermit Saint Chariton the Confessor from \"Solitudo sive vitae patrum eremicolarum\", engraved by Raphael Sadeler after Marten de Vos (1532–1603); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Raphael Sadeler",
+				"1594 prints",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1594"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg literary illustration engraving (1783, Polona G.1332 Sz.)",
+			"description_en": "1783 copperplate literary illustration engraving for Johann Gottwerth Müller's satirical novel \"Siegfried von Lindenberg\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1783 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 20,
+			"stem": "Victor Angerer - Seated portrait of Mina de Vaux archival cabinet photograph (Vienna ca. 1880, Polona F.17920 AFF.II-17)",
+			"description_en": "Ca. 1880 Vienna verso-verified albumen cabinet portrait of Mina de Vaux in formal evening gown by Austrian photographer Victor Angerer (1839–1894); National Library of Poland.",
+			"categories": [
+				"1880s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Krakowskie Przedmiescie Street in Warsaw archival photograph (1861-1865, Polona F.96111 W)",
+			"description_en": "1861–1865 Warsaw verso-verified albumen street photograph showing the historic townhouses and carriage traffic of Krakowskie Przedmieście in Warsaw, by Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1861-1865"
+		},
+		{
+			"seq": 22,
+			"stem": "Felix Bonfils - Panorama of Jericho and Judean Hills 70 MP archival photograph (ca. 1875, Polona F.20344 AFF.III-54)",
+			"description_en": "Ca. 1875 70.3-megapixel archival albumen panoramic photograph \"Jéricho\" looking across the oasis of Jericho toward the Judean hills, by French photographer Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jericho",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 23,
+			"stem": "Felix Bonfils - Course and ford of the Jordan River 59 MP archival photograph (ca. 1875, Polona F.22682 IV A)",
+			"description_en": "Ca. 1875 58.9-megapixel archival albumen photograph \"Cours et gué du Jourdain = Course and ford of the Jordan\" by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jordan River",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Fritz Luckhardt - Carte-de-visite male portrait from the Stadnicki circle photograph (Vienna ca. 1875, Polona F.15045)",
+			"description_en": "Ca. 1875 Vienna verso-verified albumen carte-de-visite male portrait from the Stadnicki family collection by court photographer Fritz Luckhardt (1843–1894); National Library of Poland.",
+			"categories": [
+				"Fritz Luckhardt",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Ludwig Angerer - Portrait of Polish playwright Jan Aleksander Fredro archival photograph (Vienna ca. 1865, Polona F.15052)",
+			"description_en": "Ca. 1865 Vienna verso-verified albumen carte-de-visite full-length portrait of Polish comedy dramatist Jan Aleksander Fredro (1829–1891, son of Aleksander Fredro) by Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"Jan Aleksander Fredro",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig Angerer - Carte-de-visite female portrait from the Stadnicki circle photograph (Vienna ca. 1870, Polona F.15047)",
+			"description_en": "Ca. 1870 Vienna verso-verified albumen carte-de-visite portrait of a lady in lace mantilla from the Stadnicki family collection by Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 34 No. 879 4 May 1882 25 MP color front page (Warsaw Salomon Lewental 1882, Polona P.35004 A-879)",
+			"description_en": "24.6-megapixel full-color front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 34, No. 879 (4 May 1882), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1882 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1882-05-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 35 No. 890 20 July 1882 front page (Warsaw Salomon Lewental 1882, Polona Klosy-1882-890)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 35, No. 890 (20 July 1882), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1882 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1882-07-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Joseph Ascher - Feuille d'album Mazurka elegante piano four hands 23 MP opening page (Mainz B. Schott 1863, Polona Mus.III.97.246)",
+			"description_en": "1863 Mainz 23.4-megapixel engraved sheet music opening page of \"Feuille d'album : mazurka élégante pour piano à 4 mains\" by Joseph Ascher (1829–1869), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 30,
+			"stem": "Friedrich Burgmuller - La Traviata Valse 24 MP Warsaw sheet music title page (Warsaw J. Muller ca. 1860, Polona Mus.III.110.043 Cim.)",
+			"description_en": "Ca. 1860 Warsaw 24.2-megapixel lithographed sheet music title page of \"La Traviata : Valse\" on Verdi's opera themes by Friedrich Burgmüller (1806–1874), published by J. Müller; National Library of Poland.",
+			"categories": [
+				"Friedrich Burgmüller",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Friedrich Burgmuller - Les yeux bleus Grande valse brillante 29 MP illustrated portrait cover (Paris Meissonnier et Heugel ca. 1840, Polona Mus.III.128.967 Cim.)",
+			"description_en": "Ca. 1840 Paris 29.1-megapixel lithographed illustrated portrait cover of \"Les yeux bleus : grande valse brillante sur la romance favorite d'Étienne Arnaud\" by Friedrich Burgmüller (1806–1874), published by A. Meissonnier et Heugel; National Library of Poland.",
+			"categories": [
+				"Friedrich Burgmüller",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 32,
+			"stem": "Julius Schulhoff - Souvenir de Kieff Mazurka Op. 39 34 MP first edition title page (Leipzig Bartholf Senff ca. 1855, Polona Mus.III.145.986)",
+			"description_en": "Ca. 1855 Leipzig 34.1-megapixel lithographed title page of \"Souvenir de Kieff : mazurka pour piano, op. 39\" (inspired by Kyiv) by Julius Schulhoff (1825–1898), published by Bartholf Senff; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 33,
+			"stem": "Julius Schulhoff - 2e Valse brillante pour le piano Op. 20 30 MP title page (Mainz B. Schott 1846-1847, Polona Mus.III.152.899)",
+			"description_en": "1846–1847 Mainz & Brussels 29.7-megapixel engraved sheet music title page of \"2e valse brillante pour le piano, op. 20\" by Julius Schulhoff (1825–1898), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846-1847"
+		},
+		{
+			"seq": 34,
+			"stem": "Julius Schulhoff - Souvenir de Kieff Mazurka Op. 39 22 MP illustrated Kyiv Dnipro panorama cover (Leipzig Bartholf Senff ca. 1870, Polona Mus.III.153.515)",
+			"description_en": "Ca. 1870 Leipzig 22.2-megapixel illustrated lithographed sheet music cover depicting a panoramic view of Kyiv and the Dnipro River for \"Souvenir de Kieff : mazurka pour piano, op. 39\" by Julius Schulhoff (1825–1898), published by Bartholf Senff; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		}
+	]
+}
