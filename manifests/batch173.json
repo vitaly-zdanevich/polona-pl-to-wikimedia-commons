@@ -1,0 +1,296 @@
+{
+	"batch": 173,
+	"summary_title": "Add Polona Batch 173 manifest and receipts",
+	"summary_body": "Reaches 4,650 live audited Wikimedia Commons files! Adds 22 curated full-resolution public-domain scans from Polona.pl: seven 1492-1600 incunabula and Renaissance prints highlighted by 1521 Krakow Hieronim Wietor 24 MP ornate woodcut Marco Antonio Sabellico De rerum & artium inventoribus (BJ), 1580 Krakow Jan Januszowski 27 MP Blazej Bazyli Goliniusz (BJ), 1562 Krakow Jan Dymitr Solikowski woodcut title, 1587 Stockholm Erik Sparre & Erik Brahe Polish royal election speech for Sigismund III Vasa (BJ), 1492 Leipzig Giasone del Maino incunabulum (BJ), 1503 Leipzig Gregorius Breitkopf (Czartoryski Library), and 1600 Krakow Piotr Skidzienski (BJ), four 62-103 MP Friedrich Handtke maps (103 MP Koden, 90 MP 1864 & 62 MP 1851 Post- & Reise-Karte von Deutschland, 69 MP Sigmaringen), two prints (50 MP 1850-1858 Karol Auer Tadeusz Kosciuszko wounded in General Fersen's tent in BJ and 1617 Jacques Callot naval battle), five archival photographs (49 MP Ignacy Krieger St. Mary's Basilica Krakow & 27 MP Piotr Salomon bronze monument, plus three 69-72 MP Felix Bonfils views of the Holy Sepulchre entrance, Baalbek Temple of Jupiter interior & Beirut with Mount Lebanon), and four 1810-1870 scores (1810 Offenbach Joseph Haydn Sinfonie Hob. I:92, 1838 Vienna Franz Liszt Der Wanderer after Schubert, 1844 Vienna Gaetano Donizetti Cavatina, and ca. 1870 Wilhelm Popp Le petit artiste).",
+	"creator_death_years": {
+		"Breitkopf, Gregorius ( -1529)": 1529,
+		"Solikowski, Jan Dymitr (1539-1603)": 1603,
+		"Sabellico, Marco Antonio (1436-1506)": 1506,
+		"Goliniusz, Błażej Bazyli (ok. 1545-1625)": 1625,
+		"Maino, Giasone (1435-1519)": 1519,
+		"Sparre, Erik Larsson (1550-1600Brahé, Erik (1552-1614)": 1614,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Handtke, Friedrich H. (1815-1879) Autor Opracowanie Rysunki": 1879,
+		"Auer, Karol (1818-post 1858)": 1859,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Haydn, Joseph (1732-1809)": 1809,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Popp, Wilhelm (1828-1903)": 1903,
+		"Donizetti, Gaetano (1797-1848)": 1848
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Gregorius Breitkopf - Saphicum carmen ad Sanctum Joannem Baptistam 19 MP title page (Leipzig Jakob Thanner 1503, Polona Czartoryski 860 II Cim)",
+			"description_en": "1503 Leipzig 18.8-megapixel early Renaissance title page of \"Saphicum carmen ad Sanctum Joannem Baptistam\" by German humanist and Leipzig university rector Gregorius Breitkopf (d. 1529), printed by Jakob Thanner; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1503"
+		},
+		{
+			"seq": 2,
+			"stem": "Jan Dymitr Solikowski - Poemata de natali Iesu Christi ornate woodcut title page (Krakow Lazarz Andrysowic 1562, Polona SD XVI.O.6254)",
+			"description_en": "1562 Kraków 10.8-megapixel Renaissance title page with architectural woodcut border of \"Ioan. Demetrii Solikowski Poemata\" by Polish writer, diplomat, and future Archbishop of Lwów Jan Dymitr Solikowski (1539–1603), printed by Łazarz Andrysowic; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland",
+				"Jan Dymitr Solikowski",
+				"National Library of Poland"
+			],
+			"date_override": "1562"
+		},
+		{
+			"seq": 3,
+			"stem": "Piotr Skidzienski - Oratio in faustissimum adventum Bernardi Maciejowski 18 MP title page (Krakow Jakub Siebeneicher 1600, Polona BJ St. Dr. Cim. 5591)",
+			"description_en": "1600 Kraków 18.3-megapixel Renaissance title page of \"In faustissimum adventum [...] Bernardi Maciejowski, Episcopi Cracoviensis [...] Oratio\" by Piotr Skidzieński (fl. 1600), printed by Jakub Siebeneicher; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"author_override": "Piotr Skidzieński (fl. 1600)",
+			"date_override": "1600",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Marco Antonio Sabellico - De rerum et artium inventoribus poema 24 MP ornate woodcut title page (Krakow Hieronim Wietor 1521, Polona BJ St. Dr. Cim. 4244)",
+			"description_en": "1521 Kraków 23.8-megapixel Renaissance title page with classical arch woodcut frame of \"M. Antonii Sabellici De rerum & artium inventoribus poema\" by Venetian historian Marco Antonio Sabellico (1436–1506), printed by Hieronim Wietor; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland",
+				"Marco Antonio Sabellico"
+			],
+			"date_override": "1521"
+		},
+		{
+			"seq": 5,
+			"stem": "Blazej Bazyli Goliniusz - In nuptias Petri Iancinii et Catharinae Novicampianae carmen 27 MP title page (Krakow Jan Januszowski 1580, Polona BJ St. Dr. Cim. 4458)",
+			"description_en": "1580 Kraków 26.8-megapixel Renaissance wedding poetry title page with Łazarz Press printer's device for \"In nuptias Petri Iancinii Doctoris Physici et Catharinae Novicampianae Carmen\" by Polish poet and Jagiellonian University Rector Błażej Bazyli Goliniusz (ca. 1545–1625), printed by Jan Januszowski; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1580"
+		},
+		{
+			"seq": 6,
+			"stem": "Giasone del Maino - Oratio apud Alexandrum VI pro Mediolanensium principe incunabulum 20 MP leaf (Leipzig Gregor Bottiger 1492, Polona BJ St. Dr. Inc. 163)",
+			"description_en": "1492 Leipzig 20.1-megapixel incunabulum leaf of \"Oratio apud Alexandrum VI habita pro Mediolanensium principe\" by Milanese jurist Giasone del Maino (1435–1519), printed by Gregor Böttiger; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Giasone del Maino"
+			],
+			"date_override": "1492"
+		},
+		{
+			"seq": 7,
+			"stem": "Erik Larsson Sparre and Erik Brahe - Oratio in comitiis Varsaviensibus pro Sigismundo III Vasa 19 MP title (Stockholm Andreas Gutterwitz 1587, Polona BJ St. Dr. Cim. 5292)",
+			"description_en": "1587 Stockholm 19.3-megapixel Renaissance title page of the Warsaw election Sejm oration delivered on 15 August 1587 by Swedish royal envoys Erik Larsson Sparre (1550–1600) and Erik Brahe (1552–1614) in support of Prince Sigismund Vasa's candidacy to the Polish throne, printed by Andreas Gutterwitz; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Erik Larsson Sparre"
+			],
+			"author_override": "Erik Larsson Sparre (1550–1600) and Erik Brahe (1552–1614)",
+			"date_override": "1587"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Sigmaringen Hohenzollern topographic map sheet 69 MP (Glogau C. Flemming 1870, Polona ZZK S-5 233 A)",
+			"description_en": "1870 Glogau 68.8-megapixel topographic map sheet \"Sigmaringen\" (Upper Danube / Baden-Württemberg) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Baden-Württemberg",
+				"Sigmaringen",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Koden Bug River topographic map sheet 103 MP (Glogau C. Flemming before 1867, Polona ZZK S-5 318 A)",
+			"description_en": "Pre-1867 Glogau 102.5-megapixel topographic map sheet \"Kodeń\" (Bug River borderland, eastern Poland / Belarus) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Old maps of Poland",
+				"Kodeń",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich Handtke - Post- und Reise-Karte von Deutschland und den Nachbarstaaten 90 MP map (Glogau C. Flemming ca. 1864, Polona ZZK 27 696)",
+			"description_en": "Ca. 1864 Glogau 89.7-megapixel hand-colored postal and railway map \"Post- & Reise-Karte von Deutschland und den Nachbarstaaten\" by German cartographer Friedrich Handtke (1815–1879), published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Handtke - Post- und Reise-Karte von Deutschland und den Nachbarstaaten 62 MP map (Glogau C. Flemming 1851, Polona ZZK 50 891 A)",
+			"description_en": "1851 Glogau 62.4-megapixel hand-colored postal and railway map \"Post- & Reise-Karte von Deutschland und den Nachbarstaaten\" by German cartographer Friedrich Handtke (1815–1879), published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1851"
+		},
+		{
+			"seq": 13,
+			"stem": "Karol Auer - Tadeusz Kosciuszko wounded in General Fersen tent 50 MP lithograph (Lwow M. Jablonski 1850-1858, Polona BJ Graf. I. 21539)",
+			"description_en": "1850–1858 Lwów 50.2-megapixel historical lithograph \"T. Kościuszko : ciężko ranny w namiocie Ros. Jener. Fersena\" depicting Tadeusz Kościuszko after the Battle of Maciejowice by Austrian-Polish artist Karol Auer (1818–1859); Jagiellonian Library.",
+			"categories": [
+				"Karol Auer",
+				"Tadeusz Kościuszko",
+				"19th-century lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1858"
+		},
+		{
+			"seq": 19,
+			"stem": "Jacques Callot - L attaque Mediterranean naval battle etching (1617, Polona G.2581 Sz.)",
+			"description_en": "1617 copperplate naval etching \"L'attaque\" depicting Tuscan galleys engaging a Barbary corsair ship of Tunis by Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1617"
+		},
+		{
+			"seq": 21,
+			"stem": "Ignacy Krieger - Bronze tomb monument of Piotr Salomon in St. Mary Basilica Krakow 27 MP photograph (Krakow ca. 1880, Polona F.19211 III A)",
+			"description_en": "Ca. 1880 Kraków 27.0-megapixel albumen photograph \"Pomnik Piotra Salomona w kościele N. P. Maryi\" documenting the Vischer workshop Renaissance bronze epitaph of Piotr Salomon in St. Mary's Basilica by Polish photographer Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Saint Mary Basilica in Kraków",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 22,
+			"stem": "Ignacy Krieger - St. Mary Basilica Main Market Square Krakow 49 MP albumen photograph (Krakow ca. 1880, Polona F.18399 AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.9-megapixel albumen architectural photograph \"Kościół N. Panny Maryi\" showing the twin towers and Gothic façade of St. Mary's Basilica on the Main Market Square by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Saint Mary Basilica in Kraków",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Felix Bonfils - Porte du Saint-Sepulcre Church of the Holy Sepulchre facade Jerusalem 72 MP albumen print (ca. 1870, Polona F.20334 AFF.III-54)",
+			"description_en": "Ca. 1870 71.5-megapixel albumen print \"Porte du St. Sépulcre\" documenting the Crusader entrance portals and courtyard of the Church of the Holy Sepulchre in Jerusalem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Holy Sepulchre",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Felix Bonfils - Interieur du temple de Jupiter Baalbek 69 MP albumen print (ca. 1875, Polona F.20369 AFF.III-54)",
+			"description_en": "Ca. 1875 69.1-megapixel albumen print \"Intérieur du temple de Jupiter, Baalbek\" documenting the carved interior pilasters and niches of the Roman temple complex at Baalbek by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Felix Bonfils - Vue generale de Beyrouth et du Mont Liban Beirut 69 MP albumen print (ca. 1875, Polona F.20379 AFF.III-54)",
+			"description_en": "Ca. 1875 69.2-megapixel albumen print \"Vue générale de Beyrouth et du Mt. Liban, Syrie\" showing Beirut harbor and the Mount Lebanon range by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Beirut",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Joseph Haydn - Symphony No. 92 Oxford Hob. I 92 Op. 66 Liv. 2 title page (Offenbach J. Andre 1809-1810, Polona Mus.III.99.287 Cim.)",
+			"description_en": "1809–1810 Offenbach 12.1-megapixel engraved orchestral title page of \"Sinfonie : Oeuvre 66, Liv. 2\" (Symphony No. 92 in G major, 'Oxford', Hob. I:92) by Joseph Haydn (1732–1809), published by Johann André; National Library of Poland.",
+			"categories": [
+				"Joseph Haydn",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1810"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt after Franz Schubert - Der Wanderer piano transcription first edition title (Vienna A. Diabelli 1838, Polona Mus.III.80.675 11 Cim.)",
+			"description_en": "1838 Vienna 9.6-megapixel early engraved title page of \"Der Wanderer : Lied von Fr. Schubert für das Piano-Forte übertragen von Fr. Liszt\" by Franz Liszt (1811–1886) after Franz Schubert (1797–1828), published by Anton Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Franz Liszt",
+				"Franz Schubert",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 35,
+			"stem": "Wilhelm Popp H. Alberti - Le petit artiste Der kleine Virtuose Op. 10 opera fantasies title (Hamburg A. Cranz ca. 1870, Polona Mus.III.93.626 17)",
+			"description_en": "Ca. 1870 Hamburg 19.2-megapixel ornamental lithograph title page of \"Le petit artiste = Der kleine Virtuose : kurze und leichte Fantasien mit Benutzung beliebter Opernthemen, Op. 10\" by German composer Wilhelm Popp (1828–1903, under pseudonym H. Alberti), published by August Cranz; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Gaetano Donizetti - Cavatina Fuggi l immagine tanto gradita Philomele title (Vienna A. Diabelli 1843-1844, Polona Mus.II.23.660 Cim.)",
+			"description_en": "1843–1844 Vienna 24.7-megapixel engraved vocal score title page of \"Philomele: Cavatina 'Fuggi l'immagine tanto gradita'\" by Gaetano Donizetti (1797–1848), published by Anton Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		}
+	]
+}
