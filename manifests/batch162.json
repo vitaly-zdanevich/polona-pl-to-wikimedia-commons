@@ -1,0 +1,481 @@
+{
+	"batch": 162,
+	"summary_title": "Add Polona Batch 162 manifest and receipts",
+	"summary_body": "Adds 36 curated full-resolution public-domain scans from Polona.pl: three 1491-1498 Venetian and Brescian incunabula (1498 hand-colored woodcut Juvenal Satirae, 1491 Persius Satirae, 1496 Faltonia Betitia Proba Carmina), 1561 Krakow Stanislaw Orzechowski Fidei catholicae confessio, 1586 Frankfurt/Oder nuptial poems, seven 20-194 MP historic maps highlighted by 194 MP ca. 1735 Ottens Mazovia & Kuyavia, 172 MP ca. 1689 Sir William Petty Province of Munster Ireland, 159 MP 1775 & 113 MP 1766 & 67 MP 1774 Louis Brion de La Tour Poland partition maps, 129 MP 1617 Braun & Hogenberg Mons Calvariae (Kalwaria Zebrzydowska), and 1659 Andreas Cellarius Cracovia, seven Old Master engravings & prints (115 MP Johann Elias Ridinger horse, 85 MP Carle Vernet Calypso, 55 MP 1617 Lucas Kilian Gdansk Mayor Johann Speimann, 53 MP Adam Pilinski Lancut Castle, Adriaen van Ostade genre scene, Johan Wierix Last Judgment, Cornelis Galle after Rubens Annunciation), seven archival photographs (four 59-68 MP Felix Bonfils albumen prints of Baalbek, Dome of the Rock & Bethlehem, two verso-verified Hanns Hanfstaengl Dresden portraits, and Giacomo Brogi Piazza Santa Trinita Florence), three 1860-1865 Wikidata-linked Tygodnik Illustrowany issues, and seven 1823-1877 scores by Ferdinand Ries, Jozef Stefani (illustrated Tance perskie), Adolfo Fumagalli, Alexander Dreyschock, Jozef Damse, Emile Prudent, and Daniel Steibelt.",
+	"creator_death_years": {
+		"Orzechowski, Stanisław Okszyc (1513-1566)": 1566,
+		"Juwenalis (ok. 60-130) Autor": 130,
+		"Persjusz (34-62) Autor": 62,
+		"Proba, Falconia (około 322-około 370)": 370,
+		"Braun, Georg (1541-1622) Autor": 1622,
+		"Brion de La Tour, Louis (czynny 1756-1803) Autor Wydawca": 1803,
+		"Petty, William (1623-1687)": 1687,
+		"Cellarius, Andreas (ca 1597-1665)": 1665,
+		"Ottens, Reinier (1698-1750). Autor": 1750,
+		"Brion de La Tour, Louis (1765?-1823). Autor": 1823,
+		"Piliński, Adam (1810-1887) Rytownik": 1887,
+		"Ostade, Adriaen van (1610-1685)": 1685,
+		"Kilian, Lucas (1579-1637)": 1637,
+		"Wierix, Johan (post 1549-ante 1618)": 1618,
+		"Ridinger, Johann Elias (1698-1767) Rytownik": 1767,
+		"Galle, Cornelis (1576-1650)": 1650,
+		"Hanfstaengl, Hanns (1820-1885). Fotografie": 1885,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Ries, Ferdinand (1784-1838)": 1838,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Fumagalli, Adolfo (1828-1856)": 1856,
+		"Dreyschock, Alexander (1818-1869)": 1869,
+		"Damse, Józef (1789-1852)": 1852,
+		"Prudent, Emile (1817-1863)": 1863,
+		"Steibelt, Daniel (1765-1823)": 1823
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanislaw Orzechowski - Fidei catholicae confessio title page (Krakow Lazarz Andrysowic 1561, Polona SD XVI.O.412)",
+			"description_en": "1561 Kraków Renaissance title page of \"Stanislai Orichovii gente Roxolani natione vero Poloni Fidei catholicae confessio\" by Polish-Ruthenian humanist and political writer Stanisław Orzechowski (1513–1566), printed by Łazarz Andrysowic on 12 September 1561; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"Stanisław Orzechowski",
+				"National Library of Poland"
+			],
+			"date_override": "1561-09-12"
+		},
+		{
+			"seq": 2,
+			"stem": "Juvenal - Satirae hand-colored woodcut incunabulum leaf (Venice Ioannes Tacuinus 1498, Polona SD Inc.F.1138)",
+			"description_en": "1498 Venice 17.8-megapixel hand-colored woodcut incunabulum leaf from \"Satirae\" by Roman poet Juvenal (ca. 60–130) with commentaries by Domizio Calderini, Giorgio Merula, and Giorgio Valla, printed by Giovanni Tacuino on 24 July 1498; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Juvenal",
+				"National Library of Poland"
+			],
+			"date_override": "1498-07-24"
+		},
+		{
+			"seq": 3,
+			"stem": "Persius - Satirae Venetian incunabulum leaf (Venice Bernardinus Benalius and Matthaeus Capcasa 1491, Polona SD Inc.F.1219 adl.)",
+			"description_en": "1491 Venice 20.4-megapixel incunabulum leaf from \"Satirae\" by Roman poet Persius (34–62) with commentaries by Giovanni Britannico and Bartolomeo della Fonte, printed by Bernardino Benali and Matteo Capcasa on 3 August 1491; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Aulus Persius Flaccus",
+				"National Library of Poland"
+			],
+			"date_override": "1491-08-03"
+		},
+		{
+			"seq": 4,
+			"stem": "Faltonia Betitia Proba - Carmina sive Centones Vergilii Brescian incunabulum leaf (Brescia Bernardinus Misinta 1496, Polona BJ St. Dr. Inc. 37)",
+			"description_en": "1496 Brescia 19.9-megapixel incunabulum leaf of \"Carmina, sive Centones Vergilii\" by 4th-century Roman Christian poet Faltonia Betitia Proba (ca. 322–ca. 370), printed by Bernardino Misinta on 25 March 1496; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Faltonia Betitia Proba"
+			],
+			"date_override": "1496-03-25"
+		},
+		{
+			"seq": 6,
+			"stem": "Honori nuptiarum Gabrielis Rodenstochii and Elisabethae Titziae woodcut title page (Frankfurt an der Oder Andreas Eichorn 1586, Polona SD XVI.Qu.2749 adl.)",
+			"description_en": "1586 Frankfurt (Oder) Renaissance nuptial poetry title page \"Honori nuptiarum pietate et eruditione ornatissimi iuvenis dn. Gabrielis Rodenstochii Grunebergensis sponsi et Elisabethae Titziae\", printed by Andreas Eichorn; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (printed by Andreas Eichorn, 1553–1615)",
+			"date_override": "1586",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Georg Braun and Abraham Hogenberg - Mons Calvariae Kalwaria Zebrzydowska 129 MP view (Cologne Anton Hierat ca. 1617, Polona ZZK 23 592)",
+			"description_en": "Ca. 1617 Cologne 129.3-megapixel engraved bird's-eye view \"Mons Calvariae\" showing the Bernardine monastery and pilgrimage paths of Kalwaria Zebrzydowska from Georg Braun (1541–1622) and Abraham Hogenberg's \"Civitates orbis terrarum\"; National Library of Poland.",
+			"categories": [
+				"Georg Braun",
+				"Abraham Hogenberg",
+				"17th-century maps of Poland",
+				"Old maps of Poland",
+				"Kalwaria Zebrzydowska",
+				"National Library of Poland"
+			],
+			"date_override": "1617"
+		},
+		{
+			"seq": 8,
+			"stem": "Louis Brion de La Tour - Carte curieuse des nouvelles limites de la Pologne et de l Empire Ottoman 159 MP map (Paris 1775, Polona ZZK 54 274 A)",
+			"description_en": "1775 Paris 159.2-megapixel hand-colored copperplate map \"Carte curieuse des nouvelles limites de la Pologne, de l'Empire Ottoman, et des états voisins\" by French royal geographer Louis Brion de La Tour (1743–1803), showing borders after the First Partition of Poland and the 1774 Treaty of Küçük Kaynarca; National Library of Poland.",
+			"categories": [
+				"Louis Brion de La Tour",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"Old maps of the Ottoman Empire",
+				"National Library of Poland"
+			],
+			"date_override": "1775"
+		},
+		{
+			"seq": 9,
+			"stem": "William Petty and William Berry - The Province of Munster Ireland 172 MP map (London ca. 1689, Polona ZZK 15 357)",
+			"description_en": "Ca. 1689 London 172.2-megapixel hand-colored copperplate map \"The Province of Munster surveyed by Sr. William Petty: Divided into its counties and the counties into their several baronies\", engraved and published by William Berry (1639–1718) after Sir William Petty (1623–1687); National Library of Poland.",
+			"categories": [
+				"William Petty",
+				"Old maps of Ireland",
+				"National Library of Poland"
+			],
+			"date_override": "1689"
+		},
+		{
+			"seq": 10,
+			"stem": "Andreas Cellarius - Cracovia panoramic copperplate view of Krakow (Amsterdam 1659, Polona ZZK 4 994)",
+			"description_en": "1659 Amsterdam 19.7-megapixel copperplate panoramic view \"Cracovia\" showing Wawel Castle and Kraków from \"Regni Poloniae, Magnique Ducatus Lituaniae... novissima descriptio\" by Andreas Cellarius (ca. 1597–1665), published by Gillis Jansz Valckenier; National Library of Poland.",
+			"categories": [
+				"Andreas Cellarius",
+				"17th-century maps of Poland",
+				"Old maps of Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "1659"
+		},
+		{
+			"seq": 11,
+			"stem": "Reinier and Josua Ottens - Regni Poloniae Ducatus Mazoviae et Provinciae Cujaviae 194 MP map (Amsterdam ca. 1735, Polona ZZK 48 974 A)",
+			"description_en": "Ca. 1735 Amsterdam 193.5-megapixel hand-colored copperplate map \"Regni Poloniae Ducatus Mazoviae et Province [!] Cujaviae descriptio emendata\" by Reinier Ottens (1698–1750) and Josua Ottens (1704–1765), engraved by Albert Schut; National Library of Poland.",
+			"categories": [
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"Maps of Masovia",
+				"National Library of Poland"
+			],
+			"date_override": "1735"
+		},
+		{
+			"seq": 13,
+			"stem": "Louis Brion de La Tour - Etats de Pologne et de Lithuanie ornate border 113 MP map (Paris Desnos 1766, Polona ZZK 10 948)",
+			"description_en": "1766 Paris 112.7-megapixel hand-colored copperplate map with ornamental rococo border \"Etats de Pologne et de Lithuanie : divisés par palatinats et provinces ecclésiastiques\" by Louis Brion de La Tour, published by Louis Charles Desnos (1725–1805); National Library of Poland.",
+			"categories": [
+				"Louis Brion de La Tour",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1766"
+		},
+		{
+			"seq": 14,
+			"stem": "Louis Brion de La Tour - Nouvelle carte de la Pologne demembree 67 MP map (Paris 1774, Polona ZZK 54 277 A)",
+			"description_en": "1774 Paris 66.7-megapixel hand-colored copperplate map \"Nouvelle carte de la Pologne démembrée : plus détaillée et plus exacte que la précédente\" by Louis Brion de La Tour (1743–1803); National Library of Poland.",
+			"categories": [
+				"Louis Brion de La Tour",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1774"
+		},
+		{
+			"seq": 15,
+			"stem": "Adam Pilinski - Lancut Castle 53 MP steel engraving (ca. 1840, Polona G.5516 I)",
+			"description_en": "Ca. 1840 52.9-megapixel engraved architectural view of Łańcut Castle (\"Łańcut\") by Polish printmaker and lithographer Adam Piliński (1810–1887); National Library of Poland.",
+			"categories": [
+				"Adam Piliński",
+				"Łańcut Castle",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1840"
+		},
+		{
+			"seq": 16,
+			"stem": "Adriaen van Ostade - Peasants gathered outside a rustic cottage etching (ca. 1650, Polona G.68632)",
+			"description_en": "Ca. 1650 6.0-megapixel Dutch Golden Age etching depicting peasants gathered outside a village cottage by Adriaen van Ostade (1610–1685); National Library of Poland.",
+			"categories": [
+				"Adriaen van Ostade",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1650"
+		},
+		{
+			"seq": 17,
+			"stem": "Lucas Kilian - Johann Speimann Mayor of Gdansk 55 MP copperplate portrait (1617, Polona G.521 Sz.)",
+			"description_en": "1617 55.3-megapixel ornate copperplate portrait \"Iohannes Speiman von der eques et Praeconsul Gedanensis Anno MDCXVII aetat. LIV\" of Gdańsk Mayor Johann Speimann (1563–1625) by Augsburg master engraver Lucas Kilian (1579–1637); National Library of Poland.",
+			"categories": [
+				"Lucas Kilian",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1617"
+		},
+		{
+			"seq": 19,
+			"stem": "Johan Wierix after Pieter van der Borcht - The Last Judgment copperplate engraving (before 1618, Polona G.31209)",
+			"description_en": "Pre-1618 Antwerp copperplate engraving of the Last Judgment (\"Sąd Ostateczny\") by Flemish engraver Johan Wierix (after 1549–before 1618) after Pieter van der Borcht (1535–1608); National Library of Poland.",
+			"categories": [
+				"Johannes Wierix",
+				"Wierix family",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1618"
+		},
+		{
+			"seq": 20,
+			"stem": "Johann Elias Ridinger - Rider on horseback in dark landscape 115 MP engraving (before 1767, Polona G.32537 WAF.422)",
+			"description_en": "Pre-1767 115.2-megapixel copperplate equestrian engraving of a horse and rider by Augsburg animalier master Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Horses in art",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1767"
+		},
+		{
+			"seq": 21,
+			"stem": "Cornelis Galle the Elder after Peter Paul Rubens - The Annunciation copperplate engraving (before 1650, Polona G.2328)",
+			"description_en": "Pre-1650 5.1-megapixel Antwerp copperplate engraving of the Annunciation by Cornelis Galle the Elder (1576–1650) after Peter Paul Rubens (1577–1640); National Library of Poland.",
+			"categories": [
+				"Cornelis Galle (I)",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1650"
+		},
+		{
+			"seq": 22,
+			"stem": "Carle Vernet - Calypso white horse and groom 85 MP aquatint (before 1845, Polona WAF.440)",
+			"description_en": "Pre-1845 85.0-megapixel equestrian aquatint plate titled \"Calypso\" from the album \"Chevaux par Carl Vernet\" after French master Carle Vernet (1758–1836), engraved in the workshop of Philibert-Louis Debucourt (1755–1832) and Pierre-Charles Coqueret (1761–1832); National Library of Poland.",
+			"categories": [
+				"Carle Vernet",
+				"Philibert-Louis Debucourt",
+				"Horses in art",
+				"Aquatint",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "After Carle Vernet (1758–1836), engraved by Philibert-Louis Debucourt (1755–1832) and Pierre-Charles Coqueret (1761–1832)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Hanns Hanfstaengl - Studio portrait of a gentleman from the Mlynarski family circle (Dresden ca. 1875, Polona F.122519 AFF.IV-42)",
+			"description_en": "Ca. 1875 Dresden 9.8-megapixel studio photograph portrait of a gentleman from the Młynarski family circle by German photographer Hanns Hanfstaengl (1820–1885); National Library of Poland.",
+			"categories": [
+				"Hanns Hanfstaengl",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Felix Bonfils - Vue generale des chambres carrees Baalbek 68 MP albumen print (ca. 1875, Polona F.20366 AFF.III-54)",
+			"description_en": "Ca. 1875 67.6-megapixel albumen print \"Vue générale des chambres carrées, Baalbek\" documenting the Roman ruins of Baalbek by French photographer Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - Mosquee d Omar Dome of the Rock interior ambulatory 64 MP albumen print (Jerusalem ca. 1878, Polona F.12897 IV A)",
+			"description_en": "Ca. 1878 63.9-megapixel albumen print \"Mosquée d'Omar, pourtour intérieur et détails du plafond\" showing the interior columns, mosaics, and ceiling of the Dome of the Rock in Jerusalem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Dome of the Rock",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		},
+		{
+			"seq": 26,
+			"stem": "Giacomo Brogi - Piazza Santa Trinita and Column of Justice in Florence photograph (ca. 1865, Polona F.80708 W)",
+			"description_en": "Ca. 1865 Florence studio albumen photograph of Piazza Santa Trinita and the Column of Justice by Italian photographer Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Piazza Santa Trinita",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Felix Bonfils - Grotte de la Nativite Bethlehem 59 MP albumen print (ca. 1875, Polona F.22680 IV A)",
+			"description_en": "Ca. 1875 58.8-megapixel albumen print \"Grotte de la Nativité = Cave of the Nativity\" in Bethlehem by French photographer Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Hanns Hanfstaengl - Full-length studio carte-de-visite portrait of a gentleman (Dresden 1861-1863, Polona F.2624)",
+			"description_en": "1861–1863 Dresden carte-de-visite full-length studio portrait of an unidentified gentleman by German photographer Hanns Hanfstaengl (1820–1885); National Library of Poland.",
+			"categories": [
+				"Hanns Hanfstaengl",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 29,
+			"stem": "Felix Bonfils - Baalbek Temple of Jupiter peristyle ceiling 68 MP albumen print (ca. 1875, Polona F.20377 AFF.III-54)",
+			"description_en": "Ca. 1875 68.0-megapixel albumen print \"Balbek, plafond du pérystile du temple de Jupiter\" showing the carved Roman coffered ceiling and columns at Baalbek by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 110 (2 November 1861, Warsaw Jozef Unger, Polona mf. 32897)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 4, No. 110 (2 November 1861), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1861-11-02",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 11 No. 284 (4 March 1865, Warsaw Jozef Unger, Polona mf. 32413)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 11, No. 284 (4 March 1865), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1865-03-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 2 No. 55 (13 October 1860, Warsaw Jozef Unger, Polona mf. 32895)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 2, No. 55 (13 October 1860), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1860-10-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Ferdinand Ries - Piano Concerto Op. 55 edited by Carl Reinecke sheet music title (Leipzig Breitkopf and Hartel 1877, Polona Mus.III.120.479)",
+			"description_en": "1877 Leipzig 21.5-megapixel printed score title page for \"Concert op. 55\" by German composer Ferdinand Ries (1784–1838), edited by Carl Reinecke (1824–1910) for Breitkopf & Härtel's \"Clavier-Concerte alter und neuer Zeit\"; National Library of Poland.",
+			"categories": [
+				"Ferdinand Ries",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Stefani - Tance perskie Teatr Wielki illustrated piano sheet music cover (Warsaw G. Sennewald ca. 1860, Polona Mus.III.106.292)",
+			"description_en": "Ca. 1860 Warsaw 23.6-megapixel illustrated lithograph title page of \"Tańce perskie : wykonane w Teatrze Wielkim\" for piano by Polish composer Józef Stefani (1800–1876), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 36,
+			"stem": "Adolfo Fumagalli - La Pendule-galop and Carillon-polka Op. 33 piano sheet music title (Berlin and Posen Bote and Bock 1856, Polona Mus.III.119.348)",
+			"description_en": "1856 Berlin & Posen 20.5-megapixel ornamental lithograph score title page of \"La Pendule-galop ; Carillon-polka : pour le piano : op. 33\" by Italian pianist-composer Adolfo Fumagalli (1828–1856), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Adolfo Fumagalli",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 37,
+			"stem": "Alexander Dreyschock - L inquietude Op. 29 morceau de concert piano sheet music title (Mainz B. Schott 1845, Polona Mus.III.162.885)",
+			"description_en": "1845 Mainz 28.6-megapixel engraved title page of \"L'inquiétude : morceau de concert : pour piano : op. 29\" dedicated to Marie Camille Pleyel by Czech pianist-composer Alexander Dreyschock (1818–1869), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Alexander Dreyschock",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 38,
+			"stem": "Jozef Damse - Tesknota po karnawale mazur melancholiczny piano sheet music title (Warsaw Klukowski 1840, Polona BJ Muz. 1176 III)",
+			"description_en": "1840 Warsaw 12.7-megapixel printed score title page of \"Tęsknota po karnawale : mazur melancholiczny\" composed for the Rozmaitości Theatre orchestra and arranged for piano by Polish composer Józef Damse (1789–1852); Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 39,
+			"stem": "Emile Prudent - 6 etudes de genre Op. 16 No. 1 Conte d autrefois piano sheet music title (Mainz B. Schott ca. 1850, Polona Mus.III.127.136 1 Cim.)",
+			"description_en": "Ca. 1850 Mainz 24.1-megapixel engraved title page of \"6 études de genre : pour le piano : op. 16. No. 1, Conte d'autrefois\" by French pianist-composer Émile Prudent (1817–1863), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Émile Prudent",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 40,
+			"stem": "Daniel Steibelt - Rondo Piemontois pour le pianoforte sheet music title (Warsaw Fr. Klukowski 1823, Polona Mus.II.23.693 Cim.)",
+			"description_en": "1823 Warsaw 11.7-megapixel engraved score title page of \"Rondo Piemontois : pour le pianoforte : tiré de son Concert No. 6\" by German pianist-composer Daniel Steibelt (1765–1823), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Daniel Steibelt",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1823"
+		}
+	]
+}
