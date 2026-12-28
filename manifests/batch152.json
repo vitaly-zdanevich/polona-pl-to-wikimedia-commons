@@ -1,0 +1,414 @@
+{
+	"batch": 152,
+	"summary_title": "Add Polona Batch 152 manifest and receipts",
+	"summary_body": "Includes five 1498-1618 incunabula and Renaissance prints highlighted by 1498 Lyon Boethius De consolatione philosophiae woodcut initial C, 1532 Venice Peter Liechtenstein Missale Ecclesiae Cathedralis Cracoviensis Saints Stanislaus & Florian woodcut, 1525 Krakow Jan Haller Missale pro itinerantibus Veronica's Veil woodcut, 1512 Lyon Jean Corsier Decisiones red-and-black woodcut border, and 1618 Geneva Seneca Opera omnia, seven 32-193 MP maps highlighted by 193 MP ca. 1760 Augsburg Tobias Conrad Lotter L'Isle de Corse, four ca. 1710-1725 Gabriel Bodenehr maps & plans (Warsovia = Warschau, Breslau / Wroclaw, Kaminiek in Podolien, Compendiosa Poloniae Repraesentatio), 1795 Johann Georg Probst Poland/Prussia/Galicia, and 1837 59 MP Friedrich Wilhelm Streit Ost-Preussen, five engravings by Daniel Chodowiecki and Antoni Oleszczynski (King John Zapolya, Jan Teczynski & Princess Cecilia), seven 42-59 MP archival photographs (five 58-59 MP Adelphoi Zangaki Egypt views of Edfu Temple, Thebes Pharaoh tomb, and Karnak Great Courtyard & Hypostyle Hall, 51 MP Ignacy Krieger Florianska Street & Gate Krakow, and 42 MP 22 May 1861 Karol Beyer Construction of Kierbedz Bridge in Warsaw), 1863 Series 1 No. 17 Wikidata-linked Wedrowiec front page, and seven 1827-1884 scores by Leo Delibes (1884 Warsaw Echo Muzyczne illustrated Pizzicato-polka from Sylvia), Henri Herz, and Franz Hunten.",
+	"creator_death_years": {
+		"Corsier, Jean Autor": 1500,
+		"Seneca, Lucius Annaeus (ca 4 a.C.-65)": 65,
+		"Boecjusz (ok. 480-524) Autor": 524,
+		"Bodenehr, Gabriel (młodszy)": 1792,
+		"Bodenehr, Gabriel (1664-1758) Autor Wydawca": 1758,
+		"Probst, Johann Georg (1759-1809) Autor": 1809,
+		"Streit, Friedrich Wilhelm (1772-1839). Autor": 1839,
+		"Lotter, Tobias Conrad (1717-1777)": 1777,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Chodowiecki, Daniel (1726-1801) Rytownik": 1801,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Herz, Henri (1803-1888)": 1888,
+		"Hünten, Franz (1793-1878)": 1878,
+		"Delibes, Léo (1836-1891). Kompozytor": 1891
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jean Corsier - Decisiones Capelle Sedis Archiepiscopalis Tholose red-and-black woodcut title page (Lyon Jacques Myt 1512, Polona SD XVI.Qu.3858)",
+			"description_en": "1512 Lyon Renaissance red-and-black woodcut border title page of \"Decisiones capelle sedis archiepiscopalis Tholose\" by 15th-century French canon lawyer Jean Corsier, printed by Jacques Myt; National Library of Poland.",
+			"categories": [
+				"1512 books",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"author_override": "Jean Corsier (15th-century canonist)",
+			"date_override": "1512",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Seneca the Younger and Seneca the Elder - Opera quae extant omnia title spread (Geneva Jacob Stoer 1618, Polona S7622 I)",
+			"description_en": "1618 Geneva printed title spread of \"L. Annaei Senecae Philosophi, Et M. Annaei Senecae Rhetoris Opera Quae Extant omnia\", printed by Jacob Stoer; Franciscan Library.",
+			"categories": [
+				"1618 books",
+				"Lucius Annaeus Seneca"
+			],
+			"date_override": "1618"
+		},
+		{
+			"seq": 3,
+			"stem": "Boethius - De consolatione philosophiae Lady Philosophy woodcut initial incunabulum leaf (Lyon Jean de Vingle 1498, Polona SD Inc.Qu.518)",
+			"description_en": "20 April 1498 Lyon incunabulum opening leaf with large woodcut initial \"C\" depicting Lady Philosophy visiting Boethius in prison, from \"De consolatione philosophiae\" by Roman philosopher Boethius (ca. 480–524) with commentary by Josse Bade, printed by Jean de Vingle for Étienne Gueynard; National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Incunabula",
+				"Anicius Manlius Torquatus Severinus Boethius",
+				"15th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1498-04-20"
+		},
+		{
+			"seq": 5,
+			"stem": "Missale secundum ritum insignis Ecclesiae Cathedralis Cracoviensis Saints Stanislaus and Florian woodcut title (Venice 1532, Polona SD XVI.F.31)",
+			"description_en": "August 1532 Venice 16.2-megapixel Renaissance title page with full-page woodcut of Saints Stanislaus and Florian for \"Missale secundum ritum insignis ecclesie cathedralis Cracoviensis\", printed by Peter Liechtenstein for Kraków bookseller Michał Wechter; National Library of Poland.",
+			"categories": [
+				"1532 books",
+				"Missals",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"author_override": "Diocese of Kraków (printed by Peter Liechtenstein for Michał Wechter)",
+			"date_override": "1532-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Missale pro itinerantibus Ecclesiae Cathedralis Cracoviensis Veil of Veronica woodcut title (Krakow Jan Haller 1525, Polona mf. B106)",
+			"description_en": "1525 Kraków 16.3-megapixel Gothic woodcut title page featuring the Veil of Veronica for \"Missale pro itinerantibus secundum cursum ecclesie cathedralis Cracoviensis\", printed by Jan Haller; National Library of Poland.",
+			"categories": [
+				"1525 books",
+				"Missals",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"author_override": "Diocese of Kraków (printed by Jan Haller)",
+			"date_override": "1525",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Gabriel Bodenehr - Breslau Wroclaw fortified city plan 37 MP engraving (Augsburg ca. 1725, Polona ZZK 5 951)",
+			"description_en": "Ca. 1725 Augsburg 37.1-megapixel copperplate fortified city plan \"Breslau\" depicting Wrocław along the Oder River with marginal historical notes, engraved and published by Gabriel Bodenehr; National Library of Poland.",
+			"categories": [
+				"1720s maps",
+				"Gabriel Bodenehr",
+				"Old maps of Wrocław",
+				"National Library of Poland"
+			],
+			"date_override": "1725"
+		},
+		{
+			"seq": 9,
+			"stem": "Gabriel Bodenehr - Compendiosa Poloniae Repraesentatio 37 MP map of Poland (Augsburg ca. 1710, Polona ZZK 54 289 A)",
+			"description_en": "Ca. 1710 Augsburg 36.6-megapixel hand-colored engraved map \"Compendiosa Poloniae Repraesentatio : Polen mitt angraentzenden Laendern\" by Gabriel Bodenehr (1664–1758); National Library of Poland.",
+			"categories": [
+				"1710s maps",
+				"Gabriel Bodenehr",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1710"
+		},
+		{
+			"seq": 10,
+			"stem": "Johann Georg Probst - Charte von Polen Preussen und Galicien 32 MP Third Partition map (Augsburg 1795, Polona ZZK 54 815 A)",
+			"description_en": "1795 Augsburg 31.5-megapixel hand-colored engraved map \"Charte von Polen, Preussen u. Galicien\" by Johann Georg Probst (1759–1809), published by Johann Michael Probst; National Library of Poland.",
+			"categories": [
+				"1795 maps",
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1795"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Wilhelm Streit - Ost-Preussen Regierungs-Bezirke Konigsberg und Gumbinnen 59 MP map (Berlin 1837, Polona ZZK 7 192)",
+			"description_en": "1837 Berlin 59.2-megapixel hand-colored engraved map \"Ost-Preussen oder die Regierungs Bezirke Königsberg und Gumbinnen\" by Friedrich Wilhelm Streit (1772–1839) and Karl Westhoff, published by W. Natorff & Comp.; National Library of Poland.",
+			"categories": [
+				"1837 maps",
+				"Friedrich Wilhelm Streit",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 13,
+			"stem": "Gabriel Bodenehr - Kaminiek in Podolien Kamianets-Podilskyi fortress plan 40 MP engraving (Augsburg ca. 1725, Polona ZZK 23 913)",
+			"description_en": "Ca. 1725 Augsburg 39.5-megapixel copperplate fortified city plan \"Kaminiek in Podolien : Insgemein Kaminieck Podolsky genand\" depicting Kamianets-Podilskyi Fortress, published by Gabriel Bodenehr; National Library of Poland.",
+			"categories": [
+				"1720s maps",
+				"Gabriel Bodenehr",
+				"Maps of Kamianets-Podilskyi",
+				"Kamianets-Podilskyi",
+				"National Library of Poland"
+			],
+			"date_override": "1725"
+		},
+		{
+			"seq": 14,
+			"stem": "Tobias Conrad Lotter - L'Isle de Corse 193 MP hand-colored engraved map of Corsica (Augsburg ca. 1760, Polona ZZK 1 645)",
+			"description_en": "Ca. 1760 Augsburg 192.9-megapixel hand-colored Baroque engraved map \"L'Isle de Corse : avec les differents districts\" showing Corsica during the Corsican Republic era, by Tobias Conrad Lotter (1717–1777) and Georg Friedrich Lotter; National Library of Poland.",
+			"categories": [
+				"1760s maps",
+				"Maps by Tobias Conrad Lotter",
+				"Old maps of Corsica",
+				"National Library of Poland"
+			],
+			"date_override": "1760"
+		},
+		{
+			"seq": 15,
+			"stem": "Gabriel Bodenehr - Warsovia Warschau bird's-eye city plan of Warsaw 39 MP engraving (Augsburg ca. 1720, Polona ZZK 16 781)",
+			"description_en": "Ca. 1720 Augsburg 38.7-megapixel engraved city plan \"Warsovia = Warschau\" depicting Warsaw along the Vistula River, by Gabriel Bodenehr; National Library of Poland.",
+			"categories": [
+				"1720s maps",
+				"Gabriel Bodenehr",
+				"Old maps of Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1720"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Duke Ulrich of Wurttemberg and Hans von Hutten historical engraving (Gotha Perthes 1793, Polona G.953)",
+			"description_en": "1793 Gotha historical almanac engraving \"Herzog Ulrich von Wirtemberg und Hans von Hutten\" by Daniel Chodowiecki (1726–1801), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - O Juno Juno literary almanac engraving (Lauenburg 1787, Polona G.1185)",
+			"description_en": "1787 Lauenburg literary almanac engraving \"O Juno! Juno\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 21,
+			"stem": "Antoni Oleszczynski - Exiled King John Zapolya of Hungary at Tarnow Castle engraving (1832-1843, Polona G.14056)",
+			"description_en": "1832–1843 historical engraving depicting exiled Hungarian King John Zápolya with his family hosted at Jan Tarnowski's castle in Tarnów, by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1832-1843"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Ha was giebts hier Mensch oder Fisch almanac engraving (Gottingen Dieterich 1787, Polona G.1211)",
+			"description_en": "1787 Göttingen literary almanac engraving \"Ha! was giebts hier? Mensch oder Fisch? todt oder lebendig?\" by Daniel Chodowiecki (1726–1801), published by Johann Christian Dieterich; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 23,
+			"stem": "Antoni Oleszczynski - Jan Teczynski and Swedish Princess Cecilia romantic vignette engraving (ca. 1832, Polona G.1955)",
+			"description_en": "Ca. 1832 Romantic historical vignette engraving depicting Polish diplomat Jan Baptysta Tęczyński and Swedish Princess Cecilia Vasa, by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 24,
+			"stem": "Zangaki Brothers - Temple of Edfu interior relief wall Egypt 59 MP archival photograph (1870-1890, Polona KUL F-649)",
+			"description_en": "1870–1890 Egypt 58.6-megapixel large-format archival albumen photograph \"Edfou. Intérieur du temple\" showing ancient Ptolemaic hieroglyphic wall reliefs at the Temple of Edfu, by the Zangaki Brothers photographic studio (Adelphoi Zangaki, active 1860s–1890s); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Zangaki Brothers",
+				"Edfu Temple",
+				"19th-century photographs of Egypt"
+			],
+			"author_override": "Adelphoi Zangaki (Zangaki Brothers studio, active 1860s–1890s)",
+			"date_override": "1870-1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Zangaki Brothers - Temple of Edfu monumental pylon exterior view Egypt 59 MP photograph (1870-1890, Polona KUL F-637)",
+			"description_en": "1870–1890 Egypt 58.7-megapixel large-format archival albumen photograph \"Edfou. Vue générale du temple\" depicting the towering entrance pylon of the Temple of Horus at Edfu, by the Zangaki Brothers photographic studio (Adelphoi Zangaki, active 1860s–1890s); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Zangaki Brothers",
+				"Edfu Temple",
+				"19th-century photographs of Egypt"
+			],
+			"author_override": "Adelphoi Zangaki (Zangaki Brothers studio, active 1860s–1890s)",
+			"date_override": "1870-1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Ignacy Krieger - Florianska Street and St. Florian's Gate Krakow 51 MP archival photograph (ca. 1880, Polona F.73009 IV)",
+			"description_en": "Ca. 1880 Kraków 51.0-megapixel archival albumen photograph \"Ulica i brama Floryańska\" looking down Floriańska Street toward medieval St. Florian's Gate in Kraków, by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Florian Gate in Kraków",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Zangaki Brothers - Painted pharaonic tomb chamber in Thebes Egypt 59 MP archival photograph (1870-1890, Polona KUL F-650)",
+			"description_en": "1870–1890 Egypt 58.7-megapixel large-format archival albumen photograph depicting the decorated pillared chamber of a royal tomb in ancient Thebes (Valley of the Kings), by the Zangaki Brothers photographic studio (Adelphoi Zangaki, active 1860s–1890s); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Zangaki Brothers",
+				"19th-century photographs of Egypt"
+			],
+			"author_override": "Adelphoi Zangaki (Zangaki Brothers studio, active 1860s–1890s)",
+			"date_override": "1870-1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Construction of Kierbedz Bridge piers over the Vistula Warsaw 42 MP photograph (22 May 1861, Polona F.2 IV)",
+			"description_en": "22 May 1861 Warsaw 41.9-megapixel documentary archival albumen photograph showing caissons and wooden scaffolding during the construction of the Kierbedź Bridge (Warsaw's first permanent iron bridge across the Vistula), by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Kierbedź Bridge",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1861-05-22"
+		},
+		{
+			"seq": 29,
+			"stem": "Zangaki Brothers - Great Courtyard before the Hypostyle Hall at Karnak Egypt 58 MP photograph (1870-1890, Polona KUL F-635)",
+			"description_en": "1870–1890 Egypt 58.4-megapixel large-format archival albumen photograph depicting the ruined pylon and colossal column in the Great Courtyard of Karnak Temple, by the Zangaki Brothers photographic studio (Adelphoi Zangaki, active 1860s–1890s); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Zangaki Brothers",
+				"Karnak",
+				"19th-century photographs of Egypt"
+			],
+			"author_override": "Adelphoi Zangaki (Zangaki Brothers studio, active 1860s–1890s)",
+			"date_override": "1870-1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Zangaki Brothers - Great Hypostyle Hall of Karnak Temple Egypt 59 MP archival photograph (1870-1890, Polona KUL F-640)",
+			"description_en": "1870–1890 Egypt 59.2-megapixel large-format archival albumen photograph \"Karnak. Salle hypostyle du Grand temple\" showing the monumental carved papyrus columns and clerestory window of the Great Hypostyle Hall at Karnak, by the Zangaki Brothers photographic studio (Adelphoi Zangaki, active 1860s–1890s); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Zangaki Brothers",
+				"Karnak",
+				"19th-century photographs of Egypt"
+			],
+			"author_override": "Adelphoi Zangaki (Zangaki Brothers studio, active 1860s–1890s)",
+			"date_override": "1870-1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Wedrowiec Series 1 Vol. 1 No. 17 1863 front page with alpine wood engraving (Warsaw Jozef Unger 1863, Polona P.35011 A-17)",
+			"description_en": "Front page of Polish illustrated geographic and travel weekly \"Wędrowiec\", Series 1, Vol. 1, No. 17 (1863), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Henri Herz - Les Elegantes Six Divertissements pour le Piano Suite 1 title page (Mainz B. Schott 1838, Polona Mus.III.98.497 Cim.)",
+			"description_en": "1838 Mainz engraved sheet music title page of \"Les Élégantes : six Divertissements pour le Piano, Suite 1, No 1–3\" by Henri Herz (1803–1888), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 33,
+			"stem": "Franz Hunten - Duo concertant pour piano et violon Op. 23 23 MP title page (Leipzig F. Hofmeister ca. 1827, Polona Mus.III.121.958)",
+			"description_en": "Ca. 1827 Leipzig 22.5-megapixel engraved sheet music title page of \"Duo concertant pour piano & violon, oeuvre 23\" by Franz Hünten (1793–1878), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 34,
+			"stem": "Henri Herz - La Polka Op. 135 piano sheet music title page (Warsaw G. Sennewald ca. 1845, Polona Mus.II.21.814 Cim.)",
+			"description_en": "Ca. 1845 Warsaw lithographed sheet music title page of \"La Polka, op. 135, arrangée pour le piano\" by Henri Herz (1803–1888), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 35,
+			"stem": "Henri Herz after Gaetano Donizetti - Grande fantaisie sur Lucia di Lammermoor Op. 102 ornamental title page (Mainz B. Schott before 1844, Polona Mus.III.64.621 Cim)",
+			"description_en": "Pre-1844 Mainz & Antwerp ornamental lithographed title page of \"Grande fantaisie pour piano seul sur des motifs favoris de Lucia di Lammermoor de Donizetti, op. 102\" by Henri Herz (1803–1888), published by B. Schott; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 36,
+			"stem": "Leo Delibes - Pizzicato-polka from Sylvia ballet 27 MP Warsaw Echo Muzyczne illustrated cover (Warsaw 1884, Polona Mus.III.85.566)",
+			"description_en": "1884 Warsaw 26.7-megapixel illustrated supplement cover of \"Echo Muzyczne, Teatralne i Artystyczne\" featuring Léo Delibes's (1836–1891) \"Pizzicato-polka\" from the ballet \"Sylvia\" (together with Karol Różalski's \"Brunetka-polka\"); National Library of Poland.",
+			"categories": [
+				"Léo Delibes",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Hunten after Gioachino Rossini - Fantaisie sur La Donna del Lago Op. 24 title page (Vienna Czerny and Warsaw Magnus ca. 1855, Polona BJ Muz. 19835 III)",
+			"description_en": "Ca. 1855 Vienna & Warsaw engraved sheet music title page of \"Fantaisie sur des thèmes favoris de l'Opéra La Donna del Lago de Rossini, oeuvre 24\" by Franz Hünten (1793–1878), published by Joseph Czerny and Karol Ludwik Magnus; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Hunten - Air Italien varie Op. 33 23 MP piano sheet music title page (Leipzig C. F. Peters ca. 1829, Polona Mus.III.121.960)",
+			"description_en": "Ca. 1829 Leipzig 22.7-megapixel engraved sheet music title page of \"Air Italien varié pour le pianoforte et dédié à Miss Beckwith, op. 33\" by Franz Hünten (1793–1878), published by Bureau de Musique de C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		}
+	]
+}
