@@ -1,0 +1,423 @@
+{
+	"batch": 168,
+	"summary_title": "Add Polona Batch 168 manifest and receipts",
+	"summary_body": "Crosses 4,500+ live audited Wikimedia Commons files! Adds 31 curated full-resolution public-domain scans from Polona.pl: six 1489-1609 incunabula and Renaissance prints highlighted by 1512 Krakow Andrzej Krzycki wedding woodcut for Sigismund I and Barbara Zapolya, 1489 Strasbourg Saint Bonaventure Opuscula, 1494 Leipzig Balthasar de Porta incunabulum (BJ), 1556 Wittenberg Nikolaus Selnecker (BJ), 1558 Frankfurt/Oder Kaspar Langerfeld, and 1609 Leiden Janus Dousa, five 69-183 MP Friedrich Handtke & Daniel Gottlob Reymann topographic maps (183 MP 1850 Bessarabia & Podolia, 104 MP 1843 Brest, 102 MP Karlsruhe, 71 MP Ghent, 69 MP Villingen), four Old Master prints (1652 Caspar Merian portrait of King John II Casimir, 1844 47 MP Charles Marville Salvator Rosa chez les brigands, and 1613/1632 Jacques Callot etchings), six archival photographs (five 59-71 MP Felix Bonfils views of Al-Aqsa Mosque interior, Golden Gate interior, Bethlehem Nativity Grotto, Baalbek cyclopean walls & Rachel's Tomb, plus Edward Trzemeski portrait of Stanislaw Dobrzanski), four 1861-1862 Wikidata-linked Tygodnik Illustrowany issues, and six 1840-1865 scores (54 MP 1840 Paris Fetis/Moscheles/Chopin/Thalberg Methode des methodes, Beethoven Sonatas ed. Liszt, 1840 Liszt Lucia di Lammermoor, Josef Strauss, Sigismond Thalberg).",
+	"creator_death_years": {
+		"Bonawentura (święty ; ok. 1221-1274) Autor": 1274,
+		"Krzycki, Andrzej (1482-1537)": 1537,
+		"Balthasar de Porta ( -około 1500) ; Faber, Ioannes de Werdea ( -1505)": 1505,
+		"Does, Johan van der (1545-1604)": 1604,
+		"Selnecker, Nikolaus (1530-1592)": 1592,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Marville, Charles (1813-1879). Rytownik": 1879,
+		"Merian, Caspar (1627-1686)": 1686,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Fétis, François-Joseph (1784-1871)": 1871,
+		"Strauss, Josef (1827-1870)": 1870,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Thalberg, Sigismond (1812-1871)": 1871
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Kaspar Langerfeld - Elegia de obitu Petri Langerfeldii senatoris Regiomontani title page (Frankfurt an der Oder Johann Eichorn 1558, Polona SD XVI.Qu.6247 adl.)",
+			"description_en": "1558 Frankfurt (Oder) Renaissance elegiac title page \"Elegia Casparis Langerfeldii de obitu [...] Petri Langerfeldii senatoris Regiomontani in Prussia\" by Kaspar Langerfeld (fl. 1558), printed by Johann Eichorn; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Kaspar Langerfeld (fl. 1558)",
+			"date_override": "1558",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Saint Bonaventure - Opuscula incunabulum rubricated leaf (Strasbourg Martin Flach 1489, Polona SD Inc.F.1032)",
+			"description_en": "1489 Strasbourg 16.4-megapixel rubricated incunabulum leaf from \"Opuscula\" by Franciscan theologian Saint Bonaventure (ca. 1221–1274), printed by Martin Flach on 31 October 1489; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Bonaventura",
+				"National Library of Poland"
+			],
+			"date_override": "1489-10-31"
+		},
+		{
+			"seq": 3,
+			"stem": "Andrzej Krzycki - Epithalamium for King Sigismund I and Barbara Zapolya heraldic woodcut title page (Krakow 1512, Polona)",
+			"description_en": "1512 Kraków Renaissance title page with woodcut coats of arms of Poland, Lithuania, and the Zápolya family for \"In Augustissimum Sigismundi regis Poloniae et reginae Barbarae connubium carmen\" by Polish humanist and future Primate Andrzej Krzycki (1482–1537); National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland",
+				"Andrzej Krzycki",
+				"National Library of Poland"
+			],
+			"date_override": "1512"
+		},
+		{
+			"seq": 4,
+			"stem": "Balthasar de Porta and Johannes Fabri de Werdea - Expositio mysteriorum missae and Carmen de vita S. Onufrii incunabulum title (Leipzig Konrad Kachelofen 1494, Polona BJ St. Dr. Inc. 331)",
+			"description_en": "1494 Leipzig 21.5-megapixel incunabulum title page of \"Expositio mysteriorum missae. Carmen de vita s. Onufrii\" by Balthasar de Porta (d. ca. 1500) and Johannes Fabri de Werdea (d. 1505), printed by Konrad Kachelofen; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1494"
+		},
+		{
+			"seq": 5,
+			"stem": "Janus Dousa Johan van der Does - Poemata pleraque selecta edited by Petrus Scriverius title page (Leiden Thomas Basson 1609, Polona SD XVII.2.1478)",
+			"description_en": "1609 Leiden title page of \"Iani Douzae a Noortwyck Poemata pleraque selecta\" by Dutch humanist and statesman Janus Dousa (Johan van der Does, 1545–1604), edited by Petrus Scriverius (1576–1660) with contributions by Joseph Justus Scaliger and Justus Lipsius, printed by Thomas Basson; National Library of Poland.",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Janus Dousa",
+				"National Library of Poland"
+			],
+			"date_override": "1609"
+		},
+		{
+			"seq": 6,
+			"stem": "Nikolaus Selnecker - Carmen Panegyricum de Iohanne Baptista 19 MP Renaissance title page (Wittenberg Thomas Klug 1556, Polona BJ St. Dr. Cim. 5327)",
+			"description_en": "1556 Wittenberg 19.0-megapixel Renaissance title page of \"Carmen Panegyricum de Iohanne Baptista\" by German Lutheran theologian and hymnwriter Nikolaus Selnecker (1530–1592), printed by Thomas Klug; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Nikolaus Selnecker"
+			],
+			"date_override": "1556"
+		},
+		{
+			"seq": 7,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Villingen topographic map sheet 69 MP (Glogau C. Flemming 1873, Polona ZZK S-5 232 A)",
+			"description_en": "1873 Glogau 68.9-megapixel topographic map sheet \"Villingen\" (Black Forest / Baden-Württemberg) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Baden-Württemberg",
+				"Villingen-Schwenningen",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Karlsruhe topographic map sheet 102 MP (Glogau C. Flemming 1844-1885, Polona ZZK S-5 383 A)",
+			"description_en": "1844–1885 Glogau 101.5-megapixel topographic map sheet \"Karlsruhe\" from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Baden-Württemberg",
+				"Karlsruhe",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Brzesc Brest topographic map sheet 104 MP (before 1843, Polona ZZK S-5 308 A)",
+			"description_en": "Pre-1843 104.3-megapixel topographic map sheet \"Brzesz\" (Brześć / Brest on the Bug River) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Maps of Brest (Belarus)",
+				"Brest (Belarus)",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich Handtke - Karte von Bessarabien Podolien und den angrenzenden Landern 183 MP map (Glogau C. Flemming 1850, Polona ZZK 1 725)",
+			"description_en": "1850 Glogau 182.7-megapixel lithographed map \"Karte von Bessarabien, Podolien und den angrenzenden Ländern\" by German cartographer Friedrich Handtke (1815–1879), published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Old maps of Bessarabia",
+				"Maps of Podolia",
+				"Podolia",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Gent Ghent topographic map sheet 71 MP (Glogau C. Flemming 1865-1870, Polona ZZK S-5 099 A)",
+			"description_en": "1865–1870 Glogau 71.3-megapixel topographic map sheet \"Gent\" (East Flanders, Belgium) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Belgium",
+				"Old maps of Belgium",
+				"Ghent",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 12,
+			"stem": "Jacques Callot - Mort de Judas Death of Judas etching (Paris Israel Henriet 1632, Polona G.53562 I)",
+			"description_en": "1632 Paris 7.8-megapixel etching \"Mort de Judas\" (Mors funesta Iudae Proditoris) by French master printmaker Jacques Callot (1592–1635), published by Israël Henriet (ca. 1590–1661); National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1632"
+		},
+		{
+			"seq": 14,
+			"stem": "Jacques Callot after Andrea del Sarto - Holy Family circular etching (1613, Polona G.2570 Sz.)",
+			"description_en": "1613 4.9-megapixel circular copperplate etching of the Holy Family with young Saint John the Baptist after Andrea del Sarto by Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1613"
+		},
+		{
+			"seq": 16,
+			"stem": "Charles Marville - Salvator Rosa chez les brigands 47 MP lithograph engraving (1844, Polona G.49027 I)",
+			"description_en": "1844 46.6-megapixel Romantic landscape print \"Salvator Rosa chez les brigands\" by French illustrator and photographer Charles Marville (1813–1879); National Library of Poland.",
+			"categories": [
+				"Charles Marville",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1844"
+		},
+		{
+			"seq": 17,
+			"stem": "Caspar Merian - King John II Casimir of Poland Ioannes Casimirus copperplate portrait (1652, Polona G.62896 I)",
+			"description_en": "1652 12.7-megapixel oval copperplate portrait \"Ioannes Casimirus Dei Gratia Rex Poloniae\" of King John II Casimir Vasa (1609–1672) by German engraver Caspar Merian (1627–1686); National Library of Poland.",
+			"categories": [
+				"Caspar Merian",
+				"John II Casimir of Poland",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1652"
+		},
+		{
+			"seq": 21,
+			"stem": "Felix Bonfils - Interieur de la porte doree Golden Gate Jerusalem 59 MP albumen print (ca. 1875, Polona F.22681 IV A)",
+			"description_en": "Ca. 1875 58.9-megapixel albumen print \"Intérieur de la porte dorée = Interior of the Golden Gate\" on the Temple Mount in Jerusalem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Golden Gate (Jerusalem)",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 22,
+			"stem": "Felix Bonfils - Bethleem grotte de la Nativite 70 MP albumen print (ca. 1875, Polona F.20349 AFF.III-54)",
+			"description_en": "Ca. 1875 70.2-megapixel albumen print \"Bethléem grotte de la Nativité\" showing the Grotto of the Nativity altar in Bethlehem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Bethlehem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 23,
+			"stem": "Felix Bonfils - Jerusalem mosquee el-Aksa Al-Aqsa Mosque interior 71 MP albumen print (ca. 1870, Polona F.20326 AFF.III-54)",
+			"description_en": "Ca. 1870 70.7-megapixel albumen print \"Jérusalem, mosquée el-Aksa, intérieur\" documenting the colonnaded nave of Al-Aqsa Mosque by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Al-Aqsa Mosque",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Edward Trzemeski - Studio portrait of Polish actor and playwright Stanislaw Dobrzanski (Lwow ca. 1875, Polona F.3384)",
+			"description_en": "Ca. 1875 Lwów studio carte-de-visite portrait of Polish comic playwright and stage actor Stanisław Dobrzański (1847–1880) in clerical costume by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Stanisław Dobrzański",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - Baalbek murs cyclopeens colossal Roman stones 69 MP albumen print (ca. 1875, Polona F.20372 AFF.III-54)",
+			"description_en": "Ca. 1875 68.7-megapixel albumen print \"Balbek, murs cyclopéens (Syrie)\" showing the colossal megalithic podium stones of the Temple of Jupiter at Baalbek by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Felix Bonfils - Tombeau de Rachel Tomb of Rachel Bethlehem 71 MP albumen print (ca. 1870, Polona F.20340 AFF.III-54)",
+			"description_en": "Ca. 1870 70.5-megapixel albumen print \"Tombeau de Rachel\" documenting Rachel's Tomb near Bethlehem by French photographer Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Rachel's Tomb",
+				"Bethlehem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Vol. 6 No. 164 (15 November 1862, Warsaw Jozef Unger, Polona mf. 32990)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 6, No. 164 (15 November 1862), featuring a portrait of General Michał Sokolnicki, published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1862-11-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Vol. 6 No. 146 (12 July 1862, Warsaw Jozef Unger, Polona mf. 32990)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 6, No. 146 (12 July 1862), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1862-07-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 99 (17 August 1861, Warsaw Jozef Unger, Polona mf. 32897)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 4, No. 99 (17 August 1861), featuring the Kraków Fowler Brotherhood silver rooster (Kur bractwa kurkowego), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1861-08-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Vol. 6 No. 149 (2 August 1862, Warsaw Jozef Unger, Polona mf. 32990)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Vol. 6, No. 149 (2 August 1862), featuring a portrait of poet Wincenty Pol, published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1862-08-02",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Ludwig van Beethoven - Piano Sonata in D major Op. 10 No. 3 edited by Franz Liszt title (Wolfenbuttel L. Holle ca. 1860, Polona Mus.III.146.401)",
+			"description_en": "Ca. 1860 Wolfenbüttel 24.3-megapixel printed score title page of \"Sonaten für das Pianoforte solo. Heft 7, Sonate D-dur, oeuvre 10 no. 3\" by Ludwig van Beethoven (1770–1827), revised by Franz Liszt (1811–1886), published by L. Holle; National Library of Poland.",
+			"categories": [
+				"Ludwig van Beethoven",
+				"Franz Liszt",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Ludwig van Beethoven - Grand Piano Sonata in E-flat major Op. 7 edited by Franz Liszt title (Wolfenbuttel L. Holle ca. 1860, Polona Mus.III.146.399)",
+			"description_en": "Ca. 1860 Wolfenbüttel 24.1-megapixel printed score title page of \"Sonaten für das Pianoforte solo. Heft 4, Grosse Sonate Es-dur, oeuvre 7\" by Ludwig van Beethoven (1770–1827), revised by Franz Liszt (1811–1886), published by L. Holle; National Library of Poland.",
+			"categories": [
+				"Ludwig van Beethoven",
+				"Franz Liszt",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Francois-Joseph Fetis and Ignaz Moscheles - Methode des methodes 18 Etudes de perfectionnement 54 MP title (Paris 1840, Polona Mus.III.78.692 2 Cim.)",
+			"description_en": "1840 Paris 54.3-megapixel first-edition engraved title page of \"Méthode des méthodes pour le piano. 18 Études de perfectionnement\" edited by François-Joseph Fétis (1784–1871) and Ignaz Moscheles (1794–1870) containing first editions by Frédéric Chopin, Franz Liszt, Felix Mendelssohn, and Sigismond Thalberg; National Library of Poland.",
+			"categories": [
+				"François-Joseph Fétis",
+				"Frédéric Chopin",
+				"Franz Liszt",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 34,
+			"stem": "Josef Strauss after Jacques Offenbach - La Grande-Duchesse de Gerolstein Quadrille piano score (Warsaw J. Kaufmann before 1865, Polona Mus.III.82.698 Cim.)",
+			"description_en": "Pre-1865 Warsaw 10.9-megapixel printed piano score \"Quadrille über beliebte Motive der Offenbach'schen Oper: Grossherzogin von Gerolstein\" by Josef Strauss (1827–1870) after Jacques Offenbach (1819–1880), published by Józef Kaufmann; National Library of Poland.",
+			"categories": [
+				"Josef Strauss",
+				"Jacques Offenbach",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt after Gaetano Donizetti - Reminiscences de Lucia de Lammermoor Op. 13 title (Leipzig F. Hofmeister 1840, Polona Mus.III.96.442)",
+			"description_en": "1840 Leipzig 12.4-megapixel ornamental engraved title page of \"Réminiscences de Lucia de Lammermoor : fantaisie dramatique pour le piano : oeuvre 13\" by Franz Liszt (1811–1886) after Gaetano Donizetti (1797–1848), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Franz Liszt",
+				"Gaetano Donizetti",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 36,
+			"stem": "Sigismond Thalberg after Gaetano Donizetti - Deuxieme Morceau sur Lucrezia Borgia title (Leipzig Breitkopf and Hartel ca. 1863, Polona Mus.III.106.334)",
+			"description_en": "Ca. 1863 Leipzig 22.8-megapixel printed score title page of \"Deuxième Morceau sur Lucrezia Borgia de G. Donizetti : scène et choeur du 2e acte\" transcribed for piano by Sigismond Thalberg (1812–1871), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Gaetano Donizetti",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		}
+	]
+}
