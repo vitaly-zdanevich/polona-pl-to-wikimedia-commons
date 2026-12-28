@@ -1,0 +1,363 @@
+{
+	"batch": 158,
+	"summary_title": "Add Polona Batch 158 manifest and receipts",
+	"summary_body": "Includes four 1494-1611 incunabula and early prints (1494 Cologne Heinrich Quentell Aristotle Logica vetus rubricated folio leaf, 1499 Venice John Duns Scotus Metaphysica, 1608 Giessen Reinhard Konig Disputatio politica de majestate, 1611 Gdansk Johann Burchardi Disputatio ordinaria ethica), seven 29-69 MP maps (1812 55 MP Conrad Malte-Brun Grand Duchy of Warsaw & Prussia, 1812 European Russia & Austrian Empire, 1804 69 MP Mentelle & Malte-Brun Poland Partitions, 1828 60 MP Arrowsmith South Italy, 1848 50 MP France in 86 departments, 1861 Victor Adolphe Malte-Brun Algerian Sahara itinerary), six artworks and prints highlighted by 1850-1887 Jozef Ignacy Kraszewski original drawing of a lakeside villa (Jagiellonian Library), three 67-73 MP 1778 Vincenzo Brenna neoclassical villa elevations & longitudinal section, 1660 88 MP Robert Nanteuil portrait of Cardinal Cesar d'Estrees, and 1653 Nanteuil Queen Marie Louise Gonzaga, four archival photographs (27 MP 1 Oct 1863 Karol Beyer wide panorama of Warsaw & Kierbedz Bridge, 3 Feb 1863 Beyer Kierbedz Bridge, 1861 Beyer portrait of Fryderyk Skarbek, 1867 verso-verified Ludwig Angerer portrait of Ernst London), 1870 Series 2 No. 17 Wikidata-linked Wedrowiec front page (Ludovico Ariosto), and six 1853-1870 scores by Joseph Ascher (illustrated Podolia Mazurek Op. 107, 28 MP Souvenir de Leipzig, 29 MP Warsaw La montagnarde, La Juive Op. 70, Danse espagnole Op. 24) and Tekla Badarzewska (1859 Paris La priere d'une vierge).",
+	"creator_death_years": {
+		"König, Reinhard Autor": 1658,
+		"Jan Duns Szkot (błogosławiony ; ok. 1266-1308) Autor": 1308,
+		"Barbié du Bocage, Jean Guillaume (1795-1848)": 1848,
+		"Kraszewski, Józef Ignacy (1812-1887)": 1887,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Nanteuil, Robert (1623-1678)": 1678,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Ascher, Joseph (1829-1869)": 1869,
+		"Bądarzewska, Tekla (1834-1861)": 1861
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Reinhard Konig - Disputatio politica de majestate Giessen Academy title page (Giessen Caspar Chemlin 1608, Polona mf. B7416)",
+			"description_en": "1608 Giessen political treatise title page \"Disputatio politica de majestate\" chaired by jurist Reinhard König (1583–1658) with respondent Georg Breithaupt, printed by Caspar Chemlin; National Library of Poland.",
+			"categories": [
+				"1608 books",
+				"National Library of Poland"
+			],
+			"date_override": "1608"
+		},
+		{
+			"seq": 2,
+			"stem": "Johann Burchardi and Andreas Aidius - Disputatio ordinaria ethica sexta Gdansk Gymnasium title page (Gdansk Andreas Hunefeld 1611, Polona mf. B5478)",
+			"description_en": "Pre-October 1611 Gdańsk ornamental woodcut border title page of \"Disputatio ordinaria ethica sexta ex Aristotelicis fontibus de liberalitate et magnificentia\" defended at the Academic Gymnasium of Gdańsk by Johann Burchardi under Andreas Aidius, printed by Andreas Hünefeld; National Library of Poland.",
+			"categories": [
+				"1611 books",
+				"National Library of Poland"
+			],
+			"author_override": "Johann Burchardi (fl. 1611), praeses Andreas Aidius",
+			"date_override": "1611",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "John Duns Scotus - Quaestiones in Aristotelis Metaphysica incunabulum title page (Venice Johannes Hamman 1499, Polona SD Inc.Qu.223)",
+			"description_en": "20 August 1499 Venice incunabulum title page of \"Quaestiones subtilissimae Scoti in Metaphysicam Aristotelis\" by John Duns Scotus (ca. 1266–1308), edited by Maurice O'Fihely and printed by Johannes Hamman for Andrea Torresano; National Library of Poland.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"John Duns Scotus",
+				"National Library of Poland"
+			],
+			"date_override": "1499-08-20"
+		},
+		{
+			"seq": 4,
+			"stem": "Aristotle - Logica vetus with Porphyry Isagoge rubricated folio incunabulum leaf (Cologne Heinrich Quentell 1494, Polona SD Inc.F.1019)",
+			"description_en": "16 March 1494 Cologne rubricated two-column folio incunabulum opening leaf of \"Logica vetus\" (Aristotle's Categories with Porphyry's Isagoge and Gilbert de la Porrée's Liber sex principiorum), printed by Heinrich Quentell; National Library of Poland.",
+			"categories": [
+				"1494 books",
+				"Incunabula",
+				"Aristotle",
+				"National Library of Poland"
+			],
+			"author_override": "Aristotle (384–322 BCE), Porphyry, and Gilbert de la Porrée",
+			"date_override": "1494-03-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Conrad Malte-Brun - Grand Duche de Varsovie et Prusse 55 MP Napoleonic map (Paris F. Buisson 1812, Polona ZZK 25 036)",
+			"description_en": "1812 Paris 54.8-megapixel hand-colored engraved map \"Gd. Duché de Varsovie : Prusse\" showing the Napoleonic Duchy of Warsaw and Prussia on the eve of the 1812 campaign, by Conrad Malte-Brun (1775–1826), published by François Buisson; National Library of Poland.",
+			"categories": [
+				"1812 maps",
+				"Malthe Conrad Bruun",
+				"Maps of the Duchy of Warsaw",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"author_override": "Conrad Malte-Brun (1775–1826), engraved by Jean-Baptiste-Marie Chamouin",
+			"date_override": "1812",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Conrad Malte-Brun and Pierre Lapie - Partie septentrionale de la Russie d'Europe 47 MP map (Paris F. Buisson 1812, Polona ZZK 8 571)",
+			"description_en": "1812 Paris 47.0-megapixel hand-colored engraved map \"Partie septentrionale de la Russie d'Europe\" by Conrad Malte-Brun (1775–1826) and Pierre Lapie (1779–1850), published by François Buisson; National Library of Poland.",
+			"categories": [
+				"1812 maps",
+				"Malthe Conrad Bruun",
+				"Old maps of Russia",
+				"National Library of Poland"
+			],
+			"author_override": "Conrad Malte-Brun (1775–1826) and Pierre Lapie (1779–1850)",
+			"date_override": "1812",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Conrad Malte-Brun and Pierre Lapie - Empire d'Autriche 48 MP Napoleonic map (Paris F. Buisson 1812, Polona ZZK 8 761)",
+			"description_en": "1812 Paris 48.0-megapixel hand-colored engraved map \"Empire d'Autriche\" depicting the Austrian Empire in 1812 by Conrad Malte-Brun (1775–1826) and Pierre Lapie (1779–1850), published by François Buisson; National Library of Poland.",
+			"categories": [
+				"1812 maps",
+				"Malthe Conrad Bruun",
+				"Old maps of Austria",
+				"National Library of Poland"
+			],
+			"author_override": "Conrad Malte-Brun (1775–1826) and Pierre Lapie (1779–1850)",
+			"date_override": "1812",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Victor Adolphe Malte-Brun - Carte de l'itineraire de Geryville au Gourara Algerian Sahara 29 MP map (Paris Becquet 1861, Polona Lublin 27 IX)",
+			"description_en": "1861 Paris 29.2-megapixel engraved expedition map \"Carte de l'itinéraire de Géry-Ville au Gourara et à l'Ouguerout\" tracing Commandant Victor Colonieu's Saharan expedition in Algeria, engraved by Victor Adolphe Malte-Brun (1816–1889); Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1861 maps",
+				"Victor Adolphe Malte-Brun",
+				"Old maps of Africa"
+			],
+			"author_override": "Victor Adolphe Malte-Brun (1816–1889)",
+			"date_override": "1861",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Edme Mentelle and Conrad Malte-Brun - Pologne avec les partages de 1772 1793 et 1795 69 MP map (Paris 1804, Polona ZZK 16 181)",
+			"description_en": "1804 Paris 69.2-megapixel engraved map \"Pologne avec les partages de 1792 [1772], 1793 et 1795\" documenting the three Partitions of Poland, by Edme Mentelle (1730–1815) and Conrad Malte-Brun (1775–1826), engraved by Jean-Baptiste Pierre Tardieu; National Library of Poland.",
+			"categories": [
+				"1804 maps",
+				"Edme Mentelle",
+				"Malthe Conrad Bruun",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Edme Mentelle (1730–1815) and Conrad Malte-Brun (1775–1826)",
+			"date_override": "1804",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Aaron and Samuel Arrowsmith - South Italy and Sicily 60 MP engraved map (London 1828, Polona ZZK 23 033)",
+			"description_en": "1828 London 60.2-megapixel engraved map \"S. Italy\" depicting southern Italy, the Kingdom of the Two Sicilies, and Sicily, published by Aaron and Samuel Arrowsmith; National Library of Poland.",
+			"categories": [
+				"1828 maps",
+				"Aaron Arrowsmith",
+				"Old maps of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Aaron Arrowsmith Jr. (1802–1854) and Samuel Arrowsmith (d. 1839)",
+			"date_override": "1828",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Jean-Guillaume Barbie du Bocage - France divisee en 86 departements 50 MP hand-colored map (Paris Maison Basset 1848, Polona ZZK 8 895)",
+			"description_en": "1848 Paris 50.3-megapixel hand-colored engraved map \"France divisée en 86 départements : avec sièges archiépiscopaux et épiscopaux\" by Jean-Guillaume Barbié du Bocage (1795–1848) with Alexandre Vuillemin and Auguste Henri Dufour, published by Maison Basset; National Library of Poland.",
+			"categories": [
+				"1848 maps",
+				"Old maps of France",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 13,
+			"stem": "Jozef Ignacy Kraszewski - Two-story lakeside villa surrounded by trees pencil drawing (1850-1887, Polona BJ Graf. I.R. 1465)",
+			"description_en": "1850–1887 original pencil landscape drawing of a two-story lakeside villa framed by trees by Polish novelist, historian, and graphic artist Józef Ignacy Kraszewski (1812–1887); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Józef Ignacy Kraszewski",
+				"19th-century drawings",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1850-1887"
+		},
+		{
+			"seq": 14,
+			"stem": "Vincenzo Brenna - Neoclassical villa side elevation with domed semi-oval wings 73 MP architectural drawing (1777-1778, Polona R.5004)",
+			"description_en": "1777–1778 72.5-megapixel neoclassical architectural ink-and-wash drawing showing a villa side elevation flanked by two domed semi-oval wings and column details, by Vincenzo Brenna (1745–1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 15,
+			"stem": "Vincenzo Brenna - Longitudinal architectural section of neoclassical villa with quadriga portico 67 MP drawing (1777-1778, Polona R.5001)",
+			"description_en": "1777–1778 67.2-megapixel neoclassical architectural longitudinal section ink-and-wash drawing of a grand villa crowned by a quadriga portico, by Vincenzo Brenna (1745–1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 17,
+			"stem": "Robert Nanteuil - Portrait of Cardinal Cesar d'Estrees Bishop of Laon 88 MP copperplate engraving (1660, Polona G.40051 WAF.1512)",
+			"description_en": "1660 87.9-megapixel Baroque copperplate portrait engraving \"Caesar d'Estrées : Episcopus Dux Laudunensis Par Franciae\" depicting French diplomat and Cardinal César d'Estrées (1628–1714) by French master engraver Robert Nanteuil (1623–1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"César d'Estrées",
+				"1660 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1660"
+		},
+		{
+			"seq": 18,
+			"stem": "Robert Nanteuil after Justus van Egmont - Portrait of Queen Marie Louise Gonzaga engraving (1653, Polona G.3277)",
+			"description_en": "1653 Baroque copperplate oval portrait engraving \"Louyse Marie Reine de Pologne et de Suède\" of Queen Marie Louise Gonzaga (1611–1667) by Robert Nanteuil (1623–1678) after Justus van Egmont (1601–1674); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Marie Louise Gonzaga",
+				"1653 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1653"
+		},
+		{
+			"seq": 19,
+			"stem": "Vincenzo Brenna and Giuseppe Mannocchi - Front facade elevation of neoclassical villa with pediment portico 73 MP drawing (1777-1778, Polona R.5003)",
+			"description_en": "1777–1778 73.3-megapixel neoclassical architectural front elevation ink-and-wash drawing of a grand villa with triangular-pedimented portico by Vincenzo Brenna (1745–1820) and Giuseppe Mannocchi; National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 21,
+			"stem": "Ludwig Angerer - Portrait of Ernst London archival cabinet photograph (Vienna 1867, Polona F.15172 AFF.II-6)",
+			"description_en": "1867 Vienna verso-verified albumen vignette portrait of Ernst London by Imperial Court photographers Ludwig Angerer (1827–1879) and Victor Angerer (1839–1894); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of Polish economist and writer Count Fryderyk Skarbek photograph (Warsaw 1861, Polona F.68953 W)",
+			"description_en": "1861 Warsaw verso-verified albumen carte-de-visite portrait of Polish economist, historian, and novelist Count Fryderyk Skarbek (1792–1866) photographed by Karol Beyer (1818–1877) and distributed by J. Kaufmann i Spółka; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Fryderyk Skarbek",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Construction of Kierbedz Bridge piers and iron trusses Warsaw archival photograph (3 February 1863, Polona F.17138 G)",
+			"description_en": "3 February 1863 Warsaw documentary albumen photograph showing the masonry piers and iron truss construction of the Kierbedź Bridge across the Vistula River, by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Kierbedź Bridge",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863-02-03"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Wide panorama of Warsaw and Kierbedz Bridge construction across the Vistula 27 MP photograph (1 October 1863, Polona F.1 VI)",
+			"description_en": "1 October 1863 Warsaw 26.9-megapixel multi-plate panoramic archival albumen photograph showing the Vistula riverfront, Praga bank, and Kierbedź Bridge construction works, by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Kierbedź Bridge",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863-10-01"
+		},
+		{
+			"seq": 28,
+			"stem": "Wedrowiec Series 2 Vol. 1 No. 17 28 April 1870 front page with portrait of Ludovico Ariosto (Warsaw Jozef Unger 1870, Polona P.35011 A-1870-17)",
+			"description_en": "Front page of Polish illustrated geographic and literary weekly \"Wędrowiec\", Series 2, Vol. 1, No. 17 (28 April 1870), published in Warsaw by Józef Unger (1817–1874), featuring a wood-engraved portrait of Italian Renaissance poet Ludovico Ariosto; National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1870 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Józef Unger (1817–1874)",
+			"date_override": "1870-04-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Joseph Ascher - Podolia Mazurek pour piano Op. 107 illustrated Ukrainian-Polish title page (Mainz B. Schott ca. 1863, Polona Mus.III.162.205 Cim.)",
+			"description_en": "Ca. 1863 Mainz illustrated lithographed title page depicting Podolian folk dancers for \"Podolia : mazurek pour piano, op. 107\" by Joseph Ascher (1829–1869), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 30,
+			"stem": "Joseph Ascher - Souvenir de Leipzig Grande Valse brillante Op. 2 28 MP title page (Leipzig Hofmeister 1862, Polona Mus.III.97.220)",
+			"description_en": "1862 Leipzig 27.9-megapixel ornamental lithographed title page of \"Souvenir de Leipzig : grande valse brillante pour le piano, op. 2\" by Joseph Ascher (1829–1869), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 31,
+			"stem": "Joseph Ascher - La montagnarde Mazurka de salon 29 MP Warsaw title page (Warsaw Julian Muller ca. 1870, Polona Mus.III.108.165)",
+			"description_en": "Ca. 1870 Warsaw 29.2-megapixel lithographed sheet music title page of \"La montagnarde : mazurka de salon pour le piano\" by Joseph Ascher (1829–1869), printed at Lithographie J. Müller; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 32,
+			"stem": "Joseph Ascher - Danse espagnole Fragment de salon Op. 24 22 MP title page (Mainz B. Schott 1853, Polona Mus.III.147.668)",
+			"description_en": "1853 Mainz 22.0-megapixel lithographed sheet music title page of \"Danse espagnole : fragment de salon pour piano, op. 24\" by Joseph Ascher (1829–1869), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 33,
+			"stem": "Joseph Ascher after Fromental Halevy - Morceau de salon sur La Juive Op. 70 22 MP title page (Mainz B. Schott 1858-1861, Polona Mus.III.145.157)",
+			"description_en": "1858–1861 Mainz 22.2-megapixel engraved sheet music title page of \"Morceau de salon sur La Juive : opéra de F. Halévy, pour piano, op. 70\" by Joseph Ascher (1829–1869), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858-1861"
+		},
+		{
+			"seq": 35,
+			"stem": "Tekla Badarzewska - La priere d'une vierge Paris early edition title page (Paris Brandus et Dufour 1859, Polona Mus.III.75.677 Cim)",
+			"description_en": "1859 Paris lifetime edition sheet music title page of the world-famous piano salon piece \"La prière d'une vierge\" (The Maiden's Prayer) by Polish composer Tekla Bądarzewska (1834–1861), published by G. Brandus et S. Dufour; National Library of Poland.",
+			"categories": [
+				"Tekla Bądarzewska",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		}
+	]
+}
