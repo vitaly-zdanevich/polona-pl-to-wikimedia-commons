@@ -1,0 +1,290 @@
+{
+	"batch": 176,
+	"summary_title": "Add Polona Batch 176 manifest and receipts",
+	"summary_body": "Adds 21 curated full-resolution public-domain scans from Polona.pl: three 1493-1632 incunabula and Renaissance prints (1632 Krakow Franciszek Cezary Grzegorz Knapiusz Thesauri Polonolatinograeci Tomus III Adagia Polonica, ca. 1501 Cologne Martin von Werden Aristotle Problemata woodcut title, 1493 Venice Peregrinus de Pasqualibus Diogenes Laertius Vitae philosophorum incunabulum), two 185-187 MP Homann Heirs maps (187 MP 1745 Johann Matthias Hase Ducatus Silesiae and 185 MP 1750 Tobias Mayer hand-colored Mappa geographica Regni Poloniae — 70x higher resolution than existing Commons scan), six 17th-19th-century prints (65 MP Seweryn Oleszczynski Bank Polski printing inspector Gresser & Tomb of Bishop Stanislaw Lubienski, 38 MP 1858 Artur Grottger Prince Adam Czartoryski, Antoni Oleszczynski reliquary & Tomb of Catherine Opalinska in Nancy, 17th-century engraving of Dietrich II Margrave of Landsberg), four 1880s archival photographs (49 MP Ignacy Krieger Kosciuszko Mound, 49 MP Tomb of Sigismund II Augustus in Wawel Cathedral & Krakow Sukiennice east facade, plus verso-verified Edward Trzemeski Lwow Ramult circle portrait), and six 1852-1880 scores (Karol Kurpinski & Jozef Damse Wesele w Ojcowie, Frederic Chopin Tarantelle Op. 43, Michal Kleofas Oginski Four Polonaises arr. Ignacy Feliks Dobrzynski, Gaetano Donizetti Cavatina, and two distinct illustrated editions of Tekla Badarzewska La priere d'une vierge).",
+	"creator_death_years": {
+		"Knapiusz, Grzegorz (ok. 1564-1639)": 1639,
+		"Mayer, Tobias (1723-1762) Autor": 1762,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Grottger, Artur (1837-1867)": 1867,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Chopin, Fryderyk (1810-1849). Kompozytor": 1849,
+		"Ogiński, Michał Kleofas (1765-1833)": 1833,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Bądarzewska, Tekla (1834-1861)": 1861
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Grzegorz Knapiusz - Thesauri Polonolatinograeci Tomus III Adagia Polonica title page (Krakow Franciszek Cezary 1632, Polona SD XVII.3.3120)",
+			"description_en": "1632 Kraków 12.3-megapixel title page of \"Thesauri Polonolatinograeci [...] Tomus Tertius continens Adagia Polonica Selecta\" — the foundational dictionary of Polish proverbs by Jesuit lexicographer Grzegorz Knapiusz (ca. 1564–1639), printed by Franciszek Cezary; National Library of Poland.",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"Grzegorz Knapski",
+				"National Library of Poland"
+			],
+			"date_override": "1632"
+		},
+		{
+			"seq": 4,
+			"stem": "Aristotle - Problemata Aristotelis woodcut title page (Cologne Martin von Werden ca. 1501, Polona SD Inc.Qu.261 adl.)",
+			"description_en": "Ca. 1501 Cologne early Renaissance title page with scholar woodcut of \"Problemata Aristotelis\" (attributed to Aristotle, 384–322 BCE), printed by Martin von Werden; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Germany",
+				"Aristotle",
+				"National Library of Poland"
+			],
+			"author_override": "Pseudo-Aristotle (after Aristotle, 384–322 BCE)",
+			"date_override": "1501",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Diogenes Laertius - Vitae et sententiae philosophorum incunabulum 16 MP title page (Venice Peregrinus de Pasqualibus 1493, Polona SD Inc.F.1186 adl.)",
+			"description_en": "1493 Venice 15.8-megapixel incunabulum title page of \"Vitae et sententiae philosophorum\" by ancient Greek biographer Diogenes Laërtius (fl. 3rd century CE), translated into Latin by Ambrogio Traversari (1386–1439), edited by Benedetto Brugnoli (1427–1502), and printed by Pellegrino Pasquali on 19 July 1493; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Diogenes Laërtius",
+				"National Library of Poland"
+			],
+			"author_override": "Diogenes Laërtius (3rd century CE), translated by Ambrogio Traversari (1386–1439)",
+			"date_override": "1493-07-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Tobias Mayer - Mappa geographica Regni Poloniae 185 MP hand-colored map (Nuremberg Homann Heirs 1750, Polona ZZK 23 587)",
+			"description_en": "1750 Nuremberg 185.0-megapixel hand-colored copperplate map \"Mappa geographica Regni Poloniae : ex novissimis quot quot sunt mappis specialibus composita\" by German astronomer and cartographer Tobias Mayer (1723–1762), published by Homann Heirs (Homanniani Heredes); National Library of Poland.",
+			"categories": [
+				"Tobias Mayer",
+				"Maps by Homannsche Erben",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1750"
+		},
+		{
+			"seq": 10,
+			"stem": "Johann Matthias Hase and Homann Heirs - Ducatus Silesiae tabula geographica prima Lower Silesia 187 MP map (Nuremberg 1745, Polona ZZK 1 564)",
+			"description_en": "1745 Nuremberg 186.9-megapixel hand-colored copperplate map \"Ducatus Silesiae tabula geographica prima, Inferiorem eius partem\" (Lower Silesia with coats of arms of its nine principalities) after German mathematician and cartographer Johann Matthias Hase (1684–1742), published by Homann Heirs (Homanniani Heredes); National Library of Poland.",
+			"categories": [
+				"Johann Matthias Hase",
+				"Maps by Homannsche Erben",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"author_override": "Johann Matthias Hase (1684–1742), published by Homann Heirs",
+			"date_override": "1745",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Seweryn Oleszczynski - Tomb of Bishop Stanislaw Lubienski zincograph (Warsaw Bank Polski before 1863, Polona G.33658)",
+			"description_en": "Pre-1863 Warsaw zincograph \"Nagrobek Stanisława Łubieńskiego\" depicting the funerary monument of Bishop Stanisław Łubieński by Seweryn Oleszczyński (1801–1876), printed at the Bank Polski workshop; National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Stanisław Łubieński",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1863"
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczynski - Historical reliquary engraving (1817-1850, Polona G.1959)",
+			"description_en": "1817–1850 copperplate engraving \"Relikwiarz\" depicting a Polish ecclesiastical reliquary by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 18,
+			"stem": "Seweryn Oleszczynski - Gresser Inspector of the Bank Polski Press 65 MP lithograph (1821-1850, Polona G.3087 II)",
+			"description_en": "1821–1850 64.9-megapixel lithographed portrait of Gresser, Inspector of the Bank Polski Printing Office, by Polish printmaker Seweryn Oleszczyński (1801–1876); National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski - Tomb of Queen Catherine Opalinska in Nancy engraving (1832-1833, Polona G.1943)",
+			"description_en": "1832–1833 copperplate engraving depicting Nicolas Sébastien Adam's Baroque funerary monument of Queen Catherine Opalińska (Katarzyna Leszczyńska) in the Church of Notre-Dame-de-Bonsecours in Nancy by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Katarzyna Leszczyńska (née Opalińska)",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 20,
+			"stem": "Anonymous 17th-century engraver - Dietrich II Margrave of Landsberg full-length engraving (1601-1700, Polona G.9521 I)",
+			"description_en": "17th-century 12.7-megapixel full-length copperplate portrait engraving \"Dietrich II : Margraf zu Landsberg\" (Theodoric of Landsberg); National Library of Poland.",
+			"categories": [
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "Anonymous 17th-century engraver",
+			"date_override": "1700",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Artur Grottger - Prince Adam Jerzy Czartoryski 38 MP portrait lithograph (Vienna J. Stoufs 1858, Polona G.12048)",
+			"description_en": "1858 Vienna 38.1-megapixel lithographed portrait of Polish statesman Prince Adam Jerzy Czartoryski by Polish Romantic artist Artur Grottger (1837–1867), printed by Joseph Stoufs; National Library of Poland.",
+			"categories": [
+				"Artur Grottger",
+				"Adam Jerzy Czartoryski",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1858"
+		},
+		{
+			"seq": 22,
+			"stem": "Ignacy Krieger - Sukiennice Cloth Hall east facade Krakow photograph (Krakow ca. 1880, Polona F.108228 G)",
+			"description_en": "Ca. 1880 Kraków 10.8-megapixel albumen architectural photograph \"Sukiennice (strona wschodnia)\" showing the east side of the Kraków Cloth Hall on the Main Market Square by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Sukiennice",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Ignacy Krieger - Kosciuszko Mound in Krakow 49 MP albumen photograph (Krakow ca. 1880, Polona F.17832 AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.9-megapixel albumen landscape photograph \"Mogiła Tadeusza Kościuszki\" showing Kościuszko Mound and surrounding fortifications by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Kościuszko Mound",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Edward Trzemeski - Gentleman from the Ramult family circle portrait photograph (Lwow 1877-1887, Polona F.119748 AFF.III-149)",
+			"description_en": "1877–1887 Lwów studio carte-de-visite portrait photograph of a gentleman from the Ramułt family circle by Polish photographer Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1887"
+		},
+		{
+			"seq": 27,
+			"stem": "Ignacy Krieger - Tomb of King Sigismund II Augustus in Wawel Cathedral 49 MP albumen photograph (Krakow ca. 1880, Polona F.17828 AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel albumen interior photograph \"Pomnik Zygmunta Augusta II, w katedrze krakowskiej\" documenting the Renaissance royal tomb of King Sigismund II Augustus inside Sigismund's Chapel at Wawel Cathedral by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel Cathedral",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Kurpinski and Jozef Damse - Wesele w Ojcowie ballet 22 MP sheet music (Warsaw J. Muller ca. 1865, Polona Mus.III.104.582.Cim.)",
+			"description_en": "Ca. 1865 Warsaw 21.8-megapixel sheet music title page of the Polish folk ballet \"Wesele w Ojcowie\" by Karol Kurpiński (1785–1857) and Józef Damse (1789–1852), arranged by Romuald Zientarski (1829–1874) and published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Frederic Chopin - Tarantelle Op. 43 21 MP sheet music (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.102.219)",
+			"description_en": "Ca. 1880 Warsaw 21.2-megapixel piano sheet music title page of \"Tarantelle op. 43\" by Frédéric Chopin (1810–1849), edited by Rudolf Strobl (1831–1915) and Jan Kleczyński (1837–1895), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Michal Kleofas Oginski - Cztery najulubiensze polonezy arr. Ignacy Feliks Dobrzynski 20 MP sheet music (Warsaw F. Hosick ca. 1870, Polona Mus.III.143.069)",
+			"description_en": "Ca. 1870 Warsaw 19.5-megapixel piano sheet music title page of \"Cztery najulubieńsze polonezy\" by Michał Kleofas Ogiński (1765–1833), arranged by Ignacy Feliks Dobrzyński (1807–1867) and published by Ferdynand Hösick; National Library of Poland.",
+			"categories": [
+				"Michał Kleofas Ogiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Gaetano Donizetti - Cavatina 21 MP sheet music (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.150.094)",
+			"description_en": "Ca. 1880 Warsaw 21.3-megapixel vocal sheet music title page of \"Cavatina\" by Italian opera composer Gaetano Donizetti (1797–1848), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Tekla Badarzewska - La priere d une vierge illustrated sheet music (Offenbach J. Andre ca. 1880, Polona Mus.III.109.570)",
+			"description_en": "Ca. 1880 Offenbach illustrated piano sheet music title page of \"La prière d'une vierge\" (A Maiden's Prayer) by Polish composer Tekla Bądarzewska (1834–1861), published by Johann André; National Library of Poland.",
+			"categories": [
+				"Tekla Bądarzewska",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Tekla Badarzewska - La priere d une vierge illustrated sheet music (Breslau J. Hainauer 1852-1859, Polona Mus.III.80.143)",
+			"description_en": "1852–1859 Breslau (Wrocław) illustrated piano sheet music title page of \"La prière d'une vierge\" (A Maiden's Prayer) by Polish composer Tekla Bądarzewska (1834–1861), published by Julius Hainauer; National Library of Poland.",
+			"categories": [
+				"Tekla Bądarzewska",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		}
+	]
+}
