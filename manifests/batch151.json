@@ -1,0 +1,401 @@
+{
+	"batch": 151,
+	"summary_title": "Add Polona Batch 151 manifest and receipts",
+	"summary_body": "Crosses 4,000+ live audited Wikimedia Commons files! Includes seven 1479-1555 incunabula and liturgical masterpieces highlighted by 1492 Mainz Peter Schoffer 80 MP Missale Gnesnense et Cracoviense illuminated miniature and 1484 Mainz 53 MP Missale Cracoviense illuminated calendar (Jagiellonian Library), 1555 Mainz 49 MP Missale ecclesiae et Provinciae Gnesnensis Saints Adalbert & Stanislaus woodcut (Princes Czartoryski Library), 1496 Strasbourg 24 MP Nicholas of Dinkelsbuhl Postilla, 1486 Strasbourg 54 MP William of Paris Postilla rubricated opening, 1493 Nuremberg Anton Koberger Pope Gregory IX Decretales, and 1479 Nuremberg Alexander de Nevo, four 44-85 MP maps of Poland (1831 London SDUK 85 MP Poland in eight palatinates and 1748/1756/1769 Georges-Louis Le Rouge), five Antoni Oleszczynski engravings (Stanislaw Malachowski, Konstanty Gaszynski, Tatar envoys, Connetable de Chatillon), five archival photographs (70 MP ca. 1880 Juliusz Dutkiewicz Rakovets Castle on the Dniester, 59 MP Adelphoi Zangaki Dendera Temple Egypt, and three 1862 Karol Beyer Warsaw landmarks: Saxon Palace, Holy Cross Church, Sigismund's Column), four 1865-1867 Wikidata-linked Klosy front pages including 5 July 1865 Vol. 1 No. 1 inaugural issue, and six 1830-1873 scores by Sigismond Thalberg (Norma Op. 12, La Cadence Op. 36), Franz Hunten (1843 illustrated Les Bords du Rhin), Henri Herz, and Max Bruch (Op. 37).",
+	"creator_death_years": {
+		"Guillelmus Parisiensis": 1249,
+		"Nicolaus de Dinkelsbühl (około 1360-1433)": 1433,
+		"Alexander de Nevo (?-1484) Autor": 1484,
+		"Grzegorz IX (papież ; ok. 1170-1241) Autor": 1241,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Dutkiewicz, Juliusz. Fotografie": 1908,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Hünten, Franz (1793-1878)": 1878,
+		"Herz, Henri (1803-1888)": 1888,
+		"Bruch, Max (1838-1920)": 1920
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Missale Gnesnense et Cracoviense 80 MP illuminated incunabulum opening leaf (Mainz Peter Schoffer 1492, Polona BJ St. Dr. Inc. 2866 IV)",
+			"description_en": "1492 Mainz 79.8-megapixel folio incunabulum opening leaf with hand-painted gold-and-tempera miniature and floral marginal border of \"Missale Gnesnense et Cracoviense\", printed by Peter Schöffer (ca. 1425–1503); Jagiellonian Library, Kraków.",
+			"categories": [
+				"1492 books",
+				"Incunabula",
+				"Missals",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Archdiocese of Gniezno and Diocese of Kraków (printed by Peter Schöffer)",
+			"date_override": "1492",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "William of Paris - Postilla super Epistolas et Evangelia 54 MP rubricated incunabulum opening spread (Strasbourg Georg Husner 1486, Polona Inc.66.III adl.)",
+			"description_en": "1 March 1486 Strasbourg 53.7-megapixel rubricated incunabulum opening spread of \"Postilla super Epistolas et Evangelia\" attributed to William of Paris (Guillelmus Parisiensis), printed by Georg Husner; Franciscan Library.",
+			"categories": [
+				"1486 books",
+				"Incunabula"
+			],
+			"page_index": 1,
+			"date_override": "1486-03-01"
+		},
+		{
+			"seq": 3,
+			"stem": "Nicholas of Dinkelsbuhl - Postilla cum sermonibus evangeliorum dominicalium 24 MP incunabulum title page (Strasbourg 1496, Polona BJ St. Dr. Inc. 181)",
+			"description_en": "1496 Strasbourg 24.2-megapixel incunabulum title page of \"Postilla cum sermonibus evangeliorum dominicalium\" by German Scholastic theologian Nicholas of Dinkelsbühl (Nikolaus von Dinkelsbühl, ca. 1360–1433), printed by Johann Grüninger / Georg Husner; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1496 books",
+				"Incunabula",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 4,
+			"stem": "Alexander de Nevo - Consilia contra Iudaeos foenerantes incunabulum opening leaf (Nuremberg Friedrich Creussner 1479, Polona mf. 75717)",
+			"description_en": "1479 Nuremberg incunabulum opening leaf of \"Consilia contra Iudaeos foenerantes\" by Italian canon lawyer Alexander de Nevo (d. 1484), printed by Friedrich Creussner; National Library of Poland.",
+			"categories": [
+				"1479 books",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "1479"
+		},
+		{
+			"seq": 5,
+			"stem": "Missale Cracoviense commissioned by Bishop Jan Rzeszowski 53 MP illuminated calendar incunabulum leaf (Mainz Peter Schoffer 1484, Polona BJ St. Dr. Inc. 2859)",
+			"description_en": "1484 Mainz 52.7-megapixel red-and-black liturgical calendar leaf with illuminated \"KL\" monogram from \"Missale Cracoviense : iussu Ioannis Rzeszowski, episcopi Cracoviensis\", printed by Peter Schöffer; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1484 books",
+				"Incunabula",
+				"Missals",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Diocese of Kraków / Bishop Jan Rzeszowski (printed by Peter Schöffer)",
+			"date_override": "1484",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Pope Gregory IX - Decretales cum glossa Bernardi Parmensis 25 MP incunabulum title page (Nuremberg Anton Koberger 1493, Polona SD Inc.F.1263)",
+			"description_en": "10 March 1493 Nuremberg 24.8-megapixel folio incunabulum red-printed title page of the \"Decretales\" of Pope Gregory IX (ca. 1170–1241) with glosses by Bernard of Parma and Girolamo Chiari, printed by Anton Koberger; National Library of Poland.",
+			"categories": [
+				"1493 books",
+				"Incunabula",
+				"Gregorius IX",
+				"National Library of Poland"
+			],
+			"date_override": "1493-03-10"
+		},
+		{
+			"seq": 7,
+			"stem": "Missale ecclesiae et Provinciae Gnesnensis 49 MP two-color Renaissance woodcut title page (Mainz Franz Behem 1555, Polona Czartoryski 1210 III Cim)",
+			"description_en": "1555 Mainz 49.3-megapixel two-color Renaissance woodcut title page of \"Missale ecclesiae et Provinciae Gnesnensis\" depicting patron saints flanking the Virgin and Child, printed by Franz Behem for Poznań publisher Jan Patruus; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"1555 books",
+				"Missals",
+				"16th-century woodcuts"
+			],
+			"author_override": "Archdiocese of Gniezno (printed by Franz Behem for Jan Patruus)",
+			"date_override": "1555",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Georges-Louis Le Rouge - Le Royaume de Pologne Prusse Lithuanie et Curlande 48 MP map (Paris Crepy 1769, Polona ZZK 14 670)",
+			"description_en": "1769 Paris 48.0-megapixel hand-colored engraved map \"Le Royaume de Pologne : comprenant le Royaume de Prusse, les Duchés de Lithuanie et de Curlande\" by Georges-Louis Le Rouge (1712–ca. 1790), published by Crépy and Louis Charles Desnos; National Library of Poland.",
+			"categories": [
+				"1769 maps",
+				"Georges-Louis Le Rouge",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"author_override": "Georges-Louis Le Rouge (1712–ca. 1790)",
+			"date_override": "1769",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Georges-Louis Le Rouge - La Pologne 44 MP hand-colored French map (Paris 1748, Polona ZZK 16 185)",
+			"description_en": "1748 Paris 43.7-megapixel hand-colored engraved map \"La Pologne\" by French royal cartographer Georges-Louis Le Rouge (1712–ca. 1790); National Library of Poland.",
+			"categories": [
+				"1748 maps",
+				"Georges-Louis Le Rouge",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Georges-Louis Le Rouge (1712–ca. 1790)",
+			"date_override": "1748",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Georges-Louis Le Rouge - La Pologne 50 MP hand-colored engraved map (Paris 1756, Polona ZZK 14 668)",
+			"description_en": "1756 Paris 49.6-megapixel hand-colored engraved map \"La Pologne\" published by Georges-Louis Le Rouge (1712–ca. 1790); National Library of Poland.",
+			"categories": [
+				"1756 maps",
+				"Georges-Louis Le Rouge",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Georges-Louis Le Rouge (1712–ca. 1790)",
+			"date_override": "1756",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "SDUK and J. & C. Walker - Poland Polska divided into eight palatinates 85 MP map (London Baldwin & Cradock 1831, Polona ZZK 12 289)",
+			"description_en": "1831 London 85.3-megapixel hand-colored engraved map \"Poland (Polska) divided into eight palatinates or woïwodies\" engraved by J. & C. Walker and published by Baldwin & Cradock for the Society for the Diffusion of Useful Knowledge; National Library of Poland.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Society for the Diffusion of Useful Knowledge; engraved by J. & C. Walker",
+			"date_override": "1831",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczynski after Marcello Bacciarelli - Portrait of Stanislaw Nalecz Malachowski engraving (1827, Polona G.13952)",
+			"description_en": "1827 engraved portrait of Polish statesman and Marshal of the Four-Year Sejm Stanisław Nałęcz Małachowski (1736–1809) by Antoni Oleszczyński (1794–1879) after Marcello Bacciarelli (1731–1818); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Stanisław Małachowski",
+				"1827 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski - Profile study of classical bearded marble bust engraving (1817-1850, Polona G.1994)",
+			"description_en": "1817–1850 classical profile engraving of an antique bearded male sculpture bust by Polish engraver Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1817-1850"
+		},
+		{
+			"seq": 20,
+			"stem": "Antoni Oleszczynski after Wladyslaw Oleszczynski - Medallion portrait of poet Konstanty Gaszynski engraving (Paris 1856, Polona G.6411)",
+			"description_en": "1856 Paris engraved profile portrait of Polish Romantic poet and novelist Konstanty Gaszyński (1809–1866) by Antoni Oleszczyński (1794–1879) after a relief by Władysław Oleszczyński (1808–1866); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Konstanty Gaszyński",
+				"1856 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 21,
+			"stem": "Antoni Oleszczynski - Tatar envoys swearing alliance during the reign of King John I Albert engraving (1843, Polona G.1804)",
+			"description_en": "1843 historical engraving \"Posłowie tatarscy zaprzysięgają sojusz za panowania Jana Albrechta Jagiellończyka\" depicting Tatar envoys swearing an alliance before King John I Albert of Poland, by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"1843 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 23,
+			"stem": "Antoni Oleszczynski after Julien Leopold Boilly - Le connetable de Chatillon engraving (1835-1841, Polona G.2008)",
+			"description_en": "1835–1841 full-length historical engraving \"Le connétable de Châtillon\" depicting medieval French constable Gaucher V de Châtillon by Antoni Oleszczyński (1794–1879) after Julien Léopold Boilly (1796–1874); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1835-1841"
+		},
+		{
+			"seq": 26,
+			"stem": "Juliusz Dutkiewicz - Rakovets Castle ruins above the Dniester River 70 MP archival photograph (ca. 1880, Polona F.22291 V)",
+			"description_en": "Ca. 1880 70.1-megapixel large-format archival albumen landscape photograph \"Zamek w Rakowcu nad Dniestrem\" depicting the hilltop ruins of Rakovets Castle above the Dniester River in Pokuttya (modern Ukraine), by pioneering Carpathian photographer Juliusz Dutkiewicz (ca. 1834–ca. 1908); National Library of Poland.",
+			"categories": [
+				"Juliusz Dutkiewicz",
+				"Rakovets, Horodenka Raion",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Saxon Palace Palac Saski in Warsaw archival photograph (1862, Polona F.115615 IV)",
+			"description_en": "1862 Warsaw archival albumen photograph \"Pałac Saski\" showing the neoclassical colonnade of the Saxon Palace and Russian military tents on Saxon Square in Warsaw, by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Saxon Palace",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Holy Cross Church Kosciol sw. Krzyza on Krakowskie Przedmiescie Warsaw photograph (1862, Polona F.115628 IV)",
+			"description_en": "1862 Warsaw archival albumen street photograph \"Kościół ś. Krzyża\" showing the Baroque towers of the Church of the Holy Cross and horse-drawn carriages on Krakowskie Przedmieście, by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Sigismund's Column Posag Zygmunta on Castle Square Warsaw photograph (1862, Polona F.115629 IV)",
+			"description_en": "1862 Warsaw archival albumen photograph \"Posąg Zygmunta\" showing Sigismund's Column and the Royal Castle Clock Tower on Castle Square in Warsaw, by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Sigismund's Column",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 30,
+			"stem": "Zangaki Brothers - Hathor-column entrance of Dendera Temple Egypt 59 MP archival photograph (1870-1890, Polona KUL F-631)",
+			"description_en": "1870–1890 Egypt 58.7-megapixel large-format archival albumen photograph \"Denderah. Entrée d'antinaos\" showing Hathor-headed columns at the Dendera Temple complex, by the Zangaki Brothers photographic studio (Adelphoi Zangaki, active 1860s–1890s); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Zangaki Brothers",
+				"Dendera Temple complex",
+				"19th-century photographs of Egypt"
+			],
+			"author_override": "Adelphoi Zangaki (Zangaki Brothers studio, active 1860s–1890s)",
+			"date_override": "1870-1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 1 No. 1 5 July 1865 inaugural front page (Warsaw Salomon Lewental 1865, Polona Klosy-1865-1)",
+			"description_en": "Inaugural first issue front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 1, No. 1 (5 July 1865), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1865-07-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 5 No. 128 12 December 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-128)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 5, No. 128 (12 December 1867), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1867-12-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy Vol. 4 No. 104 26 June 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-104)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 4, No. 104 (26 June 1867), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1867-06-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Klosy Vol. 4 No. 101 5 June 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-101)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 4, No. 101 (5 June 1867), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1867-06-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Sigismond Thalberg after Vincenzo Bellini - Grande fantaisie et variations sur Norma Op. 12 title page (Vienna Haslinger 1833-1834, Polona Mus.III.99.442)",
+			"description_en": "1833–1834 Vienna first edition engraved title page of \"Grande fantaisie et variations pour le piano-forte sur des motifs de l'opéra Norma de Bellini, oeuvre 12\" by piano virtuoso Sigismond Thalberg (1812–1871), published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1833-1834"
+		},
+		{
+			"seq": 36,
+			"stem": "Sigismond Thalberg - La Cadence impromptu en forme d'etude Op. 36 23 MP title page (Berlin Schlesinger 1839, Polona Mus.III.105.575)",
+			"description_en": "1839 Berlin 22.8-megapixel ornamental lithographed title page of \"La Cadence : impromptu en forme d'étude pour le piano, op. 36\" by Sigismond Thalberg (1812–1871), published by Ad. Mt. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Hunten - Rondoletto Op. 35 26 MP piano sheet music opening page (Leipzig C. F. Peters ca. 1830, Polona Mus.III.117.349)",
+			"description_en": "Ca. 1830 Leipzig 26.3-megapixel engraved sheet music opening page of \"Rondoletto, oeuvre 35\" for piano by German composer Franz Hünten (1793–1878), published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Hunten - Les Bords du Rhin grande valse brillante 29 MP illustrated landscape title page (Paris Meissonnier 1843, Polona Mus.III.128.963 Cim.)",
+			"description_en": "1843 Paris 29.2-megapixel lithographed sheet music title page with Rhine River landscape vignette for \"Les Bords du Rhin : grande valse brillante\" by Franz Hünten (1793–1878), arranged by Joseph Rummel and published by J. Meissonnier; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 39,
+			"stem": "Henri Herz - La cristallique Polka Mazurka Op. 175 ornamental title page (Warsaw Bernstein before 1859, Polona Mus.III.98.220)",
+			"description_en": "Pre-1859 Warsaw ornamental lithographed title page of \"La cristallique : Polka Mazurka, op. 175\" for piano by Henri Herz (1803–1888), published by Karol Bernstein; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 40,
+			"stem": "Max Bruch - Das Lied vom deutschen Kaiser Op. 37 28 MP choral sheet music page (Bremen Cranz 1868-1873, Polona Mus.II.22.189)",
+			"description_en": "1868–1873 Bremen 28.4-megapixel soprano vocal part opening page of \"Das Lied vom deutschen Kaiser, Op. 37\" by German Romantic composer Max Bruch (1838–1920), published by A. F. Cranz; National Library of Poland.",
+			"categories": [
+				"Max Bruch",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1868-1873"
+		}
+	]
+}
