@@ -1,0 +1,346 @@
+{
+	"batch": 172,
+	"summary_title": "Add Polona Batch 172 manifest and receipts",
+	"summary_body": "Adds 26 curated full-resolution public-domain scans from Polona.pl: seven 1492-1578 incunabula and Renaissance prints highlighted by 1537 Krakow Maciej Szarfenberg 23 MP ornate woodcut title page of Jerzy Liban De Philosophiae Laudibus Oratio (BJ), 1530 Krakow 23 MP Romolo Amaseo De Pace Oratio woodcut title (BJ), 1492 Rome Leonello Chieregato incunabulum (BJ), 1527 Krakow Virgil Carmen Bucolicum (BJ), 1524 Krakow Florian Ungler Ulrich Fabri Rhaetus, 1561 Krakow Johann Mylius (BJ), and 1578 Michael Haslob, three 68-103 MP Friedrich Handtke & Daniel Gottlob Reymann topographic maps (103 MP Braunschweig, 102 MP Putzig/Puck, 68 MP Behrendt/Koscierzyna), 1622 Jacques Callot Le massacre des innocents etching, five verso-verified 1880-1887 Edward Trzemeski Lwow portraits (Maria Lenczewska, Roman Zelazowski, Boleslaw Ladnowski, Marcin Badeni & Ramult child), three 1875-1876 Wikidata-linked Klosy issues, and seven 1840-1880 scores (Frederic Chopin 23 MP Chant polonais Zyczenie, Henri Rosellen, Joseph Ascher, Jacques Offenbach La belle Helene arr. Eduard Strauss, Giacomo Meyerbeer Les Huguenots, Wilhelm Kruger Le Cosaque after Moniuszko, and Friedrich Dotzauer Guillaume Tell Duo Op. 124).",
+	"creator_death_years": {
+		"Haslob, Michael (1540-1589)": 1589,
+		"Liban, Jerzy (1464-1546)": 1546,
+		"Faber, Ulrich Rhaetus": 1544,
+		"Chieregato, Leonello (1443-1506)": 1506,
+		"Amaseo, Romolo (1489-1552) ; Bourgoin, Agnanus (?-1535)": 1552,
+		"Mylius, Johann (?-1575)": 1575,
+		"Handtke, Friedrich H. (1815-1879) Autor Rysunki": 1879,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Rosellen, Heinrich (1811-1876)": 1876,
+		"Chopin, Fryderyk (1810-1849). Kompozytor": 1849,
+		"Ascher, Joseph (1829-1869)": 1869,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Krüger, Wilhelm (1820-1883)": 1883,
+		"Dotzauer, Justus Johann Friedrich (1783-1860). Kompozytor": 1860
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Michael Haslob - Carmen de nuptiis Iohannis Cnoblochii title page (Frankfurt an der Oder Johann Eichorn 1578, Polona SD XVI.Qu.6231 adl.)",
+			"description_en": "1578 Frankfurt (Oder) Renaissance nuptial poetry title page \"Carmen de nuptiis [...] Iohannis Cnoblochii\" by German humanist poet Michael Haslob (1540–1589), printed by Johann Eichorn; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1578"
+		},
+		{
+			"seq": 2,
+			"stem": "Jerzy Liban - De Philosophiae Laudibus Oratio 23 MP Renaissance woodcut title page (Krakow Maciej Szarfenberg 1537, Polona BJ St. Dr. Cim. 4379)",
+			"description_en": "1537 Kraków 22.9-megapixel Renaissance title page with ornate architectural woodcut border of \"De Philosophiae Laudibus Oratio\" by Polish-Silesian humanist, philologist, and music theorist Jerzy Liban (Georg Liban, 1464–after 1546), printed by Maciej Szarfenberg; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1537"
+		},
+		{
+			"seq": 3,
+			"stem": "Ulrich Fabri Rhaetus - Carmen de iucundissima dominicae Resurrectionis festivitate leaf (Krakow Florian Ungler 1524, Polona SD XVI.Qu.6010)",
+			"description_en": "1524 Kraków Renaissance print leaf from \"Ulderichi Fabri Rheti Carmen de iucundissima dominicae Resurrectionis festivitate\" by Austrian humanist and physician Ulrich Fabri (ca. 1494–1544), printed by Florian Ungler; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1524"
+		},
+		{
+			"seq": 4,
+			"stem": "Virgil - Carmen Bucolicum Decem Aeglogarum Opus 20 MP woodcut title page (Krakow Marek Szarfenberg 1527, Polona BJ St. Dr. Cim. 4382)",
+			"description_en": "1527 Kraków 20.0-megapixel Renaissance title page with woodcut border of \"P. Vergi. Maronis Mantuani Carmen Bucolicum: Decem Aeglogarum Opus\" by Roman poet Virgil (70–19 BCE), printed by Marek Szarfenberg; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland",
+				"Virgil"
+			],
+			"author_override": "Virgil (70–19 BCE)",
+			"date_override": "1527",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Leonello Chieregato - Oratio in funere Innocentii papae VIII Roman incunabulum 20 MP leaf (Rome Eucharius Silber 1492, Polona BJ St. Dr. Inc. 3525)",
+			"description_en": "1492 Rome 20.4-megapixel incunabulum leaf of \"Oratio in funere Innocentii papae VIII habita\" (funeral oration for Pope Innocent VIII) by Bishop Leonello Chieregato (1443–1506), printed by Eucharius Silber; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy"
+			],
+			"date_override": "1492"
+		},
+		{
+			"seq": 6,
+			"stem": "Romolo Amaseo - De Pace Oratio 23 MP Renaissance architectural woodcut title page (Krakow Maciej Szarfenberg 1530, Polona BJ St. Dr. Cim. 4361)",
+			"description_en": "1530 Kraków 22.8-megapixel Renaissance title page with architectural woodcut border of \"Romuli Amasei De Pace Oratio : Habita Bononiae Calendis Ianuarii 1530\" by Italian humanist Romolo Quirino Amaseo (1489–1552), printed by Maciej Szarfenberg; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1530"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Mylius - Carmen Elegiacum in Nativitatem et Circumcisionem Iesu Christi title page (Krakow Lazarz Andrysowic 1561, Polona BJ St. Dr. Cim. 297)",
+			"description_en": "1561 Kraków 10.9-megapixel Renaissance title page of \"Carmen Elegiacum in Nativitatem et Circumcisionem Iesu Christi Salvatoris\" by German neo-Latin poet Johann Mylius of Liebenroda (d. 1575), printed by Łazarz Andrysowic; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1561"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Braunschweig Brunswick topographic map sheet 103 MP (Glogau C. Flemming 1852, Polona ZZK S-5 314 A)",
+			"description_en": "1852 Glogau 103.2-megapixel topographic map sheet \"Braunschweig\" (Lower Saxony) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Germany",
+				"Old maps of Lower Saxony",
+				"Braunschweig",
+				"National Library of Poland"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Behrendt Koscierzyna topographic map sheet 68 MP (Glogau C. Flemming 1850, Polona ZZK S-4 984 A)",
+			"description_en": "1850 Glogau 68.4-megapixel topographic map sheet \"Behrendt\" (Kościerzyna, Pomerania) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Old maps of Pomerania",
+				"Kościerzyna",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich Handtke and Daniel Gottlob Reymann - Putzig Puck Hel Peninsula topographic map sheet 102 MP (Glogau C. Flemming 1843-1850, Polona ZZK S-5 266 A)",
+			"description_en": "1843–1850 Glogau 101.6-megapixel topographic map sheet \"Putzig\" (Puck, Hel Peninsula, and Bay of Gdańsk) from Reymann's Special-Karte von Central-Europa by Friedrich Handtke (1815–1879) and Daniel Gottlob Reymann (1759–1837); National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Daniel Gottlob Reymann",
+				"Topographic maps of Poland",
+				"Old maps of Pomerania",
+				"Puck",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 12,
+			"stem": "Jacques Callot - Le massacre des innocents oval etching (1621-1622, Polona G.2574 Sz.)",
+			"description_en": "1621–1622 oval copperplate etching \"Le massacre des innocents\" by French master printmaker Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1622"
+		},
+		{
+			"seq": 19,
+			"stem": "Edward Trzemeski - Stage portrait of actress Maria Lenczewska in costume (Lwow 1884, Polona F.560)",
+			"description_en": "1884 Lwów studio photograph of Polish stage actress and dancer Maria Lenczewska in theatrical costume by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 20,
+			"stem": "Edward Trzemeski - Studio portrait of Polish actor Roman Zelazowski (Lwow ca. 1880, Polona F.692)",
+			"description_en": "Ca. 1880 Lwów studio cabinet portrait of Polish dramatic actor Roman Żelazowski (1854–1930) by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Roman Żelazowski",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Edward Trzemeski - Studio portrait of Polish actor and director Boleslaw Ladnowski (Lwow before 1885, Polona F.4289)",
+			"description_en": "Pre-1885 Lwów studio cabinet portrait of Polish actor and theatre director Bolesław Ładnowski (1841–1911) by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Bolesław Ładnowski",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 23,
+			"stem": "Edward Trzemeski - Studio portrait of a young child from the Ramult family circle (Lwow 1875-1887, Polona F.119796 AFF.III-149)",
+			"description_en": "1875–1887 Lwów studio carte-de-visite portrait of a child from the Ramułt family circle by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1887"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Trzemeski - Photographic portrait reproduction of statesman Marcin Badeni (Lwow ca. 1885, Polona F.2949)",
+			"description_en": "Ca. 1885 Lwów studio cabinet photograph reproducing a historical portrait of Polish statesman and Minister of Justice Marcin Badeni (1751–1824) by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Marcin Badeni",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 20 No. 515 (13 May 1875, Warsaw Salomon Lewental, Polona P.35004 A)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 20, No. 515 (13 May 1875), featuring a portrait of Bishop Jakub Falkowski, published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1875-05-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 22 No. 567 (11 May 1876, Warsaw Salomon Lewental, Polona mf.)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 22, No. 567 (11 May 1876), featuring an illustration by Walery Eljasz-Radzikowski, published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1876-05-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 23 No. 586 (21 September 1876, Warsaw Salomon Lewental, Polona mf.)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy\", Vol. 23, No. 586 (21 September 1876), depicting Polish rural gentry life (\"Z życia dworów wiejskich\"), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (1839–1902), publisher",
+			"date_override": "1876-09-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Henri Rosellen after Vincenzo Bellini - Les deux bijoux Op. 67 No. 1 Vaga Luna title (Paris Chabal ca. 1850, Polona Mus.III.75.684 Cim.)",
+			"description_en": "Ca. 1850 Paris 12.8-megapixel ornamental lithograph title page of \"Les deux bijoux : variées pour piano : op. 67 nr 1 : Bellini, Vaga Luna\" by French pianist-composer Henri Rosellen (1811–1876) after Vincenzo Bellini (1801–1835); National Library of Poland.",
+			"categories": [
+				"Henri Rosellen",
+				"Vincenzo Bellini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 30,
+			"stem": "Frederic Chopin - 3 Chants polonais Op. 74 No. 1 Zyczenie simplified by Ernst David Wagner 23 MP title (Berlin Schlesinger ca. 1880, Polona Mus.III.93.555)",
+			"description_en": "Ca. 1880 Berlin 23.3-megapixel printed title page of \"3 Chants polonais : Życzenie = Mädchen's Wunsch : op. 74 no. 1\" by Frédéric Chopin (1810–1849), arranged for piano by Ernst David Wagner (1806–1883), published by Schlesinger; National Library of Poland.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Joseph Ascher after Gaetano Donizetti - Andante de salon sur Lucie de Lammermoor Op. 27 score (Mainz B. Schott 1853-1854, Polona Mus.III.145.155)",
+			"description_en": "1853–1854 Mainz 20.0-megapixel engraved piano score of \"Andante de salon sur le final de Lucie de Lammermoor : op. 27\" by Joseph Ascher (1829–1869) after Gaetano Donizetti (1797–1848), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Gaetano Donizetti",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1854"
+		},
+		{
+			"seq": 32,
+			"stem": "Jacques Offenbach - La belle Helene Quadrille arranged by Eduard Strauss title (Warsaw J. Kaufmann ca. 1860, Polona Mus.III.80.162)",
+			"description_en": "Ca. 1860 Warsaw 11.9-megapixel printed score title page of \"La belle Hélène : opéra bouffe. Quadrille\" by Jacques Offenbach (1819–1880), arranged for piano by Eduard Strauss (1835–1916), published by Józef Kaufmann; National Library of Poland.",
+			"categories": [
+				"Jacques Offenbach",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Giacomo Meyerbeer - Les Huguenots four-hands piano arrangement by Franz Louis Schubert 28 MP title (Leipzig Breitkopf and Hartel ca. 1840, Polona Mus.II.17.785)",
+			"description_en": "Ca. 1840 Leipzig 27.6-megapixel engraved title page of \"Les Huguenots : grand opéra en 5 actes\" by Giacomo Meyerbeer (1791–1864), arranged for piano four hands by Franz Louis Schubert (1804–1868), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 34,
+			"stem": "Wilhelm Kruger after Stanislaw Moniuszko - Le Cosaque transcription-fantaisie Op. 123 title (Warsaw Gebethner and Wolff ca. 1865, Polona Mus.III.66.717)",
+			"description_en": "Ca. 1865 Warsaw 24.3-megapixel printed title page of \"Album du pianiste: Le Cosaque, mélodie de St. Moniuszko, transcription-fantaisie op. 123\" by Wilhelm Krüger (1820–1883) after Stanisław Moniuszko (1819–1872), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 35,
+			"stem": "Friedrich Dotzauer after Gioachino Rossini - Duo concertant sur Guillaume Tell Op. 124 title (Paris Leon Grus 1863, Polona Mus.III.119.075)",
+			"description_en": "1863 Paris 22.2-megapixel engraved title page of \"Duo concertant pour violoncelle et violon sur l'opéra Guillaume Tell de Rossini : op. 124\" by German cellist-composer Justus Johann Friedrich Dotzauer (1783–1860) after Gioachino Rossini (1792–1868); National Library of Poland.",
+			"categories": [
+				"Friedrich Dotzauer",
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		}
+	]
+}
