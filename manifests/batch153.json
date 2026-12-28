@@ -1,0 +1,443 @@
+{
+	"batch": 153,
+	"summary_title": "Add Polona Batch 153 manifest and receipts",
+	"summary_body": "Includes six 1472-1642 incunabula and early editions highlighted by 1472 Venice 41 MP Ausonius Opera editio princeps (Jagiellonian Library), 1476 Rostock Brothers of the Common Life Lactantius Opera rubricated leaf, 1510 Vienna 27 MP Hieronim Wietor Claudian Opera (BJ), 1494 Nuremberg Thomas a Kempis Opera, 1493 Augsburg Erhard Ratdolt Breviarium Augustanum, and 1642 Treviso Virgil Opera woodcut title (BJ), five 54-169 MP German cartographic masterpieces (169 MP 1783 Franz Ludwig Gussefeld Charte von der Mittelmark, 100 MP Paderborn and 102 MP Coevorden 1825 Heinrich Berghaus topographical sheets, 59 MP 1872 Stieler's Hand-Atlas, 54 MP 1841 Streit Der Preussische Staat), seven engravings by Daniel Chodowiecki (1793 Gotha Perthes historical series) and Antoni Oleszczynski (composer Martinus Leopolita, Hetman Stanislaw Koniecpolski), six archival photographs (67 MP 1861 Walery Rzewuski Tomb of King Casimir III the Great in Wawel Cathedral, 28 MP Rzewuski/Sebald portrait of Helena Modrzejewska as Countess de Meyran, 37 MP 1863 Karol Beyer Construction of Kierbedz Bridge in Warsaw, 35 MP Adelphoi Zangaki Philae Temple of Isis, 30 MP 1850s Jan Mieczkowski portrait of Kunegunda Wilkonska, and 19 MP 1884 Konrad Brandel portrait of Prof. Mikhail Chausov), four 1876-1877 Wikidata-linked Tygodnik Illustrowany front pages, and seven 1829-1885 scores by Max Bruch (1877 illustrated Schon Ellen Op. 24, 28 MP Normannenzug Op. 32), Wilhelm Bruch, Georges Bizet (ca. 1880 Warsaw Carmen Habanera), Henri Herz, Franz Hunten, and Sigismond Thalberg.",
+	"creator_death_years": {
+		"Laktancjusz (ca 250-ca 330) Autor": 330,
+		"Tomasz z Kempen (1379-1471) Autor": 1471,
+		"Auzoniusz (ok. 310-ok. 395)": 395,
+		"Claudianus, Claudius (ca 370-post 404)": 404,
+		"Stieler, Adolf (1775-1836)": 1836,
+		"Güssefeld, Franz Ludwig (1744-1807). Autor": 1807,
+		"Berghaus, Heinrich Karl Wilhelm (1797-1884) Autor": 1884,
+		"Streit, Friedrich Wilhelm (1772-1839)": 1839,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Brandel, Konrad": 1920,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Bruch, Max (1838-1920)": 1920,
+		"Bruch, Wilhelm (1854-1927)": 1927,
+		"Herz, Henri (1803-1888)": 1888,
+		"Hünten, Franz (1793-1878)": 1878,
+		"Bizet, Georges (1838-1875)": 1875,
+		"Thalberg, Sigismond (1812-1871)": 1871
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Lactantius - Opera rubricated incunabulum opening leaf (Rostock Brothers of the Common Life 1476, Polona SD Inc.F.1005)",
+			"description_en": "9 April 1476 Rostock rubricated folio incunabulum opening leaf of \"Opera\" by early Christian Latin author Lactantius (ca. 250–ca. 330), printed at the press of the Brothers of the Common Life (Fratres Domus Horti Viridis ad S. Michaelem, the first printing press in Rostock); National Library of Poland.",
+			"categories": [
+				"1476 books",
+				"Incunabula",
+				"Lucius Caecilius Firmianus Lactantius",
+				"National Library of Poland"
+			],
+			"date_override": "1476-04-09"
+		},
+		{
+			"seq": 2,
+			"stem": "Thomas a Kempis - Opera incunabulum title page (Nuremberg Caspar Hochfeder 1494, Polona mf. 76229)",
+			"description_en": "29 November 1494 Nuremberg incunabulum title page of \"Opera et libri vite fratris Thome de Kempis\" by German-Dutch canon regular and author of \"The Imitation of Christ\" Thomas à Kempis (ca. 1380–1471), printed by Caspar Hochfeder; National Library of Poland.",
+			"categories": [
+				"1494 books",
+				"Incunabula",
+				"Thomas a Kempis",
+				"National Library of Poland"
+			],
+			"date_override": "1494-11-29"
+		},
+		{
+			"seq": 3,
+			"stem": "Ausonius - Opera editio princeps 41 MP incunabulum opening leaf (Venice Bartholomaeus Girardinus 1472, Polona BJ St. Dr. Inc. 1055)",
+			"description_en": "1472 Venice 40.6-megapixel editio princeps incunabulum leaf of \"Opera\" by late-Roman poet Decimus Magnus Ausonius (ca. 310–ca. 395), edited by Bartholomaeus Girardinus; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1472 books",
+				"Incunabula",
+				"Ausonius",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1472"
+		},
+		{
+			"seq": 5,
+			"stem": "Claudian - Opera 27 MP Renaissance humanist leaf printed by Hieronim Wietor (Vienna 1510, Polona BJ St. Dr. Cim. 4171)",
+			"description_en": "1510 Vienna 26.7-megapixel Renaissance humanist leaf of \"Claudiani Opera\" by late-Roman poet Claudius Claudianus (ca. 370–ca. 404), edited by Johannes Camers and printed by Hieronim Wietor and Johann Singriener; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1510 books",
+				"Claudius Claudianus",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1510"
+		},
+		{
+			"seq": 6,
+			"stem": "Breviarium Augustanum incunabulum leaf printed by Erhard Ratdolt (Augsburg 1493, Polona mf. 39771)",
+			"description_en": "January 1493 Augsburg incunabulum opening leaf of \"Breviarium Augustanum\" commissioned by Prince-Bishop Friedrich II von Zollern and printed by Erhard Ratdolt (1447–1527); National Library of Poland.",
+			"categories": [
+				"1493 books",
+				"Incunabula",
+				"Breviaries",
+				"National Library of Poland"
+			],
+			"author_override": "Diocese of Augsburg (printed by Erhard Ratdolt)",
+			"date_override": "1493-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Virgil - Pub. Virgilii Maronis Opera woodcut vignette title page (Treviso Girolamo Righettini 1642, Polona BJ Bien. B. VII. 28)",
+			"description_en": "1642 Treviso printed title page with printer's woodcut emblem of \"Pub. Virgilii Maronis Opera\" by Roman poet Virgil (70–19 BCE), printed by Girolamo Righettini; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1642 books",
+				"Virgil",
+				"Books in the Jagiellonian Library"
+			],
+			"author_override": "Virgil (Publius Vergilius Maro, 70–19 BCE)",
+			"date_override": "1642",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Adolf Stieler - Stieler's Hand-Atlas Auswahl von 31 Karten 59 MP title page (Gotha Justus Perthes 1871-1872, Polona BJ Kartogr. 392 IV)",
+			"description_en": "Ca. 1871–1872 Gotha 58.8-megapixel folio title page and table of contents of \"Stieler's Hand-Atlas : Auswahl von 31 Karten\" initiated by German cartographer Adolf Stieler (1775–1836) and published by Justus Perthes; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1872 maps",
+				"Adolf Stieler",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1871-1872"
+		},
+		{
+			"seq": 10,
+			"stem": "Franz Ludwig Gussefeld - Charte von der Mittelmark Brandenburg 169 MP map (Nuremberg Homann Heirs 1783, Polona ZZK 5 129)",
+			"description_en": "1783 Nuremberg 169.4-megapixel hand-colored engraved map \"Charte von der Mittelmark\" depicting central Brandenburg and Berlin, by Franz Ludwig Güssefeld (1744–1807), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"1783 maps",
+				"Maps by Franz Ludwig Güssefeld",
+				"Old maps of Brandenburg",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 12,
+			"stem": "Heinrich Berghaus and Gottlob Daniel Reymann - Paderborn Westphalia 100 MP topographical map (Glogau Flemming 1825, Polona ZZK S-5 319 A)",
+			"description_en": "1825 Glogau 100.1-megapixel engraved topographical map sheet centered on Paderborn (Westphalia) by Heinrich Berghaus (1797–1884) and Gottlob Daniel Reymann (1759–1837), published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"1825 maps",
+				"Heinrich Berghaus",
+				"Old maps of Westphalia",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 13,
+			"stem": "Heinrich Berghaus and Gottlob Daniel Reymann - Coevorden Netherlands-Germany border 102 MP map (Glogau Flemming 1825, Polona ZZK S-5 304 A)",
+			"description_en": "1825 Glogau 102.3-megapixel engraved topographical map sheet centered on Coevorden (Drenthe, Netherlands / Emsland border) by Heinrich Berghaus (1797–1884) and Gottlob Daniel Reymann (1759–1837), published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"1825 maps",
+				"Heinrich Berghaus",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich Wilhelm Streit - Der Preussische Staat Hesse Mecklenburg and Saxony 54 MP map (Leipzig Hinrichs 1841, Polona Lublin 153 VIII)",
+			"description_en": "1841 Leipzig 54.2-megapixel hand-colored engraved map \"Der Preussische Staat\" with Hesse, Mecklenburg, and Thuringia by Friedrich Wilhelm Streit (1772–1839), engraved by Heinrich Leutemann and published by J. C. Hinrichs; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1841 maps",
+				"Friedrich Wilhelm Streit",
+				"Old maps of Prussia"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Young Felice Peretti future Pope Sixtus V asking a Franciscan engraving (Gotha Perthes 1793, Polona G.958)",
+			"description_en": "1793 Gotha historical almanac engraving depicting young Felice Peretti (future Pope Sixtus V) addressing a Franciscan friar, by Daniel Chodowiecki (1726–1801), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Sons of Duke Wilhelm the Younger of Brunswick-Luneburg engraving (Gotha Perthes 1793, Polona G.952)",
+			"description_en": "1793 Gotha historical almanac engraving \"Die Söhne Herzog Wilhelms des jüngeren von Braunschweig\" by Daniel Chodowiecki (1726–1801), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Assassination of King Henry IV of France engraving (Gotha Perthes 1793, Polona G.951)",
+			"description_en": "1793 Gotha historical almanac engraving \"Der Tod Heinrichs IV König von Frankreich = La mort de Henry IV Roy de France\" by Daniel Chodowiecki (1726–1801), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski - Full-length portrait of Grand Crown Hetman Stanislaw Koniecpolski engraving (1832-1833, Polona G.3193)",
+			"description_en": "1832–1833 full-length historical portrait engraving of Polish Grand Crown Hetman Stanisław Koniecpolski (1591–1646) by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1832-1833"
+		},
+		{
+			"seq": 20,
+			"stem": "Antoni Oleszczynski - Portrait of Polish Renaissance composer Marcin Leopolita Martinus Leopolita engraving (1832-1833, Polona G.13970)",
+			"description_en": "1832–1833 engraved portrait \"Martinus Leopolita : Martin de Léopol musicien\" of Polish Renaissance composer Marcin Leopolita (ca. 1537–ca. 1584) by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Marcin Leopolita",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1832-1833"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - King Francis of Hungary and Bohemia with his siblings engraving (Gotha Perthes 1793, Polona G.960)",
+			"description_en": "1793 Gotha historical almanac engraving \"König Franz von Ungarn und Böhmen Güte gegen seine Geschwister\" by Daniel Chodowiecki (1726–1801), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Jan van Leiden at Munster historical engraving (Gotha Perthes 1793, Polona G.954)",
+			"description_en": "1793 Gotha historical almanac engraving \"Der Schwärmer Johann von Leyden = Le fanatique Jean de Leyde\" depicting Anabaptist leader Jan van Leiden by Daniel Chodowiecki (1726–1801), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Oval portrait of Kunegunda Wilkonska 30 MP archival photograph (Warsaw 1850-1859, Polona F.48042 AFF.III-74)",
+			"description_en": "1850–1859 Warsaw 29.5-megapixel early oval archival albumen portrait of Kunegunda Wilkońska by Polish portrait photographer Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1850s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1850-1859"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Gothic tomb of King Casimir III the Great in Wawel Cathedral 67 MP archival photograph (Krakow 1861, Polona KUL F-166)",
+			"description_en": "1861 Kraków 67.2-megapixel early archival albumen photograph \"Grobowiec Kazimierza Wielkiego, króla polskiego, w katedrze krakowskiej\" by pioneering Polish photographer Walery Rzewuski (1837–1888); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Wawel Cathedral",
+				"1860s photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 27,
+			"stem": "Walery Rzewuski and Jozef Sebald - Portrait of actress Helena Modrzejewska as Countess de Meyran 28 MP photograph (Krakow 1866-1867, Polona F.99939 W)",
+			"description_en": "1866–1867 Kraków 27.7-megapixel verso-verified albumen theatrical portrait of Polish-American actress Helena Modrzejewska (Helena Modjeska, 1840–1909) as Countess de Meyran in Pierre Berton's play, photographed by Walery Rzewuski (1837–1888) and printed at Józef Sebald's Atelier Wanda (1853–1931); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Helena Modrzejewska",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1866-1867"
+		},
+		{
+			"seq": 28,
+			"stem": "Zangaki Brothers - Facade of the Temple of Isis at Philae Egypt 35 MP archival photograph (1870-1890, Polona KUL F-633)",
+			"description_en": "1870–1890 Egypt 34.9-megapixel archival albumen photograph \"Phylae. Façade du temple d'Isis\" showing the First Pylon and colonnade of the Temple of Isis on Philae Island before the Aswan Dam flooding, by the Zangaki Brothers photographic studio (Adelphoi Zangaki, active 1860s–1890s); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Zangaki Brothers",
+				"Philae",
+				"19th-century photographs of Egypt"
+			],
+			"author_override": "Adelphoi Zangaki (Zangaki Brothers studio, active 1860s–1890s)",
+			"date_override": "1870-1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Konrad Brandel - Portrait of anatomist Professor Mikhail Chausov 19 MP archival photograph (Warsaw 1884, Polona KUL F-359)",
+			"description_en": "1884 Warsaw 18.9-megapixel verso-verified signed cabinet portrait of Imperial University of Warsaw anatomy professor Mikhail Chausov (Michaił Czausow, 1839–1903) by Konrad Brandel (1838–1920); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1880s portrait photographs"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Construction of Kierbedz Bridge spans over the Vistula Warsaw 37 MP photograph (3 February 1863, Polona F.3 IV)",
+			"description_en": "3 February 1863 Warsaw 36.6-megapixel documentary archival albumen photograph depicting the masonry piers and iron truss spans of the Kierbedź Bridge under construction across the Vistula River, by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Kierbedź Bridge",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863-02-03"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 4 No. 99 17 November 1877 front page (Warsaw Jozef Unger 1877, Polona mf. 33383-99)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 3, Vol. 4, No. 99 (17 November 1877), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1877 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1877-11-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 4 No. 97 3 November 1877 front page (Warsaw Jozef Unger 1877, Polona mf. 33383-97)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 3, Vol. 4, No. 97 (3 November 1877), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1877 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1877-11-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 1 No. 20 13 May 1876 front page (Warsaw Jozef Unger 1876, Polona mf. 32826-20)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 3, Vol. 1, No. 20 (13 May 1876), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1876 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1876-05-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 2 No. 36 6 September 1876 front page (Warsaw Jozef Unger 1876, Polona mf. 32827-36)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 3, Vol. 2, No. 36 (6 September 1876), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1876 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1876-09-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Max Bruch - Schon Ellen Ballade Op. 24 illustrated vocal score title page (Leipzig C. F. W. Siegel 1877, Polona Mus.II.20.672)",
+			"description_en": "1877 Leipzig ornamental lithographed piano-vocal score title page of \"Schön Ellen : Ballade von Emanuel Geibel für Sopran-Solo, Bariton-Solo, Chor und Orchester, Op. 24\" by Max Bruch (1838–1920), published by C. F. W. Siegel; National Library of Poland.",
+			"categories": [
+				"Max Bruch",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 36,
+			"stem": "Wilhelm Bruch - Romance for violin with piano or orchestra 20 MP sheet music title page (Mainz B. Schott 1885, Polona Mus.III.151.094)",
+			"description_en": "1885 Mainz 19.8-megapixel sheet music title page of \"Romance pour violon avec accompagnement de piano ou d'orchestre\" by German conductor and composer Wilhelm Bruch (1854–1927), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 37,
+			"stem": "Max Bruch - Normannenzug Op. 32 28 MP ornamental choral score cover (Leipzig Breitkopf & Hartel ca. 1880, Polona Mus.II.22.207)",
+			"description_en": "Ca. 1880 Leipzig 28.1-megapixel Breitkopf & Härtel Chorbibliothek ornamental title cover of \"Normannenzug, Op. 32\" (Tenor/Bass part) by Max Bruch (1838–1920); National Library of Poland.",
+			"categories": [
+				"Max Bruch",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Henri Herz - Variations brillantes alla militare on Carafa's La Violette Op. 48 26 MP title page (Saint Petersburg Paez ca. 1830, Polona Mus.III.117.343)",
+			"description_en": "Ca. 1830 Saint Petersburg 25.9-megapixel engraved title page of \"Variations brillantes avec introduction et finale alla militare sur la cavatine favorite de La Violette de Carafa, Op. 48\" by Henri Herz (1803–1888), published by Paez; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 39,
+			"stem": "Franz Hunten - Air Tyrolien varie Op. 38 23 MP piano sheet music title page (Leipzig C. F. Peters ca. 1829, Polona Mus.III.121.959)",
+			"description_en": "Ca. 1829 Leipzig 22.7-megapixel engraved sheet music title page of \"Air Tyrolien varié pour le piano-forte, op. 38\" by Franz Hünten (1793–1878), published by Bureau de Musique de C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 40,
+			"stem": "Georges Bizet - Milosc Habanera from Carmen Polish-French vocal opening page (Warsaw Ferdynand Hoesick ca. 1880, Polona Mus.III.80.230)",
+			"description_en": "Ca. 1880 Warsaw early Polish-and-French vocal sheet music opening page of \"Miłość (L'Amour) : Habanera z opery Carmen\" by Georges Bizet (1838–1875), Polish text by Feliks Schober (1846–1879), published by Ferdynand Hoesick; National Library of Poland.",
+			"categories": [
+				"Georges Bizet",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 41,
+			"stem": "Sigismond Thalberg - Grandes valses brillantes Op. 47 23 MP sheet music title page (Leipzig Fr. Kistner 1842-1843, Polona Mus.III.101.531)",
+			"description_en": "1842–1843 Leipzig 22.9-megapixel engraved sheet music title page of \"Grandes valses brillantes pour le piano, oeuv. 47\" by Sigismond Thalberg (1812–1871), published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842-1843"
+		}
+	]
+}
