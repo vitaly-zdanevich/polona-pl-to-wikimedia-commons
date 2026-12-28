@@ -1,0 +1,428 @@
+{
+	"batch": 165,
+	"summary_title": "Add Polona Batch 165 manifest and receipts",
+	"summary_body": "Adds 32 curated full-resolution public-domain scans from Polona.pl: three 1587-1589 Polish Renaissance prints (1587 Poznan Jan Wolrab Lukasz Chwalkowski Deliberatio de principe Svetiae in Jagiellonian Library and two 1589 Torun 37 MP Andreas Cotenius nuptial prints in Czartoryski Library), six 16-152 MP historic maps (152 MP 1782 Paris Mentelle & Tardieu Asiatic Turkey, 128 MP 1618 Braun & Hogenberg Zamosc Renaissance ideal city plan, 123 MP 1594 hand-colored Braun & Hogenberg Vicenza plan, 75 MP 1688 Merian Heirs hand-colored Kingdom of Naples, 74 MP 1650 Martin Helwig & Matthaus Merian Silesia, and 1552-1568 hand-colored Sebastian Munster Europe woodcut map), five 19-130 MP Old Master prints (101 MP p1 hand-colored Carle Vernet French cavalry, 94 MP English racehorses, 130 MP hunting scene, and two 1782 Juste-Francois Boucher Arabesques), seven archival photographs (four 67-71 MP Felix Bonfils views of Baalbek, Bethlehem Church of the Nativity interior & Jerusalem Mount Zion, plus three verso-verified Giacomo Brogi Florence landmarks: Ponte Santa Trinita, Giotto's Bell Tower & Piazza della Signoria), four 1870 Wikidata-linked Tygodnik Illustrowany front pages, and seven 1842-1885 scores by Eugene Ketterer, Fritz Spindler, Alexander Dreyschock, Stanislaw Mirecki, and Max Oesten after Franz Schubert.",
+	"creator_death_years": {
+		"Chwałkowski, Łukasz (1562?-non post 1600)": 1600,
+		"Helwig, Martin (1516-1574). Autor": 1574,
+		"Boucher, Juste-François (1736-1782). Rytownik": 1782,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Ketterer, Eugène (1831-1870)": 1870,
+		"Spindler, Fritz (1817-1905)": 1905,
+		"Dreyschock, Alexander (1818-1869). Kompozytor": 1869,
+		"Mirecki, Stanisław (1828-1900)": 1900,
+		"Oesten, Max (1843-1917). Opracowanie": 1917
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Lukasz Chwalkowski - Deliberatio de principe Svetiae Regno Poloniae praeficiendo 27 MP title page (Poznan Jan Wolrab 1587, Polona BJ St. Dr. Cim. 4585)",
+			"description_en": "1587 Poznań 27.4-megapixel Renaissance title page of \"Deliberatio de principe Svetiae Regno Poloniae praeficiendo ; In obitum serenissimi regis Stephani carmina\" by Polish political writer Łukasz Chwałkowski (ca. 1562–1600), printed by Jan Wolrab; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1587"
+		},
+		{
+			"seq": 2,
+			"stem": "Carmina in honorem nuptiarum Ioannis Corbachii 37 MP nuptial print (Torun Andreas Cotenius 1589, Polona Czartoryski 75 III Cim)",
+			"description_en": "1589 Toruń 37.4-megapixel Renaissance nuptial poetry title page \"Carmina in honorem nuptiarum [...] Ioannis Corbachii\" by Ulryk Schober (1559–1598) and Nicolaus Ribbius (d. 1603), printed by Andrzej Koteniusz; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"author_override": "Ulryk Schober (1559–1598), Nicolaus Ribbius (d. 1603) et al.",
+			"date_override": "1589",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Carmina in festivitatem nuptiarum Andreae Cotenii 37 MP nuptial print (Torun 1589, Polona Czartoryski 78 III Cim)",
+			"description_en": "1589 Toruń 36.5-megapixel Renaissance wedding poetry print with woodcut border \"Carmina in festivitatem nuptiarum [...] Andreae Cotenii Halberstadensis, Typographi\" by Ulryk Schober (1559–1598) and Kasper Friese (ca. 1551–1623); Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"author_override": "Ulryk Schober (1559–1598), Kasper Friese (ca. 1551–1623) et al.",
+			"date_override": "1589",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Georg Braun and Abraham Hogenberg - Zamoscium Zamosc Renaissance ideal city 128 MP plan (Cologne Anton Hierat 1618, Polona ZZK 18 632)",
+			"description_en": "1618 Cologne 127.7-megapixel engraved bird's-eye plan \"Zamoscium : nova Poloniae civitas, a magnifico eius regni cancellario a fundamentis exstructa\" depicting Chancellor Jan Zamoyski's Renaissance fortified city of Zamość from Georg Braun (1541–1622) and Abraham Hogenberg's \"Civitates orbis terrarum\"; National Library of Poland.",
+			"categories": [
+				"Georg Braun",
+				"Abraham Hogenberg",
+				"17th-century maps of Poland",
+				"Maps of Zamość",
+				"Zamość",
+				"National Library of Poland"
+			],
+			"author_override": "Georg Braun (1541–1622) and Abraham Hogenberg (fl. 1590–1656)",
+			"date_override": "1618",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Georg Braun and Abraham Hogenberg - Vicentia hand-colored 123 MP plan of Vicenza (Cologne 1594, Polona ZZK 16 770)",
+			"description_en": "1594 Cologne 123.3-megapixel hand-colored engraved bird's-eye plan \"Vicentia : Amplissima Marchiae Tarvisinae Civitas\" of Vicenza from Georg Braun (1541–1622) and Abraham Hogenberg's \"Civitates orbis terrarum\"; National Library of Poland.",
+			"categories": [
+				"Georg Braun",
+				"Abraham Hogenberg",
+				"Old maps of Vicenza",
+				"Old maps of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Georg Braun (1541–1622) and Abraham Hogenberg (fl. 1590–1656)",
+			"date_override": "1594",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Martin Helwig and Matthaus Merian - Silesia Ducatus 74 MP copperplate map (Frankfurt 1650, Polona ZZK 14 759)",
+			"description_en": "1650 Frankfurt am Main 73.8-megapixel copperplate map \"Silesia Ducatus\" after Silesian cartographer Martin Helwig (1516–1574), published by Matthäus Merian (1593–1650); National Library of Poland.",
+			"categories": [
+				"Martin Helwig",
+				"Matthäus Merian",
+				"17th-century maps of Poland",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 7,
+			"stem": "Edme Mentelle and Pierre Francois Tardieu - Carte de la Turquie Asiatique 152 MP map (Paris 1782, Polona ZZK 5 043)",
+			"description_en": "1782 Paris 151.5-megapixel hand-colored copperplate map \"Carte de la Turquie Asiatique\" published by French geographer Edme Mentelle (1730–1815), engraved by Pierre-François Tardieu (1711–1771) and Marie-Catherine Silvestre (1680–1743); National Library of Poland.",
+			"categories": [
+				"Edme Mentelle",
+				"Old maps of Turkey",
+				"Old maps of the Ottoman Empire",
+				"National Library of Poland"
+			],
+			"author_override": "Edme Mentelle (1730–1815), engraved by Pierre-François Tardieu (1711–1771)",
+			"date_override": "1782",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Sebastian Munster - De l Europe hand-colored woodcut map of Europe (1552-1568, Polona ZZK 1 014)",
+			"description_en": "1552–1568 16.1-megapixel hand-colored French-edition Cosmographia woodcut map of Europe (\"De l'Europe qui comprend de nostre temps la Chrestienté\") with south at the top, by Sebastian Münster (1488–1552); National Library of Poland.",
+			"categories": [
+				"Sebastian Münster",
+				"Maps by Sebastian Münster",
+				"Old maps of Europe",
+				"National Library of Poland"
+			],
+			"author_override": "Sebastian Münster (1488–1552)",
+			"date_override": "1568",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Matthaus Merian Heirs - Regno di Napoli hand-colored 75 MP map with coats of arms (Frankfurt am Main 1688, Polona ZZK 27 649)",
+			"description_en": "1688 Frankfurt am Main 74.7-megapixel hand-colored copperplate map \"Regno di Napoli\" flanked by provincial coats of arms of the Kingdom of Naples, published by the Heirs of Matthäus Merian; National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Old maps of Naples",
+				"Old maps of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Heirs of Matthäus Merian (published 1688)",
+			"date_override": "1688",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"page_index": 1,
+			"stem": "Philibert-Louis Debucourt after Carle Vernet - Cavaliers et chevaux francais 101 MP hand-colored aquatint (before 1845, Polona WAF.461)",
+			"description_en": "Pre-1845 100.7-megapixel hand-colored equestrian aquatint plate from \"Cavaliers et chevaux français\" engraved by Philibert-Louis Debucourt (1755–1832) and Louis-François Charon (1783–ca. 1831) after Carle Vernet (1758–1836); National Library of Poland.",
+			"categories": [
+				"Carle Vernet",
+				"Philibert-Louis Debucourt",
+				"Horses in art",
+				"Aquatint",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "Philibert-Louis Debucourt (1755–1832) and Louis-François Charon (1783–ca. 1831) after Carle Vernet (1758–1836)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Louis Darcis after Carle Vernet - Chevaux de course anglais 94 MP aquatint (before 1845, Polona WAF.452)",
+			"description_en": "Pre-1845 93.6-megapixel equestrian aquatint \"Chevaux de course anglais\" engraved by Louis Darcis (d. 1801) after Carle Vernet (1758–1836); National Library of Poland.",
+			"categories": [
+				"Carle Vernet",
+				"Horses in art",
+				"Aquatint",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "Louis Darcis (d. 1801) after Carle Vernet (1758–1836)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Juste-Francois Boucher - Neoclassical ornament panel from Arabesques series G.31911 (Paris Chereau before 1782, Polona G.31911 WAF.338)",
+			"description_en": "Pre-1782 Paris 20.7-megapixel neoclassical ornament engraving from the \"Arabesques\" series by French architect and engraver Juste-François Boucher (1736–1782), published by Jacques-François Chéreau (1742–1794); National Library of Poland.",
+			"categories": [
+				"Ornament prints",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1782"
+		},
+		{
+			"seq": 18,
+			"stem": "Juste-Francois Boucher - Neoclassical urn ornament panel from Arabesques series G.31917 (Paris Chereau before 1782, Polona G.31917 WAF.338)",
+			"description_en": "Pre-1782 Paris 18.7-megapixel neoclassical ornament engraving with classical urn and putti from the \"Arabesques\" series by French architect and engraver Juste-François Boucher (1736–1782), published by Jacques-François Chéreau; National Library of Poland.",
+			"categories": [
+				"Ornament prints",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1782"
+		},
+		{
+			"seq": 19,
+			"stem": "Pierre-Charles Coqueret and Philibert-Louis Debucourt after Carle Vernet - Le depart de chasse 130 MP aquatint (before 1845, Polona WAF.448)",
+			"description_en": "Pre-1845 130.3-megapixel equestrian aquatint \"Le départ de chasse\" from \"Sujets de chasse par Carl Vernet\", engraved by Pierre-Charles Coqueret (1761–1832) and Philibert-Louis Debucourt (1755–1832) after Carle Vernet (1758–1836); National Library of Poland.",
+			"categories": [
+				"Carle Vernet",
+				"Philibert-Louis Debucourt",
+				"Horses in art",
+				"Aquatint",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"author_override": "Pierre-Charles Coqueret (1761–1832) and Philibert-Louis Debucourt (1755–1832) after Carle Vernet (1758–1836)",
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Felix Bonfils - Vue generale de Baalbek 69 MP albumen print (ca. 1875, Polona F.20364 AFF.III-54)",
+			"description_en": "Ca. 1875 69.0-megapixel albumen print \"Vue générale de Balbek, Syrie\" showing the town and temple complex of Baalbek by French photographer Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 21,
+			"stem": "Giacomo Brogi - Ponte Santa Trinita Florence photograph (ca. 1865, Polona F.80724 W)",
+			"description_en": "Ca. 1865 Florence studio albumen photograph of Ponte Santa Trinita across the Arno by Italian photographer Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Ponte Santa Trinita (Florence)",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 22,
+			"stem": "Giacomo Brogi - Giotto Bell Tower Campanile Florence photograph (ca. 1865, Polona F.80721 W)",
+			"description_en": "Ca. 1865 Florence studio albumen photograph \"Firenze, il campanile di Giotto\" showing Giotto's Campanile and Florence Cathedral by Italian photographer Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Giotto's Bell Tower",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 23,
+			"stem": "Giacomo Brogi - Piazza della Signoria and Fountain of Neptune Florence photograph (ca. 1865, Polona F.80719 W)",
+			"description_en": "Ca. 1865 Florence studio albumen photograph \"Firenze, Piazza della Signoria colla Fontana dell' Ammannati\" by Italian photographer Giacomo Brogi (1822–1881); National Library of Poland.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Piazza della Signoria",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Felix Bonfils - Bethleem interieur de l Eglise de la Nativite 67 MP albumen print (ca. 1875, Polona F.20350 AFF.III-54)",
+			"description_en": "Ca. 1875 67.3-megapixel albumen print \"Bethléem, intérieur de l'Eglise de la Nativité\" showing the interior of the Church of the Nativity in Bethlehem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Felix Bonfils - Jerusalem tombeau de David sur le mont Sion 71 MP albumen print (ca. 1870, Polona F.20338 AFF.III-54)",
+			"description_en": "Ca. 1870 70.8-megapixel albumen print \"Jérusalem, tombeau de David sur le mont Sion\" showing the Mount Zion complex in Jerusalem by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Jerusalem",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Felix Bonfils - Propylees Baalbek Roman entrance ruins 70 MP albumen print (ca. 1875, Polona F.20376 AFF.III-54)",
+			"description_en": "Ca. 1875 69.9-megapixel albumen print \"Propylées Baalbek\" documenting the monumental Roman stonework of Baalbek by Félix Bonfils (1831–1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 5 No. 110 (5 February 1870, Warsaw Jozef Unger, Polona mf. 32480)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 5, No. 110 (5 February 1870), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1870-02-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 6 No. 146 (15 October 1870, Warsaw Jozef Unger, Polona mf. 32481)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 6, No. 146 (15 October 1870), depicting the Franco-Prussian War Battle of Metz, published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1870-10-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 6 No. 135 (30 July 1870, Warsaw Jozef Unger, Polona mf. 32481)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 6, No. 135 (30 July 1870), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1870-07-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 5 No. 113 (26 February 1870, Warsaw Jozef Unger, Polona mf. 32480)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 2, Vol. 5, No. 113 (26 February 1870), published in Warsaw by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (1817–1874), publisher",
+			"date_override": "1870-02-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Eugene Ketterer - La chatelaine valse de salon Op. 90 piano sheet music title (Warsaw J. Kaufmann ca. 1870, Polona Mus.III.161.884)",
+			"description_en": "Ca. 1870 Warsaw 23.8-megapixel printed score title page of \"La chatelaine : valse de salon : op. 90\" by French composer Eugène Ketterer (1831–1870), published by Józef Kaufmann; National Library of Poland.",
+			"categories": [
+				"Eugène Ketterer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 32,
+			"stem": "Eugene Ketterer - Vienne galop pour piano Op. 270 illustrated sheet music title (Warsaw J. Muller ca. 1880, Polona Mus.III.98.449)",
+			"description_en": "Ca. 1880 Warsaw 11.6-megapixel ornamental lithograph title page of \"Vienne : galop : pour piano : op. 270\" by French composer Eugène Ketterer (1831–1870), published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Eugène Ketterer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Fritz Spindler - La Straniera Fantasiestuck Op. 102 No. 2 piano sheet music title (Moscow A. Gutheil ca. 1870, Polona Mus.III.152.921)",
+			"description_en": "Ca. 1870 Moscow 24.0-megapixel printed score title page of \"La Straniera : Fantasiestück : op. 102 no. 2\" by German pianist-composer Fritz Spindler (1817–1905), published by A. Gutheil; National Library of Poland.",
+			"categories": [
+				"Fritz Spindler",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Alexander Dreyschock - Nocturne pour le piano Op. 16 printed score (Prague J. Hoffmann 1842, Polona Mus.III.94.580)",
+			"description_en": "1842 Prague 11.7-megapixel engraved piano score of \"Nocturne : pour le piano : oeuv. 16\" by Czech pianist-composer Alexander Dreyschock (1818–1869), published by J. Hoffmann; National Library of Poland.",
+			"categories": [
+				"Alexander Dreyschock",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 35,
+			"stem": "Eugene Ketterer after Gretry - Zemire et Azor Op. 112 piano fantasy sheet music title (Mainz B. Schott 1863, Polona Mus.III.152.406)",
+			"description_en": "1863 Mainz 27.7-megapixel engraved title page of \"Zémire et Azor : opéra comique de Grétry : fantaisie pour piano : op. 112\" by Eugène Ketterer (1831–1870) after André Grétry (1741–1813), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Eugène Ketterer",
+				"André Grétry",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 36,
+			"stem": "Stanislaw Mirecki - Fantaisie brillante sur Pomoc dajcie mi Rodacy Op. 10 sheet music title (Krakow J. Wildt ca. 1865, Polona Mus.III.127.956 Cim.)",
+			"description_en": "Ca. 1865 Kraków 12.9-megapixel ornamental lithograph score title page of \"Fantaisie brillante : sur l'air d'une chanson polonaise 'Pomoc dajcie mi Rodacy' : pour le piano : op. 10\" by Polish composer Stanisław Mirecki (1828–1900), published by Juliusz Wildt; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 37,
+			"stem": "Max Oesten after Franz Schubert - Lieder von Franz Schubert Op. 131 No. 1 Am Meer title (Berlin C. Simon 1885, Polona Mus.III.91.677)",
+			"description_en": "1885 Berlin 13.9-megapixel printed title page of \"Lieder von Franz Schubert : Concertmässig als Duos für Harmonium und Pianoforte : Op. 131. No. 1, Am Meer\" arranged by German composer Max Oesten (1843–1917) after Franz Schubert (1797–1828), published by Carl Simon; National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		}
+	]
+}
