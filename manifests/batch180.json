@@ -1,0 +1,448 @@
+{
+	"batch": 180,
+	"summary_title": "Add Polona Batch 180 manifest and receipts",
+	"summary_body": "Adds 33 curated full-resolution public-domain scans from Polona.pl: six 1489-1500 incunabula highlighted by 1496 Basel Sebastian Brant 38 MP Annotationes Margaritarum Decretalium (BJ), 1496 Brescia Filippo Beroaldo Annotationes centum, 1494-1500 Cologne rubricated Saint Thomas Aquinas De eucharistia, ca. 1494 Paris Alphabetum sacerdotum (Bonaventure & John Peckham), 1497 Basel woodcut-initial Expositio hymnorum, and 1489 Leipzig Manuale parochialium sacerdotum, two 18th-century historic maps (67 MP 1789 Siena Bartolomeo Borghi Galicia & Lodomeria and 42 MP ca. 1757 London Seven Years' War Russian march to Prussia), seven 1779-1850 prints (58 MP & 55 MP Kajetan Wincenty Kielisinski after Norblin character studies plus 1841 costume etching, 24 MP Daniel Chodowiecki Gil Blas & Du bist schlafrig, Antoni Oleszczynski Stanislaw Zolkiewski & Olivier de Clisson), seven 1865-1899 archival photographs (111 MP Carlo Naya Titian Assunta detail, 107 MP Giovanni Bellini Madonna and Child & 29 MP Giandomenico Tiepolo San Polo Via Crucis, 38 MP Jozef Sebald Krakow actor Michal Przybylowicz, 20 MP Paris Disderi Tadeusz Bujno, two verso-verified Edward Trzemeski Lwow portraits including Stanislaw Dobrzanski in noble costume), four 1860-1861 Wikidata-linked Tygodnik Illustrowany issues, and seven 1821-1865 Warsaw/BJ scores (three Jozef Damse, two Jozef Stefani, and two Vincenzo Bellini Norma editions).",
+	"creator_death_years": {
+		"Tomasz z Akwinu (święty ; 1225-1274) Autor": 1274,
+		"Beroaldo, Filippo (1453-1505) Autor": 1505,
+		"Borghi, Bartolomeo (1750-1821). Autor": 1821,
+		"Chodowiecki, Daniel (1726-1801) Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Disderi, André Adolphe Eugène (1819-1889)": 1889,
+		"Sebald, Józef (1853-1931). Fotografie": 1931,
+		"Naya, Carlo (1816-1882). Fotografie": 1882,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Bellini, Vincenzo (1801-1835)": 1835,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Damse, Józef (1789-1852)": 1852
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Thomas Aquinas - De eucharistia ad modum decem praedicamentorum rubricated incunabulum leaf (Cologne Heinrich Quentell ca. 1494-1500, Polona SD Inc.Qu.382)",
+			"description_en": "Ca. 1494–1500 Cologne rubricated incunabulum opening leaf of \"De eucharistia ad modum decem praedicamentorum sive De corpore Christi\" by Saint Thomas Aquinas (1225–1274), printed by Heinrich Quentell; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Thomas Aquinas",
+				"National Library of Poland"
+			],
+			"date_override": "1500"
+		},
+		{
+			"seq": 2,
+			"stem": "Alphabetum sacerdotum Bonaventure and John Peckham incunabulum title page (Paris Georges Mittelhus ca. 1494, Polona SD Inc.Qu.442 adl.)",
+			"description_en": "Ca. 1494–1495 Paris 15.1-megapixel incunabulum title page of \"Alphabetum sacerdotum\" with treatises by Saint Bonaventure (ca. 1221–1274) and John Peckham (ca. 1240–1292), printed by Georges Mittelhus; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from France",
+				"Bonaventura",
+				"National Library of Poland"
+			],
+			"author_override": "Saint Bonaventure (ca. 1221–1274) and John Peckham (ca. 1240–1292)",
+			"date_override": "1494",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Manuale parochialium sacerdotum incunabulum title page (Leipzig Konrad Kachelofen 1489, Polona SD Inc.Qu.209 adl.)",
+			"description_en": "Ca. 1489 Leipzig incunabulum title page of \"Manuale parochialium sacerdotum\", printed by Konrad Kachelofen for Johann Schmiedhöfer; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (15th century), printed by Konrad Kachelofen",
+			"date_override": "1489",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Filippo Beroaldo - Annotationes centum incunabulum 17 MP title page (Brescia Bernardino Misinta 1496, Polona SD Inc.F.1241)",
+			"description_en": "1496 Brescia 17.3-megapixel humanist incunabulum title page of \"Annotationes centum\" by Bolognese scholar Filippo Beroaldo (1453–1505) alongside commentaries by Angelo Poliziano (1454–1494) and Domizio Calderini (1446–1478), printed by Bernardino Misinta for Angelo Britannico; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Filippo Beroaldo",
+				"National Library of Poland"
+			],
+			"date_override": "1496-12-26"
+		},
+		{
+			"seq": 5,
+			"stem": "Expositio hymnorum woodcut initial incunabulum leaf (Basel Michael Furter 1497, Polona SD Inc.Qu.404)",
+			"description_en": "1497 Basel incunabulum opening leaf with ornate woodcut initial of \"Expositio hymnorum\", printed by Michael Furter; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"15th-century woodcuts",
+				"Latin-language books",
+				"Books from Switzerland",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (15th century), printed by Michael Furter",
+			"date_override": "1497",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Sebastian Brant - Annotationes Margaritarum Decretalium 38 MP incunabulum title page (Basel 1496, Polona BJ St. Dr. Inc. 2579)",
+			"description_en": "1496 Basel 38.4-megapixel canon-law incunabulum title page with contemporary manuscript notes of \"Annotationes Margaritarum Decretalium\", edited by German humanist Sebastian Brant (1457–1521); Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Sebastian Brant"
+			],
+			"author_override": "Sebastian Brant (1457–1521, editor)",
+			"date_override": "1496",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Map of the several Countries thro which the Russians are to pass in their March to Prussia 42 MP Seven Years War map (London ca. 1757, Polona ZZK 18 662)",
+			"description_en": "Ca. 1757 London 41.8-megapixel Seven Years' War copperplate map \"Map of the several Countries thró which the Russians are to pass in their March to Prussia\" covering Livonia, Courland, Lithuania, Poland, and East Prussia; National Library of Poland.",
+			"categories": [
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous 18th-century London cartographer",
+			"date_override": "1757",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Bartolomeo Borghi - I Regni di Ludomiria e Gallicia 67 MP hand-colored map (Siena Pazzini Carli 1789, Polona ZZK 14 689)",
+			"description_en": "1789 Siena 67.1-megapixel hand-colored copperplate map \"I Regni di Ludomiria, e Gallicia : già smembrati dalla Polonia e riuniti all'Ungheria\" by Italian geographer Bartolomeo Borghi (1750–1821), published by Vincenzo Pazzini Carli; National Library of Poland.",
+			"categories": [
+				"18th-century maps of Poland",
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Du bist schlafrig etching (Gottingen J. C. Dieterich 1787, Polona G.1208)",
+			"description_en": "1787 Göttingen genre etching \"Du bist schläfrig\" by German-Polish printmaker Daniel Chodowiecki (1726–1801), published by Johann Christian Dieterich; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1787"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Gil Blas Vol. 2 title page vignette 24 MP etching (Berlin C. F. Himburg 1779, Polona G.1284 Sz.)",
+			"description_en": "1779 Berlin 24.4-megapixel etched title page with vignette for Volume II of Alain-René Lesage's novel \"Gil Blas von Santillana\" by Daniel Chodowiecki (1726–1801), published by Christian Friedrich Himburg; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1779"
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczynski - Hetman Stanislaw Zolkiewski portrait engraving (1821-1850, Polona G.3615)",
+			"description_en": "1821–1850 full-length copperplate portrait engraving \"Żołkiewski\" depicting Polish Grand Crown Hetman Stanisław Żółkiewski by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Stanisław Żółkiewski",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 19,
+			"stem": "Kajetan Wincenty Kielisinski after Jean-Pierre Norblin - Character head studies 55 MP etching (1840, Polona G.23788 I)",
+			"description_en": "1840 54.8-megapixel etching \"Studia typów charakterystycznych\" depicting Polish character heads and figures by Kajetan Wincenty Kielisiński (1808–1849) after drawings by Jean-Pierre Norblin (1745–1830); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1840-03-07"
+		},
+		{
+			"seq": 20,
+			"stem": "Kajetan Wincenty Kielisinski after Jean-Pierre Norblin - Character figure and head studies 58 MP etching (1840, Polona G.23790 II)",
+			"description_en": "1840 58.3-megapixel etching \"Studium typów charakterystycznych\" depicting figure and portrait studies by Kajetan Wincenty Kielisiński (1808–1849) after Jean-Pierre Norblin (1745–1830); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1840-03-08"
+		},
+		{
+			"seq": 22,
+			"stem": "Antoni Oleszczynski after Theophile Fragonard - Olivier de Clisson engraving (1835-1841, Polona G.2007)",
+			"description_en": "1835–1841 historical copperplate portrait engraving \"Clisson\" depicting medieval Breton soldier and Constable of France Olivier de Clisson by Antoni Oleszczyński (1794–1879) after Théophile Fragonard (1806–1876); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841"
+		},
+		{
+			"seq": 23,
+			"stem": "Kajetan Wincenty Kielisinski - Woman in fur-collared cloak etching (1841, Polona G.23779 I)",
+			"description_en": "1841 ethnographic costume etching \"Postać kobiety w narzutce z futrzanym kołnierzem\" (Woman in a fur-collared cloak) by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841-07-07"
+		},
+		{
+			"seq": 24,
+			"stem": "Edward Trzemeski - Jozefa Traczewska bridal portrait photograph (Lwow ca. 1890, Polona F.76366 AFF.III-95)",
+			"description_en": "Ca. 1890 Lwów studio carte-de-visite portrait photograph of Józefa Traczewska (née Włodek) in bridal veil by Polish photographer Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1890s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Trzemeski - Actor Stanislaw Dobrzanski in Polish noble costume portrait photograph (Lwow ca. 1873, Polona F.3732)",
+			"description_en": "Ca. 1873 Lwów studio carte-de-visite theatrical portrait photograph of Polish actor and playwright Stanisław Dobrzański in traditional Polish noble costume by Edward Trzemeski (1843–1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 26,
+			"stem": "Andre-Adolphe-Eugene Disderi - Tadeusz Bujno 20 MP portrait photograph (Paris ca. 1865, Polona F.13835 AFF.I-10)",
+			"description_en": "Ca. 1865 Paris 20.0-megapixel studio carte-de-visite portrait photograph of Tadeusz Bujno by pioneering French photographer André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Jozef Sebald - Actor Michal Przybylowicz as Kusy in Zaczarowane kolo 38 MP portrait photograph (Krakow, Polona F.45003 G)",
+			"description_en": "37.9-megapixel Kraków studio theatrical portrait photograph of Polish actor Michał Przybyłowicz in the role of Kusy from Lucjan Rydel's play \"Zaczarowane koło\" by Polish photographer Józef Sebald (1853–1931); National Library of Poland.",
+			"categories": [
+				"Józef Sebald",
+				"19th-century portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1899"
+		},
+		{
+			"seq": 28,
+			"stem": "Carlo Naya - Giandomenico Tiepolo Via Crucis Station I San Polo Venice 29 MP albumen photograph (Venice ca. 1870, Polona F.17571 AFF.III-38)",
+			"description_en": "Ca. 1870 Venice 28.7-megapixel archival albumen art reproduction photograph of Giovanni Domenico Tiepolo's painting \"Via Crucis, Station I\" in the Church of San Polo, Venice, by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Domenico Tiepolo",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Carlo Naya - Titian Assumption of the Virgin Assunta head detail 111 MP albumen photograph (Venice before 1882, Polona F.18036 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.8-megapixel archival albumen detail photograph of the Virgin's head from Titian's Renaissance altarpiece \"Assumption of the Virgin\" (Assunta) in Basilica di Santa Maria Gloriosa dei Frari by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Titian",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 30,
+			"stem": "Carlo Naya - Giovanni Bellini Madonna and Child in a landscape 107 MP albumen photograph (Venice before 1882, Polona F.18024 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 106.5-megapixel archival albumen art reproduction photograph of Giovanni Bellini's Renaissance painting \"Madonna and Child in a Landscape\" by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Bellini",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany T. 2, nr 46 (11 August 1860) front page (Warsaw Jozef Unger, Polona mf. 32895)",
+			"description_en": "11 August 1860 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 2, no. 46), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1860 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1860-08-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany T. 1, nr 29 (14 April 1860) front page (Warsaw Jozef Unger, Polona mf. 32894)",
+			"description_en": "14 April 1860 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 1, no. 29), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1860 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1860-04-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany T. 4, nr 98 (10 August 1861) front page (Warsaw Jozef Unger, Polona mf. 32897)",
+			"description_en": "10 August 1861 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 4, no. 98), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1861-08-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany T. 1, nr 22 (25 February 1860) front page (Warsaw Jozef Unger, Polona mf. 32894)",
+			"description_en": "25 February 1860 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 1, no. 22), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1860 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1860-02-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Vincenzo Bellini - Norma Wyjatek z tercetu 23 MP vocal sheet music (Warsaw G. Sennewald ca. 1865, Polona Mus.III.154.003)",
+			"description_en": "Ca. 1865 Warsaw 22.7-megapixel Polish-edition vocal score opening page of \"Norma : wyjątek z tercetu\" by Vincenzo Bellini (1801–1835), arranged by Wilhelm Troschel (1823–1887) and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 36,
+			"stem": "Jozef Stefani - Mazur grany w Lazienkach krolewskich w balecie Wesele w Ojcowie sheet music (Warsaw R. Friedlein, Polona BJ Muz. 1062 III)",
+			"description_en": "19th-century Warsaw piano sheet music title page of \"Mazur grany w Łazienkach królewskich w czasie baletu Wesele w Ojcowie\" by Polish composer Józef Stefani (1800–1876), published by Rudolf Friedlein; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 37,
+			"stem": "Jozef Damse - Taniec polski dedicated to General Wincenty Krasinski sheet music (Warsaw F. Klukowski ca. 1826, Polona BJ Muz. 18404 III)",
+			"description_en": "Ca. 1826 Warsaw early piano sheet music title page of \"Taniec polski : skomponowany na piano-forte i ofiarowany Generałowi Wincentemu Hrabi Krasińskiemu\" by Polish composer Józef Damse (1789–1852), published by F. Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1826"
+		},
+		{
+			"seq": 38,
+			"stem": "Jozef Damse - Polski taniec na balu u Xsiecia Namiestnika sheet music (Warsaw L. Letronne ca. 1821, Polona BJ Muz. 19808 III)",
+			"description_en": "Ca. 1821 Warsaw early lithographed piano sheet music title page of \"Polski taniec : grany na balu u J. O. Xięcia Namiestnika\" by Polish composer Józef Damse (1789–1852), published by Ludwik Letronne; Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1821"
+		},
+		{
+			"seq": 39,
+			"stem": "Jozef Stefani - Polka z baletu Piekna Dziewczyna z Gandawy 29 MP sheet music (Warsaw R. Friedlein ca. 1860, Polona Mus.III.154.541)",
+			"description_en": "Ca. 1860 Warsaw 28.8-megapixel piano sheet music title page of \"Polka z baletu Piękna Dziewczyna z Gandawy\" by Polish composer Józef Stefani (1800–1876), published by Rudolf Friedlein; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 40,
+			"stem": "Jozef Damse - Dwa mazury on themes from Weber and Rossini 20 MP sheet music (Warsaw F. Klukowski 1827, Polona Mus.III.128.837 Cim.)",
+			"description_en": "1827 Warsaw 20.0-megapixel early piano sheet music title page of \"Dwa mazury\" on themes from Weber's Der Freischütz and Rossini's L'italiana in Algeri by Polish composer Józef Damse (1789–1852), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 41,
+			"stem": "Vincenzo Bellini - Norma Arya Orovesa sheet music (Warsaw G. Sennewald 1865, Polona BJ Muz. 13598 III)",
+			"description_en": "1865 Warsaw Polish-edition vocal score opening page of \"Norma : Arya Orovesa\" by Vincenzo Bellini (1801–1835), arranged by Wilhelm Troschel (1823–1887) and published by Gustaw Sennewald; Jagiellonian Library.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music"
+			],
+			"date_override": "1865"
+		}
+	]
+}
