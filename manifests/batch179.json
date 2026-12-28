@@ -1,0 +1,337 @@
+{
+	"batch": 179,
+	"summary_title": "Add Polona Batch 179 manifest and receipts",
+	"summary_body": "Crosses 4,800+ live audited Wikimedia Commons files! Adds 25 curated full-resolution public-domain scans from Polona.pl: four 1503-1595 Renaissance prints highlighted by 1503 Venice 64 MP John Duns Scotus Opusculum Metaphysicae (Franciscan Library), 1556 Lyon Antonius Melissa Sententiae, 1575 Krakow Stanislaw Szarfenberg Stanislaw Richvalius Sententiae Poetarum, and 1595 Frankfurt/Oder Petrus Thomas & praeses Matthaeus Rudinger, six 1831-1850 prints (1831 Friedrich Christoph Dietrich General Jan Skrzynecki, five Antoni Oleszczynski engravings: Entry of Polish Envoys into Paris for Henry of Valois, 1585 Stephen Bathory Zaluski manuscript initial, Tomb of Wladyslaw the White in Dijon, antique relief head, and 1843 Francois Mansart after Gerard Edelinck), six 1875-1885 archival photographs (107 MP Carlo Naya Giovanni Bellini Madonna and Child, 40 MP 1876 Hanns Hanfstaengl Dresden Gallery Raphael Sistine Madonna & 24 MP Sleeping Venus, 28 MP Josef Lowy Vienna Gallery Palma Vecchio & 16 MP Florian Ziemialkowski, plus ca. 1875 Franz Seraph Hanfstaengl painter Alfred Wierusz-Kowalski), four 1873-1888 Wikidata-linked Tygodnik Illustrowany issues including 5 May 1883 Napoleon Orda obituary front page, and five 1820-1882 scores (31 MP Moscow Antoni Katski Les trois soupirs Op. 231 & Ave Maria, two early Jozef Damse editions including ca. 1841 Slowianin in BJ, and 1882 Jozef Stefani Msza zalobna nr 2 Requiem).",
+	"creator_death_years": {
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Löwy, Josef (1834-1902). Fotografie": 1902,
+		"Hanfstaengl, Hanns (1820-1885). Fotografie": 1885,
+		"Hanfstaengl, Franz Seraph (1804-1877)": 1877,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Damse, Józef (1789-1852)": 1852,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Matthaeus Rudinger and Petrus Thomas - Theses disputationis I Institutionum Imperialium title page (Frankfurt an der Oder N. Voltz 1595, Polona SD XVI.Qu.1800 adl.)",
+			"description_en": "1595 Frankfurt an der Oder Renaissance legal disputation title page of \"Theses disputationis I Instit. Imperial. De iustitia et iure\", defended by Petrus Thomas under praeses Matthaeus Rudinger (1572–1634), printed by Nikolaus Voltz; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Matthaeus Rudinger (1572–1634, praeses) and Petrus Thomas (respondent)",
+			"date_override": "1595",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "John Duns Scotus - Opusculum preclarissimum conclusiones ex libris Metaphysicae 64 MP Renaissance spread (Venice Simone de Luere 1503, Polona Inc.81.III adl.)",
+			"description_en": "1503 Venice 63.9-megapixel post-incunabulum double-page spread of \"Opusculum preclarissimum Ioannis Scoti conclusiones numero CCCLXXVIII complectens, quas ex libris Metaphysicae\" by Scottish scholastic theologian John Duns Scotus (ca. 1265–1308), printed by Simone de Luere on 6 May 1503; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"John Duns Scotus"
+			],
+			"author_override": "John Duns Scotus (ca. 1265–1308)",
+			"date_override": "1503-05-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Antonius Melissa - Sententiae sive Loci Communes Renaissance title page (Lyon E. Barricatus 1556, Polona 7757 I)",
+			"description_en": "1556 Lyon Renaissance title page of \"Sententiae sive Loci Communes ex Sacris et Profanis Authoribus\" compiled by Byzantine monk Antonius Melissa (11th century), published by Eustathius Barricatus; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from France"
+			],
+			"author_override": "Antonius Melissa (11th century)",
+			"date_override": "1556",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Stanislaw Richvalius - Sententiae Poetarum Selectiores Renaissance title page (Krakow Stanislaw Szarfenberg 1575, Polona S7624 I adl.2)",
+			"description_en": "1575 Kraków 11.8-megapixel Renaissance title page of \"Sententiae Poetarum Selectiores, Ad Instituendam per aetates vitam humanam\" by Stanisław Richvalius (fl. 1575), printed in the officina of Stanisław Szarfenberg; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"author_override": "Stanisław Richvalius (fl. 1575)",
+			"date_override": "1575",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Antoni Oleszczynski - Entry of Polish Envoys into Paris for King-elect Henry of Valois engraving (1832-1833, Polona G.1958)",
+			"description_en": "1832–1833 historical copperplate engraving \"Wjazd posłów polskich do Paryża po Henryka Walezjusza Elekta\" depicting the 1573 entry of the Polish embassy into Paris to summon King-elect Henry of Valois by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Henry III of Poland and France",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Christoph Dietrich - General Jan Zygmunt Skrzynecki 18 MP portrait engraving (1831, Polona G.14857 I)",
+			"description_en": "1831 18.2-megapixel portrait print \"Jan Skrzynecki N. W. S. Z. N.\" depicting November Uprising Commander-in-Chief General Jan Zygmunt Skrzynecki by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Jan Zygmunt Skrzynecki",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1831"
+		},
+		{
+			"seq": 10,
+			"stem": "Antoni Oleszczynski - Illuminated initial from 1585 King Stephen Bathory Zaluski Library manuscript engraving (1832-1843, Polona G.14045)",
+			"description_en": "1832–1843 copperplate engraving \"Lettre initiale d'un manuscrit polonais de la bibliothèque de Załuski Anno 1585\" depicting a Renaissance illuminated initial from a King Stephen Báthory manuscript formerly in the Załuski Library by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1843"
+		},
+		{
+			"seq": 11,
+			"stem": "Antoni Oleszczynski - Tomb of Wladyslaw the White in Saint-Benigne Abbey Dijon engraving (Paris Dien 1832, Polona G.14005)",
+			"description_en": "1832 Paris copperplate engraving \"Le tombeau de Vladislas Le Blanc conservé dans l'église de St. Bénigne à Dijon\" depicting the medieval tomb of Piast Duke Władysław the White (Władysław Biały) in Dijon by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Władysław the White",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832"
+		},
+		{
+			"seq": 13,
+			"stem": "Antoni Oleszczynski - Antique female relief head engraving (1817-1850, Polona G.1992)",
+			"description_en": "1817–1850 copperplate engraving \"Głowa kobiety - płaskorzeźba antyczna\" depicting a classical female portrait relief by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 15,
+			"stem": "Antoni Oleszczynski after Gerard Edelinck - Francois Mansart portrait engraving (1843, Polona G.1987)",
+			"description_en": "1843 copperplate portrait engraving of French Baroque architect François Mansart by Antoni Oleszczyński (1794–1879) after Gérard Edelinck (1640–1707); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"François Mansart",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1843"
+		},
+		{
+			"seq": 16,
+			"stem": "Josef Lowy - Virgin and Child with Saints after Palma Vecchio Vienna Gallery 28 MP albumen photograph (Vienna ca. 1880, Polona F.17558 AFF.III-38)",
+			"description_en": "Ca. 1880 Vienna 27.6-megapixel archival albumen art reproduction photograph of Palma Vecchio's Renaissance painting \"Maria mit dem Christuskind von Heiligen verehrt\" in the Vienna Imperial Picture Gallery (Kais. Gemälde-Galerie Wien, No. 318) by Austrian photographer Josef Löwy (1834–1902); National Library of Poland.",
+			"categories": [
+				"Photographs by Josef Löwy",
+				"Palma il Vecchio",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 17,
+			"stem": "Hanns Hanfstaengl - Raphael Sistine Madonna Dresden Gallery 40 MP albumen photograph (Dresden P. A. Muller 1876, Polona F.35924 G)",
+			"description_en": "1876 Dresden 39.8-megapixel archival albumen art reproduction photograph of Raphael's \"Sistine Madonna\" (Madonna di San Sisto) in the Gemäldegalerie Alte Meister, Dresden, by German photographer Hanns Hanfstaengl (1820–1885); National Library of Poland.",
+			"categories": [
+				"Hanns Hanfstaengl",
+				"Sistine Madonna",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 19,
+			"stem": "Josef Lowy - Florian Ziemialkowski 16 MP portrait photograph (Vienna 1878, Polona F.2164 W)",
+			"description_en": "1878 Vienna 16.3-megapixel studio portrait photograph of Polish-Galician statesman, Mayor of Lwów, and Austrian Minister for Galicia Florian Ziemiałkowski by Austrian photographer Josef Löwy (1834–1902); National Library of Poland.",
+			"categories": [
+				"Photographs by Josef Löwy",
+				"Florian Ziemiałkowski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		},
+		{
+			"seq": 20,
+			"stem": "Hanns Hanfstaengl - Sleeping Venus Dresden Gallery 24 MP albumen photograph (Dresden P. A. Muller before 1885, Polona F.35925 G)",
+			"description_en": "Pre-1885 Dresden 24.0-megapixel archival albumen art reproduction photograph of Giorgione and Titian's Renaissance painting \"Sleeping Venus\" (catalogued as Titian's Schule, Schlafende Venus) in the Dresden Gallery by German photographer Hanns Hanfstaengl (1820–1885); National Library of Poland.",
+			"categories": [
+				"Hanns Hanfstaengl",
+				"Giorgione",
+				"Titian",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 21,
+			"stem": "Franz Seraph Hanfstaengl - Painter Alfred Wierusz-Kowalski portrait photograph (Munich ca. 1875, Polona F.32280)",
+			"description_en": "Ca. 1875 Munich studio portrait photograph of Polish realist painter Alfred Wierusz-Kowalski by Bavarian photographer Franz Seraph Hanfstaengl (1804–1877); National Library of Poland.",
+			"categories": [
+				"Franz Hanfstaengl",
+				"Alfred Wierusz-Kowalski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 22,
+			"stem": "Carlo Naya - Madonna and Child after Giovanni Bellini 107 MP albumen photograph (Venice before 1882, Polona F.18025 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 106.8-megapixel archival albumen art reproduction photograph of a Venetian Renaissance Madonna and Child painting by Giovanni Bellini, photographed by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Bellini",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 23,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 12, nr 299 (20 September 1873) front page (Warsaw Jozef Unger, Polona mf. 32462)",
+			"description_en": "20 September 1873 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 12, no. 299), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1873 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1873-09-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Tygodnik Illustrowany Seria 3, t. 5, nr 122 (27 April 1878) front page (Warsaw Jozef Unger, Polona mf. 33380)",
+			"description_en": "27 April 1878 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, vol. 5, no. 122); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1878 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw, founded by Józef Unger)",
+			"date_override": "1878-04-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Tygodnik Illustrowany Seria 4, t. 12, nr 288 (7 July 1888) front page (Warsaw, Polona mf. 33584)",
+			"description_en": "7 July 1888 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, vol. 12, no. 288); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1888 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1888-07-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Seria 4, t. 1, nr 18 (5 May 1883) Napoleon Orda front page (Warsaw, Polona mf. 33539)",
+			"description_en": "5 May 1883 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, vol. 1, no. 18) featuring a commemorative wood-engraved obituary portrait of Belarusian-Polish artist, pianist, and composer Napoleon Orda (1807–1883); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Napoleon Orda",
+				"1883 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1883-05-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Antoni Katski - Les trois soupirs Op. 231 No. 1 31 MP sheet music (Moscow P. Jurgenson ca. 1870, Polona Mus.III.144.971)",
+			"description_en": "Ca. 1870 Moscow 30.7-megapixel piano sheet music title page of \"Les trois soupirs : op. 231, No. 1\" by Polish pianist and composer Antoni Kątski (1817–1899), published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Antoni Katski - Ave Maria sheet music (Warsaw Gebethner and Wolff ca. 1865, Polona Mus.III.62.246)",
+			"description_en": "Ca. 1865 Warsaw sacred sheet music title page of \"Ave Maria\" by Polish composer Antoni Kątski (1817–1899), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Jozef Damse - Slowianin wielki mazur sheet music (Warsaw F. Klukowski ca. 1841, Polona BJ Muz. 19886 III)",
+			"description_en": "Ca. 1841 Warsaw sheet music title page of \"Słowianin : wielki mazur ze śpiewów narodowych\" by Polish composer Józef Damse (1789–1852), published by F. Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Damse - Polonez skomponowany na bal Namiestnika Krolewskiego sheet music (Warsaw Tygodnik Muzyczny 1820, Polona Mus.II.15.987 Cim.)",
+			"description_en": "1820 Warsaw early piano sheet music title page of \"Polonez : skomponowany na bal J. O. X-cia Namiestnika Królewskiego\" by Polish composer Józef Damse (1789–1852), published by Tygodnik Muzyczny; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Stefani - Msza zalobna nr 2 Requiem A-minor 23 MP sheet music (Warsaw Gebethner and Wolff 1882, Polona Mus.III.77.971)",
+			"description_en": "1882 Warsaw 22.9-megapixel sacred music title page of \"Msza żałobna nr 2 : A-minor : Requiem\" by Polish composer Józef Stefani (1800–1876), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		}
+	]
+}
