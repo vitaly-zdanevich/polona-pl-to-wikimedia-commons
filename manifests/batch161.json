@@ -1,0 +1,411 @@
+{
+	"batch": 161,
+	"summary_title": "Add Polona Batch 161 manifest and receipts",
+	"summary_body": "Crosses 4,300+ live audited Wikimedia Commons files! Includes five 1538-1650 Renaissance and academic prints highlighted by 1538 Krakow Maciej Szarfenberg Johannes Caesarius Rhetorica ornate full-page woodcut title, 1582 Zurich 38 MP Johann Wilhelm Stucki Antiquitatum Convivalium (Princes Czartoryski Library), 1650 Helmstedt Hermann Conring Dissertatio politica de regno, 1609 Giessen Conrad Dieterich, and ca. 1650 Wittenberg Georg Damm, three 36-58 MP maps and atlases (1850s Edinburgh Archibald Fullarton Europe, 1838 Paris 50 MP Theodore Edme Mionnet Atlas de geographie numismatique, 1821 Paris 58 MP Histoire des voyages en Afrique), seven 12-115 MP Golden Age copperplate engravings (115 MP Gerard Edelinck Marshal Abraham de Fabert, 98 MP 1675 Edelinck Royal Librarian Pierre de Carcavy, 69 MP 1696 Edelinck Louvre architect Claude Perrault, 54 MP 1654 Robert Nanteuil Gaspard de Fieubet in BJ, 1652 Willem Hondius Archbishop Andrzej Leszczynski, and 1586/1600 Jan & Raphael Sadeler prints in BJ), seven verso-verified archival photographs (two 54 MP ca. 1890 Domenico Anderson San Clemente Rome 7th-9th c. hypogeum frescoes, 45 MP Warsaw City Hall & 33 MP Hotel Europejski by Konrad Brandel, ca. 1863 Ludwig Angerer portrait of Stanislaw Tarnowski, and Konrad Brandel studio portraits of actor Jan Krolikowski & Maria Fudakowska), four 1887-1888 Wikidata-linked Tygodnik Illustrowany front pages, and seven 1851-1875 scores by Tekla Badarzewska (ca. 1860 Philadelphia illustrated The Maiden's Prayer & 1851-1853 Berlin Oeuvres), Henri Cramer (Chopin Funeral March meditation), Antoni Katski, and Apolinary Katski.",
+	"creator_death_years": {
+		"Stucki, Johann Wilhelm (1542-1607)": 1607,
+		"Dieterich, Conrad (1575-1639) Autor": 1639,
+		"Caesarius, Johann (1468-1550)": 1550,
+		"Mionnet, Théodore Edme. Autor": 1842,
+		"Nanteuil, Robert (1623-1678). Ryt": 1678,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Hondius, Wilhelm (post 1597-1652)": 1652,
+		"Sadeler, Raphael (1584-1632). Ryt": 1632,
+		"Sadeler, Jan (1550-1600). Ryt": 1600,
+		"Anderson, Domenico (1854-1938)": 1938,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Cramer, Henri (1818-1877)": 1877,
+		"Bądarzewska, Tekla (1834-1861)": 1861,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Kątski, Antoni (1817-1889)": 1899,
+		"Kątski, Apolinary (1825-1879)": 1879
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Wilhelm Stucki - Antiquitatum Convivalium Libri III 38 MP Renaissance title page (Zurich Christoph Froschauer 1582, Polona Czartoryski 2313 III Cim)",
+			"description_en": "1582 Zurich 38.4-megapixel Renaissance folio title page with Christoph Froschauer's famous frog printer's device for \"Antiquitatum Convivalium libri III\" (encyclopedic treatise on ancient banqueting customs) by Swiss theologian and antiquarian Johann Wilhelm Stucki (1542–1607); Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"1582 books"
+			],
+			"date_override": "1582"
+		},
+		{
+			"seq": 2,
+			"stem": "Andreas Curtius and Hermann Conring - Dissertatio politica de regno Helmstedt title page (Helmstedt Henning Muller 1650, Polona mf. B8908)",
+			"description_en": "Pre-March 1650 Helmstedt political science disputation title page \"Dissertatio politica de regno\" defended by Andreas Curtius of Lübeck under German polymath Hermann Conring (1606–1681), printed by Henning Müller; National Library of Poland.",
+			"categories": [
+				"1650 books",
+				"Hermann Conring",
+				"National Library of Poland"
+			],
+			"author_override": "Andreas Curtius (fl. 1650), praeses Hermann Conring (1606–1681)",
+			"date_override": "1650",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Conrad Dieterich - Disputatio ethica de fortitudine Giessen title page (Giessen Caspar Chemlin 1609, Polona mf. B7408)",
+			"description_en": "1609 Giessen ornamental woodcut border title page of \"Disputatio ethica de fortitudine\" chaired by Lutheran theologian and moral philosopher Conrad Dieterich (1575–1639), printed by Caspar Chemlin; National Library of Poland.",
+			"categories": [
+				"1609 books",
+				"National Library of Poland"
+			],
+			"date_override": "1609"
+		},
+		{
+			"seq": 4,
+			"stem": "Johannes Caesarius - Rhetorica in septem libros digesta ornate Renaissance woodcut title page (Krakow Maciej Szarfenberg 1538, Polona mf. B744)",
+			"description_en": "1538 Kraków Renaissance title page with ornate full-page architectural woodcut border of \"Rhetorica Ioannis Caesarii in septem libros sive tractatus digesta\" by German humanist Johannes Caesarius (ca. 1468–1550), printed by Maciej Szarfenberg; National Library of Poland.",
+			"categories": [
+				"1538 books",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1538"
+		},
+		{
+			"seq": 5,
+			"stem": "Georg Damm and Christian Barthesius - Disputatio metaphysica de bono Wittenberg title page (Wittenberg Johann Hake ca. 1650, Polona mf. B5760)",
+			"description_en": "Ca. 1650 Wittenberg metaphysical disputation title page \"Disputatio metaphysica de bono\" defended by Georg Damm under Christian Barthesius of Kołobrzeg, printed by Johann Hake; National Library of Poland.",
+			"categories": [
+				"1650 books",
+				"National Library of Poland"
+			],
+			"author_override": "Georg Damm (fl. 1650), praeses Christian Barthesius",
+			"date_override": "1650",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Hugh Murray and John Leyden - Histoire complete des voyages et decouvertes en Afrique 58 MP atlas title page (Paris Arthus Bertrand 1821, Polona ZZK 0.197)",
+			"description_en": "1821 Paris 57.7-megapixel atlas title page of \"Histoire complète des voyages et découvertes en Afrique\" after John Leyden (1775–1811) and Hugh Murray (1779–1846), translated by A. Cuvillier with maps by Pierre Antoine Tardieu; National Library of Poland.",
+			"categories": [
+				"1821 books",
+				"1821 maps",
+				"National Library of Poland"
+			],
+			"author_override": "John Leyden (1775–1811) and Hugh Murray (1779–1846)",
+			"date_override": "1821",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Theodore Edme Mionnet - Atlas de geographie numismatique 50 MP folio title page (Paris 1838, Polona ZZK 0.114)",
+			"description_en": "1838 Paris 49.5-megapixel folio title page of \"Atlas de géographie numismatique pour servir à la description des médailles antiques\" by French numismatist Théodore Edme Mionnet (1770–1842) with maps by Auguste Henri Dufour; National Library of Poland.",
+			"categories": [
+				"1838 books",
+				"1838 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 13,
+			"stem": "Archibald Fullarton and Robert Scott - Europe 36 MP engraved map (Edinburgh and Glasgow ca. 1850, Polona ZZK 22 898)",
+			"description_en": "Ca. 1850 Edinburgh & Glasgow 35.9-megapixel engraved map \"Europe\" engraved by Robert Scott (1777–1841) and published by Blackie, Fullarton & Co. / Archibald Fullarton; National Library of Poland.",
+			"categories": [
+				"1850s maps",
+				"Old maps of Europe",
+				"National Library of Poland"
+			],
+			"author_override": "Robert Scott (1777–1841) for Archibald Fullarton & Co.",
+			"date_override": "1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Robert Nanteuil - Portrait of Toulouse Parliament President Gaspard de Fieubet 54 MP engraving (1654, Polona BJ Graf. I. 23737)",
+			"description_en": "1654 53.7-megapixel Baroque copperplate oval portrait engraving \"D. Gaspar de Fieubet senatus Tolosani Princeps Illustrissimus\" depicting Gaspard de Fieubet, First President of the Parliament of Toulouse, by Robert Nanteuil (1623–1678); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Robert Nanteuil",
+				"1654 prints",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 16,
+			"stem": "Gerard Edelinck - Portrait of French architect Claude Perrault 69 MP copperplate engraving (1696, Polona G.26207 II)",
+			"description_en": "1696 68.9-megapixel Baroque copperplate portrait engraving of French physician, natural philosopher, and Louvre Colonnade architect Claude Perrault (1613–1688) by Gérard Edelinck (1640–1707); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Claude Perrault",
+				"1696 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1696"
+		},
+		{
+			"seq": 17,
+			"stem": "Gerard Edelinck - Portrait of Marshal Abraham de Fabert 115 MP copperplate engraving (before 1700, Polona G.30505 WAF.182)",
+			"description_en": "Pre-1700 114.8-megapixel Baroque copperplate oval portrait engraving of Marshal of France Abraham de Fabert (1599–1662) by Gérard Edelinck (1640–1707); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Abraham de Fabert",
+				"17th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 18,
+			"stem": "Willem Hondius after Daniel Schultz - Portrait of Archbishop Primate Andrzej Leszczynski engraving (1652, Polona G.10111)",
+			"description_en": "1652 Baroque copperplate portrait engraving of Polish statesman, Grand Crown Chancellor, and Primate Andrzej Leszczyński (1608–1658) by Dutch-Polish engraver Willem Hondius (ca. 1598–1652) after Daniel Schultz (ca. 1615–1683); National Library of Poland.",
+			"categories": [
+				"Willem Hondius",
+				"1652 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 19,
+			"stem": "Raphael Sadeler after Marten de Vos - Christ appearing to Peter the Hermit in the Holy Sepulchre 28 MP engraving (Venice 1600, Polona BJ Graf. I. 17492)",
+			"description_en": "1600 Venice 28.2-megapixel copperplate engraving depicting Christ appearing to Peter the Hermit asleep in the Basilica of the Holy Sepulchre, engraved by Raphael Sadeler after Marten de Vos (1532–1603); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Raphael Sadeler",
+				"1600 prints",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1600"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Sadeler after Marten de Vos - Saint Macarius of Alexandria desert hermit 20 MP engraving (Munich 1585-1586, Polona BJ Graf. I. 17505)",
+			"description_en": "Ca. 1585–1586 Munich 19.5-megapixel Flemish copperplate engraving depicting desert father Saint Macarius of Alexandria surrounded by forest wildlife, engraved by Jan Sadeler (1550–1600) after Marten de Vos; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jan Sadeler",
+				"1580s prints",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1585-1586"
+		},
+		{
+			"seq": 21,
+			"stem": "Gerard Edelinck after Henri Testelin - Portrait of Royal Librarian Pierre de Carcavy 98 MP engraving (1675, Polona G.30484 WAF.179)",
+			"description_en": "1675 97.6-megapixel Baroque copperplate portrait engraving \"Petrus de Carcavy Regi a Consiliis, Regiae Bibliothecae Praefectus\" depicting French mathematician and Louis XIV's Royal Librarian Pierre de Carcavy (ca. 1603–1684), engraved by Gérard Edelinck (1640–1707) after Henri Testelin (1616–1695); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"1675 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 22,
+			"stem": "Domenico Anderson - 7th-century Virgin and Child fresco in San Clemente Hypogeum Rome 54 MP photograph (ca. 1890, Polona KUL F-1009)",
+			"description_en": "Ca. 1890 Rome 54.0-megapixel archival albumen photograph \"Roma - Ipogeo - La Vergine col Bambino - Sec. VII - Chiesa di S. Clemente\" documenting the early medieval fresco in the lower basilica of San Clemente, photographed by Domenico Anderson (1854–1938); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"1890s photographs"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 23,
+			"stem": "Domenico Anderson - 9th-century Christ with Archangels and Saints fresco in San Clemente Hypogeum Rome 54 MP photograph (ca. 1890, Polona KUL F-1006)",
+			"description_en": "Ca. 1890 Rome 53.5-megapixel archival albumen photograph \"Roma - Ipogeo - Cristo con Arcangeli e Santi - Sec. IX - Chiesa di S. Clemente\" documenting the 9th-century fresco in the lower basilica of San Clemente, by Domenico Anderson (1854–1938); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Domenico Anderson",
+				"San Clemente (Rome)",
+				"1890s photographs"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 24,
+			"stem": "Konrad Brandel - Warsaw City Hall Jablonowski Palace on Theatre Square 45 MP archival photograph (before 1876, Polona F.20309 IV)",
+			"description_en": "Pre-1876 Warsaw 45.3-megapixel archival albumen photograph \"Ratusz = L'hôtel de Ville\" showing Warsaw City Hall (Jabłonowski Palace) on Theatre Square by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 25,
+			"stem": "Konrad Brandel - Hotel Europejski in Warsaw 33 MP archival photograph (ca. 1875, Polona F.20307 IV)",
+			"description_en": "Ca. 1875 Warsaw 33.4-megapixel archival albumen photograph of the Neo-Renaissance Hotel Europejski in Warsaw by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"Hotel Europejski in Warsaw",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig Angerer - Portrait of Polish literary historian Count Stanislaw Tarnowski photograph (Vienna ca. 1863, Polona F.15103)",
+			"description_en": "Ca. 1863 Vienna verso-verified albumen carte-de-visite portrait of Polish literary historian, critic, and Jagiellonian University rector Count Stanisław Tarnowski (1837–1917) by Ludwig Angerer (1827–1879); National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"Stanisław Tarnowski",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 27,
+			"stem": "Konrad Brandel - Double portrait of Maria Fudakowska nee Biernawska and companion photograph (Warsaw ca. 1875, Polona F.114038)",
+			"description_en": "Ca. 1875 Warsaw verso-verified albumen carte-de-visite double portrait of Maria Fudakowska (née Biernawska) with a companion by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 28,
+			"stem": "Konrad Brandel - Theatrical portrait of Polish actor Jan Krolikowski as Fargeau photograph (Warsaw ca. 1870, Polona F.453)",
+			"description_en": "Ca. 1870 Warsaw verso-verified albumen carte-de-visite theatrical portrait of renowned Polish stage actor Jan Królikowski (1820–1886) as Fargeau in Jules Lecomte's play, by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1870s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 10 No. 253 5 November 1887 front page (Warsaw 1887, Polona mf. 33555-253)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 10, No. 253 (5 November 1887), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1887 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1887-11-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 9 No. 229 21 May 1887 front page (Warsaw 1887, Polona mf. 33560-229)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 9, No. 229 (21 May 1887), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1887 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1887-05-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 9 No. 212 22 January 1887 front page (Warsaw 1887, Polona mf. 33560-212)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 9, No. 212 (22 January 1887), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1887 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1887-01-22",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 11 No. 271 10 March 1888 front page (Warsaw 1888, Polona mf. 33583-271)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Tygodnik Illustrowany\", Series 4, Vol. 11, No. 271 (10 March 1888), published in Warsaw; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1888 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1888-03-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Henri Cramer after Frederic Chopin - Meditation sur la Marche funebre de Chopin Op. 35 opening page (Warsaw Unger et Banarski ca. 1875, Polona Mus.III.110.053 Cim.)",
+			"description_en": "Ca. 1875 Warsaw engraved sheet music opening page of \"Méditation sur la Marche funèbre de Chopin, Op. 35\" arranged by Henri Cramer (1818–1877), published by Unger & Banarski; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 34,
+			"stem": "Tekla Badarzewska - La priere d'une vierge The Maiden's Prayer illustrated American cover (Philadelphia Lee & Walker ca. 1860, Polona Mus.III.127.058 Cim)",
+			"description_en": "Ca. 1860 Philadelphia illustrated lithographed sheet music cover of \"La prière d'une vierge = The Maiden's Prayer : morceau de salon pour piano\" by Polish composer Tekla Bądarzewska (1834–1861), published by Lee & Walker; National Library of Poland.",
+			"categories": [
+				"Tekla Bądarzewska",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Tekla Badarzewska - Oeuvres pour le Pianoforte La priere d'une vierge title page (Berlin and Posen Bote & Bock 1851-1853, Polona Mus.III.147.728)",
+			"description_en": "1851–1853 Berlin & Poznań early lifetime edition title page of \"Oeuvres de Thécla Badarzewska pour le Pianoforte\" (including La prière d'une vierge, Mazourka, Douce rêverie, Wspomnienie rodzinnej chatki) by Tekla Bądarzewska (1834–1861), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Tekla Bądarzewska",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1851-1853"
+		},
+		{
+			"seq": 36,
+			"stem": "Antoni Katski - Esquisse melodique sur Rappelle-toi de Morel Op. 99 title page (Berlin Schlesinger 1850-1851, Polona Mus.III.78.059)",
+			"description_en": "1850–1851 Berlin engraved title page of \"Rappelle-toi : esquisse mélodique pour piano, op. 99\" by Antoni Kątski (1817–1899) on a theme by Auguste François Morel, published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850-1851"
+		},
+		{
+			"seq": 37,
+			"stem": "Antoni Katski - Le murmure de la source Quellenrauschen Meditation Op. 83 title page (Munich Jos. Aibl ca. 1860, Polona BJ Muz. 4331 III)",
+			"description_en": "Ca. 1860 Munich sheet music title page of \"Méditations pour le Piano : Le murmure de la source (Quellenrauschen), op. 83\" by Antoni Kątski (1817–1899), published by Jos. Aibl Verlag; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 38,
+			"stem": "Apolinary Katski - Mazur sielankowy Op. 4 Warsaw sheet music title page (Warsaw R. Friedlein 1852-1859, Polona Mus.III.72.689 Cim.)",
+			"description_en": "1852–1859 Warsaw lithographed sheet music title page of \"Mazur sielankowy, dzieło 4\" dedicated to Ignacy Turkułł by Polish virtuoso violinist and Warsaw Conservatory founder Apolinary Kątski (1825–1879), published by Rudolf Friedlein; National Library of Poland.",
+			"categories": [
+				"Apolinary Kątski",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 39,
+			"stem": "Apolinary Katski - Obertas na fortepian Op. 13 blue cover title page (Warsaw R. Friedlein ca. 1860, Polona BJ Muz. 4320 III)",
+			"description_en": "Ca. 1860 Warsaw lithographed blue-paper title cover of \"Obertas skomponowany na fortepian, dzieło 13\" by Polish violinist and composer Apolinary Kątski (1825–1879), published by Rudolf Friedlein; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Apolinary Kątski",
+				"Title pages of sheet music",
+				"Sheet music",
+				"Books in the Jagiellonian Library"
+			],
+			"date_override": "1860"
+		}
+	]
+}
