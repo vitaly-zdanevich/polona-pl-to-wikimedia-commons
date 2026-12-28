@@ -1,0 +1,377 @@
+{
+	"batch": 157,
+	"summary_title": "Add Polona Batch 157 manifest and receipts",
+	"summary_body": "Includes six 1495-1650 incunabula and early academic prints highlighted by 1495 Venice Avicenna (Ibn Sina) Metaphysica incunabulum, 1499 Venice John Duns Scotus Quaestiones in Aristotelis Metaphysica (Sandomierz Diocesan Library), 1638 Lubeck Jan Dominik Kedainiai Lithuania Disputatio Ethica de Nobilitate, 1643 Krakow Andrzej Bialkowski, 1650 Frankfurt Henning Giesen, and 1650 Stettin Johann Sithmann, four 34-60 MP maps and atlases by Auguste Henri Dufour (1840 41 MP Madagascar, 1838 46 MP Africa, ca. 1860 60 MP Western Russia / historic Poland) and 1780 Rigobert Bonne Atlas title, eight 6-69 MP engravings and neoclassical architectural drawings (69 MP Jan & Raphael Sadeler Oraculum anachoreticum, 67 MP 1778 Vincenzo Brenna grand garden villa plan, 55 MP Giuseppe Mannocchi & Brenna dining hall section, Chrystian Piotr Aigner & Stanislaw Kostka Potocki villa designs), two archival photographs (1862 Karol Beyer Hotel Europejski Warsaw and 1868 Walery Rzewuski Antonina Hoffmann as Beata), four 1874 Wikidata-linked Klosy front pages, and six 1834-1880 scores by Muzio Clementi (1834 Paris 28 MP Trois sonates Op. 22), Julius Schulhoff (illustrated Impromptu-Polka Op. 33, Capriccio Op. 47, 2 Mazurkas Op. 9, 25 MP Souvenir de Varsovie), and Joseph Ascher (Op. 105).",
+	"creator_death_years": {
+		"Jan Duns Szkot (błogosławiony ; ok. 1266-1308)": 1308,
+		"Awicenna (980-1037) Autor": 1037,
+		"Sithmann, Johann (1602-1666)": 1666,
+		"Bonne, Rigobert (1727-1795) Autor": 1795,
+		"Dufour, Auguste Henri (1798-1865)": 1865,
+		"Sadeler, Jan (1550-1600)": 1600,
+		"Potocki, Stanisław Kostka (1755-1821)": 1821,
+		"Mannocchi, Giuseppe (1731?-1782)": 1782,
+		"Aigner, Piotr (1756-1841)": 1841,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Schulhoff, Julius (1825-1898)": 1898,
+		"Clementi, Muzio (1752-1832)": 1832,
+		"Ascher, Joseph (1829-1869)": 1869
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Henning Giesen and Christian Scultetus - Dissertatio logica de exponibilibus propositionibus title page (Frankfurt an der Oder 1650, Polona mf. B4787)",
+			"description_en": "Pre-March 1650 Frankfurt an der Oder university logic disputation title page \"Dissertatio logica de exponibilibus propositionibus\" defended by Henning Giesen under Christian Scultetus; National Library of Poland.",
+			"categories": [
+				"1650 books",
+				"National Library of Poland"
+			],
+			"author_override": "Henning Giesen (fl. 1650), praeses Christian Scultetus",
+			"date_override": "1650",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Andrzej Bialkowski - Quaestio metaphysica de principio individuationis Jagiellonian Academy title page (Krakow Krzysztof Schedel 1643, Polona SD W.1.1549)",
+			"description_en": "1643 Kraków academic disputation title page \"Quaestio metaphysica de principio individuationis\" defended at the Kraków Academy by Andrzej Białkowski (fl. 1636–1646), printed by Krzysztof Schedel; National Library of Poland.",
+			"categories": [
+				"1643 books",
+				"Jagiellonian University",
+				"National Library of Poland"
+			],
+			"author_override": "Andrzej Białkowski (fl. 1636–1646)",
+			"date_override": "1643",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Jan Dominik - Disputatio Ethica de Nobilitate Kedainiai Gymnasium title page (Lubeck Jan Daniel Kmita 1638, Polona SD XVII.3.5796)",
+			"description_en": "March 1638 ornamental border title page of \"Disputatio Ethica, de Nobilitate\" defended by Jan Dominik at the Reformed Gymnasium of Kėdainiai (Lithuania) under Rector Michał Matisewicz and dedicated to Hetman Krzysztof Radziwiłł, printed in Lubcz on the Neman by Jan Daniel Kmita; National Library of Poland.",
+			"categories": [
+				"1638 books",
+				"National Library of Poland"
+			],
+			"author_override": "Jan Dominik (fl. 1638), praeses Michał Matisewicz",
+			"date_override": "1638-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "John Duns Scotus - Quaestiones in Aristotelis Metaphysica incunabulum title page (Venice Johannes Hamman 1499, Polona Sandomierz 000280)",
+			"description_en": "20 August 1499 Venice incunabulum title page of \"Quaestiones subtilissimae Scoti in Metaphysicam Aristotelis\" by John Duns Scotus (ca. 1266–1308), edited by Maurice O'Fihely and printed by Johannes Hamman for Andrea Torresano; Diocesan Library in Sandomierz.",
+			"categories": [
+				"1499 books",
+				"Incunabula",
+				"John Duns Scotus"
+			],
+			"date_override": "1499-08-20"
+		},
+		{
+			"seq": 5,
+			"stem": "Avicenna Ibn Sina - Metaphysica Latin incunabulum title page (Venice Bernardino Vitali 1495, Polona SD Inc.F.1037)",
+			"description_en": "26 March 1495 Venice folio incunabulum title page of the Latin first edition \"Metaphysica Avicennae sive eius prima philosophia\" by Persian polymath Avicenna (Ibn Sina, 980–1037), edited by Franciscus de Macerata and Antonio Fracanzani, printed by Bernardino Vitali; National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"Incunabula",
+				"Avicenna",
+				"National Library of Poland"
+			],
+			"date_override": "1495-03-26"
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Sithmann - Disputatio logica Speculi Imperii Romani title page (Stettin Georg Goetsch 1650, Polona mf. B3486)",
+			"description_en": "1650 Stettin (Szczecin) academic disputation title page by Pomeranian jurist Johann Sithmann (1602–1666), printed by Georg Goetsch; National Library of Poland.",
+			"categories": [
+				"1650 books",
+				"National Library of Poland"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 8,
+			"stem": "Rigobert Bonne - Atlas de toutes les parties connues du globe terrestre 34 MP title page (Geneva J. L. Pellet 1780, Polona ZZK 0.1 854)",
+			"description_en": "1780 Geneva 33.8-megapixel folio title page of \"Atlas de toutes les parties connues du globe terrestre\" compiled by Rigobert Bonne (1727–1795) for Guillaume-Thomas Raynal's Histoire philosophique, published by Jean-Léonard Pellet; National Library of Poland.",
+			"categories": [
+				"1780 books",
+				"1780 maps",
+				"Rigobert Bonne",
+				"National Library of Poland"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 9,
+			"stem": "Auguste Henri Dufour - Carte de l'ile de Madagascar 41 MP engraved map (Paris Desesserts 1840, Polona Lublin 37 IX)",
+			"description_en": "1840 Paris 41.4-megapixel engraved map \"Carte de l'île de Madagascar\" compiled from the explorations of B. F. Leguével de Lacombe by French cartographer Auguste Henri Dufour (1798–1865); Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1840 maps",
+				"Auguste Henri Dufour",
+				"Old maps of Madagascar"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 10,
+			"stem": "Auguste Henri Dufour - Russie occidentale comprenant le territoire de l'ancienne Pologne 60 MP map (Paris ca. 1860, Polona ZZK 26 511)",
+			"description_en": "Ca. 1856–1864 Paris 60.1-megapixel engraved map \"Russie occidentale comprenant le territoire de l'ancienne Pologne\" by Auguste Henri Dufour (1798–1865), published by Gustave Barba; National Library of Poland.",
+			"categories": [
+				"1860s maps",
+				"Auguste Henri Dufour",
+				"Old maps of Poland",
+				"Old maps of Russia",
+				"National Library of Poland"
+			],
+			"date_override": "1856-1864"
+		},
+		{
+			"seq": 13,
+			"stem": "Auguste Henri Dufour - Carte generale de l'Afrique 46 MP engraved map of Africa (Paris 1838, Polona Lublin 39 IX)",
+			"description_en": "1838 Paris 45.7-megapixel engraved map \"Carte générale de l'Afrique\" by Auguste Henri Dufour (1798–1865), engraved by Charles Dyonnet and Bénard; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"1838 maps",
+				"Auguste Henri Dufour",
+				"Old maps of Africa"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 15,
+			"stem": "Jan and Raphael Sadeler - Oraculum anachoreticum desert hermit engraving 69 MP plate (Munich 17th century, Polona A.580 G.XVII II-1)",
+			"description_en": "17th-century 69.4-megapixel Flemish copperplate engraving from the hermit cycle \"Oraculum anachoreticum\" by Jan Sadeler (1550–1600) and Raphael Sadeler (ca. 1560–ca. 1632); National Library of Poland.",
+			"categories": [
+				"Jan Sadeler",
+				"Raphael Sadeler",
+				"National Library of Poland"
+			],
+			"date_override": "1601-1700"
+		},
+		{
+			"seq": 16,
+			"stem": "Stanislaw Kostka Potocki and Chrystian Piotr Aigner - Neoclassical villa with avant-corps floor plan drawing (1781-1810, Polona R.4927)",
+			"description_en": "1781–1810 neoclassical architectural floor plan drawing of a villa with projecting avant-corps by Stanisław Kostka Potocki (1755–1821) and Chrystian Piotr Aigner (1756–1841); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"Chrystian Piotr Aigner",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1781-1810"
+		},
+		{
+			"seq": 17,
+			"stem": "Stanislaw Kostka Potocki - Porticoed neoclassical villa floor plan sketch with notes (1796, Polona R.4880)",
+			"description_en": "1796 neoclassical architectural floor plan sketch with French manuscript annotations by Polish statesman and architectural theorist Stanisław Kostka Potocki (1755–1821); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1796"
+		},
+		{
+			"seq": 18,
+			"stem": "Giuseppe Mannocchi and Vincenzo Brenna - Longitudinal section of neoclassical villa dining hall 55 MP watercolor drawing (1777-1778, Polona R.5008)",
+			"description_en": "1777–1778 55.0-megapixel neoclassical architectural watercolor-and-ink longitudinal section of a villa dining hall with grotesque pilasters and colonnade, by Giuseppe Mannocchi (ca. 1731–1782) and Vincenzo Brenna (1745–1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 19,
+			"stem": "Chrystian Piotr Aigner - Neoclassical villa with twin grottoes and pavilion elevation drawing (1810-1820, Polona R.4903)",
+			"description_en": "1810–1820 neoclassical architectural drawing of a porticoed villa with twin grottoes and pavilion by Polish architect Chrystian Piotr Aigner (1756–1841); National Library of Poland.",
+			"categories": [
+				"Chrystian Piotr Aigner",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1810-1820"
+		},
+		{
+			"seq": 20,
+			"stem": "Stanislaw Kostka Potocki - Two elevation studies for a porticoed neoclassical villa drawing (1796, Polona R.4893)",
+			"description_en": "1796 neoclassical architectural ink-and-wash study showing two alternative facade elevations for a porticoed villa by Stanisław Kostka Potocki (1755–1821); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1796"
+		},
+		{
+			"seq": 21,
+			"stem": "Vincenzo Brenna - Grand neoclassical villa and formal garden layout 67 MP architectural drawing (1777-1778, Polona R.4999)",
+			"description_en": "1777–1778 67.1-megapixel neoclassical architectural master plan showing a symmetrical villa complex with pavilions and formal allée gardens, by Italian-Polish architect Vincenzo Brenna (1745–1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 22,
+			"stem": "Stanislaw Kostka Potocki - Three elevation variants for a porticoed neoclassical villa drawing (1796, Polona R.4883)",
+			"description_en": "1796 architectural drawing depicting three neoclassical facade elevation variants for a porticoed villa by Stanisław Kostka Potocki (1755–1821); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1796"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Hotel Europejski in Warsaw archival albumen photograph (1862, Polona F.115624 IV)",
+			"description_en": "1862 Warsaw early archival albumen photograph of the newly built Neo-Renaissance Hotel Europejski (designed by Henryk Marconi) on Krakowskie Przedmieście, by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Hotel Europejski in Warsaw",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 27,
+			"stem": "Walery Rzewuski - Portrait of actress Antonina Hoffmann as Beata in Halszka z Ostroga 18 MP photograph (Krakow 1868, Polona F.99948 W)",
+			"description_en": "1868 Kraków 17.5-megapixel verso-verified albumen theatrical portrait of Polish stage actress Antonina Hoffmann (1842–1897) as Beata in Józef Szujski's drama \"Halszka z Ostroga\", by Walery Rzewuski (1837–1888); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Antonina Hoffmann",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 18 No. 449 5 February 1874 front page with Andriolli wood engraving (Warsaw Salomon Lewental 1874, Polona Klosy-1874-449)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 18, No. 449 (5 February 1874), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1874 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1874-02-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy Vol. 19 No. 490 19 November 1874 front page (Warsaw Salomon Lewental 1874, Polona Klosy-1874-490)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 19, No. 490 (19 November 1874), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1874 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1874-11-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 18 No. 452 26 February 1874 front page (Warsaw Salomon Lewental 1874, Polona Klosy-1874-452)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 18, No. 452 (26 February 1874), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1874 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1874-02-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 18 No. 453 5 March 1874 front page with Andriolli wood engraving (Warsaw Salomon Lewental 1874, Polona Klosy-1874-453)",
+			"description_en": "Front page of Polish illustrated weekly magazine \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 18, No. 453 (5 March 1874), published in Warsaw by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1874 in Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Published by Salomon Lewental (1839–1902)",
+			"date_override": "1874-03-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Julius Schulhoff - Capriccio pour piano Op. 47 sheet music title page (Mainz B. Schott 1857-1860, Polona Mus.III.99.406)",
+			"description_en": "1857–1860 Mainz lithographed sheet music title page of \"Capriccio pour piano, op. 47\" by Julius Schulhoff (1825–1898), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1857-1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Julius Schulhoff - 2 Mazurkas pour piano Op. 9 sheet music title page (Mainz B. Schott ca. 1870, Polona Mus.III.67.831)",
+			"description_en": "Ca. 1870 Mainz sheet music title page of \"2 Mazurkas pour piano, op. 9\" by Julius Schulhoff (1825–1898), published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Julius Schulhoff - Impromptu-Polka pour piano Op. 33 22 MP illustrated title page (Vienna C. A. Spina 1854, Polona Mus.III.145.326)",
+			"description_en": "1854 Vienna 21.6-megapixel illustrated lithographed title page with muse-and-lyre motif of \"Impromptu-Polka pour piano, op. 33\" by Julius Schulhoff (1825–1898), published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1854"
+		},
+		{
+			"seq": 35,
+			"stem": "Julius Schulhoff - Souvenir de Varsovie Mazurka Op. 30 25 MP illustrated title page (Leipzig Aug. Cranz ca. 1880, Polona Mus.III.154.733)",
+			"description_en": "Ca. 1880 Leipzig 25.1-megapixel lithographed sheet music title page of \"Souvenir de Varsovie : mazurka pour piano, oeuvre 30\" by Julius Schulhoff (1825–1898), published by Aug. Cranz; National Library of Poland.",
+			"categories": [
+				"Julius Schulhoff",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Muzio Clementi - Trois sonates pour le piano-forte Op. 22 28 MP title page (Paris Ignace Pleyel 1834, Polona Mus.III.104.248)",
+			"description_en": "1834 Paris 28.0-megapixel engraved sheet music title page of \"Trois sonates pour le piano-forte avec accompagnement de flûte ou violon et basse (ad libitum), opéra 22\" by Italian-British composer Muzio Clementi (1752–1832), published by I. Pleyel et Cie; National Library of Poland.",
+			"categories": [
+				"Muzio Clementi",
+				"Title pages of sheet music",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 38,
+			"stem": "Joseph Ascher - Douce illusion Op. 105 23 MP Warsaw piano sheet music opening page (Warsaw J. Kaufmann 1870, Polona Mus.III.162.108 Cim.)",
+			"description_en": "October 1870 Warsaw 23.2-megapixel engraved sheet music opening page of \"Douce illusion, op. 105\" for piano by Joseph Ascher (1829–1869), published by Józef Kaufmann; National Library of Poland.",
+			"categories": [
+				"Joseph Ascher",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870-10"
+		}
+	]
+}
