@@ -1,0 +1,348 @@
+{
+	"batch": 215,
+	"summary_title": "Add Polona Batch 215 manifest and receipts",
+	"summary_body": "Adds 28 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five 1495-1535 early prints (1495 Milan Scinzenzeler Pseudo-Bernard incunabulum, 1515 Vienna Hieronim Wietor Honorius Augustodunensis Elucidarius, 1517 Pavia John Duns Scotus woodcut title spread at Franciscan Library, 1532 Basel Simon Grynaeus & Johann Huttich 32 MP Novus Orbis Regionum at Czartoryski Library, 1535 Krakow Hieronim Wietor Mikolaj Jaskier Weichbild), six 47-184 MP historic maps & atlases (184 MP 1748 Homann Heirs after Vischer Vienna region, 145 MP 1680 Oxford Moses Pitt The English Atlas hand-colored Typus generalis Ukrainae, 88 MP 1753 Berlin Academy Poland, 85 MP 1522 Strasbourg Claudius Ptolemy Geographia red-and-black woodcut title page, 47 MP 1739 Homann after Starowolski Poland-Lithuania, 47 MP 1661 Ulm Johann Bayer Uranometria engraved title page), eight 8-36 MP engravings (seven Daniel Chodowiecki etchings incl. 1790 Gustav III 1772 coup d'etat & Mary Queen of Scots going to execution, plus 36 MP Callot Les Gobbi copy), four 1860-1884 Tygodnik Illustrowany issues, and five 1857-1865 Stanislaw Moniuszko scores (incl. clean 1858 Halka piano overture & 1857 Paris Lemercier Dwie piosnki z opery Halka).",
+	"creator_death_years": {
+		"Jaskier, Mikołaj (1504-1539)": 1539,
+		"Duns Scotus, Ioannes (1266-1308)": 1308,
+		"Honorius Augustodunensis (ca 1080-ca 1150)": 1150,
+		"Bayer, Johann (1572-1625). Autor": 1625,
+		"Homann, Johann Baptista (1664-1724)": 1724,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Mikolaj Jaskier - Juris municipalis Maideburgensis liber vulgo Weichbild woodcut title page (Krakow Hieronim Wietor 1535, Polona SD XVI.F.554 adl.)",
+			"description_en": "April 1535 Kraków 18.8-megapixel Renaissance architectural woodcut-bordered title page of \"Iuris municipalis Maideburgensis liber vulgo Weichbild nuncupatus\" (Latin codification of Magdeburg municipal law for Poland) by Mikołaj Jaskier (1504-1539), printed by Hieronim Wietor; National Library of Poland.",
+			"categories": [
+				"Magdeburg rights",
+				"1535 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1535-04"
+		},
+		{
+			"seq": 3,
+			"stem": "Pseudo-Bernard of Clairvaux - Meditationes de interiori homine incunabulum opening leaf (Milan Ulrich Scinzenzeler ca. 1495, Polona SD Inc.Qu.474)",
+			"description_en": "Ca. 1495 Milan 7.7-megapixel incunabulum opening leaf with ornate woodcut initial of \"Meditationes de interiori homine\" attributed to Pseudo-Bernard of Clairvaux, printed by Ulrich Scinzenzeler; National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Pseudo-Bernard of Clairvaux (12th century)",
+			"date_override": "ca. 1495",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "John Duns Scotus - Scriptum super tertio Sententiarum woodcut title spread (Pavia Jacob Paucidrapius 1517, Polona Franciscan 7818 I 2)",
+			"description_en": "1517 Pavia 12.5-megapixel Renaissance woodcut-bordered title page spread depicting the scholar at his desk in \"Scriptum Ioannis Duns Scoti doctoris subtilis ordinis minorum super tertio Sententiarum\" by Franciscan philosopher John Duns Scotus (1266-1308), printed by Jacob Paucidrapius; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"John Duns Scotus",
+				"1517 books",
+				"Latin-language books",
+				"Books from Italy"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 5,
+			"stem": "Honorius Augustodunensis - Elucidarius dyalogicus theologiae tripertitus title page (Vienna Hieronim Wietor 1515, Polona SD XVI.Qu.6470)",
+			"description_en": "June 1515 Vienna 21.1-megapixel Renaissance title page of \"Elucidarius dyalogicus theologiae tripertitus\" by medieval theologian Honorius Augustodunensis (ca. 1080-ca. 1150), edited by Rudolf Agricola Junior and printed by Hieronim Wietor for Lucas and Leonhard Alantsee; National Library of Poland.",
+			"categories": [
+				"1515 books",
+				"Latin-language books",
+				"Books from Austria",
+				"National Library of Poland"
+			],
+			"date_override": "1515-06"
+		},
+		{
+			"seq": 7,
+			"stem": "Simon Grynaeus and Johann Huttich - Novus Orbis Regionum ac Insularum Veteribus Incognitarum 32 MP title page (Basel Johann Herwagen 1532, Polona Czartoryski 807 III Cim)",
+			"description_en": "March 1532 Basel 31.7-megapixel Renaissance title page of \"Novus Orbis Regionum ac Insularum Veteribus Incognitarum\" compiled by Johann Huttich and edited by Simon Grynaeus (1493-1541), collecting voyages of Amerigo Vespucci, Columbus, Cadamosto, Sebastian Münster, and Maciej Miechowita's Sarmatia, printed by Johann Herwagen; Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"Simon Grynaeus",
+				"1532 books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Czartoryski Library in Kraków"
+			],
+			"author_override": "Simon Grynaeus (1493–1541); Johann Huttich (ca. 1480–1544)",
+			"date_override": "1532-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Bayer - Uranometria omnium asterismorum 47 MP engraved title page (Ulm Johann Gorlin 1661, Polona ZZK 0.256)",
+			"description_en": "1661 Ulm 46.5-megapixel Baroque copperplate engraved architectural title page (featuring Atlas, Hercules, Cybele, and Capricornus) of \"Ioannis Bayeri Rhainani Uranometria\" star atlas by German astronomer Johann Bayer (1572-1625), published by Johann Görlin; National Library of Poland.",
+			"categories": [
+				"Uranometria",
+				"1661 books",
+				"National Library of Poland"
+			],
+			"date_override": "1661"
+		},
+		{
+			"seq": 9,
+			"stem": "Homann Heirs after Szymon Starowolski - Regni Poloniae Magnique Ducatus Lithuaniae 47 MP map (Nuremberg 1739, Polona ZZK 1 610)",
+			"description_en": "1739 Nuremberg 47.0-megapixel hand-colored copperplate map \"Regni Poloniae Magnique Ducatus Lithuaniae nova et exacta tabula ad mentem Starovolcii descripta\" based on Polish scholar Szymon Starowolski (1588-1656), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"1739 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1739"
+		},
+		{
+			"seq": 10,
+			"stem": "Moses Pitt - Typus generalis Ukrainae from The English Atlas 145 MP hand-colored map (Oxford 1680, Polona ZZK 1 548)",
+			"description_en": "1680 Oxford 144.7-megapixel hand-colored copperplate map \"Typus generalis Ukrainae sive palatinatuum Podoliae, Kioviensis et Braczlaviensis terras nova delineatio exhibens\" (after Guillaume Le Vasseur de Beauplan), published in \"The English Atlas\" by English bookseller Moses Pitt (ca. 1639-1697) with Janssonius-Waesberge; National Library of Poland.",
+			"categories": [
+				"Old maps of Ukraine",
+				"1680 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Moses Pitt (ca. 1639–1697) / Janssonius-Waesberge after Guillaume Le Vasseur de Beauplan",
+			"date_override": "1680",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Claudius Ptolemy revised by Lorenz Fries - Opus Geographiae 85 MP woodcut title page (Strasbourg Johann Gruninger 1522, Polona ZZK 0.274)",
+			"description_en": "1522 Strasbourg 85.3-megapixel Renaissance red-and-black woodcut-bordered title page of \"Claudii Ptolemaei Alexandrini Mathematicorum principis opus Geographiae\" revised by Lorenz Fries (1489-1531) after Martin Waldseemüller (1470-1520) and printed by Johann Grüninger; National Library of Poland.",
+			"categories": [
+				"Geography (Ptolemy)",
+				"1522 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"author_override": "Claudius Ptolemy (ca. 100–ca. 170); Lorenz Fries (1489–1531)",
+			"date_override": "1522",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Royal Prussian Academy of Sciences - Tabula Geographica Regni Poloniae 88 MP map (Berlin Officina Michaelis 1753, Polona ZZK 54 789 A)",
+			"description_en": "1753 Berlin 88.4-megapixel hand-colored copperplate map \"Tabula Geographica Regni Poloniae... Jussu Acad. Reg. Scient. et eleg. Litt. Boruss.\" published by Officina Michaelis; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1753 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1753",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Homann Heirs after Georg Matthaus Vischer - Chorographia VI milliarium Regionis circa Urbem Viennam 184 MP map (Nuremberg 1748, Polona ZZK 8 640)",
+			"description_en": "1748 Nuremberg 183.8-megapixel hand-colored copperplate map \"Chorographia VI. milliarium Regionis circa Urbem Viennam Austriacam\" showing Vienna and Lower Austria along the Danube based on Georg Matthäus Vischer (1628-1695), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"Old maps of Vienna",
+				"1748 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1748",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration 3 to Blumauer Virgils Aeneis travestirt 23 MP etching (1789, Polona G.1056)",
+			"description_en": "1789 23.3-megapixel copperplate comic etching (No. 3, \"Mein Kind bekümmre dich nur nicht...\") illustrating Aloys Blumauer's parody \"Virgils Aeneis travestirt\", by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration 11 to Blumauer Virgils Aeneis travestirt 24 MP etching (1789, Polona G.1064)",
+			"description_en": "1789 23.6-megapixel copperplate comic etching (No. 11, \"Da sitzt sie schon, die arme Frau...\") illustrating Aloys Blumauer's parody \"Virgils Aeneis travestirt\", by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration 7 to Blumauer Virgils Aeneis travestirt 24 MP etching (1789, Polona G.1060)",
+			"description_en": "1789 23.6-megapixel copperplate comic etching (No. 7, \"Alle gute Geister!\") illustrating Aloys Blumauer's parody \"Virgils Aeneis travestirt\", by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 17,
+			"stem": "After Jacques Callot - Two grotesque musicians from Varie Figure Gobbi plates 3 and 16 36 MP etching (Polona G.2518)",
+			"description_en": "17th-century (after 1625) 36.1-megapixel copperplate etching copying two comic grotesque figures (Nos. 3 and 16) from Jacques Callot's series \"Varie Figure Gobbi\" (1592-1635); National Library of Poland.",
+			"categories": [
+				"Varie figure gobbi di Jacopo Callot",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (17th century) after Jacques Callot (1592–1635)",
+			"date_override": "after 1625",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - King Gustav III of Sweden coup d etat of 19 August 1772 26 MP etching (1790, Polona G.995)",
+			"description_en": "1790 26.3-megapixel copperplate historical etching \"Gustav III, König von Schweden wird Souverain am 19 August 1772 = Gustave III roi de Suède se rend souverain\" depicting King Gustav III of Sweden's 1772 self-coup, by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Gustav III of Sweden",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Das Almosen L aumone plate 6 26 MP etching (1793, Polona G.948)",
+			"description_en": "1793 26.1-megapixel copperplate genre etching \"Das Almosen = L'aumone, 6\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Mary Queen of Scots walking to the scaffold 27 MP etching (1790, Polona G.999)",
+			"description_en": "1790 26.5-megapixel copperplate historical etching \"Maria Königinn von Schottland geht dem Tode standhaft entgegen = Marie reine d'Ecosse monte avec fermeté sur l'échafaud\" depicting Mary, Queen of Scots going to execution in 1587, by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Execution of Mary, Queen of Scots",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Frontispiece etching to W. G. Becker Beatrice Cenci (1794, Polona G.1119)",
+			"description_en": "1794 7.9-megapixel copperplate frontispiece etching for Wilhelm Gottlieb Becker's tale \"Beatrice Cenci\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Beatrice Cenci",
+				"National Library of Poland"
+			],
+			"date_override": "1794"
+		},
+		{
+			"seq": 22,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 4 No. 80 12 July 1884 Jan Sniadecki front page (Warsaw 1884, Polona mf. 33542)",
+			"description_en": "12 July 1884 Warsaw 16.9-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 4, No. 80); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1884-07-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Tygodnik Illustrowany Vol. 11 No. 290 15 April 1865 front page (Warsaw Jozef Unger 1865, Polona mf. 32413)",
+			"description_en": "15 April 1865 Warsaw 17.6-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 11, No. 290), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-04-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Tygodnik Illustrowany Vol. 11 No. 289 8 April 1865 front page (Warsaw Jozef Unger 1865, Polona mf. 32413)",
+			"description_en": "8 April 1865 Warsaw 17.6-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 11, No. 289), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-04-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Tygodnik Illustrowany Vol. 1 No. 27 31 March 1860 front page (Warsaw Jozef Unger 1860, Polona mf. 32894)",
+			"description_en": "31 March 1860 Warsaw 17.7-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 1, No. 27), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1860 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1860-03-31",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Stanislaw Moniuszko - Dalibogze words by Jozef Massalski 21 MP score page (Warsaw Gebethner and Wolff 1864-1865, Polona Mus.III.164.059)",
+			"description_en": "1864-1865 Warsaw 21.2-megapixel engraved song score page of \"Dalibógże\" by Stanisław Moniuszko (1819-1872) on words by Józef Massalski (1800-1845), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864–1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanislaw Moniuszko - Soltys song words by Wlodzimierz Wolski 31 MP title page (Warsaw Gebethner ca. 1860, Polona Mus.III.127.863)",
+			"description_en": "Ca. 1860 Warsaw 30.6-megapixel ornamental title page of \"Sołtys: Pieśń (Zawdy orać, żąć i młócić)\" by Stanisław Moniuszko (1819-1872) on words by Włodzimierz Wolski (1824-1882), published by G. Gebethner & Spółka; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanislaw Moniuszko - Gabrielle Polka pour le piano dedicated to Stanislas Wankowicz title page (Warsaw R. Friedlein 1852-1859, Polona Mus.III.70.996)",
+			"description_en": "1852-1859 Warsaw 12.3-megapixel title page of \"Gabrielle Polka pour le piano\" dedicated to Stanisław Wańkowicz, by Stanisław Moniuszko (1819-1872), published by R. Friedlein; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852–1859"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanislaw Moniuszko - Halka opera in four acts piano overture first-year title page (Warsaw Gebethner 1858, Polona Mus.III.75.670)",
+			"description_en": "1858 Warsaw 14.4-megapixel first-year edition title page of the composer's piano arrangement of the overture to \"Halka: opera w czterech aktach\" by Stanisław Moniuszko (1819-1872), published by G. Gebethner & Spółka; National Library of Poland.",
+			"categories": [
+				"Halka",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanislaw Moniuszko - Dwie piosnki z opery Halka title page (Paris Imprimerie Lemercier 1857, Polona Mus.III.162.157)",
+			"description_en": "1857 Paris 13.4-megapixel ornamental title page of \"Dwie piosnki z opery Halka\" by Stanisław Moniuszko (1819-1872) on words by Włodzimierz Wolski, lithographed by Imprimerie Lemercier in Paris; National Library of Poland.",
+			"categories": [
+				"Halka",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1857"
+		}
+	]
+}
