@@ -1,0 +1,347 @@
+{
+	"batch": 221,
+	"summary_title": "Add Polona Batch 221 manifest and receipts",
+	"summary_body": "CROSSES 6,000+ LIVE AUDITED WIKIMEDIA COMMONS FILES! Adds 27 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six landmark 1510-1620 Renaissance prints (1510 Strasbourg Filippo Beroaldo De terraemotu et pestilentia, 1517 Krakow Jan Haller Sebastian z Felsztyna Opusculum musice — oldest printed Polish music treatise, 1578 Wroclaw Johann Scharffenberg Bresslaw Newe Statuta at Czartoryski Library, 1594 Krakow Stanislaw Sarnicki Statuta y metrika, 1616 Cologne Michal Sedziwoj/Michael Sendivogius Tractatus de sulphure, 1620 Gdansk Jan Herburt Statuta Regni Poloniae), seven 8-138 MP maps & atlases (138 MP 1825 Leonard Schmidtner Plan de Varsovie with landmark vignettes, 111 MP 1818 Breslau August Kaluza Mineralogische Karte von Schlesien, 102 MP 1850 Karl von Spruner Atlas antiquus title page, 90 MP 1795 Berlin Daniel Friedrich Sotzmann France, 61 MP 1817 Leipzig Switzerland, 24 MP 1716 Christian Ezechiel hand-drawn Atlas Olsnensis, 1836 Krakow & Sandomierz voivodeships), four verso-stamped 1865-1880 archival photographs (Konrad Brandel Kraszewski children, Carlo Ponti Venice Grand Canal, two Vienna Fritz Luckhardt portraits incl. Maksymilian Bodynski), four 1867-1884 Tygodnik Illustrowany issues, and six 1843-1870 Jadassohn/Thalberg/Liszt/Chopin/Chojnacki/Katski scores.",
+	"creator_death_years": {
+		"Sarnicki, Stanisław (1532-1597) Autor": 1597,
+		"Sędziwój, Michał (1566-1636)": 1636,
+		"Beroaldo, Filippo (1453-1505)": 1505,
+		"Sebastian z Felsztyna (nie przed 1480-po 1543)": 1543,
+		"Herburt, Jan (post 1524-1577)": 1577,
+		"Sotzmann, Daniel Friedrich (1754-1840)": 1840,
+		"Schmidtner, Leonard (ok. 1800-ok. 1872)": 1872,
+		"Spruner, Karl von (1803-1892). Autor": 1892,
+		"Kaluza, August (1776-1836)": 1836,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Ponti, Carlo (1820-1893)": 1893,
+		"Luckhardt, Fritz (1843-1894)": 1894,
+		"Jadassohn, Salomon (1831-1902)": 1902,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Chojnacki, Henryk (1817-1894)": 1894,
+		"Kątski, Antoni (1817-1899)": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanislaw Sarnicki - Statuta y metrika przywileiow koronnych woodcut title page (Krakow Drukarnia Lazarzowa 1594, Polona SD XVI.F.802)",
+			"description_en": "1594 Kraków 18.8-megapixel Renaissance architectural woodcut-bordered title page of \"Statuta y metrika przywileiów koronnych ięzykiem polskim spisane\" by Polish historian and jurist Stanisław Sarnicki (1532-1597), printed by Drukarnia Łazarzowa; National Library of Poland.",
+			"categories": [
+				"Stanisław Sarnicki",
+				"1594 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1594"
+		},
+		{
+			"seq": 2,
+			"stem": "Michal Sedziwoj Michael Sendivogius - Tractatus de sulphure first edition title page (Cologne Johann Crith 1616, Polona SD XVII.2.961)",
+			"description_en": "1616 Cologne 3.9-megapixel first-edition alchemical title page of \"Tractatus de sulphure altero naturae principio\" by Polish alchemist and natural philosopher Michał Sędziwój (Michael Sendivogius, 1566-1636), printed by Johann Crith; National Library of Poland.",
+			"categories": [
+				"Michał Sędziwój",
+				"1616 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1616"
+		},
+		{
+			"seq": 3,
+			"stem": "Filippo Beroaldo - Opusculum de terraemotu et pestilentia title page (Strasbourg Mathias Schurer 1510, Polona SD XVI.Qu.2670 adl.)",
+			"description_en": "May 1510 Strasbourg 8.1-megapixel Renaissance title page of \"Opusculum Philippi Beroaldi De terraemotu et pestilentia cum annotamentis Galeni\" (treatise on earthquakes and plague) by Italian humanist Filippo Beroaldo the Elder (1453-1505), printed by Mathias Schürer; National Library of Poland.",
+			"categories": [
+				"Filippo Beroaldo",
+				"1510 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"date_override": "1510-05"
+		},
+		{
+			"seq": 4,
+			"stem": "Der Kayserlichen Stadt Bresslaw Newe Statuta vnnd Ordnungen heraldic woodcut title page (Wroclaw 1578, Polona Czartoryski 100 II Cim)",
+			"description_en": "1578 Wrocław (Breslau) 16.9-megapixel red-and-black Renaissance woodcut title page adorned with coats of arms of Breslau, Bohemia, and the Habsburg Empire for \"Der Kayserlichen Stadt Bresslaw Newe Statuta vnnd Ordnungen\", printed by Johann Scharffenberg (1550-1586); Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"1578 books",
+				"German-language books",
+				"History of Wrocław",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1578",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Sebastian z Felsztyna - Opusculum musice compilatum noviter woodcut title spread (Krakow Jan Haller 1517, Polona SD XVI.Qu.163)",
+			"description_en": "1517 Kraków 8.9-megapixel Renaissance woodcut title spread (depicting singers and musicians) of \"Opusculum musice compilatum noviter\" by Polish composer and music theorist Sebastian z Felsztyna (ca. 1480-after 1543), printed by Jan Haller — the earliest printed music theory treatise in Poland; National Library of Poland.",
+			"categories": [
+				"Sebastian z Felsztyna",
+				"1517 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 7,
+			"stem": "Jan Herburt - Statuta Regni Poloniae royal heraldic title page (Gdansk 1620, Polona SD XVII.4.968)",
+			"description_en": "1620 Gdańsk & Frankfurt 7.8-megapixel title page with Polish-Lithuanian Vasa coat of arms of \"Statuta Regni Poloniae in ordinem alphabeti digesta\" by Polish jurist and historian Jan Herburt of Fulsztyn (ca. 1524-1577); National Library of Poland.",
+			"categories": [
+				"Jan Herburt",
+				"1620 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1620"
+		},
+		{
+			"seq": 8,
+			"stem": "Stanislaw Janicki - Mappa wojewodztwa krakowskiego i sandomierskiego 1836 map (Warsaw 1836, Polona WBP Lublin 21)",
+			"description_en": "1836 Warsaw 8.3-megapixel Polish map \"Mappa województwa krakowskiego i sandomierskiego 1836\" published by Stanisław Janicki (1798-1855); Voivodeship Public Library in Lublin.",
+			"categories": [
+				"Old maps of Poland",
+				"1836 maps"
+			],
+			"date_override": "1836",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Schreibers Erben - Karte von der Schweitz 61 MP hand-colored map of Switzerland (Leipzig 1817, Polona ZZK 920)",
+			"description_en": "1817 Leipzig 60.6-megapixel hand-colored copperplate map \"Karte von der Schweitz\" depicting the Swiss cantons after the Congress of Vienna, published by Schreibers Erben; National Library of Poland.",
+			"categories": [
+				"Old maps of Switzerland",
+				"1817 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1817",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Daniel Friedrich Sotzmann - Karte von Frankreich nach Cassini Brittany sheet 90 MP map (Berlin 1795, Polona ZZK 15 069)",
+			"description_en": "1795 Berlin 90.2-megapixel copperplate sheet (Brittany and western Normandy) from \"Karte von Frankreich in XVI Blättern nach Cassini und dem Atlas National\" by Prussian cartographer Daniel Friedrich Sotzmann (1754-1840); National Library of Poland.",
+			"categories": [
+				"Daniel Friedrich Sotzmann",
+				"Old maps of Bretagne",
+				"1795 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1795"
+		},
+		{
+			"seq": 11,
+			"stem": "Leonard Schmidtner - Plan de Varsovie with architectural landmark vignettes 138 MP map (Warsaw 1825, Polona ZZK 20 631)",
+			"description_en": "1825 Warsaw 138.4-megapixel hand-colored architectural plan \"Plan de Varsovie avec les principaux édifices de cette capitale\" framed by 24 engraved vignettes of Warsaw palaces, churches, and monuments, by architect Leonard Schmidtner (d. ca. 1872); National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1825 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 12,
+			"stem": "Karl von Spruner - Atlas Antiquus 102 MP folio title page (Gotha Justus Perthes 1850, Polona ZZK 0.577)",
+			"description_en": "1850 Gotha 102.1-megapixel folio title page of \"Atlas Antiquus\" (Part I of \"Historisch-geographischer Hand-Atlas\") by German military historian and cartographer Karl Spruner von Merz (1803-1892), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Karl Spruner von Merz",
+				"1850 books",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 13,
+			"stem": "Christian Ezechiel - Atlas Olsnensis Duchy of Olesnica hand-drawn frontispiece (1716, Polona ZZK 0.664)",
+			"description_en": "1716 23.8-megapixel sepia wash hand-drawn allegorical manuscript frontispiece (Atlas supporting a Silesian globe) of \"Atlas Olsnensis\" (Duchy of Oleśnica / Oels) attributed to Christian Ezechiel (1678-1758); National Library of Poland.",
+			"categories": [
+				"Duchy of Oleśnica",
+				"1716 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Christian Ezechiel (1678–1758)",
+			"date_override": "1716",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "August Kaluza - Mineralogische Karte von Schlesien 111 MP hand-colored geological map (Breslau 1818, Polona ZZK 5 127)",
+			"description_en": "1818 Breslau (Wrocław) 110.7-megapixel hand-colored early geological and mineralogical map \"Mineralogische Karte von Schlesien\" with color legend of Silesian rock formations, by naturalist August Kaluza (1776-1836), published by Kreuzer & Scholz; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"Geological maps of Poland",
+				"1818 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1818"
+		},
+		{
+			"seq": 24,
+			"stem": "Konrad Brandel - Portrait of Boguslaw Jozefa and Antonina Kraszewski carte de visite (Warsaw ca. 1875, Polona Brandel Kraszewskich 39)",
+			"description_en": "Ca. 1875 Warsaw 4.3-megapixel archival albumen carte de visite group portrait of Bogusław, Józefa, and Antonina Kraszewski, verso-stamped in red by Warsaw photographer Konrad Brandel (1838-1920); National Library of Poland.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Carlo Ponti - Venice Grand Canal Piazzetta carte de visite (Venice ca. 1865, Polona F.80736)",
+			"description_en": "Ca. 1865 Venice 3.6-megapixel archival albumen carte de visite view of the Grand Canal and Piazzetta in Venice, verso-stamped in green \"Carlo Ponti Ottico e Fotografo Venezia\" (Carlo Ponti, 1820-1893); National Library of Poland.",
+			"categories": [
+				"Photographs by Carlo Ponti",
+				"Canal Grande (Venice)",
+				"Cartes de visite",
+				"1860s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Fritz Luckhardt - Portrait of parliamentary deputy Maksymilian Bodynski cabinet photograph (Vienna 1880, Polona F.2309)",
+			"description_en": "1880 Vienna 6.0-megapixel archival albumen studio portrait of Polish Galician deputy to the Austrian Imperial Council Maksymilian Bodyński, by Vienna court photographer Fritz Luckhardt (1843-1894), with ornate verso backmark and contemporary inscription; National Library of Poland.",
+			"categories": [
+				"Photographs by Fritz Luckhardt",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Fritz Luckhardt - Portrait of Oraczowska nee Pruszynska cabinet photograph (Vienna ca. 1870, Polona F.15169)",
+			"description_en": "Ca. 1870 Vienna 11.1-megapixel archival albumen studio profile portrait of Madame Oraczowska (née Pruszyńska) by Vienna court photographer Fritz Luckhardt (1843-1894), with printed front and verso studio imprints; National Library of Poland.",
+			"categories": [
+				"Photographs by Fritz Luckhardt",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 7 No. 163 11 February 1871 front page (Warsaw Jozef Unger 1871, Polona mf. 32399)",
+			"description_en": "11 February 1871 Warsaw 18.5-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 7, No. 163), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1871-02-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Vol. 15 No. 382 19 January 1867 front page (Warsaw Jozef Unger 1867, Polona mf. 32398)",
+			"description_en": "19 January 1867 Warsaw 18.7-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 15, No. 382), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-01-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 3 No. 56 26 January 1884 Warsaw Conservatory concert hall front page (Warsaw 1884, Polona mf. 33541)",
+			"description_en": "26 January 1884 Warsaw 17.4-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 3, No. 56) featuring an interior woodcut of the Warsaw Music Institute concert hall; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1884 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1884-01-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 14 No. 355 17 October 1874 front page (Warsaw Jozef Unger 1874, Polona mf. 32479)",
+			"description_en": "17 October 1874 Warsaw 17.8-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 14, No. 355), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1874 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1874-10-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Salomon Jadassohn after Rossini - Tell de Rossini illustrated theater cover (Leipzig Edition Peters ca. 1870, Polona Mus.III.163.010)",
+			"description_en": "Ca. 1870 Leipzig & Berlin 17.9-megapixel illustrated opera-house cover of \"Potpourri: Tell de Rossini\" for piano and violin by Salomon Jadassohn (1831-1902), published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"William Tell (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Sigismond Thalberg - Fantaisie sur Moise de Rossini Op. 33 25 MP title page (Leipzig Breitkopf ante 1843, Polona Mus.III.74.450)",
+			"description_en": "Pre-1843 Leipzig 24.8-megapixel title page of \"Fantaisie pour le piano sur des thèmes de l'opéra Moïse de G. Rossini, Op. 33\" by virtuoso pianist Sigismond Thalberg (1812-1871), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Mosè in Egitto",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "before 1843"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt after Chopin - Air polonais de Chopin 29 MP first music page (Saint Petersburg M. Bernard ca. 1850, Polona Mus.III.146.385)",
+			"description_en": "Ca. 1850 Saint Petersburg 28.9-megapixel engraved first music page of \"Air polonais de Chopin transcrit pour le piano par François Liszt\", published by M. Bernard; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Sheet music of Frédéric Chopin",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 36,
+			"stem": "Frederic Chopin - Oeuvres de Fr. Chopin Compositions pour le Piano Tome I illustrated portrait cover (Warsaw Gebethner and Wolff 1863, Polona Mus.III.110.171)",
+			"description_en": "1863 Warsaw 22.6-megapixel lithographed portrait-medallion and allegorical border cover of \"Oeuvres de Fr. Chopin: Compositions pour le Piano, Tome I\" (early Polish complete edition), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 37,
+			"stem": "Henryk Chojnacki - Wspomnienie domowej strzechy Mazur a la Chopin ornate cover (Warsaw F. Spiess ca. 1849, Polona Mus.III.79.493)",
+			"description_en": "Ca. 1849 Warsaw 21.2-megapixel ornamental border cover of \"Wspomnienie domowej strzechy: Mazur à la Chopin\" dedicated to Aleksander Łączyński by Polish composer Henryk Chojnacki (1817-1894), published by F. Spiess; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1849"
+		},
+		{
+			"seq": 38,
+			"stem": "Antoni Katski after Verdi - Grande Fantaisie sur Il Trovatore Op. 157 first score page (Berlin Bote and Bock 1852-1859, Polona Mus.III.78.751)",
+			"description_en": "1852-1859 Berlin 21.5-megapixel engraved first score page of \"Grande Fantaisie sur l'opéra de Verdi Il Trovatore, Op. 157\" by Polish pianist Antoni Kątski (Antoine de Kontski, 1817-1899), published by E. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Il trovatore",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852–1859"
+		}
+	]
+}
