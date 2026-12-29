@@ -1,0 +1,374 @@
+{
+	"batch": 182,
+	"summary_title": "Add Polona Batch 182 manifest and receipts",
+	"summary_body": "Adds 28 curated full-resolution public-domain scans from Polona.pl: five 1468-1500 incunabula highlighted by 1468 Basel Berthold Ruppel 73 MP hand-illuminated Pope Gregory I Moralia in Job (BJ), ca. 1475 Krakow Kasper Straube illuminated Juan de Torquemada Expositio super toto Psalterio (one of the earliest books printed in Poland!), 1485 Strasbourg Juan de Torquemada, 1487 Rome Hugh of Saint-Cher, and 1500 Venice Macrobius In Somnium Scipionis, three 75-186 MP historic maps (186 MP Seutter/Probst hand-colored Dantiscum plan and skyline of Gdansk, 184 MP 1772 Homann Heirs Polonia Propria — 3.8x higher resolution than existing BnF Commons scan — and 75 MP 1717 Plan von der Stadt Thorn showing the 1703 Swedish siege of Torun), six 1700-1841 prints highlighted by 115 MP 1833 Adolf Piwarski Bishop Mikolaj Jan Manugiewicz, 75 MP Elias Nessenthaler Count Johann Dietrich von Kunowitz, 50 MP Kajetan Wincenty Kielisinski after Michal Plonski, 1820 Friedrich Christoph Dietrich Place de Marieville Warsaw, Antoni Oleszczynski Villehardouin, and 1778 Daniel Chodowiecki, seven 1880-1882 archival photographs (six 107-111 MP Carlo Naya Venetian Renaissance masterwork photographs after Titian Assunta full & detail, Giovanni Bellini Presentation in the Temple, Paolo Veronese Holy Trinity, Jacopo Tintoretto & Durer school, plus verso-verified Melecjusz Dutkiewicz Jadwiga Wodzicka), and seven 1829-1855 Warsaw/BJ scores (48 MP 1829 Jozef Damse coronation ball Polonez i mazur, Meyerbeer Les Huguenots, two Jozef Stefani BJ editions, and three Gaetano Donizetti Warsaw editions).",
+	"creator_death_years": {
+		"Hugues de Saint-Cher (ok. 1190-1263) Autor": 1263,
+		"Grzegorz I (papież ; ok. 540-604)": 604,
+		"Torquemada, Juan de (1388-1468) Autor": 1468,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Piwarski, Adolf (1817-1870)": 1870,
+		"Nessenthaler, Elias (ca 1664-1714). Rytownik": 1714,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Kielisiński, Kajetan Wincenty (1808-1849) Rytownik": 1849,
+		"Dutkiewicz, Melecjusz (1836-1897)": 1897,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Damse, Józef (1789-1852)": 1852,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Donizetti, Gaetano (1797-1848)": 1848
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Hugh of Saint-Cher - Expositio missae seu Speculum ecclesiae incunabulum leaf (Rome Stephan Plannck ca. 1487, Polona SD Inc.Qu.478)",
+			"description_en": "Ca. 1487 Rome incunabulum opening leaf of \"Expositio missae, seu Speculum ecclesiae\" by French Dominican cardinal Hugh of Saint-Cher (ca. 1190–1263), printed by Stephan Plannck; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1487"
+		},
+		{
+			"seq": 3,
+			"stem": "Pope Gregory I - Moralia seu Expositio in Job 1468 hand-illuminated 73 MP incunabulum leaf (Basel Berthold Ruppel 1468, Polona BJ St. Dr. Inc. 841)",
+			"description_en": "1468 Basel 72.5-megapixel hand-illuminated incunabulum opening leaf with gold-and-blue initial and floral marginal border of \"Moralia, seu Expositio in Job\" by Pope Gregory I (ca. 540–604), printed by Berthold Ruppel (one of Basel's earliest printed editions); Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1460s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Gregorius I Magnus"
+			],
+			"date_override": "1468"
+		},
+		{
+			"seq": 4,
+			"stem": "Macrobius - In Somnium Scipionis expositio Saturnalia woodcut initial incunabulum leaf (Venice Filippo Pinzi 1500, Polona SD Inc.F.1062)",
+			"description_en": "1500 Venice 16.5-megapixel incunabulum opening leaf with Renaissance woodcut initial of \"In Somnium Scipionis expositio; Saturnalia\" by late Roman writer Ambrosius Theodosius Macrobius (fl. 5th century CE), printed by Filippo Pinzi on 29 October 1500; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1500s books",
+				"15th-century books",
+				"15th-century woodcuts",
+				"Latin-language books",
+				"Books from Italy",
+				"Macrobius",
+				"National Library of Poland"
+			],
+			"author_override": "Ambrosius Theodosius Macrobius (fl. 5th century CE)",
+			"date_override": "1500-10-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Juan de Torquemada - Expositio super toto Psalterio Krakow Kasper Straube ca. 1475 illuminated 19 MP incunabulum (Krakow ca. 1475, Polona SD Inc.F.1135)",
+			"description_en": "Ca. 1475 Kraków 18.5-megapixel hand-illuminated opening leaf of \"Expositio super toto Psalterio\" by Cardinal Juan de Torquemada (1388–1468), attributed to Poland's first printer Kasper Straube — one of the earliest books ever printed in Poland; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1470s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"Juan de Torquemada (cardinal)",
+				"National Library of Poland"
+			],
+			"date_override": "1475"
+		},
+		{
+			"seq": 6,
+			"stem": "Juan de Torquemada - Expositio super toto Psalterio rubricated incunabulum leaf (Strasbourg Georg Husner 1485, Polona SD Inc.F.1204 adl.)",
+			"description_en": "1485 Strasbourg 13.3-megapixel rubricated incunabulum opening leaf of \"Expositio super toto Psalterio\" by Cardinal Juan de Torquemada (1388–1468), printed by Georg Husner on 28 September 1485; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Juan de Torquemada (cardinal)",
+				"National Library of Poland"
+			],
+			"date_override": "1485-09-28"
+		},
+		{
+			"seq": 8,
+			"stem": "Homann Heirs - Polonia Propria Greater and Lesser Poland 184 MP hand-colored map (Nuremberg 1772, Polona ZZK 34 017)",
+			"description_en": "1772 Nuremberg 184.2-megapixel hand-colored copperplate map \"Polonia Propria, tanquam Regni Polonici Provincia primaria\" dividing Greater and Lesser Poland into voivodeships and districts, published by Homann Heirs (Homanniani Heredes); National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Homann Heirs (Homanniani Heredes)",
+			"date_override": "1772",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Matthaus Seutter and Johann Michael Probst - Dantiscum s. Gedanum Gdansk plan and panoramic view 186 MP hand-colored map (Augsburg 1758-1777, Polona ZZK 1 190)",
+			"description_en": "1758–1777 Augsburg 185.5-megapixel hand-colored fortification city plan and lower panoramic skyline view \"Dantiscum s. Gedanum celeberrimum spatiosum et munitum Emporium ac Hanseatica Civitas\" of Gdańsk by Matthäus Seutter (1678–1756) and Johann Michael Probst (1730–1777); National Library of Poland.",
+			"categories": [
+				"Matthäus Seutter",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"author_override": "Matthäus Seutter (1678–1756) and Johann Michael Probst (1730–1777)",
+			"date_override": "1777",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Merians Erben - Plan von der Stadt Thorn 1703 Swedish Siege of Torun 75 MP map (Frankfurt am Main 1717, Polona ZZK 14 741)",
+			"description_en": "1717 Frankfurt am Main 74.7-megapixel copperplate military siege plan \"Plan von der Stadt Thorn\" depicting the 1703 Great Northern War siege of Toruń by King Charles XII of Sweden, engraved by C. Albrecht for Merians Erben; National Library of Poland.",
+			"categories": [
+				"Old maps of Toruń",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Merians Erben, engraved by C. Albrecht",
+			"date_override": "1717",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Lauenburger Genealogischer Kalender 1779 library etching (1778, Polona G.1261 Sz.)",
+			"description_en": "1778 satirical library genre etching for \"Lauenburger Genealogischer Kalender auf das Jahr 1779\" by German-Polish printmaker Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1778"
+		},
+		{
+			"seq": 14,
+			"stem": "Adolf Piwarski after Jan Feliks Piwarski - Bishop Mikolaj Jan Manugiewicz of Augustow 115 MP portrait lithograph (Warsaw 1833, Polona G.10171 III)",
+			"description_en": "1833 Warsaw 114.9-megapixel lithographed portrait of Mikołaj Jan Manugiewicz, Bishop of Augustów (Sejny), by Adolf Piwarski (1817–1870) after Jan Feliks Piwarski (1794–1859), printed by C. Bourgeois; National Library of Poland.",
+			"categories": [
+				"Adolf Piwarski",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 15,
+			"stem": "Elias Nessenthaler - Count Johann Dietrich von Kunowitz 75 MP portrait engraving (before 1700, Polona G.25524 II)",
+			"description_en": "Pre-1700 74.6-megapixel Baroque oval portrait engraving of German statesman Count Johann Dietrich von Kunowitz (1624–1700) by Augsburg engraver Elias Nessenthaler (ca. 1664–1714); National Library of Poland.",
+			"categories": [
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1700"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczynski after Claude Jacquand - Geoffroi de Villehardouin portrait engraving (1835-1841, Polona G.2006)",
+			"description_en": "1835–1841 historical copperplate engraving \"Villehardouin\" depicting French chronicler and Fourth Crusade knight Geoffroi de Villehardouin by Antoni Oleszczyński (1794–1879) after Claude Jacquand (1804–1878); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841"
+		},
+		{
+			"seq": 18,
+			"stem": "Friedrich Christoph Dietrich - Vue de la Place de Marieville Warsaw aquatint (1820, Polona G.34023)",
+			"description_en": "1820 architectural cityscape print \"Vue de la Place de Marieville et de la façade du Palais de la Municipalité\" showing Marywil Square in Warsaw before the construction of the Grand Theatre by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Marywil",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1820"
+		},
+		{
+			"seq": 19,
+			"stem": "Kajetan Wincenty Kielisinski after Michal Plonski - Portrait of a bearded man 50 MP etching (1838, Polona G.12123 I)",
+			"description_en": "1838 50.4-megapixel etching \"Portret mężczyzny z brodą\" by Kajetan Wincenty Kielisiński (1808–1849) after Michał Płoński (1778–1812), dedicated to Jan Feliks Piwarski; National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1838-01-17"
+		},
+		{
+			"seq": 20,
+			"stem": "Melecjusz Dutkiewicz - Countess Jadwiga Wodzicka nee Zamoyska portrait photograph (Warsaw ca. 1880, Polona F.113779)",
+			"description_en": "Ca. 1880 Warsaw studio carte-de-visite portrait photograph of Countess Jadwiga Wodzicka (née Zamoyska) by Polish photographer Melecjusz Dutkiewicz (1836–1897); National Library of Poland.",
+			"categories": [
+				"Melecjusz Dutkiewicz",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Carlo Naya - Titian Assumption of the Virgin Assunta angels detail 111 MP albumen photograph (Venice before 1882, Polona F.18037 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.5-megapixel archival albumen detail photograph of cherubs and angels from Titian's Renaissance altarpiece \"Assumption of the Virgin\" (Assunta) in Basilica di Santa Maria Gloriosa dei Frari by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Titian",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 22,
+			"stem": "Carlo Naya - Titian Assumption of the Virgin Assunta full altarpiece 111 MP albumen photograph (Venice before 1882, Polona F.18034 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.7-megapixel archival albumen photograph of Titian's Renaissance altarpiece \"Assumption of the Virgin\" (Assunta) in Basilica di Santa Maria Gloriosa dei Frari by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Titian",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 23,
+			"stem": "Carlo Naya - Christ before Pilate Venetian gallery 111 MP albumen photograph (Venice before 1882, Polona F.18032 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.5-megapixel archival albumen art reproduction photograph of the Renaissance painting \"Christ before Pilate\" (historically attributed to Albrecht Dürer) by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 24,
+			"stem": "Carlo Naya - Giovanni Bellini Presentation of Jesus at the Temple 110 MP albumen photograph (Venice before 1882, Polona F.18019 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 109.7-megapixel archival albumen art reproduction photograph of Giovanni Bellini's Renaissance painting \"The Presentation of Jesus at the Temple\" (Fondazione Querini Stampalia, Venice) by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Bellini",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 25,
+			"stem": "Carlo Naya - Holy Trinity after Paolo Veronese 107 MP albumen photograph (Venice before 1882, Polona F.18055 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 106.6-megapixel archival albumen art reproduction photograph of the Venetian Renaissance painting \"Holy Trinity\" (attributed to Paolo Veronese) by Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Paolo Veronese",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 26,
+			"stem": "Carlo Naya - Jacopo Tintoretto Christ and the Woman Taken in Adultery 109 MP albumen photograph (Venice before 1882, Polona F.18049 AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 108.9-megapixel archival albumen art reproduction photograph of Jacopo Tintoretto's Renaissance painting \"Christ and the Woman Taken in Adultery\" by Italian photographer Carlo Naya (1816–1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Jacopo Tintoretto",
+				"19th-century photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 27,
+			"stem": "Jozef Damse - Polonez i mazur Warsaw City Hall 1829 coronation ball 48 MP sheet music (Warsaw F. Klukowski 1829, Polona Mus.II.28.867 Cim.)",
+			"description_en": "1829 Warsaw 47.6-megapixel piano sheet music title page of \"Polonez i mazur : grane na balu w salach Ratusza Głównego\" by Polish composer Józef Damse (1789–1852), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 28,
+			"stem": "Giacomo Meyerbeer - Hugonoci Les Huguenots Nr 6 Act IV Duet 22 MP ornate sheet music (Warsaw G. Sennewald ca. 1850, Polona Mus.III.110.104 6 Cim.)",
+			"description_en": "Ca. 1850 Warsaw 21.9-megapixel ornate lithographed sheet music title page of \"Hugonoci : opera w 5-ciu aktach, Nr 6, Wyjątek z Duetu aktu 4go\" (Les Huguenots) by Giacomo Meyerbeer (1791–1864), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 29,
+			"stem": "Jozef Stefani - Jubilat mazur Teatr Rozmaitosci sheet music (Warsaw G. Sennewald ca. 1855, Polona BJ Muz. 1058 III)",
+			"description_en": "Ca. 1855 Warsaw piano sheet music title page of \"Jubilat mazur : grany w Teatrze Rozmaitości\" by Polish composer Józef Stefani (1800–1876), published by Gustaw Sennewald; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 30,
+			"stem": "Jozef Stefani - Mazur chlopski 115th performance of Wesele w Ojcowie sheet music (Warsaw G. Sennewald 1841, Polona BJ Muz. 7443 II)",
+			"description_en": "1841 Warsaw piano sheet music title page of \"Mazur chłopski : grany 1-wszy raz w Teatrze Wielkim w czasie przedstawienia 115 razu baletu Wesele w Oycowie\" by Józef Stefani (1800–1876), published by Gustaw Sennewald; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 31,
+			"stem": "Gaetano Donizetti - Linda di Chamounix Lutnia Tygodnik Muzyczny sheet music (Warsaw F. Brykner 1846, Polona Mus.III.111.088 8 Cim)",
+			"description_en": "1846 Warsaw piano sheet music title page of \"Linda di Chamounix\" in the Polish musical weekly series \"Lutnia Tygodnik Muzyczny\" by Gaetano Donizetti (1797–1848), published by F. Brykner; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 32,
+			"stem": "Gaetano Donizetti - Maria di Rohan No. 2 Melodia del duetto sheet music (Warsaw G. Sennewald ca. 1850, Polona Mus.III.112.554 Cim.)",
+			"description_en": "Ca. 1850 Warsaw Polish-edition opera score opening page of \"Maria di Rohan : opera tragica, No. 2, Melodia del duetto\" by Gaetano Donizetti (1797–1848), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Gaetano Donizetti - Linda di Chamounix No. 2 Ballata Per sua madre 21 MP sheet music (Warsaw G. Sennewald 1847, Polona Mus.III.111.034 Cim.)",
+			"description_en": "1847 Warsaw 21.4-megapixel vocal-piano sheet music opening page of \"Linda di Chamounix. No. 2, Ballata 'Per sua madre'\" by Gaetano Donizetti (1797–1848), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		}
+	]
+}
