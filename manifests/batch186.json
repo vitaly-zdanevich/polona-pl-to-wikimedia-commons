@@ -1,0 +1,333 @@
+{
+	"batch": 186,
+	"summary_title": "Add Polona Batch 186 manifest and receipts",
+	"summary_body": "SMASHES PAST 5,000 LIVE AUDITED WIKIMEDIA COMMONS FILES (5,004 live)! Adds 25 curated full-resolution public-domain scans from Polona.pl: four 1475-1568 incunabula and Renaissance prints highlighted by 1499 Venice Aldus Manutius Greek Epistolae diversorum philosophorum (ed. Marcus Musurus), ca. 1475 Cologne 24 MP Dialogus inter clericum et militem (BJ), 1500 Venice Gregorius Britannicus (Franciscan Library), and 1568 Krakow Lazarz Andrysowic Aurelio Lippo Brandolini, three 98-178 MP historic maps (178 MP 1746 Nuremberg Homann Heirs/Hase Upper Silesia, 176 MP 1809 Vienna Stanislaw Rendziny/Tranquillo Mollo Carte von Polen, and 98 MP 1779 Venice Antonio Zatta hand-colored Copernican vs. Ptolemaic Mappa dell'Universo), two Kajetan Wincenty Kielisinski etchings (57 MP bearded man after Plonski and 20 MP Od Jaroslawia), five 1859-1863 verso-verified Karol Beyer archival photographs highlighted by 73 MP 1859 Krakow Antiquities Exhibition Plate 27 historic firearms, four 1862-1866 Wikidata-linked Tygodnik Illustrowany issues, and seven 1817-1880 scores (1824 Warsaw 27 MP Rossini arr. Walenty Kratzer Turek we Wloszech, 1817 Vienna Rossini Tancredi, 1822 & 1825 Rossini, 1856 St. Petersburg Apolinary Katski Diable Mazurka in BJ, and two Antoni Katski editions).",
+	"creator_death_years": {
+		"Brandolini, Aurelio Lippo (1454-1497)": 1497,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Kątski, Antoni (1817-1889)": 1899,
+		"Kątski, Apolinary (1825-1879)": 1879,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Rossini, Gioacchino (1792-1868)": 1868
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Aurelio Lippo Brandolini - Oratio de passione Domini Renaissance title page (Krakow Lazarz Andrysowic 1568, Polona SD XVI.O.6211)",
+			"description_en": "1568 Kraków Renaissance title page of \"Aurelii Lippi Oratio de passione Domini\" by Florentine humanist Aurelio Lippo Brandolini (1454–1497), edited by Jakub Górski and printed by Łazarz Andrysowic; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1568"
+		},
+		{
+			"seq": 2,
+			"stem": "Dialogus inter clericum et militem super dignitate papali et regia rubricated 24 MP incunabulum leaf (Cologne Nicolaus Goetz ca. 1475, Polona BJ St. Dr. Inc. 321-322)",
+			"description_en": "Ca. 1475 Cologne 23.6-megapixel early incunabulum rubricated opening leaf of \"Dialogus inter clericum et militem super dignitate papali et regia\" and \"Compendium de vita Antichristi\", printed by Nicolaus Goetz; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1470s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Anonymous (14th century), printed by Nicolaus Goetz",
+			"date_override": "1475",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Gregorius Britannicus - Sermones funebres et nuptiales incunabulum title spread (Venice Johannes Tacuinus 1500, Polona Inc.4.I adl.)",
+			"description_en": "1500 Venice incunabulum opening spread with monastery bookplate and title page of \"Sermones funebres et nuptiales\" by Dominican preacher Gregorius Britannicus (fl. 1500), printed by Johannes Tacuinus on 1 March 1500; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Incunabula",
+				"1500s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy"
+			],
+			"author_override": "Gregorius Britannicus (fl. 1500)",
+			"date_override": "1500-03-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Aldus Manutius and Marcus Musurus - Epistolae diversorum philosophorum Greek Aldine incunabulum title page (Venice 1499, Polona SD Inc.Qu.74 adl.)",
+			"description_en": "1499 Venice Aldine Press Greek-and-Latin incunabulum title page of \"Epistolae diversorum philosophorum, oratorum, rhetorum, Graece\" edited by Cretan humanist Marcus Musurus (1470–1517) and printed by Aldus Manutius (ca. 1450–1515); National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Aldus Manutius",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Marcus Musurus (1470–1517, editor) and Aldus Manutius (ca. 1450–1515, printer)",
+			"date_override": "1499",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Stanislaw Rendziny and Tranquillo Mollo - Carte von Polen und angrenzenden Laendern 176 MP hand-colored map (Vienna 1809, Polona ZZK 13 515)",
+			"description_en": "1809 Vienna 175.8-megapixel hand-colored copperplate map \"Carte von Polen und einen grossen Theil der angrenzenden Laender\" compiled by Stanisław Rendziny after Rizzi Zannoni, Gilly, Textor, and Liesganig, engraved by Franz Reisser and published by Tranquillo Mollo; National Library of Poland.",
+			"categories": [
+				"19th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Stanisław Rendziny (fl. 1809), published by Tranquillo Mollo",
+			"date_override": "1809",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Antonio Zatta - Mappa dell Universo Copernican and Ptolemaic planetary systems 98 MP hand-colored map (Venice 1779, Polona ZZK 22 702)",
+			"description_en": "1779 Venice 97.9-megapixel hand-colored cosmological copperplate plate \"Mappa dell'Universo e dè due più celebri sistemi planetari\" comparing the Copernican heliocentric and Ptolemaic geocentric systems, published by Antonio Zatta (1730–1804); National Library of Poland.",
+			"categories": [
+				"Antonio Zatta",
+				"Solar System",
+				"Nicolaus Copernicus",
+				"National Library of Poland"
+			],
+			"author_override": "Antonio Zatta (1730–1804)",
+			"date_override": "1779",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Johann Matthias Hase and Homann Heirs - Ducatus Silesiae tabula altera Upper Silesia 178 MP hand-colored map (Nuremberg 1746, Polona ZZK 8 217)",
+			"description_en": "1746 Nuremberg 178.0-megapixel hand-colored copperplate map \"Ducatus Silesiae tabula altera Superiorem Silesiam exhibens\" (Upper Silesia) after Johann Matthias Hase (1684–1742), published by Homann Heirs (Homanniani Heredes); National Library of Poland.",
+			"categories": [
+				"Johann Matthias Hase",
+				"Maps by Homannsche Erben",
+				"Old maps of Silesia",
+				"National Library of Poland"
+			],
+			"author_override": "Johann Matthias Hase (1684–1742), published by Homann Heirs",
+			"date_override": "1746",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Kajetan Wincenty Kielisinski after Michal Plonski - Man with a long beard 57 MP etching (1838, Polona G.23738 I)",
+			"description_en": "1838 57.4-megapixel portrait etching \"Mężczyzna z długą brodą\" by Polish printmaker Kajetan Wincenty Kielisiński (1808–1849) after Michał Płoński (1778–1812); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1838"
+		},
+		{
+			"seq": 16,
+			"stem": "Kajetan Wincenty Kielisinski - Od Jaroslawia folk costume 20 MP etching (1841, Polona G.1672 Sz.)",
+			"description_en": "1841 19.5-megapixel ethnographic costume etching \"Od Jarosławia\" depicting a peasant woman from the Jarosław region by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841-07-29"
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Beyer - Countess Aleksandra Tyszkiewicz nee Komar portrait photograph (Warsaw ca. 1863, Polona F.15106)",
+			"description_en": "Ca. 1863 Warsaw studio carte-de-visite portrait photograph of Countess Aleksandra Tyszkiewicz (née Komar) by pioneering Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Krakow Exhibition of Antiquities 1858-1859 Plate 27 historic firearms 73 MP albumen photograph (Krakow 1859, Polona F.120116 V)",
+			"description_en": "1859 72.8-megapixel archival albumen plate \"Wystawa starożytności i zabytków sztuki w Krakowie 1858/1859, tabl. 27\" documenting historic Polish firearms and powder flasks within an ornamental lithographed border, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1850s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Seweryna Paszkowska portrait photograph (Warsaw 1861-1863, Polona F.2767 W)",
+			"description_en": "1861–1863 Warsaw studio carte-de-visite portrait photograph of Seweryna Paszkowska by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Unidentified couple portrait photograph (Warsaw ca. 1860, Polona F.2765 W)",
+			"description_en": "Ca. 1860 Warsaw studio carte-de-visite double portrait photograph of an unidentified Polish couple by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Count Napoleon Leon Lubienski portrait photograph (Warsaw before 1861, Polona F.2656 W)",
+			"description_en": "Pre-1861 Warsaw studio carte-de-visite portrait photograph of Polish nobleman and publicist Count Napoleon Leon Łubieński by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany t. 6, nr 156 (20 September 1862) front page (Warsaw Jozef Unger, Polona mf. 32990)",
+			"description_en": "20 September 1862 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 6, no. 156), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1862 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1862-09-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany t. 7, nr 176 (7 February 1863) front page (Warsaw Jozef Unger, Polona mf. 32991)",
+			"description_en": "7 February 1863 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 7, no. 176), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1863-02-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany T. 14, nr 356 (21 July 1866) front page (Warsaw Jozef Unger, Polona mf. 32389)",
+			"description_en": "21 July 1866 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 14, no. 356), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1866 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1866-07-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany T. 8, nr 212 (17 October 1863) front page (Warsaw Jozef Unger, Polona mf. 32992)",
+			"description_en": "17 October 1863 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 8, no. 212), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1863-10-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Antoni Katski - Souvenir de Cracovie Krakowiak sheet music (Krakow and Kiev J. Wildt ca. 1880, Polona BJ Muz. 13711 III)",
+			"description_en": "Ca. 1880 Kraków and Kyiv piano sheet music title page of \"Souvenir de Cracovie : improvisation sur les Krakowiak Nationaux\" by Polish pianist Antoni Kątski (1817–1899), published by Juliusz Wildt and Bolesław Koreywo; Jagiellonian Library.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"author_override": "Antoni Kątski (1817–1899)",
+			"date_override": "1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Apolinary Katski - Diable new mazurka Panteon musical supplement sheet music (Saint Petersburg 1856, Polona BJ Muz. 973 III)",
+			"description_en": "1856 Saint Petersburg illustrated musical supplement title page of \"Diable : novaya mazurka\" (from the journal Panteon) by Polish violinist and composer Apolinary Kątski (1825–1879); Jagiellonian Library.",
+			"categories": [
+				"Apolinary Kątski",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 34,
+			"stem": "Antoni Katski - Feuilles volantes Op. 139 No. 5 26 MP ornate sheet music (Berlin T. Trautwein ca. 1855, Polona Mus.III.105.179)",
+			"description_en": "Ca. 1855 Berlin 25.5-megapixel ornate lithographed piano sheet music title page of \"Feuilles volantes : Op. 139, No. 5\" by Polish composer Antoni Kątski (1817–1899), published by T. Trautwein; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 35,
+			"stem": "Gioachino Rossini - Ouverture de L Inganno felice 30 MP sheet music (Warsaw F. Klukowski 1822, Polona Mus.III.111.014 Cim.)",
+			"description_en": "1822 Warsaw 29.8-megapixel early piano sheet music title page of \"Ouverture de l'Opéra L'Inganno felice\" by Gioachino Rossini (1792–1868), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 36,
+			"stem": "Gioachino Rossini arr. Walenty Kratzer - Aria z opery Turek we Wloszech 27 MP sheet music (Warsaw F. Klukowski 1824, Polona Mus.III.111.024 Cim.)",
+			"description_en": "1824 Warsaw 26.5-megapixel early piano arrangement title page of \"Aria z opery Turek we Włoszech\" (Il turco in Italia by Gioachino Rossini, 1792–1868), arranged for piano by Polish composer and conductor Walenty Kratzer (1780–1855) and published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 37,
+			"stem": "Gioachino Rossini arr. Anton Diabelli - Echo Cavatina from La Pietra del Paragone 21 MP sheet music (Vienna A. Diabelli ca. 1825, Polona Mus.III.112.583 Cim.)",
+			"description_en": "Ca. 1825 Vienna 21.4-megapixel vocal-piano sheet music opening page of \"Echo-Cavatina : Quel dirmi oh Dio\" from La pietra del paragone by Gioachino Rossini (1792–1868), arranged and published by Anton Diabelli (1781–1858); National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Anton Diabelli",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 38,
+			"stem": "Gioachino Rossini - Polacca aus der Oper Tancredi 22 MP sheet music (Vienna Artaria 1817, Polona Mus.III.112.566 Cim.)",
+			"description_en": "1817 Vienna 21.5-megapixel early engraved vocal-piano title page of \"Polacca aus der Oper Tancredi : Tra quei soavi palpiti\" by Gioachino Rossini (1792–1868), published by Artaria & Comp.; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1817"
+		}
+	]
+}
