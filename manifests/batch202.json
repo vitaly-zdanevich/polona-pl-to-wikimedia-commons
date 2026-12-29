@@ -1,0 +1,385 @@
+{
+	"batch": 202,
+	"summary_title": "Add Polona Batch 202 manifest and receipts",
+	"summary_body": "Adds 30 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1476-1857 prints highlighted by 1475-1476 Augsburg Anton Sorg 31 MP Pseudo-Bernard of Clairvaux Meditationes incunabulum (BJ), 1486 Venice 34 MP red-and-black Pope Clement V Constitutiones incunabulum, 1529 Hagenau Christoph Hegendorph, and 1857 Berlin Antoni Mierzynski on Sebastian Fabian Klonowic, six 64-144 MP historic maps and atlases (144 MP 1862 Karol Gregorowicz topographical-hygienic Warsaw plan, 134 MP 1822 Warsaw Military Engineers title sheet by Aleksander Zakrzewski, 127 MP 1829 Warsaw military camp plan, 118 MP Freistaedter & 116 MP Bolkenhainer Silesian county maps, 64 MP 1827 Brussels Emmanuel de Las Cases Atlas historique), six 5-72 MP Polish and European prints/drawings (72 MP 1657 Jeremiasz Falck Christian Woldenberg, 41 MP 1593 Johannes Wierix Last Supper, 19 MP 1620 Jan Ziarnko Book of Nehemiah, 1831 Antoni Oleszczynski Kazimierz Pulaski, 1819 Michal Stachowicz coffin of Tadeusz Kosciuszko, and 1802-1807 Zygmunt Vogel residence of Julian Ursyn Niemcewicz in America), six 6-29 MP verso-verified 1865-1885 archival photographs (29 MP Neurdein Chateau de Pierrefonds Salle des Preux, and five Kloch & Dutkiewicz Warsaw portraits including Aniela Zamoyska, Jan Zamoyski, and opera tenor Daniel Filleborn), one 1867 Wikidata-linked Klosy issue, and seven 1850-1880 scores (five Wojciech Sowinski works including the 1879 Paris illustrated Vae victis! and two Jozef Wieniawski editions).",
+	"creator_death_years": {
+		"Hegendorph, Christoph (1500-1540)": 1540,
+		"Klemens V (papież ; 1265-1314) Autor": 1314,
+		"Mierzyński, Antoni Julian (1829-1907)": 1907,
+		"Gregorowicz, Karol (1819-1869) Autor": 1869,
+		"Las Cases, Emmanuel de (1766-1842) Autor": 1842,
+		"Stachowicz, Michał (1768-1825)": 1825,
+		"Ziarnko, Jan (ca 1575-ca 1630)": 1630,
+		"Wierix, Johannes (1549-ok. 1620) Rytownik": 1620,
+		"Falck, Jeremiasz (ca 1610-1677). Rytownik": 1677,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Sowiński, Wojciech (1805-1880)": 1880,
+		"Wieniawski, Józef (1837-1912)": 1912
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Christoph Hegendorph - De instituenda vita et moribus corrigendis iuventutis title page (Hagenau Johann Setzer 1529, Polona SD Z.A.8 adl.)",
+			"description_en": "1529 Hagenau 5.1-megapixel Renaissance humanist title page of \"De instituenda vita et moribus corrigendis iuventutis paraeneses\" by German humanist Christoph Hegendorph (1500–1540), printed by Johann Setzer; National Library of Poland.",
+			"categories": [
+				"1529 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"date_override": "1529"
+		},
+		{
+			"seq": 2,
+			"stem": "Pope Clement V - Constitutiones cum apparatu Ioannis Andreae 34 MP red-and-black incunabulum (Venice Andreas de Bonetis 1486, Polona SD Inc.F.1527 adl.)",
+			"description_en": "1486 Venice 33.8-megapixel red-and-black glossed canon-law incunabulum opening leaf of Pope Clement V's (1265–1314) \"Constitutiones\" with the commentary of Giovanni d'Andrea, printed by Andreas de Bonetis on 13 June 1486; National Library of Poland.",
+			"categories": [
+				"1486 books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1486-06-13"
+		},
+		{
+			"seq": 3,
+			"stem": "Antoni Julian Mierzynski - De vita moribus scriptisque latinis Sebastiani Fabiani Acerni title page (Berlin G. Schade 1857, Polona 232.150)",
+			"description_en": "1857 Berlin 8.2-megapixel Latin biographical monograph title page of \"De vita, moribus, scriptisque latinis Sebastiani Fabiani Acerni\" (on Polish Renaissance poet Sebastian Fabian Klonowic) by philologist Antoni Julian Mierzyński (1829–1907), printed by G. Schade; National Library of Poland.",
+			"categories": [
+				"1857 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1857"
+		},
+		{
+			"seq": 4,
+			"stem": "Pseudo-Bernard of Clairvaux - Meditationes de interiori homine 31 MP incunabulum leaf (Augsburg Anton Sorg 1475-1476, Polona BJ St. Dr. Inc. 107)",
+			"description_en": "1475–1476 Augsburg 31.2-megapixel rubricated incunabulum opening leaf with red painted initial of \"Meditationes de interiori homine\" (Pseudo-Bernard of Clairvaux), printed by Anton Sorg; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1470s books",
+				"Latin-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Pseudo-Bernard of Clairvaux (medieval Latin treatise)",
+			"date_override": "1475–1476",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Aleksander Zakrzewski - Plan Miasta Stolecznego Warszawy 1822 134 MP calligraphic title sheet (Warsaw 1822, Polona ZZK 1 058)",
+			"description_en": "1822 Warsaw 134.3-megapixel calligraphic engraved map title sheet \"Plan Miasta Stołecznego Warszawy\" issued by the Polish Corps of Military Engineers and engraved by Aleksander Zakrzewski (1799–1866); National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1822 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Korpus Inżynierów Wojskowych; engr. Aleksander Zakrzewski (1799–1866)",
+			"date_override": "1822",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Karol Gregorowicz - Plan miasta stolecznego Warszawy pod wzgledem topograficzno-hygienicznym 144 MP map (Warsaw 1862, Polona ZZK 4 933)",
+			"description_en": "1862 Warsaw 144.4-megapixel lithographed sanitary and urban planning map \"Plan miasta stołecznego Warszawy : pod względem topograficzno-hygienicznym\" by Polish physician and publicist Karol Gregorowicz (1819–1869), drawn by Kietliński; National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1862 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 8,
+			"stem": "Plan obozu pod Warszawa 127 MP Polish military camp topographic map (Warsaw 1829, Polona ZZK 14 165)",
+			"description_en": "1829 Warsaw 127.4-megapixel engraved military topographic map of the Polish army encampment near Warsaw (Powązki / Marymont / Bielany), published by the General Quartermaster Corps (Kwatermistrzostwo Generalne Wojska Polskiego); National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1829 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1829",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Emmanuel de Las Cases - Atlas historique genealogique chronologique et geographique 64 MP title page (Brussels P. J. De Mat 1827, Polona Lublin A.72)",
+			"description_en": "1827 Brussels 63.7-megapixel historical atlas title page of \"Atlas historique, généalogique, chronologique et géographique de A. Le Sage (comte de Las Cases)\" by Emmanuel de Las Cases (1766–1842), updated by François-Joseph-Ferdinand Marchal and published by Pierre-Joseph De Mat; Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"1827 books",
+				"French-language books"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 10,
+			"stem": "Freistaedter Kreis 118 MP Silesian county map Kozuchow district (Breslau F. E. C. Leuckart 1825-1835, Polona ZZK 5 701)",
+			"description_en": "1825–1835 Breslau (Wrocław) 118.4-megapixel lithographed Lower Silesian county map \"Freistaedter Kreis\" (Kożuchów / Freystadt district), drawn by J. B. R. Wiesner, printed by Johann David Grüson, and published by F. E. C. Leuckart; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1830s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Bolkenhainer-Kreis 116 MP Silesian county map Bolkow district (Breslau F. E. C. Leuckart 1825-1835, Polona ZZK 5 698)",
+			"description_en": "1825–1835 Breslau (Wrocław) 115.5-megapixel lithographed Lower Silesian county map \"Bolkenhainer-Kreis\" (Bolków / Bolkenhain district), drawn by J. B. R. Wiesner and published by F. E. C. Leuckart; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1830s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Michal Stachowicz - Coffin of Tadeusz Kosciuszko at Wawel Cathedral wash drawing (Krakow 1819, Polona R.384/I)",
+			"description_en": "1819 6.0-megapixel monochrome ink-and-wash documentary drawing depicting the coffin of Polish-American national hero Tadeusz Kościuszko (entombed at Wawel Cathedral in 1818) by Michał Stachowicz (1768–1825); National Library of Poland.",
+			"categories": [
+				"Michał Stachowicz",
+				"Tadeusz Kościuszko",
+				"19th-century drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 15,
+			"stem": "Jan Ziarnko - Rebuilding the walls of Jerusalem illustration to the Book of Nehemiah 19 MP etching (Paris 1620, Polona G.27746)",
+			"description_en": "1620 18.9-megapixel biblical etching illustrating the rebuilding of the walls of Jerusalem from the Book of Nehemiah by Polish-French master printmaker Jan Ziarnko (ca. 1575–ca. 1630); National Library of Poland.",
+			"categories": [
+				"Jan Ziarnko",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"date_override": "1620"
+		},
+		{
+			"seq": 16,
+			"stem": "Johannes Wierix after Bernardino Passeri - The Last Supper 41 MP Flemish engraving (Antwerp 1593, Polona G.67844/I)",
+			"description_en": "1593 40.6-megapixel Flemish Renaissance copperplate engraving depicting the Last Supper by Johannes Wierix (1549–ca. 1620) after Bernardino Passeri (1540–1590); National Library of Poland.",
+			"categories": [
+				"Johannes Wierix",
+				"16th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1593"
+		},
+		{
+			"seq": 17,
+			"stem": "Jeremiasz Falck after Frans Denys - Portrait of jurist Christian Woldenberg 72 MP engraving (1657, Polona G.29048/I)",
+			"description_en": "1657 71.7-megapixel Baroque copperplate portrait engraving of Rostock jurist Christian Woldenberg (1621–1674) by Jeremiasz Falck (ca. 1610–1677) after Frans Denys (ca. 1610–1670); National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1657"
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczynski - Portrait of General Casimir Pulaski engraving (Paris 1831, Polona G.13959/AFG.21/III)",
+			"description_en": "1831 Paris 11.6-megapixel engraved portrait \"Kasimir Pulaski chef intrépide des Polonais dans la confédération de Bar\" of General Kazimierz Pułaski (1745–1779) by Antoni Oleszczyński (1794–1879), printed by Dien; National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Kazimierz Pułaski",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 20,
+			"stem": "Zygmunt Vogel after Julian Ursyn Niemcewicz - Residence of Julian Ursyn Niemcewicz in America etching (1802-1807, Polona G.2288)",
+			"description_en": "1802–1807 5.1-megapixel landscape etching \"Mieszkanie Juljana Niemcewicza w Ameryce\" depicting Polish writer Julian Ursyn Niemcewicz's (1758–1841) home in Elizabethtown, New Jersey, by Zygmunt Vogel (1764–1826) after Niemcewicz's drawing; National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Julian Ursyn Niemcewicz",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"date_override": "1802–1807"
+		},
+		{
+			"seq": 21,
+			"stem": "Kloch and Dutkiewicz - Portrait of Countess Aniela Zamoyska nee Potocka 27 MP photograph (Warsaw ca. 1868, Polona F.105743/W)",
+			"description_en": "Circa 1868 Warsaw 26.9-megapixel studio carte-de-visite albumen profile portrait of Countess Aniela Zamoyska (née Potocka) by Kloch & Dutkiewicz, confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1868",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite seated portrait of a gentleman 14 MP photograph (Warsaw 1860-1869, Polona F.29915/W)",
+			"description_en": "1860–1869 Warsaw 13.7-megapixel studio carte-de-visite albumen seated portrait of a gentleman holding a top hat by Kloch & Dutkiewicz, confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "1860–1869",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite portrait of Count Jan Zamoyski 18 MP photograph (Warsaw ca. 1870, Polona F.2424/W)",
+			"description_en": "Circa 1870 Warsaw 18.4-megapixel studio carte-de-visite albumen vignette portrait of Count Jan Zamoyski by Kloch & Dutkiewicz, confirmed by studio backmark and period inscription on verso; National Library of Poland.",
+			"categories": [
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite vignette portrait of opera tenor Daniel Filleborn 16 MP photograph (Warsaw ca. 1865, Polona F.40757/W)",
+			"description_en": "Circa 1865 Warsaw 16.2-megapixel studio carte-de-visite albumen vignette portrait of Polish opera tenor Daniel Filleborn (1841–1904) by Kloch & Dutkiewicz, confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1865",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Neurdein Freres - Chateau de Pierrefonds Salle des Preux interior 29 MP albumen photograph (Paris ca. 1885, Polona F.73021/IV)",
+			"description_en": "Circa 1885 28.8-megapixel archival albumen architectural photograph \"Château de Pierrefonds, la salle des Preux\" showing Eugène Viollet-le-Duc's restored ceremonial hall by Neurdein Frères (Étienne Neurdein, 1832–1918, and Louis-Antonin Neurdein, 1846–1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Salle des Preuses of the Château de Pierrefonds",
+				"Albumen prints",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"author_override": "Neurdein Frères (Étienne Neurdein, 1832–1918; Louis-Antonin Neurdein, 1846–1914)",
+			"date_override": "ca. 1885",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite portrait of Ludwika Fudakowska nee Sariusz-Bielska (Warsaw ca. 1873, Polona F.114039)",
+			"description_en": "Circa 1873 Warsaw 5.6-megapixel studio carte-de-visite albumen portrait of Ludwika Fudakowska (née Sariusz-Bielska) by Kloch & Dutkiewicz, confirmed by studio backmark and handwritten dedication on verso; National Library of Poland.",
+			"categories": [
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1873",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 4 No. 83 illustrated weekly front page (Warsaw S. Lewental 30 January 1867, Polona P.35004 A)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 4, No. 83 (30 January 1867), featuring a Warsaw architectural woodcut, published by Salomon Lewental (1839–1902); 14.1-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1867-01-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Wojciech Sowinski - La berceuse Op. 73 22 MP piano score (Berlin Bote und Bock ca. 1865, Polona Mus.III.160.984)",
+			"description_en": "Circa 1865 Berlin 22.0-megapixel engraved piano score opening page of \"La berceuse, op. 73\" by Polish composer Wojciech Sowiński (Albert Sowiński, 1805–1880), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Wojciech Sowiński",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Wojciech Sowinski - Mazepa Op. 75 full orchestral score opening page (Paris E. Challiot ante 1857, Polona Mus.III.65.948 Cim.)",
+			"description_en": "Before 1857 Paris 13.2-megapixel engraved orchestral score opening page of \"Mazepa : orchestre complet, op. 75\" by Wojciech Sowiński (1805–1880), published by E. Challiot; National Library of Poland.",
+			"categories": [
+				"Wojciech Sowiński",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1856"
+		},
+		{
+			"seq": 31,
+			"stem": "Wojciech Sowinski - Vae victis spiew tulaczy illustrated allegorical title page (Paris E. et A. Girod 1879, Polona Mus.III.72.725 Cim.)",
+			"description_en": "1879 Paris 13.9-megapixel illustrated lithographed allegorical title page of \"Vae victis! : śpiew tułaczy : dzieło ostatnie\" by Wojciech Sowiński (1805–1880) to poetry by Krystyn Ostrowski (1811–1882), dedicated to Seweryna Duchińska and published by E. & A. Girod; National Library of Poland.",
+			"categories": [
+				"Wojciech Sowiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 32,
+			"stem": "Wojciech Sowinski - La Varsovienne vocal-piano score (ca. 1850, Polona Mus.II.22.393)",
+			"description_en": "Circa 1850 5.6-megapixel engraved vocal-piano score of \"La Varsovienne\" arranged by Wojciech Sowiński (1805–1880) with French lyrics by Casimir Delavigne (1793–1843) and Polish translation by Bruno Kiciński (1794–1844); National Library of Poland.",
+			"categories": [
+				"Wojciech Sowiński",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Wojciech Sowinski - Saint Adalbert Martyr oratorio Op. 66 title page (Paris Brandus ca. 1850, Polona Mus.II.19.197 Cim.)",
+			"description_en": "Circa 1850 Paris 6.9-megapixel lithographed vocal-score title page of the three-part oratorio \"St. Adalbert martyr, op. 66\" by Wojciech Sowiński (1805–1880) to a French libretto by Count Krystyn Ostrowski (1811–1882), published by Brandus & Cie; National Library of Poland.",
+			"categories": [
+				"Wojciech Sowiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Wieniawski - Valse de concert Op. 3 Berlin and Posen floral title page (Berlin Bote und Bock ca. 1880, Polona Mus.III.72.464)",
+			"description_en": "Circa 1880 Berlin and Poznań 12.9-megapixel floral lithographed title page of \"Valse de concert pour le piano, op. 3\" by Józef Wieniawski (1837–1912), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Wieniawski - Deuxieme Tarantelle Op. 35 title page (Leipzig Fr. Kistner ca. 1875, Polona BJ Muz. 8593 III)",
+			"description_en": "Circa 1875 Leipzig 15.8-megapixel lithographed sheet music title page of \"Deuxième Tarantelle pour piano, op. 35\" by Józef Wieniawski (1837–1912), dedicated to Annetta Essipoff and published by Fr. Kistner; Jagiellonian Library.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1875"
+		}
+	]
+}
