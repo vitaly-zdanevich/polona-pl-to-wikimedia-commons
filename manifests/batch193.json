@@ -1,0 +1,403 @@
+{
+	"batch": 193,
+	"summary_title": "Add Polona Batch 193 manifest and receipts",
+	"summary_body": "Adds 30 curated full-resolution public-domain scans from Polona.pl: five 1507-1532 Renaissance prints highlighted by 1512 Krakow Florian Ungler 37 MP hand-colored woodcut double spread of Stanislaw Zaborowski's Contra malos divites et usurarios tractatus, 1517 Krakow Jan Haller first edition of Maciej z Miechowa's Tractatus de duabus Sarmatiis (7x higher res than existing Commons file), 1532 Krakow Hieronim Wietor 33 MP royal Polish Eagle Statuta inclyti Regni Poloniae (Czartoryski Library), 1522 Mainz Johann Schoffer Plutarch Opuscula, and 1507 Cologne Quentell Peter of Ravenna Sermones (Franciscan Library), seven 40-170 MP historic maps highlighted by 170 MP 1863 Herrschaft Janow, 150 MP 1862 Teofil Zebrawski spa map of Galicia & Bukovina, 129 MP 1776 Breslau reprint of Martin Helwig's 1561 map of Silesia, 107 MP 1863 Revier Sklo, 57 MP & 56 MP 1809 Battle of Marengo Maps 3 & 4, and 40 MP 1833 Berlin Deutschland overview, six 1784-1864 engravings (30 MP Daniel Chodowiecki Lady Jane Grey, 26 MP Queen Christina of Sweden converting to Catholicism, three Chodowiecki literary plates, 15 MP 1864 Antoni Oleszczynski portrait of Franciszek Henryk Duchinski), five verso-verified 1869-1887 Jan Mieczkowski Warsaw portraits highlighted by Helena Modrzejewska as Ophelia in Hamlet, two 1868-1873 Wikidata-linked Klosy issues, and five 1805-1881 scores (1805 Elsner, 1825 Warsaw Polish Barber of Seville & 1822 Berlin Otello by Rossini, 1839 Burgmuller after Bellini, 1881 Dobrzynski Op. 3).",
+	"creator_death_years": {
+		"Zaborowski, Stanisław (ca 1470-1530)": 1530,
+		"Maciej z Miechowa (ok. 1457-1523) Autor": 1523,
+		"Plutarch (ok. 45-po 120)": 120,
+		"Petrus Ravennas": 1508,
+		"Helwig, Martin (1516-1574)": 1574,
+		"Żebrawski, Teofil (1800-1887). Autor": 1887,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Elsner, Józef (1769-1854)": 1854,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Burgmüller, Friedrich (1806-1874). Kompozytor": 1874,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanislaw Zaborowski - Contra malos divites et usurarios tractatus 37 MP hand-colored woodcut spread (Krakow Florian Ungler 1512, Polona SD XVI.Qu.133)",
+			"description_en": "1512 Kraków 37.4-megapixel double-page opening with hand-colored woodcut title illustration of \"Contra malos divites et usurarios tractatus\" by Polish jurist Stanisław Zaborowski (ca. 1470–1530), printed by Florian Ungler on 10 April 1512; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"1512 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1512-04-10"
+		},
+		{
+			"seq": 3,
+			"stem": "Maciej z Miechowa - Tractatus de duabus Sarmatiis first edition woodcut title page (Krakow Jan Haller 1517, Polona SD XVI.Qu.701)",
+			"description_en": "1517 Kraków 9.2-megapixel first-edition Renaissance woodcut title page of \"Tractatus de duabus Sarmatiis Asiana et Europiana et de contentis in eis\" by Polish historian and geographer Maciej z Miechowa (Miechowita, ca. 1457–1523), printed by Jan Haller on 31 October 1517; National Library of Poland.",
+			"categories": [
+				"Maciej Miechowita",
+				"16th-century books",
+				"1517 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1517-10-31"
+		},
+		{
+			"seq": 5,
+			"stem": "Plutarch - Opuscula quaedam longe utilissima Renaissance woodcut title page (Mainz Johann Schoffer 1522, Polona SD XVI.O.6217)",
+			"description_en": "1522 Mainz 12.2-megapixel Renaissance architectural woodcut title page of \"Plutarchi Chaeronei Opuscula quaedam longe utilissima\" translated by Raffaele and Giovanni Regio, Niccolò Sagundino, and Guarino Veronese, printed by Johann Schöffer in March 1522; National Library of Poland.",
+			"categories": [
+				"Plutarch",
+				"16th-century books",
+				"1522 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1522-03"
+		},
+		{
+			"seq": 6,
+			"stem": "Statuta inclyti Regni Poloniae royal Polish Eagle 33 MP woodcut title page (Krakow Hieronim Wietor 1532, Polona Czartoryski 23 III Cim)",
+			"description_en": "1532 Kraków 32.6-megapixel Renaissance title page featuring the crowned Polish White Eagle with King Sigismund I's monogram \"S\" of \"Statuta inclyti Regni Poloniae: recens recognita et emendata\", printed by Hieronim Wietor; Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"Sigismund I of Poland",
+				"16th-century books",
+				"1532 books",
+				"Latin-language books",
+				"Books from Poland",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1532",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Peter of Ravenna - Sermones extraordinarii et pulcherrimi 24 MP spread with exlibris (Cologne Quentell 1507, Polona Franciscan Inc.36.II adl.)",
+			"description_en": "1507 Cologne 23.6-megapixel double-page spread with rubricated title page and monastic ex-libris of \"Sermones extraordinarii et pulcherrimi\" by Italian jurist and scholar Peter of Ravenna (Petrus Ravennas, ca. 1448–1508), printed by the heirs of Heinrich Quentell on 13 February 1507; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"16th-century books",
+				"1507 books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Peter of Ravenna (ca. 1448–1508)",
+			"date_override": "1507-02-13"
+		},
+		{
+			"seq": 8,
+			"stem": "Tableau der Karte von Deutschland 40 MP lithographed overview index map (Berlin 1833, Polona ZZK 10 155)",
+			"description_en": "1833 Berlin 40.4-megapixel lithographed cartographic overview and sheet-index map \"Tableau der Karte von Deutschland\" compiled by Kurts (d. 1845) at the Königliches Lithographisches Institut; National Library of Poland.",
+			"categories": [
+				"Old maps of Germany",
+				"1833 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1833",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Martin Helwig - Erste Land-Charte vom Hertzogthum Schlesien 1776 Breslau 129 MP woodcut reprint (Polona ZZK 1 620/1-4)",
+			"description_en": "1776 Breslau (Wrocław) 129.3-megapixel south-oriented woodcut reprint of \"M. Martin Helwigs Erste Land-Charte vom Hertzogthum Schlesien\" (originally 1561 by Martin Helwig, 1516–1574), printed by Friedrich Siegmund Graß; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1776 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 10,
+			"stem": "Uibersichts Karte der Herrschaft Janow 170 MP hand-colored estate and forest map (Janow 1863, Polona ZZK 2 058)",
+			"description_en": "1863 169.6-megapixel hand-colored lithographed estate and forestry overview map \"Uibersichts Karte der Herrschaft Janow\" (Janów / Ivano-Frankove in eastern Galicia); National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Ukraine",
+				"1863 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Schlacht von Marengo Karte 3 Battle of Marengo 57 MP engraved tactical map (1809, Polona ZZK 19 115)",
+			"description_en": "1809 56.6-megapixel hand-colored engraved Napoleonic military tactical map \"Schlacht von Marengo. Karte 3\" depicting troop movements during the Battle of Marengo (14 June 1800); National Library of Poland.",
+			"categories": [
+				"Battle of Marengo",
+				"Old maps of Italy",
+				"1809 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1809",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Schlacht von Marengo Karte 4 Battle of Marengo 56 MP engraved tactical map (1809, Polona ZZK 19 114)",
+			"description_en": "1809 55.7-megapixel hand-colored engraved Napoleonic military tactical map \"Schlacht von Marengo. Karte 4\" depicting the decisive phase of the Battle of Marengo (14 June 1800); National Library of Poland.",
+			"categories": [
+				"Battle of Marengo",
+				"Old maps of Italy",
+				"1809 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1809",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Teofil Zebrawski - Mappa zdrojowisk lekarskich w Galicyi i Bukowinie 150 MP spa map (Krakow 1862, Polona ZZK 527)",
+			"description_en": "1862 Kraków 150.0-megapixel lithographed thematic map \"Mappa zdrojowisk lekarskich w Galicyi i Bukowinie\" (Map of medicinal mineral spas in Galicia and Bukovina) by Polish mathematician and cartographer Teofil Żebrawski (1800–1887), published by the Kraków Scientific Society; National Library of Poland.",
+			"categories": [
+				"Teofil Żebrawski",
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Bukovina",
+				"1862 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 15,
+			"stem": "Uibersichts-Karte des Revieres Sklo 107 MP hand-colored forest district map (Sklo 1863, Polona ZZK 1 997)",
+			"description_en": "1863 106.8-megapixel hand-colored forestry overview map \"Uibersichts-Karte des Revieres Sklo\" (Szkło / Shklo near Yavoriv in Galicia); National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Ukraine",
+				"1863 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Liebe nach der Mode comedy illustration Wie versagt etching (1784, Polona G.1108/Sz.)",
+			"description_en": "1784 10.0-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Christoph Friedrich Bretzner's comedy \"Liebe nach der Mode\" (\"Wie? Versagt? Versagt?\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1784 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski - Portrait of Franciszek Henryk Duchinski de Kiew 15 MP engraving (1864, Polona G.7360)",
+			"description_en": "1864 15.1-megapixel engraved portrait \"Historiographe F. H. Duchinski de Kiew\" of Polish ethnographer and historian Franciszek Henryk Duchiński (1816–1893) by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Franciszek Duchiński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Cecilia by Fanny Burney illustration Elle nous quitte etching (1787, Polona G.1396/Sz.)",
+			"description_en": "1787 8.6-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Fanny Burney's novel \"Cecilia\" (\"Elle nous quitte, elle dont l'âme a encore toute sa pureté\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Queen Christina of Sweden embracing Catholicism 26 MP etching (1790, Polona G.997/Sz.)",
+			"description_en": "1790 26.3-megapixel historical etching \"Die Königinn Christine nimt die katholische Religion an / La reine Christine embrasse la religion catholique\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Christina of Sweden",
+				"18th-century etchings",
+				"1790 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Cecilia by Fanny Burney illustration Mortimer Delville etching (1787, Polona G.1160/Sz.)",
+			"description_en": "1787 12.7-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Fanny Burney's novel \"Cecilia\" (\"Mr Mortimer Delville a su se procurer la meilleure place\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Lady Jane Grey offered the crown and sceptre 30 MP etching (1793, Polona G.938/Sz.)",
+			"description_en": "1793 30.2-megapixel historical etching \"Der Lady Johann Gray werden Krone und Scepter dargereicht / On présente à Lady Gray la couronne et le sceptre\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Lady Jane Grey",
+				"18th-century etchings",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Ophelia in Shakespeare Hamlet carte-de-visite (Warsaw 1871, Polona F.588)",
+			"description_en": "1871 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Polish actress Helena Modrzejewska (Helena Modjeska, 1840–1909) as Ophelia in William Shakespeare's \"Hamlet\" by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Maria Kwiecinska (Warsaw 1869, Polona F.526)",
+			"description_en": "1869 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Maria Kwiecińska by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 28,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of unidentified woman dated 1887 (Warsaw 1887, Polona F.472)",
+			"description_en": "1887 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of a woman by Jan Mieczkowski (1830–1889), inscribed and dated 26 February 1887 on the backmarked verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1887-02-26"
+		},
+		{
+			"seq": 29,
+			"stem": "Jan Mieczkowski - Carte-de-visite oval portrait of Edward Wolski (Warsaw ca. 1880, Polona F.466)",
+			"description_en": "Circa 1880 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Edward Wolski by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of uniformed officer relative of Franciszek Sedlaczek (Warsaw ca. 1880, Polona F.119109/W)",
+			"description_en": "Circa 1880 Warsaw 4.2-megapixel studio carte-de-visite albumen portrait of a uniformed officer (relative of Franciszek Sedlaczek) by Jan Mieczkowski (1830–1889), dated 1880 on the backmarked verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 7 No. 179 illustrated weekly front page (Warsaw S. Lewental 3 December 1868, Polona mf.)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 7, No. 179 (3 December 1868), published in Warsaw by Salomon Lewental (1839–1902); 21.7-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1868-12-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 17 No. 428 illustrated weekly front page with alpine lake woodcut (Warsaw S. Lewental 11 September 1873, Polona mf.)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 17, No. 428 (11 September 1873), featuring a mountain lake landscape woodcut, published in Warsaw by Salomon Lewental (1839–1902); 20.0-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1873-09-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Elsner - Piosneczka Gawronka from Siedem razy jeden title page (Warsaw Elsner 1805, Polona Mus.II.18.505/5 Cim.)",
+			"description_en": "1805 Warsaw 11.3-megapixel engraved sheet music title page of \"Piosneczka Gawronka : Mój tatulo mawiał sobie\" from the comic opera \"Siedem razy jeden\" by Józef Elsner (1769–1854) to lyrics by Ludwik Adam Dmuszewski (1777–1847), published by the composer; National Library of Poland.",
+			"categories": [
+				"Józef Elsner",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1805"
+		},
+		{
+			"seq": 34,
+			"stem": "Gioachino Rossini - Cerulik Sewilski Barber of Seville Cavatina 27 MP Warsaw title page (Warsaw A. Brzezina 1825, Polona Mus.III.127.978 Cim.)",
+			"description_en": "1825 Warsaw 26.9-megapixel engraved Polish sheet music title page of \"Cérulik Sewilski\" (The Barber of Seville) Cavatina for pianoforte by Gioachino Rossini (1792–1868), published by Antoni Brzezina; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Il barbiere di Siviglia (Rossini)",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 35,
+			"stem": "Gioachino Rossini - Ouverture aus der Oper Othello four-hand piano title page (Berlin Schlesinger 1821-1822, Polona Mus.II.24.565 Cim.)",
+			"description_en": "1821–1822 Berlin 21.7-megapixel engraved sheet music title page of \"Ouverture aus der Oper Othello\" by Gioachino Rossini (1792–1868), arranged for four-hand pianoforte by Karl Klage (1788–1850), published by Schlesingersche Buch- und Musikhandlung; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1821–1822"
+		},
+		{
+			"seq": 36,
+			"stem": "Friedrich Burgmuller after Vincenzo Bellini - Delices de l'Opera Italien title page (Leipzig Fr. Hofmeister 1839, Polona Mus.III.94.620)",
+			"description_en": "1839 Leipzig 20.0-megapixel engraved sheet music title page of \"Délices de l'Opéra Italien : Six mélodies gracieuses de Bellini pour le Piano\" arranged by Friedrich Burgmüller (1806–1874) after Vincenzo Bellini (1801–1835), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 38,
+			"stem": "Ignacy Feliks Dobrzynski - Impromptu and Polonaise Op. 3 piano score (Warsaw Echo Muzyczne 1881, Polona Mus.III.127.186/10 Cim.)",
+			"description_en": "1881 Warsaw 11.9-megapixel engraved first music page of \"Impromptu ; Polonez : op. 3\" by Polish Romantic composer Ignacy Feliks Dobrzyński (1807–1867), published by Echo Muzyczne; National Library of Poland.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1881"
+		}
+	]
+}
