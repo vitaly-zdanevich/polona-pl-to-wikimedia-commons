@@ -1,0 +1,263 @@
+{
+	"batch": 224,
+	"summary_title": "Add Polona Batch 224 manifest and receipts",
+	"summary_body": "Adds 21 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five landmark 1500-1570 prints (1500 Leipzig Melchior Lotter incunabulum Somnia Danielis, 1524 Wittenberg/Nuremberg woodcut-bordered Martin Luther Psalm 127 commentary addressed to Riga in Livonia, 1528 Basel Froben St. Augustine Opera Vol. IV edited by Erasmus, 1568 Krakow Andrzej Trzecieski Sylvarum Liber Primus, 1570 Venice Bernardo Giunta Nicolas de Hannappes), three 83-160 MP maps (160 MP 1874 Warsaw Karol Langie & Wladyslaw Walkiewicz Geological Map of Galicia and Lodomeria, 83 MP 1845 St. Petersburg Stepan Baranovsky world map, 83 MP 1808 Weimar F. W. Streit Kingdom of Westphalia), five 6-100 MP architectural drawings & prints (100 MP 1749 Bartolomeo Francesco Rastrelli Tsarskoye Selo Great Grotto cross-section, 60 MP Santa Maria Maggiore Rome, 28 MP 1860 Maurycy Dietrich Ignacy Komorowski monument, 23 MP 1837 Adolf Piwarski Adam Maksymilian Kitajewski portrait, F. C. Dietrich Lazienki Palace), verso-verified Jozef Sebald Krakow portrait (ca. 1894-1910), 1877 color Wedrowiec front page (Series 3 Vol. 1 No. 6), and six 1844-1873 Beethoven/Chopin/Dobrzynski/Popp/Marks scores.",
+	"creator_death_years": {
+		"Luter, Marcin (1483-1546)": 1546,
+		"Nicolas de Hannappes (ca 1225-1291)": 1291,
+		"Trzecieski, Andrzej (przed 1530-1584)": 1584,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Langie, Karol (1814-1889). Autor": 1889,
+		"Streit, Friedrich Wilhelm (1772-1839)": 1839,
+		"Piwarski, Adolf (1817-1870)": 1870,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Dietrich, Maurycy (1816-1887)": 1887,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Sebald, Józef (1853-1931)": 1931,
+		"Beethoven, Ludwig van (1770-1827) Kompozytor": 1827,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Dobrzyński, Bronisław": 1915,
+		"Popp, Wilhelm (1828-1903)": 1903
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Somnia Danielis Interpretationes somniorum Danielis prophete incunabulum title page (Leipzig Melchior Lotter 1500, Polona BJ St.Dr.Inc.275)",
+			"description_en": "1500 Leipzig 32.0-megapixel gothic incunabulum title page of \"Interpretationes somniorum Danielis prophete revelate ab angelo misso a deo\" (Somnia Danielis, Recensio II), printed by Melchior Lotter; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1500 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1500",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Martin Luther - Der Hundert und XXvij Psalmen ausgelegt an die Christen zu Rigen in Lifflandt woodcut title page (Wittenberg Nuremberg 1524, Polona BJ St.Dr.Cim.5850)",
+			"description_en": "1524 Wittenberg / Nuremberg 19.6-megapixel Renaissance woodcut-bordered title page of Martin Luther's (1483-1546) commentary on Psalm 127 addressed to the Christians of Riga in Livonia (\"Der Hundert und XXvij. Psalmen außgelegt, an die Christen zu Rigen, in Lifflandt, im Jar 1524\"), printed by Hieronymus Höltzel; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Works by Martin Luther",
+				"1524 books",
+				"German-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1524"
+		},
+		{
+			"seq": 3,
+			"stem": "Nicolas de Hannappes - Virtutum vitiorumque exempla title page (Venice Bernardo Giunta 1570, Polona BJ Bien.A.II.23)",
+			"description_en": "1570 Venice title page of \"Virtutum vitiorumque exempla, ex universae divinae scripturae promptuario desumpta\" by Dominican patriarch Nicolas de Hannappes (ca. 1225-1291), printed by Bernardo Giunta with the Giunta fleur-de-lis mark; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1570 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1570"
+		},
+		{
+			"seq": 4,
+			"stem": "Andrzej Trzecieski - Sylvarum Liber Primus heraldic title page (Krakow Stanislaw Szarfenberger 1568, Polona BJ St.Dr.Cim.4893)",
+			"description_en": "1568 Kraków 17.4-megapixel heraldic woodcut title page of \"Andreae Tricesii Equitis Poloni, Sylvarum Liber Primus\" by Polish Renaissance humanist and poet Andrzej Trzecieski (ca. 1530-1584), printed by Stanisław Szarfenberger; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Andrzej Trzecieski",
+				"1568 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1568"
+		},
+		{
+			"seq": 5,
+			"stem": "Augustine of Hippo edited by Erasmus of Rotterdam - Opera Tomus IV title page (Basel Officina Frobenii 1528, Polona Franciscan Library)",
+			"description_en": "1528 Basel 20.7-megapixel Renaissance title page of Volume IV of the works of Saint Augustine of Hippo (354-430), edited by Erasmus of Rotterdam (1467-1536), printed by the heirs of Johann Froben with the Froben caduceus printer's device; Franciscan Library.",
+			"categories": [
+				"Augustinus",
+				"1528 books",
+				"Latin-language books",
+				"Johannes Froben"
+			],
+			"date_override": "1528"
+		},
+		{
+			"seq": 7,
+			"stem": "Stepan Baranovsky - Kratkii geograficheskii atlas sovremennago mira double hemisphere world map (Saint Petersburg 1845, Polona ZZK 0.3 198)",
+			"description_en": "1845 Saint Petersburg 82.7-megapixel Russian-language double-hemisphere world map from \"Kratkii geograficheskii atlas sovremennago mira\" compiled by Stepan Ivanovich Baranovsky (1817-1890), published by Yu. A. Yungmeister; National Library of Poland.",
+			"categories": [
+				"1845 maps",
+				"Old maps of the world",
+				"National Library of Poland"
+			],
+			"date_override": "1845",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Karol Langie and Wladyslaw Walkiewicz - Mappa geologiczna Krolestwa Galicyi i Lodomeryi 160 MP geological map (Warsaw 1874, Polona ZZK 1 793)",
+			"description_en": "1874 Warsaw 160.4-megapixel hand-colored geological map of the Kingdom of Galicia and Lodomeria (\"Mappa geologiczna Królestwa Galicyi i Lodomeryi ze źródeł urzędowych\") by Karol Langie (1814-1889), engraved by Władysław Walkiewicz (1833-1900), published by Encyklopedya Rolnicza; National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"Old maps of Galicia (Central Europe)",
+				"1874 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Wilhelm Streit - Charte von dem Konigreiche Westphalen 83 MP map (Weimar Geographisches Institut 1808, Polona ZZK 9 166)",
+			"description_en": "1808 Weimar 82.7-megapixel hand-colored Napoleonic map of the Kingdom of Westphalia (\"Charte von dem Königreiche Westphalen nach seinen dermaligen Bestandtheilen\") by Friedrich Wilhelm Streit (1772-1839), published by Geographisches Institut Weimar; National Library of Poland.",
+			"categories": [
+				"Old maps of Westphalia",
+				"1808 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1808"
+		},
+		{
+			"seq": 13,
+			"stem": "Adolf Piwarski after Antoni Brodowski - Portrait of Adam Maksymilian Kitajewski 23 MP lithograph (Warsaw 1837, Polona G.33835)",
+			"description_en": "1837 23.0-megapixel lithograph portrait of Polish chemist and University of Warsaw professor Adam Maksymilian Kitajewski (1789-1837), lithographed by Adolf Piwarski (1817-1870) after Antoni Brodowski (1784-1832), printed at Litografia Bułakowskiego i Spółka; National Library of Poland.",
+			"categories": [
+				"1837 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 15,
+			"stem": "Bartolomeo Francesco Rastrelli - Profilo della Grande Grotta Tsarskoye Selo 100 MP architectural drawing (1749, Polona R.5309-WAF.88)",
+			"description_en": "1749 100.4-megapixel Baroque architectural section drawing of the Great Grotto Pavilion in the Old Garden at Tsarskoye Selo (\"Profilo della Grande Grota nel vechio Giardino di Sarchasello\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Catherine Park",
+				"National Library of Poland"
+			],
+			"date_override": "1749"
+		},
+		{
+			"seq": 16,
+			"stem": "Basilica di S. Maria Maggiore dalla parte della Tribuna 60 MP engraving (ca. 1850, Polona G.46136-I)",
+			"description_en": "Ca. 1850 59.6-megapixel Italian architectural engraving depicting the apse facade and Piazza dell'Esquilino of the Basilica of Santa Maria Maggiore in Rome (\"Basilica di S. Maria Maggiore dalla parte della Tribuna\"); National Library of Poland.",
+			"categories": [
+				"Santa Maria Maggiore (Rome) in art",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Maurycy Dietrich - Spiewakowi Kaliny rodacy Ignacy Komorowski monument 28 MP lithograph (Warsaw 1860, Polona G.50841-I)",
+			"description_en": "1860 Warsaw 27.9-megapixel commemorative lithograph of the Powązki Cemetery monument to Polish composer Ignacy Komorowski (1824-1857, composer of \"Kalina\"), inscribed \"Śpiewakowi Kaliny rodacy - Ignacemu Komorowskiemu 1858 r.\", by Maurycy Dietrich (1816-1887); National Library of Poland.",
+			"categories": [
+				"Ignacy Komorowski",
+				"1860 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 18,
+			"stem": "Friedrich Christoph Dietrich after Zygmunt Vogel - Widok palacu w Lazienkach Warsaw print (ca. 1835, Polona G.4266)",
+			"description_en": "Ca. 1835 Warsaw architectural view print of the Palace on the Isle in Łazienki Park (\"Widok pałacu w Łazienkach\") engraved by Friedrich Christoph Dietrich (1779-1847) after Zygmunt Vogel (1764-1826); National Library of Poland.",
+			"categories": [
+				"Palace on the Water",
+				"Fryderyk Krzysztof Dietrich",
+				"Zygmunt Vogel",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1835"
+		},
+		{
+			"seq": 24,
+			"stem": "Jozef Sebald - Profile portrait of Countess Maria Badeni photograph (Krakow ca. 1894-1910, Polona F.72790)",
+			"description_en": "Ca. 1894-1910 Kraków profile studio portrait photograph attributed to Countess Maria Badeni, by Kraków photographer Józef Sebald (1853-1931), imprinted J. Sebald Kraków on recto and Zakład Fotograficzny J. Sebalda następca W. Rzewuskiego on verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Józef Sebald",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1894-1910"
+		},
+		{
+			"seq": 27,
+			"stem": "Wedrowiec Series 3 Vol. 1 No. 6 8 February 1877 front page (Warsaw Jozef Unger 1877, Polona P.35011 A-1877-6)",
+			"description_en": "8 February 1877 Warsaw 13.3-megapixel front page of the illustrated weekly \"Wędrowiec\" (Series 3, Vol. 1, No. 6, overall No. 736), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1877 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1877-02-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Ludwig van Beethoven arranged by Carl Czerny - Collection complete des Sinfonies No. 5 Op. 67 title page (Leipzig F. Kistner ca. 1850, Polona Mus.III.96.233)",
+			"description_en": "Ca. 1850 Leipzig 23.5-megapixel oblong sheet music title page of Ludwig van Beethoven's Symphony No. 5 in C minor, Op. 67, arranged for piano four hands by Carl Czerny (1791-1857), published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Symphony No. 5 (Beethoven)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 30,
+			"stem": "Frederic Chopin arranged by Ernst David Wagner - Chant polonais Zyczenie Op. 74 No. 1 title page (Berlin Schlesinger 1861-1862, Polona Mus.III.145.097)",
+			"description_en": "1861-1862 Berlin 14.4-megapixel sheet music title page of Frédéric Chopin's \"Chant polonais: Życzenie (Mädchen's Wunsch)\", Op. 74 No. 1, simplified for piano by Ernst David Wagner (1806-1883), published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1861-1862"
+		},
+		{
+			"seq": 31,
+			"stem": "Bronislaw Dobrzynski - Wanda polka pour piano ornamental title page (Warsaw M. Glucksberg ca. 1873, Polona Mus.III.143.354)",
+			"description_en": "Ca. 1873 Warsaw 23.7-megapixel ornamental lithographed sheet music title page of \"Wanda polka pour piano\" by Polish composer Bronisław Dobrzyński (1837-1915), published by M. Glücksberg; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 32,
+			"stem": "Wilhelm Popp as H. Alberti - Le petit artiste Der kleine Virtuose Op. 26 No. 2 title page (Hamburg A. Cranz 1860-1867, Polona Mus.III.79.339-2)",
+			"description_en": "1860-1867 Hamburg 11.8-megapixel illustrated sheet music title page of \"Le petit artiste / Der kleine Virtuose\", Op. 26 No. 2 (on opera themes by Giuseppe Verdi), by Wilhelm Popp (1828-1903, as H. Alberti), published by Aug. Cranz; National Library of Poland.",
+			"categories": [
+				"Wilhelm Popp (composer)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 33,
+			"stem": "G. W. Marks - Trois fantaisies a quatre mains sur Donizetti Lucia di Lammermoor Op. 96 No. 1 title page (Leipzig F. Hofmeister 1844, Polona Mus.III.144.542)",
+			"description_en": "1844 Leipzig 30.3-megapixel rose-ink lithographed rococo title page of \"Trois fantaisies à quatre mains\" (Op. 96, No. 1 on Gaetano Donizetti's \"Lucia di Lammermoor\") published under the pseudonym G. W. Marks by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Lucia di Lammermoor",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1844",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Wilhelm Popp as H. Alberti - Le petit artiste Op. 26 No. 17 Romeo et Julie de Bellini sheet music (Moscow P. Jurgenson 1872, Polona Mus.III.93.633)",
+			"description_en": "1872 Moscow 17.1-megapixel engraved first page of \"Le petit artiste\", Op. 26 No. 17 (easy piano fantasy on Vincenzo Bellini's \"I Capuleti e i Montecchi / Roméo et Julie\") by Wilhelm Popp (1828-1903, as H. Alberti), published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"Wilhelm Popp (composer)",
+				"I Capuleti e i Montecchi",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		}
+	]
+}
