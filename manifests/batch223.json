@@ -1,0 +1,382 @@
+{
+	"batch": 223,
+	"summary_title": "Add Polona Batch 223 manifest and receipts",
+	"summary_body": "Adds 31 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four landmark 1498-1593 prints at Jagiellonian Library (42 MP 1498/1500 Venice incunabulum Eusebius De evangelica praeparatione, 1558 Basel Philo Judaeus, 1565 Krakow Mikolaj Rej Apocalypsis, 1593 Krakow Szymon Szymonowic Ioel Propheta), seven 47-190 MP maps (190 MP C. F. Weiland Europe, 122 MP 1823 Georges de Chambray Napoleon's Russian campaign atlas, 119 MP 1813 Prague Kingdom of Bavaria, 72 MP 1832 General Dembinski's 1831 Lithuanian campaign, 61 MP 1840 Andriveau-Goujon Africa, 57 MP Carl Flemming Kreis Bromberg, 47 MP 1860 Karl von Spruner Europe), five 6-158 MP architectural drawings & prints (158 MP 1754 Bartolomeo Francesco Rastrelli Smolny Convent chapel altar drawing, 48 MP 1837 Adolf Piwarski Fryderyk Skarbek 8x upgrade, F. C. & A. F. Dietrich, ca. 1750 College Mazarin Paris), six archival photographs (110 MP & 107 MP Carlo Naya Venetian art reproductions, 38 MP 1888 Ignacy Krieger St. Catherine triptych, Konrad Brandel Adamowski family, Fritz Luckhardt Marie Geistinger), three 1866-1873 color Klosy front pages (Vol. 2 No. 35, Vol. 9 No. 232, Vol. 16 No. 410), and six 1838-1880 scores (Liszt/Schubert, Sydney Smith, Wilhelm Popp, Rossini/Herz, Jozef Wieniawski, Stanislaw Moniuszko).",
+	"creator_death_years": {
+		"Girolamo BologniEuzebiusz z Cezarei (263?-339)": 339,
+		"Rej, Mikołaj (1505-1569)": 1569,
+		"Szymonowic, Szymon (1558-1629)": 1629,
+		"Philo Judaeus (około 15 p.n.e.-około 50)": 50,
+		"Spruner, Karl von (1803-1892). Autor": 1892,
+		"Chambray, Georges de (1783-1848). Autor": 1848,
+		"Weiland, Carl Ferdinand (1782-1847)": 1847,
+		"Piwarski, Adolf (1817-1870)": 1870,
+		"Dietrich, Friedrich Christoph (1779-1847). Rytownik": 1847,
+		"Dietrich, Adolf Fryderyk (1817-1860)": 1860,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Naya, Carlo (1816-1882). Fotografie": 1882,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Luckhardt, Fritz (1843-1894). Fotografie": 1894,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Smith, Sydney (1839-1889) Kompozytor": 1889,
+		"Popp, Wilhelm (1828-1903)": 1903,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Eusebius of Caesarea - De evangelica praeparatione 42 MP incunabulum opening leaf (Venice Ottaviano Scoto 1500, Polona BJ St.Dr.Inc.1330)",
+			"description_en": "1498-1500 Venice 41.7-megapixel incunabulum opening leaf with white-on-black woodcut initial of Eusebius of Caesarea's \"De evangelica praeparatione\", translated by George of Trebizond, edited by Girolamo Bologni, and printed for Ottaviano Scoto; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Eusebius of Caesarea",
+				"1500 books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1500"
+		},
+		{
+			"seq": 4,
+			"stem": "Mikolaj Rej - Apocalypsis rubricated title page (Krakow Maciej Wirzbieta 1565, Polona BJ St.Dr.Cim.4633)",
+			"description_en": "1565 Kraków 24.5-megapixel rubricated red-and-black Renaissance title page of \"Apocalypsis, To iest Dziwna sprawa skrytych taiemnic Pańskich\" by Polish Renaissance poet and writer Mikołaj Rej (1505-1569), printed by Maciej Wirzbięta; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Mikołaj Rej",
+				"1565 books",
+				"Polish-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1565"
+		},
+		{
+			"seq": 5,
+			"stem": "Szymon Szymonowic - Ioel Propheta ad Clementem VIII title page (Krakow Drukarnia Lazarzowa 1593, Polona BJ St.Dr.Cim.4958)",
+			"description_en": "1593 Kraków 19.4-megapixel title page of the Neo-Latin poem \"Ioel Propheta\" dedicated to Pope Clement VIII by Polish Renaissance poet Szymon Szymonowic (1558-1629), printed by Drukarnia Łazarzowa with woodcut printer's device; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Szymon Szymonowic",
+				"1593 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1593"
+		},
+		{
+			"seq": 7,
+			"stem": "Philo of Alexandria - Lucubrationes quotquot haberi potuerunt title page (Basel Nicolaus Episcopius 1558, Polona BJ Bien.E.IV.18)",
+			"description_en": "1558 Basel 10.9-megapixel Renaissance title page of Philo Judaeus's \"Lucubrationes quotquot haberi potuerunt\", translated into Latin by Sigmund Gelen, Pieter Nanninck, and Johann Wolf, printed by Nicolaus Episcopius with crozier printer's mark; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Philo of Alexandria",
+				"1558 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1558"
+		},
+		{
+			"seq": 8,
+			"stem": "Karl von Spruner - Historisch-geographischer Schul-Atlas Europa 47 MP map (Gotha Justus Perthes 1860, Polona ZZK 0.1 100)",
+			"description_en": "1860 Gotha 46.8-megapixel hand-colored map of Europe from \"Dr. K. von Spruner's historisch-geographischer Schul-Atlas\" by Karl von Spruner (1803-1892), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Karl Spruner von Merz",
+				"1860 maps of Europe",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 9,
+			"stem": "Georges de Chambray - Histoire de l'expedition de Russie 122 MP theater of war map (Paris Pillet aine 1823, Polona ZZK 0.5 672)",
+			"description_en": "1823 Paris 122.2-megapixel map \"Carte Générale du Théâtre de la Guerre\" from the atlas accompanying \"Histoire de l'expédition de Russie\" (Napoleon's 1812 invasion of Russia) by General Georges de Chambray (1783-1848); National Library of Poland.",
+			"categories": [
+				"Maps of the French invasion of Russia",
+				"1823 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1823"
+		},
+		{
+			"seq": 10,
+			"stem": "Carl Flemming - Kreis Bromberg Atlas der Provinz Posen 57 MP map (Glogau ca. 1850, Polona ZZK 28 304)",
+			"description_en": "Ca. 1850 Glogau (Głogów) 56.8-megapixel hand-colored district map of Kreis Bromberg (Bydgoszcz County) from \"Atlas der Provinz Posen\", published by Carl Flemming (1806-1878); National Library of Poland.",
+			"categories": [
+				"Old maps of Bydgoszcz",
+				"1850 maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Lucjan Weissenhof and August Kneisel - Charte des Feldzuges des Generals Dembinski in Lithauen 1831 72 MP map (Leipzig 1832, Polona ZZK 170)",
+			"description_en": "1832 Leipzig 71.7-megapixel campaign map \"Charte des Feldzuges des Generals Dembinski in Lithauen im Jahre 1831\" tracing General Henryk Dembiński's November Uprising march in Lithuania, drawn by Lucjan Weissenhof, lithographed by August Kneisel (1782-1855), edited by Richard Otto Spazier (1803-1854); National Library of Poland.",
+			"categories": [
+				"Maps of the November Uprising",
+				"1832 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1832",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Charte vom Konigreiche Bayern nach seiner neuesten Eintheilung v. Jahre 1810 119 MP map (Prague 1813, Polona ZZK 7 197)",
+			"description_en": "1813 Prague 118.9-megapixel hand-colored map of the Kingdom of Bavaria according to its 1810 territorial reorganization (\"Charte vom Königreiche Bayern nach seiner neuesten Eintheilung v. Jahre 1810\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Bavaria",
+				"1813 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1813",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Carl Ferdinand Weiland - Karte von Europa NW sheet British Isles and Scandinavia 190 MP map (Weimar ante 1847, Polona ZZK 3 652-1-3)",
+			"description_en": "Pre-1847 Weimar 189.9-megapixel northwest sheet (Iceland, British Isles, North Sea, and western Scandinavia) from the four-sheet \"Karte von Europa\" by Carl Ferdinand Weiland (1782-1847), Geographisches Institut Weimar; National Library of Poland.",
+			"categories": [
+				"Maps by Carl Ferdinand Weiland",
+				"Old maps of Northern Europe",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1847"
+		},
+		{
+			"seq": 15,
+			"stem": "J. Andriveau-Goujon - Carte de l'Afrique d'apres les dernieres decouvertes 61 MP map (Paris 1840, Polona WBP Lublin 41-IX)",
+			"description_en": "1840 Paris 60.7-megapixel hand-colored map of Africa (\"Carte de l'Afrique d'après les dernières Découvertes\") published by J. Andriveau-Goujon (1800-1900); Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"1840 maps of Africa",
+				"Andriveau-Goujon"
+			],
+			"date_override": "1840",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Adolf Piwarski - Portrait of Count Fryderyk Skarbek 48 MP lithograph (Warsaw 1837, Polona BJ Graf.I.R.1095)",
+			"description_en": "1837 48.4-megapixel lithograph portrait of Polish economist, writer, and University of Warsaw professor Count Fryderyk Skarbek (1792-1866) by Adolf Piwarski (1817-1870); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Fryderyk Skarbek",
+				"1837 lithographs",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 17,
+			"stem": "Friedrich Christoph Dietrich after Jan Feliks Piwarski - Straznik celno-graniczny border guard 26 MP aquatint (Warsaw ca. 1831, Polona G.23900-I)",
+			"description_en": "Ca. 1831 Warsaw 26.2-megapixel uniform aquatint depicting a Polish customs and border guard in greatcoat and forage cap (\"Strażnik celno-graniczny w płaszczu i furażerce\"), engraved by Friedrich Christoph Dietrich (1779-1847) after Jan Feliks Piwarski (1794-1859); National Library of Poland.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Jan Feliks Piwarski",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 18,
+			"stem": "Adolf Fryderyk Dietrich after Jan Feliks Piwarski - Palac Kazimierzowski in Warsaw engraving (Warsaw 1840, Polona G.33977-WAF 658)",
+			"description_en": "1840 Warsaw architectural view engraving of the Kazimierzowski Palace (Mazovian Governorate Gymnasium / University of Warsaw) by Adolf Fryderyk Dietrich (1817-1860) after Jan Feliks Piwarski (1794-1859); National Library of Poland.",
+			"categories": [
+				"Kazimierzowski Palace",
+				"Jan Feliks Piwarski",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 21,
+			"stem": "Bartolomeo Francesco Rastrelli - Altare della Piccola Cappella Smolny Convent 158 MP architectural drawing (Saint Petersburg 1754, Polona R.5348-WAF.95)",
+			"description_en": "1754 Saint Petersburg 157.6-megapixel Baroque architectural elevation drawing of the iconostasis altar of the small chapel of the Smolny (Novodevichy) Convent (\"Altare della Picola Capella del nouo dewizio monastero\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Smolny Cathedral",
+				"National Library of Poland"
+			],
+			"date_override": "1754"
+		},
+		{
+			"seq": 22,
+			"stem": "Collegio Mazarino o delle Quattro Nazioni in Parigi 23 MP engraving (ca. 1750, Polona G.4500-I)",
+			"description_en": "Ca. 1750 22.6-megapixel copperplate architectural view across the Seine of the Collège des Quatre-Nations (Institut de France) in Paris (\"Collegio Mazarino, o delle Quattro Nazioni, in Parigi\"); National Library of Poland.",
+			"categories": [
+				"Collège des Quatre-Nations",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1750",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Konrad Brandel - Jozef Adamowski with wife Antonina and family studio photograph (Warsaw ca. 1885, Polona F.3332)",
+			"description_en": "Ca. 1885 Warsaw studio group portrait photograph of Józef Adamowski with his wife Antonina and family by Konrad Brandel (1838-1920), with Brandel Warszawa Nowy Świat 59 imprint on recto and verso; National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 26,
+			"stem": "Ignacy Krieger - Tryptyk sw. Katarzyny Krakow 38 MP archival photograph (Krakow 1888, Polona KUL F-153)",
+			"description_en": "1888 Kraków 38.1-megapixel archival albumen photograph of the Gothic Saint Catherine Triptych (\"Tryptyk św. Katarzyny\") photographed by Ignacy Krieger (1820-1889), imprinted I. Krieger w Krakowie; Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"1888 photographs",
+				"Katolicki Uniwersytet Lubelski Jana Pawła II"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 27,
+			"stem": "Carlo Naya - Giandomenico Tiepolo Via Crucis Station III San Polo Venice 27 MP albumen print (Venice ca. 1870, Polona F.17574-AFF.III-38)",
+			"description_en": "Ca. 1870 Venice 27.2-megapixel archival albumen photograph of Station III of Giandomenico Tiepolo's Via Crucis cycle in the Church of San Polo, Venice, photographed by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Domenico Tiepolo",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Carlo Naya - Rocco Marconi Christ and the Adulteress 110 MP albumen print (Venice ante 1882, Polona F.18046-AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.0-megapixel large-format archival albumen photograph of Renaissance painter Rocco Marconi's painting \"Christ and the Adulteress\" by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Rocco Marconi",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 29,
+			"stem": "Carlo Naya - Paolo Veronese Zeus expelling the Vices Doges Palace ceiling 107 MP albumen print (Venice ante 1882, Polona F.18054-AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 106.8-megapixel large-format archival albumen photograph of Paolo Veronese's ceiling painting \"Jupiter Expelling the Vices\" (from the Sala del Consiglio dei Dieci, Doge's Palace) by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Paolo Veronese",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 30,
+			"stem": "Fritz Luckhardt - Marie Geistinger in Offenbachs La Grande-Duchesse de Gerolstein cabinet photograph (Vienna ca. 1880, Polona F.46292-W)",
+			"description_en": "Ca. 1880 Vienna 10.8-megapixel cabinet portrait photograph of Austrian actress and soprano Marie Geistinger (1836-1903) in costume for Jacques Offenbach's operetta \"La Grande-Duchesse de Gérolstein\", by Fritz Luckhardt (1843-1894), stamped on recto and verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Fritz Luckhardt",
+				"Marie Geistinger",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 16 No. 410 8 May 1873 front page Maksymilian Lyszkowski portrait (Warsaw Salomon Lewental 1873, Polona P.35004 A-1873-410)",
+			"description_en": "8 May 1873 Warsaw 24.3-megapixel front page of the illustrated weekly \"Kłosy\" (Vol. 16, No. 410), published by Salomon Lewental, featuring a wood-engraved portrait of Maksymilian Łyszkowski; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1873-05-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 9 No. 232 9 December 1869 front page (Warsaw Salomon Lewental 1869, Polona P.35004 A-1869-232)",
+			"description_en": "9 December 1869 Warsaw 25.1-megapixel front page of the illustrated weekly \"Kłosy\" (Vol. 9, No. 232), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1869-12-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy Vol. 2 No. 35 28 February 1866 front page (Warsaw Salomon Lewental 1866, Polona P.35004 A-1866-35)",
+			"description_en": "28 February 1866 Warsaw 14.0-megapixel front page of the illustrated weekly \"Kłosy\" (Vol. 2, No. 35), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1866 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1866-02-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt after Franz Schubert - Fruhlingsglaube Lieder fur das Pianoforte No. 7 title page (Vienna A. Diabelli 1838, Polona Mus.III.80.675-7 Cim)",
+			"description_en": "1838 Vienna 10.5-megapixel first-edition engraved title page of Franz Liszt's piano transcription of Franz Schubert's song \"Frühlingsglaube\" (No. 7 from Zwölf Lieder von Franz Schubert), published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 36,
+			"stem": "Sydney Smith - La favorite opera de Donizetti Fantaisie brillante Op. 71 title page (Mainz Schott 1869, Polona Mus.III.96.732)",
+			"description_en": "1869 Mainz 21.1-megapixel sheet music title page of \"La favorite, opéra de Donizetti: Fantaisie brillante pour piano\", Op. 71, by English composer Sydney Smith (1839-1889), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"La Favorite",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 37,
+			"stem": "Wilhelm Popp as H. Alberti - Fantaisies enfantines Op. 61 illustrated title page (Hamburg A. Cranz ca. 1875, Polona Mus.III.93.631)",
+			"description_en": "Ca. 1875 Hamburg 18.0-megapixel illustrated sheet music title page of \"Fantaisies enfantines pour les petites mains\" (Op. 61) by Wilhelm Popp (1828-1903, under pseudonym H. Alberti), published by Aug. Cranz; National Library of Poland.",
+			"categories": [
+				"Wilhelm Popp (composer)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 38,
+			"stem": "Gioachino Rossini arranged by Henri Herz - Stabat Mater first page of sheet music (Warsaw J. Kaufmann 1870, Polona Mus.III.162.099 Cim)",
+			"description_en": "1870 Warsaw 23.0-megapixel engraved first page of Gioachino Rossini's \"Stabat Mater\" arranged for piano by Henri Herz (1803-1888), published by Józef Kaufmann; National Library of Poland.",
+			"categories": [
+				"Stabat Mater",
+				"Gioachino Rossini",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Jozef Wieniawski - Polka brillante pour le piano Op. 11 illustrated title page (Offenbach J. Andre 1852-1859, Polona Mus.III.63.172)",
+			"description_en": "1852-1859 Offenbach 10.8-megapixel illustrated title page of \"Polka brillante pour le piano\", Op. 11, dedicated to Count Jan Tyszkiewicz, by Polish pianist and composer Józef Wieniawski (1837-1912), published by Jean André; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 40,
+			"stem": "Stanislaw Moniuszko - Do Boga Rodzicy Msze i Spiewy koscielne portrait title page (Warsaw F. Hosick ca. 1880, Polona Mus.III.128.550)",
+			"description_en": "Ca. 1880 Warsaw 24.7-megapixel lithographed portrait title page of \"Msze i Śpiewy kościelne Stanisława Moniuszki\" (containing \"Do Boga Rodzicy\") by Stanisław Moniuszko (1819-1872), published by Ferdynand Hösick; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
