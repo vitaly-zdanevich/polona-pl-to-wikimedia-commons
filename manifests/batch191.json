@@ -1,0 +1,459 @@
+{
+	"batch": 191,
+	"summary_title": "Add Polona Batch 191 manifest and receipts",
+	"summary_body": "Reaches 5,147 live audited Wikimedia Commons files! Adds 34 curated full-resolution public-domain scans from Polona.pl: six 1480-1576 incunabula and Renaissance prints highlighted by 1576 Naples 22 MP Jan Zolczynski In funere Sigismundi Augusti regis Poloniae with royal Polish coat-of-arms woodcut, 1529 Hagenau Christoph Hegendorph Oratio de artibus futuro iurisconsulto, 1531 Wittenberg Isocrates trans. Georg Sabinus, and three 1480-1501 Johann Herolt Sermones Discipuli editions (Nuremberg Koberger & Franciscan Library), six 22-193 MP historic maps highlighted by 193 MP 1730 Nuremberg Johann Baptist Homann hand-colored Imperii Romano-Germanici, 168 MP 1641 Amsterdam Henricus Hondius/Tomasz Makowski Magni Ducatus Lithuaniae, 117 MP 1824 Warsaw Seweryn Oleszczynski Mappa Krolestwa Polskiego, 100 MP 1714 Leiden Pieter van der Aa hand-colored Les trois iles Werders (Gdansk/Malbork/Elblag), 61 MP 1810 Weimar Bory de Saint-Vincent Canary Islands, and 1820 Adam Bojanowicz manuscript border map, six 1789-1843 prints and original drawings highlighted by 1818 33 MP Zygmunt Vogel original drawing of the Romanesque Gniezno Bronze Doors, 41 MP Daniel Chodowiecki, 32 MP 1843 Antoni Oleszczynski monumental Nicolaus Copernicus, Jan Sniadecki & Waclaw of Szamotuly, and ca. 1831 Friedrich Christoph Dietrich after Jan Feliks Piwarski, six 1856-1867 verso-verified Karol Beyer photographs highlighted by Wilanow Palace and Dr. Tytus Chalubinski, four 1886-1889 Wikidata-linked Tygodnik Illustrowany issues, and six 1840-1884 European opera/classical scores (Handel Largo, Meyerbeer Le Prophete & 22 MP portrait Robert le Diable, Verdi 1853 Vienna Rigoletto & Paris Il Trovatore, and Charles Gounod Romeo et Juliette).",
+	"creator_death_years": {
+		"Herolt, Johann (1380?-1468) Autor": 1468,
+		"Herolt, Ioannes": 1468,
+		"Żołczyński, Jan (?-1591)": 1591,
+		"Hegendorph, Christoph (1500-1540)": 1540,
+		"Bojanowicz, Adam (1787-1852)": 1852,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Händel, Georg Friedrich (1685-1759)": 1759,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864,
+		"Meyerbeer, Giacomo (1791-1864) Kompozytor": 1864,
+		"Verdi, Giuseppe (1813-1901)": 1901,
+		"Gounod, Charles (1818-1893)": 1893
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Herolt - Sermones Discipuli de tempore et de sanctis 19 MP rubricated incunabulum leaf (Nuremberg Anton Koberger 1480, Polona SD Inc.F.1156)",
+			"description_en": "1480 Nuremberg 18.6-megapixel rubricated incunabulum leaf of \"Sermones Discipuli de tempore et de sanctis\" by German Dominican preacher Johann Herolt (ca. 1380–1468), printed by Anton Koberger on 2 August 1480; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1480-08-02"
+		},
+		{
+			"seq": 2,
+			"stem": "Johann Herolt - Sermones Discipuli de tempore et de sanctis 27 MP early 16th-century spread (Polona Franciscan Inc.88.III adl.)",
+			"description_en": "Early 16th-century 27.0-megapixel double-page spread of \"Sermones Discipuli de tempore et de sanctis\" by Johann Herolt (ca. 1380–1468); Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"16th-century books",
+				"Latin-language books"
+			],
+			"author_override": "Johann Herolt (ca. 1380–1468)",
+			"date_override": "1501"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Herolt - Sermones Discipuli de tempore et de sanctis 18 MP incunabulum leaf (Nuremberg Anton Koberger 1482, Polona SD Inc.F.1121)",
+			"description_en": "1482 Nuremberg 18.0-megapixel rubricated incunabulum leaf of \"Sermones Discipuli de tempore et de sanctis\" by Johann Herolt (ca. 1380–1468), printed by Anton Koberger on 2 July 1482; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1482-07-02"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan Zolczynski - In funere Sigismundi Augusti regis Poloniae royal coat-of-arms woodcut 22 MP title page (Naples G. Cacchi 1576, Polona SD XVI.Qu.229)",
+			"description_en": "1576 Naples 21.7-megapixel Polish-Italian Renaissance title page with royal Polish-Lithuanian coat-of-arms woodcut of \"In funere Sigismundi Augusti regis Poloniae celebrato Neapoli [...] Oratio\" by Jan Żołczyński (d. 1591), printed by Giuseppe Cacchi; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Italy",
+				"Sigismund II August of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1576"
+		},
+		{
+			"seq": 5,
+			"stem": "Christoph Hegendorph - Oratio de artibus futuro iurisconsulto comparandis Renaissance title page (Hagenau Johann Setzer 1529, Polona SD XVI.O.1254)",
+			"description_en": "1529 Hagenau Renaissance legal humanist title page of \"Oratio de artibus, futuro iurisconsulto comparandis, item Consilium de compendiaria discendi iura civilia ratione\" by German-Polish humanist and Lubrański Academy professor Christoph Hegendorph (Krzysztof Hegendorfer, 1500–1540), printed by Johann Setzer in July 1529; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1529-07"
+		},
+		{
+			"seq": 6,
+			"stem": "Isocrates trans. Georg Sabinus - Oratio ad Philippum regem Macedonum Renaissance spread (Wittenberg Nickel Schirlentz 1531, Polona SD XVI.O.2911 adl.)",
+			"description_en": "1531 Wittenberg Renaissance opening spread of \"Oratio Isocratis ad Philippum regem Macedonum\" by ancient Greek orator Isocrates (436–338 BCE), translated into Latin by humanist poet Georg Sabinus (1508–1560) and printed by Nickel Schirlentz; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Isocrates",
+				"National Library of Poland"
+			],
+			"author_override": "Isocrates (436–338 BCE), translated by Georg Sabinus (1508–1560)",
+			"date_override": "1531",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Tomasz Makowski and Henricus Hondius - Magni Ducatus Lithuaniae Radziwill map 168 MP copperplate (Amsterdam 1641, Polona ZZK 14 617)",
+			"description_en": "1641 Amsterdam 168.3-megapixel copperplate edition of the landmark Radziwiłł-Makowski map \"Magni Ducatus Lithuaniae caeterarumque regionum illi adjacentium exacta descriptio\" (with Dnieper River profile inset) after Tomasz Makowski (ca. 1575–ca. 1630), published by Henricus Hondius (1597–1651); National Library of Poland.",
+			"categories": [
+				"Old maps of Lithuania",
+				"Old maps of Belarus",
+				"Old maps of Ukraine",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Tomasz Makowski (ca. 1575–ca. 1630) and Henricus Hondius (1597–1651)",
+			"date_override": "1641",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Seweryn Oleszczynski after F. B. Engelhardt - Mappa Krolestwa Polskiego 117 MP lithographed map (Warsaw 1824, Polona ZZK 5 508)",
+			"description_en": "1824 Warsaw 117.0-megapixel Polish lithographed map section from \"Mappa Królestwa Polskiego w czterech sekcyach\" lithographed by Seweryn Oleszczyński (1801–1876) after Friedrich Bernhard Engelhardt (1768–1854) for the Government Commission of Religious Denominations and Public Enlightenment; National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"19th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Seweryn Oleszczyński (1801–1876) after Friedrich Bernhard Engelhardt (1768–1854)",
+			"date_override": "1824",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Jean-Baptiste Bory de Saint-Vincent - Neue Charte der Canarien Inseln Canary Islands 61 MP map (Weimar 1810, Polona ZZK 552)",
+			"description_en": "1810 Weimar 61.3-megapixel copperplate archipelago map \"Neue Charte der Canarien Inseln\" (Canary Islands) after French naturalist Jean-Baptiste Bory de Saint-Vincent (1778–1846), published by Landes-Industrie-Comptoir; National Library of Poland.",
+			"categories": [
+				"Old maps of the Canary Islands",
+				"National Library of Poland"
+			],
+			"author_override": "After Jean-Baptiste Bory de Saint-Vincent (1778–1846)",
+			"date_override": "1810",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Johann Baptist Homann and Johann Jakob Schatz - Imperii Romano-Germanici Tabula Generalis 193 MP hand-colored map (Nuremberg 1730, Polona ZZK 1 589)",
+			"description_en": "1730 Nuremberg 192.9-megapixel hand-colored copperplate map \"Imperii Romano-Germanici in suos Status et Circulos divisi Tabula Generalis\" (Holy Roman Empire and Imperial Circles) by Johann Baptist Homann (1664–1724) and Johann Jakob Schatz (1691–1760); National Library of Poland.",
+			"categories": [
+				"Johann Baptist Homann",
+				"Old maps of the Holy Roman Empire",
+				"Old maps of Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Johann Baptist Homann (1664–1724) and Johann Jakob Schatz (1691–1760)",
+			"date_override": "1730",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Adam Bojanowicz - Congress Poland and Galicia border Oszczow to Warez 22 MP manuscript map (1818-1820, Polona ZZK 5 289)",
+			"description_en": "1818–1820 21.6-megapixel signed hand-drawn and watercolored diplomatic demarcation map of the Congress Poland–Galicia border between Oszczów and Waręż by Polish military cartographer Colonel Adam Bojanowicz (1787–1852); National Library of Poland.",
+			"categories": [
+				"19th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 14,
+			"stem": "Pieter van der Aa after Olof Hansson Ornehufvud - Les trois iles Werders Dantzic Marienbourg et Elbing 100 MP hand-colored map (Leiden 1714, Polona ZZK 46 403 A)",
+			"description_en": "1714 Leiden 99.7-megapixel hand-colored copperplate map \"Les trois îles appellées en Allemand Werders où sont les territoires Dantzic, Marienbourg et Elbing\" (Vistula Delta / Żuławy Wiślane) published by Pieter van der Aa (1659–1733) after Olof Hansson Örnehufvud (1600–1644); National Library of Poland.",
+			"categories": [
+				"Pieter van der Aa",
+				"Old maps of Gdańsk",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"author_override": "Pieter van der Aa (1659–1733) after Olof Hansson Örnehufvud (1600–1644)",
+			"date_override": "1714",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Antoni Oleszczynski - Nicolaus Copernicus monumental portrait with biographical scenes 32 MP engraving (Paris Drouart 1843, Polona G.10018)",
+			"description_en": "1843 Paris 31.5-megapixel monumental copperplate engraving \"Nic. Copernik Natus Thorunii in Polonia\" framing a portrait of Polish astronomer Nicolaus Copernicus with medallions and scenes from his life by Antoni Oleszczyński (1794–1879), printed by Drouart; National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Nicolaus Copernicus",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1843"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczynski after Bonawentura Klembowski - Astronomer Jan Sniadecki portrait engraving (1831, Polona G.13996)",
+			"description_en": "1831 double-proof copperplate portrait engraving \"Jean Sniadecki célèbre astronome mathématicien et littérateur polonais\" depicting Polish astronomer and Vilnius University Rector Jan Śniadecki by Antoni Oleszczyński (1794–1879) after Bonawentura Klembowski (1795–1888); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Jan Śniadecki",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1831"
+		},
+		{
+			"seq": 17,
+			"stem": "Zygmunt Vogel - Romanesque Gniezno Bronze Doors 33 MP original drawing (1818, Polona R.4421)",
+			"description_en": "1818 32.6-megapixel original architectural study drawing of the 12th-century Romanesque Gniezno Cathedral Bronze Doors (inscribed by the artist \"Drzwi kościoła katedralnego w Krakowie [sic!]\") by Polish draughtsman and painter Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Gniezno Door",
+				"19th-century drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1818"
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczynski - Renaissance composer Waclaw of Szamotuly portrait engraving (1827, Polona G.13957)",
+			"description_en": "1827 copperplate portrait engraving honoring Polish Renaissance composer Wacław of Szamotuły (dedicated to Leonard Chodźko) by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Wacław z Szamotuł",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1827"
+		},
+		{
+			"seq": 20,
+			"stem": "Friedrich Christoph Dietrich after Jan Feliks Piwarski - Polish tollhouse and customs guard uniform print (ca. 1831, Polona G.23899)",
+			"description_en": "Ca. 1831 uniform study print \"Dozorca rogatkowy, plombiarz, strażnik miejscowej komory i strażnik celny rogatkowy\" by Friedrich Christoph Dietrich (1779–1847) after Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Jan Feliks Piwarski",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1831"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Preussisch-Brandenburgische Staatsgeschichte Plate 5 41 MP etching (1789, Polona G.1028 Sz.)",
+			"description_en": "1789 41.1-megapixel historical etching (Plate 5) for \"Preussisch-Brandenburgische Staatsgeschichte\" by German-Polish printmaker Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1789"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Wladyslaw Brzozowski portrait photograph (Warsaw ca. 1863, Polona F.6864)",
+			"description_en": "Ca. 1863 Warsaw studio carte-de-visite portrait photograph of Władysław Brzozowski by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Prince Lubomirski standing portrait photograph (Warsaw 1860, Polona F.14778 W)",
+			"description_en": "1860 Warsaw studio full-length carte-de-visite portrait photograph of a Prince Lubomirski by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Ludwik Golembiowski portrait photograph (Warsaw 1860-1867, Polona F.88345 W)",
+			"description_en": "1860–1867 Warsaw studio carte-de-visite portrait photograph of Ludwik Gołembiowski by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Wilanow Palace Warsaw early albumen photograph (Warsaw 1860-1865, Polona F.67449 W)",
+			"description_en": "1860–1865 Warsaw early albumen architectural photograph \"Pałac w Wilanowie\" showing the garden facade and pergola of Wilanów Palace by pioneering Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Wilanów Palace",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Dr. Tytus Chalubinski portrait photograph (Warsaw 1861, Polona F.119333 W)",
+			"description_en": "1861 Warsaw studio carte-de-visite portrait photograph of Polish physician, naturalist, and Zakopane pioneer Dr. Tytus Chałubiński (1820–1889) by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Tytus Chałubiński",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - August Potocki with sisters Maria and Natalia family portrait photograph (Warsaw ca. 1856, Polona F.13867 AFF.I-12)",
+			"description_en": "Ca. 1856 Warsaw early studio family portrait photograph of young August Potocki with his sisters Maria and Natalia Potocka by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1850s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Seria 4, t. 9, nr 214 (5 February 1887) front page (Warsaw, Polona mf. 33560)",
+			"description_en": "5 February 1887 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, vol. 9, no. 214); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1887 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1887-02-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Seria 4, t. 8, nr 204 (27 November 1886) front page (Warsaw, Polona mf. 33554)",
+			"description_en": "27 November 1886 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, vol. 8, no. 204); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1886 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1886-11-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Seria 4, t. 7, nr 181 (19 June 1886) front page (Warsaw, Polona mf. 33553)",
+			"description_en": "19 June 1886 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, vol. 7, no. 181); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1886 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1886-06-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Seria 4, t. 14, nr 341 (13 July 1889) front page (Warsaw, Polona mf. 33586)",
+			"description_en": "13 July 1889 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, vol. 14, no. 341); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1889 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw)",
+			"date_override": "1889-07-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "George Frideric Handel - Celebre Largo sheet music (Paris J. Hamelle 1884, Polona Mus.III.119.866)",
+			"description_en": "1884 Paris sheet music title page of \"Célèbre Largo\" (Ombra mai fu from Serse) by George Frideric Handel (1685–1759), arranged by Cornelis Liégeois (1860–1921) and published by J. Hamelle; National Library of Poland.",
+			"categories": [
+				"Georg Friedrich Händel",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 35,
+			"stem": "Giacomo Meyerbeer - Le Prophete Der Prophet piano score sheet music (Leipzig Breitkopf and Hartel 1849, Polona Mus.III.96.274)",
+			"description_en": "1849 Leipzig first-year piano score title page of \"Le Prophète (Der Prophet) : Opéra en cinq actes\" by Giacomo Meyerbeer (1791–1864), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 36,
+			"stem": "Giacomo Meyerbeer - Potpourri sur Robert le Diable portrait 22 MP sheet music (Berlin F. S. Lischke ca. 1840, Polona Mus.III.87.707)",
+			"description_en": "Ca. 1840 Berlin 21.5-megapixel lithographed portrait sheet music title page of \"Potpourri pour le piano sur des motifs de l'opéra Robert le Diable\" by Giacomo Meyerbeer (1791–1864), published by F. S. Lischke; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 37,
+			"stem": "Giuseppe Verdi - Rigoletto Oper in 3 Akten early Vienna score sheet music (Vienna C. A. Spina 1853, Polona Mus.III.96.273)",
+			"description_en": "1853 Vienna early engraved opera score cover of \"Rigoletto : Oper in 3 Akten\" by Giuseppe Verdi (1813–1901), published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Rigoletto",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 39,
+			"stem": "Giuseppe Verdi - Il Trovatore vocal-piano score sheet music (Paris L. Escudier ca. 1870, Polona Mus.II.23.280)",
+			"description_en": "Ca. 1870 Paris vocal-piano score title page of \"Il Trovatore : dramma in quattro parti\" (libretto by Salvatore Cammarano) by Giuseppe Verdi (1813–1901), published by Léon Escudier; National Library of Poland.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Il trovatore",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 40,
+			"stem": "Charles Gounod - Romeo et Juliette Ariette ornate illustrated sheet music (Paris Choudens ca. 1880, Polona Mus.III.63.839)",
+			"description_en": "Ca. 1880 Paris illustrated vocal-piano sheet music title page of \"Roméo et Juliette : opéra en 5 actes\" (libretto by Jules Barbier and Michel Carré) by French composer Charles Gounod (1818–1893), arranged by Hector Salomon (1838–1906) and published by Choudens; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		}
+	]
+}
