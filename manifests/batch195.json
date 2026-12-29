@@ -1,0 +1,483 @@
+{
+	"batch": 195,
+	"summary_title": "Add Polona Batch 195 manifest and receipts",
+	"summary_body": "Adds 37 curated full-resolution public-domain scans from Polona.pl: four 1485-1543 incunabula and Renaissance prints highlighted by 1485 Venice Erhard Ratdolt 24 MP red-and-black woodcut-initial Firminus de Bellavalle & Pseudo-Hippocrates Opusculum repertorii prognosticon (BJ), 1543 Krakow Andrzej Glaber Walenty Wrobel Polish-Latin Psalterium Davidis / Zoltarz Dawidow (BJ), 1513 Krakow Haller/Ungler Mehmed II Epistolae Turci Magni with Polish arms woodcut, and 1530 Basel Froben heirs Johannes Oecolampadius, seven 12-190 MP historic maps highlighted by 190 MP 1836 & 108 MP 1846 Weimar Carl Ferdinand Weiland Austrian Empire & Prussia maps, 152 MP 1832 Paris Aleksander Zakrzewski Carte generale de la Pologne en 1830, 87 MP 1808 Weimar Switzerland, 63 MP ca. 1848 Berlin Poland & Warsaw, 36 MP 1842 Paris Ludwik Bystrzonowski Polish partisan warfare map, and 1866 Paris Vuillemin David Livingstone East Africa expedition map, eight 1784-1859 prints highlighted by 32 MP 1835 Friedrich Christoph Dietrich Arkadia park, Antoni Oleszczynski Pinczow Castle, and six Daniel Chodowiecki literary plates, seven verso-verified 1861-1870 Karol Beyer Warsaw portraits highlighted by Fr. Antoni Bialobrzeski, four 1861-1878 Wikidata-linked Tygodnik Illustrowany issues, and seven 1810-1880 European scores (47 MP 1821 Warsaw Letronne Kurpinski Polonaise, 1810 Munich Haydn Creation aria, Liszt Hungarian Rhapsody No. 2, 25 MP Brahms Op. 59 No. 2, 1875 Kiev Jozef Wieniawski Op. 3, and two Kurpinski polonaises).",
+	"creator_death_years": {
+		"Mehmed II (sułtan turecki ; 1432-1481)": 1481,
+		"Ökolampadius, Johannes (1482-1531)": 1531,
+		"Weiland, Carl Ferdinand (1782-1847)": 1847,
+		"Bystrzonowski, Ludwik (1797-1878)": 1878,
+		"Zakrzewski, Aleksander (1799-1866)": 1866,
+		"Vuillemin, Alexandre Aimé (1812-1886)": 1886,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Haydn, Joseph (1732-1809)": 1809,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Brahms, Johannes (1833-1897)": 1897,
+		"Wieniawski, Józef (1837-1912)": 1912
+	},
+	"items": [
+		{
+			"seq": 3,
+			"stem": "Mehmed II - Epistolarum Turci Magni per Laudinum libellus Renaissance title page (Krakow Haller and Ungler 1513, Polona SD XVI.Qu.124)",
+			"description_en": "1513 Kraków 6.0-megapixel Renaissance title page with woodcut coats of arms of Poland, Lithuania, and Kraków of \"Epistolarum Turci Magni per Laudinum libellus\" (pseudo-letters of Sultan Mehmed II, 1432–1481, edited by Laudivius Zacchia), printed by Florian Ungler for Jan Haller; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"1513 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1513"
+		},
+		{
+			"seq": 4,
+			"stem": "Walenty Wrobel - Psalterium Davidis Zoltarz Dawidow Renaissance title page (Krakow Andrzej Glaber 1543, Polona BJ St. Dr. Cim. 210)",
+			"description_en": "1543 Kraków 11.0-megapixel Renaissance title page of \"Psalterium Davidis / Żołtarz Dawidów przez mistrza Walentego Wróbla z Poznania na rzecz polską wyłożony\" translated by Walenty Wróbel (ca. 1475–1537) and edited by Andrzej Glaber; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"1543 books",
+				"Polish-language books",
+				"Books from Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Walenty Wróbel (ca. 1475–1537)",
+			"date_override": "1543",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Firminus de Bellavalle - Opusculum repertorii prognosticon in mutatione aeris 24 MP red-and-black incunabulum (Venice Erhard Ratdolt 1485, Polona BJ St. Dr. Inc. 81)",
+			"description_en": "1485 Venice 23.6-megapixel red-and-black incunabulum opening leaf with ornate woodcut initial of \"Opusculum repertorii prognosticon in mutatione aeris\" by 14th-century astronomer Firminus de Bellavalle (fl. 1338–1345) together with Pseudo-Hippocrates \"De medicorum astrologia\" translated by Pietro d'Abano, printed by Erhard Ratdolt; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Firminus de Bellavalle (fl. 1338–1345)",
+			"date_override": "1485",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Johannes Oecolampadius - Quid de eucharistia veteres tum Graeci tum Latini senserint woodcut initial leaf (Basel Froben heirs 1530, Polona SD XVI.O.3041 adl.)",
+			"description_en": "1530 Basel 2.7-megapixel Renaissance opening page with woodcut initial of \"Quid de eucharistia veteres tum Graeci, tum Latini senserint, dialogus\" by Swiss Reformer Johannes Oecolampadius (1482–1531) with letters of Philipp Melanchthon, printed by the heirs of Johann Froben; National Library of Poland.",
+			"categories": [
+				"Johannes Froben",
+				"16th-century books",
+				"1530 books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"National Library of Poland"
+			],
+			"date_override": "1530"
+		},
+		{
+			"seq": 9,
+			"stem": "Charte von der Schweiz nach ihrer jezigen Eintheilung 87 MP hand-colored map (Weimar Geographisches Institut 1808, Polona ZZK 510)",
+			"description_en": "1808 Weimar 87.2-megapixel hand-colored copperplate map \"Charte von der Schweiz : nach ihrer jezigen Eintheilung\" published by the Geographisches Institut in Weimar; National Library of Poland.",
+			"categories": [
+				"Old maps of Switzerland",
+				"1808 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1808",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Carl Ferdinand Weiland - General Karte von dem Preussischen Staate 108 MP hand-colored map (Weimar Geographisches Institut 1846, Polona Lublin 169/VIII)",
+			"description_en": "1846 Weimar 108.1-megapixel hand-colored copperplate map \"General Karte von dem Preussischen Staate\" by German cartographer Carl Ferdinand Weiland (1782–1847), published by the Geographisches Institut in Weimar; Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"Old maps of Prussia",
+				"Old maps of Germany",
+				"Old maps of Poland",
+				"1846 maps"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 11,
+			"stem": "Carl Ferdinand Weiland - General Karte von dem Oesterreichischen Kaiserstaate 190 MP hand-colored map (Weimar Geographisches Institut 1836, Polona ZZK 7 164)",
+			"description_en": "1836 Weimar 190.1-megapixel hand-colored copperplate map \"General Karte von dem Oesterreichischen Kaiserstaate\" depicting the Austrian Empire including Bohemia, Hungary, Galicia, and Bukovina, compiled by Carl Ferdinand Weiland (1782–1847) and published by the Geographisches Institut in Weimar; National Library of Poland.",
+			"categories": [
+				"Old maps of Austria",
+				"Old maps of the Austrian Empire",
+				"Old maps of Galicia (Central Europe)",
+				"1836 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Carl Ferdinand Weiland (1782–1847)",
+			"date_override": "1836",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Karte von Pohlen und Umgebungen Warschaus 63 MP engraved map (Berlin and Prague C. Hennig ca. 1848, Polona ZZK 44 587)",
+			"description_en": "Circa 1848 Berlin and Prague 63.2-megapixel engraved map \"Karte von Pohlen und Umgebungen Warschaus\" with inset of the Warsaw environs, engraved by C. Seidler and published by C. Hennig; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Old maps of Warsaw",
+				"1840s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Ludwik Bystrzonowski - Mappa sieci strategiczney Polski do wojny podjazdowey 36 MP map (Paris 1842, Polona ZZK 23 498)",
+			"description_en": "1842 Paris 35.9-megapixel hand-colored lithographed strategic military map \"Mappa sieci strategiczney Polski do wojny podjazdowey zastosowana\" by Polish general and military theorist Ludwik Bystrzonowski (1797–1878); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1842 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 14,
+			"stem": "Aleksander Zakrzewski - Carte generale de la Pologne en 1830 152 MP engraved map (Paris 1832, Polona UMK M-2634)",
+			"description_en": "1832 Paris 151.5-megapixel lithographed map \"Carte générale de la Pologne en 1830\" by Polish military cartographer Aleksander Zakrzewski (1799–1866), printed by Roissy for Pagnerre; Nicolaus Copernicus University Library in Toruń.",
+			"categories": [
+				"Old maps of Poland",
+				"1832 maps"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 15,
+			"stem": "Alexandre Aime Vuillemin - Voyages du docteur Livingstone dans l'Afrique Orientale 1858-1864 map (Paris Hachette 1866, Polona Lublin 18/IX)",
+			"description_en": "1866 Paris 12.0-megapixel engraved expedition map \"Voyages du docteur Livingstone dans l'Afrique Orientale 1858–1864\" by French cartographer Alexandre Aimé Vuillemin (1812–1886), engraved by Georges Erhard Schièble (1821–1880) for Hachette; Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"Old maps of East Africa",
+				"David Livingstone",
+				"1866 maps"
+			],
+			"date_override": "1866"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczynski - View of Pinczow Castle engraving (ca. 1859, Polona G.1997)",
+			"description_en": "Circa 1859 7.9-megapixel engraved general view of Pińczów Castle (\"Widok ogólny zamku w Pińczowie\") by Polish printmaker Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Pińczów",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1859"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Liebe nach der Mode comedy illustration Wie liebenswurdig etching (1784, Polona G.1105/Sz.)",
+			"description_en": "1784 9.5-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Christoph Friedrich Bretzner's comedy \"Liebe nach der Mode\" (\"Wie liebenswürdig ist die Tugend\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1784 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Liebe nach der Mode comedy illustration Und ich bin doch etching (1784, Polona G.1101/Sz.)",
+			"description_en": "1784 9.5-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Christoph Friedrich Bretzner's comedy \"Liebe nach der Mode\" (\"Und ich bin doch eine gute ehrliche Mädchen\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1784 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Liebe nach der Mode comedy illustration Ah Grausame etching (1784, Polona G.1107/Sz.)",
+			"description_en": "1784 9.3-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Christoph Friedrich Bretzner's comedy \"Liebe nach der Mode\" (\"Ah, Grausame! Ein anderer?\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1784 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Caroline de Lichtfield illustration Ah Maman etching (1786, Polona G.1176/Sz.)",
+			"description_en": "1786 10.1-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Isabelle de Montolieu's novel \"Caroline de Lichtfield\" (\"Ah! Maman, maman qu'avez vous fait\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1786 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Peregrine Pickle by Tobias Smollett Plate 2 etching (1785, Polona G.1089/Sz.)",
+			"description_en": "1785 3.9-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 2 (\"Hier bin ich, bereit mich in den Ehestands Block spannen zu lassen\") of Tobias Smollett's novel \"The Adventures of Peregrine Pickle\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1785 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Peregrine Pickle by Tobias Smollett Plate 11 etching (1785, Polona G.1098/Sz.)",
+			"description_en": "1785 3.6-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 11 (\"Zum Zeichen der Freude\") of Tobias Smollett's novel \"The Adventures of Peregrine Pickle\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1785 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 23,
+			"stem": "Friedrich Christoph Dietrich - Arkadia Romantic landscape park 32 MP aquatint print (1835, Polona G.24685/I)",
+			"description_en": "1835 31.5-megapixel aquatint landscape print \"Arkadya\" depicting Helena Radziwiłł's Romantic garden in Arkadia near Łowicz by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Arkadia (Poland)",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of Rev. Antoni Bialobrzeski administrator of Warsaw Archdiocese (Warsaw ca. 1861, Polona F.108334/AFF.I-98)",
+			"description_en": "Circa 1861 Warsaw 11.6-megapixel studio albumen portrait of Rev. Antoni Białobrzeski (1793–1868), administrator of the Archdiocese of Warsaw arrested during the 1861 patriotic demonstrations, by Karol Beyer (1818–1877), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1861 in Warsaw",
+				"1860s portrait photographs",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Carte-de-visite double portrait of Marianna and Stanislaw Chelmski (Warsaw ca. 1865, Polona F.113984/AFF.III-139)",
+			"description_en": "Circa 1865 Warsaw 6.0-megapixel studio carte-de-visite albumen double portrait of Marianna and Stanisław Chełmski by Karol Beyer (1818–1877), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Carte-de-visite portrait of a gentleman from the Mielecki family circle (Warsaw ca. 1863, Polona F.113994/AFF.III-139)",
+			"description_en": "Circa 1863 Warsaw 6.0-megapixel studio carte-de-visite albumen seated portrait of a gentleman from the circle of the Mielęcki family by Karol Beyer (1818–1877), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Carte-de-visite portrait of a bearded man possibly Julian Ochorowicz (Warsaw ante 1870, Polona F.2614/W)",
+			"description_en": "Before 1870 Warsaw 4.1-megapixel studio carte-de-visite albumen seated portrait of a bearded man (cataloged as possibly Julian Ochorowicz) by Karol Beyer (1818–1877), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1860s"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Carte-de-visite full-length portrait of unidentified woman in crinoline dress (Warsaw 1861-1863, Polona F.2776/W)",
+			"description_en": "1861–1863 Warsaw 4.0-megapixel studio carte-de-visite albumen full-length portrait of an unidentified woman in a crinoline dress by Karol Beyer (1818–1877), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1861–1863"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Carte-de-visite portrait of Stanislaw Wolski in school uniform (Warsaw 1860-1867, Polona F.2368/W)",
+			"description_en": "1860–1867 Warsaw 4.1-megapixel studio carte-de-visite albumen portrait of young Stanisław Wolski in school uniform by Karol Beyer (1818–1877), confirmed by studio backmark and inscription on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1860–1867"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Carte-de-visite portrait of unidentified woman reading a book (Warsaw 1861-1863, Polona F.2778)",
+			"description_en": "1861–1863 Warsaw 3.9-megapixel studio carte-de-visite albumen portrait of an unidentified woman reading a book by Karol Beyer (1818–1877), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1861–1863"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 5 No. 116 illustrated weekly front page (Warsaw Jozef Unger 16 March 1878, Polona mf. 33380)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 3, Vol. 5, No. 116 (16 March 1878), featuring a woodcut portrait, published in Warsaw; 16.6-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1878 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1878-03-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 88 illustrated weekly front page (Warsaw Jozef Unger 1 June 1861, Polona 1861-06-01)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 3, No. 88 (1 June 1861), featuring a woodcut portrait, published in Warsaw by Józef Unger (1817–1874); 17.4-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1861-06-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 13 No. 338 illustrated weekly front page (Warsaw Jozef Unger 17 March 1866, Polona mf. 32388)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 13, No. 338 (17 March 1866), featuring a woodcut portrait, published in Warsaw by Józef Unger (1817–1874); 16.7-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1866 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1866-03-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 6 No. 143 Franco-Prussian War battle woodcut front page (Warsaw Jozef Unger 24 September 1870, Polona mf. 32481)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 2, Vol. 6, No. 143 (24 September 1870), featuring a Franco-Prussian War cavalry battle woodcut, published in Warsaw by Józef Unger (1817–1874); 17.3-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1870 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1870-09-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Joseph Haydn - Aria Nun scheint in vollen Glanze from Die Schopfung vocal score (Munich Falter ca. 1810, Polona Mus.II.22.561 Cim.)",
+			"description_en": "Circa 1810 Munich 11.9-megapixel early engraved vocal-piano score of Raphael's bass aria \"Nun scheint in vollen Glanze der Himmel\" from Joseph Haydn's (1732–1809) oratorio \"Die Schöpfung\" (The Creation), published by Falterische Musikhandlung; National Library of Poland.",
+			"categories": [
+				"Joseph Haydn",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1810"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt - Rhapsodie hongroise No. 2 S. 244 sheet music title page (Leipzig B. Senff ca. 1880, Polona Mus.III.94.198)",
+			"description_en": "Circa 1880 Leipzig 12.9-megapixel sheet music title page of \"Rhapsodie hongroise : pour le piano, No. 2\" (S. 244, dedicated to Count László Teleki) by Franz Liszt (1811–1886), published by Bartholf Senff; National Library of Poland.",
+			"categories": [
+				"Franz Liszt",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Karol Kurpinski - Polonez ulozony z motywow Rossiniego 25 MP piano score (Warsaw Fr. Klukowski 1825, Polona Mus.II.21.764 Cim.)",
+			"description_en": "1825 Warsaw 24.8-megapixel engraved first score page of \"Polonez : ułożony z motywów Rossiniego\" arranged for pianoforte by Karol Kurpiński (1785–1857), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 38,
+			"stem": "Karol Kurpinski - Polonoise pour le piano-forte 47 MP lithographed title page (Warsaw L. Letronne 1821, Polona Mus.II.28.855 Cim.)",
+			"description_en": "1821 Warsaw 47.0-megapixel calligraphic lithographed title page of \"Polonoise pour le piano-forte exécutée à l'ouverture du bal donné par son Altesse Le Prince Lieutenant Zajączek\" by Karol Kurpiński (1785–1857), printed at Louis René Letronne's lithographic workshop; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1821"
+		},
+		{
+			"seq": 39,
+			"stem": "Karol Kurpinski - Polonez na fortepian 21 MP title page (Warsaw Gebethner i Wolff ca. 1880, Polona Mus.III.163.943)",
+			"description_en": "Circa 1880 Warsaw 20.8-megapixel decorative typographic sheet music title page of \"Polonez kompozycyi i układu na fortepian Karola Kurpińskiego\" (1785–1857), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 40,
+			"stem": "Johannes Brahms - Lieder und Gesange Op. 59 No. 2 Auf dem See 25 MP title page (Leipzig Rieter-Biedermann ca. 1880, Polona Mus.III.144.668)",
+			"description_en": "Circa 1880 Leipzig 25.4-megapixel ornate lithographed sheet music title page of \"Lieder und Gesänge für eine Singstimme mit Begleitung des Pianoforte, op. 59, No. 2: Auf dem See\" by Johannes Brahms (1833–1897) to poetry by Karl Simrock (1802–1876), published by J. Rieter-Biedermann; National Library of Poland.",
+			"categories": [
+				"Johannes Brahms",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 41,
+			"stem": "Jozef Wieniawski - Valse de concert Op. 3 24 MP Kiev title page (Kiev Boleslas Koreywo 1875, Polona Mus.III.162.952)",
+			"description_en": "1875 Kiev 24.2-megapixel ornate floral lithographed title page of \"Valse de concert pour le piano, op. 3\" by Polish pianist-composer Józef Wieniawski (1837–1912), dedicated to Antoine François Marmontel and published by Bolesław Koreywo (censorship 14 May 1875); National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875-05-14"
+		}
+	]
+}
