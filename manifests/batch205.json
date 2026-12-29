@@ -1,0 +1,388 @@
+{
+	"batch": 205,
+	"summary_title": "Add Polona Batch 205 manifest and receipts",
+	"summary_body": "Adds 31 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two early prints (1499 Venice Paulus Orosius Historiae adversus paganos incunabulum & 1514 Krakow Jan Haller 23 MP Cicero Epistolae with woodcut coats of arms of Poland, Lithuania, and Krakow at BJ), eight 52-188 MP 17th-18th-century maps (188 MP ca. 1690 Gerard Valck Livonia & Courland, 186 MP ca. 1740 Matthaus Seutter Poland-Lithuania at 1.7x higher res, 176 MP ca. 1700 David Funck Silesia, 170 MP 1734 Homann Heirs Upper Saxony, 146 MP 1731 Homann European Meilen-Zeiger distance table, 101 MP ca. 1725 Christoph Weigel Silesia, 67 MP 1742 J. M. Hase Eastern Arab Empire, 52 MP 1760 Vienna Bernardinus Erber Notitia Regni Bohemiae title page), eight 33-64 MP master engravings & drawings (64 MP pre-1582 Giorgio Ghisi Venus and Vulcan, 64 MP 1782 Francesco Bartolozzi red stipple Prudence and Beauty, 33 MP pre-1692 Jan de Visscher The Moor at 19x higher res, 35 MP 1777-1778 Vincenzo Brenna polychrome vaulted hall, four 38 MP William Hogarth engravings), three 27-59 MP archival albumen photographs (59 MP ca. 1875 Zangaki Beit Jala near Bethlehem, 37 MP Alinari Baccio da Montelupo Crucifix in San Lorenzo, 27 MP ca. 1862 verso-stamped Bisson Freres Paris portrait), four 1867-1871 Klosy issues, and six 1846-1880 Schubert/Mendelssohn/Gounod scores (incl. 1868 Vienna Spina Schubert Unfinished Symphony).",
+	"creator_death_years": {
+		"Seutter, Matthäus (1678-1756)": 1756,
+		"Erber, Bernardinus (1718-1773). Autor": 1773,
+		"Hase, Johann Matthias (1684-1742) Autor": 1742,
+		"Ghisi, Giorgio (ok. 1520-1582). Rytownik": 1582,
+		"Visscher, Jan de (1636-1692)": 1692,
+		"Bartolozzi, Francesco (1727-1815) Rytownik": 1815,
+		"Hogarth, William (1697-1764). Rytownik": 1764,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Schubert, Franz (1797-1828). Kompozytor": 1828,
+		"Mendelssohn-Bartholdy, Felix (1809-1847)": 1847,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Cicero and Josse Bade - Epistolae breviores heraldic woodcut title page (Krakow Jan Haller 1514, Polona BJ St. Dr. Cim. 4113)",
+			"description_en": "1514 Kraków 23.0-megapixel Renaissance title page of Marcus Tullius Cicero's \"Epistolae breviores\" with Josse Bade's \"In epistolarum compositionem compendium isagogicum\", printed by Jan Haller with woodcut coats of arms of Poland, Lithuania, and Kraków; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Cicero",
+				"1514 books",
+				"Latin-language books",
+				"Books from Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BC); Josse Bade (1462–1535)",
+			"date_override": "1514",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Paulus Orosius - Historiae adversus paganos incunabulum title page (Venice Cristoforo de Pensi 1499, Polona SD Inc.F.1710)",
+			"description_en": "18 July 1499 Venice 16.8-megapixel incunabulum title page of \"Historiae adversus paganos\" by Paulus Orosius (ca. 385-before 423), edited by Aeneas Vulpes and printed by Cristoforo de Pensi for the heirs of Ottaviano Scotto; National Library of Poland.",
+			"categories": [
+				"Orosius",
+				"1499 books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Paulus Orosius (ca. 385–ca. 420)",
+			"date_override": "1499-07-18",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Matthaus Seutter - Poloniae Regnum ut et Magni Ducatus Lithuaniae 186 MP hand-colored map (Augsburg ca. 1740, Polona ZZK 18 644)",
+			"description_en": "Ca. 1740 Augsburg 185.7-megapixel hand-colored copperplate map \"Poloniae Regnum ut et Magni Ducatus Lithuaniae accuratiss. delineatione repraesentat\" by Matthäus Seutter (1678-1756); National Library of Poland.",
+			"categories": [
+				"Matthäus Seutter",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"1740s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1740"
+		},
+		{
+			"seq": 4,
+			"stem": "Christoph Weigel - Silesiae Ducatus in XVII suos Principatus et Dominia divisus 101 MP map (Nuremberg ca. 1725, Polona ZZK 8 206)",
+			"description_en": "Ca. 1725 Nuremberg 101.0-megapixel hand-colored copperplate map \"Silesiae Ducatus in XVII suos Principatus et Dominia divisus\" engraved by Christoph Weigel (1654-1725); National Library of Poland.",
+			"categories": [
+				"Christoph Weigel",
+				"Old maps of Silesia",
+				"1720s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1725",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "David Funck - Silesiae Ducatus cum omnibus suis principatibus 176 MP hand-colored map (Nuremberg ca. 1700, Polona ZZK 34 013)",
+			"description_en": "Ca. 1700 Nuremberg 176.1-megapixel hand-colored copperplate map \"Silesiae Ducatus cum omnibus suis principatibus sibique confinibus regionibus\" published by David Funck (1642-1709); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1700s maps",
+				"National Library of Poland"
+			],
+			"author_override": "David Funck (1642–1709)",
+			"date_override": "ca. 1700",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Gerard Valck - Tabula Ducatuum Livoniae et Curlandiae 188 MP hand-colored map (Amsterdam ca. 1690, Polona ZZK 12 056)",
+			"description_en": "Ca. 1690 Amsterdam 188.1-megapixel hand-colored copperplate map \"Tabula Ducatuum Livoniae et Curlandiae\" engraved and published by Gerard Valck (ca. 1650-1726); National Library of Poland.",
+			"categories": [
+				"Gerard Valck",
+				"Old maps of Livonia",
+				"Old maps of Courland",
+				"1690s maps",
+				"National Library of Poland"
+			],
+			"author_override": "Gerard Valck (ca. 1650–1726)",
+			"date_override": "ca. 1690",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Bernardinus Erber - Notitiae illustris Regni Bohemiae 52 MP engraved title page (Vienna 1760, Polona ZZK 0.445)",
+			"description_en": "1760 Vienna 51.9-megapixel title page of \"Notitiae illustris Regni Bohemiae volumen primum\" by Jesuit geographer Bernardinus Erber (1718-1773), engraved by Johann Christoph Winkler and printed by Josef Lorenz Kurzböck; National Library of Poland.",
+			"categories": [
+				"1760 books",
+				"Latin-language books",
+				"Books from Austria",
+				"Bohemia",
+				"National Library of Poland"
+			],
+			"date_override": "1760"
+		},
+		{
+			"seq": 8,
+			"stem": "Homann Heirs - Circuli Superioris Saxoniae Pars Meridionalis 170 MP hand-colored map (Nuremberg 1734, Polona ZZK 443)",
+			"description_en": "1734 Nuremberg 169.5-megapixel hand-colored copperplate map \"Circuli Superioris Saxoniae Pars Meridionalis sive Ducatus, Electoratus et Principatus Ducum Saxoniae\" based on Friedrich Zollmann and Adam Friedrich Zürner, published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"Old maps of Saxony",
+				"1734 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1734",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Johann Matthias Hase - Partes orientaliores Imperii Arabici 67 MP historical map (Nuremberg 1742, Polona ZZK 5 036)",
+			"description_en": "1742 Nuremberg 66.5-megapixel hand-colored historical copperplate map \"Tabulae pars prima exhibens orientaliores imperii Arabici post schisma et temp. Mahmud I\" showing Persia, Mesopotamia, Central Asia, and northwestern India under the Ghaznavids, by Johann Matthias Hase (1684-1742); National Library of Poland.",
+			"categories": [
+				"Johann Matthias Hase",
+				"1742 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1742"
+		},
+		{
+			"seq": 10,
+			"stem": "Homann Heirs - Neu vermehrter curioser Meilen-Zeiger European distance table 146 MP engraving (Nuremberg 1731, Polona ZZK W-386)",
+			"description_en": "1731 Nuremberg 145.8-megapixel hand-colored engraved European road-distance matrix \"Neu vermehrter curioser Meilen-Zeiger der vornehmsten Städte in Europa besonders in Teutschland\" published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"1731 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1731",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Giorgio Ghisi - Venus and Vulcan 64 MP Renaissance copperplate engraving (ante 1582, Polona G.63790)",
+			"description_en": "Pre-1582 63.9-megapixel Italian Mannerist copperplate engraving depicting Venus and Vulcan with Cupid, by Giorgio Ghisi (ca. 1520-1582); National Library of Poland.",
+			"categories": [
+				"Engravings by Giorgio Ghisi",
+				"Venus and Vulcan",
+				"National Library of Poland"
+			],
+			"date_override": "before 1582"
+		},
+		{
+			"seq": 12,
+			"stem": "Jan de Visscher after Cornelis Visscher - The Moor archer 33 MP Dutch engraving (Amsterdam ante 1692, Polona G.31.820)",
+			"description_en": "Pre-1692 Amsterdam 33.3-megapixel Dutch Golden Age copperplate engraving \"Dus heeft den Moor met pyl en boogh...\" (The Moor holding bow and arrows) by Jan de Visscher (1636-1692) after Cornelis Visscher (1619-1662), published by Justus Danckerts; National Library of Poland.",
+			"categories": [
+				"Jan de Visscher",
+				"Cornelis Visscher",
+				"National Library of Poland"
+			],
+			"date_override": "before 1692"
+		},
+		{
+			"seq": 13,
+			"stem": "Francesco Bartolozzi after G. B. Cipriani - Prudence and Beauty 64 MP red stipple engraving (London 1782, Polona G.9337)",
+			"description_en": "15 September 1782 London 64.0-megapixel red-chalk stipple engraving \"Prudence and Beauty: Prudence endeavouring to retain Beauty from following the insinuation of Love\" by Francesco Bartolozzi (1727-1815) after Giovanni Battista Cipriani (1727-1785); National Library of Poland.",
+			"categories": [
+				"Prints by Francesco Bartolozzi",
+				"Giovanni Battista Cipriani",
+				"National Library of Poland"
+			],
+			"date_override": "1782-09-15"
+		},
+		{
+			"seq": 14,
+			"stem": "William Hogarth - The Enraged Musician 38 MP copperplate engraving (London 1741, Polona G.44990)",
+			"description_en": "1741 London 37.8-megapixel satirical copperplate engraving \"The Enraged Musician\" by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"The Enraged Musician",
+				"National Library of Poland"
+			],
+			"date_override": "1741"
+		},
+		{
+			"seq": 15,
+			"stem": "William Hogarth - An Election Entertainment 38 MP copperplate engraving (London 1755, Polona G.44972)",
+			"description_en": "1755 London 37.8-megapixel satirical copperplate engraving \"An Election Entertainment\" from the series \"Four Prints of an Election\" by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"The Humours of an Election",
+				"National Library of Poland"
+			],
+			"date_override": "1755"
+		},
+		{
+			"seq": 16,
+			"stem": "William Hogarth - Night from The Four Times of Day 38 MP engraving (London 1738, Polona G.44979)",
+			"description_en": "1738 London 37.8-megapixel copperplate engraving \"Night\" from the series \"The Four Times of Day\" by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"Four Times of the Day by William Hogarth",
+				"National Library of Poland"
+			],
+			"date_override": "1738"
+		},
+		{
+			"seq": 17,
+			"stem": "William Hogarth - Cruelty in Perfection 38 MP copperplate engraving (London 1751, Polona G.44982)",
+			"description_en": "1751 London 37.8-megapixel copperplate engraving \"Cruelty in Perfection\" (Plate 3 of \"The Four Stages of Cruelty\") by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"The Four Stages of Cruelty",
+				"National Library of Poland"
+			],
+			"date_override": "1751"
+		},
+		{
+			"seq": 18,
+			"stem": "Vincenzo Brenna - Polychrome barrel-vaulted hall wall elevation 35 MP architectural watercolor (1777-1778, Polona R.5031)",
+			"description_en": "1777-1778 34.8-megapixel polychrome watercolor architectural elevation \"Sala ze sklepieniem kolebkowym\" showing alternative grotesque wall and vault decoration schemes, by Italian architect Vincenzo Brenna (1745-1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777–1778"
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Head of the Crucifix by Baccio da Montelupo in San Lorenzo Florence 37 MP albumen print (ca. 1890, Polona F.73717)",
+			"description_en": "Ca. 1890 Florence 36.7-megapixel archival albumen print by Fratelli Alinari depicting the head of the Renaissance wooden Crucifix carved by Baccio da Montelupo (1469-1523) in the Basilica of San Lorenzo, Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Baccio da Montelupo",
+				"San Lorenzo (Florence)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Adelphoi Zangaki - Village de Beit-Djalah pres Bethleem 59 MP albumen photograph (ca. 1875, Polona F.22685)",
+			"description_en": "Ca. 1875 58.7-megapixel archival albumen photograph \"Village de Beit-Djalah près Bethléem\" showing a panoramic view of Beit Jala near Bethlehem, by Adelphoi Zangaki (Zangaki Brothers); National Library of Poland.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Beit Jala",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Bisson Freres - Portrait of a woman with child 27 MP albumen print (Paris ca. 1862, Polona F.88378)",
+			"description_en": "Ca. 1862 Paris 27.3-megapixel archival albumen studio portrait of an unidentified woman and child, verso-stamped \"Bisson Frères Photographes de l'Empereur Paris\"; National Library of Poland.",
+			"categories": [
+				"Bisson family",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1862",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 9 No. 234 23 December 1869 front page (Warsaw Salomon Lewental 1869, Polona Klosy-1869-234)",
+			"description_en": "23 December 1869 Warsaw 23.1-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 9, No. 234), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1869-12-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 5 No. 123 7 November 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-123)",
+			"description_en": "7 November 1867 Warsaw 13.0-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 5, No. 123), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-11-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 4 No. 96 1 May 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-96)",
+			"description_en": "1 May 1867 Warsaw 12.2-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 4, No. 96), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-05-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy Vol. 12 No. 291 26 January 1871 front page (Warsaw Salomon Lewental 1871, Polona Klosy-1871-291)",
+			"description_en": "26 January 1871 Warsaw 20.8-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 12, No. 291), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1871 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1871-01-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Franz Schubert - Variationen uber ein franzosisches Lied Op. 10 four-hand title page (Leipzig Breitkopf ca. 1880, Polona Mus.III.89.296)",
+			"description_en": "Ca. 1880 Leipzig 12.4-megapixel title page of \"Pianoforte-Werke zu 4 Händen, Nr. 1: Variationen über ein französisches Lied, Op. 10 (D. 624)\" by Franz Schubert (1797-1828), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Felix Mendelssohn - 3 Caprices pour le piano Op. 33 29 MP title page (Paris Brandus 1846, Polona Mus.III.162.032)",
+			"description_en": "1846 Paris 28.6-megapixel title page of \"3 Caprices pour le piano, Op. 33\" by Felix Mendelssohn-Bartholdy (1809-1847), published by Brandus et Cie; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 33,
+			"stem": "Charles Gounod - Primavera Melodie illustrated cover (Paris Choudens ca. 1850, Polona Mus.III.96.564)",
+			"description_en": "Ca. 1850 Paris 13.1-megapixel lithographed illustrated cover of \"Primavera: Mélodie\" by Charles Gounod (1818-1893) on a poem by Théophile Gautier (1811-1872), published by Choudens; National Library of Poland.",
+			"categories": [
+				"Sheet music of Charles Gounod",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Schubert - Zwei Satze der unvollendeten Sinfonie in h-moll 31 MP title page (Vienna C. A. Spina 1868, Polona Mus.III.91.674)",
+			"description_en": "1868 Vienna 31.3-megapixel early title page of \"Zwei Sätze der unvollendeten Sinfonie in h-moll\" (Symphony No. 8 in B minor, D. 759, Unfinished) by Franz Schubert (1797-1828), arranged by Leopold Alexander Zellner (1823-1894) and published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"D 759 – Unfinished Symphony",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 35,
+			"stem": "Charles Gounod - Faust Valse first page (Warsaw Gebethner and Wolff ca. 1875, Polona Mus.III.72.517)",
+			"description_en": "Ca. 1875 Warsaw 10.8-megapixel engraved score page of \"Faust: Valse\" from the opera \"Faust\" by Charles Gounod (1818-1893), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Faust (opera)",
+				"Sheet music of Charles Gounod",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Schubert - Marches originales pour piano a 4 mains Edition Peters title page (Leipzig ca. 1880, Polona Mus.III.94.312)",
+			"description_en": "Ca. 1880 Leipzig 10.5-megapixel oblong Edition Peters title page of \"Marches originales pour piano à 4 mains\" by Franz Schubert (1797-1828); National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
