@@ -1,0 +1,428 @@
+{
+	"batch": 192,
+	"summary_title": "Add Polona Batch 192 manifest and receipts",
+	"summary_body": "Adds 32 curated full-resolution public-domain scans from Polona.pl: four 1504-1566 Renaissance prints highlighted by 1504 Krakow Kasper Hochfeder Jan Vitreatoris Opusculum de arte memorativa, 1525 Rome Paolo Giovio Libellus de legatione Basilii magni principis Moschoviae with woodcut title border, 1566 Antwerp 32 MP Stanislaw Hozjusz Opera (Czartoryski Library), and 1518 Krakow Jan Haller 33 MP Statuta provincialia Gnesnensi (Franciscan Library), six 38-148 MP historic maps (148 MP 1801 Jan Tustanowski Myszkowice forest manuscript map, 146 MP 1824 Warsaw Seweryn Oleszczynski Mappa Polski i Litwy 1772, 88 MP 1809 Weimar Nile/Egypt/Nubia/Ethiopia, 79 MP 1876 Krakow Old Vistula plan by Moraczewski & Salb, 54 MP 1819 Edinburgh John Thomson Europe, 38 MP Sidney Hall Europe), eight 1748-1841 prints and drawings (80 MP & 70 MP Johann Elias Ridinger engravings, two 32 MP Martin Elias Ridinger hunting engravings, two Daniel Chodowiecki plates, Stanislaw Kostka Potocki architectural villa plan, James Hopwood Bohdan Zaleski portrait), five verso-verified 1860-1880 Jan Mieczkowski Warsaw portraits (Bronislawa Dowiakowska, Marcelina Piotrowska nee Radziwill, Dr. Karol Benni autographed 1873, Julian Ochorowicz, General Friedrich von Berg), four 1860-1868 Wikidata-linked Tygodnik Illustrowany issues, and five 1820-1880 scores highlighted by the iconic 1831 Warsaw first edition of Karol Kurpinski's Warszawianka.",
+	"creator_death_years": {
+		"Jan Vitreatoris z Trzemeśni (ca 1450-1515)": 1515,
+		"Giovio, Paolo (1483-1552)": 1552,
+		"Hozjusz, Stanisław (1504-1579)": 1579,
+		"Ridinger, Martin Elias (ca 1730-1780)": 1780,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Potocki, Stanisław Kostka (1755-1821)": 1821,
+		"Hopwood, James (1795-post 1855)": 1855,
+		"Ridinger, Johann Elias (1698-1767) Rytownik. Autor wzoru": 1767,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Gounod, Charles (1818-1893)": 1893,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Kątski, Antoni (1817-1899)": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan Vitreatoris z Trzemesni - Opusculum de arte memorativa Renaissance title page (Krakow Kasper Hochfeder 1504, Polona SD XVI.Qu.270)",
+			"description_en": "1504 Kraków 17.9-megapixel early Polish Renaissance title page of \"Opusculum de arte memorativa longe utilissimum\" by Jan Vitreatoris z Trzemeśni (Jan Szklarek, ca. 1450–1515), printed by Kasper Hochfeder on 13 September 1504; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"1504 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1504-09-13"
+		},
+		{
+			"seq": 3,
+			"stem": "Paolo Giovio - Libellus de legatione Basilii magni principis Moschoviae ad Clementem VII woodcut title page (Rome F. M. Calvo 1525, Polona SD XVI.Qu.323)",
+			"description_en": "1525 Rome 17.1-megapixel Renaissance title page with architectural woodcut border of \"Pauli Iovii Novocomensis Libellus de legatione Basilii magni principis Moschoviae ad Clementem VII Pont. Max.\" by Italian historian Paolo Giovio (1483–1552), printed by Francesco Minizio Calvo; National Library of Poland.",
+			"categories": [
+				"Paolo Giovio",
+				"16th-century books",
+				"1525 books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1525"
+		},
+		{
+			"seq": 4,
+			"stem": "Stanislaw Hozjusz - Opera quae hactenus extiterunt omnia 32 MP title page (Antwerp Steelsius 1566, Polona Czartoryski 801 III Cim)",
+			"description_en": "1566 Antwerp 32.4-megapixel Renaissance title page of \"D. Stanislai Hosii Cardinalis, Episcopi Varmiensis... Opera quae hactenus extiterunt omnia\" by Polish Cardinal Stanisław Hozjusz (1504–1579), edited by Henricus Dunghen and printed by the widow and heirs of Joannes Steelsius; Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"Stanisław Hozjusz",
+				"16th-century books",
+				"1566 books",
+				"Latin-language books",
+				"Books from Belgium",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1566"
+		},
+		{
+			"seq": 5,
+			"stem": "Statuta provincialia toti provinciae Gnesnensi valentia 33 MP woodcut spread (Krakow Jan Haller 1518, Polona Franciscan Inc.254.II adl.)",
+			"description_en": "1518 Kraków 32.5-megapixel double-page spread with heraldic woodcut title border of \"Statuta provincialia toti provinciae Gnesnensi valentia\", printed by Jan Haller; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"16th-century books",
+				"1518 books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1518",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Charte vom Nil-Strome oder Aegypten Nubien und Habesch 88 MP hand-colored map (Weimar Geographisches Institut 1809, Polona ZZK 318)",
+			"description_en": "1809 Weimar 87.8-megapixel hand-colored copperplate map \"Charte vom Nil-Strome oder Aegypten, Nubien und Habesch\" depicting the Nile basin across Egypt, Nubia, and Ethiopia, published by the Geographisches Institut in Weimar; National Library of Poland.",
+			"categories": [
+				"19th-century maps of Egypt",
+				"Old maps of the Nile",
+				"Old maps of Ethiopia",
+				"Old maps of Sudan",
+				"1809 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1809",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Maciej Moraczewski and Marcin Salb - Plan sytuacyjny koryta Starej Wisly 79 MP Krakow map (Krakow 1876, Polona ZZK 1 269)",
+			"description_en": "1876 Kraków 79.4-megapixel lithographed municipal engineering map \"Plan sytuacyjny koryta Starej Wisły\" showing the Old Vistula channel between Stradom, Kazimierz, and Grzegórzki, authored by Maciej Moraczewski (1840–1928) and lithographed by Marcin Salb for the Kraków City Magistrate; National Library of Poland.",
+			"categories": [
+				"Old maps of Kraków",
+				"Vistula in Kraków",
+				"1876 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Maciej Moraczewski (1840–1928); lith. Marcin Salb",
+			"date_override": "1876",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "John Thomson and James Wyld - Europe 54 MP hand-colored copperplate map (Edinburgh 1819, Polona ZZK 23 066)",
+			"description_en": "1819 Edinburgh 53.8-megapixel hand-colored copperplate map \"Europe\" drawn by James Wyld (1790–1836), engraved by N. R. Hewitt, and published by John Thomson & Co.; National Library of Poland.",
+			"categories": [
+				"Old maps of Europe",
+				"1819 maps",
+				"National Library of Poland"
+			],
+			"author_override": "James Wyld (1790–1836); engr. N. R. Hewitt; pub. John Thomson (1777–1840)",
+			"date_override": "1819",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Sidney Hall - Europe 38 MP hand-colored engraved map (London Longman ante 1860, Polona ZZK 22 874)",
+			"description_en": "Mid-19th-century (before 1860) London 37.7-megapixel hand-colored engraved map \"Europe\" drawn by British cartographer Sidney Hall (1788–1831) and published by Longman & Co.; National Library of Poland.",
+			"categories": [
+				"Old maps of Europe",
+				"19th-century maps of Europe",
+				"National Library of Poland"
+			],
+			"author_override": "Sidney Hall (1788–1831)",
+			"date_override": "1850s",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Seweryn Oleszczynski - Mappa Polski i Litwy z roku 1772 146 MP engraved map (Warsaw 1824, Polona ZZK 27 966)",
+			"description_en": "1824 Warsaw 145.7-megapixel engraved historical map \"Mappa Polski i Litwy z roku 1772\" depicting the Polish-Lithuanian Commonwealth prior to the First Partition, engraved by Seweryn Oleszczyński (1801–1876); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"Old maps of Belarus",
+				"1824 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Seweryn Oleszczyński (1801–1876)",
+			"date_override": "1824",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Jan Tustanowski - Mappa lasu wsi Myszkowiec 148 MP manuscript estate map (Myszkowice 1801, Polona ZZK 1 990)",
+			"description_en": "1801 147.8-megapixel hand-drawn ink-and-wash cadastral manuscript map \"Mappa lasu wsi Myszkowiec [...] dziedziczney Wielmożnego Erazma Zabilskiego\" surveyed by geometer Jan Tustanowski; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Manuscript maps",
+				"1801 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Jan Tustanowski (surveyor, fl. 1801)",
+			"date_override": "1801",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Martin Elias Ridinger after Johann Elias Ridinger - Vogelfaenger auf den Vogelherd 32 MP engraving (Augsburg ante 1780, Polona G.32540)",
+			"description_en": "18th-century (before 1780) Augsburg 31.8-megapixel copperplate engraving \"Vogelfænger aüf den Vogel-herd mit seinem geræthe ziehend / Oiseleur sur l'oiselerie tirant les filets\" by Martin Elias Ridinger (ca. 1730–1780) after Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"18th-century engravings",
+				"Hunting in art",
+				"National Library of Poland"
+			],
+			"date_override": "1770s"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Virgils Aeneis travestirt von Blumauer Plate 9 Dido and Aeneas in the cave 24 MP etching (1789, Polona G.1062/Sz.)",
+			"description_en": "1789 23.6-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 9 (\"Was die beyden Liebenden in der Höhle thaten\") of Aloys Blumauer's \"Virgils Aeneis travestirt\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1789 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 17,
+			"stem": "Martin Elias Ridinger after Johann Elias Ridinger - Besuch Knecht der den Hirsch mit dem Leit-Hund sprengt 32 MP engraving (Augsburg 1764, Polona G.32542)",
+			"description_en": "1764 Augsburg 32.2-megapixel copperplate hunting engraving \"Besuch Knecht der den Hirsch mit dem Seit Hund sprengt / Le conducteur du limier qui lance le cerf\" by Martin Elias Ridinger (ca. 1730–1780) after Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"18th-century engravings",
+				"Hunting in art",
+				"National Library of Poland"
+			],
+			"date_override": "1764"
+		},
+		{
+			"seq": 18,
+			"stem": "Stanislaw Kostka Potocki - Villa with terrace architectural plan drawing (ca. 1781-1810, Polona R.4900)",
+			"description_en": "Late 18th- or early 19th-century (1781–1810) 6.8-megapixel ink-and-wash neoclassical architectural plan drawing of a villa with terrace by Polish statesman and architect Stanisław Kostka Potocki (1755–1821); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1781–1810"
+		},
+		{
+			"seq": 19,
+			"stem": "James Hopwood after Jozef Szymon Kurowski - Portrait of Polish Romantic poet Bohdan Zaleski 18 MP engraving (Paris 1839-1841, Polona G.6652/I)",
+			"description_en": "1839–1841 Paris 17.9-megapixel steel/copperplate portrait engraving \"Bohdan Zaleski : Né à Bohatyrka en Ukraine le 14 Février 1802\" by James Hopwood the Younger (1795–1855) after Józef Szymon Kurowski (1809–1851), printed by Mangeon; National Library of Poland.",
+			"categories": [
+				"Józef Bohdan Zaleski",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1839–1841"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Centi-Folium Stultorum Plate 8 Aufschneidrischer-Narr etching (1782, Polona G.1348/Sz.)",
+			"description_en": "1782 8.7-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 8 (\"Aufschneidrischer-Narr / Fanfaron\") of Abraham a Sancta Clara's \"Centi-Folium Stultorum\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1782 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 21,
+			"stem": "Johann Elias Ridinger - Two studies of a reclining lion 70 MP copperplate engraving (Augsburg 1748, Polona G.9279/I)",
+			"description_en": "1748 70.1-megapixel copperplate engraving depicting two naturalistic studies of a reclining lion by German master animalier Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Lions in art",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1748"
+		},
+		{
+			"seq": 22,
+			"stem": "Johann Elias Ridinger - Acanthion Cuniculus Americanus Mus Alpinus 80 MP hand-colored engraving (Augsburg ante 1767, Polona G.9260/II)",
+			"description_en": "Mid-18th-century (no later than 1767) 80.1-megapixel hand-colored natural-history copperplate engraving \"Acanthion, Cuniculus Americanus, Mus Alpinus = Der Igel, Meer Schweinlein, das Murmel Thier\" by Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1767"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of opera soprano Bronislawa Dowiakowska in stage dress (Warsaw ca. 1870, Polona F.503)",
+			"description_en": "Circa 1870 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Polish opera soprano Bronisława Dowiakowska (1840–1910) in stage costume by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Marcelina Piotrowska nee Radziwill (Warsaw ca. 1860, Polona F.15949)",
+			"description_en": "Circa 1860 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Marcelina Piotrowska (née Radziwiłł) by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of physician Karol Benni autographed 1873 (Warsaw 1873, Polona F.6781)",
+			"description_en": "1873 Warsaw 4.9-megapixel studio carte-de-visite albumen portrait of Polish physician and otolaryngologist Karol Benni (1843–1916) by Jan Mieczkowski (1830–1889), inscribed and dated 4 May 1873 on the backmarked verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 28,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of philosopher and inventor Julian Ochorowicz (Warsaw ca. 1880, Polona F.2074/W)",
+			"description_en": "Circa 1880 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Polish philosopher, psychologist, and inventor Julian Ochorowicz (1850–1917) by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Julian Ochorowicz",
+				"1880s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Jan Mieczkowski - Portrait of Field Marshal Friedrich Wilhelm Rembert von Berg in uniform (Warsaw ca. 1865, Polona F.6765/AFF.I-3)",
+			"description_en": "Circa 1865 Warsaw 11.4-megapixel studio albumen portrait of General Friedrich Wilhelm Rembert von Berg (Fedor Berg, 1794–1874), Namiestnik of the Kingdom of Poland, by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Friedrich Wilhelm Rembert von Berg",
+				"1860s portrait photographs",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 1 No. 6 illustrated weekly front page (Warsaw Jozef Unger 8 February 1868, Polona mf. 32476)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 2, Vol. 1, No. 6 (8 February 1868), published in Warsaw by Józef Unger (1817–1874); 17.4-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1868-02-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 11 No. 295 illustrated weekly front page (Warsaw Jozef Unger 20 May 1865, Polona mf. 32413)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 11, No. 295 (20 May 1865), featuring a woodcut portrait medallion, published in Warsaw by Józef Unger (1817–1874); 17.5-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1865-05-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 2 No. 32 illustrated weekly front page (Warsaw Jozef Unger 8 August 1868, Polona mf. 32477)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 2, Vol. 2, No. 32 (8 August 1868), illustrating Ignacy Krasicki's fables, published in Warsaw by Józef Unger (1817–1874); 17.7-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1868-08-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 2 No. 62 illustrated weekly front page (Warsaw Jozef Unger 1 December 1860, Polona mf. 32895)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 2, No. 62 (1 December 1860), featuring a woodcut portrait, published in Warsaw by Józef Unger (1817–1874); 17.2-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1860 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1860-12-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Charles Gounod - Faust Act III melody Polish sheet music title page (Warsaw G. Sennewald ca. 1880, Polona Mus.III.154.256)",
+			"description_en": "Circa 1880 Warsaw 23.3-megapixel ornate lithographed sheet music title page of Charles Gounod's (1818–1893) opera \"Faust\", No. 3 Act III duet melody with Polish text by Leopold Matuszyński (1820–1893), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Faust (opera)",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Karol Kurpinski - Dumanie nad mogila Wandy clavichord and violin score (Warsaw A. Plachecki 1820, Polona Mus.II.15.988 Cim.)",
+			"description_en": "1820 Warsaw 6.5-megapixel engraved first score page of \"Dumanie nad mogiłą Wandy : na klawikord i skrzypce\" by Polish composer Karol Kurpiński (1785–1857), engraved by A. Płachecki; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 36,
+			"stem": "Karol Kurpinski and Casimir Delavigne - Spiew pod tytulem Warszawianka 1831 first edition title page (Warsaw T. Vivier 1831, Polona Mus.II.17.292 Cim.)",
+			"description_en": "1831 Warsaw 12.0-megapixel illustrated lithographed first-edition title page of the November Uprising patriotic anthem \"Śpiew pod tytułem Warszawianka\", music by Karol Kurpiński (1785–1857) to lyrics by Casimir Delavigne (1793–1843), first performed at the National Theatre on 5 April 1831, published by T. Vivier; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"November Uprising",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 38,
+			"stem": "Karol Kurpinski - Pienia nabozne sacred songs engraved title page (Warsaw Fr. Klukowski 1825, Polona Mus.III.128.921 Cim.)",
+			"description_en": "1825 Warsaw 22.5-megapixel engraved title page of \"Pienia nabożne\" composed by Karol Kurpiński (1785–1857) to texts by Alojzy Feliński (1771–1820) and Józef Dionizy Minasowicz (1792–1849), engraved by A. Płachecki and published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 40,
+			"stem": "Antoni Katski - Le reveil du lion caprice heroique Op. 115 31 MP title page (Berlin and Posen Bote und Bock 1853-1855, Polona Mus.III.151.812)",
+			"description_en": "1853–1855 Berlin and Poznań 31.2-megapixel decorative sheet music title page of \"Le réveil du lion : caprice héroïque pour le piano, op. 115\" by Polish pianist-composer Antoni Kątski (Antoine de Kontski, 1817–1899), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853–1855"
+		}
+	]
+}
