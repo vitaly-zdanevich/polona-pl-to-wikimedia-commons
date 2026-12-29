@@ -1,0 +1,310 @@
+{
+	"batch": 219,
+	"summary_title": "Add Polona Batch 219 manifest and receipts",
+	"summary_body": "Adds 25 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two landmark early prints at BJ (1510 Krakow Jan Haller 22 MP Eutropius heraldic woodcut title page & 1632 Gdansk Andrzej Hunefeld Biblia Gdanska Polish Protestant Bible), six 39-121 MP maps & atlases (121 MP 1768 Berlin Isaak Jakob von Petri Electorate of Saxony, 120 MP 1865 Gotha Stieler/Petermann Hand-Atlas at BJ, 105 MP 1844 Meyer/Radefeld Italy, 42 MP 1870 Warsaw Otton Fleck Kurjer Warszawski Franco-Prussian War map of Germany, 42 MP ca. 1745 Seutter/Lotter Poland-Lithuania, 39 MP 1827 Warsaw Juliusz Kolberg Atlas Krolestwa Polskiego heraldic title sheet), 54 MP engraving after Adriaen van Ostade, five 9-46 MP archival photographs (three 35 MP 1870-1890 Adelphoi Zangaki Egyptian tombs at KUL Library, 46 MP 1880 Kolomyja Juliusz Dutkiewicz Czernelica Castle gate mount, 9 MP ca. 1860 verso-stamped Jan Mieczkowski portrait of poet Wladyslaw Syrokomla), four 1864-1879 Tygodnik Illustrowany issues (incl. 1879 No. 205 Rysunki Jana Matejki), and seven 1824-1875 Zebrzanski/Lindner/Herz/Truzzi/Haydn/Weber/Czerny scores.",
+	"creator_death_years": {
+		"Kolberg, Juliusz (1776-1831). Autor": 1831,
+		"Seutter, Matthäus (1678-1756). Wydawca": 1756,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Dutkiewicz, Juliusz": 1908,
+		"Lindner, August. Kompozytor": 1878,
+		"Herz, Henri (1803-1888) Kompozytor": 1888,
+		"Truzzi, Luigi (1799-1864)": 1864,
+		"Haydn, Joseph (1732-1809) Kompozytor": 1809,
+		"Weber, Carl Maria von (1786-1826)": 1826,
+		"Czerny, Carl (1791-1857)": 1857
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Biblia Gdanska Biblia Swieta Polish Protestant Bible first edition half-title (Gdansk Andrzej Hunefeld 1632, Polona BJ St. Dr. 311273 I)",
+			"description_en": "1632 Gdańsk 15.2-megapixel opening title leaf of the first edition of the Gdańsk Bible (\"Biblia Święta, to jest Księgi Starego y Nowego Przymierza\"), translated into Polish by Daniel Mikołajewski (d. 1634) and Jan Turnowski (1567-1629) and printed by Andrzej Hünefeld; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Biblia gdańska",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1632",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Eutropius - Decem libri historiarum Polish-Lithuanian heraldic woodcut title page (Krakow Jan Haller 1510, Polona BJ St. Dr. Cim. 4099)",
+			"description_en": "1510 Kraków 21.7-megapixel Renaissance woodcut title page featuring the coats of arms of Poland, Lithuania, and Kraków for Roman historian Eutropius's \"Decem libri historiarum\" (Breviarium historiae Romanae), printed by Jan Haller; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Eutropius (historian)",
+				"1510 books",
+				"Latin-language books",
+				"Books from Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Eutropius (4th century)",
+			"date_override": "1510",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Otton Fleck - Mappa Niemiec Kurjer Warszawski Franco-Prussian War 42 MP map (Warsaw 1870, Polona WBP Lublin 146)",
+			"description_en": "1870 Warsaw 42.1-megapixel Polish Franco-Prussian War newspaper supplement map \"Mappa Niemiec: dodatek do Kurjera Warszawskiego\", lithographed by Otton Fleck (1843-1908); Voivodeship Public Library in Lublin.",
+			"categories": [
+				"Old maps of Germany",
+				"1870 maps"
+			],
+			"author_override": "Otton Fleck (1843–1908)",
+			"date_override": "1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Carl Christian Franz Radefeld and Joseph Meyer - Neueste Karte von Italien 105 MP map (Hildburghausen 1844, Polona ZZK 23 030)",
+			"description_en": "1844 Hildburghausen 104.5-megapixel hand-colored steel-engraved map \"Neueste Karte von Italien\" by Carl Christian Franz Radefeld (1788-1874) for Joseph Meyer's Bibliographisches Institut (1796-1856); National Library of Poland.",
+			"categories": [
+				"Old maps of Italy",
+				"1844 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1844",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Isaak Jakob von Petri and Johann David Schleuen - General-Charte vom Churfürstenthum Sachsen 121 MP map (Berlin 1768, Polona ZZK 11 000)",
+			"description_en": "1768 Berlin 120.6-megapixel Baroque copperplate map sheet \"Gantz neue und vollstaendige geographische General-Charte vom gantzen Churfürstenthum Sachsen\" surveyed by Isaak Jakob von Petri (1701-1776), engraved by Johann David Schleuen (1711-1774), and printed by Georg Jakob Decker; National Library of Poland.",
+			"categories": [
+				"Old maps of Saxony",
+				"1768 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1768",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Adolf Stieler August Petermann and Hermann Berghaus - Hand-Atlas uber alle Theile der Erde 120 MP title page (Gotha Justus Perthes 1865, Polona BJ Kartogr. 257 IV)",
+			"description_en": "1865 Gotha 119.8-megapixel engraved title page of Adolf Stieler's \"Hand-Atlas über alle Theile der Erde\" revised by August Petermann (1822-1878), Hermann Berghaus (1828-1890), and Friedrich von Stülpnagel (1786-1865), published by Justus Perthes; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stielers Handatlas",
+				"1865 books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1865",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Juliusz Kolberg - Atlas Krolestwa Polskiego heraldic title sheet 39 MP lithograph (Warsaw 1827, Polona ZZK 0.5 611)",
+			"description_en": "1827 Warsaw 38.9-megapixel lithographed heraldic title sheet of \"Atlas Królestwa Polskiego = Atlas du Royaume de Pologne\" framed by the coats of arms of the eight voivodeships of Congress Poland, by Juliusz Kolberg (1776-1831); National Library of Poland.",
+			"categories": [
+				"Juliusz Kolberg",
+				"1827 books",
+				"National Library of Poland"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 10,
+			"stem": "Matthaus Seutter and Tobias Conrad Lotter - Poloniae Regnum ut et Magni Ducatus Lithuaniae 42 MP map (Augsburg ca. 1745, Polona ZZK 14 676)",
+			"description_en": "Ca. 1745 Augsburg 41.6-megapixel hand-colored copperplate map \"Poloniae Regnum ut et Magni Ducat. Lithuaniae Accuratiss. Delin.\" published by Matthäus Seutter (1678-1756) and engraved by Tobias Conrad Lotter (1717-1777); National Library of Poland.",
+			"categories": [
+				"Matthäus Seutter",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"1740s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1745"
+		},
+		{
+			"seq": 18,
+			"stem": "After Adriaen van Ostade - Man at window with pipe and tankard pair of etchings 54 MP sheet (ante 1800, Polona G.31572)",
+			"description_en": "Pre-1800 53.7-megapixel paired Dutch genre etchings depicting tavern figures smoking a pipe and drinking at a window, after Adriaen van Ostade (1610-1685); National Library of Poland.",
+			"categories": [
+				"Adriaen van Ostade",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (18th century) after Adriaen van Ostade (1610–1685)",
+			"date_override": "before 1800",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Adelphoi Zangaki - Thebes Tomb of Ramesses V and Ramesses VI KV9 painted pillars 35 MP albumen photograph (1870-1890, Polona KUL F-642)",
+			"description_en": "1870-1890 34.9-megapixel archival albumen photograph \"Thèbes. Tombe de Ramsès V et Ramsès VI\" showing painted hieroglyphic pillars inside Tomb KV9 in the Valley of the Kings, Egypt, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"KV9"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Adelphoi Zangaki - Saqqara ancient Egyptian bas-relief sacrifice of oxen 35 MP albumen photograph (1870-1890, Polona KUL F-579)",
+			"description_en": "1870-1890 35.2-megapixel archival albumen photograph \"Le sacrifice de boeufs à Sakkara\" depicting Old Kingdom funerary offering reliefs in the Mastaba of Ti at Saqqara, Egypt, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Saqqara"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Adelphoi Zangaki - Saqqara Mastaba of Ti carved tomb reliefs 35 MP albumen photograph (1870-1890, Polona KUL F-580)",
+			"description_en": "1870-1890 35.0-megapixel archival albumen photograph \"Tombeau de Ti à Sakkara\" showing Old Kingdom funerary reliefs at Saqqara, Egypt, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Saqqara"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Portrait of poet Wladyslaw Syrokomla carte de visite (Warsaw ca. 1860, Polona F.14770)",
+			"description_en": "Ca. 1860 Warsaw 8.9-megapixel archival albumen carte de visite portrait of Polish-Belarusian poet Władysław Syrokomla (Ludwik Kondratowicz, 1823-1862), verso-stamped \"Zakład Fotograficzny Jana Mieczkowskiego w Warszawie\" (Jan Mieczkowski, 1830-1889); National Library of Poland.",
+			"categories": [
+				"Władysław Syrokomla",
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Juliusz Dutkiewicz - Pokucie Czernelica Castle entrance gate 46 MP albumen photograph (Kolomyja 1880, Polona F.12718)",
+			"description_en": "1880 Kołomyja 45.5-megapixel archival albumen photograph \"Pokucie, powiat horodeński: widok bramy zamku w Czernelicy\" showing the 17th-century fortified gatehouse of Chernelytsia Castle (Pokuttia / Ivano-Frankivsk Oblast, Ukraine), photographed by Juliusz Dutkiewicz (1834-ca. 1908) for the 1880 Pokucie Ethnographic Exhibition; National Library of Poland.",
+			"categories": [
+				"Historical images of Chernelytsia",
+				"Juliusz Dutkiewicz",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 15 No. 390 19 June 1875 front page (Warsaw Jozef Unger 1875, Polona mf. 32374)",
+			"description_en": "19 June 1875 Warsaw 17.4-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 15, No. 390), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1875 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1875-06-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Vol. 9 No. 229 13 February 1864 Wawrzyniec Surowiecki front page (Warsaw 1864, Polona mf. 32898)",
+			"description_en": "13 February 1864 Warsaw 17.7-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 9, No. 229) featuring a woodcut portrait of economist and historian Wawrzyniec Surowiecki, published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1864-02-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 2 No. 47 21 November 1868 front page (Warsaw Jozef Unger 1868, Polona mf. 32477)",
+			"description_en": "21 November 1868 Warsaw 17.8-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 2, No. 47), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-11-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 8 No. 205 29 November 1879 Rysunki Jana Matejki front page (Warsaw 1879, Polona mf. 33418)",
+			"description_en": "29 November 1879 Warsaw 18.0-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, Vol. 8, No. 205) featuring a historical drawing after Jan Matejko (\"Rysunki Jana Matejki\"); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1879 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1879-11-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "A. Zebrzanski after Rossini - Walses sur differentes themes de Rossini title page (Warsaw A. Brzezina ca. 1824, Polona BJ Muz. 19864 III)",
+			"description_en": "Ca. 1824 Warsaw 14.1-megapixel early Polish oblong title page of \"Walses sur différentes thèmes de Rossini arrangées pour le pianoforte\" by A. Zebrzański, published by Antoni Brzezina & Comp.; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "A. Zebrzański (fl. 1824)",
+			"date_override": "ca. 1824",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "August Lindner - 6 Airs favoris for cello and piano Op. 16 28 MP floral title page (Offenbach J. Andre 1864, Polona Mus.III.121.147)",
+			"description_en": "1864 Offenbach am Main 27.7-megapixel floral-bordered title page of \"6 Airs favoris: transcriptions non difficiles pour violoncelle avec accompagnement de piano, Op. 16\" by German cellist and composer August Lindner (1820-1878), published by Johann André; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 32,
+			"stem": "Henri Herz and Charles Philippe Lafont - Variations Concertantes on Auber Fra Diavolo 24 MP title page (Mainz Schott 1832, Polona Mus.III.97.007)",
+			"description_en": "1832 Mainz 24.3-megapixel title page of \"Variations Concertantes pour Piano & Violon sur la Barcarolle favorite de Fra Diavolo de D. F. E. Auber\" by Henri Herz (1803-1888) and Charles Philippe Lafont (1781-1839), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Fra Diavolo",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 33,
+			"stem": "Luigi Truzzi - Hunten Herz Gerke e Moscheles pot-pourri Op. 20 score page (Milan G. Canti ca. 1837, Polona Mus.III.162.073)",
+			"description_en": "Ca. 1837 Milan 11.1-megapixel engraved first music page of \"Hünten, Herz, Gerke e Moscheles pot-pourri per pianoforte, Op. 20\" by Italian composer and arranger Luigi Truzzi (1799-1864), published by G. Canti; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1837"
+		},
+		{
+			"seq": 34,
+			"stem": "Joseph Haydn edited by Ignaz Moscheles - Sonate Nr. 8 C-dur title page (Stuttgart Hallberger ca. 1860, Polona Mus.III.88.401)",
+			"description_en": "Ca. 1860 Stuttgart 20.8-megapixel ornamental title page of \"Sonate Nr. 8, C-dur für das Pianoforte\" by Joseph Haydn (1732-1809), edited by Ignaz Moscheles (1794-1870) and published by Eduard Hallberger; National Library of Poland.",
+			"categories": [
+				"Sheet music of Joseph Haydn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Carl Maria von Weber edited by Franz Liszt - Polacca brillante Op. 72 title page (Stuttgart Cotta 1875, Polona Mus.III.102.233)",
+			"description_en": "1875 Stuttgart 21.1-megapixel title page of \"Polacca brillante für das Pianoforte, E-dur Op. 72\" by Carl Maria von Weber (1786-1826), edited by Franz Liszt (1811-1886) and published by J. G. Cotta; National Library of Poland.",
+			"categories": [
+				"Sheet music of Carl Maria von Weber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 36,
+			"stem": "Carl Czerny - L etude de la velocite Op. 299 illustrated piano title page (Warsaw Joseph Kaufmann ca. 1860, Polona Mus.III.104.569)",
+			"description_en": "Ca. 1860 Warsaw 27.7-megapixel lithographed grand-piano illustrated cover of \"L'étude de la vélocité, Op. 299\" by Carl Czerny (1791-1857), published by Joseph Kaufmann; National Library of Poland.",
+			"categories": [
+				"Carl Czerny",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
