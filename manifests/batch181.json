@@ -1,0 +1,376 @@
+{
+	"batch": 181,
+	"summary_title": "Add Polona Batch 181 manifest and receipts",
+	"summary_body": "Adds 28 curated full-resolution public-domain scans from Polona.pl: six 1495-1515 incunabula and post-incunabula highlighted by 1507 Strasbourg Matthias Hupfuff 19 MP Man of Sorrows woodcut title Willem Hermansz Expositio mysteriorum missae (BJ), ca. 1495 Leipzig 23 MP Balthasar de Porta rubricated woodcut initial (BJ), 1495 & 1515 Leipzig Franz Balthasar, ca. 1496 Strasbourg John of Caulibus Meditationes vitae Christi, and 1498 Nuremberg Kaspar Hochfeder Rabbi Samuel of Morocco Epistola (Sandomierz Diocesan Library), three 61-131 MP 19th-century historical maps (131 MP 1855 London John Dower Map of European Russia, 74 MP Napoleonic Carta topografica del Regno di Polonia, 61 MP 1820 Milan Giuseppe Caniani Poland partitions), four 1776-1791 Daniel Chodowiecki etchings including 1791 Aufklarung Enlightenment sunrise allegory and 1776 Friedrich Nicolai Almanach frontispiece, five 1860-1880 archival photographs (49 MP Ignacy Krieger 1538 Silver Altar in Sigismund's Chapel Wawel Cathedral & Capuchin Church of the Annunciation Krakow, 40 MP 1876 Franz Seraph Hanfstaengl Dresden Gallery Rubens School Madonna, two verso-verified Paris Disderi portraits of Countess Katarzyna Potocka and Hungarian general Gyorgy Klapka), four 1868-1870 Wikidata-linked Klosy issues (three 25 MP original-paper scans), and six 1830-1860 scores highlighted by ca. 1860 Warsaw 21 MP illustrated lithograph title page of Jozef Stefani Mazur lazienkowski showing Lazienki Palace, two Giacomo Meyerbeer Warsaw editions, Jozef Stefani Tance wegierskie, and two Vincenzo Bellini editions.",
+	"creator_death_years": {
+		"Hermansz, Willem (1466-1510)": 1510,
+		"Jan z Calvoli (?-ok. 1376) Autor": 1376,
+		"Balthasar de Porta ( -około 1500)": 1500,
+		"Balthasar, Franz (?-1515) Autor": 1515,
+		"Balthasar, Franz (?-1515)": 1515,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Disderi, André Adolphe Eugène (1819-1889)": 1889,
+		"Hanfstaengl, Franz Seraph (1804-1877). Fotografie": 1877,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Bellini, Vincenzo (1801-1835)": 1835
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Willem Hermansz - Expositio mysteriorum missae Man of Sorrows woodcut 19 MP title page (Strasbourg Matthias Hupfuff 1507, Polona BJ St. Dr. Inc. 2833)",
+			"description_en": "1507 Strasbourg 19.2-megapixel Renaissance title page with full-page woodcut of the Man of Sorrows with Instruments of the Passion for \"Expositio mysteriorum missae\" by Dutch humanist Willem Hermansz of Gouda (1466–1510), printed by Matthias Hupfuff; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1507"
+		},
+		{
+			"seq": 2,
+			"stem": "John of Caulibus - Meditationes vitae Christi incunabulum title page (Strasbourg Johann Gruninger ca. 1496, Polona SD Inc.Qu.101)",
+			"description_en": "Ca. 1496 Strasbourg incunabulum title page of \"Vita Christi edita a sancto Bonaventura\" (Meditationes vitae Christi, attributed to Franciscan writer John of Caulibus, d. ca. 1376), printed by Johann Grüninger; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 4,
+			"stem": "Balthasar de Porta - Expositio canonis missae rubricated woodcut initial 23 MP incunabulum (Leipzig Gregor Bottiger ca. 1495, Polona BJ St. Dr. Inc. 3061)",
+			"description_en": "Ca. 1495 Leipzig 23.0-megapixel incunabulum title page with rubricated woodcut initial of \"Expositio canonis missae\" by theologian Balthasar de Porta (d. ca. 1500), printed by Gregor Böttiger; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"15th-century woodcuts",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 5,
+			"stem": "Samuel of Morocco - Epistola contra Iudaeorum errores incunabulum leaf (Nuremberg Kaspar Hochfeder 1498, Polona Sandomierz 000089)",
+			"description_en": "1498 Nuremberg incunabulum opening leaf of \"Epistola contra Iudeorum errores\" attributed to Samuel of Morocco (Samuel Marochitanus), printed by Kaspar Hochfeder on 19 March 1498; Diocesan Library in Sandomierz.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Samuel of Morocco (Samuel Marochitanus)",
+			"date_override": "1498-03-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Franz Balthasar - Expositio mysteriorum missae red-and-black incunabulum title page (Leipzig Gregor Bottiger 1495, Polona SD Inc.Qu.166 adl.)",
+			"description_en": "1495 Leipzig incunabulum title page printed in red and black of \"Expositio mysteriorum missae\" by Franz Balthasar (d. 1515), printed by Gregor Böttiger; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 7,
+			"stem": "Franz Balthasar - Expositio canonis sacratissimae missae 22 MP Renaissance title page (Leipzig Melchior Lotter 1515, Polona BJ St. Dr. Inc. 2828)",
+			"description_en": "1515 Leipzig 22.1-megapixel early Renaissance annotated title page of \"Expositio canonis sacratissimae missae\" by Franz Balthasar (d. 1515), printed by Melchior Lotter; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1515"
+		},
+		{
+			"seq": 12,
+			"stem": "Giuseppe Caniani - La Polonia colle divisioni della 1772 1793 e 1795 61 MP hand-colored map (Milan Batelli e Fanfani 1820, Polona ZZK 40 446)",
+			"description_en": "1820 Milan 61.1-megapixel hand-colored copperplate historical map \"La Polonia colle divisioni della 1772, 1793 e 1795 e dopo li tratt. di Tilsit\" by Giuseppe Caniani (b. 1773) and Luigi Rossi, published by Batelli e Fanfani; National Library of Poland.",
+			"categories": [
+				"19th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Giuseppe Caniani (b. 1773) and Luigi Rossi",
+			"date_override": "1820",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "John Dower - Map of European Russia shewing its earliest extent and encroachments 131 MP Crimean War map (London 1855, Polona ZZK 22 923)",
+			"description_en": "1855 London 130.8-megapixel Crimean War geopolitical map \"Map of European Russia shewing its earliest extent, its encroachments upon adjacent countries\" compiled by English cartographer John Dower (fl. 1820–1847); National Library of Poland.",
+			"categories": [
+				"Old maps of Russia",
+				"Old maps of Europe",
+				"National Library of Poland"
+			],
+			"author_override": "John Dower (fl. 1820–1847)",
+			"date_override": "1855",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Carta topografica del Regno di Polonia Napoleonic War 74 MP map (1806-1815, Polona ZZK 53 356 A)",
+			"description_en": "1806–1815 74.1-megapixel Italian Napoleonic-era engraved map \"Carta topografica del Regno di Polonia : per servire alla istoria della guerra presente\"; National Library of Poland.",
+			"categories": [
+				"19th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous early 19th-century Italian cartographer",
+			"date_override": "1815",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Die Gottheit ist mit uns seyd einig etching (Lauenburg J. B. Berenberg 1787, Polona G.1189)",
+			"description_en": "1787 Lauenburg almanac etching \"Die Gottheit ist mit uns - seyd einig\" by German-Polish printmaker Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1787"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Du warst die Mutter eines Romers etching (Lauenburg J. B. Berenberg 1787, Polona G.1186)",
+			"description_en": "1787 Lauenburg almanac etching \"Du warst die Mutter eines Römers, ich bin nur keiner\" by German-Polish printmaker Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1787"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Aufklarung Enlightenment sunrise allegory etching (Gottingen J. C. Dieterich 1791, Polona G.981)",
+			"description_en": "1791 Göttingen Enlightenment allegorical landscape etching \"Aufklärung\" (depicting the rising sun illuminating a valley road) by Daniel Chodowiecki (1726–1801), published by Johann Christian Dieterich; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1791"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Frontispiece to Friedrich Nicolai Eyn feyner kleyner Almanach etching (1776, Polona G.1234 Sz.)",
+			"description_en": "1776 11.4-megapixel etched frontispiece for Friedrich Nicolai's folksong anthology \"Eyn feyner kleyner Almanach\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1776"
+		},
+		{
+			"seq": 24,
+			"stem": "Andre-Adolphe-Eugene Disderi - Countess Katarzyna Potocka with lady portrait photograph (Paris 1860-1870, Polona F.15136 AFF.II-6)",
+			"description_en": "1860–1870 Paris 10.6-megapixel studio double portrait photograph of Countess Katarzyna Potocka with an unidentified woman by French photographer André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Franz Seraph Hanfstaengl - Rubens School Virgin and Child with Angels Dresden Gallery 40 MP albumen photograph (Dresden P. A. Muller 1876, Polona F.35922 G)",
+			"description_en": "1876 Dresden 39.9-megapixel archival albumen art reproduction photograph \"Rubens Schule : Maria\" from the Gemäldegalerie Alte Meister in Dresden by Franz Seraph Hanfstaengl (1804–1877); National Library of Poland.",
+			"categories": [
+				"Franz Hanfstaengl",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 26,
+			"stem": "Andre-Adolphe-Eugene Disderi - General Gyorgy Klapka portrait photograph (Paris 1860-1869, Polona F.2574)",
+			"description_en": "1860–1869 Paris studio carte-de-visite portrait photograph of Hungarian 1848–1849 revolutionary general György Klapka by French photographer André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"György Klapka",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 29,
+			"stem": "Ignacy Krieger - Capuchin Church of the Annunciation in Krakow photograph (Krakow ca. 1880, Polona F.76287 AFF.III-94)",
+			"description_en": "Ca. 1880 Kraków architectural photograph of the Capuchin Church of the Annunciation of the Blessed Virgin Mary (Kościół Zwiastowania NMP w Krakowie) by Polish photographer Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Church of the Annunciation in Kraków",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Ignacy Krieger - Outer side of the 1538 Silver Altar in Sigismund Chapel Wawel Cathedral 49 MP albumen photograph (Krakow ca. 1880, Polona F.17822 AFF.III-42)",
+			"description_en": "Ca. 1880 Kraków 48.8-megapixel albumen photograph \"Strona zewnętrzna ołtarza srebrnego w kaplicy Zygmuntowskiej 1538\" documenting the painted exterior wings of the Renaissance Silver Altar inside Sigismund's Chapel at Wawel Cathedral by Ignacy Krieger (1820–1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel Cathedral",
+				"1880s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy t. 7, nr 162 (6 August 1868) 25 MP front page (Warsaw S. Lewental, Polona P.35004 A)",
+			"description_en": "6 August 1868 Warsaw 24.6-megapixel original-paper front page of the Polish illustrated weekly \"Kłosy\" (vol. 7, no. 162), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1868-08-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy t. 11, nr 280 (10 November 1870) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "10 November 1870 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 11, no. 280), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1870 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1870-11-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Klosy t. 8, nr 192 (4 March 1869) 25 MP front page (Warsaw S. Lewental, Polona P.35004 A)",
+			"description_en": "4 March 1869 Warsaw 24.5-megapixel original-paper front page of the Polish illustrated weekly \"Kłosy\" (vol. 8, no. 192), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1869-03-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Klosy t. 8, nr 185 (14 January 1869) 25 MP front page (Warsaw S. Lewental, Polona P.35004 A)",
+			"description_en": "14 January 1869 Warsaw 24.7-megapixel original-paper front page of the Polish illustrated weekly \"Kłosy\" (vol. 8, no. 185), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1869-01-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Giacomo Meyerbeer - Contredanses sur Le Prophete 22 MP sheet music (Warsaw J. Bernstein 1849, Polona Mus.III.162.285 Cim.)",
+			"description_en": "1849 Warsaw 21.7-megapixel piano sheet music title page of \"Contredanses sur des thèmes de l'opéra Le Prophète\" by Giacomo Meyerbeer (1791–1864), published by J. Bernstein; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 37,
+			"stem": "Giacomo Meyerbeer - Hugonoci Les Huguenots Nr 4 Cavatina Pazia 22 MP ornate sheet music (Warsaw G. Sennewald ca. 1850, Polona Mus.III.110.104 4 Cim.)",
+			"description_en": "Ca. 1850 Warsaw 21.6-megapixel lithographed architectural sheet music title page of \"Hugonoci : opera w 5-ciu aktach, Nr 4, Cavatina Pazia\" (Les Huguenots) by Giacomo Meyerbeer (1791–1864), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 38,
+			"stem": "Jozef Stefani - Tance wegierskie z baletu Zimowe zabawy sheet music (Warsaw I. Klukowski 1845, Polona Mus.II.17.872 Cim)",
+			"description_en": "1845 Warsaw piano sheet music title page of \"Tańce węgierskie : wykonane w części 2-ej baletu Zimowe zabawy\" by Polish composer Józef Stefani (1800–1876), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 39,
+			"page_index": 1,
+			"stem": "Jozef Stefani - Mazur lazienkowski illustrated Lazienki Palace 21 MP sheet music title (Warsaw R. Friedlein ca. 1860, Polona Mus.III.110.140 Cim.)",
+			"description_en": "Ca. 1860 Warsaw 21.2-megapixel illustrated lithographed sheet music title page depicting the Palace on the Isle in Łazienki Park for \"Mazur łazienkowski grywany w teatrze w Pomarańczarni\" by Józef Stefani (1800–1876), published by Rudolf Friedlein; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Łazienki Park in Warsaw",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 40,
+			"stem": "Vincenzo Bellini - Die Unbekannte La Straniera 26 MP sheet music (Hamburg A. Cranz ca. 1830, Polona Mus.II.22.537 Cim.)",
+			"description_en": "Ca. 1830 Hamburg 26.2-megapixel early piano arrangement title page of \"Auswahl beliebter Stücke aus der Oper Die Unbekannte (La Straniera)\" by Vincenzo Bellini (1801–1835), published by August Cranz; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 41,
+			"stem": "Vincenzo Bellini - Norma Wyjatek z finalu aktu II 24 MP vocal sheet music (Warsaw G. Sennewald ca. 1860, Polona Mus.III.147.749)",
+			"description_en": "Ca. 1860 Warsaw 24.1-megapixel Polish-edition vocal score opening page of \"Norma : wyjątek z finału aktu II-go\" by Vincenzo Bellini (1801–1835), arranged by Wilhelm Troschel (1823–1887) and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		}
+	]
+}
