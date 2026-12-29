@@ -1,0 +1,314 @@
+{
+	"batch": 216,
+	"summary_title": "Add Polona Batch 216 manifest and receipts",
+	"summary_body": "Adds 25 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1524-1534 Renaissance prints (1524 Cologne Pope Pius II De Bohemorum origine, 1529 Basel Froben St. Augustine Opera Tomus IX edited by Erasmus at Franciscan Library, 1534 Frankfurt Johann Fichard Schola Apiciana culinary treatise), six 35-126 MP 17th-19th-century maps & atlases (126 MP 1854 Postal Map of the Kingdom of Poland, 106 MP 1780 Map of Boleslaw Chrobry's reign, 52 MP 1830 Joachim Lelewel Atlas do dziejow polskich, 46 MP ca. 1828 Dardanelles & Constantinople by Aleksander Zakrzewski, 43 MP 1811-1816 Antoine-Henri Jomini military atlas, 35 MP 17th-century Dniester River map), five 2-61 MP engravings (61 MP ca. 1850 Charles-Amedee Colin after Steuben Battle of Waterloo, 35 MP & 14 MP 1646 Matthaus Merian Rhine/Moselle views of Bernkastel/Boppard & Ehrenfels, two Salvator Rosa figure etchings), one 49 MP ca. 1875 Ignacy Krieger albumen photograph of the Jagiellonian Library (Collegium Maius), four 1861-1866 Tygodnik Illustrowany issues, and six 1829-1875 Meyerbeer/Chopin/Hunten/Cramer scores.",
+	"creator_death_years": {
+		"Fichard, Johann (1512-1581) Autor": 1581,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Pius II (papież ; 1405-1464)": 1464,
+		"Lelewel, Joachim (1786-1861)": 1861,
+		"Jomini, Antoine Henri de (1779-1869) Autor": 1869,
+		"Colin, Charles-Amédée (1808-1873). Rytownik": 1873,
+		"Merian, Matthäus (1593-1650)": 1650,
+		"Rosa, Salvatore (1615-1673)": 1673,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Hünten, Franz (1793-1878). Kompozytor": 1878,
+		"Cramer, Henri (1818-1877) Kompozytor": 1877
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Fichard - Schola Apiciana Renaissance culinary treatise woodcut title page (Frankfurt Egenolff 1534, Polona SD XVI.O.1257)",
+			"description_en": "1534 Frankfurt am Main 4.3-megapixel Renaissance woodcut-bordered title page of \"Schola Apiciana ex optimis quibusdam authoribus diligenter constructa\" (culinary and dining treatise) by German jurist and humanist Johann Fichard (1512-1581), printed by Christian Egenolff; National Library of Poland.",
+			"categories": [
+				"1534 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1534"
+		},
+		{
+			"seq": 2,
+			"stem": "Saint Augustine edited by Erasmus - Opera Tomus IX Froben woodcut title page (Basel 1529, Polona Franciscan)",
+			"description_en": "April 1529 Basel 21.6-megapixel Renaissance title page with Froben caduceus woodcut printer's device of \"Nonus Tomus Operum D. Aurelii Augustini\" (Saint Augustine, 354-430) edited by Erasmus of Rotterdam (1467-1536) and printed by Officina Frobeniana; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Augustinus",
+				"1529 books",
+				"Latin-language books",
+				"Books from Switzerland"
+			],
+			"date_override": "1529-04"
+		},
+		{
+			"seq": 3,
+			"stem": "Pope Pius II Aeneas Silvius Piccolomini - De Bohemorum origine ac gestis historia woodcut title page (Cologne 1524, Polona SD XVI.O.653)",
+			"description_en": "October 1524 Cologne 9.5-megapixel Renaissance woodcut-bordered title page of \"Aenae Silvii Senensis De Bohemorum origine ac gestis historia\" (History of Bohemia) by Pope Pius II (Aeneas Silvius Piccolomini, 1405-1464), printed by Hero Alopecius (Fuchs); National Library of Poland.",
+			"categories": [
+				"Pius II",
+				"1524 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1524-10"
+		},
+		{
+			"seq": 4,
+			"stem": "Joachim Lelewel - Atlas do dziejow polskich 52 MP opening spread (Warsaw J. Wecki 1830, Polona UMK A-458-I)",
+			"description_en": "1830 Warsaw 51.9-megapixel opening title and chronological table spread of \"Atlas do dziejów polskich z dwunastu krajobrazów złożony\" by Polish historian and geographer Joachim Lelewel (1786-1861), printed by J. Węcki; Nicolaus Copernicus University Library in Toruń.",
+			"categories": [
+				"Joachim Lelewel",
+				"1830 books",
+				"Polish-language books"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 7,
+			"stem": "Aleksander Zakrzewski - Plan Dardanelow Plan Konstantynopolu i Bosphoru 46 MP map (ca. 1828, Polona ZZK 2 954)",
+			"description_en": "Ca. 1828 45.9-megapixel Polish-labeled lithographed map sheet \"Plan Dardanelów. Plan Konstantynopolu i Bosphoru z okolicami do Morza Czarnego\" showing the Dardanelles, Constantinople, and the Bosphorus during the Russo-Turkish War, engraved by Aleksander Zakrzewski (1799-1866); National Library of Poland.",
+			"categories": [
+				"Old maps of Istanbul",
+				"Old maps of the Dardanelles",
+				"1820s maps",
+				"National Library of Poland"
+			],
+			"author_override": "Aleksander Zakrzewski (1799–1866)",
+			"date_override": "ca. 1828",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Mappa pocztowa Krolestwa Polskiego Postal Map of Congress Poland 126 MP map (Warsaw 1854, Polona ZZK 13 524)",
+			"description_en": "1854 Warsaw 126.3-megapixel bilingual Russian-Polish postal and road map \"Почтовая карта Царства Польского = Mappa pocztowa Królestwa Polskiego\" published by the Military Topographical Depot; National Library of Poland.",
+			"categories": [
+				"Old maps of Congress Poland",
+				"1854 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1854",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Mappa des grossen Dniester Flusses 17th-century Dniester River 35 MP map (Polona ZZK 1 573)",
+			"description_en": "17th-century 34.6-megapixel German-labeled copperplate river map \"Mappa des grossen Dniester Flusses\" charting the course of the Dniester River through Podolia and Moldavia to the Black Sea; National Library of Poland.",
+			"categories": [
+				"Old maps of the Dniester",
+				"Maps made in the 17th century",
+				"National Library of Poland"
+			],
+			"date_override": "17th century",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Antoine-Henri de Jomini - Traite des grandes operations militaires Atlas 43 MP title page (Paris Magimel 1811-1816, Polona ZZK 0.330)",
+			"description_en": "1811-1816 Paris 42.6-megapixel title page of the military atlas for \"Traité des grandes opérations militaires, et histoire critique des campagnes de la Révolution\" by Swiss-French military theorist General Antoine-Henri de Jomini (1779-1869), published by Magimel; National Library of Poland.",
+			"categories": [
+				"Antoine-Henri Jomini",
+				"1810s books",
+				"French-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1811–1816"
+		},
+		{
+			"seq": 11,
+			"stem": "Mappa objasniaiaca panowanie Boleslawa Chrobrego historical map of Poland 106 MP engraving (1780, Polona ZZK 319)",
+			"description_en": "1780 106.0-megapixel Polish Enlightenment copperplate historical map \"Mappa objaśniająca panowanie Bolesława Chrobrego\" illustrating the realm of King Bolesław I the Brave; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Boleslaus I of Poland",
+				"1780 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1780",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Charles-Amedee Colin after Charles Steuben - Battle of Waterloo 61 MP engraving (Paris ca. 1850, Polona G.7529)",
+			"description_en": "Ca. 1850 60.6-megapixel steel/copperplate historical engraving depicting Napoleon at the 1815 Battle of Waterloo, engraved by Charles-Amédée Colin (1808-1873) after Charles de Steuben (1788-1856); National Library of Poland.",
+			"categories": [
+				"Battle of Waterloo",
+				"Carl von Steuben",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 14,
+			"stem": "Matthaus Merian - Bernkastel on the Moselle and Boppard on the Rhine 35 MP Topographia engraving (1646, Polona G.67617)",
+			"description_en": "1646 35.4-megapixel Baroque copperplate double cityscape plate showing Bernkastel-Kues (\"Berncastel\") on the Moselle and Boppard (\"Boppart\") on the Rhine from \"Topographia Archiepiscopatuum Moguntinensis, Trevirensis et Coloniensis\" by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Bernkastel-Kues",
+				"Boppard",
+				"National Library of Poland"
+			],
+			"date_override": "1646"
+		},
+		{
+			"seq": 15,
+			"stem": "Matthaus Merian - Ehrenfels Castle and Mouse Tower on the Rhine 14 MP Topographia engraving (1646, Polona G.67616)",
+			"description_en": "1646 14.3-megapixel Baroque copperplate cityscape view of Ehrenfels Castle and the Bingen Mouse Tower (Mäuseturm) on the Rhine River by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Burg Ehrenfels",
+				"Mäuseturm",
+				"National Library of Poland"
+			],
+			"date_override": "1646"
+		},
+		{
+			"seq": 17,
+			"stem": "Salvator Rosa - Standing draped female figure in headdress etching (ante 1673, Polona G.31206)",
+			"description_en": "Pre-1673 Italian Baroque etching of a standing draped woman in a headdress from the \"Figurine\" series by Salvator Rosa (1615-1673); National Library of Poland.",
+			"categories": [
+				"Prints by Salvator Rosa",
+				"National Library of Poland"
+			],
+			"date_override": "before 1673"
+		},
+		{
+			"seq": 18,
+			"stem": "Salvator Rosa - Standing woman holding an infant etching (ante 1673, Polona G.31204)",
+			"description_en": "Pre-1673 Italian Baroque etching of a standing woman cradling an infant from the \"Figurine\" series by Salvator Rosa (1615-1673); National Library of Poland.",
+			"categories": [
+				"Prints by Salvator Rosa",
+				"National Library of Poland"
+			],
+			"date_override": "before 1673"
+		},
+		{
+			"seq": 21,
+			"stem": "Ignacy Krieger - Jagiellonian Library Collegium Maius in Krakow 49 MP albumen photograph (ca. 1875, Polona F.17808)",
+			"description_en": "Ca. 1875 Kraków 48.9-megapixel archival albumen architectural photograph of the Gothic stepped-gable facade of Collegium Maius (then housing the Jagiellonian Library) on Jagiellońska Street, by Kraków photographer Ignacy Krieger (1820-1889); National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Collegium Maius (Kraków)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Tygodnik Illustrowany Vol. 9 No. 232 5 March 1864 front page (Warsaw Jozef Unger 1864, Polona mf. 32898)",
+			"description_en": "5 March 1864 Warsaw 17.6-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 9, No. 232), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1864-03-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 106 6 October 1861 Klementyna Hoffmanowa front page (Warsaw 1861, Polona mf. 32897)",
+			"description_en": "6 October 1861 Warsaw 17.7-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 4, No. 106) featuring a woodcut portrait of writer Klementyna Hoffmanowa (née Tańska), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Klementyna Hoffmanowa",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-10-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Vol. 13 No. 337 10 March 1866 Rajmund Korsak front page (Warsaw 1866, Polona mf. 32388)",
+			"description_en": "10 March 1866 Warsaw 16.6-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 13, No. 337) featuring a woodcut portrait of poet Rajmund Korsak, published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1866 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1866-03-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 101 31 August 1861 Hugo Kollataj front page (Warsaw 1861, Polona mf. 32897)",
+			"description_en": "31 August 1861 Warsaw 17.5-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 4, No. 101) featuring a woodcut portrait of Polish Enlightenment reformer Hugo Kołłątaj, published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Hugo Kołłątaj",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-08-31",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Giacomo Meyerbeer arranged by Ludwik Dietz d Arma - Robert le Diable Maly Wirtuoz blue cover (Warsaw ca. 1875, Polona Mus.III.154.510)",
+			"description_en": "Ca. 1875 Warsaw 23.4-megapixel blue-ink ornamental series cover \"Mały Wirtuoz\" for easy piano excerpts from Giacomo Meyerbeer's \"Robert le Diable\" (arranged by Ludwik Dietz d'Arma, 1850-1936), published by J. Müller; National Library of Poland.",
+			"categories": [
+				"Robert le Diable (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Frederic Chopin - Deux Polonaises Op. 40 No. 1 Military Polonaise score page (Berlin Bote and Bock ca. 1875, Polona BJ Muz. 10745 III 4)",
+			"description_en": "Ca. 1875 Berlin 12.9-megapixel engraved first music page of \"Deux Polonaises, Op. 40 No. 1\" (Military Polonaise in A major) by Frédéric Chopin (1810-1849), edited by Karl Klindworth (1830-1916) and published by Ed. Bote & G. Bock; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Polonaises by Frédéric Chopin",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Franz Hunten - Fantaisie brillante on Rossini Semiramide Op. 29 title page (Vienna Joseph Czerny 1829, Polona Mus.II.23.698)",
+			"description_en": "1829 Vienna 21.5-megapixel oblong early title page of \"Fantaisie brillante pour le piano-forte sur un thème de l'opéra Semiramide de Rossini, Oeuvre 29\" by Franz Hünten (1793-1878), published by Joseph Czerny; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Semiramide (Rossini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 31,
+			"stem": "Henri Cramer after Verdi - Ernani Potpourris turquoise ornate title page (Mainz Schott 1848, Polona Mus.III.88.285)",
+			"description_en": "1848 Mainz 19.7-megapixel turquoise-ink ornamental title page of \"Potpourris sur des motifs d'Opéras favoris pour le Piano: Ernani (Verdi)\" by Henri Cramer (1818-1877), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Ernani (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 32,
+			"stem": "Frederic Chopin - Grande valse brillante Op. 18 four-hand arrangement first music page (Leipzig Breitkopf ca. 1850, Polona Mus.III.162.065)",
+			"description_en": "Ca. 1850 Leipzig 10.4-megapixel engraved four-hand piano score page (Secondo) of \"Grande valse brillante in E-flat major, Op. 18\" by Frédéric Chopin (1810-1849), arranged by Franz Louis Schubert (1804-1868) and published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Waltzes by Frédéric Chopin",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Frederic Chopin - Deux Nocturnes Op. 62 four-hand arrangement score page (Leipzig Breitkopf 1849, Polona Mus.III.162.064)",
+			"description_en": "1849 Leipzig 10.5-megapixel engraved four-hand piano score page (Secondo) of \"Deux Nocturnes, Op. 62\" by Frédéric Chopin (1810-1849), arranged by Franz Louis Schubert (1804-1868) and published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of nocturnes by Frédéric Chopin",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		}
+	]
+}
