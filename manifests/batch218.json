@@ -1,0 +1,329 @@
+{
+	"batch": 218,
+	"summary_title": "Add Polona Batch 218 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1516-1542 Renaissance prints (1516 Leipzig/Vienna Pope John XXI Parvorum logicalium liber at Sandomierz Diocesan Library, 1525 Dresden Petrus Sylvius at BJ, 1542 Krakow Maciej Szarfenberg Johann Caesarius Dialectica at BJ), seven 60-174 MP 16th-19th-century maps (174 MP 1750 Covens & Mortier/Frederick de Wit Geldriae at 3.7x higher res, 121 MP 1541 Lorenz Fries/Ptolemy Poland/Hungary/Russia woodcut map, 104 MP 1853-1867 Warsaw Jozef Herkner European Turkey & Greece, 103 MP 1595 Abraham Ortelius Dacia & Moesia, 95 MP 1831 Karlsruhe November Uprising Plan von Warschau, 69 MP 1866 Paris Gdansk plan, 60 MP 1870 Warsaw Franco-Prussian War Eastern France), six 4-48 MP engravings (48 MP 1633 Stefano della Bella Polish Embassy Plate 6, 20 MP 1651 Della Bella Polish Horseman with Mace, two 33-34 MP Della Bella hunting etchings, 46 MP ca. 1850 Charles Geoffroy portrait of Rosa Bonheur, 1647 Caspar Merian portrait of Queen Marie Louise Gonzaga), six 59-62 MP 1870-1890 Adelphoi Zangaki Egyptian monument albumen photographs at KUL Library (Dendera Temple of Hathor & Colonnade, Tomb of Seti I, Esna Temple, Beni Hasan, Ramesses cartouches), and five 1841-1880 Zientarski/Liszt/Chopin/Kudelski scores.",
+	"creator_death_years": {
+		"Caesarius, Johann (1468-1550) ; Murmellius, Johannes (1480-1517)": 1550,
+		"Sylvius, Petrus (1470-1547)": 1547,
+		"Jan XXI (papież ok. 1220-1277)": 1277,
+		"Herkner, Józef (1802-1864)": 1864,
+		"Ortelius, Abraham (1527-1598)": 1598,
+		"Wit, Frederick de (1630-1706)": 1706,
+		"Della Bella, Stefano (1610-1664). Rytownik": 1664,
+		"Merian, Caspar (1627-1686)": 1686,
+		"Geoffroy, Charles (1819-1882) Rytownik": 1882,
+		"Zientarski, Romuald (1829-1874)": 1874,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Kudelski, Karl Matthias (1805-1877)": 1877
+	},
+	"items": [
+		{
+			"seq": 3,
+			"stem": "Johann Caesarius and Johannes Murmellius - Dialectica woodcut title page (Krakow Maciej Szarfenberg 1542, Polona BJ St. Dr. Cim. 418)",
+			"description_en": "1542 Kraków 12.2-megapixel Renaissance woodcut-bordered title page of \"Dialectica Ioannis Caesarii\" with treatise by Johannes Murmellius, by German humanist Johann Caesarius (1468-1550), printed by Maciej Szarfenberg; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1542 books",
+				"Latin-language books",
+				"Books from Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1542"
+		},
+		{
+			"seq": 4,
+			"stem": "Petrus Sylvius - Eyne verklerunge des eynigen waren Apostolischen Christlichen gloubens title page (Dresden 1525, Polona BJ St. Dr. Cim. 5830)",
+			"description_en": "1525 Dresden 22.7-megapixel German Reformation-era title page of \"Eyne verklerunge des eynigen waren Apostolischen Christlichen gloubens\" by Catholic polemicist Petrus Sylvius (1470-1547), printed at the Emser press; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1525 books",
+				"German-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1525"
+		},
+		{
+			"seq": 5,
+			"stem": "Pope John XXI Peter of Spain - Parvorum logicalium liber title page (Vienna Johann Singriener 1516, Polona Sandomierz 41041)",
+			"description_en": "1516 9.1-megapixel Renaissance title page of \"Parvorum logicalium liber\" (Marsilius of Inghen commentary on Peter of Spain / Pope John XXI, ca. 1220-1277), printed by Johann Singriener for Lucas and Leonhard Alantsee; Sandomierz Diocesan Library.",
+			"categories": [
+				"1516 books",
+				"Latin-language books",
+				"Books from Austria"
+			],
+			"date_override": "1516"
+		},
+		{
+			"seq": 6,
+			"stem": "Jozef Herkner and Julian Muller - Mappa Turcyi europejskiej i Grecyi 104 MP lithographed map (Warsaw 1853-1867, Polona ZZK 12 313)",
+			"description_en": "1853-1867 Warsaw 104.3-megapixel hand-colored Polish lithographed map \"Mappa Turcyi europejskiej i Grecyi\" depicting Ottoman European Turkey, the Balkans, and Greece, published by Litografia Józefa Herknera (Józef Herkner, 1802-1864) and engraved by Julian Müller (ca. 1825-1905); National Library of Poland.",
+			"categories": [
+				"Old maps of Greece",
+				"1860s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1853–1867"
+		},
+		{
+			"seq": 7,
+			"stem": "Abraham Ortelius - Daciarum Moesiarumque vetus descriptio 103 MP hand-colored map (Antwerp Plantin 1595, Polona ZZK 14 590)",
+			"description_en": "1595 Antwerp 102.8-megapixel hand-colored Flemish Renaissance copperplate historical map \"Daciarum, Moesiarumque vetus descriptio\" depicting ancient Dacia and Moesia along the lower Danube, from Abraham Ortelius's \"Parergon\" (1527-1598), printed by Officina Plantiniana; National Library of Poland.",
+			"categories": [
+				"Maps by Abraham Ortelius",
+				"Old maps of Romania",
+				"1595 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1595"
+		},
+		{
+			"seq": 8,
+			"stem": "Mappa wschodniej Francyi Tygodnik Ilustrowany Franco-Prussian War 60 MP map (Warsaw 1870, Polona ZZK 841)",
+			"description_en": "1870 Warsaw 60.0-megapixel white-on-black Franco-Prussian War supplement map \"Mappa wschodniej Francyi: dodatek do Tygodnika Ilustrowanego\" printed by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Old maps of France",
+				"1870 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Plan von Warschau November Uprising broadsheet map 95 MP lithograph (Karlsruhe Muller 1831, Polona ZZK 9 630)",
+			"description_en": "1831 Karlsruhe 95.2-megapixel November Uprising newspaper broadsheet featuring \"Plan von Warschau\" (with Praga and Battle of Grochów context), printed by Müller'sche Hofbuchdruckerey; National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"November Uprising",
+				"1831 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1831",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Lorenz Fries after Claudius Ptolemy - Tabula nova Poloniae Ungariae et Russiae 121 MP woodcut map (Vienne Gaspar Trechsel 1541, Polona ZZK 14 635)",
+			"description_en": "1541 Vienne (Dauphiné) 121.1-megapixel hand-colored Renaissance woodcut map \"Tabula nova Poloniae, Ungariae, & Russiae\" from the Michael Servetus / Lorenz Fries (1489-1531) edition of Ptolemy's \"Geographia\", printed by Gaspar Trechsel; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Old maps of Hungary",
+				"1541 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Lorenz Fries (1489–1531) after Claudius Ptolemy",
+			"date_override": "1541",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Frederick de Wit and Covens and Mortier - Tetrachia Ducatus Geldriae Ruremondana 174 MP hand-colored map (Amsterdam 1750, Polona ZZK 3 823)",
+			"description_en": "1750 Amsterdam 174.4-megapixel hand-colored copperplate map \"Tetrachia Ducatus Geldriae Ruremondana sive Hispanica\" showing Upper Guelders (Roermond, Venlo, Geldern) along the Meuse River, by Frederick de Wit (1630-1706), published by Covens & Mortier; National Library of Poland.",
+			"categories": [
+				"Frederick de Wit",
+				"Old maps of Gelderland",
+				"1750 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1750"
+		},
+		{
+			"seq": 13,
+			"stem": "Auguste Henri Dufour and Adolphe Thiers - Plan de la ville de Dantzig et de ses environs 69 MP map (Paris 1866, Polona ZZK 26 522)",
+			"description_en": "1866 Paris 69.4-megapixel military historical plan \"Plan de la ville de Dantzig et de ses environs\" (Gdańsk and Vistula mouth fortifications) drawn by Auguste Henri Dufour (1798-1865) for Adolphe Thiers's Napoleonic history, engraved by Firmin Gillot and Charles Dyonnet; National Library of Poland.",
+			"categories": [
+				"Old maps of Gdańsk",
+				"1866 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1866",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Stefano della Bella - Polish horseman holding a war mace roundel 20 MP etching (1651, Polona G.8421)",
+			"description_en": "1651 20.3-megapixel Italian Baroque circular etching depicting a Polish nobleman on horseback holding a ceremonial mace (buzdygan), by Stefano della Bella (1610-1664); National Library of Poland.",
+			"categories": [
+				"Prints by Stefano della Bella",
+				"Sarmatism",
+				"National Library of Poland"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 15,
+			"stem": "Stefano della Bella - Stag hunt on horseback 33 MP Baroque etching (ante 1664, Polona G.8429)",
+			"description_en": "Pre-1664 33.1-megapixel Italian Baroque etching depicting mounted hunters pursuing a stag, by Stefano della Bella (1610-1664); National Library of Poland.",
+			"categories": [
+				"Prints by Stefano della Bella",
+				"Hunting in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1664"
+		},
+		{
+			"seq": 18,
+			"stem": "Caspar Merian - Portrait of Queen Marie Louise Gonzaga of Poland engraving (1647, Polona G.315)",
+			"description_en": "1647 4.2-megapixel Baroque oval portrait engraving \"Maria de Nevers Royne de Pologne\" depicting Queen Marie Louise Gonzaga (Ludwika Maria Gonzaga), Queen of Poland, by Caspar Merian (1627-1686); National Library of Poland.",
+			"categories": [
+				"Caspar Merian",
+				"Marie Louise Gonzaga",
+				"National Library of Poland"
+			],
+			"date_override": "1647"
+		},
+		{
+			"seq": 19,
+			"stem": "Stefano della Bella - Roe deer hunt with hounds 34 MP Baroque etching (ante 1664, Polona G.8430)",
+			"description_en": "Pre-1664 34.2-megapixel Italian Baroque etching depicting hounds hunting a roe deer in a woodland clearing, by Stefano della Bella (1610-1664); National Library of Poland.",
+			"categories": [
+				"Prints by Stefano della Bella",
+				"Hunting in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1664"
+		},
+		{
+			"seq": 20,
+			"stem": "Stefano della Bella - Entry of the Polish Ambassador Jerzy Ossolinski into Rome 1633 Plate 6 48 MP etching (Polona G.62919)",
+			"description_en": "1633 47.8-megapixel Italian Baroque panoramic frieze etching \"Entrata in Roma dell'Eccelmo Ambasciatore di Pollonia l'Anno MDCXXXIII\" (Plate 6, Ambassador Jerzy Ossoliński riding surrounded by attendants) by Stefano della Bella (1610-1664); National Library of Poland.",
+			"categories": [
+				"Prints by Stefano della Bella",
+				"Jerzy Ossoliński",
+				"National Library of Poland"
+			],
+			"date_override": "1633"
+		},
+		{
+			"seq": 21,
+			"stem": "Charles Geoffroy after Auguste Bonheur - Portrait of painter Rosa Bonheur 46 MP engraving (Paris ca. 1850, Polona G.6266)",
+			"description_en": "Ca. 1850 Paris 46.4-megapixel portrait engraving of French realist painter Rosa Bonheur (1822-1899) published in \"L'Artiste\", engraved by Charles-Michel Geoffroy (1819-1882) after Auguste-François Bonheur (1824-1884); National Library of Poland.",
+			"categories": [
+				"Rosa Bonheur",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 22,
+			"stem": "Adelphoi Zangaki - Dendera Temple of Hathor facade 60 MP albumen photograph (1870-1890, Polona KUL F-627)",
+			"description_en": "1870-1890 60.2-megapixel archival albumen photograph \"Denderah. Temple Athor\" showing the Hathor-headed columns of the Dendera Temple facade in Egypt, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Temple of Hathor in Dendera"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Adelphoi Zangaki - Thebes Tomb of Seti I solar barque reliefs 59 MP albumen photograph (1870-1890, Polona KUL F-641)",
+			"description_en": "1870-1890 58.5-megapixel archival albumen photograph \"Thèbes. Tombe Seti I\" capturing ancient Egyptian Book of Gates solar barque wall reliefs in KV17, Valley of the Kings, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"KV17"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Adelphoi Zangaki - Dendera Temple hypostyle colonnade 59 MP albumen photograph (1870-1890, Polona KUL F-626)",
+			"description_en": "1870-1890 59.2-megapixel archival albumen photograph \"Denderah. Colonnade\" depicting the carved hypostyle hall columns of the Temple of Hathor at Dendera, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Temple of Hathor in Dendera"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Adelphoi Zangaki - Esna Temple carved lotus capitals 59 MP albumen photograph (1870-1890, Polona KUL F-625)",
+			"description_en": "1870-1890 59.4-megapixel archival albumen photograph \"Esneh. Colonnes du temple\" depicting the Ptolemaic-Roman carved floral column capitals of the Temple of Khnum at Esna, Egypt, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Esna Temple"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Adelphoi Zangaki - Beni Hasan rock-cut Tomb of Amenemhat 62 MP albumen photograph (1870-1890, Polona KUL F-645)",
+			"description_en": "1870-1890 61.8-megapixel archival albumen photograph \"Beni Hassan. Tombeau d'Ameni-Amenmha (XIIme dynastie)\" showing the rock-cut portico of Tomb BH2 at Beni Hasan, Egypt, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Beni Hassan"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Adelphoi Zangaki - Valley of the Kings royal tomb reliefs of Ramesses 59 MP albumen photograph (1870-1890, Polona KUL F-646)",
+			"description_en": "1870-1890 59.0-megapixel archival albumen photograph \"Tombe de roi cartouches de Ramessou-Meramen\" showing painted reliefs in a royal tomb in the Valley of the Kings, Egypt, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Valley of the Kings"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Romuald Zientarski - Strauss Polka Op. 19 No. 10 title page (Warsaw Julian Muller ca. 1860, Polona BJ Muz. 12805 III)",
+			"description_en": "Ca. 1860 Warsaw 13.3-megapixel lithographed title page of \"Strauss Polka na fortepian, dz. 19 no. 10\" by Polish composer Romuald Zientarski (1829-1874), printed by Litografia Julian Müller; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Franz Liszt after Rossini - Soirees musicales No. 12 Li Marinari title page (Mainz Schott ca. 1870, Polona Mus.III.91.470)",
+			"description_en": "Ca. 1870 Mainz 14.0-megapixel title page of \"Soirées musicales de Rossini transcrites pour le Piano-Forte par F. Liszt, No. 12 Li Marinari\" dedicated to Countess Julie Samoyloff, published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 32,
+			"stem": "Frederic Chopin - Ballade No. 2 Op. 38 dedicated to Robert Schumann early title page (Leipzig Breitkopf 1841-1858, Polona Mus.III.71.052)",
+			"description_en": "1841-1858 Leipzig 11.6-megapixel early title page of \"Ballade pour le piano dédiée à Monsieur Robert Schumann par Fréd. Chopin, Oeuvr. 38\" (Ballade No. 2 in F major) by Frédéric Chopin (1810-1849), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Ballades by Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1841–1858"
+		},
+		{
+			"seq": 34,
+			"stem": "Karl Matthias Kudelski - Souvenir de l opera L Africaine de Meyerbeer Op. 24 score page (ca. 1860, Polona Mus.III.103.018)",
+			"description_en": "Ca. 1860 22.4-megapixel engraved violin-and-piano score page of \"Souvenir de l'opéra L'Africaine de Meyerbeer, Op. 24\" by German-Polish violinist and composer Karl Matthias Kudelski (1805-1877); National Library of Poland.",
+			"categories": [
+				"L'Africaine",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Frederic Chopin - Fantaisie-Impromptu Op. 66 first music page (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.102.218)",
+			"description_en": "Ca. 1880 Warsaw 21.2-megapixel engraved first music page of \"Fantaisie-Impromptu, No. 4 (posthume), Op. 66\" by Frédéric Chopin (1810-1849), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Fantaisie-Impromptu by Frédéric Chopin",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
