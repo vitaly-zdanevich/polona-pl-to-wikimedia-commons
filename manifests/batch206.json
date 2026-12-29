@@ -1,0 +1,367 @@
+{
+	"batch": 206,
+	"summary_title": "Add Polona Batch 206 manifest and receipts",
+	"summary_body": "Adds 29 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1519-1600 Renaissance prints (1522 Krakow Florian Ungler 21 MP Lukasz z Nowego Miasta Compendiosa at BJ, 1519 Lyon 25 MP Jean Raulin Opus sermonum Franciscan Library spread, 1532 Cologne Sallust edited by Melanchthon, 1600 Krakow Andrzej Mirowski Poema Sacrum at BJ), three 107-183 MP 18th-century maps (183 MP ca. 1745 Vienna Johann Jakob Lidl Novissimum Silesiae Theatrum, 182 MP ante 1715 Homann Westphalian Circle, 107 MP 1776 Homann Heirs Atlas Regni Bohemiae title page), eight 42-156 MP Old Master engravings (six Marcantonio Raimondi after Raphael engravings up to 156 MP incl. Massacre of the Innocents, Martyrdom of St. Cecilia in two states, Alexander & Homer, Joseph & Potiphar's Wife, Tiburtine & Cumaean Sibyls; 70 MP Johann Georg Wille after Pesne Frederick the Great; 60 MP Louis-Gabriel Moreau landscape), seven 4-56 MP ca. 1863-1880 Fratelli Alinari Italian architectural albumen photographs (Pavia San Michele, Lucca Cathedral & Palazzo Guinigi, Florence Pazzi Chapel & Palazzo Vecchio, Vicenza Duomo), and seven 1839-1870 Gounod/Donizetti scores highlighted by a 52 MP chromolithographed Ricordi Gounod Preghiera della sera cover and 1843-1844 Don Pasquale.",
+	"creator_death_years": {
+		"Łukasz z Nowego Miasta (?-ok. 1542)": 1542,
+		"Raulin, Jean (1443-1514)": 1514,
+		"Raimondi, Marcantonio (ca 1480-ca 1534). Rytownik": 1534,
+		"Raimondi, Marcantonio (ok. 1480-ok. 1534). Ryt": 1534,
+		"Moreau, Louis-Gabriel (1740-1806). Rytownik": 1806,
+		"Wille, Johann Georg (1715-1808). Rytownik": 1808,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893,
+		"Donizetti, Gaetano (1797-1848). Kompozytor": 1848,
+		"Donizetti, Gaetano (1797-1848) Kompozytor": 1848
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Lukasz z Nowego Miasta - Compendiosa in modum construendarum epistolarum manuductio heraldic title page (Krakow Florian Ungler 1522, Polona BJ St. Dr. Cim. 4830)",
+			"description_en": "1522 Kraków 20.6-megapixel Renaissance title page with woodcut coats of arms of \"Compendiosa in modum construendarum epistolarum manuductio\" by Polish humanist and Lublin city writer Łukasz z Nowego Miasta (d. before 24 February 1542), printed by Florian Ungler; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1522 books",
+				"Latin-language books",
+				"Books from Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1522"
+		},
+		{
+			"seq": 2,
+			"stem": "Andrzej Mirowski - Poema Sacrum de Cruento Domini Nostri Iesu Christi Sacrificio title page (Krakow 1600, Polona BJ St. Dr. Cim. 5568)",
+			"description_en": "1600 Kraków 16.6-megapixel title page of \"Poema Sacrum de Cruento Domini Nostri Iesu Christi Sacrificio\" by Polish Latin poet Andrzej Mirowski (fl. ca. 1591-1601); Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1600 books",
+				"Latin-language books",
+				"Books from Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Andrzej Mirowski (fl. 1591–1601)",
+			"date_override": "1600",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Jean Raulin - Opus sermonum de adventu woodcut title spread with Franciscan exlibris (Lyon Jean Clein 1519, Polona Franciscan 7698 I)",
+			"description_en": "1519 Lyon 25.1-megapixel Renaissance woodcut-bordered title page spread with monastic ex-libris of \"Opus sermonum de adventu\" by French theologian Jean Raulin (1443-1514), printed by Jean Clein; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"1519 books",
+				"Latin-language books",
+				"Books from France"
+			],
+			"date_override": "1519"
+		},
+		{
+			"seq": 4,
+			"stem": "Sallust edited by Philipp Melanchthon - De Catilinae coniuratione et bello Iugurthino title page (Cologne Johann Gymnich 1532, Polona SD XVI.O.1214)",
+			"description_en": "1532 Cologne 4.1-megapixel Renaissance title page of Sallust's \"De Catilinae coniuratione et bello Iugurthino\" with Cicero's Catilinarian orations, edited by Philipp Melanchthon (1497-1560) and Pietro Crinito, printed by Johann Gymnich; National Library of Poland.",
+			"categories": [
+				"Sallust",
+				"Philipp Melanchthon",
+				"1532 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Sallust (86–34 BC); Philipp Melanchthon (1497–1560)",
+			"date_override": "1532",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Baptist Homann - Circuli Westphaliae nova et exacta tabula 182 MP map (Nuremberg ante 1715, Polona ZZK 3 349)",
+			"description_en": "Pre-1715 Nuremberg 182.3-megapixel hand-colored copperplate map \"Circuli Westphaliae in omnes suos status et provincias accurate divisi nova et exacta tabula\" showing the Lower Rhenish-Westphalian Circle, published by Johann Baptist Homann (1664-1724); National Library of Poland.",
+			"categories": [
+				"Johann Baptist Homann",
+				"Old maps of Westphalia",
+				"1710s maps",
+				"National Library of Poland"
+			],
+			"date_override": "before 1715",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Homann Heirs - Atlas Regni Bohemiae 107 MP engraved title page (Nuremberg 1776, Polona ZZK 0.794)",
+			"description_en": "1776 Nuremberg 106.6-megapixel Baroque copperplate title page of \"Atlas Regni Bohemiae consistens in quindecim mappis\" after Johann Christoph Müller, engraved by Daniel Adam Hauer (1734-1789) and published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"1776 books",
+				"Bohemia",
+				"National Library of Poland"
+			],
+			"date_override": "1776",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Johann Jakob Lidl - Novissimum Silesiae Theatrum 183 MP hand-colored map (Vienna ca. 1745, Polona ZZK A.6)",
+			"description_en": "Ca. 1745 Vienna 182.9-megapixel hand-colored copperplate map \"Novissimum Silesiae Theatrum: id est Exactissimus Superioris et Inferioris Silesiae, Comitatus Glacensis...\" engraved by Johann Jakob Lidl (1696-1771); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1740s maps",
+				"National Library of Poland"
+			],
+			"author_override": "Johann Jakob Lidl (1696–1771)",
+			"date_override": "ca. 1745",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Marcantonio Raimondi after Raphael - Massacre of the Innocents 75 MP Renaissance engraving (ca. 1512, Polona G.62924)",
+			"description_en": "Ca. 1512 74.9-megapixel Italian High Renaissance copperplate engraving \"Massacre of the Innocents\" (\"Rzeź niewiniątek\") by Marcantonio Raimondi (ca. 1480-ca. 1534) after Raphael (1483-1520); National Library of Poland.",
+			"categories": [
+				"Engravings by Marcantonio Raimondi",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1512"
+		},
+		{
+			"seq": 12,
+			"stem": "Marcantonio Raimondi after Raphael - Martyrdom of Saint Cecilia early state 74 MP engraving (1513-1515, Polona G.62925)",
+			"description_en": "1513-1515 74.3-megapixel Italian High Renaissance copperplate engraving \"Martyrdom of Saint Cecilia\" by Marcantonio Raimondi (ca. 1480-ca. 1534) after Raphael (1483-1520); National Library of Poland.",
+			"categories": [
+				"Engravings by Marcantonio Raimondi",
+				"Saint Cecilia",
+				"National Library of Poland"
+			],
+			"date_override": "1513–1515"
+		},
+		{
+			"seq": 13,
+			"stem": "Marcantonio Raimondi after Raphael - Martyrdom of Saint Cecilia captioned impression 156 MP engraving (Polona BJ Graf. I. 5098)",
+			"description_en": "156.2-megapixel 19th-century (1850-1890) captioned impression (\"Veni, sponsa Christi...\") of the Renaissance copperplate engraving \"Martyrdom of Saint Cecilia\" by Marcantonio Raimondi (ca. 1480-ca. 1534) after Raphael (1483-1520); Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Engravings by Marcantonio Raimondi",
+				"Saint Cecilia",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1850–1890"
+		},
+		{
+			"seq": 14,
+			"stem": "Marcantonio Raimondi after Raphael - Sibilla Tiburtina et Cumana 42 MP engraving (Rome Domenico De Rossi 1691-1729, Polona BJ Graf. I. 2930)",
+			"description_en": "1691-1729 Rome 41.7-megapixel copperplate engraving \"Sibilla Tiburtina et Cumana\" (after Raphael's Santa Maria della Pace fresco) by Marcantonio Raimondi (ca. 1480-ca. 1534), published by Domenico De Rossi; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Engravings by Marcantonio Raimondi",
+				"Sibyls",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1691–1729"
+		},
+		{
+			"seq": 15,
+			"stem": "Marcantonio Raimondi after Raphael - Joseph and Potiphars Wife 45 MP engraving (Rome 1517-1520, Polona BJ Graf. I. 2932)",
+			"description_en": "1517-1520 Rome 44.7-megapixel Renaissance copperplate engraving \"Joseph and Potiphar's Wife\" by Marcantonio Raimondi (ca. 1480-ca. 1534) after Raphael (1483-1520); Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Engravings by Marcantonio Raimondi",
+				"Joseph and Potiphar's wife",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1517–1520"
+		},
+		{
+			"seq": 16,
+			"stem": "Marcantonio Raimondi after Raphael - Alexander the Great ordering Homers poems placed in Achilles tomb 152 MP engraving (Polona BJ Graf. I. 5100)",
+			"description_en": "151.6-megapixel 19th-century (1850-1890) impression of the High Renaissance copperplate engraving \"Alexander the Great ordering Homer's poems placed in the tomb of Achilles\" by Marcantonio Raimondi (ca. 1480-ca. 1534) after Raphael (1483-1520); Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Engravings by Marcantonio Raimondi",
+				"Alexander the Great",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1850–1890"
+		},
+		{
+			"seq": 17,
+			"stem": "Louis-Gabriel Moreau - Pastoral landscape with river and village 60 MP etching (ante 1800, Polona G.48600)",
+			"description_en": "Pre-1800 59.7-megapixel French 18th-century pastoral landscape etching by Louis-Gabriel Moreau (1740-1806); National Library of Poland.",
+			"categories": [
+				"Louis-Gabriel Moreau",
+				"Etchings of landscapes",
+				"National Library of Poland"
+			],
+			"date_override": "before 1800"
+		},
+		{
+			"seq": 18,
+			"stem": "Johann Georg Wille after Antoine Pesne - Portrait of Frederick II the Great 70 MP engraving (ante 1750, Polona G.14939)",
+			"description_en": "Pre-1750 70.3-megapixel copperplate portrait engraving of King Frederick II of Prussia (Frederick the Great) by Johann Georg Wille (1715-1808) after Antoine Pesne (1683-1757); National Library of Poland.",
+			"categories": [
+				"Prints by Johann Georg Wille",
+				"Frederick II of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "before 1750"
+		},
+		{
+			"seq": 19,
+			"stem": "Fratelli Alinari - Pavia Basilica of San Michele Maggiore facade 40 MP albumen photograph (ca. 1880, Polona F.20832)",
+			"description_en": "Ca. 1880 40.3-megapixel archival albumen photograph of the Romanesque sandstone facade of the Basilica of San Michele Maggiore in Pavia, Italy, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"San Michele Maggiore (Pavia)",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Fratelli Alinari - Lucca Cathedral facade portico by Guidetto da Como 43 MP albumen photograph (ca. 1880, Polona F.20822)",
+			"description_en": "Ca. 1880 42.8-megapixel archival albumen photograph of the Romanesque facade portico (by Guidetto da Como) of Lucca Cathedral (San Martino), Italy, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Duomo (Lucca) - Facade",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Fratelli Alinari - Florence Pazzi Chapel by Filippo Brunelleschi 56 MP albumen photograph (ca. 1870, Polona F.12369)",
+			"description_en": "Ca. 1870 56.3-megapixel archival albumen photograph of the Renaissance Pazzi Chapel (designed by Filippo Brunelleschi) in the cloister of Santa Croce, Florence, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Pazzi Chapel",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Fratelli Alinari - Vicenza Cathedral facade 42 MP albumen photograph (ca. 1880, Polona F.20830)",
+			"description_en": "Ca. 1880 42.1-megapixel archival albumen photograph of the Gothic facade of Vicenza Cathedral (Duomo di Vicenza), Italy, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Cathedral (Vicenza)",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Lucca Palazzo Guinigi and tower 43 MP albumen photograph (ca. 1880, Polona F.20826)",
+			"description_en": "Ca. 1880 42.9-megapixel archival albumen photograph of the 14th-century Palazzo Guinigi and its tree-crowned Torre Guinigi in Lucca, Italy, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Torre Guinigi",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Fratelli Alinari - Florence Palazzo Vecchio 56 MP albumen photograph (ca. 1870, Polona F.12371)",
+			"description_en": "Ca. 1870 56.3-megapixel archival albumen photograph of Palazzo Vecchio in Piazza della Signoria, Florence, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Palazzo Vecchio",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Florence Palazzo Vecchio street view carte de visite (ca. 1863, Polona F.80713)",
+			"description_en": "Ca. 1863 Florence 3.7-megapixel archival albumen carte de visite photograph looking toward Palazzo Vecchio, verso-stamped in red \"Fratelli Alinari Firenze\"; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Palazzo Vecchio",
+				"Cartes de visite",
+				"1860s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Charles Gounod - Preghiera della sera Priere du soir 52 MP chromolithographed cover (Milan Ricordi ca. 1870, Polona Mus.III.91.545)",
+			"description_en": "Ca. 1870 Milan 52.0-megapixel full-color chromolithographed sheet music cover of \"Preghiera della sera (Prière du soir)\" by Charles Gounod (1818-1893) on lyrics by Eugène Manuel (1823-1901), published by Ricordi; National Library of Poland.",
+			"categories": [
+				"Sheet music of Charles Gounod",
+				"Title pages of sheet music",
+				"Chromolithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Gaetano Donizetti - Lucrezia Borgia No. 6 Recitativ und Cavatine first page (Leipzig Breitkopf ca. 1870, Polona Mus.III.94.653)",
+			"description_en": "Ca. 1870 Leipzig 11.5-megapixel engraved score page of \"Lucrezia Borgia: No. 6, Recitativ und Cavatine\" by Gaetano Donizetti (1797-1848) with libretto by Felice Romani (1788-1865), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Lucrezia Borgia (opera)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"page_index": 1,
+			"stem": "Gaetano Donizetti - Don Pasquale Cavatine So anch io la virtu magica 23 MP first music page (Vienna Diabelli 1843-1844, Polona Mus.II.23.665)",
+			"description_en": "1843-1844 Vienna 23.3-megapixel first engraved music page (page 2 of scan) of Norina's Cavatine \"So anch'io la virtù magica\" from the comic opera \"Don Pasquale\" by Gaetano Donizetti (1797-1848), published by Anton Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Don Pasquale",
+				"National Library of Poland"
+			],
+			"date_override": "1843–1844"
+		},
+		{
+			"seq": 29,
+			"stem": "Gaetano Donizetti - Soirees de Paris album d ariettes title page (Vienna Pietro Mechetti 1839, Polona Mus.III.96.189)",
+			"description_en": "1839 Vienna 13.2-megapixel title page of \"Soirées de Paris: album d'ariettes et de nocturnes italiens, No. 3\" by Gaetano Donizetti (1797-1848), published by Pietro Mechetti qm. Carlo; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Gaetano Donizetti - Lucrezia Borgia arranged by Wilhelm Troschel first page (Warsaw Sennewald ca. 1870, Polona Mus.III.102.654)",
+			"description_en": "Ca. 1870 Warsaw 20.9-megapixel engraved sheet music page from Gaetano Donizetti's opera \"Lucrezia Borgia\", arranged by Wilhelm Troschel (1823-1887) and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Lucrezia Borgia (opera)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Gaetano Donizetti - Ispirazioni viennesi No. 5 red-ink ornate title page (Vienna Pietro Mechetti 1842-1843, Polona Mus.III.95.938)",
+			"description_en": "1842-1843 Vienna 23.3-megapixel red-ink ornamental title page of \"Ispirazioni viennesi: raccolta di cinque ariette e due duetti italiani, No. 5\" by Gaetano Donizetti (1797-1848) on lyrics by Carlo de Guaita (1813-1846), published by Pietro Mechetti; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842–1843",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Gaetano Donizetti - Maria di Rohan No. 9 Rec. u. Aria title page (Vienna Diabelli 1844, Polona Mus.III.95.935)",
+			"description_en": "1844 Vienna 23.8-megapixel early title page of \"Maria di Rohan: tragische Oper in 3 Acten, No. 9\" by Gaetano Donizetti (1797-1848), libretto by Salvatore Cammarano, piano arrangement by Carl Czerny (1791-1857), published by Anton Diabelli; National Library of Poland.",
+			"categories": [
+				"Maria di Rohan",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		}
+	]
+}
