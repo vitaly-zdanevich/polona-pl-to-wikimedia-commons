@@ -1,0 +1,336 @@
+{
+	"batch": 208,
+	"summary_title": "Add Polona Batch 208 manifest and receipts",
+	"summary_body": "Adds 26 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1517-1614 Renaissance prints (1517 Krakow Balthasar Fidelis 19 MP woodcut-bordered Sallust at BJ, 1571 Wittenberg Joachim Cureus Gentis Silesiae annales dedication to Emperor Maximilian II, 1614 Cologne Albertus Miraeus Chronicon Cisterciensis Ordinis), three 34-189 MP 18th-century maps (189 MP ca. 1720 Amsterdam Peter Schenk the Younger Hungary, Balkans & Greece, 166 MP 1720 Johann Christoph Muller & Michael Kauffer Bohemia, 34 MP 1739 Wieland & Schubarth Principality of Swidnica), five 16-38 MP Old Master engravings (three 30-31 MP 1589 Haarlem Hendrick Goltzius Metamorphoses plates at BJ, 38 MP 1749 Charles Mosley & William Hogarth The Roast Beef of Old England, 16 MP 1689 Pieter Stevens/Visscher portrait of King John III Sobieski at 3x higher res), seven 4-58 MP ca. 1863-1880 archival photographs (six Fratelli Alinari Italian views incl. 58 MP Venice Bridge of Sighs, 58 MP Uffizi Wrestlers, two Florence stereo cards & two CDVs; plus ca. 1869 Warsaw Kloch & Dutkiewicz cabinet portrait of actor Wincenty Rapacki), one 1878 Klosy issue, and seven 1860-1881 Dobrzynski/Schumann/Liszt scores (incl. Liszt Hungarian Rhapsody No. 2 & Consolations).",
+	"creator_death_years": {
+		"Miraeus, Albertus (1573-1640) Autor": 1640,
+		"Curaeus, Joachim (1532-1573) Autor": 1573,
+		"Schenk, Peter (1693-1775)": 1775,
+		"Müller, Johann Christoph (1673-1721) Autor": 1721,
+		"Wieland, Johann Wolfgang (16..-1736)": 1736,
+		"Mosley, Charles (ca 1720-ca 1770). Rytownik": 1770,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867,
+		"Schumann, Robert (1810-1856) Kompozytor": 1856,
+		"Schumann, Robert (1810-1856). Kompozytor": 1856,
+		"Liszt, Ferenc (1811-1886) Kompozytor": 1886,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Albertus Miraeus - Chronicon Cisterciensis Ordinis dedication page (Cologne Bernhard Wolter 1614, Polona SD XVII.2.1052 adl.)",
+			"description_en": "1614 Cologne 4.4-megapixel dedicatory epistle opening page (to Abbot Robert Henrion of Villers) of \"Chronicon Cisterciensis Ordinis\" by Flemish historian Albertus Miraeus (Aubert Le Mire, 1573-1640), printed by Bernhard Wolter; National Library of Poland.",
+			"categories": [
+				"Books by Aubertus Miraeus",
+				"1614 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1614"
+		},
+		{
+			"seq": 2,
+			"stem": "Sallust and Pomponio Leto - Bellum Catilinarium Bellum Iugurthinum woodcut title page (Krakow 1517, Polona BJ St. Dr. Cim. 4129)",
+			"description_en": "1517 Kraków 19.4-megapixel Renaissance architectural woodcut-bordered title page of Sallust's \"Bellum Catilinarium\" and \"Bellum Iugurthinum\" with commentary by Pomponio Leto (1428-1497), printed for Balthasar Fidelis; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Sallust",
+				"1517 books",
+				"Latin-language books",
+				"Books from Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Sallust (86–34 BC); Julius Pomponius Laetus (1428–1497)",
+			"date_override": "1517",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Joachim Cureus - Gentis Silesiae annales dedication to Emperor Maximilian II (Wittenberg Johann Krafft 1571, Polona SD XVI.F.768)",
+			"description_en": "1571 Wittenberg 18.6-megapixel Renaissance imperial dedication leaf to Emperor Maximilian II from \"Gentis Silesiae annales\" by Silesian historian and physician Joachim Cureus (1532-1573), printed by Johann Krafft; National Library of Poland.",
+			"categories": [
+				"History of Silesia",
+				"1571 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1571"
+		},
+		{
+			"seq": 4,
+			"stem": "Peter Schenk the Younger - Regni Hungariae Graeciae Moreae totius Danubii 189 MP hand-colored map (Amsterdam ca. 1720, Polona ZZK 85)",
+			"description_en": "Ca. 1720 Amsterdam 188.7-megapixel hand-colored copperplate map \"Regni Hungariae, Graeciae, Moreae, totius Danubii, adiacentiumque regnorum\" depicting Hungary, the Danube basin, the Balkans, and Greece, by Dutch-German cartographer and publisher Peter Schenk the Younger (1693-1775); National Library of Poland.",
+			"categories": [
+				"Pieter Schenk (II)",
+				"Old maps of Hungary",
+				"Old maps of Greece",
+				"1720s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1720"
+		},
+		{
+			"seq": 5,
+			"stem": "Johann Christoph Muller and Michael Kauffer - Mappa geographica Regni Bohemiae 166 MP map sheet (Augsburg 1720, Polona ZZK 8 496)",
+			"description_en": "1720 Augsburg 166.1-megapixel detailed copperplate map sheet from \"Mappa geographica Regni Bohemiae in duodecim circulos divisae\" by Austrian military cartographer Johann Christoph Müller (1673-1721), engraved by Michael Kauffer (1673-1756); National Library of Poland.",
+			"categories": [
+				"Johann Christoph Müller",
+				"Old maps of Bohemia",
+				"1720 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1720"
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Wolfgang Wieland and Matthaus von Schubarth - Principatus Silesiae Schwidnicensis 34 MP map (Nuremberg 1739, Polona ZZK 3 160)",
+			"description_en": "1739 Nuremberg 34.4-megapixel hand-colored copperplate map \"Principatus Silesiae Schwidnicensis\" depicting the Duchy of Świdnica (Schweidnitz, Strzegom, Bolków, Kamienna Góra, and Dzierżoniów districts), surveyed by Johann Wolfgang Wieland (d. 1736) and revised by Matthäus von Schubarth (d. 1758); National Library of Poland.",
+			"categories": [
+				"Johann Wolfgang Wieland",
+				"Old maps of Silesia",
+				"1739 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1739"
+		},
+		{
+			"seq": 9,
+			"stem": "Hendrick Goltzius - Jupiter summoning the council of the gods Metamorphoses 30 MP engraving (Haarlem 1589, Polona BJ Graf. I. 17526)",
+			"description_en": "1589 Haarlem 29.6-megapixel Dutch Mannerist copperplate engraving from Ovid's \"Metamorphoses\" depicting Jupiter summoning the council of the gods regarding the destruction of the world, designed by Hendrick Goltzius (1558-1616) with Latin verses by Franco Estius; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Metamorphoses of Ovid by Hendrick Goltzius",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1589",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Hendrick Goltzius - Mercury lulling Argus to sleep Metamorphoses 30 MP engraving (Haarlem 1589, Polona BJ Graf. I. 17528)",
+			"description_en": "1589 Haarlem 30.1-megapixel Dutch Mannerist copperplate engraving from Ovid's \"Metamorphoses\" depicting Mercury playing the flute to lull Argus to sleep beside Io, designed by Hendrick Goltzius (1558-1616) with Latin verses by Franco Estius; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Metamorphoses of Ovid by Hendrick Goltzius",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1589",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Hendrick Goltzius - Clymene pointing out Apollo to Phaethon Metamorphoses 31 MP engraving (Haarlem 1589, Polona BJ Graf. I. 17529)",
+			"description_en": "1589 Haarlem 30.7-megapixel Dutch Mannerist copperplate engraving from Ovid's \"Metamorphoses\" depicting Clymene pointing out the Sun god Apollo to Phaethon, designed by Hendrick Goltzius (1558-1616) with Latin verses by Franco Estius; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Metamorphoses of Ovid by Hendrick Goltzius",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1589",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Charles Mosley and William Hogarth - O the Roast Beef of Old England The Gate of Calais 38 MP engraving (London 1749, Polona G.44993)",
+			"description_en": "1749 London 37.8-megapixel satirical copperplate engraving \"O the Roast Beef of Old England\" (\"The Gate of Calais\") engraved by Charles Mosley (ca. 1720-ca. 1770) and William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"O the Roast Beef of Old England (‘The Gate of Calais’) (print)",
+				"National Library of Poland"
+			],
+			"date_override": "1749"
+		},
+		{
+			"seq": 13,
+			"stem": "Pieter Stevens and Nicolaes Visscher - Portrait of King John III Sobieski 16 MP Baroque engraving (1689, Polona G.209)",
+			"description_en": "1689 15.6-megapixel Baroque oval portrait engraving \"Johannes III D.G. Rex Poloniarum, Magnus Dux Lithuaniae, Ukrainae etc\" depicting Polish King John III Sobieski, by Pieter Stevens and publisher Nicolaes Visscher (1649-1702); National Library of Poland.",
+			"categories": [
+				"Jan Sobieski",
+				"National Library of Poland"
+			],
+			"author_override": "Pieter Stevens (17th century); Nicolaes Visscher (1649–1702)",
+			"date_override": "1689",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Fratelli Alinari - Florence Uffizi Gallery The Wrestlers sculpture 58 MP albumen photograph (ca. 1880, Polona F.12433)",
+			"description_en": "Ca. 1880 57.6-megapixel archival albumen photograph by Fratelli Alinari depicting the ancient Roman marble sculpture \"The Wrestlers\" (\"I lottatori\") in the Uffizi Gallery, Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Uffizi wrestlers",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Fratelli Alinari - Venice Bridge of Sighs Ponte dei Sospiri 58 MP albumen photograph (ca. 1880, Polona F.12426)",
+			"description_en": "Ca. 1880 57.6-megapixel archival albumen photograph \"Venezia, il ponte dei Sospiri (veduta animata)\" showing gondolas passing beneath the Bridge of Sighs in Venice, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Bridge of Sighs (Venice)",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Fratelli Alinari - Florence Uffizi Gallery interior stereo card (ca. 1870, Polona F.80817)",
+			"description_en": "Ca. 1870 Florence 9.0-megapixel yellow-mount archival albumen stereoscopic photograph of the Tribuna/gallery interior of the Uffizi Gallery, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Uffizi",
+				"Stereo cards",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Fratelli Alinari - Florence Palazzo Pitti carte de visite (ca. 1863, Polona F.80720)",
+			"description_en": "Ca. 1863 Florence 3.6-megapixel archival albumen carte de visite view of Palazzo Pitti, verso-stamped in red \"Fratelli Alinari Firenze Via Nazionale 8\"; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Palazzo Pitti",
+				"Cartes de visite",
+				"1860s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Fratelli Alinari - Panoramic view of Florence carte de visite (ca. 1863, Polona F.80714)",
+			"description_en": "Ca. 1863 Florence 3.6-megapixel archival albumen carte de visite panoramic cityscape of Florence and the Arno River, verso-stamped in red \"Fratelli Alinari Firenze\"; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"1860s photographs of Italy",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Fratelli Alinari - Florence Cathedral Santa Maria del Fiore stereo card (ca. 1870, Polona F.80816)",
+			"description_en": "Ca. 1870 Florence 9.0-megapixel yellow-mount archival albumen stereoscopic photograph of Florence Cathedral (Santa Maria del Fiore) and Giotto's Campanile before the 1887 marble facade completion, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Santa Maria del Fiore (Florence)",
+				"Stereo cards",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Kloch and Dutkiewicz - Actor Wincenty Rapacki in Radcy pana radcy portrait (Warsaw ca. 1869, Polona F.718)",
+			"description_en": "Ca. 1869 Warsaw 6.0-megapixel archival albumen studio portrait of Polish actor and playwright Wincenty Rapacki (1840-1924) in costume as Piotr Dziszewski in Michał Bałucki's comedy \"Radcy pana radcy\", by Zakład Fotograficzny Kloch i Dutkiewicz (Ferdynand Kloch & Melecjusz Dutkiewicz); National Library of Poland.",
+			"categories": [
+				"Wincenty Rapacki",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1869",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Klosy Vol. 27 No. 695 24 October 1878 front page (Warsaw Salomon Lewental 1878, Polona P.35004 A)",
+			"description_en": "24 October 1878 Warsaw 25.3-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 27, No. 695), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1878 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1878-10-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Ignacy Feliks Dobrzynski - Album pamiatkowe posthumous title page (Warsaw Sennewald 1868, Polona Mus.III.127.154)",
+			"description_en": "1868 Warsaw 11.9-megapixel posthumous memorial album title page of \"Album pamiątkowe\" by Polish Romantic composer Ignacy Feliks Dobrzyński (1807-1867), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 24,
+			"stem": "Robert Schumann - Carnaval Op. 9 No. 4 Valse noble 25 MP first music page (Leipzig Breitkopf ca. 1870, Polona Mus.III.94.223)",
+			"description_en": "Ca. 1870 Leipzig 25.3-megapixel engraved piano score page of \"Valse noble\" (No. 4 from \"Carnaval\", Op. 9) by Robert Schumann (1810-1856), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Carnaval (Schumann)",
+				"Sheet music of Robert Schumann",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Robert Schumann - Larghetto aus der Symphonie in B-dur Op. 38 arranged by August Reinhard title page (Leipzig 1879, Polona Mus.III.94.549)",
+			"description_en": "1879 Leipzig 12.9-megapixel title page of \"Larghetto aus der Symphonie in B-dur, Op. 38\" (Symphony No. 1) by Robert Schumann (1810-1856), arranged for harmonium and piano by August Reinhard (1831-1912) and published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 26,
+			"stem": "Franz Liszt - Le Rossignol S. 250 no. 1 Les Charmes de la Musique cover (Warsaw B. Heinrich 1881, Polona Mus.III.88.955)",
+			"description_en": "1881 Warsaw 23.7-megapixel ornamental cover of \"Le Rossignol\" (S. 250 no. 1, after Alyabyev) by Franz Liszt (1811-1886) in the series \"Les Charmes de la Musique\", published by B. Heinrich; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1881-03-24"
+		},
+		{
+			"seq": 27,
+			"stem": "Franz Liszt after Beethoven - Beethovens Lieder fur das Pianoforte S. 468 ornate title page (Leipzig Breitkopf ca. 1860, Polona Mus.III.94.611)",
+			"description_en": "Ca. 1860 Leipzig 12.6-megapixel floral-bordered title page of \"Beethoven's Lieder für das Pianoforte\" (S. 468) transcribed by Franz Liszt (1811-1886) after Ludwig van Beethoven, published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Sheet music of Ludwig van Beethoven",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 28,
+			"stem": "Franz Liszt - Rhapsodie hongroise No. 2 S. 244 first music page (Leipzig B. Senff ca. 1880, Polona Mus.III.88.078)",
+			"description_en": "Ca. 1880 Leipzig 12.3-megapixel first engraved music page (Lassan) of \"Rhapsodie hongroise No. 2\" (Hungarian Rhapsody No. 2, S. 244/2) by Franz Liszt (1811-1886), published by Bartholf Senff; National Library of Poland.",
+			"categories": [
+				"Hungarian Rhapsody No. 2 (Liszt)",
+				"Sheet music of Franz Liszt",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Franz Liszt - Consolations pour le piano S. 172 blue-ink ornate title page (Leipzig Breitkopf ca. 1870, Polona Mus.III.85.980)",
+			"description_en": "Ca. 1870 Leipzig 12.6-megapixel blue-ink ornamental title page of \"Consolations pour le piano\" (S. 172, Nos. 1-6) by Franz Liszt (1811-1886), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Consolations (Liszt)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
