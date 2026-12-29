@@ -1,0 +1,408 @@
+{
+	"batch": 185,
+	"summary_title": "Add Polona Batch 185 manifest and receipts",
+	"summary_body": "Reaches 4,979 live audited Wikimedia Commons files! Adds 31 curated full-resolution public-domain scans from Polona.pl: six 1490-1588 incunabula and Renaissance prints highlighted by 1490 Cologne 19 MP Honorius Augustodunensis Expositio super Cantica canticorum (BJ), 1524 Strasbourg Martin Luther & Philipp Melanchthon ornate woodcut border Methodus, 1517 Basel Johann Froben 22 MP Galeotto Marzio De Homine Renaissance woodcut title (Czartoryski), 1588 Rome 21 MP Saint Charles Borromeo letter to Cardinal Andrew Bathory (Czartoryski), 1518 Venice 41 MP Saint Thomas Aquinas In libros de anima Aristotelis (BJ), and 1534 Wittenberg Paris theologians epistle, six 8-179 MP historic maps highlighted by two 179 MP 1791/1793 Graz Joseph Karl Kindermann Inner-Austria regional maps (Villacher Kreis & Judenburger Kreis), 168 MP 1871 Vienna Josef von Scheda Kopenhagen, 112 MP ca. 1826 hand-colored Vienna inner-city plan by Ernst Karl Fruhwirth, 48 MP 1857 Rome medieval Arctic ecclesiastical map, and 1588 Antwerp Plantin/Ortelius Poloniae Descriptio, four 1779-1835 prints (50 MP Friedrich Christoph Dietrich Pulawy view and three Daniel Chodowiecki etchings including 1781 Satire on book piracy), four 1860-1868 verso-verified Warsaw Karol Beyer photographs (including Father Rozniewski & Franciszek Rydzykowski), four 1861-1877 Wikidata-linked Tygodnik Illustrowany issues, and seven 1825-1880 Warsaw scores (1825 Gioachino Rossini arr. Jozef Brzowski, three Giacomo Meyerbeer editions including 31 MP Dinorah, and three Jozef Stefani editions).",
+	"creator_death_years": {
+		"Honorius Augustodunensis (ok. 1080-ok. 1150)": 1150,
+		"Luter, Marcin (1483-1546)": 1546,
+		"Marzio, Galeotto (1442-1497?)": 1497,
+		"Karol Boromeusz (św. ; 1538-1584)": 1584,
+		"Tomasz z Akwinu (święty ; 1225-1274)": 1274,
+		"Scheda, Josef von (1815-1888). Autor Rysunki": 1888,
+		"Kindermann, Joseph Karl (1744-1801)": 1801,
+		"Ortelius, Abraham (1527-1598)": 1598,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Honorius Augustodunensis - Expositio super Cantica canticorum Sigillum Beatae Mariae Virginis 19 MP incunabulum title page (Cologne Johann Guldenschaff 1490, Polona BJ St. Dr. Inc. 2794)",
+			"description_en": "1490 Cologne 19.0-megapixel incunabulum title page of \"Expositio super Cantica canticorum; Sigillum Beatae Mariae Virginis\" by 12th-century Benedictine theologian and encyclopedist Honorius Augustodunensis (ca. 1080–ca. 1150), printed by Johann Guldenschaff; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1490"
+		},
+		{
+			"seq": 2,
+			"stem": "Martin Luther and Philipp Melanchthon - Methodus quid in Evangeliis quaerendum woodcut border title page (Strasbourg Johann Herwagen 1524, Polona SD XVI.O.1137 adl.)",
+			"description_en": "1524 Strasbourg Reformation title page with Renaissance woodcut border of \"Methodus, quid in Evangeliis quaerendum et expectandum sit\" by Martin Luther (1483–1546) with treatises by Philipp Melanchthon (1497–1560) and Johann Bugenhagen (1485–1558), printed by Johann Herwagen; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Germany",
+				"Martin Luther",
+				"Philipp Melanchthon",
+				"National Library of Poland"
+			],
+			"date_override": "1524"
+		},
+		{
+			"seq": 3,
+			"stem": "Galeotto Marzio and Giorgio Merula - De Homine Libri Duo Renaissance woodcut 22 MP title page (Basel Johann Froben 1517, Polona Czartoryski 2399 II Cim)",
+			"description_en": "1517 Basel 21.6-megapixel Renaissance title page with ornate Johann Froben woodcut border of \"Galeoti Martii Narniensis De Homine Libri Duo\" with annotations by Giorgio Merula (d. 1494) by Italian humanist Galeotto Marzio (ca. 1424–ca. 1497); Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Johannes Froben"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 4,
+			"stem": "Epistola theologorum Parisiensium ad cardinalem Coetanum Renaissance title page (Wittenberg Nickel Schirlentz 1534, Polona SD XVI.O.3044 adl.)",
+			"description_en": "1534 Wittenberg Reformation pamphlet title page of \"Epistola theologorum Parisiensium ad cardinalem Coetanum reprehensoria\", printed by Nickel Schirlentz; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Faculty of Theology of Paris, printed by Nickel Schirlentz",
+			"date_override": "1534",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Saint Charles Borromeo - Epistola ad Andream Bathoreum 21 MP Renaissance title page (Rome Vincenzo Accolti 1588, Polona Czartoryski 823 II Cim)",
+			"description_en": "1588 Rome 21.0-megapixel Renaissance title page of \"Epistola Caroli Cardinalis Borromaei ad Andream Bathoreum a Somlio regis Poloniae nepotem\" by Saint Charles Borromeo (1538–1584) together with the reply of Cardinal Andrew Báthory (1563–1599), printed by Vincenzo Accolti; Princes Czartoryski Library, National Museum in Kraków.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Charles Borromeo",
+				"Andrew Báthory"
+			],
+			"date_override": "1588"
+		},
+		{
+			"seq": 6,
+			"stem": "Thomas Aquinas - In libros de anima Aristotelis Expositio 41 MP Renaissance title page (Venice Ottaviano Scoto Heirs 1518, Polona BJ St. Dr. Inc. 3307)",
+			"description_en": "1518 Venice 41.4-megapixel Renaissance title page of \"Divi Thome Aquinatis in libros de anima Aristotelis Expositio\" with commentary by Dominicus de Flandria (ca. 1425–ca. 1500) by Saint Thomas Aquinas (1225–1274), printed by the Heirs of Ottaviano Scoto; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Thomas Aquinas"
+			],
+			"date_override": "1518"
+		},
+		{
+			"seq": 7,
+			"stem": "Josef von Scheda - General-Karte von Central-Europa Kopenhagen sheet 168 MP map (Vienna 1871, Polona ZZK 24 243)",
+			"description_en": "1871 Vienna 167.8-megapixel large-format engraved map sheet \"Kopenhagen\" (Denmark, Zealand, and southern Sweden) from the 47-sheet \"General-Karte von Central-Europa\" by Austrian military cartographer Josef von Scheda (1815–1888); National Library of Poland.",
+			"categories": [
+				"Old maps of Europe",
+				"Old maps of Denmark",
+				"Old maps of Copenhagen",
+				"National Library of Poland"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 8,
+			"stem": "Joseph Karl Kindermann - Inner-Oesterreich Upper Styria Judenburger Kreis 179 MP hand-colored map (Graz F. X. Miller 1793, Polona ZZK 10 988)",
+			"description_en": "1793 Graz 178.9-megapixel hand-colored regional copperplate map \"Der westliche Theil von Obersteyermark oder der Judenburger Kreis\" (Upper Styria) from Inner-Austria Atlas by Joseph Karl Kindermann (1744–1801), engraved by Keresztély Junker and published by Franz Xaver Miller; National Library of Poland.",
+			"categories": [
+				"Old maps of Styria",
+				"Old maps of Austria",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 9,
+			"stem": "Joseph Karl Kindermann - Inner-Oesterreich Upper Carinthia Villacher Kreis 179 MP hand-colored map (Graz F. X. Miller 1791, Polona ZZK 10 986)",
+			"description_en": "1791 Graz 179.0-megapixel hand-colored regional copperplate map \"Oberkärnten oder der Villacher Kreis\" (Upper Carinthia) from Inner-Austria Atlas by Joseph Karl Kindermann (1744–1801), engraved by Keresztély Junker and published by Franz Xaver Miller; National Library of Poland.",
+			"categories": [
+				"Old maps of Carinthia",
+				"Old maps of Austria",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 10,
+			"stem": "Carte isoterique et ecclesiastique des regions arctiques medieval Arctic 48 MP map (Rome Martelli 1857, Polona ZZK10 003)",
+			"description_en": "1857 Rome 47.6-megapixel lithographed historical polar map \"Carte isotérique et ecclésiastique des régions arctiques (parties connues dès le moyen âge)\" showing medieval dioceses of Greenland, Iceland, and northern Europe, published by Filippo Martelli; National Library of Poland.",
+			"categories": [
+				"Old maps of the Arctic",
+				"Old maps of Greenland",
+				"National Library of Poland"
+			],
+			"author_override": "Filippo Martelli (publisher), engraved by J. Cipolletti",
+			"date_override": "1857",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Ernst Karl Fruhwirth - Grundriss der inneren Haupt- und Residenzstadt Wien 112 MP hand-colored Vienna city plan (Vienna ca. 1826, Polona ZZK 7 224)",
+			"description_en": "Ca. 1826 Vienna 111.6-megapixel hand-colored copperplate inner-city plan \"Grundriss der inneren Haupt- und Residenzst. Wien\" with key to public buildings, squares, and streets by Ernst Karl Frühwirth (b. 1787); National Library of Poland.",
+			"categories": [
+				"Old maps of Vienna",
+				"Old maps of Austria",
+				"National Library of Poland"
+			],
+			"author_override": "Ernst Karl Frühwirth (b. 1787)",
+			"date_override": "1826",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Abraham Ortelius and Philippe Galle - Poloniae Descriptio Epitome miniature map (Antwerp Christophe Plantin 1588, Polona ZZK 14 645)",
+			"description_en": "1588 Antwerp copperplate miniature atlas map \"Poloniae Descrip.\" from Abraham Ortelius's (1527–1598) Epitome, engraved by Philippe Galle (1537–1612) and printed by Christophe Plantin; National Library of Poland.",
+			"categories": [
+				"Abraham Ortelius",
+				"16th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1588"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Gil Blas Vol. 5 title vignette etching (1779, Polona G.1303 Sz.)",
+			"description_en": "1779 title-page vignette etching for Volume V of Alain-René Lesage's novel \"Gil Blas\" by German-Polish printmaker Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1779"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Christian Felix Weisse Briefwechsel der Familie des Kinderfreundes 24 MP etching (1784, Polona G.1316 Sz.)",
+			"description_en": "1784 23.7-megapixel literary genre etching illustrating Christian Felix Weiße's \"Briefwechsel der Familie des Kinderfreundes\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1784"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Satire on illegal book piracy etching (1781, Polona G.68102)",
+			"description_en": "1781 allegorical satire etching \"Satyra na nielegalne przedruki\" (Satire on unauthorized book reprinting and literary piracy) by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1781"
+		},
+		{
+			"seq": 22,
+			"stem": "Friedrich Christoph Dietrich - Pulawy Czartoryski estate 50 MP landscape vignette print (ca. 1835, Polona G.11695 I)",
+			"description_en": "Ca. 1835 50.2-megapixel landscape vignette print \"Puławy\" depicting the Czartoryski palace estate and park in Puławy by Friedrich Christoph Dietrich (1779–1847); National Library of Poland.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Puławy",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1835"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Seated gentleman in dark suit portrait photograph (Warsaw 1861-1863, Polona F.2623 W)",
+			"description_en": "1861–1863 Warsaw studio carte-de-visite portrait photograph of an unidentified seated gentleman by pioneering Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer after Albert Henry Payne - The Hermit Pustelnik albumen photograph (Warsaw 1860-1867, Polona F.67452 W)",
+			"description_en": "1860–1867 Warsaw studio carte-de-visite reproduction photograph \"Pustelnik\" (The Hermit) by Karol Beyer (1818–1877) after an engraving by Albert Henry Payne (1812–1902); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Father Rozniewski portrait photograph (Warsaw before 1868, Polona F.2875 W)",
+			"description_en": "Pre-1868 Warsaw studio full-length carte-de-visite portrait photograph of Catholic priest Father Rozniewski by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Franciszek Rydzykowski portrait photograph (Warsaw 1862-1863, Polona F.47935 W)",
+			"description_en": "1862–1863 Warsaw studio carte-de-visite portrait photograph of Franciszek Rydzykowski (1842–1907) by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 5, nr 124 (14 May 1870) front page (Warsaw Jozef Unger, Polona mf. 32480)",
+			"description_en": "14 May 1870 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 5, no. 124), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1870 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1870-05-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany T. 16, nr 426 (23 November 1867) front page (Warsaw Jozef Unger, Polona mf. 32460)",
+			"description_en": "23 November 1867 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 16, no. 426), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1867-11-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Seria 3, t. 4, nr 90 (15 September 1877) front page (Warsaw, Polona mf. 33383)",
+			"description_en": "15 September 1877 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 3, vol. 4, no. 90); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1877 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Tygodnik Illustrowany (Warsaw, founded by Józef Unger)",
+			"date_override": "1877-09-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany T. 4, nr 94 (13 July 1861) front page (Warsaw Jozef Unger, Polona mf. 32897)",
+			"description_en": "13 July 1861 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 4, no. 94), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1861-07-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Gioachino Rossini arr. Jozef Brzowski - Trzy walce z opery Sroka Zlodziej La gazza ladra sheet music (Warsaw F. Klukowski 1825, Polona Mus.II.28.833 Cim.)",
+			"description_en": "1825 Warsaw early piano sheet music title page of \"Trzy walce z opery Rossiniego Sroka Złodziej\" (La gazza ladra) by Gioachino Rossini (1792–1868), arranged by Polish composer Józef Brzowski (1805–1888) and published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 35,
+			"stem": "Giacomo Meyerbeer - Le pardon de Ploermel Dinorah No. 2 31 MP sheet music (Warsaw H. Hirszel ca. 1850, Polona Mus.III.150.938)",
+			"description_en": "Ca. 1850 Warsaw 30.9-megapixel bilingual sheet music title page of \"Le pardon de Ploërmel = Odpust w Ploërmel, No. 2, Dors, petite, dors tranquille\" by Giacomo Meyerbeer (1791–1864), published by H. Hirszel; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 36,
+			"stem": "Jozef Stefani - Polka z baletu Katarzyna Corka Bandyty sheet music (Warsaw G. Sennewald 1850, Polona Mus.III.75.642 Cim)",
+			"description_en": "1850 Warsaw piano sheet music title page of \"Polka : z baletu Katarzyna Córka Bandyty\" by Polish composer Józef Stefani (1800–1876), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 37,
+			"stem": "Jozef Stefani - 2-gi Mazur w Teatrze Pomaranczarni w Lazienkach Krolewskich sheet music (Warsaw G. Sennewald ca. 1840, Polona Mus.III.75.648 Cim.)",
+			"description_en": "Ca. 1840 Warsaw piano sheet music title page of \"2-gi Mazur : grany w Teatrze Pomarańczarni w Łazienkach Królewskich\" by Polish composer Józef Stefani (1800–1876), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 38,
+			"stem": "Jozef Stefani - Spiew mazurow z towarzyszeniem fortepianu sheet music (Warsaw Klukowski 1831, Polona Mus.II.17.304 Cim.)",
+			"description_en": "1831 Warsaw vocal-piano sheet music title page of \"Śpiew mazurów : ułożony z tow. forte-pianu\" by Polish composer Józef Stefani (1800–1876), published by Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 39,
+			"stem": "Giacomo Meyerbeer - Hugonoci Les Huguenots Nr 3 Choral ornate sheet music (Warsaw G. Sennewald ca. 1870, Polona Mus.III.82.128 Cim.)",
+			"description_en": "Ca. 1870 Warsaw ornate lithographed sheet music title page of \"Hugonoci : opera w 5-ciu aktach, No. 3, Chorał\" (Les Huguenots) by Giacomo Meyerbeer (1791–1864), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 40,
+			"stem": "Giacomo Meyerbeer - Na morze Polish vocal score sheet music (Warsaw G. Sennewald ca. 1880, Polona Mus.III.66.153)",
+			"description_en": "Ca. 1880 Warsaw Polish-edition vocal score opening page of \"Na morze\" by Giacomo Meyerbeer (1791–1864), translated by Jan Chęciński (1826–1874) and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		}
+	]
+}
