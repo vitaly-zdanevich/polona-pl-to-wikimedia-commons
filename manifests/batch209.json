@@ -1,0 +1,394 @@
+{
+	"batch": 209,
+	"summary_title": "Add Polona Batch 209 manifest and receipts",
+	"summary_body": "Adds 31 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1508-1573 Renaissance prints (1508 Krakow Jan Haller Maciej Miechowita Contra saevam pestem regimen woodcut title page, 1530 Venice Flores legum, 1532 Basel Heinrich Petri Stefano Negri Philostratus translations, 1573 Geneva Theodore de Beze Tractatio de polygamia), four 138-177 MP 16th-18th-century maps (177 MP 1710 Homann/Majer Wurttemberg at 2.2x higher res, 172 MP 1752 Homann Heirs Wroclaw/Breslau city plan, 159 MP pre-1630 Claes Janszoon Visscher decorative border map of Poland & Silesia, 138 MP 1586 Leiden Lucas Janszoon Waghenaer Pomeranian Baltic nautical chart), five 21-140 MP Old Master engravings (140 MP pre-1800 Victor Marie Picot after Watteau Island of Cytherea, 83 MP 1683 Romeyn de Hooghe Siege of Vienna battle panorama, 69 MP 1778 Joseph de Longueil after Eisen for Naruszewicz's Sielanki, 58 MP ca. 1667 Gerard de Lairesse Sacrifice of Iphigenia, 21 MP Abraham Hogenberg after Goltzius Ecce Homo), seven 4-29 MP ca. 1870-1887 archival photographs (three Neurdein French monuments — Saint-Denis south portal, Versailles facade, Avignon Palais des Papes — and four verso-stamped Warsaw Kloch & Dutkiewicz CDVs incl. opera singer Desiree Artot as Desdemona, Amelia Mellerowicz, Tomasz Franciszek Zamoyski, Stanislaw Stadnicki), four 1864-1886 Tygodnik Illustrowany issues, and seven 1864-1880 Eduard Strauss/Robert Schumann scores.",
+	"creator_death_years": {
+		"Maciej z Miechowa (ok. 1457-1523)": 1523,
+		"Negri, Stefano (1475-1540)": 1540,
+		"Béze, Théodore de (1519-1605) Autor": 1605,
+		"Majer, Johann (1608-1674)": 1674,
+		"Waghenaer, Lucas Janszoon (ok. 1534-1606). Autor": 1606,
+		"Visscher, Claes Janszoon (1587-1652) Autor Druk": 1652,
+		"Longueil, Joseph de (1730-1792). Rytownik": 1792,
+		"Picot, Victor Marie (1744-1802) Rytownik": 1802,
+		"Lairesse, Gérard de (1640-1711). Rytownik": 1711,
+		"Hooghe, Romeyn de (1645-1708)": 1708,
+		"Strauss, Eduard (1835-1916) Kompozytor": 1916,
+		"Schumann, Robert (1810-1856). Kompozytor": 1856,
+		"Schumann, Robert (1810-1856) Kompozytor": 1856
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Maciej Miechowita - Contra saevam pestem regimen woodcut title page (Krakow Jan Haller 1508, Polona Cimelia Qu.4316)",
+			"description_en": "1508 Kraków Renaissance woodcut title page (Crucifixion flanked by plague saints St. Sebastian and St. Roch) of \"Contra saevam pestem regimen accuratissimum\" by Polish physician and historian Maciej Miechowita (ca. 1457-1523), printed by Jan Haller — the earliest printed medical plague treatise in Poland; National Library of Poland.",
+			"categories": [
+				"Maciej Miechowita",
+				"1508 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1508"
+		},
+		{
+			"seq": 2,
+			"stem": "Flores legum enchiridion legal treatise woodcut title page (Venice Ottaviano Scotto heirs 1530, Polona SD XVI.O.1212)",
+			"description_en": "3 March 1530 Venice 4.4-megapixel Renaissance title page with Scotto woodcut printer's mark of the legal compendium \"Flores legum\", printed for the heirs of Ottaviano Scotto; National Library of Poland.",
+			"categories": [
+				"1530 books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1530-03-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Stefano Negri - Translationes Iconum Philostrati title page (Basel Heinrich Petri 1532, Polona SD Z.A.56)",
+			"description_en": "August 1532 Basel 10.1-megapixel Renaissance title page with Heinrich Petri woodcut device of \"Stephani Nigri quae quidem praestare sui nominis... monimenta\" (Latin translations of Philostratus's Imagines, Pythagoras's Golden Verses, Isocrates, and Musonius Rufus) by Italian humanist Stefano Negri (1475-1540); National Library of Poland.",
+			"categories": [
+				"1532 books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"National Library of Poland"
+			],
+			"date_override": "1532-08"
+		},
+		{
+			"seq": 4,
+			"stem": "Theodore de Beze - Tractatio de polygamia title page (Geneva Eustache Vignon 1573, Polona SD XVI.O.1263)",
+			"description_en": "1573 Geneva 4.7-megapixel Renaissance title page with anchor printer's device of \"Tractatio de polygamia\" by French Protestant Reformer Théodore de Bèze (Theodore Beza, 1519-1605), printed by Eustache Vignon; National Library of Poland.",
+			"categories": [
+				"Théodore de Bèze",
+				"1573 books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"National Library of Poland"
+			],
+			"date_override": "1573"
+		},
+		{
+			"seq": 7,
+			"stem": "Homann Heirs - Ichnographica Urbis Wratislaviensis delineatio Wroclaw city plan 172 MP map (Nuremberg 1752, Polona ZZK 5 130)",
+			"description_en": "1752 Nuremberg 172.1-megapixel hand-colored copperplate bird's-eye fortress plan \"Ichnographica Urbis Wratislaviensis delineatio\" depicting Wrocław (Breslau) and its fortifications, churches, and Oder islands, published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"Old maps of Wrocław",
+				"1752 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1752",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Majer and Johann Baptist Homann - Ducatus Wurtenbergici 177 MP hand-colored map (Nuremberg 1710, Polona ZZK 4 308)",
+			"description_en": "1710 Nuremberg 177.2-megapixel hand-colored copperplate map \"Ducatus Würtenbergici cum Locis limitaneis\" depicting the Duchy of Württemberg, Baden, and the Black Forest with heraldic border, by Johann Majer (1608-1674) and publisher Johann Baptist Homann (1664-1724); National Library of Poland.",
+			"categories": [
+				"Johann Baptist Homann",
+				"Old maps of Württemberg",
+				"1710 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1710"
+		},
+		{
+			"seq": 9,
+			"stem": "Lucas Janszoon Waghenaer - Caerte van de Zee custe vant Landt te Pomeren 138 MP nautical chart (Leiden 1586, Polona ZZK 49 687 A)",
+			"description_en": "1586 Leiden 138.1-megapixel hand-colored Renaissance maritime nautical chart \"Caerte van de Zee custe vant Landt te Pomeren\" (Pomeranian Baltic coast from Rügen and Szczecin Lagoon to Kołobrzeg and Darłowo) from \"Spieghel der Zeevaerdt\", by Lucas Janszoon Waghenaer (ca. 1534-1606), engraved by Joannes van Doetecum and published by Franciscus Raphelengius; National Library of Poland.",
+			"categories": [
+				"Lucas Janszoon Waghenaer",
+				"Old maps of Pomerania",
+				"1586 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1586"
+		},
+		{
+			"seq": 10,
+			"stem": "Claes Janszoon Visscher - Haec Tabula nova Poloniae et Silesiae decorative border 159 MP map (Amsterdam ante 1630, Polona ZZK 54 315 A)",
+			"description_en": "Pre-1630 Amsterdam 158.7-megapixel Baroque carte-à-figures copperplate map \"Haec Tabula nova Poloniae et Silesiae\" dedicated to King Sigismund III Vasa, bordered by Polish city views (Kraków, Gdańsk, Poznań, Krosno, Sandomierz, Biecz) and costume portraits, by Claes Janszoon Visscher (1587-1652) and engraver Abraham Goos (1589-1640); National Library of Poland.",
+			"categories": [
+				"Claes Jansz. Visscher (II)",
+				"Old maps of Silesia",
+				"1620s maps",
+				"National Library of Poland"
+			],
+			"date_override": "before 1630"
+		},
+		{
+			"seq": 13,
+			"stem": "Abraham Hogenberg after Hendrick Goltzius - Ecce Homo 21 MP engraving (1610-1654, Polona G.67827)",
+			"description_en": "1610-1654 21.4-megapixel copperplate engraving \"Ecce Homo\" by Abraham Hogenberg (fl. 1590-1656) after Hendrick Goltzius (1558-1616); National Library of Poland.",
+			"categories": [
+				"Abraham Hogenberg",
+				"Hendrick Goltzius",
+				"Ecce homo",
+				"National Library of Poland"
+			],
+			"date_override": "1610–1654",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Joseph de Longueil after Charles Eisen - Illustration to Adam Naruszewicz Sielanki 69 MP engraving (1778, Polona G.59074)",
+			"description_en": "1778 68.7-megapixel Rococo copperplate illustration to Adam Naruszewicz's \"Sielanki\" (pastoral idylls), engraved by Joseph de Longueil (1730-1792) after Charles Eisen (1720-1778); National Library of Poland.",
+			"categories": [
+				"Joseph de Longueil",
+				"Charles Dominique Joseph Eisen",
+				"Adam Naruszewicz",
+				"National Library of Poland"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 15,
+			"stem": "Victor Marie Picot after Antoine Watteau - The Island of Cytherea 140 MP engraving (ante 1800, Polona G.32892)",
+			"description_en": "Pre-1800 139.5-megapixel Rococo copperplate engraving \"The Island of Cytherea\" by Victor Marie Picot (1744-1802) after Antoine Watteau (1684-1721); National Library of Poland.",
+			"categories": [
+				"Victor Marie Picot",
+				"Prints after Antoine Watteau",
+				"National Library of Poland"
+			],
+			"date_override": "before 1800"
+		},
+		{
+			"seq": 18,
+			"stem": "Gerard de Lairesse - Sacrifice of Iphigenia 58 MP Dutch etching (Amsterdam ca. 1667, Polona G.31189)",
+			"description_en": "Ca. 1667 Amsterdam 58.0-megapixel Dutch Baroque etching depicting the Sacrifice of Iphigenia by Gérard de Lairesse (1640-1711), published by Nicolaes Visscher; National Library of Poland.",
+			"categories": [
+				"Prints by Gérard de Lairesse",
+				"Sacrifice of Iphigeneia",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1667"
+		},
+		{
+			"seq": 19,
+			"stem": "Romeyn de Hooghe - Siege of Vienna 1683 panoramic battle view 83 MP etching (Amsterdam Nicolaes Visscher 1683, Polona G.33728)",
+			"description_en": "1683 Amsterdam 83.2-megapixel Dutch Baroque panoramic battle etching depicting the 1683 Siege and Relief of Vienna by Romeyn de Hooghe (1645-1708), published by Nicolaes Visscher; National Library of Poland.",
+			"categories": [
+				"Prints by Romeyn de Hooghe",
+				"Battle of Vienna",
+				"National Library of Poland"
+			],
+			"date_override": "1683"
+		},
+		{
+			"seq": 21,
+			"stem": "Neurdein - Basilica of Saint-Denis 12th-century south aisle portal 29 MP albumen photograph (ca. 1887, Polona F.73015)",
+			"description_en": "Ca. 1887 29.0-megapixel archival albumen architectural photograph \"Abbaye de Saint-Denis, porte du Collatéral sud, XIIe Siècle\" by Neurdein Frères (Paris); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Basilique Saint-Denis",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Kloch and Dutkiewicz - Opera singer Desiree Artot as Desdemona with harp carte de visite (Warsaw ca. 1870, Polona F.6772)",
+			"description_en": "Ca. 1870 Warsaw 4.6-megapixel archival albumen carte de visite portrait of Belgian mezzo-soprano Désirée Artôt (1835-1907) seated with a harp in costume as Desdemona in \"Otello\", verso-stamped \"Atelier Photographique Kloch & Dutkiewicz Faubourg de Cracovie 413 à Varsovie\"; National Library of Poland.",
+			"categories": [
+				"Désirée Artôt",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Kloch and Dutkiewicz - Ballerina Amelia Mellerowicz carte de visite (Warsaw ca. 1872, Polona F.564)",
+			"description_en": "Ca. 1872 Warsaw 6.0-megapixel archival albumen carte de visite portrait of ballerina Amelia Mellerowicz, front and verso printed \"Kloch & Dutkiewicz w Warszawie\"; National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Kloch and Dutkiewicz - Count Tomasz Franciszek Zamoyski carte de visite (Warsaw ca. 1870, Polona F.13872)",
+			"description_en": "Ca. 1870 Warsaw 6.0-megapixel archival albumen carte de visite portrait of Polish nobleman Count Tomasz Franciszek Zamoyski (1832-1889), front and verso printed \"Kloch & Dutkiewicz w Warszawie\"; National Library of Poland.",
+			"categories": [
+				"Tomasz Franciszek Zamoyski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Neurdein - Palace of Versailles main courtyard facade 29 MP albumen photograph (ca. 1887, Polona F.73039)",
+			"description_en": "Ca. 1887 28.9-megapixel archival albumen architectural photograph \"Palais de Versailles, façade principale\" showing the Cour d'Honneur of the Palace of Versailles, by Neurdein Frères (Paris); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Palace of Versailles",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Neurdein - Avignon Palais des Papes entrance 13 MP albumen photograph (ca. 1885, Polona F.17133)",
+			"description_en": "Ca. 1885 12.8-megapixel archival albumen architectural photograph \"Avignon, entrée du château des papes\" showing the main Gothic entrance of the Palais des Papes in Avignon, by Neurdein Frères (Paris); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Palais des Papes d'Avignon",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Kloch and Dutkiewicz - Portrait of Stanislaw Stadnicki carte de visite (Warsaw ca. 1870, Polona F.15089)",
+			"description_en": "Ca. 1870 Warsaw 4.1-megapixel archival albumen carte de visite portrait of Stanisław Stadnicki (1836-1911), front and verso printed \"Kloch & Dutkiewicz w Warszawie\"; National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Vol. 10 No. 255 13 August 1864 front page (Warsaw Jozef Unger 1864, Polona mf. 32899)",
+			"description_en": "13 August 1864 Warsaw 17.7-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 10, No. 255), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1864-08-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Vol. 9 No. 240 30 April 1864 front page (Warsaw Jozef Unger 1864, Polona mf. 32898)",
+			"description_en": "30 April 1864 Warsaw 17.8-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 9, No. 240) featuring \"Dawne ubiory i uzbrojenia\", published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1864 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1864-04-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 8 No. 193 11 September 1886 front page (Warsaw 1886, Polona mf. 33554)",
+			"description_en": "11 September 1886 Warsaw 18.6-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 4, Vol. 8, No. 193); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1886 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1886-09-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 11 No. 296 27 May 1865 front page (Warsaw Jozef Unger 1865, Polona mf. 32413)",
+			"description_en": "27 May 1865 Warsaw 17.8-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 11, No. 296), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-05-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Eduard Strauss - Fatinitza-Quadrille after Franz von Suppe title page (Hamburg Aug. Cranz 1877, Polona Mus.III.74.326)",
+			"description_en": "1877 Hamburg 22.7-megapixel lithographed title page of \"Fatinitza-Quadrille\" (Op. 136, on themes from Franz von Suppé's operetta \"Fatinitza\") by Eduard Strauss (1835-1916), published by Aug. Cranz; National Library of Poland.",
+			"categories": [
+				"Eduard Strauß",
+				"Fatinitza",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 33,
+			"stem": "Eduard Strauss - Quadrille Mannschaft an Bord Op. 7 after Ivan Zajc illustrated title page (Vienna Spina 1864, Polona Mus.III.71.154)",
+			"description_en": "1864 Vienna 21.7-megapixel nautical illustrated title page of \"Quadrille nach Motiven der Operette Mannschaft an Bord von G. von Zaytz, Op. 7\" by Eduard Strauss (1835-1916) after Ivan Zajc (1832-1914), published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Eduard Strauß",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 34,
+			"stem": "Robert Schumann - Novellette Op. 21 No. 1 Echo Muzyczne supplement (Warsaw 1878, Polona Mus.III.90.834)",
+			"description_en": "1878 Warsaw 12.1-megapixel engraved sheet music supplement \"Novellette, Op. 21 No. 1\" by Robert Schumann (1810-1856), published in \"Echo Muzyczne\" edited by Wincenty Kruziński (1840-1928); National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		},
+		{
+			"seq": 35,
+			"stem": "Robert Schumann - Sechs Fugen uber den Namen BACH Op. 60 Edition Peters title page (Leipzig ca. 1880, Polona Mus.III.122.627)",
+			"description_en": "Ca. 1880 Leipzig & Berlin 20.0-megapixel Baroque-framed Edition Peters title page of \"Sechs Fugen über den Namen BACH für Pianoforte oder Orgel, Op. 60\" by Robert Schumann (1810-1856); National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Robert Schumann - Petite romance 25 MP first music page (Warsaw J. Kaufmann ca. 1870, Polona Mus.III.94.219)",
+			"description_en": "Ca. 1870 Warsaw 24.8-megapixel engraved first music page of \"Petite romance\" by Robert Schumann (1810-1856), published by Józef Kaufmann; National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 37,
+			"stem": "Robert Schumann - Des Abends Op. 12 No. 1 Les Charmes de la Musique cover (Warsaw Stoppelle and Stan 1875, Polona Mus.III.87.631)",
+			"description_en": "1875 Warsaw 12.0-megapixel ornamental cover of \"Des Abends, Op. 12 No. 1\" by Robert Schumann (1810-1856) in \"Les Charmes de la Musique\", published by Stoppelle et Stan; National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 38,
+			"stem": "Robert Schumann - Lilja translated by Jan Checinski music page (Warsaw Sennewald ca. 1870, Polona Mus.III.65.539)",
+			"description_en": "Ca. 1870 Warsaw 20.9-megapixel engraved Polish vocal score page of \"Lilja\" by Robert Schumann (1810-1856) with Polish text translated by Jan Chęciński (1826-1874), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
