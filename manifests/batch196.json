@@ -1,0 +1,414 @@
+{
+	"batch": 196,
+	"summary_title": "Add Polona Batch 196 manifest and receipts",
+	"summary_body": "Adds 31 curated full-resolution public-domain scans from Polona.pl: five 1491-1604 incunabula and Renaissance prints highlighted by 1491 Venice Dionysius Bertochus 31 MP St. Augustine Opuscula plurima (BJ), 1496 Nuremberg Anton Koberger 30 MP Heinrich Kramer (Henricus Institoris) Tractatus varii (BJ), 1507 Krakow Jan Haller 18 MP woodcut heraldic Stanislaw Zaborowski Tractatus de natura iurium, 1498 Venice Bonetus Locatellus St. Thomas Aquinas Opuscula (73), and 1604 Geneva Jean de Tournes Johann Boemus Mores, Leges et Ritus Omnium Gentium (BJ), seven 32-176 MP historic maps highlighted by 176 MP 1835 Brussels Luxembourg, 151 MP 1846 Munich Caucasus, 143 MP 1821 Posen Adelnau (Odolanow) County, 98 MP 1838 Berlin Witzleben Sternberg County, 81 MP 1864 Berlin Schleswig-Holstein-Lauenburg, 47 MP 1833 Leipzig Richard Otto Spazier Battle of Ostroleka, and 32 MP London Russia in Europe, seven 1785-1859 prints highlighted by 133 MP 1849 Antoni Oleszczynski after Smuglewicz Siege of Trembowla (Anna Dorota Chrzanowska), 112 MP 1859 Jan Feliks Piwarski lithograph of Dr. Jan Siestrzynski (100x higher res than existing Commons copy), 30 MP Oleszczynski Sigismund I medal, and four Daniel Chodowiecki plates, four verso-verified 1859-1890 studio portraits (19 MP Piotr Mieczkowski Lviv officer Arystrach Paclawski, 12 MP 1859 Paris Andre Disderi Antonina Skarzynska, Walery Rzewuski Helena Modrzejewska as Queen Jadwiga at 17x higher res, and Galician gentry group), two 1865-1888 Wikidata-linked Klosy issues, and six 1840-1879 European piano scores highlighted by two illustrated Fryderyk Chopin title pages (1879 Leipzig Mikuli portrait edition & 1864 Warsaw Kaufmann Chopin monument edition).",
+	"creator_death_years": {
+		"Augustyn (św. ; 354-430)": 430,
+		"Zaborowski, Stanisław (ca 1470-1530)": 1530,
+		"Tomasz z Akwinu (święty ; 1225-1274) Autor": 1274,
+		"Institoris, Henricus (1430-1505)": 1505,
+		"Boehme, Johann (1485-1535)": 1535,
+		"Witzleben, Ferdinand A. von (1800-1859) Autor": 1859,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Mieczkowski, Piotr (1849-1906)": 1906,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Disderi, André Adolphe Eugène (1819-1889). Fotografie": 1889,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Czerny, Carl (1791-1857). Kompozytor": 1857,
+		"Schubert, Camille (1810-1889)": 1889
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Saint Augustine - Opuscula plurima De consensu evangelistarum 31 MP incunabulum title page (Venice Dionysius Bertochus 1491, Polona BJ St. Dr. Inc. 145)",
+			"description_en": "1491 Venice 31.2-megapixel incunabulum title leaf of \"Opuscula plurima : De consensu evangelistarum, Quaestionum Evangeliorum, De musica\" by Saint Augustine of Hippo (354–430), printed by Dionysius Bertochus; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1491"
+		},
+		{
+			"seq": 2,
+			"stem": "Stanislaw Zaborowski - Tractatus de natura iurium et bonorum regis royal woodcut title page (Krakow Jan Haller 1507, Polona SD XVI.Qu.975)",
+			"description_en": "1507 Kraków 17.8-megapixel Renaissance title page with full-page heraldic woodcut coats of arms of Poland and Lithuania of \"Tractatus de natura iurium et bonorum regis et de reformatione regni\" by Polish jurist Stanisław Zaborowski (ca. 1470–1530), printed by Jan Haller on 6 November 1507; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"1507 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1507-11-06"
+		},
+		{
+			"seq": 3,
+			"stem": "Thomas Aquinas - Opuscula 73 incunabulum title page (Venice Bonetus Locatellus for Octavianus Scotus 1498, Polona SD Inc.F.1109)",
+			"description_en": "1498 Venice 17.0-megapixel incunabulum title leaf of \"Opuscula (73)\" by Saint Thomas Aquinas (1225–1274), edited with a biography by Antonio Pizzamano and printed by Bonetus Locatellus for Octavianus Scotus on 22 December 1498; National Library of Poland.",
+			"categories": [
+				"Thomas Aquinas",
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1498-12-22"
+		},
+		{
+			"seq": 4,
+			"stem": "Heinrich Kramer - Tractatus varii cum sermonibus contra errores adversus eucharistiam 30 MP incunabulum (Nuremberg Anton Koberger 1496, Polona BJ St. Dr. Inc. 250)",
+			"description_en": "1496 Nuremberg 30.0-megapixel rubricated incunabulum title page of \"Tractatus varii cum sermonibus contra errores adversus eucharistiam exortos\" by German inquisitor Heinrich Kramer (Henricus Institoris, 1430–1505), printed by Anton Koberger; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 5,
+			"stem": "Johann Boemus - Mores Leges et Ritus Omnium Gentium title page (Geneva Jean de Tournes 1604, Polona BJ Bien. A. IV. 26)",
+			"description_en": "1604 Geneva 7.5-megapixel early ethnographic compendium title page with printer's device of \"Mores, Leges, et Ritus Omnium Gentium\" by German humanist Johann Boemus (1485–1535) with additions by Jean de Léry, Damião de Góis, and Joseph Justus Scaliger, printed by Jean de Tournes; Jagiellonian Library.",
+			"categories": [
+				"17th-century books",
+				"1604 books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1604"
+		},
+		{
+			"seq": 8,
+			"stem": "Carte de la province de Luxembourg 176 MP hand-colored lithographed map (Brussels Konen and Simonau 1835, Polona ZZK 3 588)",
+			"description_en": "1835 Brussels 176.3-megapixel hand-colored lithographed map \"Carte de la province de Luxembourg\" engraved and published by Jean Jacques Konen and printed by Pierre Simonau (1778–1847); National Library of Poland.",
+			"categories": [
+				"Old maps of Luxembourg",
+				"Old maps of Belgium",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Jean Jacques Konen; lith. Pierre Simonau (1778–1847)",
+			"date_override": "1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Special-Karte von dem Adelnauer Kreise 143 MP Odolanow County map (Posen 1821, Polona ZZK 31 794)",
+			"description_en": "1821 Posen (Poznań) 142.9-megapixel engraved county map \"Special-Karte von dem Adelnauer Kreise\" (Odolanów County in Greater Poland), compiled by Ludwig Christoph von Colomb and engraved by Friedrich August von Fielitz and Anton Freudenreich; National Library of Poland.",
+			"categories": [
+				"Old maps of Greater Poland",
+				"Old maps of Poland",
+				"1821 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1821",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Ferdinand von Witzleben - Karte des Sternberger Kreises 98 MP engraved county map (Berlin C. Heymann 1838, Polona ZZK 53 907 A)",
+			"description_en": "1838 Berlin 97.6-megapixel engraved district map \"Karte des Sternberger Kreises : Regb. Frankfurt\" by Prussian cartographer Ferdinand A. von Witzleben (1800–1859), drawn by Nowack and engraved by Hermann Delius for C. Heymann; National Library of Poland.",
+			"categories": [
+				"Old maps of Brandenburg",
+				"Old maps of Poland",
+				"1838 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 11,
+			"stem": "Karte der Herzogthumer Schleswig Holstein und Lauenburg 81 MP map (Berlin Nicolai 1864, Polona ZZK 6 192)",
+			"description_en": "1864 Berlin 80.8-megapixel lithographed map \"Karte der Herzogthümer Schleswig, Holstein, u. Lauenburg\" published by Nicolai'sche Verlags-Buchhandlung during the Second Schleswig War; National Library of Poland.",
+			"categories": [
+				"Old maps of Schleswig-Holstein",
+				"Old maps of Denmark",
+				"1864 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1864",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Richard Otto Spazier - Carte de la bataille d'Ostroleka et de l'affaire de Nur 47 MP battle map (Leipzig 1833, Polona zzk 13 774)",
+			"description_en": "1833 Leipzig 47.2-megapixel engraved military map \"Carte pour servir à l'intelligence de la bataille d'Ostrolęka et de l'affaire de Nur\" illustrating the May 1831 November Uprising battles, from Richard Otto Spazier's (1803–1854) history of the Polish insurrection; National Library of Poland.",
+			"categories": [
+				"November Uprising",
+				"Old maps of Poland",
+				"1833 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Richard Otto Spazier (1803–1854)",
+			"date_override": "1833",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Uebersichts Karte der Russischen Provinzen nordlich und sudlich vom Kaukasus 151 MP map (Munich 1846, Polona ZZK 9 510)",
+			"description_en": "1846 Munich 150.5-megapixel hand-colored lithographed map \"Uebersichts Karte der Russischen Provinzen nördlich und südlich vom Kaukasus\" printed by the Literarisch-Artistische Anstalt; National Library of Poland.",
+			"categories": [
+				"Old maps of the Caucasus",
+				"1846 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1846",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Russia in Europe 32 MP hand-colored engraved map (London and Paris Peter Jackson ante 1843, Polona ZZK 22 889)",
+			"description_en": "Before 1843 London and Paris 32.2-megapixel hand-colored engraved map \"Russia in Europe\" drawn by Cooper and published by Peter Jackson; National Library of Poland.",
+			"categories": [
+				"Old maps of Russia",
+				"1840s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1843",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Antoni Oleszczynski after Hans Schwarz - Portrait medal of King Sigismund I the Old 30 MP engraving (1825-1850, Polona G.60406/I)",
+			"description_en": "1825–1850 30.3-megapixel circular medallion engraving depicting the 1527 Renaissance portrait medal of King Sigismund I the Old of Poland by Antoni Oleszczyński (1794–1879) after Hans Schwarz (1492–1521); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Sigismund I of Poland",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1850"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczynski after Franciszek Smuglewicz - Heroism of Anna Dorota Chrzanowska at the Siege of Trembowla 133 MP engraving (Paris 1849, Polona G.24173/III)",
+			"description_en": "1849 Paris 133.2-megapixel historical engraving \"Czyn bohatyrski Chrzanowskiey w czasie oblężenia Trębowli przez Tatarów\" depicting Anna Dorota Chrzanowska during the 1675 Siege of Trembowla, engraved by Antoni Oleszczyński (1794–1879) after Franciszek Smuglewicz (1745–1807) for Jan Kazimierz Wilczyński's Album de Wilna; National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Franciszek Smuglewicz",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Caroline de Lichtfield illustration Comme il m'auroit aimee etching (1786, Polona G.1175/Sz.)",
+			"description_en": "1786 10.1-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Isabelle de Montolieu's novel \"Caroline de Lichtfield\" (\"Comme il m'auroit aimée / Wie er mich würde geliebt haben\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1786 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Peregrine Pickle by Tobias Smollett Plate 12 etching (1785, Polona G.1099/Sz.)",
+			"description_en": "1785 3.9-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 12 (\"Potz Velten, was für eine prächtige Gestalt!\") of Tobias Smollett's novel \"The Adventures of Peregrine Pickle\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1785 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Peregrine Pickle by Tobias Smollett Plate 8 etching (1785, Polona G.1095/Sz.)",
+			"description_en": "1785 3.8-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 8 (\"Mein Herr ich verachte Sie zu sehr\") of Tobias Smollett's novel \"The Adventures of Peregrine Pickle\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1785 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Caroline de Lichtfield illustration Vive Monsieur le Comte etching (1786, Polona G.1180/Sz.)",
+			"description_en": "1786 10.2-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Isabelle de Montolieu's novel \"Caroline de Lichtfield\" (\"Vive Monsieur le Comte et Madame la Comtesse\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1786 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Feliks Piwarski - Portrait of Dr. Jan Siestrzynski founder of first Warsaw lithography 112 MP print (Warsaw 1855-1859, Polona G.7435/III)",
+			"description_en": "1855–1859 Warsaw 111.7-megapixel commemorative portrait zincograph/lithograph of Dr. Jan Siestrzyński (1788–1824), teacher at the Institute for the Deaf and founder of the first lithographic workshop in Warsaw in 1818, by Jan Feliks Piwarski (1794–1859), printed by Maksymilian Fajans; National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Lithographs",
+				"19th-century portrait prints",
+				"National Library of Poland"
+			],
+			"date_override": "1855–1859"
+		},
+		{
+			"seq": 23,
+			"stem": "Piotr Mieczkowski - Cabinet portrait of uniformed officer Arystrach Paclawski 19 MP photograph (Lviv 1880-1890, Polona F.79678/AFF.III-98)",
+			"description_en": "1880–1890 Lviv (Lwów) 18.7-megapixel studio cabinet portrait of uniformed officer Arystrach Pacławski by Piotr Mieczkowski (1849–1906), confirmed by studio backmark \"ulica Pańska L. 5 we Lwowie\" on verso; National Library of Poland.",
+			"categories": [
+				"1880s portrait photographs",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1880–1890"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Helena Modrzejewska in title role of Queen Jadwiga by Jozef Szujski carte-de-visite (Krakow 1866-1867, Polona F.419)",
+			"description_en": "1866–1867 Kraków 6.0-megapixel studio carte-de-visite albumen portrait of Polish actress Helena Modrzejewska (Helena Modjeska, 1840–1909) in the title role of Józef Szujski's drama \"Królowa Jadwiga\" by Walery Rzewuski (1837–1888), confirmed by illustrated studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Helena Modrzejewska",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1866–1867"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Group portrait of six Galician landowners carte-de-visite (Krakow ca. 1865, Polona F.15090)",
+			"description_en": "Circa 1865 Kraków 3.9-megapixel studio carte-de-visite albumen group portrait of six Galician gentry members (inscribed on verso with Rembowski, Hallerowa, and Kazimierz Badeni) by Walery Rzewuski (1837–1888), confirmed by studio imprint on verso; National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 29,
+			"stem": "Andre Adolphe Eugene Disderi - Portrait of Antonina Skarzynska nee Rembielinska 12 MP photograph (Paris 1859, Polona F.68965/W)",
+			"description_en": "1859 Paris 11.7-megapixel studio albumen seated portrait of Antonina Skarżyńska (née Rembielińska, d. 1868) by French photography pioneer André Adolphe Eugène Disdéri (1819–1889), confirmed by studio backmark and inscription on verso; National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"1850s portrait photographs",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 47 No. 1222 illustrated weekly front page (Warsaw S. Lewental 29 November 1888, Polona mf.)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 47, No. 1222 (29 November 1888), announcing the 1889 subscription including Eliza Orzeszkowa's novels, published in Warsaw by Salomon Lewental (1839–1902); 12.9-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1888 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1888-11-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 1 No. 8 illustrated weekly front page (Warsaw S. Lewental 23 August 1865, Polona mf.)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 1, No. 8 (23 August 1865), featuring a woodcut illustration for Józef Ignacy Kraszewski's \"Zeliga\", published in Warsaw by Salomon Lewental (1839–1902); 11.8-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1865 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1865-08-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Wieniawski - Polonaise en Ut C major Op. 13 title page (Offenbach Jean Andre 1852-1859, Polona Mus.III.72.688 Cim.)",
+			"description_en": "1852–1859 Offenbach am Main 12.7-megapixel lithographed sheet music title page of \"Polonaise en Ut (C dur) pour piano, op. 13\" by Polish pianist-composer Józef Wieniawski (1837–1912), published by Jean André; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852–1859"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Wieniawski - Deuxieme Impromptu Op. 34 floral title page (Leipzig Fr. Kistner 1874-1879, Polona Mus.III.73.268)",
+			"description_en": "1874–1879 Leipzig 13.7-megapixel floral lithographed title page of \"Deuxième Impromptu pour piano, op. 34\" by Józef Wieniawski (1837–1912), published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1874–1879"
+		},
+		{
+			"seq": 35,
+			"stem": "Fryderyk Chopin - Pianoforte-Werke Band 5 Polonaisen edited by Karol Mikuli illustrated portrait title page (Leipzig Fr. Kistner 1879, Polona Mus.III.67.560/5)",
+			"description_en": "1879 Leipzig 14.1-megapixel illustrated portrait title page of \"Fr. Chopin's Pianoforte-Werke, Band 5: Polonaisen\" by Fryderyk Chopin (1810–1849), revised and edited by his pupil Karol Mikuli (1819–1897) and published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 36,
+			"stem": "Fryderyk Chopin - Polonaise pour le piano-forte monument bust title page (Warsaw J. Kaufmann 1864, Polona Mus.III.69.222cim)",
+			"description_en": "1864 Warsaw 13.0-megapixel lithographed title page featuring a commemorative bust monument of Fryderyk Chopin (1810–1849) for \"Polonaise pour le piano-forte\", published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 37,
+			"stem": "Carl Czerny and Leo Herz - Fantaisie sur Belisario de Donizetti 23 MP title page (Vienna P. Mechetti 1840, Polona Mus.III.96.449)",
+			"description_en": "1840 Vienna 22.9-megapixel engraved title page of \"Fantaisie pour piano et violon concertans sur des motifs favoris de l'opéra Belisario de G. Donizetti\" by Carl Czerny (1791–1857) and Leo Herz (1808–1869), published by Pietro Mechetti; National Library of Poland.",
+			"categories": [
+				"Carl Czerny",
+				"Gaetano Donizetti",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 38,
+			"stem": "Camille Schubert - Le mardi gras aux enfers quadrille fantastique Op. 79 30 MP score (Warsaw J. Muller ca. 1868, Polona Mus.III.111.090 Cim.)",
+			"description_en": "Circa 1868 Warsaw 30.4-megapixel engraved piano score page (\"La Descente de la Courtille\") from \"Le mardi gras aux enfers : quadrille fantastique, op. 79\" by French composer Camille Schubert (1810–1889), published by Julien Müller; National Library of Poland.",
+			"categories": [
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1868"
+		}
+	]
+}
