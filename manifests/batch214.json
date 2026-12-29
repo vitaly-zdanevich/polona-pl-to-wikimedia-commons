@@ -1,0 +1,308 @@
+{
+	"batch": 214,
+	"summary_title": "Add Polona Batch 214 manifest and receipts",
+	"summary_body": "Adds 25 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): seven 1483-1614 incunabula & Renaissance prints (1483 Erfurt Dialogus Salomonis et Marcolphi incunabulum at BJ, 1493 Leipzig Konrad Kachelofen Bernardus Legnicensis rubricated incunabulum at BJ, 1533 Cologne Denis the Carthusian at Sandomierz Diocesan Library, 1541 Basel Froben St. Augustine edited by Erasmus at Franciscan Library, 1552-1553 Venice Francesco Marcolini Anton Francesco Doni La Quarta Parte de Marmi at BJ, 1595 Vilnius Bieniasz Budny Polish translation of Cicero De Senectute at BJ, 1614 Krakow first Polish edition of Malleus Maleficarum Mlot na czarownice), four 35-169 MP maps (169 MP ca. 1750 Matthaus Seutter Mughal Empire & India, 46 MP 1648 Konigsberg Reussner Poland-Lithuania, two 35-37 MP 1729 Cluver ancient Italy maps), seven 9-26 MP Daniel Chodowiecki etchings (incl. 1790 Louis XVI Renouncing Sovereignty, 1789 Peter the Great anecdote, Abraham a Sancta Clara Centi Folium Stultorum), two 1867-1886 Klosy issues, and five 1856-1870 scores highlighted by 1856 J. S. Bach Well-Tempered Clavier & 57 MP 1858 Vilnius Moniuszko Drugi Spiewnik Domowy.",
+	"creator_death_years": {
+		"Institoris, Henricus (1430-1505)": 1505,
+		"Bernardus Legnicensis ( -1493)": 1493,
+		"Doni, Anton Francesco (1513-1574)": 1574,
+		"Dionysius Carthusianus (1402?-1471). Autor": 1471,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Seutter, Matthäus (1678-1756). Autor Wydawca": 1756,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Bach, Johann Sebastian (1685-1750). Kompozytor": 1750,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Heinrich Kramer translated by Stanislaw Zabkowic - Mlot na czarownice Malleus Maleficarum Polish title page (Krakow 1614, Polona SD XVII.3.2058)",
+			"description_en": "1614 Kraków 7.3-megapixel title page of \"Młot na czarownice\" — the first Polish translation (by Stanisław Ząbkowic) of \"Malleus Maleficarum\" by Heinrich Kramer (Henricus Institoris, 1430-1505), printed by Szymon Kempini; National Library of Poland.",
+			"categories": [
+				"Malleus Maleficarum",
+				"1614 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1614",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Dialogus Salomonis et Marcolphi incunabulum opening leaf (Erfurt 1483, Polona BJ St. Dr. Bern. Inc. 3448 II)",
+			"description_en": "1483 Erfurt 21.8-megapixel rubricated incunabulum opening leaf of the medieval satirical dialogue \"Dialogus Salomonis et Marcolphi\" (Solomon and Marcolf); Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1483 books",
+				"Latin-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1483",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Bernardus Legnicensis - Dialogus Virginis Mariae misericordiam elucidans incunabulum leaf (Leipzig Konrad Kachelofen 1493, Polona BJ St. Dr. Inc. 124)",
+			"description_en": "1493 Leipzig 23.4-megapixel rubricated incunabulum opening leaf of \"Dialogus Virginis Mariae misericordiam elucidans\" by Silesian theologian Bernardus Legnicensis (d. 1493), printed by Konrad Kachelofen; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1493 books",
+				"Latin-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1493"
+		},
+		{
+			"seq": 4,
+			"stem": "Anton Francesco Doni - La Quarta Parte de Marmi woodcut emblem title page (Venice Francesco Marcolini 1552-1553, Polona BJ Bien. K. III. 10)",
+			"description_en": "1552-1553 Venice 21.3-megapixel Italian Renaissance woodcut-emblem title page of \"La Quarta Parte de Marmi\" by Anton Francesco Doni (1513-1574), printed by Francesco Marcolini; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Anton Francesco Doni",
+				"1553 books",
+				"Italian-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1552–1553"
+		},
+		{
+			"seq": 5,
+			"stem": "Denis the Carthusian - In Epistolas omnes canonicas woodcut title page (Cologne Peter Quentel 1533, Polona Sandomierz 1608)",
+			"description_en": "1533 Cologne 17.2-megapixel Renaissance woodcut-bordered title page of \"D. Dionysii Carthusiani In Epistolas omnes canonicas, in Acta apostolorum, & in Apocalypsim\" by Flemish theologian Denis the Carthusian (1402-1471), edited by Dierick Loer and printed by Peter Quentel; Sandomierz Diocesan Library.",
+			"categories": [
+				"Denis the Carthusian",
+				"1533 books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1533"
+		},
+		{
+			"seq": 6,
+			"stem": "Bieniasz Budny translating Cicero - Marka Tulliusa Cicerona Ksiegi o starosci woodcut title page (Vilnius 1595, Polona BJ St. Dr. Cim. 4805)",
+			"description_en": "1595 Vilnius (Wilno) 19.7-megapixel Renaissance woodcut-bordered title page of \"Marka Tulliusa Cicerona Księgi o starości\" — the Polish translation of Cicero's \"Cato Maior de Senectute\" by Grand Duchy of Lithuania writer and translator Bieniasz Budny (fl. late 16th-early 17th c.), printed by Jan Karcan; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Cicero",
+				"1595 books",
+				"Polish-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BC); translated by Bieniasz Budny (16th–17th century)",
+			"date_override": "1595",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Saint Augustine edited by Erasmus - Opera Tomus III Froben woodcut title page (Basel 1541, Polona Franciscan)",
+			"description_en": "1541 Basel 24.7-megapixel Renaissance title page with Froben caduceus woodcut printer's device of \"Tertius Tomus Operum D. Aurelii Augustini\" (Saint Augustine, 354-430) edited by Erasmus of Rotterdam (1467-1536) and printed by Hieronymus Froben; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Augustinus",
+				"1541 books",
+				"Latin-language books",
+				"Books from Switzerland"
+			],
+			"date_override": "1541"
+		},
+		{
+			"seq": 9,
+			"stem": "Matthaus Seutter - Imperii Magni Mogolis sive Indici Padschach Mughal Empire 169 MP map (Augsburg ca. 1750, Polona ZZK 12 996)",
+			"description_en": "Ca. 1750 Augsburg 168.6-megapixel hand-colored copperplate map \"Imperii Magni Mogolis sive Indici Padschach\" depicting the Mughal Empire, northern India, Bengal, and the Deccan, published by Matthäus Seutter (1678-1756) and engraved by Albrecht Carl Seutter (1722-1762); National Library of Poland.",
+			"categories": [
+				"Matthäus Seutter",
+				"Old maps of India",
+				"1750s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1750"
+		},
+		{
+			"seq": 10,
+			"stem": "Tabella totius Regni Poloniae Magni Ducatus Lithuaniae 46 MP map (Konigsberg Reussner 1648, Polona ZZK 21 374)",
+			"description_en": "1648 Königsberg (Regiomonti) 45.6-megapixel copperplate map \"Tabella totius Regni Poloniae, Magni Ducatus Lithuaniae cum suis Palatinatibus ac confiniis\", printed by Typis Reusnerianis; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"1648 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1648",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Philipp Cluver and Johann Pauli - Italiae Gallicae sive Galliae Cisalpinae 35 MP hand-colored map (Amsterdam 1729, Polona ZZK 22 815)",
+			"description_en": "1729 Amsterdam 35.1-megapixel hand-colored copperplate historical map \"Italiae Gallicae sive Galliae Cisalpinae conterminarumque terrarum vetus et nova descriptio\" (Northern Italy / Cisalpine Gaul in Antiquity) by Philipp Clüver (1580-1622), published by Johann Pauli; National Library of Poland.",
+			"categories": [
+				"Philipp Clüver",
+				"Old maps of Italy",
+				"1729 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1729",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Philipp Cluver and Pieter de Coup - Etruriae Latii Umbriae Piceni Sabinorum et Marsorum 37 MP map (Amsterdam 1729, Polona ZZK 22 817)",
+			"description_en": "1729 Amsterdam 36.6-megapixel copperplate historical map \"Etruriae, Latii, Umbriae, Piceni, Sabinorum et Marsorum vetus et nova descriptio\" (Central Italy in Antiquity) by Philipp Clüver (1580-1622), published by Pieter de Coup (1684-1731); National Library of Poland.",
+			"categories": [
+				"Philipp Clüver",
+				"Old maps of Italy",
+				"1729 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1729",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Anecdotes of Peter the Great V Courage during conspiracy 25 MP etching (1789, Polona G.1043)",
+			"description_en": "1789 24.5-megapixel copperplate historical etching \"V Anecdote: Peter des Grossen Beherztheit in augenscheinlicher Gefahr\" (Tsar Peter the Great confronting conspirators) by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Peter I of Russia",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Mais qu est une fille etching (1787, Polona G.1163)",
+			"description_en": "1787 12.1-megapixel copperplate etching (\"Mais qu'est une fille, Mademoiselle...\") illustrating Fanny Burney's novel \"Cecilia\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia J ai promise a Miss Beverley etching (1787, Polona G.1387)",
+			"description_en": "1787 8.5-megapixel copperplate etching (\"J'ai promis à Miss Beverley...\") illustrating Fanny Burney's novel \"Cecilia\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Das Almosen L aumone plate 5 25 MP etching (1793, Polona G.947)",
+			"description_en": "1793 24.6-megapixel copperplate genre etching \"Das Almosen = L'aumone, 5\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - King Louis XVI renouncing absolute sovereignty French Revolution 26 MP etching (1790, Polona G.994)",
+			"description_en": "1790 26.1-megapixel contemporary copperplate etching \"Ludwig XVI thut auf die Souverainitaet Verzicht = Louis XVI renonce à la Souveraineté\" depicting King Louis XVI before the French National Assembly in 1789, by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Louis XVI of France",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Verliebter Narr from Centi-Folium Stultorum etching (1782, Polona G.1351)",
+			"description_en": "1782 9.0-megapixel copperplate satirical etching \"Verliebter-Narr / Fou amoureux\" (Plate 11) illustrating Abraham a Sancta Clara's \"Centi-Folium Stultorum\", by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - April-Narr from Centi-Folium Stultorum etching (1782, Polona G.1343)",
+			"description_en": "1782 9.1-megapixel copperplate satirical etching \"April-Narr / Poisson d'Avril\" (Plate 3) illustrating Abraham a Sancta Clara's \"Centi-Folium Stultorum\", by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 24,
+			"stem": "Klosy Vol. 5 No. 130 26 December 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-130)",
+			"description_en": "26 December 1867 Warsaw 14.3-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 5, No. 130), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-12-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy Vol. 43 No. 1122 30 December 1886 front page (Warsaw Salomon Lewental 1886, Polona Klosy-1886-1122)",
+			"description_en": "30 December 1886 Warsaw 11.6-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 43, No. 1122), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1886 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1886-12-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Johann Sebastian Bach - Das Wohltemperirte Clavier Erster Theil 24 MP title page (Wolfenbuttel L. Holle 1856, Polona Mus.III.78.760)",
+			"description_en": "1856 Wolfenbüttel 24.2-megapixel title page of \"Das Wohltemperirte Clavier, Erster Theil\" (The Well-Tempered Clavier, Book I) by Johann Sebastian Bach (1685-1750), published by L. Holle; National Library of Poland.",
+			"categories": [
+				"The Well-Tempered Clavier",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanislaw Moniuszko - Uwertura z opery Flis four-hand piano blue-border title page (Warsaw Sennewald ca. 1870, Polona BJ Muz. 10225 III)",
+			"description_en": "Ca. 1870 Warsaw 14.1-megapixel blue-ink ornamental border title page of \"Uwertura z opery Flis ułożona na fortepian na cztery ręce\" by Stanisław Moniuszko (1819-1872), published by Gustaw Sennewald; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanislaw Moniuszko - Drugi Spiewnik Domowy second edition 57 MP title page (Vilnius Zawadzki 1858, Polona BJ Muz. 11291 III 8)",
+			"description_en": "1858 Vilnius (Wilno) 57.0-megapixel lithographed ornamental title page of \"Drugi Śpiewnik Domowy\" (second revised and expanded edition) by Stanisław Moniuszko (1819-1872), published by Józef Zawadzki; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanislaw Moniuszko - Czwarty Spiewnik Domowy Zosia title page (Vilnius Zawadzki ca. 1870, Polona BJ Muz. 11292 III 2)",
+			"description_en": "Ca. 1870 Vilnius (Wilno) 14.3-megapixel lithographed title page of \"Czwarty Śpiewnik Domowy\" (containing \"Zosia\" on words by Adam Mickiewicz) by Stanisław Moniuszko (1819-1872), published by Józef Zawadzki; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanislaw Moniuszko - Piesn z wiezy Adama Mickiewicza dedicated to Paulina Rivoli 25 MP title page (Vilnius ca. 1860, Polona Mus.III.63.042)",
+			"description_en": "Ca. 1860 Vilnius (Wilno) 25.4-megapixel ornamental title page of \"Pieśń z wieży Adama Mickiewicza\" dedicated to soprano Paulina Rivoli (first Halka), by Stanisław Moniuszko (1819-1872), published by Józef Zawadzki; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
