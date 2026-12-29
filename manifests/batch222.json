@@ -1,0 +1,319 @@
+{
+	"batch": 222,
+	"summary_title": "Add Polona Batch 222 manifest and receipts",
+	"summary_body": "Adds 26 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five landmark 1540-1628 prints (1540 Lyon Sebastien Gryphius Enchiridion psalmorum, 1552 Krolewiec Stanislaw Murzynowski/Jan Seklucjan Polish New Testament Part II, 1558 Lyon Guillaume Rouille Il Nuovo Testamento, 1560 Szamotuly Peder Palladius Isagoge, 1628 Cologne Abraham Bzowski Animadversio), three 106-114 MP maps (114 MP 1829 Vasily Pyadyshev Podolia Governorate, 111 MP 1829 Pyadyshev Vilna Governorate, 106 MP Hildburghausen Meyer/Radefeld Erd-Karte), five 1594-1850 Baroque and architectural engravings (Jan Sadeler St. Gualfard of Verona & King David with Ark of the Covenant, 1649 Wilhelm Hondius John II Casimir frontispiece, ca. 1850 Basilica of St. John Lateran interior, pre-1700 Italian Gospel engraving), six verso-verified 1860-1880 photographs (58 MP ca. 1875 Felix Bonfils Pool of Siloam, Josef Lowy, Ludwig & Victor Angerer Vienna portraits, two Konrad Brandel Warsaw portraits), and seven 1846-1880 scores (54 MP 1866 Pauline Viardot Six Mazourkes de Chopin, Beethoven ed. Liszt, Chopin Gebethner & Wolff Vols. 2 & 4, Chopin Marche funebre, Emile Prudent, Maurycy Dietrich).",
+	"creator_death_years": {
+		"Bzowski, Abraham Stanisław (ok. 1567-1637) Autor": 1637,
+		"Palladius, Peder (1503-1560)": 1560,
+		"Pâdyšev, Vasilij Pietrovič (1768-1835)": 1835,
+		"Sadeler, Jan (1550-1600). Ryt": 1600,
+		"Sadeler, Jan (1550-1600). Rytownik": 1600,
+		"Hondius, Wilhelm (post 1597-1652)": 1652,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Löwy, Josef (1834-1902)": 1902,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Angerer, Victor (1839-1894)": 1894,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Prudent, Emile (1817-1863) Kompozytor": 1863,
+		"Dietrich, Maurycy (1816-1887)": 1887
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan van den Kampen - Enchiridion psalmorum title page (Lyon Sebastien Gryphius 1540, Polona SD XVI.O.1111)",
+			"description_en": "1540 Lyon Renaissance title page of \"Enchiridion psalmorum eorundem ex veritate Hebraica versionem, ac Io. Campensis e regione paraphrasim\" with Jan van den Kampen's Psalm paraphrase and epigram by Jan Dantyszek, printed by Sébastien Gryphius; National Library of Poland.",
+			"categories": [
+				"Sebastian Gryphius",
+				"1540 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1540",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Abraham Bzowski - Animadversio in res gestas Ludovici IV Caesaris 55 MP title page (Cologne 1628, Polona SD XVII.4.3878)",
+			"description_en": "1628 Cologne 54.6-megapixel title page of \"Animadversio in res gestas Ludovici IV Caesaris tomo XIV Annalium Ecclesiasticorum enarratas\" by Polish Dominican historian Abraham Bzowski (ca. 1567-1637); National Library of Poland.",
+			"categories": [
+				"Abraham Bzowski",
+				"1628 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1628"
+		},
+		{
+			"seq": 3,
+			"stem": "Stanislaw Murzynowski and Jan Seklucjan - Testamentu Nowego czesc wtora rubricated title page (Krolewiec Aleksander Augezdecki 1552, Polona SD XVI.Qu.218-II)",
+			"description_en": "1552 Königsberg (Królewiec) rubricated red-and-black title page of Part II of the first printed Polish translation of the New Testament (\"Testamentu Nowego część wtóra a ostateczna, Dzieje i pisma apostolskie\"), translated by Stanisław Murzynowski (ca. 1528-1553), edited by Jan Seklucjan (ca. 1510-1578), and printed by Aleksander Augezdecki; National Library of Poland.",
+			"categories": [
+				"1552 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1552",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Il Nuovo Testamento di Iesu Christo Latino e Volgare woodcut title page (Lyon Guillaume Rouille 1558, Polona BJ Bien.M.II.26)",
+			"description_en": "1558 Lyon architectural woodcut-bordered title page of the bilingual Latin-Italian New Testament \"Il Nuovo Testamento di Iesu Christo nostro Signore: Latino & Volgare\", printed by Guillaume Rouillé; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Guillaume Rouillé",
+				"1558 books",
+				"Italian-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1558",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Peder Palladius - Isagoge to iest Przystep do pisem Swietych title page (Szamotuly Aleksander Augezdecki 1560, Polona BJ St.Dr.Cim.545)",
+			"description_en": "1560 Szamotuły 10.4-megapixel title page of the Polish translation of Danish Lutheran reformer Peder Palladius's (1503-1560) biblical introduction \"Isagoge to iest Przystęp do pisem Świętych Starego y Nowego Testamentu\", printed by Aleksander Augezdecki; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Peder Palladius",
+				"1560 books",
+				"Polish-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1560"
+		},
+		{
+			"seq": 9,
+			"stem": "Carl Christian Franz Radefeld and Joseph Meyer - Erd-Karte in der Globula-Projektion 106 MP world map (Hildburghausen ante 1860, Polona ZZK 23 068)",
+			"description_en": "Pre-1860 Hildburghausen 106.4-megapixel double-hemisphere world map \"Erd-Karte in der Globula-Projektion\" by Carl Christian Franz Radefeld (1788-1874) and Joseph Meyer (1796-1856) with polar insets; National Library of Poland.",
+			"categories": [
+				"Old maps of the world",
+				"Joseph Meyer",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1860",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Vasily Pyadyshev - Generalnaya karta Podolskoi gubernii 114 MP postal map (Saint Petersburg 1829, Polona ZZK 21 097)",
+			"description_en": "1829 Saint Petersburg 113.5-megapixel bilingual Russian-French general postal map of Podolia Governorate (\"Generalnaya karta Podolskoi gubernii / Carte generale du gouvernement de Podolie\") by Vasily Petrovich Pyadyshev (1768-1835), Military Topographical Depot; National Library of Poland.",
+			"categories": [
+				"Old maps of Podolia Governorate",
+				"1829 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 11,
+			"stem": "Vasily Pyadyshev - Generalnaya karta Vilenskoi gubernii 111 MP postal map (Saint Petersburg 1829, Polona ZZK 21 096)",
+			"description_en": "1829 Saint Petersburg 110.6-megapixel bilingual Russian-French general postal map of Vilna Governorate (\"Generalnaya karta Vilenskoi gubernii / Carte generale du gouvernement de Vilna\") by Vasily Petrovich Pyadyshev (1768-1835), Military Topographical Depot; National Library of Poland.",
+			"categories": [
+				"Old maps of Lithuania",
+				"1829 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 13,
+			"stem": "Jan Sadeler after Marten de Vos - Saint Gualfard of Verona 24 MP engraving (Venice 1600, Polona BJ Graf.I.17504)",
+			"description_en": "1600 Venice 24.1-megapixel copperplate engraving of the hermit Saint Gualfard of Verona in a river landscape (\"Augustae in Suevis ortus Gualfardus...\") engraved by Jan Sadeler (1550-1600) after Marten de Vos (1532-1603); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Engravings by Jan Sadeler (I)",
+				"Maerten de Vos",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1600"
+		},
+		{
+			"seq": 14,
+			"stem": "Gesu resuscita la figliuola del Principe della Sinagoga 12 MP engraving (pre-1700, Polona G.22543-I)",
+			"description_en": "Pre-1700 11.8-megapixel Italian Biblical engraving depicting Jesus raising the daughter of Jairus (\"Gesù resuscita la figliuola del Principe della Sinagoga\", Evangelio secondo San Matteo Cap. 7); National Library of Poland.",
+			"categories": [
+				"Raising of Jairus' daughter",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1700",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Interno della basilica di S. Giovanni in Laterano 60 MP engraving (ca. 1850, Polona G.46130-I)",
+			"description_en": "Ca. 1850 59.5-megapixel Italian architectural engraving of the interior nave of the Archbasilica of Saint John Lateran in Rome (\"Interno della basilica di S. Gio. in Laterano\"); National Library of Poland.",
+			"categories": [
+				"San Giovanni in Laterano (Rome) - Nave",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Sadeler after Marten de Vos - King David bringing the Ark of the Covenant to Jerusalem 41 MP engraving (ante 1600, Polona G.58199-II)",
+			"description_en": "Pre-1600 41.3-megapixel Flemish Mannerist engraving depicting King David playing the harp in procession while bringing the Ark of the Covenant to Jerusalem, engraved by Jan Sadeler (1550-1600) after Marten de Vos (1532-1603); National Library of Poland.",
+			"categories": [
+				"Engravings by Jan Sadeler (I)",
+				"Maerten de Vos",
+				"Ark of the Covenant in art",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1600"
+		},
+		{
+			"seq": 18,
+			"stem": "Wilhelm Hondius after Adolf Boy - Sub te sunt Casimire allegorical frontispiece for King John II Casimir 46 MP engraving (Gdansk 1649, Polona G.219-Sz.1)",
+			"description_en": "1649 Gdańsk 45.5-megapixel baroque allegorical engraving (\"Sub te sunt, Casimire, Patris, Fratrisq. trophoea\") celebrating King John II Casimir Vasa, engraved by Wilhelm Hondius (post 1597-1652) after Adolf Boy (1612-post 1680); National Library of Poland.",
+			"categories": [
+				"Willem Hondius",
+				"John II Casimir of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1649"
+		},
+		{
+			"seq": 21,
+			"stem": "Felix Bonfils - Reservoir de Siloe The Pool of Siloam Jerusalem 58 MP albumen print (ca. 1875, Polona F.22684-IV A)",
+			"description_en": "Ca. 1875 58.4-megapixel large-format albumen photograph of the Pool of Siloam in Jerusalem (\"Réservoir de Siloé = The Pool of Siloam\") by Félix Bonfils (1831-1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Pool of Siloam",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 22,
+			"stem": "Josef Lowy - Portrait of Amalia Due cabinet photograph (Vienna ca. 1865, Polona F.15162-AFF.II-6)",
+			"description_en": "Ca. 1865 Vienna 10.0-megapixel seated cabinet portrait photograph of Amalia Due by Imperial Court Photographer Josef Löwy (1834-1902), with studio imprint on recto and verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Josef Löwy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 23,
+			"stem": "Ludwig Angerer - Seated portrait of a gentleman from the de Vaux family photograph (Vienna 1860-1869, Polona F.15263-AFF.I-15)",
+			"description_en": "1860-1869 Vienna studio carte-de-visite portrait photograph of a seated gentleman from the de Vaux family by Imperial Court Photographer Ludwig Angerer (1827-1879), stamped on verso; National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1869"
+		},
+		{
+			"seq": 24,
+			"stem": "Victor Angerer - Standing portrait of Mina de Vaux cabinet photograph (Vienna ca. 1880, Polona F.15322-AFF.II-7)",
+			"description_en": "Ca. 1880 Vienna 10.2-megapixel full-length standing cabinet portrait photograph of Mina de Vaux by Victor Angerer (1839-1894), with studio imprint on recto and verso; National Library of Poland.",
+			"categories": [
+				"Viktor Angerer",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Konrad Brandel - Portrait of Ludwika Laska carte-de-visite photograph (Warsaw 1877, Polona F.119905-AFF.II-168)",
+			"description_en": "1877 Warsaw carte-de-visite oval portrait photograph of Ludwika Łaska by Konrad Brandel (1838-1920), dated 1877 with green Brandel studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1877 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 26,
+			"stem": "Konrad Brandel - Portrait of Michal Boniecki with wife Maria Jaroszynska photograph (Warsaw ca. 1867, Polona F.15127)",
+			"description_en": "Ca. 1867 Warsaw studio portrait photograph of Polish historian and heraldry scholar Michał Boniecki (1839-1877) with his wife Maria née Jaroszyńska by Konrad Brandel (1838-1920), imprinted K. Brandel i S-ka on recto and verso; National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1867"
+		},
+		{
+			"seq": 31,
+			"stem": "Ludwig van Beethoven edited by Franz Liszt - Sonaten fur das Pianoforte solo Op. 2 No. 2 title page (Wolfenbuttel L. Holle ca. 1860, Polona Mus.III.146.397)",
+			"description_en": "Ca. 1860 Wolfenbüttel 24.2-megapixel sheet music title page of Ludwig van Beethoven's Piano Sonata in A major, Op. 2 No. 2, from the complete edition revised by Franz Liszt (1811-1886), published by L. Holle; National Library of Poland.",
+			"categories": [
+				"Piano Sonata No. 2 (Beethoven)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Frederic Chopin arranged by Pauline Viardot - Six Mazourkes pour la voix 54 MP illustrated title page (Paris E. Gerard 1866, Polona BJ Muz.10809 III)",
+			"description_en": "1866 Paris 54.3-megapixel lithographed illustrated title page of \"Six Mazourkes de F. Chopin\" arranged for voice by Pauline Viardot-García (1821-1910) with French lyrics by Louis Pomey (1835-1901), published by É. Gérard et Cie; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Mazurkas by Frédéric Chopin",
+				"Pauline Viardot",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1866"
+		},
+		{
+			"seq": 33,
+			"stem": "Frederic Chopin - Oeuvres de Fr. Chopin Tome II illustrated title page (Warsaw Gebethner and Wolff ca. 1870, Polona Mus.III.108.464-2)",
+			"description_en": "Ca. 1870 Warsaw 23.5-megapixel portrait-medallion lithographed title page of \"Oeuvres de Fr. Chopin, Tome II\", published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin edited by Gustav Schumann - Marche funebre Op. 35 title page (Berlin Carl Simon ca. 1880, Polona Mus.III.113.086)",
+			"description_en": "Ca. 1880 Berlin 12.3-megapixel sheet music title page of Frédéric Chopin's \"Marche funèbre\" from Piano Sonata No. 2, Op. 35, edited by Gustav Schumann (1815-1889), published by Carl Simon; National Library of Poland.",
+			"categories": [
+				"Piano Sonata No. 2 (Chopin)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Emile Prudent - Caprice-Etude de Concert sur I Puritani de Bellini Op. 24 title page (Mainz Schott 1846, Polona Mus.III.94.364)",
+			"description_en": "1846 Mainz 21.9-megapixel sheet music title page of \"Caprice-Étude de Concert sur I Puritani de Bellini\" for piano, Op. 24, by Émile Prudent (1817-1863), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Émile Prudent",
+				"I puritani",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 36,
+			"stem": "Maurycy Dietrich - Ballade de l'opera Linda di Chamounix de Donizetti title page (Warsaw G. Sennewald 1860-1867, Polona Mus.III.67.878)",
+			"description_en": "1860-1867 Warsaw 12.0-megapixel floral-bordered sheet music title page of \"Ballade de l'opéra Linda di Chamounix de G. Donizetti\" arranged for piano by Maurycy Dietrich (1816-1887), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Linda di Chamounix",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 37,
+			"stem": "Frederic Chopin - Oeuvres de Fr. Chopin Tome IV illustrated title page (Warsaw Gebethner and Wolff ca. 1870, Polona Mus.III.108.464-4)",
+			"description_en": "Ca. 1870 Warsaw 22.4-megapixel portrait-medallion lithographed title page of \"Oeuvres de Fr. Chopin, Tome IV\", published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
