@@ -1,0 +1,214 @@
+{
+	"batch": 212,
+	"summary_title": "Add Polona Batch 212 manifest and receipts",
+	"summary_body": "Adds 18 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two Renaissance prints (1564 Krakow Lazarz Andrysowicz Stanislaw Orzechowski Dyalog albo Rozmowa okolo exequucyey Polskiey Korony & 1611 Mainz Sebastiao Barradas Jesuit Gospel commentary at Franciscan Library), two 74-148 MP maps (148 MP 1630 Amsterdam Johannes Janssonius & Jodocus Hondius Silesia Ducatus hand-colored map & 74 MP 1545 Basel Sebastian Munster Polonia et Ungaria XX Nova Tabula woodcut map), seven 9-30 MP Daniel Chodowiecki copperplate etchings (incl. 30 MP Fatal Tournament of King Henry II of France, 30 MP King Alfred the Great in the Danish Camp, 25 MP Dance of Death Das Fischweib, and Fanny Burney Cecilia illustrations), and seven 1855-1890 Stanislaw Moniuszko scores (incl. Improwizacya Adama Mickiewicza, Trzech Budrysow, Hrabina, Msza Piotrowinska, and Mazur Weselny).",
+	"creator_death_years": {
+		"Orzechowski, Stanisław Okszyc (1513-1566)": 1566,
+		"Barradas, Sebastião (1543-1615). Autor Autor dedykacji": 1615,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Moniuszko, Stanisław 1819-1872": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanislaw Orzechowski - Dyalog albo Rozmowa okolo exequucyey Polskiey Korony title page (Krakow 1564, Polona SD XVI.Qu.330)",
+			"description_en": "1564 Kraków 8.9-megapixel Polish Renaissance political treatise title page of \"Dyalog albo Rozmowa około exequucyey Polskiey Korony\" by Stanisław Orzechowski (1513-1566), printed by Łazarz Andrysowicz; National Library of Poland.",
+			"categories": [
+				"Stanisław Orzechowski",
+				"1564 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1564"
+		},
+		{
+			"seq": 2,
+			"stem": "Sebastiao Barradas - Commentariorum in Concordiam et Historiam Evangelicam Tomus III title page (Mainz 1611, Polona Franciscan)",
+			"description_en": "1611 Mainz 23.0-megapixel Jesuit IHS red-and-black title page of \"Commentariorum in Concordiam et Historiam Evangelicam, Tomus III\" by Portuguese Jesuit theologian Sebastião Barradas (1543-1615), printed by Balthasar Lipp for Hermann Mylius; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"1611 books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1611"
+		},
+		{
+			"seq": 3,
+			"stem": "Sebastian Munster - Polonia et Ungaria XX Nova Tabula 74 MP Renaissance woodcut map (Basel Heinrich Petri 1545, Polona ZZK 22 657)",
+			"description_en": "1545 Basel 73.9-megapixel Renaissance woodcut map \"Polonia et Ungaria, XX Nova Tabula\" from Sebastian Münster's Ptolemy/Cosmographia editions printed by Heinrich Petri (1508-1579); National Library of Poland.",
+			"categories": [
+				"Maps by Sebastian Münster",
+				"Old maps of Poland",
+				"Old maps of Hungary",
+				"1545 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1545",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Johannes Janssonius and Jodocus Hondius - Silesia Ducatus nova et accurata descriptio 148 MP map (Amsterdam 1630, Polona ZZK 31 450)",
+			"description_en": "1630 Amsterdam 147.8-megapixel hand-colored Dutch Golden Age copperplate map \"Silesia Ducatus nova et accurata descriptio\" by Jodocus Hondius (1563-1612) and publisher Johannes Janssonius (1588-1664); National Library of Poland.",
+			"categories": [
+				"Jan Janssonius",
+				"Old maps of Silesia",
+				"1630 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1630",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Daniel Chodowiecki - Illustration 4 to Camille oder Briefe zweyer Madchen etching (1787, Polona G.1198)",
+			"description_en": "1787 10.7-megapixel copperplate etching (No. 4, \"Lassen Sie mich nur machen\") illustrating \"Camille oder Briefe zweyer Mädchen aus unserm Zeitalter\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 8,
+			"stem": "Daniel Chodowiecki - Das Fischweib Dance of Death 25 MP etching (Berlin 1791, Polona G.972)",
+			"description_en": "1791 24.5-megapixel copperplate etching \"Das Fischweib\" (The Fishwife) from the \"Dance of Death\" (\"Totentanz\") series by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Danse Macabre",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 9,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia arbor scene etching (1787, Polona G.1164)",
+			"description_en": "1787 12.1-megapixel copperplate etching (\"Non, ce n'est pas ainsi que nous devons nous séparer\") illustrating Fanny Burney's novel \"Cecilia\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 11,
+			"stem": "Daniel Chodowiecki - Illustration 7 to Fanny Burney Cecilia Fardeau charmant etching (1787, Polona G.1153)",
+			"description_en": "1787 12.4-megapixel copperplate etching (No. 7, \"Fardeau charmant, ah ne m'abandonne jamais\") illustrating Fanny Burney's novel \"Cecilia\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Aimable Miss Beverley etching (1787, Polona G.1391)",
+			"description_en": "1787 9.3-megapixel copperplate etching (\"Aimable Miss Beverley!\") illustrating Fanny Burney's novel \"Cecilia\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Fatal jousting tournament of King Henry II of France 30 MP etching (1793, Polona G.932)",
+			"description_en": "1793 30.1-megapixel copperplate historical etching \"Heinrich II Königs von Frankreich unglückliches Thurnier = Malheureux Tournois de Henri II Roi de France\" depicting the fatal 1559 joust of King Henry II of France, by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Henry II of France",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - King Alfred the Great disguised as harpist in the Danish camp 30 MP etching (1793, Polona G.933)",
+			"description_en": "1793 29.5-megapixel copperplate historical etching \"Alfred der Grosse im feindlichen Lager = Le grand Alfrèd dans le camp ennemi\" depicting King Alfred the Great disguised as a minstrel in the Viking camp, by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Alfred the Great",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 15,
+			"stem": "Stanislaw Moniuszko - Improwizacya Adama Mickiewicza title page (Vilnius Jozef Zawadzki 1860-1861, Polona Mus.III.127.044)",
+			"description_en": "1860-1861 Vilnius (Wilno) 13.4-megapixel title page of \"Improwizacya Adama Mickiewicza\" for voice and piano by Stanisław Moniuszko (1819-1872) on words by Adam Mickiewicz (1798-1855) and Franciszek Morawski (1783-1861), published by Józef Zawadzki; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860–1861"
+		},
+		{
+			"seq": 16,
+			"stem": "Stanislaw Moniuszko - Trzech Budrysow ballada Adama Mickiewicza 24 MP title page (Vilnius Zawadzki ca. 1865, Polona Mus.III.105.718)",
+			"description_en": "Ca. 1865 Vilnius (Wilno) 23.8-megapixel ornamental title page of \"Trzech Budrysów: ballada A. Mickiewicza\" dedicated to Wilhelm Troschel, by Stanisław Moniuszko (1819-1872), published by Józef Zawadzki; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 17,
+			"stem": "Stanislaw Moniuszko - Ubostwienie words by Aleksander Fredro 24 MP score page (Lviv Karol Wild ca. 1890, Polona Mus.III.106.687)",
+			"description_en": "Ca. 1890 Lviv (Lwów) 23.5-megapixel engraved vocal score page of \"Ubóstwienie\" by Stanisław Moniuszko (1819-1872) on words by Aleksander Fredro (1793-1876), published by Karol Wild; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1890"
+		},
+		{
+			"seq": 18,
+			"stem": "Stanislaw Moniuszko - Mazur Weselny na fortepian title page (Warsaw Gebethner and Wolff ca. 1870, Polona BJ Muz. 9398 III)",
+			"description_en": "Ca. 1870 Warsaw 14.4-megapixel title page of \"Mazur Weselny na fortepian\" dedicated to Aleksander Wańkowicz, by Stanisław Moniuszko (1819-1872), published by Gebethner & Wolff; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 19,
+			"stem": "Stanislaw Moniuszko - Msza Piotrowinska Kyrie first score page (Warsaw F. Hoesick 1872, Polona Mus.III.82.527)",
+			"description_en": "1872 Warsaw 13.9-megapixel engraved first score page (Kyrie) of \"Msza Piotrowińska\" (Moniuszko's last completed composition) by Stanisław Moniuszko (1819-1872) with Polish words by Justyn Wojewódzki (1820-1883), published by F. Hösick; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 20,
+			"stem": "Stanislaw Moniuszko - Hrabina The Countess Act 3 Arietta Dzidzi title page (Warsaw Gebethner 1860, Polona Mus.III.63.183)",
+			"description_en": "1860 Warsaw 14.0-megapixel first-year edition title page of \"Hrabina\" (The Countess, Act 3 No. 17 Arietta Dzidzi) by Stanisław Moniuszko (1819-1872) with libretto by Włodzimierz Wolski (1824-1882), published by G. Gebethner & Spółka; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 21,
+			"stem": "Stanislaw Moniuszko - Do paczka song score page (Vilnius Jozef Zawadzki 1855, Polona Mus.III.63.115)",
+			"description_en": "1855 Vilnius (Wilno) 12.4-megapixel engraved song score page of \"Do pączka\" by Stanisław Moniuszko (1819-1872) on words by Szymon Konopacki (1790-1884), published by Józef Zawadzki; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		}
+	]
+}
