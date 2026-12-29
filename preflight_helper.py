@@ -14,7 +14,7 @@ import subprocess
 import sys
 import urllib.parse
 import urllib.request
-from typing import Any
+from typing import Any, Callable
 
 import batch_runner
 import commons_ops
@@ -93,6 +93,117 @@ def audit_and_resolve_categories(categories: set[str]) -> dict[str, Any]:
 	return {'checked': len(cat_list), 'missing': missing, 'redirects': redirects}
 
 
+def fetch_direct_category_parents(categories: set[str]) -> dict[str, set[str]]:
+	'''Query Wikimedia Commons for direct non-hidden parent categories of each given category.'''
+	parents: dict[str, set[str]] = {c: set() for c in categories}
+	cat_list = sorted(categories)
+	for i in range(0, len(cat_list), 40):
+		chunk = cat_list[i:i + 40]
+		params: dict[str, str] = {
+			'action': 'query',
+			'titles': '|'.join(f'Category:{c}' for c in chunk),
+			'prop': 'categories',
+			'clshow': '!hidden',
+			'cllimit': 'max',
+		}
+		while True:
+			data = _commons_api(params)
+			for page in data.get('query', {}).get('pages', {}).values():
+				name = str(page.get('title', '')).removeprefix('Category:')
+				if name not in parents:
+					continue
+				for entry in page.get('categories', []):
+					pname = str(entry.get('title', '')).removeprefix('Category:')
+					if pname and pname != name:
+						parents[name].add(pname)
+			cont = data.get('continue')
+			if not cont:
+				break
+			params.update({k: str(v) for k, v in cont.items()})
+	return parents
+
+
+def fetch_category_ancestors(
+	categories: set[str],
+	*,
+	max_depth: int = 3,
+	fetch_direct_parents: Callable[[set[str]], dict[str, set[str]]] | None = None,
+) -> dict[str, set[str]]:
+	'''Expand non-hidden Commons category ancestors up to `max_depth` hops (cycle-safe).'''
+	fetcher = fetch_direct_parents or fetch_direct_category_parents
+	direct_cache: dict[str, set[str]] = {}
+	frontier: set[str] = set(categories)
+	for _ in range(max_depth):
+		to_fetch = {c for c in frontier if c not in direct_cache}
+		if not to_fetch:
+			break
+		fetched = fetcher(to_fetch)
+		next_frontier: set[str] = set()
+		for cat in to_fetch:
+			p_set = set(fetched.get(cat, set()))
+			p_set.discard(cat)
+			direct_cache[cat] = p_set
+			next_frontier.update(p_set)
+		frontier = next_frontier
+
+	ancestors: dict[str, set[str]] = {}
+	for root in categories:
+		seen: set[str] = set()
+		layer = set(direct_cache.get(root, set()))
+		for _ in range(max_depth):
+			fresh = layer - seen - {root}
+			if not fresh:
+				break
+			seen.update(fresh)
+			nxt: set[str] = set()
+			for node in fresh:
+				nxt.update(direct_cache.get(node, set()))
+			layer = nxt
+		ancestors[root] = seen
+	return ancestors
+
+
+def find_redundant_parent_categories(
+	item_categories: list[str],
+	ancestors: dict[str, set[str]],
+) -> list[tuple[str, str]]:
+	'''Return `(parent, narrower_child)` pairs violating COM:OVERCAT on one file.
+
+	Skips mutual cycles where both categories reach each other.
+	'''
+	present = list(dict.fromkeys(item_categories))
+	redundant: list[tuple[str, str]] = []
+	for parent in present:
+		for child in present:
+			if child == parent:
+				continue
+			if parent in ancestors.get(child, set()) and child not in ancestors.get(parent, set()):
+				redundant.append((parent, child))
+				break
+	return redundant
+
+
+def prune_redundant_parents_in_manifest(
+	manifest_path: Path,
+	ancestors: dict[str, set[str]],
+) -> list[dict[str, Any]]:
+	'''Remove COM:OVERCAT redundant parent categories in place and return pruning records.'''
+	raw = json.loads(manifest_path.read_text(encoding='utf-8'))
+	pruned: list[dict[str, Any]] = []
+	for item in raw.get('items', []):
+		cats = list(item.get('categories', []))
+		redundant = find_redundant_parent_categories(cats, ancestors)
+		if not redundant:
+			continue
+		remove_set = {p for p, _ in redundant}
+		item['categories'] = [c for c in cats if c not in remove_set]
+		for parent, child in redundant:
+			pruned.append({'seq': item.get('seq'), 'removed': parent, 'kept_child': child})
+	if pruned:
+		manifest_path.write_text(json.dumps(raw, ensure_ascii=False, indent='\t') + '\n', encoding='utf-8')
+	return pruned
+
+
 def apply_category_replacements_to_manifest(manifest_path: Path, replacements: dict[str, str]) -> int:
 	'''Rewrite exact category names inside a JSON batch manifest and return total replacements made.'''
 	if not replacements:
@@ -139,6 +250,7 @@ def preflight_manifest(
 	*,
 	embed_script: Path | None = None,
 	fix_redirects: bool = False,
+	prune_parents: bool = False,
 ) -> dict[str, Any]:
 	'''Run full one-pass preflight on a JSON batch manifest and optional zero-image embedder.'''
 	check_paths = [manifest_path] + ([embed_script] if embed_script else [])
@@ -157,6 +269,19 @@ def preflight_manifest(
 		cats = {c for it in manifest.items for c in it.categories}
 		cat_report = audit_and_resolve_categories(cats)
 
+	existing_cats = cats - set(cat_report['missing']) - set(cat_report['redirects'])
+	ancestors = fetch_category_ancestors(existing_cats) if existing_cats else {}
+	auto_pruned: list[dict[str, Any]] = []
+	if prune_parents and existing_cats:
+		auto_pruned = prune_redundant_parents_in_manifest(manifest_path, ancestors)
+		if auto_pruned:
+			manifest = batch_runner.load_manifest(manifest_path)
+
+	redundant_parents: list[dict[str, Any]] = []
+	for it in manifest.items:
+		for parent, child in find_redundant_parent_categories(list(it.categories), ancestors):
+			redundant_parents.append({'seq': it.seq, 'parent': parent, 'child': child})
+
 	wiki_issues: list[str] = []
 	if embed_script:
 		pc = subprocess.run([sys.executable, '-m', 'py_compile', str(embed_script)], capture_output=True, text=True)
@@ -174,23 +299,25 @@ def preflight_manifest(
 			if not ok_zero:
 				wiki_issues.append(f'NOT_ZERO_IMAGE({reason}) {emb.lang}:{emb.title}')
 
-	ok = not trailing and not cat_report['missing'] and not cat_report['redirects'] and not wiki_issues
+	ok = not trailing and not cat_report['missing'] and not cat_report['redirects'] and not redundant_parents and not wiki_issues
 	return {
 		'ok': ok,
 		'batch': manifest.batch,
 		'items': len(manifest.items),
 		'trailing': trailing,
 		'auto_fixed_redirects': auto_fixed,
+		'auto_pruned_parents': auto_pruned,
+		'redundant_parents': redundant_parents,
 		'categories': cat_report,
 		'wiki_issues': wiki_issues,
 	}
 
 
 def main(argv: list[str] | None = None) -> int:
-	'''CLI entrypoint: `python3 preflight_helper.py <manifest.json> [--embed <embed.py>] [--fix-redirects]`.'''
+	'''CLI entrypoint: `python3 preflight_helper.py <manifest.json> [--embed <embed.py>] [--fix-redirects] [--prune-parents]`.'''
 	args = list(sys.argv[1:] if argv is None else argv)
 	if not args or args[0].startswith('-'):
-		print('Usage: preflight_helper.py <manifest.json> [--embed <embed.py>] [--fix-redirects]', file=sys.stderr)
+		print('Usage: preflight_helper.py <manifest.json> [--embed <embed.py>] [--fix-redirects] [--prune-parents]', file=sys.stderr)
 		return 2
 	manifest_path = Path(args[0])
 	embed_path: Path | None = None
@@ -198,7 +325,13 @@ def main(argv: list[str] | None = None) -> int:
 		idx = args.index('--embed')
 		embed_path = Path(args[idx + 1])
 	fix_redirects = '--fix-redirects' in args
-	report = preflight_manifest(manifest_path, embed_script=embed_path, fix_redirects=fix_redirects)
+	prune_parents = '--prune-parents' in args
+	report = preflight_manifest(
+		manifest_path,
+		embed_script=embed_path,
+		fix_redirects=fix_redirects,
+		prune_parents=prune_parents,
+	)
 	print(json.dumps(report, ensure_ascii=False, indent=2), flush=True)
 	return 0 if report['ok'] else 1
 
