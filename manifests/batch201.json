@@ -1,0 +1,430 @@
+{
+	"batch": 201,
+	"summary_title": "Add Polona Batch 201 manifest and receipts",
+	"summary_body": "Adds 33 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1478-1539 incunabula and Greek Renaissance prints highlighted by the 1539 Paris Konrad Neobarius Greek editio princeps of Cleomedes' De motu circulari, 1478 Nuremberg Anton Koberger 29 MP illuminated-initial Latin Bible, ca. 1490 Cologne Antonius Rampegolus Aurea biblia (BJ), and ca. 1497 Basel Johann Amerbach Marsilio Ficino De triplici vita, five 34-116 MP historic maps (116 MP 1836 Krakow Teofil Zebrawski Plan miasta Krakowa, 97 MP 1783 Paris Plan de Kronstadt, 95 MP 1831 Danzig Kingdom of Poland, 49 MP 1828 Warsaw Joachim Lelewel Atlas do historyi i geografii starozytnej, 34 MP 1816 Leipzig Poland), eight 12-119 MP Baroque and Neoclassical engravings highlighted by 119 MP 1781 Francesco Piranesi Amazon statue, five 1647-1654 Jeremiasz Falck Polish-Lithuanian & Brandenburg Baroque portraits (92 MP Hieronim Radziejowski, 60 MP Boguslaw Leszczynski, 59 MP Lukasz Opalinski, Primate Maciej Lubienski, Great Elector Frederick William), and two 1635-1637 Matthaus Merian portraits, five 5-29 MP verso-verified 1873-1887 archival photographs (two 29 MP 1887 Bracia Neurdein architectural prints of Saint-Denis crypt & Chateau de Saint-Germain, and three Kloch & Dutkiewicz Warsaw portraits including opera tenor Daniel Filleborn), four 1859-1879 Wikidata-linked Tygodnik Illustrowany issues (including Vol. 1 No. 3, 15 October 1859), and seven 1830-1868 scores (Robert Schumann, Johann Strauss II illustrated Morgenblatter & Saison-Quadrille, Johann Strauss I, and 1830/1850 Karol Kurpinski patriotic songs).",
+	"creator_death_years": {
+		"Rampegolus, Antonius (1360-1423)": 1423,
+		"Ficino, Marsilio (1433-1499) Autor": 1499,
+		"Lelewel, Joachim (1786-1861) Autor": 1861,
+		"Piranesi, Francesco (1758-1816). Rytownik": 1816,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Schumann, Robert (1810-1856)": 1856,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Kurpiński, Karol (1785-1857). Kompozytor": 1857
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Biblia Latina cum additione Menardi monachi 29 MP illuminated-initial incunabulum (Nuremberg Anton Koberger 10 November 1478, Polona SD Inc.F.1573a adl.)",
+			"description_en": "1478 Nuremberg 29.2-megapixel rubricated two-column incunabulum opening leaf with red-and-blue illuminated initial from \"Biblia Latina cum additione Menardi monachi\", printed by Anton Koberger on 10 November 1478; National Library of Poland.",
+			"categories": [
+				"1478 books",
+				"Latin Bibles",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1478-11-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Antonius Rampegolus - Aurea biblia rubricated incunabulum leaf (Cologne Ludwig von Renchen ca. 1490, Polona BJ St. Dr. Inc. 148)",
+			"description_en": "Circa 1490 Cologne 17.1-megapixel rubricated incunabulum leaf of \"Aurea biblia, sive Repertorium aureum bibliorum\" by Augustinian theologian Antonio Rampigolli (Antonius Rampegolus, 1360–1423), printed by Ludwig von Renchen; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"Latin-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1490"
+		},
+		{
+			"seq": 4,
+			"stem": "Cleomedes - Kyklike theoria Greek editio princeps title page (Paris Konrad Neobarius 1539, Polona SD Z.A.61 adl.)",
+			"description_en": "1539 Paris 9.1-megapixel Greek editio princeps title page with printer's device of \"Kleomēdoys Kyklikē theōria eis biblia b'\" (On the Circular Motions of the Celestial Bodies) by ancient Greek Stoic astronomer Cleomedes, printed by Konrad Neobarius on 30 May 1539; National Library of Poland.",
+			"categories": [
+				"1539 books",
+				"Greek-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"author_override": "Cleomedes (Ancient Greek astronomer)",
+			"date_override": "1539-05-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Marsilio Ficino - De triplici vita incunabulum title page (Basel Johann Amerbach ca. 1497, Polona SD Inc.Qu.277)",
+			"description_en": "Circa 1497 Basel 7.5-megapixel incunabulum title page of \"De triplici vita ; Apologia medicinae, astrologiae\" by Florentine Neoplatonist philosopher Marsilio Ficino (1433–1499), printed by Johann Amerbach; National Library of Poland.",
+			"categories": [
+				"Marsilio Ficino",
+				"Incunabula",
+				"1490s books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1497"
+		},
+		{
+			"seq": 8,
+			"stem": "Nicolas-Gabriel Le Clerc and Pierre Francois Tardieu - Plan de Kronstadt 97 MP naval fortress map (Paris Froulle 1783, Polona ZZK 3 772)",
+			"description_en": "1783 Paris 97.4-megapixel copperplate naval fortification plan \"Plan de Kronstadt\" depicting Kotlin Island and Kronstadt harbor in the Gulf of Finland, after Nicolas-Gabriel Le Clerc (1726–1798), engraved by Pierre François Tardieu (1711–1771) and published by Jacques François Froullé; National Library of Poland.",
+			"categories": [
+				"Old maps of Kronstadt",
+				"1783 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Nicolas-Gabriel Le Clerc (1726–1798); engr. Pierre François Tardieu (1711–1771)",
+			"date_override": "1783",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Das Konigreich Polen und ein grosser Theil der Preussischen Monarchie 34 MP hand-colored map (Leipzig Schreibers Erben 1816, Polona ZZK 2 991)",
+			"description_en": "1816 Leipzig 34.2-megapixel hand-colored copperplate map \"Das Königreich Polen : und ein grosser Theil der Preussischen Monarchie\" published by Schreibers Erben shortly after the Congress of Vienna; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1816 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1816",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Alexander von Treskow - Karte vom Konigreich Polen 95 MP November Uprising era map (Danzig Gerhard 1831, Polona ZZK 20 875)",
+			"description_en": "1831 Danzig (Gdańsk) 94.6-megapixel hand-colored lithographed map \"Karte vom Königreich Polen : nach seiner Begrenzung im Jahre 1814\" with statistical tables, compiled by Alexander von Treskow during the November Uprising; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1831 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1831",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Teofil Zebrawski - Plan miasta Krakowa w obrebie okopow 116 MP Krakow city map (Krakow D. E. Friedlein 1836, Polona ZZK 1 265)",
+			"description_en": "1836 Kraków 116.3-megapixel engraved city plan \"Plan miasta Krakowa w obrębie okopów = Plan de la ville de Cracovie\" with historic coats of arms, drawn by Teofil Żebrawski (1800–1887), engraved by Heinrich Kliewer, and published by Daniel Edward Friedlein; National Library of Poland.",
+			"categories": [
+				"Teofil Żebrawski",
+				"Old maps of Kraków",
+				"1836 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Teofil Żebrawski (1800–1887); engr. Heinrich Kliewer",
+			"date_override": "1836",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Joachim Lelewel - Atlas do historyi i geografii starozytney 49 MP calligraphic title page (Warsaw 1828, Polona ZZK 0.518)",
+			"description_en": "1828 Warsaw 49.3-megapixel calligraphic lithographed title page of \"Atlas do historyi i geografii starożytnéy\" by Polish historian Joachim Lelewel (1786–1861), engraved by Seweryn Oleszczyński, Wilhelm Ruchacz, and Józef Sławiński at the School Lithographic Institute; National Library of Poland.",
+			"categories": [
+				"Joachim Lelewel",
+				"1828 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 16,
+			"stem": "Francesco Piranesi after Tommaso Piroli - Classical statue of an Amazon 119 MP engraving (Rome 1781, Polona G.23243/III)",
+			"description_en": "1781 118.9-megapixel Neoclassical copperplate engraving depicting a classical marble statue of a wounded Amazon by Francesco Piranesi (1758–1816) after Tommaso Piroli (1750–1824); National Library of Poland.",
+			"categories": [
+				"Francesco Piranesi",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1781"
+		},
+		{
+			"seq": 17,
+			"stem": "Matthaus Merian - Portrait of Marshal Charles de Crequy framed engraving (Frankfurt ca. 1637, Polona G.13369/I)",
+			"description_en": "Circa 1637 16.5-megapixel copperplate portrait engraving with ornamental frame of French Marshal Charles I de Blanchefort, Marquis de Créquy (1578–1638), by Matthäus Merian the Elder (1593–1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1637"
+		},
+		{
+			"seq": 18,
+			"stem": "Jeremiasz Falck - Portrait of Primate of Poland Archbishop Maciej Lubienski engraving (Gdansk 1652, Polona G.3255)",
+			"description_en": "1652 13.7-megapixel Baroque copperplate portrait engraving of Archbishop of Gniezno and Primate of Poland Maciej Łubieński (1572–1652) by Jeremiasz Falck (ca. 1610–1677), published by Jerzy Förster; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Maciej Łubieński",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 19,
+			"stem": "Jeremiasz Falck after Daniel Schultz - Portrait of Boguslaw Leszczynski 60 MP engraving (Gdansk ante 1654, Polona G.10112)",
+			"description_en": "Before 1654 59.9-megapixel Baroque copperplate portrait engraving of Grand Crown Treasurer Bogusław Leszczyński (1614–1659) by Jeremiasz Falck (ca. 1610–1677) after Daniel Schultz (ca. 1615–1683); National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Bogusław Leszczyński",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1653"
+		},
+		{
+			"seq": 20,
+			"stem": "Matthaus Merian - Portrait of Landgrave William V of Hesse-Kassel framed engraving (Frankfurt ca. 1635, Polona G.13399/I)",
+			"description_en": "Circa 1635 13.5-megapixel copperplate portrait engraving with ornamental frame of William V, Landgrave of Hesse-Kassel (1602–1637), by Matthäus Merian the Elder (1593–1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"William V, Landgrave of Hesse-Kassel",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1635"
+		},
+		{
+			"seq": 21,
+			"stem": "Jeremiasz Falck after Daniel Schultz - Portrait of Court Marshal Lukasz Opalinski 59 MP engraving (Gdansk 1653, Polona G.1534/Sz.7)",
+			"description_en": "1653 59.2-megapixel Baroque copperplate portrait engraving of Polish writer and Court Marshal of the Crown Łukasz Opaliński (1612–1662) by Jeremiasz Falck (ca. 1610–1677) after Daniel Schultz, published by Jerzy Förster; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Łukasz Opaliński",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1653"
+		},
+		{
+			"seq": 22,
+			"stem": "Jeremiasz Falck after Hendrik Munnichhoven - Portrait of Vice-Chancellor Hieronim Radziejowski 92 MP engraving (1652, Polona G.33638/WAF.610)",
+			"description_en": "1652 92.2-megapixel Baroque copperplate portrait engraving of Polish Deputy Chancellor Hieronim Radziejowski (1612–1667) by Jeremiasz Falck (ca. 1610–1677) after Hendrik Münnichhoven (d. 1664); National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Hieronim Radziejowski",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 23,
+			"stem": "Jeremiasz Falck - Portrait of Frederick William Elector of Brandenburg engraving (Gdansk 1647, Polona G.9825)",
+			"description_en": "1647 11.5-megapixel Baroque copperplate portrait engraving of Frederick William, Elector of Brandenburg and Duke of Prussia (the Great Elector, 1620–1688), by Jeremiasz Falck (ca. 1610–1677), published by Jerzy Förster; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Frederick William, Elector of Brandenburg",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1647"
+		},
+		{
+			"seq": 24,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite portrait of opera tenor Daniel Filleborn (Warsaw ante 1873, Polona F.6775)",
+			"description_en": "Before 1873 Warsaw 4.9-megapixel studio carte-de-visite albumen portrait of Polish opera tenor Daniel Filleborn (1841–1904) by Kloch & Dutkiewicz (Melecjusz Dutkiewicz, 1836–1898), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite portrait of Szwander 14 MP photograph (Warsaw ante 1873, Polona F.54683/W)",
+			"description_en": "Before 1873 Warsaw 13.9-megapixel studio carte-de-visite albumen portrait inscribed \"Szwander\" by Kloch & Dutkiewicz, confirmed by red studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite portrait of Tadeusz Wodzinski 14 MP photograph (Warsaw 1866-1873, Polona F.54690/W)",
+			"description_en": "1866–1873 Warsaw 13.9-megapixel studio carte-de-visite albumen portrait of Tadeusz Wodziński (owner of Sucha estate) by Kloch & Dutkiewicz, confirmed by studio backmark and inscription on verso; National Library of Poland.",
+			"categories": [
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "1866–1873",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Neurdein Freres - Basilica of Saint-Denis 12th-century crypt and statue of Louis XVI 29 MP photograph (Paris ca. 1887, Polona F.73047/IV)",
+			"description_en": "Circa 1887 29.0-megapixel archival albumen architectural photograph \"Abbaye de Saint-Denis, la crypte (XIIe Siècle) et la statue de Louis XVI\" by Neurdein Frères (Étienne Neurdein, 1832–1918, and Louis-Antonin Neurdein, 1846–1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Crypt of Saint-Denis",
+				"Albumen prints",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"author_override": "Neurdein Frères (Étienne Neurdein, 1832–1918; Louis-Antonin Neurdein, 1846–1914)",
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Neurdein Freres - Chateau de Saint-Germain-en-Laye northeast facade 29 MP albumen photograph (Paris ca. 1887, Polona F.73034/IV)",
+			"description_en": "Circa 1887 28.7-megapixel archival albumen architectural photograph \"Château de Saint-Germain (XVIe Siècle, côté Nord-Est)\" by Neurdein Frères (Étienne Neurdein, 1832–1918, and Louis-Antonin Neurdein, 1846–1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Château de Saint-Germain-en-Laye",
+				"Albumen prints",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"author_override": "Neurdein Frères (Étienne Neurdein, 1832–1918; Louis-Antonin Neurdein, 1846–1914)",
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 1 No. 3 Krzysztof Arciszewski portrait front page (Warsaw Jozef Unger 15 October 1859, Polona mf. 32894)",
+			"description_en": "Front page of the third issue of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 1, No. 3 (15 October 1859), featuring a woodcut portrait of Admiral Krzysztof Arciszewski, published in Warsaw by Józef Unger (1817–1874); 17.7-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Krzysztof Arciszewski",
+				"1859 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1859-10-15",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 8 No. 195 palace park woodcut front page (Warsaw Jozef Unger 20 September 1879, Polona mf. 33418)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 3, Vol. 8, No. 195 (20 September 1879), featuring an architectural park woodcut, published in Warsaw; 18.6-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1879 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1879-09-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Series 3 Vol. 8 No. 191 illustrated weekly front page (Warsaw Jozef Unger 23 August 1879, Polona mf. 33418)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 3, Vol. 8, No. 191 (23 August 1879), featuring a rural genre woodcut, published in Warsaw; 18.6-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1879 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1879-08-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 2 No. 37 Na Powazkach woodcut front page (Warsaw Jozef Unger 12 September 1868, Polona mf. 32477)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 2, Vol. 2, No. 37 (12 September 1868), featuring a Powązki Cemetery woodcut, published in Warsaw by Józef Unger (1817–1874); 17.7-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1868-09-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Robert Schumann - Koniec piesni Kalina Kraków vocal score (Krakow 1868, Polona BJ Muz. 13794 III)",
+			"description_en": "1868 Kraków 12.9-megapixel printed Polish vocal-piano score of \"Koniec pieśni\" by Robert Schumann (1810–1856), published as a music supplement to the literary journal \"Kalina\"; Jagiellonian Library.",
+			"categories": [
+				"Robert Schumann",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 36,
+			"stem": "Robert Schumann - Noc wiosenna Frühlingsnacht 27 MP Polish vocal score (Warsaw G. Sennewald ca. 1860, Polona Mus.III.154.078)",
+			"description_en": "Circa 1860 Warsaw 27.1-megapixel engraved Polish vocal-piano score of \"Noc wiosenna\" (Frühlingsnacht) by Robert Schumann (1810–1856) with Polish text by Jan Chęciński (1826–1874), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Johann Strauss II - Saison-Quadrille Op. 283 ornamental title page (Vienna C. A. Spina 1864, Polona Mus.III.98.600)",
+			"description_en": "1864 Vienna 12.9-megapixel ornate lithographed sheet music title page of \"Saison-Quadrille für das Pianoforte, op. 283\" by Johann Strauss II (1825–1899), published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 38,
+			"stem": "Johann Strauss II - Morgenblatter Walzer Op. 279 illustrated 24 MP title page (Vienna C. A. Spina ca. 1860, Polona Mus.III.162.829)",
+			"description_en": "Circa 1864 Vienna 23.6-megapixel illustrated lithographed sheet music title page of \"Morgenblätter : Walzer für das Pianoforte zu vier Händen, op. 279\" by Johann Strauss II (1825–1899), dedicated to the Vienna Journalists' Association Concordia and published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 39,
+			"stem": "Johann Strauss I - Bouquet-Quadrille Op. 135 30 MP Warsaw title page (Warsaw R. Friedlein 1852-1859, Polona Mus.III.77.992)",
+			"description_en": "1852–1859 Warsaw 30.3-megapixel lithographed sheet music title page of \"Bouquet-Quadrille pour le piano-forte, op. 135\" by Johann Strauss I (1804–1849), published by Rudolf Friedlein; National Library of Poland.",
+			"categories": [
+				"Johann Strauss I",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852–1859"
+		},
+		{
+			"seq": 40,
+			"stem": "Karol Kurpinski - Mazur wojenny performed at Warsaw National Theatre December 1830 title page (Warsaw I. Klukowski 1830, Polona BJ Muz. 377 III)",
+			"description_en": "December 1830 Warsaw 9.2-megapixel November Uprising engraved title page of \"Mazur wojenny : śpiewany w Teatrze Narodowym d. 28o grud. 1830 r.\" by Karol Kurpiński (1785–1857), published by Ignacy Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Karol Kurpiński",
+				"November Uprising",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1830-12"
+		},
+		{
+			"seq": 41,
+			"stem": "Karol Kurpinski - Polak nie sluga A Pole will never be a slave London edition title page (London Monro and May 1850, Polona Mus.III.127.188 Cim.)",
+			"description_en": "1850 London 14.1-megapixel engraved sheet music title page of \"Polak nie sługa = A Pole will never be a slave : a Polish patriotic song\" by Karol Kurpiński (1785–1857) to lyrics by Jan Nepomucen Kamiński (1777–1855), arranged by Franciszek Stawiarski and published by Monro & May; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		}
+	]
+}
