@@ -1,0 +1,400 @@
+{
+	"batch": 199,
+	"summary_title": "Add Polona Batch 199 manifest and receipts",
+	"summary_body": "Adds 31 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two 1487-1558 early prints (1487 Rome Stephan Plannck 20 MP Vita Adae et Evae incunabulum BJ, and 1558 Lyon Vulgate New Testament woodcut spread from Franciscan Library), five 74-128 MP historic European city and battle plans (128 MP 1842 St. Petersburg Warsaw, 124 MP 1855 Vienna Artaria Krakow, 118 MP 1756 Paris Le Rouge Schweidnitz/Swidnica, 83 MP Linz Milan, 74 MP 1807 Paris Battle of Krefeld 1758), seven 7-136 MP Old Master and Polish Baroque engravings (136 MP Egidius Sadeler Diana and Actaeon, 96 MP Egidius Sadeler after Spranger, 94 MP 1652 Jeremiasz Falck Achacy Przylecki at 4.3x higher res, 42 MP 1648 Willem Hondius Jerzy Ossolinski, 38 MP ca. 1601 Justus Sadeler after Paul Bril Jonah BJ, and two Michal Plonski etchings), seven 9-90 MP ca. 1870-1885 archival albumen photographs (90 MP C. Angerer & Goschl after 1522 Wolfgang Resch Siege of Belgrade, 68 MP Edizioni Brogi Antinous in Naples, and five Fratelli Alinari Florence Uffizi & Loggia dei Lanzi prints), four 1866-1873 Wikidata-linked Klosy issues, and six 1851-1870 Antoni Katski piano scores.",
+	"creator_death_years": {
+		"Sadeler, Egidius (1570-1629) Rytownik": 1629,
+		"Sadeler, Egidius (1570-1629). Rytownik": 1629,
+		"Sadeler, Justus (1583?-1620). Ryt": 1620,
+		"Płoński, Michał (1778-1812). Rytownik": 1812,
+		"Hondius, Wilhelm (post 1597-1652)": 1652,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Kątski, Antoni (1817-1889)": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Vita Adae et Evae 20 MP Roman incunabulum opening leaf (Rome Stephan Plannck 1487, Polona BJ St. Dr. Inc. 2654)",
+			"description_en": "1487 Rome 20.1-megapixel incunabulum opening leaf of the apocryphal Latin treatise \"Vita Adae et Evae\", printed by Stephan Plannck; Jagiellonian Library.",
+			"categories": [
+				"1487 books",
+				"Latin-language books",
+				"Books from Italy",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1487",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Testamenti Novi Editio Vulgata woodcut opening spread with Franciscan exlibris (Lyon Antoine Vincent 1558, Polona Franciscan 7756 I)",
+			"description_en": "1558 Lyon 7.3-megapixel double-page spread featuring woodcut illustration of St. Matthew and monastic ex-libris from \"Testamenti Novi Editio Vulgata\", printed by Symphorien Barbier for Antoine Vincent; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"1558 books",
+				"Latin-language books",
+				"Books from France"
+			],
+			"author_override": "Anonymous (Latin Vulgate New Testament)",
+			"date_override": "1558",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Antoine Henri de Jomini - Bataille de Creveldt 23 June 1758 74 MP military battle plan (Paris Giguet et Michaud 1807, Polona ZZK 3 585)",
+			"description_en": "1807 Paris 73.6-megapixel hand-colored engraved Seven Years' War battle map \"Bataille de Creveldt : gagnée par le Duc de Brunswick le 23 Juin 1758\" from Antoine Henri de Jomini's (1779–1869) treatise, engraved by F. G. Wexelberg; National Library of Poland.",
+			"categories": [
+				"Seven Years' War",
+				"1807 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Antoine Henri de Jomini (1779–1869); engr. F. G. Wexelberg",
+			"date_override": "1807",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Georges-Louis Le Rouge - Plan de Schweidniz 118 MP Swidnica fortress plan (Paris Le Rouge 1756, Polona ZZK 28 007)",
+			"description_en": "1756 Paris 118.1-megapixel copperplate fortification map \"Plan de Schweidniz\" (Świdnica in Lower Silesia during the Seven Years' War) published by French royal cartographer Georges-Louis Le Rouge (1712–ca. 1790); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1756 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Georges-Louis Le Rouge (1712–ca. 1790)",
+			"date_override": "1756",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Artaria and Co. - Plan von Krakau 124 MP engraved city map (Vienna Artaria 1855, Polona ZZK 1 277)",
+			"description_en": "1855 Vienna 123.8-megapixel engraved city map \"Plan von Krakau\" showing Kraków, Kazimierz, Wawel, and Podgórze, published by Artaria & Co.; National Library of Poland.",
+			"categories": [
+				"Old maps of Kraków",
+				"1855 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1855",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Plan von Mailand 83 MP hand-colored Milan city plan (Linz E. Mareis ca. 1821-1850, Polona ZZK 6 754)",
+			"description_en": "1821–1850 Linz 83.2-megapixel hand-colored lithographed city map \"Plan von Mailand\" depicting Milan with bilingual legend, published by E. Mareis; National Library of Poland.",
+			"categories": [
+				"Old maps of Milan",
+				"19th-century maps of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1821–1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Karol Richter - Plan goroda Varsavy 128 MP engraved Warsaw city map (Saint Petersburg 1842, Polona ZZK 13 798)",
+			"description_en": "1842 Saint Petersburg 128.1-megapixel Russian-language engraved city map \"Plan goroda Varšavy\" compiled by Karol Richter and engraved at the Military Topographical Depot; National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1842 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1842",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Aegidius Sadeler after Joseph Heintz - Diana and Actaeon 136 MP Mannerist engraving (Prague ante 1629, Polona G.31265/WAF.261)",
+			"description_en": "Early 17th-century (before 1629) 136.3-megapixel Baroque copperplate engraving depicting Diana and Actaeon by Flemish master Aegidius Sadeler (1570–1629) after Rudolfine court painter Joseph Heintz the Elder (1564–1609); National Library of Poland.",
+			"categories": [
+				"Aegidius Sadeler",
+				"Diana and Actaeon",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1610"
+		},
+		{
+			"seq": 14,
+			"stem": "Justus Sadeler after Paul Bril - Jonah cast into the sea during the storm 38 MP engraving (ca. 1601, Polona BJ Graf. I. 17530)",
+			"description_en": "Circa 1601 38.1-megapixel copperplate seascape engraving depicting Jonah cast into the sea during the storm by Justus Sadeler (ca. 1583–1620) after Flemish landscape master Paul Bril (1554–1626); Jagiellonian Library.",
+			"categories": [
+				"Paul Bril",
+				"17th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1601"
+		},
+		{
+			"seq": 15,
+			"stem": "Michal Plonski - Beggar on crutches 24 MP Rembrandt-style etching (ca. 1805, Polona G.48331/I)",
+			"description_en": "Circa 1805 24.2-megapixel character etching of a bearded beggar on crutches by Polish-Dutch master etcher Michał Płoński (1778–1812); National Library of Poland.",
+			"categories": [
+				"Michał Płoński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1805"
+		},
+		{
+			"seq": 16,
+			"stem": "Aegidius Sadeler after Bartholomaeus Spranger - Inscius non honorabitur Triumph of Wisdom 96 MP engraving (Prague ante 1629, Polona G.30983/WAF.236)",
+			"description_en": "Early 17th-century (before 1629) 95.9-megapixel allegorical copperplate engraving \"Inscius non honorabitur\" (Minerva / Triumph of Wisdom over Ignorance) by Aegidius Sadeler (1570–1629) after Bartholomaeus Spranger (1546–1611); National Library of Poland.",
+			"categories": [
+				"Aegidius Sadeler",
+				"Bartholomeus Spranger",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1600"
+		},
+		{
+			"seq": 17,
+			"stem": "Willem Hondius after Bartlomiej Strobel - Portrait of Grand Crown Chancellor Jerzy Ossolinski 42 MP engraving (Gdansk 1648, Polona G.1611/Sz.7)",
+			"description_en": "1648 41.6-megapixel Baroque copperplate portrait engraving of Grand Crown Chancellor of Poland Jerzy Ossoliński (1595–1650) by Willem Hondius (after 1597–1652) after Bartłomiej Strobel (1591–ca. 1650); National Library of Poland.",
+			"categories": [
+				"Willem Hondius",
+				"Jerzy Ossoliński",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1648"
+		},
+		{
+			"seq": 18,
+			"stem": "Michal Plonski - Head of a bearded old man etching (ca. 1802, Polona G.53060/I)",
+			"description_en": "Circa 1802 7.0-megapixel Rembrandt-inspired character study etching of a bearded old man by Michał Płoński (1778–1812); National Library of Poland.",
+			"categories": [
+				"Michał Płoński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1802"
+		},
+		{
+			"seq": 19,
+			"stem": "Jeremiasz Falck after Daniel Schultz - Portrait of Achacy Przylecki Castellan of Oswiecim 94 MP engraving (Gdansk 1652, Polona G.33635/WAF.610)",
+			"description_en": "1652 Gdańsk 93.7-megapixel Baroque copperplate portrait engraving of Achacy Przyłęcki, Castellan of Oświęcim, by Jeremiasz Falck (ca. 1610–1677) after Daniel Schultz (ca. 1615–1683), published by Jerzy Förster; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 20,
+			"stem": "C. Angerer and Goschl after Wolfgang Resch - 1521 Siege of Belgrade 90 MP archival photograph (Vienna 1870-1880, Polona F.118753/AFF.IV-40)",
+			"description_en": "1870–1880 Vienna 90.2-megapixel archival photographic reproduction by C. Angerer & Göschl of a drawing after Wolfgang Resch's 1522 woodcut depicting the 1521 Ottoman Siege of Belgrade; National Library of Poland.",
+			"categories": [
+				"Siege of Belgrade (1521)",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"author_override": "C. Angerer & Göschl (after 1522 woodcut by Wolfgang Resch)",
+			"date_override": "1870–1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Edizioni Brogi - Farnese Antinous sculpture at Naples National Archaeological Museum 68 MP albumen photograph (Florence ca. 1885, Polona F.35943/IVA)",
+			"description_en": "Circa 1885 68.0-megapixel archival albumen photograph by Edizioni Brogi Firenze depicting the classical Roman marble statue of Antinous in the National Archaeological Museum of Naples; National Library of Poland.",
+			"categories": [
+				"Giacomo Brogi",
+				"Historical images of the Antinous Farnese (Naples)",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Edizioni Brogi Firenze",
+			"date_override": "ca. 1885",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Fratelli Alinari - Loggia dei Lanzi in Florence stereoscopic albumen photograph (Florence ca. 1870, Polona F.80805/G)",
+			"description_en": "Circa 1870 Florence 9.1-megapixel archival yellow-mount stereoscopic albumen photograph of the Loggia dei Lanzi on Piazza della Signoria by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Loggia dei Lanzi",
+				"Stereo cards",
+				"Albumen prints",
+				"1870s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Uffizi Gallery The Visitation by Mariotto Albertinelli 57 MP albumen photograph (Florence ca. 1880, Polona F.12417/IV)",
+			"description_en": "Circa 1880 Florence 57.0-megapixel archival albumen photograph by Fratelli Alinari documenting Mariotto Albertinelli's 1503 painting \"The Visitation\" in the Uffizi Gallery; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Fratelli Alinari - Uffizi Gallery Niobe and her youngest daughter sculpture 58 MP albumen photograph (Florence ca. 1880, Polona F.12462/IV)",
+			"description_en": "Circa 1880 Florence 57.6-megapixel archival albumen photograph by Fratelli Alinari depicting the classical marble sculpture \"Niobe protecting her youngest daughter\" in the Uffizi Gallery; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Uffizi Gallery Prophet Isaiah by Fra Bartolommeo 58 MP albumen photograph (Florence ca. 1880, Polona F.12422/IV)",
+			"description_en": "Circa 1880 Florence 57.6-megapixel archival albumen photograph by Fratelli Alinari documenting Fra Bartolommeo's \"Prophet Isaiah\" in the Uffizi Gallery; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Fratelli Alinari - Uffizi Gallery Miracle of Saint Zenobius by Ridolfo Ghirlandaio 58 MP albumen photograph (Florence ca. 1880, Polona F.12487/IV)",
+			"description_en": "Circa 1880 Florence 57.6-megapixel archival albumen photograph by Fratelli Alinari documenting Ridolfo Ghirlandaio's \"Miracle of Saint Zenobius\" in the Uffizi Gallery; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 2 No. 29 Dobrski and Troszel double portrait front page (Warsaw S. Lewental 17 January 1866, Polona P.35004 A)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 2, No. 29 (17 January 1866), featuring twin woodcut portraits of Warsaw opera stars Julian Dobrski and Wilhelm Troszel, published by Salomon Lewental (1839–1902); 13.8-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"Julian Dobrski",
+				"1866 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1866-01-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 14 No. 349 parish church woodcut front page (Warsaw S. Lewental 7 March 1872, Polona mf.)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 14, No. 349 (7 March 1872), featuring a parish church woodcut, published in Warsaw by Salomon Lewental (1839–1902); 22.4-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"National Library of Poland"
+			],
+			"date_override": "1872-03-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy Vol. 6 No. 145 illustrated weekly front page (Warsaw S. Lewental 9 April 1868, Polona mf.)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 6, No. 145 (9 April 1868), featuring a woodcut illustration of ruined columns, published in Warsaw by Salomon Lewental (1839–1902); 21.7-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1868-04-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 17 No. 434 illustrated portrait front page (Warsaw S. Lewental 23 October 1873, Polona mf.)",
+			"description_en": "Front page of the Polish illustrated weekly \"Kłosy\", Vol. 17, No. 434 (23 October 1873), featuring a framed woodcut portrait, published in Warsaw by Salomon Lewental (1839–1902); 21.5-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1873-10-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Antoni Katski - Ne m'oubliez pas Romance sans paroles Op. 152 floral title page (Warsaw R. Friedlein 1852-1859, Polona Mus.III.69.255 Cim.)",
+			"description_en": "1852–1859 Warsaw 13.1-megapixel ornate floral lithographed sheet music title page of \"Ne m'oubliez pas : Romance sans paroles pour le piano, op. 152\" by Antoni Kątski (1817–1899), dedicated to Prince Casimir Lubomirski and published by Rudolf Friedlein; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852–1859"
+		},
+		{
+			"seq": 33,
+			"stem": "Antoni Katski - Mazurka Op. 180 piano score opening page (Moscow A. Gutheil ca. 1870, Polona Mus.III.67.857)",
+			"description_en": "Circa 1870 Moscow 13.0-megapixel engraved opening piano score page of \"Mazurka, op. 180\" by Polish pianist-composer Antoni Kątski (Antoine de Kontski, 1817–1899), published by A. Gutheil; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Antoni Katski - Souvenir de Cracovie improvisation sur les Krakowiak nationaux 28 MP title page (Krakow J. Wildt ca. 1870, Polona Mus.III.154.368)",
+			"description_en": "Circa 1870 Kraków 28.3-megapixel ornate lithographed sheet music title page of \"Souvenir de Cracovie : improvisation sur les Krakowiak nationaux pour le piano\" by Antoni Kątski (1817–1899), published by J. Wildt; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Antoni Katski - L'inconstante grande valse brillante Op. 190 30 MP title page (Berlin and Posen Bote und Bock ca. 1860, Polona Mus.III.154.367)",
+			"description_en": "Circa 1860 Berlin and Poznań 29.5-megapixel lithographed sheet music title page of \"L'inconstante : grande valse brillante pour le piano, op. 190\" by Antoni Kątski (1817–1899), published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 36,
+			"stem": "Antoni Katski - Le crepuscule meditation pour piano Op. 108 21 MP title page (Leipzig F. Hofmeister 1851, Polona Mus.III.128.886 Cim.)",
+			"description_en": "1851 Leipzig 21.2-megapixel sheet music title page of \"Le crépuscule : méditation pour piano, op. 108\" by Antoni Kątski (1817–1899), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1851"
+		},
+		{
+			"seq": 37,
+			"stem": "Antoni Katski - Le Reveil du lion Caprice heroique piano score opening page (Berlin and Poznan Bote und Bock ca. 1870, Polona BJ Muz. 13609 III)",
+			"description_en": "Circa 1870 Berlin and Poznań 12.2-megapixel engraved opening piano score page of \"Le Réveil du lion : caprice héroïque\" by Antoni Kątski (1817–1899), published by Bote & Bock; Jagiellonian Library.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
