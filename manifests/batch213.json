@@ -1,0 +1,309 @@
+{
+	"batch": 213,
+	"summary_title": "Add Polona Batch 213 manifest and receipts",
+	"summary_body": "Adds 25 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1502-1508 early prints (1502 Nuremberg Konrad Celtis Quatuor libri amorum with Albrecht Durer woodcut title page, 1506 Nuremberg Sodalitas Celtica Ulrich Pinder Epiphanie medicorum medical treatise, 1508 Speyer Francesco Filelfo Convivia), five 20-177 MP 17th-18th-century maps (177 MP 1729 Johann Christoph Homann Landgraviate of Thuringia, 174 MP 1658-1672 Joan Blaeu & Jerzy Freudenhamer Poznan Voivodeship, 43 MP 1783 Johann Michael Probst Poland-Lithuania, 40 MP 1729 Cluver Southern Italy, 20 MP 1679 Johann Georg Bodenehr Swabia engraved title page), seven 8-36 MP Baroque & Enlightenment engravings (two 32 MP Johann Elias Ridinger forest wildlife plates — Resting Deer & Wild Boars, 36 MP duelists after Jacques Callot Les Gobbi, four Daniel Chodowiecki literary illustrations), four 1860-1874 Tygodnik Illustrowany issues, and six 1870-1880 Stanislaw Moniuszko scores (incl. 34 MP Polonez Ci-Panie from Verbum nobile, Paria, Tren dziesiaty after Jan Kochanowski, Siodmy Spiewnik Domowy).",
+	"creator_death_years": {
+		"Celtis, Konrad (1459-1508)": 1508,
+		"Pinder, Ulrich (?-1510) Autor": 1519,
+		"Filelfo, Francesco (1398-1481) Autor": 1481,
+		"Probst, Johann Michael (1757-1809)": 1809,
+		"Homann, Johann Baptista (1664-1724)": 1724,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Konrad Celtis and Albrecht Durer - Quatuor libri amorum woodcut title page spread (Nuremberg Sodalitas Celtica 1502, Polona SD XVI.Qu.771)",
+			"description_en": "1502 Nuremberg 12.4-megapixel Renaissance title page spread with allegorical woodcut of the four quarters of Germany designed by Albrecht Dürer (1471-1528) for \"Quatuor libri amorum\" by German humanist poet laureate Conrad Celtis (1459-1508), printed under privilege of Sodalitas Celtica; National Library of Poland.",
+			"categories": [
+				"Conrad Celtis",
+				"Woodcuts by Albrecht Dürer",
+				"1502 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1502"
+		},
+		{
+			"seq": 4,
+			"stem": "Ulrich Pinder - Epiphanie medicorum uroscopy medical treatise title page (Nuremberg Sodalitas Celtica 1506, Polona SD Inc.Qu.260 adl.)",
+			"description_en": "1506 Nuremberg 10.2-megapixel Renaissance medical title page of \"Epiphanie medicorum\" (a celebrated uroscopy and medical diagnosis compendium) by Nuremberg city physician Ulrich Pinder (d. 1519), printed at his press (Sodalitas Celtica); National Library of Poland.",
+			"categories": [
+				"1506 books",
+				"Latin-language books",
+				"Books from Germany",
+				"Books about medicine",
+				"National Library of Poland"
+			],
+			"date_override": "1506"
+		},
+		{
+			"seq": 5,
+			"stem": "Francesco Filelfo - Conviviorum libri duo Renaissance title page (Speyer Konrad Hist 1508, Polona SD XVI.Qu.2666 adl.)",
+			"description_en": "1508 Speyer 8.0-megapixel Renaissance title page of \"Conviviorum libri duo\" by Italian humanist Francesco Filelfo (1398-1481) with additions by Jodocus Gallus and Leonardo Giustiniani, printed by Konrad Hist; National Library of Poland.",
+			"categories": [
+				"Francesco Filelfo",
+				"1508 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1508"
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Georg Bodenehr - Geographica Provinciarum Sueviae descriptio 20 MP engraved title page (Augsburg 1679, Polona ZZK 0.1)",
+			"description_en": "1679 Augsburg 20.1-megapixel Baroque engraved allegorical title page of \"Geographica Provinciarum Sueviae descriptio: Schwaben in LVI übereintreffenden Tabellen vorgestellet\" published by Johann Georg Bodenehr (1631-1704); National Library of Poland.",
+			"categories": [
+				"Swabia",
+				"1679 books",
+				"National Library of Poland"
+			],
+			"date_override": "1679",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Jerzy Freudenhamer and Joan Blaeu - Palatinatus Posnaniensis Poznan Voivodeship 174 MP map (Amsterdam 1658-1672, Polona ZZK 54 567 A)",
+			"description_en": "1658-1672 Amsterdam 174.1-megapixel hand-colored Dutch Golden Age copperplate map \"Palatinatus Posnaniensis, in Maiori Polonia primarii nova delineatio\" (Poznań Voivodeship in Greater Poland) surveyed by physician and cartographer Jerzy Freudenhamer (Georgius Freudenhammer), engraved by Gerard Coeck and published by Joan Blaeu (1596-1673); National Library of Poland.",
+			"categories": [
+				"Joan Blaeu",
+				"Old maps of Greater Poland",
+				"1660s maps",
+				"National Library of Poland"
+			],
+			"author_override": "Jerzy Freudenhamer (17th century); Joan Blaeu (1596–1673)",
+			"date_override": "1658–1672",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Johann Michael Probst - Regnum Poloniae et Magnum Ducatum Lithuaniae 43 MP hand-colored map (Augsburg 1783, Polona ZZK 28 619)",
+			"description_en": "1783 Augsburg 43.3-megapixel hand-colored copperplate map \"Mappa geographica ex novissimis observationibus repraesentans Regnum Poloniae et Magnum Ducatum Lithuaniae\" published by Johann Michael Probst (1757-1809) and engraved by Johann Georg Probst (1759-1809); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"1783 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 10,
+			"stem": "Johann Christoph Homann - Landgraviatus Thuringiae Tabula Generalis 177 MP hand-colored map (Nuremberg 1729, Polona ZZK 26 869)",
+			"description_en": "1729 Nuremberg 176.9-megapixel hand-colored copperplate map \"Landgraviatus Thuringiae Tabula Generalis in suos Principatus et Status accurate divisa\" by Johann Baptist Homann (1664-1724) and Johann Christoph Homann (1703-1730); National Library of Poland.",
+			"categories": [
+				"Johann Baptist Homann",
+				"Old maps of Thuringia",
+				"1729 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1729"
+		},
+		{
+			"seq": 11,
+			"stem": "Philipp Cluver and Pieter de Coup - Campaniae Samnii Apuliae Lucaniae Brutiorum 40 MP map (Amsterdam 1729, Polona ZZK 22 821)",
+			"description_en": "1729 Amsterdam 39.8-megapixel copperplate historical map \"Campaniae, Samnii, Apuliae, Lucaniae, Brutiorum vetus et nova descriptio\" (Southern Italy in Antiquity) by Philipp Clüver (1580-1622), published by Pieter de Coup (1684-1731); National Library of Poland.",
+			"categories": [
+				"Philipp Clüver",
+				"Old maps of Italy",
+				"1729 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1729",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Elias Ridinger - Resting hind with fawn and pricket 32 MP wildlife engraving (Augsburg ante 1767, Polona G.32543)",
+			"description_en": "Pre-1767 Augsburg 32.0-megapixel Baroque copperplate wildlife engraving \"Ein Stück Wild in der Ruhe mit einem Hirschkalb und Speiser\" (Resting red deer hind with fawn and yearling stag) by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Red deer in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration 10 to Bretzner comedy Liebe nach der Mode etching (1784, Polona G.1111)",
+			"description_en": "1784 9.3-megapixel copperplate etching (Act 5, Scene 10, \"Dasmal bin ich gottlob gerettet!\") illustrating Christoph Friedrich Bretzner's comedy \"Liebe nach der Mode\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration 3 to Bretzner comedy Liebe nach der Mode etching (1784, Polona G.1102)",
+			"description_en": "1784 9.1-megapixel copperplate etching (No. 3, \"Noch Jungfer?\") illustrating Christoph Friedrich Bretzner's comedy \"Liebe nach der Mode\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 16,
+			"stem": "Johann Elias Ridinger - Wild boars resting in a forest 32 MP wildlife engraving (Augsburg ante 1767, Polona G.32545)",
+			"description_en": "Pre-1767 Augsburg 32.3-megapixel Baroque copperplate wildlife engraving depicting wild boars resting beneath forest trees, by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Sus scrofa (illustrations)",
+				"National Library of Poland"
+			],
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 17,
+			"stem": "After Jacques Callot - Two dueling figures from Varie Figure Gobbi plates 11 and 8 36 MP etching (Polona G.2503)",
+			"description_en": "17th-century (after 1625) 35.8-megapixel copperplate etching copying two comic sword-dueling figures (Nos. 11 and 8) from Jacques Callot's series \"Varie Figure Gobbi\" (1592-1635); National Library of Poland.",
+			"categories": [
+				"Varie figure gobbi di Jacopo Callot",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (17th century) after Jacques Callot (1592–1635)",
+			"date_override": "after 1625",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Elle nous quitte etching (1787, Polona G.1157)",
+			"description_en": "1787 10.8-megapixel copperplate etching (\"Elle nous quitte...\") illustrating Fanny Burney's novel \"Cecilia\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration 4 to Fanny Burney Cecilia tea scene etching (1787, Polona G.1389)",
+			"description_en": "1787 8.0-megapixel copperplate etching (No. 4, \"Je fais le thé aussi bien que qui que ce soit\") illustrating Fanny Burney's novel \"Cecilia\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 20,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 179 28 February 1863 Jozef Korzeniowski front page (Warsaw 1863, Polona mf. 32991)",
+			"description_en": "28 February 1863 Warsaw 14.2-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 7, No. 179), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1863-02-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 14 No. 340 4 July 1874 front page (Warsaw Jozef Unger 1874, Polona mf. 32479)",
+			"description_en": "4 July 1874 Warsaw 18.2-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 14, No. 340), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1874 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1874-07-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Tygodnik Illustrowany Vol. 1 No. 35 26 May 1860 front page (Warsaw Jozef Unger 1860, Polona mf. 32894)",
+			"description_en": "26 May 1860 Warsaw 17.8-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 1, No. 35), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1860 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1860-05-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 4 No. 104 25 December 1869 front page (Warsaw Jozef Unger 1869, Polona mf. 33064)",
+			"description_en": "25 December 1869 Warsaw 18.2-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 4, No. 104), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1869-12-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Stanislaw Moniuszko - Paria Opera No. 9 Arioso Akebara title page (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.90.827)",
+			"description_en": "Ca. 1880 Warsaw 13.4-megapixel title page of \"Paria: Opera w trzech aktach, No. 9 Arioso Akebara\" by Stanisław Moniuszko (1819-1872) with libretto by Jan Chęciński (1826-1874), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Stanislaw Moniuszko - Siodmy Spiewnik Domowy Niepewnosc title page (Warsaw Adolf Kowalski ca. 1876, Polona BJ Muz. 10107 III 9)",
+			"description_en": "Ca. 1876 Warsaw 15.9-megapixel title page of \"Siódmy Śpiewnik Domowy\" (containing \"Niepewność\" on words by Adam Mickiewicz) by Stanisław Moniuszko (1819-1872), published by Księgarnia Adolfa Kowalskiego; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1876"
+		},
+		{
+			"seq": 26,
+			"stem": "Stanislaw Moniuszko - Krasna gora words by Edward Zeligowski score page (Warsaw ca. 1876, Polona BJ Muz. 10107 III 1)",
+			"description_en": "Ca. 1876 Warsaw 12.3-megapixel engraved song score page of \"Kraśna góra\" by Stanisław Moniuszko (1819-1872) on words by Edward Żeligowski (1820-1864); Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1876"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanislaw Moniuszko - Tren dziesiaty words by Jan Kochanowski score page (Warsaw ca. 1880, Polona BJ Muz. 8041 III 1)",
+			"description_en": "Ca. 1880 Warsaw 13.8-megapixel engraved song score page of \"Tren dziesiąty\" (Lament X) by Stanisław Moniuszko (1819-1872) setting Renaissance poet Jan Kochanowski's (1530-1584) poem, published by Gebethner & Wolff; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Jan Kochanowski",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanislaw Moniuszko - Entuzijasta words by Jan Prusinowski score page (Vilnius Zawadzki ca. 1880, Polona Mus.III.82.514)",
+			"description_en": "Ca. 1880 Vilnius (Wilno) 13.2-megapixel engraved song score page of \"Entuzijasta\" by Stanisław Moniuszko (1819-1872) on words by Jan Prusinowski (1818-1892), published by Józef Zawadzki; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanislaw Moniuszko - Ci-Panie Polonez z opery Verbum nobile 34 MP illustrated title page (Warsaw Sennewald ca. 1870, Polona Mus.III.127.441)",
+			"description_en": "Ca. 1870 Warsaw 34.4-megapixel lithographed ornamental title page of \"Ci-Panie: Polonez z opery Verbum nobile, Oracya Pana Marcina\" arranged for piano by Stanisław Moniuszko (1819-1872), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
