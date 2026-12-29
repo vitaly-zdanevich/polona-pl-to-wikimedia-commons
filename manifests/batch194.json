@@ -1,0 +1,383 @@
+{
+	"batch": 194,
+	"summary_title": "Add Polona Batch 194 manifest and receipts",
+	"summary_body": "Adds 30 curated full-resolution public-domain scans from Polona.pl: two 15th/16th-century Polish monuments (1514 Krakow Ungler & Lern Jan z Glogowa Tractatus preclarissimus in iudiciis astrorum with royal Poland-Lithuania-Krakow heraldic woodcut, and a 15th-century rubricated manuscript of Archbishop Mikolaj Traba's 1420 Statuta synodalia provinciae Gnesnensis), seven 21-176 MP historic maps highlighted by 176 MP 1855 Friedrich Handtke Karte vom Kaukasus, 164 MP 1679 Paris Nicolas Sanson Orbis Vetus double-hemisphere world map (2.4x higher res than Gallica copies), 142 MP ca. 1850 Flemming Russian Baltic Provinces, 140 MP 1820 Warsaw Louis Letronne Plan ogolny Warszawy, 99 MP ca. 1850 Berlin Hermes Special-Karte of Crimea, 86 MP 1858 Juliusz Kolberg Kingdom of Poland, and 1865 Gotha Justus Perthes Theodor Menke Orbis antiqui descriptio, six 1782-1831 engravings (51 MP Antoni Oleszczynski Petrus Duninus with red vignette and five Daniel Chodowiecki plates), six verso-verified 1856-1865 Karol Beyer photographs highlighted by 83 MP & 81 MP Plates 6 & 16 of the 1856 Warsaw Exhibition of Antiquities and January Uprising commander Leopold Plucinski, two 1863-1880 Wikidata-linked Wedrowiec issues, and seven 1826-1870 scores (1826 Jozef Elsner Requiem for Tsar Alexander I, 1833 Paris Wojciech Sowinski Chants de la revolution polonaise, four Gaetano Donizetti Warsaw/Vienna cavatinas, and Vincenzo Bellini La Sonnambula overture p1).",
+	"creator_death_years": {
+		"Jan z Głogowa (1445-1507)": 1507,
+		"Menke, Theodor (1819-1892)": 1892,
+		"Handtke, Friedrich H. (1815-1879) Autor": 1879,
+		"Sanson, Nicolas (1600-1667) Autor": 1667,
+		"Kolberg, Juliusz (1776-1831) Autor": 1831,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Oleszczyński, Antoni (1794-1879). Rytownik": 1879,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Bellini, Vincenzo (1801-1835). Kompozytor": 1835,
+		"Sowiński, Wojciech (1805-1880)": 1880,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Elsner, Józef (1769-1854)": 1854
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan z Glogowa - Tractatus preclarissimus in iudiciis astrorum heraldic woodcut title page (Krakow Ungler and Lern 1514, Polona SD XVI.Qu.1485)",
+			"description_en": "1514 Kraków 11.6-megapixel Renaissance title page with woodcut coats of arms of Poland, Lithuania, and Kraków of \"Tractatus preclarissimus in iudiciis astrorum de mutationibus aeris\" by Polish astronomer and philosopher Jan z Głogowa (1445–1507), printed by Florian Ungler and Wolfgang Lern on 26 January 1514; National Library of Poland.",
+			"categories": [
+				"Jan of Głogów",
+				"16th-century books",
+				"1514 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1514-01-26"
+		},
+		{
+			"seq": 2,
+			"stem": "Statuta synodalia provinciae Gnesnensis archiepiscopi Nicolai Traba 15th-century Latin manuscript (Polona Rps 12599 III)",
+			"description_en": "15th-century (ca. 1401–1500) 16.9-megapixel rubricated two-column Latin manuscript leaf of the 1420 synodal statutes of Archbishop Mikołaj Trąba of Gniezno (\"Statuta synodalia provinciae Gnesnensis archiepiscopi Nicolai Trąba anno 1420\"), formerly in the Baworowski Library in Lviv; National Library of Poland.",
+			"categories": [
+				"15th-century manuscripts",
+				"Latin-language manuscripts",
+				"National Library of Poland"
+			],
+			"date_override": "15th century",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Louis Rene Letronne - Plan ogolny Warszawy 140 MP lithographed city map (Warsaw 1820, Polona ZZK 1 054)",
+			"description_en": "1820 Warsaw 140.4-megapixel lithographed general city map \"Plan ogólny Warszawy\" printed at the lithographic workshop of Louis René Letronne (1790–1842); National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1820 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Lith. Louis René Letronne (1790–1842)",
+			"date_override": "1820",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Karte der Russischen Ostsee-Provinzen 142 MP hand-colored Baltic map (Glogau C. Flemming ca. 1850, Polona ZZK 23 905)",
+			"description_en": "Circa 1850 Glogau (Głogów) 142.2-megapixel hand-colored lithographed map \"Karte der Russischen Ostsee-Provinzen\" covering Estonia, Livonia, and Courland, published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"Old maps of Livonia",
+				"Old maps of Estonia",
+				"Old maps of Latvia",
+				"1850s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Theodor Menke - Orbis antiqui descriptio school atlas title page (Gotha Justus Perthes 1865, Polona Lublin A.48)",
+			"description_en": "1865 Gotha 20.9-megapixel title and index page of the historical school atlas \"Orbis antiqui descriptio : in usum scholarum\" by German cartographer Theodor Menke (1819–1892), published by Justus Perthes; Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"Justus Perthes",
+				"1865 books",
+				"Latin-language books"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 7,
+			"stem": "Hermes Special-Karte der Halbinsel Taurien oder Krym 99 MP hand-colored Crimea map (Berlin ca. 1850, Polona ZZK 641)",
+			"description_en": "Circa 1850 Berlin 99.4-megapixel hand-colored lithographed map \"Hermes Special-Karte der Halbinsel Taurien oder Krym\" depicting the Crimean Peninsula, printed and published by Wilhelm Hermes; National Library of Poland.",
+			"categories": [
+				"Old maps of Crimea",
+				"1850s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke - Karte vom Kaukasus 176 MP hand-colored Caucasus map (Glogau C. Flemming 1855, Polona ZZK 693)",
+			"description_en": "1855 Glogau (Głogów) 175.5-megapixel hand-colored lithographed map \"Karte vom Kaukasus : nach der russischen General-Stabs-Karte\" by German cartographer Friedrich H. Handtke (1815–1879), published by Carl Flemming during the Crimean War; National Library of Poland.",
+			"categories": [
+				"Old maps of the Caucasus",
+				"1855 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 9,
+			"stem": "Nicolas Sanson - Orbis Vetus double-hemisphere ancient world 164 MP map (Paris 1679, Polona ZZK 7 340)",
+			"description_en": "1679 Paris 164.0-megapixel hand-colored copperplate double-hemisphere map of the ancient world \"Orbis Vetus, et Orbis Veteris Utraque Continens\" by French royal cartographer Nicolas Sanson (1600–1667), published by Guillaume Sanson (1633–1703) and engraved by Jean Somer Pruthenus; National Library of Poland.",
+			"categories": [
+				"Old maps of the world",
+				"1679 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1679"
+		},
+		{
+			"seq": 10,
+			"stem": "Juliusz Kolberg - Mappa Krolestwa Polskiego 1858 86 MP title sheet (Warsaw J. G. Arnhold 1858, Polona Lublin 26/II)",
+			"description_en": "1858 Warsaw 85.9-megapixel engraved title sheet of \"Mappa Królestwa Polskiego : wraz z częścią pogranicznych państw\" by Polish cartographer Juliusz Kolberg (1776–1831), published by Jan Arnhold; Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"Old maps of Poland",
+				"1858 maps"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 11,
+			"stem": "Daniel Chodowiecki - Liebe nach der Mode comedy illustration Mit 28 kommen wir nicht fort etching (1784, Polona G.1103/Sz.)",
+			"description_en": "1784 9.1-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Christoph Friedrich Bretzner's comedy \"Liebe nach der Mode\" (\"Mit 28 kommen wir nicht fort\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1784 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Virgils Aeneis travestirt von Blumauer Aeneas fleeing Troy 23 MP etching (1789, Polona G.1059/Sz.)",
+			"description_en": "1789 23.2-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Aloys Blumauer's \"Virgils Aeneis travestirt\" (\"Nun, Vater, reitet zu! Gieb her die Hand Askan, und du, Kreusa\"); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1789 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 15,
+			"stem": "Antoni Oleszczynski - Petrus Duninus Pierre Dunin de Skrzynno 51 MP historiated engraving (Paris ca. 1831, Polona G.50001/II)",
+			"description_en": "Circa 1831 Paris 51.1-megapixel decorative engraving with historiated initial and red vignette \"Petrus Duninus : Pierre Dunin de Skrzynno et Xionz\" (Piotr Włostowic) by Polish engraver Antoni Oleszczyński (1794–1879), printed by Dien; National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1831"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Virgils Aeneis travestirt von Blumauer Plate 4 Da ist er 23 MP etching (1789, Polona G.1057/Sz.)",
+			"description_en": "1789 23.1-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 4 (\"Da ist er!\") of Aloys Blumauer's \"Virgils Aeneis travestirt\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1789 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Peregrine Pickle by Tobias Smollett Plate 3 etching (1785, Polona G.1090/Sz.)",
+			"description_en": "1785 3.6-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 3 (\"Haben Sie nicht? oder fühlen Sie nicht\") of Tobias Smollett's novel \"The Adventures of Peregrine Pickle\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1785 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Centi-Folium Stultorum Plate 9 Credit-Narr etching (1782, Polona G.1349/Sz.)",
+			"description_en": "1782 9.7-megapixel etching by Daniel Chodowiecki (1726–1801) illustrating Plate 9 (\"Credit-Narr / Folie de faire Crédit\") of Abraham a Sancta Clara's \"Centi-Folium Stultorum\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"1782 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 19,
+			"stem": "Karol Beyer - Carte-de-visite oval portrait of unidentified young man (Warsaw ca. 1865, Polona F.2671/W)",
+			"description_en": "Circa 1865 Warsaw 4.1-megapixel studio carte-de-visite albumen oval portrait of an unidentified young man by Karol Beyer (1818–1877), confirmed by red studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 20,
+			"stem": "Karol Beyer - Carte-de-visite portrait of January Uprising cavalry commander Leopold Plucinski (Warsaw 1863, Polona F.2662)",
+			"description_en": "1863 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Leopold Pluciński (cavalry detachment commander in the Płock region during the 1863 January Uprising) with dog by Karol Beyer (1818–1877), confirmed by studio backmark and period inscription on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"January Uprising",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Beyer - Carte-de-visite portrait of Professor Krasinski (Warsaw 1860-1863, Polona F.40769/W)",
+			"description_en": "1860–1863 Warsaw 3.5-megapixel studio carte-de-visite albumen portrait inscribed \"Profesor Krasiński\" by Karol Beyer (1818–1877), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1860–1863"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Carte-de-visite seated portrait of Bobr (Warsaw ca. 1860, Polona F.14775/I)",
+			"description_en": "Circa 1860 Warsaw 3.3-megapixel studio carte-de-visite albumen seated portrait inscribed \"Bóbr\" by Karol Beyer (1818–1877), confirmed by French-language studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - 1856 Warsaw Exhibition of Antiquities Plate 6 historic firearms 83 MP photograph (Warsaw 1856, Polona F.120106/IV A)",
+			"description_en": "1856 Warsaw 83.2-megapixel large-format archival photograph (Plate 6) documenting historic decorated firearms at the landmark 1856 Exhibition of Antiquities and Art Objects in Warsaw by pioneer Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1856 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - 1856 Warsaw Exhibition of Antiquities Plate 16 decorative battle platter 81 MP photograph (Warsaw 1856, Polona F.120110/IV A)",
+			"description_en": "1856 Warsaw 81.4-megapixel large-format archival photograph (Plate 16) documenting an ornate relief battle-scene decorative dish at the 1856 Exhibition of Antiquities and Art Objects in Warsaw by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1856 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 26,
+			"stem": "Wedrowiec Series 3 Vol. 8 No. 198 illustrated weekly front page (Warsaw Jozef Unger 14 October 1880, Polona mf. 31324)",
+			"description_en": "Front page of the Polish illustrated weekly \"Wędrowiec\", Series 3, Vol. 8, No. 198 (14 October 1880), featuring an illustrated popular-physics article \"Fizyka bez przyrządów\", published in Warsaw; 5.9-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1880 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1880-10-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Wedrowiec Series 1 Vol. 1 No. 7 illustrated weekly front page (Warsaw Jozef Unger 19 February 1863, Polona mf. 31285)",
+			"description_en": "Front page of the Polish illustrated weekly \"Wędrowiec\", Series 1, Vol. 1, No. 7 (19 February 1863), featuring a woodcut illustration for \"Trzechletnia niewola u Patagonów\", published in Warsaw by Józef Unger (1817–1874); 5.1-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1863 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1863-02-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Vincenzo Bellini - La Sonnambula overture piano score opening page (Braunschweig Henry Litolff ca. 1870, Polona Mus.III.95.987)",
+			"description_en": "Circa 1870 Braunschweig 13.5-megapixel engraved opening music page of the overture to Vincenzo Bellini's (1801–1835) opera \"La Sonnambula\" (Die Nachtwandlerin) for solo pianoforte, published by Henry Litolff's Verlag; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"La sonnambula",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Wojciech Sowinski - Chants de la revolution polonaise du 29 novembre 1830 title page (Paris ca. 1833, Polona BJ Muz. 7710 II)",
+			"description_en": "Circa 1833 Paris 10.4-megapixel lithographed title page of \"Chants de la révolution polonaise du 29 novembre 1830 : Polonais et Français : dédié aux Dames de Metz\" compiled and arranged by Wojciech Sowiński (Albert Sowiński, 1805–1880) with music including Karol Kurpiński and lyrics by Andrzej Słowaczyński and Louis Lemaître; Jagiellonian Library.",
+			"categories": [
+				"Wojciech Sowiński",
+				"November Uprising",
+				"Sheet music",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1833"
+		},
+		{
+			"seq": 30,
+			"stem": "Gaetano Donizetti - Cavatina Jak on spi blogo Polish vocal piano score (Warsaw Gebethner i Wolff ca. 1865, Polona Mus.III.113.590)",
+			"description_en": "Circa 1865 Warsaw 21.5-megapixel engraved vocal-piano first music page of \"Cavatina : Jak on śpi błogo\" by Italian opera composer Gaetano Donizetti (1797–1848), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Gaetano Donizetti - Cavatina Juz wiec skonal syn moj drogi 29 MP vocal piano score (Warsaw Gebethner i Wolff ca. 1860, Polona Mus.III.154.020)",
+			"description_en": "Circa 1860 Warsaw 28.5-megapixel engraved vocal-piano first music page of \"Cavatina : Już więc skonał syn mój drogi\" by Gaetano Donizetti (1797–1848), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Gaetano Donizetti - Cavatina Polish vocal piano score (Warsaw Gebethner i Wolff ca. 1860, Polona Mus.III.150.093)",
+			"description_en": "Circa 1860 Warsaw 19.5-megapixel engraved vocal-piano first music page of a Polish-text \"Cavatina\" by Gaetano Donizetti (1797–1848), published by Gebethner i Wolff; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Gaetano Donizetti - Linda di Chamounix Cavatine O Himmelslust 28 MP score (Vienna Ant. Diabelli 1843-1844, Polona Mus.II.22.519 Cim.)",
+			"description_en": "1843–1844 Vienna 27.9-megapixel engraved first music page of \"Cavatine aus dem Duett: O Himmelslust! nur du allein\" from Gaetano Donizetti's (1797–1848) opera \"Linda di Chamounix\", published by Anton Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Anton Diabelli",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843–1844"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Elsner - Requiem dedicated to Emperor Alexander I calligraphic title page (Warsaw A. Brzezina 1826, Polona BJ Muz. 1429 III)",
+			"description_en": "1826 Warsaw 13.3-megapixel calligraphic engraved title page of \"Requiem : musicis conceptum numeris ac Piissimis Votis dedicatum Manibus Maximi Imperatorum Alexandri I\" by Polish composer Józef Elsner (1769–1854), published by A. Brzezina i Kompania; Jagiellonian Library.",
+			"categories": [
+				"Józef Elsner",
+				"Sheet music",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1826"
+		}
+	]
+}
