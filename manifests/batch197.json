@@ -1,0 +1,485 @@
+{
+	"batch": 197,
+	"summary_title": "Add Polona Batch 197 manifest and receipts",
+	"summary_body": "Adds 36 curated full-resolution public-domain scans from Polona.pl: six 1487-1591 incunabula and Renaissance prints highlighted by 1591 Krakow Drukarnia Lazarzowa 23 MP Stanislaw Sokolowski Opera T. 1 with Crucifixion woodcut device (Franciscan Library), two Cologne Quentell Johannes Versor Summulae logicales incunabula (1487 illuminated-initial & 1489-1499 rubricated BJ), two Jan z Glogowa Exercitium editions (1500 Leipzig Stocker/Haller red-and-black incunabulum & 1517 Strasbourg Knobloch BJ), and 1508 Strasbourg Knobloch Mikolaj z Blonia Tractatus sacerdotalis (BJ), eight 48-174 MP historic European maps highlighted by 174 MP 1828 & 156 MP 1837 Paris postal maps of France, 171 MP 1811 Berlin Hundert Quadrat-Meilen um Berlin, 122 MP 1857 Vienna Jan Osiecki Polish-language railway map of Europe, 91 MP 1809 Prague Streit Kingdom of Westphalia, two 73 MP 1808 & 1820 London Charles Smith Russia in Europe maps, and 48 MP 1857 Warmbrunn (Cieplice Slaskie) spa map, five 1789-1850 prints highlighted by 94 MP 1836 Kajetan Kielisinski etching after Michal Plonski (BJ), 77 MP Antoni Oleszczynski framed Sigismund I medal, 69 MP 1830 Oleszczynski Albert Bobowski (Ali Ufki), and two Daniel Chodowiecki plates (24 MP Peter the Great & 1791 French Constitution), six verso-verified 1867-1880 Jan Mieczkowski Warsaw portraits (Archbishop Wincenty Popiel, ballet dancers Sabina Markowska & Maria Stefania Oliwinska, actor Jan Tatarkiewicz, four Plater-Zyberk children, child in carriage), four 1865-1888 Wikidata-linked Tygodnik Illustrowany issues, and seven 1805-1884 scores highlighted by 47 MP 1820 Warsaw Letronne Jozef Elsner Deux polonaises and 31 MP 1884 Echo Muzyczne i Teatralne cover for Gounod's Laudate Dominum.",
+	"creator_death_years": {
+		"Versor, Johann ( -około 1485)": 1485,
+		"Versor, Johannes (?-ca 1485) Autor": 1485,
+		"Jan z Głogowa (1445-1507)": 1507,
+		"Jan z Głogowa (1445-1507) Autor": 1507,
+		"Sokołowski, Stanisław (1537-1593) Autor": 1593,
+		"Streit, Friedrich Wilhelm (1772-1839)": 1839,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Elsner, Józef (1769-1854)": 1854,
+		"Gounod, Charles (1818-1893)": 1893
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johannes Versor - Dicta super septem tractatus Summularum Petri Hispani rubricated incunabulum (Cologne Heinrich Quentell 1489-1499, Polona BJ St. Dr. Inc. 199)",
+			"description_en": "1489–1499 Cologne 21.2-megapixel rubricated incunabulum opening leaf of \"Dicta super septem tractatus Summularum Petri Hispani\" by French scholastic philosopher Johannes Versor (d. ca. 1485), printed by Heinrich Quentell; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1489–1499"
+		},
+		{
+			"seq": 2,
+			"stem": "Johannes Versor - Dicta super septem tractatus Summularum Petri Hispani illuminated-initial incunabulum (Cologne Heinrich Quentell 1487, Polona SD Inc.F.1048 adl.)",
+			"description_en": "1487 Cologne 16.8-megapixel incunabulum leaf with red and blue painted initials and scholarly marginalia of \"Dicta super septem tractatus Summularum Petri Hispani\" by Johannes Versor (d. ca. 1485), printed by Heinrich Quentell; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1487"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan z Glogowa - Exercitium super omnes tractatus parvorum logicalium Petri Hispani 24 MP title page (Strasbourg Johann Knobloch 1517, Polona BJ St. Dr. Cim. 5228)",
+			"description_en": "1517 Strasbourg 23.9-megapixel Renaissance title page of \"Exercitium super omnes tractatus parvorum logicalium Petri Hispani\" by Polish philosopher and astronomer Jan z Głogowa (1445–1507), printed by Johann Knobloch; Jagiellonian Library.",
+			"categories": [
+				"Jan of Głogów",
+				"16th-century books",
+				"1517 books",
+				"Latin-language books",
+				"Books from France",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 5,
+			"stem": "Jan z Glogowa - Exercitium super omnes tractatus Parvorum logicalium red-and-black incunabulum title page (Leipzig Wolfgang Stockel for Jan Haller 1500, Polona SD Inc.Qu.169 adl.)",
+			"description_en": "1500 Leipzig 11.2-megapixel red-and-black incunabulum first-edition title page of \"Exercitium super omnes tractatus Parvorum logicalium Petri Hispani\" by Jan z Głogowa (1445–1507), printed by Wolfgang Stöckel for Kraków publisher Jan Haller; National Library of Poland.",
+			"categories": [
+				"Jan of Głogów",
+				"Incunabula",
+				"1500 books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1500"
+		},
+		{
+			"seq": 6,
+			"stem": "Mikolaj z Blonia - Tractatus sacerdotalis de sacramentis 20 MP title page (Strasbourg Johann Knobloch 1508, Polona BJ St. Dr. Cim. 5223)",
+			"description_en": "1508 Strasbourg 20.4-megapixel Renaissance title page of \"Tractatus sacerdotalis de sacramentis deque divinis officiis\" by Polish canonist Mikołaj z Błonia (fl. 1420s–1440s), printed by Johann Knobloch; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"1508 books",
+				"Latin-language books",
+				"Books from France",
+				"Biblioteka Jagiellońska"
+			],
+			"author_override": "Mikołaj z Błonia (fl. 1420s–1440s)",
+			"date_override": "1508",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Stanislaw Sokolowski - Opera Vol. 1 Renaissance title page with Crucifixion device (Krakow Drukarnia Lazarzowa 1591, Polona Franciscan 1591)",
+			"description_en": "1591 Kraków 23.3-megapixel Polish Renaissance title page with woodcut Crucifixion printer's device of \"Stanislai Socolovii Canonici Cracovien. Apud Stephanum I Poloniae Regem concionatoris Opera, T. 1\" by royal preacher and theologian Stanisław Sokołowski (1537–1593), printed at the Royal Architypography of Jan Januszowski (Drukarnia Łazarzowa); Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"16th-century books",
+				"1591 books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1591"
+		},
+		{
+			"seq": 8,
+			"stem": "Pierre Antoine Tardieu - Carte des routes de poste de France 156 MP engraved map (Paris 1837, Polona ZZK 3 236)",
+			"description_en": "1837 Paris 156.1-megapixel engraved postal road map \"Carte des routes de poste de France\" engraved by Pierre Antoine Tardieu (1784–1869) and J. M. Hacq; National Library of Poland.",
+			"categories": [
+				"Old maps of France",
+				"1837 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Pierre Antoine Tardieu (1784–1869); J. M. Hacq",
+			"date_override": "1837",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Jean Marie Vincent Audin and Edouard Hocquart - Nouvelle carte de France routiere et postale 174 MP map (Paris 1828, Polona ZZK 3 557)",
+			"description_en": "1828 Paris 174.2-megapixel engraved road and postal map \"Nouvelle carte de France routière et postale\" published by Jean Marie Vincent Audin (1793–1851) and engraved by Édouard Hocquart (1789–1870); National Library of Poland.",
+			"categories": [
+				"Old maps of France",
+				"1828 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Jean Marie Vincent Audin (1793–1851); engr. Édouard Hocquart (1789–1870)",
+			"date_override": "1828",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Hundert Quadrat-Meilen um Berlin 171 MP topographic map (Berlin August Rucker 1811, Polona ZZK 3 111)",
+			"description_en": "1811 Berlin 171.1-megapixel copperplate topographic map \"Hundert Quadrat-Meilen um Berlin : topographische Carte\" compiled by F. Schneider, engraved by Ludwig Schmidt (ca. 1771–1822), and published by August Rücker (1773–1837); National Library of Poland.",
+			"categories": [
+				"Old maps of Berlin",
+				"Old maps of Brandenburg",
+				"1811 maps",
+				"National Library of Poland"
+			],
+			"author_override": "F. Schneider; engr. Ludwig Schmidt (ca. 1771–1822); pub. August Rücker (1773–1837)",
+			"date_override": "1811",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Jan Osiecki - Mappa kolei zelaznych w Europie 122 MP railway map (Vienna A. Hartinger ante 1857, Polona ZZK 4 398)",
+			"description_en": "Before 1857 Vienna 122.4-megapixel lithographed Polish-language map \"Mappa kolei żelaznych w Europie : według najświeższych dat statystycznych\" depicting the European railway network, compiled by Jan Osiecki (1827–1901) and printed by Anton Hartinger; National Library of Poland.",
+			"categories": [
+				"Old maps of Europe",
+				"19th-century maps of Europe",
+				"1850s maps",
+				"National Library of Poland"
+			],
+			"author_override": "Jan Osiecki (1827–1901)",
+			"date_override": "ca. 1857",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Charles Smith - Russia in Europe 1820 73 MP hand-colored map (London C. Smith 1820, Polona ZZK 23 002)",
+			"description_en": "1820 London 73.2-megapixel hand-colored copperplate map \"Russia in Europe\" engraved by E. Jones and published by Charles Smith (fl. 1799–1852); National Library of Poland.",
+			"categories": [
+				"Old maps of Russia",
+				"1820 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Charles Smith (fl. 1799–1852); engr. E. Jones",
+			"date_override": "1820",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Charles Smith - Russia in Europe 1808 73 MP hand-colored map (London C. Smith 1808, Polona ZZK 22 803)",
+			"description_en": "1808 London 72.8-megapixel hand-colored copperplate map \"Russia in Europe\" engraved by E. Jones and published by Charles Smith (fl. 1799–1852); National Library of Poland.",
+			"categories": [
+				"Old maps of Russia",
+				"1808 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Charles Smith (fl. 1799–1852); engr. E. Jones",
+			"date_override": "1808",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Bormann - Charte von den Badern zu Warmbrunn und deren Umgebung 48 MP spa map (1857, Polona ZZK 5 131)",
+			"description_en": "1857 48.1-megapixel hand-colored map \"Charte von den Bädern zu Warmbrunn und deren Umgebung\" depicting the Silesian thermal spa town of Warmbrunn (Cieplice Śląskie-Zdrój, Jelenia Góra) by Bormann; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"Cieplice Śląskie-Zdrój",
+				"1857 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Bormann (fl. 1857)",
+			"date_override": "1857",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich Wilhelm Streit - Charte von dem Konigreiche Westphalen 91 MP map (Prague 1809, Polona ZZK 7 182)",
+			"description_en": "1809 Prague 90.7-megapixel hand-colored copperplate map \"Charte von dem Königreiche Westphalen : nach seinen dermaligen Bestandtheilen\" by German military cartographer Friedrich Wilhelm Streit (1772–1839), published by Diesbachische Buchhandlung; National Library of Poland.",
+			"categories": [
+				"Old maps of the Kingdom of Westphalia",
+				"Old maps of Germany",
+				"1809 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1809"
+		},
+		{
+			"seq": 16,
+			"stem": "Kajetan Kielisinski after Michal Plonski - Head of a bearded old man 94 MP etching (Medyka 1836, Polona BJ Graf. I. 8769)",
+			"description_en": "1836 Medyka 93.8-megapixel portrait study etching of a bearded old man by Polish graphic artist Kajetan Wincenty Kielisiński (1808–1849) after Michał Płoński (1778–1812); Jagiellonian Library.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczynski after Hans Schwarz - Framed portrait medal of King Sigismund I the Old 77 MP engraving (1825-1850, Polona G.654/Sz.)",
+			"description_en": "1825–1850 76.8-megapixel framed engraving \"Wizerunek Zygmunta I podług współczesnego medalu bronzowego z r. 1527\" by Antoni Oleszczyński (1794–1879) after Hans Schwarz (1492–1521); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Sigismund I of Poland",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1850"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Anecdoten Peter des Grossen XCIV Anecdote 24 MP etching (1789, Polona G.1050/Sz.)",
+			"description_en": "1789 24.3-megapixel etching \"XCIV Anecdote: Peter des Grossen Aufmunterung seiner Princessinnen Töchter zum Lernen\" (Peter the Great encouraging his princess daughters to study) by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Peter I of Russia",
+				"18th-century etchings",
+				"1789 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 21,
+			"stem": "Antoni Oleszczynski - Albert Bobowski Ali Beig Ottoman dragoman 69 MP engraving (1830, Polona G.9646/III)",
+			"description_en": "1830 69.1-megapixel engraved portrait with red calligraphic initial \"Albert Bobowski, Ali Beig, né à Léopol, mort à Constantinople\" depicting Polish-Ottoman scholar, musician, and dragoman Wojciech Bobowski (Ali Ufki, ca. 1610–1675) by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Ali Ufki",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Die neue Franzosische Constitution allegorical etching (Gottingen J. C. Dieterich 1791, Polona G.987)",
+			"description_en": "1791 Göttingen 6.0-megapixel allegorical etching \"Die neue Französische Constitution\" commemorating the French Constitution of 1791 by Daniel Chodowiecki (1726–1801), published by Johann Christian Dieterich; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"French Revolution",
+				"18th-century etchings",
+				"1791 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of unidentified child in wicker baby carriage (Warsaw 1876, Polona F.113806/AFF.II-154)",
+			"description_en": "1876 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of a small child seated in a wicker baby carriage by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Ludwika Maria Stanislaw and Kazimierz Plater-Zyberk (Warsaw ante 1878, Polona F.87231)",
+			"description_en": "Before 1878 Warsaw 6.0-megapixel studio carte-de-visite albumen group portrait of the four children of Tadeusz and Zofia Plater-Zyberk (Ludwika, Maria, Stanisław, and Kazimierz) by Jan Mieczkowski (1830–1889), confirmed by ornate gold-and-red studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1870s"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Carte-de-visite full-length portrait of Bishop Wincenty Teofil Popiel (Warsaw ca. 1870, Polona F.2288/W)",
+			"description_en": "Circa 1870 Warsaw 6.0-megapixel studio carte-de-visite albumen full-length portrait of Bishop (later Archbishop of Warsaw) Wincenty Teofil Popiel (1825–1912) by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Wincenty Teofil Popiel",
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Warsaw ballet dancer Sabina Markowska (Warsaw 1871, Polona F.563)",
+			"description_en": "Circa 1870–1871 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Warsaw ballet dancer Sabina Markowska by Jan Mieczkowski (1830–1889), inscribed \"Markowska. Danseuse du ballet à Varsovie 71\" on the backmarked verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Warsaw ballet dancer Maria Stefania Oliwinska (Warsaw 1867, Polona F.576)",
+			"description_en": "1867 Warsaw 6.0-megapixel studio carte-de-visite albumen portrait of Warsaw ballet dancer Maria Stefania Oliwińska by Jan Mieczkowski (1830–1889), inscribed \"Oliwińska. Danseuse du ballet à Varsovie 67\" on the backmarked verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 29,
+			"stem": "Jan Mieczkowski - Carte-de-visite oval portrait of actor Jan Tatarkiewicz (Warsaw ca. 1880, Polona F.428)",
+			"description_en": "Circa 1880 Warsaw 6.0-megapixel studio carte-de-visite albumen oval portrait of Polish theatre actor Jan Tatarkiewicz (1843–1891) by Jan Mieczkowski (1830–1889), confirmed by studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 11 No. 287 illustrated weekly front page (Warsaw 30 June 1888, Polona mf. 33583)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 4, Vol. 11, No. 287 (30 June 1888), featuring a woodcut portrait, published in Warsaw; 18.6-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1888 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1888-06-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 12 No. 315 illustrated weekly front page (Warsaw Jozef Unger 7 October 1865, Polona mf. 32414)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 12, No. 315 (7 October 1865), featuring a woodcut portrait medallion, published in Warsaw by Józef Unger (1817–1874); 17.7-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1865-10-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Vol. 15 No. 391 illustrated weekly front page (Warsaw Jozef Unger 23 March 1867, Polona mf. 32398)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 15, No. 391 (23 March 1867), featuring a nocturnal landscape woodcut, published in Warsaw by Józef Unger (1817–1874); 18.1-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1867-03-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 12 No. 307 illustrated weekly front page (Warsaw 17 November 1888, Polona mf. 33584)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 4, Vol. 12, No. 307 (17 November 1888), featuring illustrated vignettes, published in Warsaw; 18.0-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1888 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1888-11-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Wieniawski - Valse de concert Op. 3 first edition piano score (Berlin and Posen Bote und Bock 1856, Polona BJ Muz. 10039 III)",
+			"description_en": "1856 Berlin and Poznań 12.8-megapixel engraved opening piano score page of \"Valse de concert pour le piano, op. 3\" by Józef Wieniawski (1837–1912), published by Bote & Bock; Jagiellonian Library.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 36,
+			"stem": "Karol Kurpinski - XV Polonezow na fortepian No. 1 29 MP lithographed title page (Warsaw G. Sennewald ca. 1860, Polona Mus.III.153.327)",
+			"description_en": "Circa 1860 Warsaw 29.2-megapixel ornate lithographed title page of \"XV Polonezów na fortepian, No. 1\" by Karol Kurpiński (1785–1857), collected by Józef Brzowski (1805–1888) and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Jozef Elsner - Terzetto Niejeden stracil zbiory i zloto from Siedem razy jeden score (Warsaw Elsner 1805, Polona Mus.II.18.505/6 Cim.)",
+			"description_en": "1805 Warsaw 11.4-megapixel engraved vocal-piano score page of \"Terzetto : Niejeden stracił zbiory i złoto\" from the comic opera \"Siedem razy jeden\" by Józef Elsner (1769–1854) to lyrics by Ludwik Adam Dmuszewski (1777–1847), published by the composer; National Library of Poland.",
+			"categories": [
+				"Józef Elsner",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1805"
+		},
+		{
+			"seq": 38,
+			"stem": "Charles Gounod - Margarethe Romance from Faust 23 MP piano score (Warsaw J. Kaufmann 1870, Polona Mus.III.162.104 Cim.)",
+			"description_en": "1870 Warsaw 23.3-megapixel engraved piano score page of \"Margarethe romance (Faust)\" by French composer Charles Gounod (1818–1893), published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Faust (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Charles Gounod - Laudate Dominum Echo Muzyczne i Teatralne 31 MP illustrated cover (Warsaw 1884, Polona Mus.III.106.370)",
+			"description_en": "1884 Warsaw 30.7-megapixel ornate illustrated music-supplement title cover of \"Echo Muzyczne i Teatralne\" featuring Charles Gounod's (1818–1893) \"Laudate Dominum\" and Giovanni Battista Pergolesi's \"Stabat Mater\" (censorship 21 March 1884); National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "1884-03-21"
+		},
+		{
+			"seq": 40,
+			"stem": "Jozef Elsner - Deux polonaises pour le piano-forte 47 MP calligraphic title page (Warsaw L. Letronne 1820, Polona Mus.II.28.860 Cim.)",
+			"description_en": "1820 Warsaw 47.1-megapixel calligraphic lithographed title page of \"Deux polonaises pour le piano-forte : avec accompagnement d'un violon obligé ad-libitum\" by Józef Elsner (1769–1854), dedicated to Émilie de Gumińska née Szamocka and printed at Louis René Letronne's lithographic workshop; National Library of Poland.",
+			"categories": [
+				"Józef Elsner",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 41,
+			"stem": "Jozef Elsner - Zaklad song for voice and piano title page (Warsaw G. Sennewald 1835-1850, Polona BJ Muz. 7550 III)",
+			"description_en": "1835–1850 Warsaw 13.3-megapixel lithographed sheet music title page of \"Zakład : pieśń do śpiewu z towarzyszeniem fortepianu\" by Józef Elsner (1769–1854), dedicated to Urszula Jenny and published by Gustaw Sennewald; Jagiellonian Library.",
+			"categories": [
+				"Józef Elsner",
+				"Sheet music",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1835–1850"
+		}
+	]
+}
