@@ -1,0 +1,273 @@
+{
+	"batch": 225,
+	"summary_title": "Add Polona Batch 225 manifest and receipts",
+	"summary_body": "Adds 22 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two 1556-1586 prints (1586 Vilnius Jan Karcan Antonio Possevino Moscovia woodcut title page & 1556 Lyon Guillaume Rouille Johann Wild opening), seven 8-185 MP maps & atlas plates (185 MP 1844 Paris Karol Stolzman Mappa Polski Partyzantki 3.9x upgrade, 156 MP 1768 Paris Jean Chappe d'Auteroche Voyage en Siberie engraved plate, 141 MP 1829 Warsaw Tomasz Polakiewicz Plan okolic Warszawy, 62 MP April 1854 Berlin Wilhelm Hermes Crimean War Gulfs of Finland & Riga, 53 MP 1873 Karl von Spruner Europe, 42 MP 1795 Rhine map, 1664 Ulm Gabriel Bucelin Polonia), three 34-116 MP engravings & architectural plans (116 MP 1793 Raffaello Morghen after Van Dyck Francisco de Moncada 2.9x upgrade, 73 MP 1790 Francesco Piranesi Barberini Faun, 34 MP Sebastian Sierakowski floor plan of San Stanislao dei Polacchi in Rome), five verso-stamped 1864-1880 photographs (67 MP Edward Trzemeski Pidhirtsi Castle garden with church, Trzemeski Stanislaw Dobrzanski theatrical scene, two Ludwig Angerer & one Victor Angerer Vienna portraits incl. Karol Lanckoronski and Wilhelm Hartel), and five 1792-1880 scores highlighted by the rare 1792-1793 Berlin J. J. Hummel edition of Mozart's Die Zauberflote Overture KV 620 and J. S. Bach's Air arranged by August Wilhelmj.",
+	"creator_death_years": {
+		"Wild, Johann (1495-1554)": 1554,
+		"Possevino, Antonio (ok. 1533-1611)": 1611,
+		"Bucelin, Gabriel (1599-1681). Autor": 1681,
+		"Stolzman, Karol (1794-1854). Autor": 1854,
+		"Chappe d'Auteroche, Jean (1722-1769) Autor": 1769,
+		"Spruner, Karl von (1803-1892). Autor": 1892,
+		"Morghen, Rafaello (1758-1833) Rytownik": 1833,
+		"Piranesi, Francesco (1758-1816). Rytownik": 1816,
+		"Sierakowski, Sebastian (1743-1824)": 1824,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Angerer, Victor (1839-1894)": 1894,
+		"Hünten, Franz (1793-1878)": 1878,
+		"Bach, Johann Sebastian (1685-1750). Kompozytor": 1750,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Dietrich, Maurycy (1816-1887)": 1887,
+		"Jungmann, Albert (1824-1892)": 1892
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Johann Wild Ioannes Ferus - Explicatio in Psalmum XXXI dedication opening (Lyon Guillaume Rouille 1556, Polona Franciscan Library 9017 I)",
+			"description_en": "1556 Lyon 13.3-megapixel Renaissance dedication opening with woodcut initial Q from \"Ioannis Feri, Concionatoris Moguntini Explicatio doctissima in Psalmum trigesimumprimum\" by Franciscan preacher Johann Wild (1495-1554), printed by Guillaume Rouillé; Franciscan Library.",
+			"categories": [
+				"Guillaume Rouillé",
+				"1556 books",
+				"Latin-language books"
+			],
+			"date_override": "1556"
+		},
+		{
+			"seq": 4,
+			"stem": "Antonio Possevino - Moscovia Jesuit IHS woodcut title page (Vilnius Jan Karcan 1586, Polona SD XVI.O.973)",
+			"description_en": "1586 Vilnius Renaissance title page with ornamental border and Jesuit IHS emblem of \"Antonii Possevini Societatis Iesu Moscovia\" by papal diplomat Antonio Possevino (ca. 1533-1611), printed in Vilnius by Jan Karcan (Ioannes Velicensis); National Library of Poland.",
+			"categories": [
+				"Antonio Possevino",
+				"1586 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1586"
+		},
+		{
+			"seq": 5,
+			"stem": "Gabriel Bucelin - Polonia compendiose descriptum miniature map (Ulm Johann Gorlin 1664, Polona ZZK 54 258 A)",
+			"description_en": "1664 Ulm miniature engraved map \"Polonia compendiose descriptum\" by Benedictine scholar and cartographer Gabriel Bucelin (1599-1681), published by Johann Görlin; National Library of Poland.",
+			"categories": [
+				"Gabriel Bucelin",
+				"1664 maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1664"
+		},
+		{
+			"seq": 6,
+			"stem": "Wilhelm Hermes - Special-Karte des Finnischen und Rigaischen Meerbusens 62 MP Crimean War map (Berlin April 1854, Polona ZZK 9 516)",
+			"description_en": "April 1854 Berlin 62.4-megapixel Crimean War naval-theater map of the Gulfs of Finland and Riga (\"Hermes Special-Karte des Finnischen u. Rigaischen Meerbusens\") with detailed inset plans of Reval (Tallinn), Sveaborg (Suomenlinna), and Kronstadt, published by Wilhelm Hermes; National Library of Poland.",
+			"categories": [
+				"Old maps of the Gulf of Finland",
+				"1854 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1854-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Tomasz Polakiewicz - Plan okolic Warszawy Plan des environs de Varsovie 141 MP map (Warsaw 1829, Polona ZZK 5 428)",
+			"description_en": "1829 Warsaw 141.1-megapixel bilingual Polish-French topographical map of Warsaw and its surroundings (\"Plan okolic Warszawy = Plan des environs de Varsovie\") by Quartermaster General Staff of the Royal Polish Army / Captain Tomasz Polakiewicz (1787-1839); National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1829 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1829",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Karol Stolzman - Mappa Polski z podzialem strategiczno-partyzanckim 185 MP map (Paris 1844, Polona ZZK 1 697)",
+			"description_en": "1844 Paris 184.5-megapixel hand-colored strategic map \"Mappa Polski z podziałem strategiczno-partyzanckim zastosowanym do Partyzantki\" by Polish military theorist Karol Bogumir Stolzman (1794-1854), lithographed by E. Kaeppelin; National Library of Poland.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 10,
+			"stem": "Topographische Karte der Rhein-Gegend von der Aar-Mundung bis Bittersdorf 42 MP map (1795, Polona ZZK 5 081)",
+			"description_en": "1795 41.9-megapixel German topographical river map of the Rhine from the Ahr confluence to Bittersdorf (\"Topographische Karte der Rhein-Gegend von der Aar-Mündung bis Bittersdorf\"); National Library of Poland.",
+			"categories": [
+				"Old maps of the Rhine",
+				"1795 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1795",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Jean Chappe d'Auteroche - Voyage en Siberie peasant family interior 156 MP engraved plate (Paris Debure 1768, Polona ZZK 0.68)",
+			"description_en": "1768 Paris 155.5-megapixel copperplate engraving depicting a Russian peasant woman and children inside a wooden izba (\"La Femme et l'Enfant de la Classe des Paysans\") from the atlas of \"Voyage en Sibérie fait par ordre du roi en 1761\" by French astronomer Jean Chappe d'Auteroche (1722-1769); National Library of Poland.",
+			"categories": [
+				"Voyage en Sibérie fait par ordre du roi en 1761",
+				"1768 engravings"
+			],
+			"date_override": "1768"
+		},
+		{
+			"seq": 12,
+			"stem": "Karl von Spruner - Historisch-geographischer Schul-Atlas Europa 53 MP map (Gotha Justus Perthes 1873, Polona ZZK 0.1 741)",
+			"description_en": "1873 Gotha 52.6-megapixel hand-colored map of Europe from the 1873 edition of \"Dr. K. von Spruner's historisch-geographischer Schul-Atlas\" by Karl von Spruner (1803-1892), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Karl Spruner von Merz",
+				"1873 maps of Europe",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 13,
+			"stem": "Raffaello Morghen after Anthony van Dyck - Equestrian portrait of Francisco de Moncada 116 MP engraving (1793, Polona G.30637-WAF.198)",
+			"description_en": "1793 115.9-megapixel monumental copperplate equestrian portrait of Spanish commander and diplomat Francisco de Moncada, 3rd Marquis of Aytona (\"Imago equestris Francisci de Moncada Marchionis Aytonae\"), engraved by Raffaello Morghen (1758-1833) after Stefano Tofanelli (1752-1812) and Anthony van Dyck (1599-1641); National Library of Poland.",
+			"categories": [
+				"Raffaello Morghen",
+				"Francisco de Moncada, Marqués de Aytona",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 15,
+			"stem": "Francesco Piranesi after Ludovico Corazzari - Barberini Faun Fauno dormente 73 MP engraving (Rome 1790, Polona G.23244-III)",
+			"description_en": "1790 Rome 73.2-megapixel copperplate engraving of the ancient Hellenistic marble sculpture of the Barberini Faun (\"Fauno dormente, scultura quasi colossale in marmo greco\"), engraved by Francesco Piranesi (1758-1816) after a drawing by Ludovico Corazzari (1758-1810); National Library of Poland.",
+			"categories": [
+				"Francesco Piranesi",
+				"Barberini Faun",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 19,
+			"stem": "Sebastian Sierakowski - Pianta della Regia Chiesa di S. Stanislao dei Polacchi Rome 34 MP architectural plan (1750-1800, Polona BJ Graf.I.R.953)",
+			"description_en": "1750-1800 33.8-megapixel ink-and-wash architectural floor plan of the Polish national church of San Stanislao dei Polacchi in Rome (\"Pianta della Regia Chiesa di S. Stanislao de Polachi\") by Polish architect and Jesuit Sebastian Sierakowski (1743-1824); Jagiellonian Library, Kraków.",
+			"categories": [
+				"San Stanislao dei Polacchi (Rome)",
+				"Sebastian Sierakowski",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1750-1800"
+		},
+		{
+			"seq": 21,
+			"stem": "Edward Trzemeski - Stanislaw Dobrzanski and actor in theatrical costume photograph (Lviv ca. 1873, Polona F.3372)",
+			"description_en": "Ca. 1873 Lviv (Lwów) studio theatrical photograph of Polish actor and playwright Stanisław Dobrzański (1847-1880) with an unidentified actor in comedic stage roles, photographed by Edward Trzemeski (1843-1905), imprinted E. Trzemeski we Lwowie on recto and verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Stanisław Dobrzański",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 22,
+			"stem": "Edward Trzemeski - Pidhirtsi Castle garden and church Podhorce ogrod z kosciolem 67 MP albumen print (ca. 1880, Polona F.20272-IV A)",
+			"description_en": "Ca. 1880 67.1-megapixel large-format albumen photograph looking down the formal garden avenue toward the Church of the Exaltation of the Holy Cross and Saint Joseph at Pidhirtsi Castle (\"Podhorce: ogród z kościołem\") by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Church of Blessed Mykolay Charnetskyi and of new martyrs of UGCC, Pidhirtsi",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Ludwig Angerer - Count Karol Lanckoronski with Wilhelm von Hartel cabinet photograph (Vienna 1869, Polona F.15138-AFF.II-6)",
+			"description_en": "1869 Vienna 10.4-megapixel cabinet double portrait photograph of Polish art patron and collector Count Karol Lanckoroński (1848-1933) seated at a table with Austrian classical philologist Wilhelm von Hartel (1839-1907), by Imperial Court Photographer Ludwig Angerer (1827-1879), imprinted on recto and verso; National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"Karol Antoni Lanckoroński",
+				"Wilhelm von Hartel",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 24,
+			"stem": "Victor Angerer - Casimir de Vaux in historical costume cabinet photograph (Vienna ca. 1875, Polona F.15313-AFF.II-7)",
+			"description_en": "Ca. 1875 Vienna 10.2-megapixel full-length cabinet portrait photograph of Casimir de Vaux in 18th-century costume by Victor Angerer (1839-1894), with studio imprint on recto and verso; National Library of Poland.",
+			"categories": [
+				"Viktor Angerer",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig Angerer - Officer from the de Vaux family studio portrait photograph (Vienna 1864, Polona F.15265-AFF.I-15)",
+			"description_en": "1864 Vienna carte-de-visite standing portrait photograph of an officer in military uniform from the de Vaux family by Ludwig Angerer (1827-1879), stamped on recto and verso; National Library of Poland.",
+			"categories": [
+				"Ludwig Angerer",
+				"1864 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 32,
+			"stem": "Franz Hunten - Douze etudes melodiques pour le pianoforte Op. 81 dedicated to Charles Gounod title page (Mainz Schott ca. 1835, Polona Mus.III.120.591)",
+			"description_en": "Ca. 1835 Mainz / Antwerp 22.3-megapixel engraved sheet music title page of \"Douze études mélodiques pour le pianoforte\", Op. 81, by Franz Hünten (1793-1878), dedicated to his young pupil Charles Gounod, published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1835"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Sebastian Bach arranged by August Wilhelmj - Air de J. S. Bach Suite en re majeur title page (Moscow P. Jurgenson ca. 1880, Polona Mus.III.118.747)",
+			"description_en": "Ca. 1880 Moscow 24.5-megapixel sheet music title page of Johann Sebastian Bach's \"Air\" (from Orchestral Suite No. 3 in D major, BWV 1068 — the famous Air on the G String) arranged for violin or cello by August Wilhelmj (1845-1908), dedicated to Paul Joukoffsky, published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"BWV 1068 – Orchestral Suite No. 3 in D major",
+				"August Wilhelmj",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Wolfgang Amadeus Mozart - Ouverture de l'opera Die Zauberflote a Grand Orchestre KV 620 early edition title page (Berlin J. J. Hummel 1792-1793, Polona Mus.III.665)",
+			"description_en": "1792-1793 Berlin 22.1-megapixel rare early engraved title page of Wolfgang Amadeus Mozart's (1756-1791) \"Ouverture de l'opéra Die Zauberflöte à Grand Orchestre\" (KV 620), published by J. J. Hummel shortly after the opera's 1791 premiere; National Library of Poland.",
+			"categories": [
+				"Die Zauberflöte",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1792-1793"
+		},
+		{
+			"seq": 36,
+			"stem": "Maurycy Dietrich - Bouquet-quadrille des operas Violetta Traviata et Vepres siciliennes de Verdi title page (Warsaw R. Friedlein ca. 1860, Polona Mus.III.163.109)",
+			"description_en": "Ca. 1860 Warsaw 22.0-megapixel ornamental lithographed title page of \"Bouquet-quadrille\" on Giuseppe Verdi's operas \"La traviata\" (\"Violetta\") and \"Les vêpres siciliennes\", arranged for piano by Maurycy Dietrich (1816-1887), published by R. Friedlein; National Library of Poland.",
+			"categories": [
+				"La traviata",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Albert Jungmann - Il Trovatore opera di Verdi Stride la vampa Op. 106 No. 2 title page (Warsaw J. Kaufmann ca. 1860, Polona Mus.III.110.087 Cim)",
+			"description_en": "Ca. 1860 Warsaw 25.5-megapixel sheet music title page of \"Il Trovatore, opera di G. Verdi: Stride la vampa, canzone pour le piano\", Op. 106 No. 2, by Albert Jungmann (1824-1892), published by Joseph Kaufmann; National Library of Poland.",
+			"categories": [
+				"Il trovatore",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
