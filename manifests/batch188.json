@@ -1,0 +1,355 @@
+{
+	"batch": 188,
+	"summary_title": "Add Polona Batch 188 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution public-domain scans from Polona.pl: six 1487-1593 incunabula and Renaissance prints highlighted by 1511 Vienna Johann Singriener & Hieronim Wietor 24 MP hand-colored heraldic woodcut Cicero Laelius de Amicitia (BJ), 1593 Wilno Jan Karcan 17 MP Andrzej Wolan Oratio ad Hippolytum Aldobrandinum, 1487 Nuremberg Anton Koberger 67 MP Sermones Thesauri novi (Franciscan Library), 1498 Strasbourg Mikolaj z Blonia Sermones, 1498 Mantua Matteo Bosso Epistolae familiares, and 1497 Cologne Dialogus inter clericum et militem (BJ), six 20-190 MP historic maps highlighted by 190 MP 1691 Paris Jean-Baptiste Nolin/Jean-Nicolas de Tralage Le Royaume de Pologne, 158 MP 1835 Paris Antoni Jazwinski Carte chronographique, 148 MP 1819 Berlin Friedrich Bernhard Engelhardt Prussia/Lithuania title sheet, 84 MP ca. 1850 Jerusalem after Augustin Calmet, and two 1558/1568 Sebastian Munster Sarmatia/Poland woodcut maps (one hand-colored), four 1780-1843 prints (ca. 1817 Michal Stachowicz original drawing Marble quarrying in Debnik, Antoni Oleszczynski Nicolas Le Fevre, two 1780 Daniel Chodowiecki marriage-proposal etchings), four 1861-1870 verso-verified Karol Beyer photographs highlighted by 28 February 1861 Adamkiewicz (one of the Five Fallen of Warsaw) and actor Ludwik Panczykowski as Dyndalski in Aleksander Fredro's Zemsta, and seven 1820-1846 Warsaw/BJ scores (27 MP Karol Kurpinski Mazurek and six Jozef Damse editions including two 47-48 MP Warsaw plates).",
+	"creator_death_years": {
+		"Bosso, Matteo (1428-1502) Autor": 1502,
+		"Mikołaj z Błonia (?-ca 1448) Autor": 1448,
+		"Wolan, Andrzej (ok. 1530-1610)": 1610,
+		"Tralage, Jean Nicolas de (1640?-1720?) Autor": 1720,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor": 1854,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Stachowicz, Michał (1768-1825)": 1825,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Damse, Józef (1789-1852)": 1852
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pseudo-Petrus de Palude - Sermones Thesauri novi 67 MP incunabulum spread (Nuremberg Anton Koberger 1487, Polona Inc.69.III)",
+			"description_en": "1487 Nuremberg 66.8-megapixel rubricated incunabulum opening spread with Franciscan monastery ex-libris of \"Sermones Thesauri novi de tempore et de sanctis\" (attributed to Pseudo-Petrus de Palude), printed by Anton Koberger on 20 February 1487; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Pseudo-Petrus de Palude, printed by Anton Koberger",
+			"date_override": "1487-02-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Matteo Bosso - Epistolae familiares et secundae 17 MP incunabulum title page (Mantua Vincenzo Bertocchi 1498, Polona SD Inc.F.1325)",
+			"description_en": "1498 Mantua 17.0-megapixel humanist incunabulum title page of \"Epistolae familiares et secundae\" by Italian canon regular and humanist Matteo Bosso (1428–1502), with additions by Giasone del Maino (1435–1519), printed by Vincenzo Bertocchi on 9 November 1498; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1498-11-09"
+		},
+		{
+			"seq": 3,
+			"stem": "Cicero - Laelius sive De Amicitia hand-colored heraldic woodcut 24 MP Renaissance title page (Vienna Singriener and Wietor 1511, Polona BJ St. Dr. Cim. 6436)",
+			"description_en": "1511 Vienna 23.8-megapixel Renaissance title page with hand-colored heraldic woodcut of \"M. T. Ciceronis Laelius, sive De Amicitia Dialogus\" by Marcus Tullius Cicero (106–43 BCE), printed by Johann Singriener and Hieronim Wietor on 2 December 1511; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Austria",
+				"Cicero"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BCE)",
+			"date_override": "1511-12-02",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Mikolaj z Blonia - Sermones de tempore et de sanctis Viridarius incunabulum title page (Strasbourg Georg Husner 1498, Polona SD Inc.F.1343)",
+			"description_en": "1498 Strasbourg 15.7-megapixel incunabulum title page of \"Sermones de tempore et de sanctis, sive Viridarius\" by Polish medieval theologian and canonist Mikołaj z Błonia (Nicolaus de Blonie, d. ca. 1448), printed by Georg Husner on 23 August 1498; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1498-08-23"
+		},
+		{
+			"seq": 5,
+			"stem": "Andrzej Wolan - Oratio ad Hippolytum Aldobrandinum 17 MP Vilnius Renaissance title page (Vilnius Jan Karcan 1593, Polona SD XVI.Qu.390)",
+			"description_en": "1593 Vilnius 16.7-megapixel Polish-Lithuanian Renaissance title page of \"Andreae Volani Ad beatissimum patrem d. Hippolytum Aldobrandinum [...] Oratio\" by Calvinist theologian, writer, and royal secretary Andrzej Wolan (Andreas Volanus, ca. 1530–1610), printed in Wilno by Jan Karcan at the expense of Mikołaj Naruszewicz; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1593"
+		},
+		{
+			"seq": 7,
+			"stem": "Dialogus inter clericum et militem super dignitate papali et regia 20 MP incunabulum title page (Cologne Heinrich Quentell 1497, Polona BJ St. Dr. Inc. 3368)",
+			"description_en": "1497 Cologne 19.6-megapixel incunabulum title page of \"Dialogus inter clericum et militem super dignitate papali et regia : De nativitate et moribus Antichristi\", printed by Heinrich Quentell; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Anonymous (14th century), printed by Heinrich Quentell",
+			"date_override": "1497",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Augustin Calmet and Feliks Lipnicki - Novus conspectus veteris Ierusalem ancient Jerusalem 84 MP plan (ca. 1850, Polona ZZK 42 955 A)",
+			"description_en": "Ca. 1850 83.6-megapixel engraved historical reconstruction plan \"Novus conspectus veteris Ierusalem\" of ancient Jerusalem after Benedictine biblical scholar Augustin Calmet (1672–1757), engraved by Feliks Lipnicki; National Library of Poland.",
+			"categories": [
+				"Old maps of Jerusalem",
+				"National Library of Poland"
+			],
+			"author_override": "After Augustin Calmet (1672–1757), engraved by Feliks Lipnicki",
+			"date_override": "1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Jean-Nicolas de Tralage and Jean-Baptiste Nolin - Le Royaume de Pologne et de Lithuanie 190 MP map (Paris 1691, Polona ZZK 5 407)",
+			"description_en": "1691 Paris 190.0-megapixel copperplate map \"Le Royaume de Pologne comprenant les Etats de Pologne et de Lithuanie\" by Jean-Nicolas de Tralage (ca. 1640–ca. 1720) after Szymon Starowolski and Christoph Hartknoch, published by Jean-Baptiste Nolin (ca. 1657–1708); National Library of Poland.",
+			"categories": [
+				"Jean-Baptiste Nolin (1657-1708)",
+				"17th-century maps of Poland",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"National Library of Poland"
+			],
+			"date_override": "1691"
+		},
+		{
+			"seq": 11,
+			"stem": "Sebastian Munster - Del regno et di tutto il paese della Polonia 37 MP Renaissance woodcut map leaf (Basel Heinrich Petri 1558, Polona ZZK 14 737)",
+			"description_en": "1558 Basel 36.6-megapixel Renaissance Italian Cosmographia leaf with woodcut map \"Del regno & di tutto il paese della Polonia\" by Sebastian Münster (1488–1552) after Johannes Honterus (1498–1549), printed by Heinrich Petri; National Library of Poland.",
+			"categories": [
+				"Sebastian Münster",
+				"16th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Sebastian Münster (1488–1552)",
+			"date_override": "1558",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen title sheet 148 MP (Berlin S. Schropp 1819, Polona ZZK 10 349)",
+			"description_en": "1819 Berlin 147.8-megapixel engraved cartographic title sheet for \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\" by Friedrich Bernhard Engelhardt (1768–1854), engraved by Carl Mare and published by Simon Schropp & Compagnie; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Jazwinski - Carte chronographique histoire universelle Polish chronological system 158 MP chart (Paris I. Pesron 1835, Polona ZZK 5 091)",
+			"description_en": "1835 Paris 158.0-megapixel lithographed historical timeline chart \"Carte chronographique pour servir à l'étude de l'histoire universelle d'après la Méthode Polonaise\" devised by Polish educator Antoni Jaźwiński (1789–1870), published by Isidore Pesron; National Library of Poland.",
+			"categories": [
+				"Timelines",
+				"National Library of Poland"
+			],
+			"author_override": "Antoni Jaźwiński (1789–1870), published by Isidore Pesron",
+			"date_override": "1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Sebastian Munster - Du royaume et de toute la region de Poloigne hand-colored 20 MP woodcut map (1552-1568, Polona ZZK 14 736)",
+			"description_en": "1552–1568 19.9-megapixel hand-colored French Cosmographia woodcut map \"Du royaume & de toute la region de Poloigne\" by Sebastian Münster (1488–1552) after Johannes Honterus (1498–1549); National Library of Poland.",
+			"categories": [
+				"Sebastian Münster",
+				"16th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Sebastian Münster (1488–1552)",
+			"date_override": "1568",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczynski after Gerard Edelinck - Nicolas Le Fevre portrait engraving (1843, Polona G.1991)",
+			"description_en": "1843 copperplate portrait engraving of French humanist scholar Nicolas Le Fèvre by Antoni Oleszczyński (1794–1879) after Gérard Edelinck (1640–1707); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1843"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Antiquars Proposition de mariage etching (1780, Polona G.1482 Sz.)",
+			"description_en": "1780 satirical genre etching \"Heirats Antrag des Alterthum-Kenners / Proposition de Mariage de l'Antiquaire\" (Plate 7) by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1780"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Officiers Proposition de mariage etching (1780, Polona G.1486 Sz.)",
+			"description_en": "1780 satirical genre etching \"Heirats Antrag des Officiers / Proposition de mariage de l'officier\" (Plate 11) by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1780"
+		},
+		{
+			"seq": 22,
+			"stem": "Michal Stachowicz - Marble quarrying in Debnik original drawing (ca. 1817, Polona R.517)",
+			"description_en": "Ca. 1817 original pencil drawing \"Kopanie marmuru w Dębniku\" depicting black-marble quarrying in Dębnik near Krzeszowice by Polish Romantic painter Michał Stachowicz (1768–1825); National Library of Poland.",
+			"categories": [
+				"Michał Stachowicz",
+				"19th-century drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1817"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Pope Pius IX carte-de-visite photograph (Warsaw 1860-1867, Polona F.68918 W)",
+			"description_en": "1860–1867 Warsaw carte-de-visite portrait photograph of Pope Pius IX issued by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"Pius IX",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Filip Adamkiewicz of the Five Fallen of Warsaw 28 February 1861 photograph (Warsaw 1861, Polona F.13751)",
+			"description_en": "28 February 1861 Warsaw historic documentary photograph of Filip Adamkiewicz, one of the Five Fallen (Pięciu Poległych) shot during the 27 February 1861 patriotic manifestation in Warsaw, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1861 in Warsaw",
+				"1860s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1861-02-28"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Actor Ludwik Panczykowski as Dyndalski in Aleksander Fredro Zemsta portrait photograph (Warsaw before 1868, Polona F.433)",
+			"description_en": "Pre-1868 Warsaw studio theatrical carte-de-visite portrait photograph of Polish actor Ludwik Panczykowski in the role of Dyndalski from Aleksander Fredro's comedy \"Zemsta\" by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Portrait of Gedroic portrait photograph (Warsaw ca. 1870, Polona F.113812)",
+			"description_en": "Ca. 1870 Warsaw studio carte-de-visite portrait photograph of Gedroić by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Karol Kurpinski - Mazurek na Forte Piano 27 MP sheet music (ca. 1825, Polona Mus.III.128.842 Cim.)",
+			"description_en": "Ca. 1825 26.8-megapixel early Polish engraved piano score \"Mazurek : na Forte Piano\" by Karol Kurpiński (1785–1857); National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Damse - Ouvertura polonez i mazur z melodramy Lukasz spod Lukowa sheet music (Warsaw A. Brzezina ca. 1829, Polona BJ Muz. 1242 III)",
+			"description_en": "Ca. 1829 Warsaw piano sheet music title page of \"Ouvertura, polonez i mazur : z melodramy Łukasz z pod Łukowa\" by Polish composer Józef Damse (1789–1852), published by A. Brzezina; Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Damse - Polski taniec Warsaw 29 May 1825 City Hall ball sheet music (Warsaw F. Klukowski 1825, Polona BJ Muz. 7421 III)",
+			"description_en": "1825 Warsaw early piano sheet music title page of \"Polski taniec : grany dnia 29 maja 1825 w Głównym Ratuszu\" by Polish composer Józef Damse (1789–1852), published by F. Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Damse - Nowy taniec polski z ostatniej maskarady 47 MP sheet music (Warsaw F. Klukowski ca. 1820, Polona Mus.II.28.870 Cim.)",
+			"description_en": "Ca. 1820 Warsaw 47.0-megapixel early piano sheet music title page of \"Nowy taniec polski : z ostatniey maskarady\" by Polish composer Józef Damse (1789–1852), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Damse - Taniec polski 24 May 1829 48 MP sheet music (Warsaw F. Klukowski 1829, Polona Mus.II.28.866 Cim.)",
+			"description_en": "1829 Warsaw 47.6-megapixel piano sheet music title page of \"Taniec polski\" (24 May 1829) by Polish composer Józef Damse (1789–1852), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 36,
+			"stem": "Jozef Damse - Tak Lutnia Tygodnik Muzyczny sheet music (Warsaw F. Brykner 1846, Polona Mus.III.111.088 15 Cim)",
+			"description_en": "1846 Warsaw piano sheet music title page of \"Tak!\" in the musical weekly series \"Lutnia Tygodnik Muzyczny\" by Józef Damse (1789–1852), published by F. Brykner; National Library of Poland.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 37,
+			"stem": "Jozef Damse - Marsz na muzyke wojskowa na piano forte sheet music (Warsaw J. Widrychiewicz ca. 1824, Polona BJ Muz. 18367 III)",
+			"description_en": "Ca. 1824 Warsaw early military march piano sheet music title page of \"Marsz na muzykę woyskową\" by Polish composer Józef Damse (1789–1852), published by J. Widrychiewicz; Jagiellonian Library.",
+			"categories": [
+				"Józef Damse",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1824"
+		}
+	]
+}
