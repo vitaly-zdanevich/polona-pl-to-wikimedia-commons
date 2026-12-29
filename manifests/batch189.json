@@ -1,0 +1,374 @@
+{
+	"batch": 189,
+	"summary_title": "Add Polona Batch 189 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution public-domain scans from Polona.pl: six 1483-1503 incunabula and post-incunabula highlighted by 1496 Nuremberg Anton Koberger 71 MP Meffret Hortulus reginae (Franciscan Library), 1494/95 Venice Strabo Geographia, 1483-1485 Urach Saint John Chrysostom Dialogi de dignitate sacerdotii, 1484 Rome Guillermus de Pereriis (BJ), 1486 Rome Antonius Lollius (BJ), and 1503 Nuremberg Georg Morgenstern (BJ), seven 38-177 MP 18th-19th-century Central-Eastern European maps (177 MP 1800 & 172 MP 1803 Vienna Mollo West-Galizien, 155 MP 1811 Vienna Franz Herbitz Karte von der Moldau, 76 MP 1803 Ost-Galizien Zamosc/Zolkiew/Przemysl in Lublin Library, 77 MP & 67 MP 1789 F. J. J. von Reilly Mazovia/Plock and Danzig/Prussia, and 38 MP 1774 Leipzig Hetman Jablonowski march map), six 1870-1880 verso-verified Jan Mieczkowski Warsaw studio portraits highlighted by actress Helena Modrzejewska as Cleopatra & in Froufrou and opera tenor Julian Dobrski, three 1870 Wikidata-linked Tygodnik Illustrowany issues, and five 1835-1880 scores (ca. 1835 Berlin Wojciech Sowinski Souvenir de Pologne dedicated to Frederic Chopin, Chopin Deux polonaises Op. 26 arr. Karol Lipinski, Adolf Rzepko after Moniuszko, 33 MP Mozart XV Sinfonien, and 27 MP 1843 Anton Diabelli Concordance).",
+	"creator_death_years": {
+		"Lollius, Antonius (?-ok. 1486)": 1486,
+		"Jan Chryzostom (święty ; ok. 354-407) Autor": 407,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Sowiński, Wojciech (1805-1880)": 1880,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Rzepko, Adolf (1825-1892)": 1892,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Diabelli, Anton (1781-1858)": 1858
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Guillermus de Pereriis - Oratio super electione Innocentii VIII 15 MP incunabulum leaf (Rome Johann Besicken 1484, Polona BJ St. Dr. Inc. 2631)",
+			"description_en": "1484 Rome 15.4-megapixel papal-conclave incunabulum opening leaf of \"Oratio super electione Innocentii VIII : habita 26 VIII 1484\" by Guillermus de Pereriis (fl. 1484), printed by Johann Besicken; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy"
+			],
+			"author_override": "Guillermus de Pereriis (fl. 1484)",
+			"date_override": "1484",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Meffret - Sermones de tempore et de sanctis Hortulus reginae 71 MP incunabulum spread (Nuremberg Anton Koberger 1496, Polona Inc.302.III)",
+			"description_en": "1496 Nuremberg 71.0-megapixel incunabulum opening spread with Franciscan monastery bookplate of \"Sermones de tempore et de sanctis, sive Hortulus reginae\" by 15th-century German preacher Meffret, printed by Anton Koberger on 24 August 1496; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Meffret (15th century), printed by Anton Koberger",
+			"date_override": "1496-08-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Georg Morgenstern - Sermones disertissimi contra omnem mundi perversum statum 20 MP leaf (Nuremberg Hieronymus Holtzel 1503, Polona BJ St. Dr. Inc. 3060)",
+			"description_en": "1503 Nuremberg 20.2-megapixel post-incunabulum rubricated leaf of \"Sermones disertissimi contra omnem mundi perversum statum\" by German preacher Georg Morgenstern (fl. 1500), printed by Hieronymus Höltzel on 3 August 1503; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Georg Morgenstern (fl. 1500)",
+			"date_override": "1503-08-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Antonius Lollius - Oratio passionis Dominicae coram Innocentio VIII 21 MP incunabulum leaf (Rome Stephan Plannck 1486, Polona BJ St. Dr. Inc. 2835)",
+			"description_en": "1486 Rome 20.6-megapixel incunabulum opening leaf of \"Oratio passionis Dominicae coram Innocentio VIII habita\" by Italian humanist orator Antonius Lollius (d. ca. 1486), printed by Stephan Plannck; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy"
+			],
+			"date_override": "1486"
+		},
+		{
+			"seq": 6,
+			"stem": "Strabo - Geographia 16 MP incunabulum leaf (Venice Giovanni Rosso 1494-1495, Polona SD Inc.F.1194)",
+			"description_en": "1494–1495 Venice 15.8-megapixel geographical incunabulum leaf of \"Geographia\" by ancient Greek geographer Strabo (ca. 68 BCE–ca. 26 CE), translated into Latin by Guarino da Verona and Gregorio Tifernate, edited by Antonio Mancinelli, and printed by Giovanni Rosso on 28 January 1494/95; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Strabo",
+				"National Library of Poland"
+			],
+			"author_override": "Strabo (ca. 68 BCE–ca. 26 CE), translated by Guarino da Verona",
+			"date_override": "1495-01-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "John Chrysostom - Dialogi de dignitate sacerdotii 17 MP incunabulum leaf (Urach Konrad Fyner 1483-1485, Polona SD Inc.F.1125 adl.)",
+			"description_en": "1483–1485 Urach 17.0-megapixel rubricated incunabulum opening leaf of \"Dialogi de dignitate sacerdotii\" by Saint John Chrysostom (ca. 354–407), printed by Konrad Fyner; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"John Chrysostom",
+				"National Library of Poland"
+			],
+			"date_override": "1485"
+		},
+		{
+			"seq": 8,
+			"stem": "Georg Ignaz von Metzburg and Tranquillo Mollo - West-Galizien Western Galicia 172 MP hand-colored map (Vienna 1803, Polona ZZK 8 138)",
+			"description_en": "1803 Vienna 171.8-megapixel hand-colored copperplate map \"West-Galizien\" (Western Galicia from Kraków and Sandomierz to Lublin and Siedlce) after astronomical-trigonometric surveys directed by Georg Ignaz von Metzburg (1735–1798), engraved by Keresztély Junker and published by Tranquillo Mollo; National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"19th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Georg Ignaz von Metzburg (1735–1798), engraved by Keresztély Junker",
+			"date_override": "1803",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Johanna Dorothea Sysang - Route of Grand Hetman Stanislaw Jan Jablonowski 38 MP campaign map (Leipzig G. G. Sommer 1774, Polona ZZK 1 346)",
+			"description_en": "1774 Leipzig 38.0-megapixel historical military route map \"Le routier par où le grand général Jabłonowski amena l'armée\" showing Grand Crown Hetman Stanisław Jan Jabłonowski's campaign march from Kraków to Vienna, engraved by Johanna Dorothea Sysang (1729–1791); National Library of Poland.",
+			"categories": [
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Engraved by Johanna Dorothea Sysang (1729–1791)",
+			"date_override": "1774",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Georg Ignaz von Metzburg and Tranquillo Mollo - West-Galizien pictorial cartouche 177 MP map (Vienna 1800, Polona ZZK 1 761)",
+			"description_en": "1800 Vienna 177.2-megapixel copperplate map \"West-Galizien\" with scenic lower vignette cartouche after surveys of Georg Ignaz von Metzburg (1735–1798), engraved by Keresztély Junker and published by Tranquillo Mollo; National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"19th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Georg Ignaz von Metzburg (1735–1798), engraved by Keresztély Junker",
+			"date_override": "1800",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Franz Herbitz and Tranquillo Mollo - Karte von der Moldau Principality of Moldavia 155 MP map (Vienna 1811, Polona ZZK 1 767)",
+			"description_en": "1811 Vienna 155.4-megapixel copperplate map \"Karte von der Moldau\" (Principality of Moldavia and Bessarabia) by Franz Herbitz after Friedrich Wilhelm von Bauer (1731–1783), published by Tranquillo Mollo; National Library of Poland.",
+			"categories": [
+				"Old maps of Moldova",
+				"Old maps of Romania",
+				"National Library of Poland"
+			],
+			"author_override": "Franz Herbitz (fl. 1811), published by Tranquillo Mollo",
+			"date_override": "1811",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Joseph Karl Kindermann and Joseph Liesganig - Ost-Galizien Sheet 2 Zamosc Zolkiew Przemysl 76 MP hand-colored map (Vienna 1803, Polona Lublin 51-II-b)",
+			"description_en": "1803 Vienna 75.8-megapixel hand-colored regional copperplate map \"Ost-Galizien, 2. Blatt: Enthaltend den Zamoscer, Zolkiewer und Przemysler Kreis\" compiled by Joseph Karl Kindermann (1744–1801) after Joseph Liesganig (1719–1799); Voivodeship Public Library in Lublin.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"19th-century maps of Poland",
+				"Old maps of Ukraine"
+			],
+			"author_override": "Joseph Karl Kindermann (1744–1801) after Joseph Liesganig (1719–1799)",
+			"date_override": "1803",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Franz Johann Joseph von Reilly - Northwest Prussia and Free City of Danzig 67 MP hand-colored map (Vienna 1789, Polona ZZK 5 554)",
+			"description_en": "1789 Vienna 67.1-megapixel hand-colored copperplate map \"Des Königreichs Preussen : nordwestlicher Theil mit der freyen Stadt Danzig\" published by Austrian cartographer Franz Johann Joseph von Reilly (1766–1820); National Library of Poland.",
+			"categories": [
+				"Franz Johann Joseph von Reilly",
+				"Old maps of Prussia",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820)",
+			"date_override": "1789",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Franz Johann Joseph von Reilly - Plock and Mazovia Voivodeships 77 MP hand-colored map (Vienna 1789, Polona ZZK 3 748)",
+			"description_en": "1789 Vienna 77.3-megapixel hand-colored copperplate map \"Der Königlichen Republik Polen Woiwodschaften Plotzk und Masau\" (Płock and Mazovia Voivodeships including Warsaw) published by Franz Johann Joseph von Reilly (1766–1820) and engraved by Ignaz Albrecht (1759–1801); National Library of Poland.",
+			"categories": [
+				"Franz Johann Joseph von Reilly",
+				"18th-century maps of Poland",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820)",
+			"date_override": "1789",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Jan Popiel portrait photograph (Warsaw ca. 1870, Polona F.30343)",
+			"description_en": "Ca. 1870 Warsaw studio carte-de-visite portrait photograph of Jan Popiel by Polish photographer Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Roman Mielecki portrait photograph (Warsaw ca. 1880, Polona F.114045 AFF.III-139)",
+			"description_en": "Ca. 1880 Warsaw studio carte-de-visite portrait photograph of Roman Mielęcki by Polish photographer Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Young woman portrait photograph (Warsaw ca. 1880, Polona F.76473 AFF.III-96)",
+			"description_en": "Ca. 1880 Warsaw studio portrait photograph of an unidentified young woman by Polish photographer Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Gabriela in Froufrou portrait photograph (Warsaw ca. 1871, Polona F.408)",
+			"description_en": "Ca. 1871 Warsaw studio theatrical carte-de-visite portrait photograph of Polish-American actress Helena Modjeska (Helena Modrzejewska) in the role of Gabriela in Henri Meilhac and Ludovic Halévy's play \"Froufrou\" by Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 28,
+			"stem": "Jan Mieczkowski - Opera tenor Julian Dobrski portrait photograph (Warsaw ca. 1878, Polona F.485)",
+			"description_en": "Ca. 1878 Warsaw studio carte-de-visite portrait photograph of Polish opera tenor Julian Dobrski (1811–1886, famed creator of Jontek in Moniuszko's Halka) by Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Julian Dobrski",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		},
+		{
+			"seq": 29,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Cleopatra portrait photograph (Warsaw 1880, Polona F.380)",
+			"description_en": "1880 Warsaw studio theatrical portrait photograph of actress Helena Modjeska (Helena Modrzejewska) in costume as Cleopatra by Polish photographer Jan Mieczkowski (1830–1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"1880s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 6, nr 151 (19 November 1870) front page (Warsaw Jozef Unger, Polona mf. 32481)",
+			"description_en": "19 November 1870 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 6, no. 151), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1870 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1870-11-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 6, nr 156 (24 December 1870) front page (Warsaw Jozef Unger, Polona mf. 32481)",
+			"description_en": "24 December 1870 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 6, no. 156), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1870 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1870-12-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 6, nr 134 (23 July 1870) front page (Warsaw Jozef Unger, Polona mf. 32481)",
+			"description_en": "23 July 1870 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 6, no. 134), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1870 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1870-07-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Wojciech Sowinski - Souvenir de Pologne dedicated to Frederic Chopin sheet music (Berlin F. S. Lischke ca. 1835, Polona Mus.III.70.064 Cim.)",
+			"description_en": "Ca. 1835 Berlin chamber sheet music title page of \"Souvenir de Pologne : airs nationaux variés pour piano & violon et dédiés à Monsieur Fréd. Chopin de Varsovie\" by Polish composer Wojciech Sowiński (1805–1880), published by F. S. Lischke; National Library of Poland.",
+			"categories": [
+				"Wojciech Sowiński",
+				"Frédéric Chopin",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 36,
+			"stem": "Frederic Chopin arr. Karol Lipinski - Deux polonaises Op. 26 piano and violin sheet music (Leipzig Breitkopf and Hartel ca. 1865, Polona Mus.III.162.059 Cim.)",
+			"description_en": "Ca. 1865 Leipzig chamber sheet music title page of \"Deux polonoises : op. 26\" by Frédéric Chopin (1810–1849), arranged for piano and violin by Polish violinist Karol Lipiński (1790–1861) and published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Frédéric Chopin",
+				"Karol Lipiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 37,
+			"stem": "Adolf Rzepko after Stanislaw Moniuszko - Reminiscences de La Comtesse Hrabina sheet music (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.75.273)",
+			"description_en": "Ca. 1880 Warsaw piano four-hands sheet music title page of \"Réminiscences de l'opéra La Comtesse de Stanislas Moniuszko\" by Adolf Rzepko (1825–1892, under pseudonym R. Adolf), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Adolf Rzepko",
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 40,
+			"stem": "Wolfgang Amadeus Mozart arr. F. W. Markull - XV Sinfonien No. 15 in E-flat major 33 MP sheet music (Wolfenbuttel L. Holle ca. 1860, Polona Mus.III.146.426)",
+			"description_en": "Ca. 1860 Wolfenbüttel 33.4-megapixel piano arrangement title page of \"XV Sinfonien von W. A. Mozart, No. 15 in Es-dur\" by Wolfgang Amadeus Mozart (1756–1791), arranged by Friedrich Wilhelm Markull (1816–1887) and published by L. Holle; National Library of Poland.",
+			"categories": [
+				"Wolfgang Amadeus Mozart",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 41,
+			"stem": "Anton Diabelli - Concordance Heft 46 piano and violin 27 MP sheet music (Vienna A. Diabelli 1843, Polona Mus.III.111.087 Cim.)",
+			"description_en": "1843 Vienna 27.1-megapixel chamber sheet music title page of \"Concordance : Periodisches Werk für Pianoforte und Violine concertant, Heft 46\" by Austrian composer and publisher Anton Diabelli (1781–1858); National Library of Poland.",
+			"categories": [
+				"Anton Diabelli",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		}
+	]
+}
