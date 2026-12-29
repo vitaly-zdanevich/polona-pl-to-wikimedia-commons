@@ -1,0 +1,347 @@
+{
+	"batch": 190,
+	"summary_title": "Add Polona Batch 190 manifest and receipts",
+	"summary_body": "Adds 26 curated full-resolution public-domain scans from Polona.pl: four 1488-1611 incunabula and Renaissance prints highlighted by 1488 Strasbourg Martin Flach Johann Herolt Sermones Discipuli rubricated leaf, 1515 Vienna Hieronim Wietor 18 MP woodcut-border Joachim Vadianus Oratio coram Sigismundo rege Poloniae (with Jan Dantyszek poem), 1518 Krakow Hieronim Wietor 18 MP woodcut-border Cicero Pro Archia, and 1611 Basel Eusebius Ecclesiastica Historia (Franciscan Library), three 26-189 MP historic maps highlighted by 189 MP 1795 Weimar Franz Ludwig Gussefeld Charte von Amerika after Diego Ribero's 1529 world map for Emperor Charles V, 46 MP 1842 Gotha Justus Perthes Schul-Atlas der Alten Welt, and 26 MP 1734 Amsterdam hand-colored Isaak Tirion/Peter Willer Platte grond van de Stadt Dantzik, seven 1622-1839 prints and original drawings highlighted by 68 MP 1696 Gerard Edelinck portrait of Robert Nanteuil, 22 MP Kajetan Wincenty Kielisinski watercolor drawing of Krakow's Baszta Ceklarzy fortifications, two 1622 Jacques Callot Florence views (Ponte Vecchio & La promenade), and three Johann Elias Ridinger equestrian engravings, four 1859-1867 verso-verified Karol Beyer photographs highlighted by 73 MP 1859 Krakow Antiquities Exhibition Plate 29 swords and armor, two 1884-1885 Wikidata-linked Klosy issues including the special Jubilee NUMER 1000 issue (28 August 1884), and six 1825-1881 Warsaw scores (three Karol Kurpinski, two Rossini, and 1861 Jacques Offenbach Orfeusz w piekle).",
+	"creator_death_years": {
+		"Herolt, Johann (1380?-1468) Autor": 1468,
+		"Vadianus, Joachim (1484-1551)": 1551,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Offenbach, Jacques (1819-1880)": 1880
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Herolt - Sermones Discipuli de tempore et de sanctis rubricated incunabulum leaf (Strasbourg Martin Flach 1488, Polona SD Inc.F.1394)",
+			"description_en": "1488 Strasbourg rubricated incunabulum opening leaf of \"Sermones Discipuli de tempore et de sanctis cum Promptuario exemplorum\" by German Dominican preacher Johann Herolt (Discipulus, ca. 1380–1468), printed by Martin Flach; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1488"
+		},
+		{
+			"seq": 2,
+			"stem": "Cicero - Pro Aulo Licinio Archia poeta Renaissance woodcut border 18 MP title page (Krakow Hieronim Wietor 1518, Polona SD XVI.Qu.717 adl.)",
+			"description_en": "1518 Kraków 17.7-megapixel Renaissance title page with architectural woodcut border of \"M. T. Ciceronis Pro Aulo Licinio Archia poeta oratio\" by Marcus Tullius Cicero (106–43 BCE), edited by Rudolf Agricola Junior (ca. 1490–1521) and printed by Hieronim Wietor in June 1518; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland",
+				"Cicero",
+				"National Library of Poland"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BCE)",
+			"date_override": "1518-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Eusebius of Caesarea - Ecclesiastica Historia 20 MP title page (Basel Sebastian Henricpetri 1611, Polona Franciscan 1611)",
+			"description_en": "1611 Basel 20.0-megapixel red-and-black title page with printer's woodcut device of \"Eusebii Pamphili, Ruffini, Socratis, Theodoriti, Sozomeni [...] Ecclesiastica Historia\" edited by Johann Jakob Grynaeus (1540–1617) and printed by Sebastian Henricpetri (1546–1627); Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"17th-century books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Eusebius of Caesarea"
+			],
+			"author_override": "Eusebius of Caesarea (ca. 263–339), edited by Johann Jakob Grynaeus (1540–1617)",
+			"date_override": "1611",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Joachim Vadianus - Oratio coram Sigismundo rege Poloniae woodcut heraldic border 18 MP title page (Vienna Hieronim Wietor 1515, Polona SD XVI.Qu.6959)",
+			"description_en": "1515 Vienna 17.9-megapixel Renaissance title page with Imperial and Polish heraldic woodcut border of \"Oratio coram invictissimo Sigismundo rege Poloniae\" delivered at the 1515 Congress of Vienna by Swiss humanist Joachim Vadianus (1484–1551), with accompanying poem by Polish diplomat Jan Dantyszek (1485–1548), printed by Hieronim Wietor on 5 August 1515; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Austria",
+				"Joachim Vadian",
+				"National Library of Poland"
+			],
+			"date_override": "1515-08-05"
+		},
+		{
+			"seq": 8,
+			"stem": "Isaak Tirion and Peter Willer - Platte grond van de Stadt Dantzik Gdansk 26 MP hand-colored plan (Amsterdam 1734, Polona ZZK 36 443)",
+			"description_en": "1734 Amsterdam 25.5-megapixel hand-colored copperplate city fortification plan \"Platte grond van de Stadt Dantzik\" of Gdańsk with city coat of arms, published by Isaak Tirion (ca. 1705–1769) after Peter Willer (fl. 1651–1700); National Library of Poland.",
+			"categories": [
+				"Isaak Tirion",
+				"Old maps of Gdańsk",
+				"National Library of Poland"
+			],
+			"author_override": "Isaak Tirion (ca. 1705–1769) after Peter Willer",
+			"date_override": "1734",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Justus Perthes - Schul-Atlas der Alten Welt ancient world 46 MP hand-colored map (Gotha 1842, Polona ZZK 0.470)",
+			"description_en": "1842 Gotha 45.5-megapixel hand-colored historical copperplate map of the ancient world from \"Schul-Atlas der Alten Welt\" after d'Anville, Mannert, and Reichard, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Justus Perthes",
+				"Old maps of the world",
+				"National Library of Poland"
+			],
+			"author_override": "Justus Perthes (Gotha)",
+			"date_override": "1842",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Franz Ludwig Gussefeld after Diego Ribero - Charte von Amerika 1529 world map facsimile 189 MP map (Weimar Industrie-Comptoir 1795, Polona ZZK 2 810)",
+			"description_en": "1795 Weimar 188.6-megapixel hand-colored copperplate map \"Charte von Amerika aus der ältesten nach unedirten Weltcharte des Diego Ribero, Cosmographs Karls V. vom Jahr 1529\" prepared by Franz Ludwig Güssefeld (1744–1807) from Portuguese-Spanish cartographer Diogo Ribeiro's 1529 Padrón Real; National Library of Poland.",
+			"categories": [
+				"Franz Ludwig Güssefeld",
+				"Diogo Ribeiro",
+				"Old maps of the Americas",
+				"National Library of Poland"
+			],
+			"author_override": "Franz Ludwig Güssefeld (1744–1807) after Diogo Ribeiro (d. 1533)",
+			"date_override": "1795",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Elias Ridinger - Throwing the javelin at full gallop equestrian engraving (1734-1767, Polona G.32527)",
+			"description_en": "1734–1767 Baroque equestrian engraving \"In der Cariere den Dard nach dem Kopf werfend\" by German printmaker Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1767"
+		},
+		{
+			"seq": 14,
+			"stem": "Johann Elias Ridinger - Firing the pistol at full gallop equestrian engraving (1734-1767, Polona G.32525)",
+			"description_en": "1734–1767 Baroque equestrian engraving \"Nach dem Kopf mit der Pistole im Carier bey der Barriere\" by German printmaker Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1767"
+		},
+		{
+			"seq": 15,
+			"stem": "Johann Elias Ridinger - Cocking the pistol at a walk equestrian engraving (1734-1767, Polona G.32524)",
+			"description_en": "1734–1767 Baroque equestrian engraving \"En bandant le pistole au pas\" by German printmaker Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1767"
+		},
+		{
+			"seq": 17,
+			"stem": "Gerard Edelinck after Robert Nanteuil - Portrait of French engraver Robert Nanteuil 68 MP engraving (1696, Polona G.26109 II)",
+			"description_en": "1696 68.3-megapixel Baroque portrait engraving of French master engraver Robert Nanteuil (1623–1678) by Flemish-French engraver Gérard Edelinck (1640–1707) after Nanteuil's self-portrait; National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Robert Nanteuil",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1696"
+		},
+		{
+			"seq": 18,
+			"stem": "Kajetan Wincenty Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Ceklarzy 22 MP watercolor drawing (1834-1839, Polona R.118 I)",
+			"description_en": "1834–1839 21.5-megapixel original watercolor drawing \"Dawne obwarowania Krakowa, Baszta Ceklarzy\" documenting the medieval Executioners' Tower of Kraków's city walls by Kajetan Wincenty Kielisiński (1808–1849) after Jerzy Głogowski (1777–1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków",
+				"19th-century drawings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1839"
+		},
+		{
+			"seq": 19,
+			"stem": "Jacques Callot - La promenade etching (1621-1622, Polona G.2714 Sz.)",
+			"description_en": "1621–1622 Baroque landscape etching \"La promenade\" depicting a couple strolling along a riverbank by Lorraine printmaker Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1622"
+		},
+		{
+			"seq": 20,
+			"stem": "Jacques Callot - Le Ponte-Vecchio a Florence etching (1621-1622, Polona G.2709 Sz.)",
+			"description_en": "1621–1622 Baroque cityscape etching \"Le Ponte-Vecchio, à Florence\" showing the Arno bridge in Florence by Lorraine printmaker Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"Ponte Vecchio",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1622"
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Beyer - Count Karol Joachim Korwin-Krasinski portrait photograph (Warsaw 1860, Polona F.14773 W)",
+			"description_en": "1860 Warsaw studio carte-de-visite portrait photograph of Count Karol Joachim Korwin-Krasiński by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Emilian Bronikowski portrait photograph (Warsaw 1860-1867, Polona F.48080 AFF.III-74)",
+			"description_en": "1860–1867 Warsaw studio carte-de-visite portrait photograph of Emilian Bronikowski by Polish photographer Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Krakow Exhibition of Antiquities 1858-1859 Plate 29 swords and armor 73 MP albumen photograph (Krakow 1859, Polona F.120118 V)",
+			"description_en": "1859 72.9-megapixel archival albumen plate \"Wystawa starożytności i zabytków sztuki w Krakowie 1858/1859, tabl. 29\" documenting historic Polish swords and armor pieces within an ornamental lithographed border, photographed by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1850s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Edmund Stawiski portrait photograph (Warsaw ca. 1863, Polona F.119286 W)",
+			"description_en": "Ca. 1863 Warsaw studio carte-de-visite portrait photograph of Polish agricultural historian and writer Edmund Stawiski (1813–1890) by Karol Beyer (1818–1877); National Library of Poland.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy t. 40, nr 1022 (29 January 1885) Antoni Edward Odyniec front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "29 January 1885 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 40, no. 1022) featuring a memorial wood-engraved portrait of Romantic poet Antoni Edward Odyniec, published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"Antoni Edward Odyniec",
+				"1885 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1885-01-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy t. 39, nr 1000 (28 August 1884) Jubilee 1000th issue front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "28 August 1884 Warsaw special Jubilee 1000th issue front page (\"NUMER 1000\") of the Polish illustrated weekly \"Kłosy\" (vol. 39, no. 1000), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1884 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1884-08-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Gioachino Rossini - Polonez z opery Oblezenie Koryntu 21 MP sheet music (Warsaw Conservatory Lithography 1827, Polona Mus.II.21.780 Cim.)",
+			"description_en": "1827 Warsaw 21.3-megapixel early lithographed piano sheet music title page of \"Polonez : z opery Oblężenie Koryntu\" (Le siège de Corinthe by Gioachino Rossini, 1792–1868), printed at the Warsaw Conservatory Lithography; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 31,
+			"stem": "Karol Kurpinski - Piesn oblakanej Wandy from Zamek na Czorsztynie sheet music (Warsaw Echo Muzyczne 1881, Polona Mus.III.127.186 11 Cim.)",
+			"description_en": "1881 Warsaw vocal-piano sheet music opening page of \"Pieśń obłąkanej Wandy : z operetki Zamek na Czorsztynie\" by Polish opera composer Karol Kurpiński (1785–1857), published by Echo Muzyczne; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1881"
+		},
+		{
+			"seq": 32,
+			"stem": "Karol Kurpinski arr. Jozef Brzowski - Polonoise 1 June 1830 court ball sheet music (Warsaw Klukowski 1830, Polona Mus.II.17.293 Cim.)",
+			"description_en": "1830 Warsaw piano sheet music title page of \"Polonoise : composée pour le bal à la cour le 1 juin 1830\" by Karol Kurpiński (1785–1857), arranged by Józef Brzowski (1805–1888) and published by Klukowski; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 33,
+			"stem": "Karol Kurpinski - Taniec polski 23 MP sheet music (Warsaw Gebethner and Wolff ca. 1865, Polona Mus.III.153.997)",
+			"description_en": "Ca. 1865 Warsaw 22.8-megapixel piano sheet music title page of \"Taniec polski\" by Polish composer Karol Kurpiński (1785–1857), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 34,
+			"stem": "Gioachino Rossini - Kawatina z opery Sroka zlodziej La gazza ladra sheet music (Warsaw F. Klukowski 1825, Polona Mus.II.17.847 Cim.)",
+			"description_en": "1825 Warsaw early Polish vocal-piano score opening page of \"Kawatina z opery Sroka złodziej\" (La gazza ladra) by Gioachino Rossini (1792–1868), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 36,
+			"stem": "Jacques Offenbach - Orfeusz w piekle Orphee aux enfers 22 MP ornate sheet music (Warsaw J. Kaufmann 1861, Polona Mus.III.112.598 1 Cim.)",
+			"description_en": "1861 Warsaw 22.3-megapixel ornate lithographed Polish-edition vocal-piano title page of \"Najpiękniejsze śpiewy z opery J. Offenbacha Orfeusz w piekle\" (Orphée aux enfers) by Jacques Offenbach (1819–1880), published by J. Kaufmann i Spółka; National Library of Poland.",
+			"categories": [
+				"Jacques Offenbach",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		}
+	]
+}
