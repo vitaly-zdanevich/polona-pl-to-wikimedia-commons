@@ -1,0 +1,389 @@
+{
+	"batch": 187,
+	"summary_title": "Add Polona Batch 187 manifest and receipts",
+	"summary_body": "Adds 29 curated full-resolution public-domain scans from Polona.pl: four 1487-1499 incunabula (1499 Venice Aldus Manutius Greek Epistolae Part II, 1492 Venice Cicero Epistolae ad familiares, 1488 Strasbourg Johannes de Werdena Sermones Dormi secure, 1487 Nuremberg Anton Koberger Pierre de La Palud Sermones Thesauri novi), four 34-95 MP historic military battle plans (95 MP 1842 plan of the 1651 Battle of Berestechko, 56 MP 1809 Battle of Wagram, 51 MP 1811 Battle of Aspern-Essling drawn by Wiktor Kozlowski, and 34 MP ca. 1835 Paris 1683 Battle of Vienna), four 1616-1848 prints (72 MP Jan Feliks Piwarski Lament Opatowski, 55 MP Matthaus Merian after Antonio Tempesta Peace of Cambrai, 23 MP 1617 Jacques Callot Les deux Turcs, and Johann Elias Ridinger equestrian fencing engraving), seven 1855-1885 archival photographs (33 MP Konrad Brandel Adwokat przed sprawa & Sprawa o ges after Franciszek Kostrzewski, 16 MP Konrad Brandel portrait of Polish writer Narcyza Zmichowska, three verso-verified Brandel portraits, and ca. 1855 KUL Karol Beyer Krzysztof Grotthus), four 1867-1874 Wikidata-linked Klosy issues, and six 1810-1855 scores (1810 & 1822 Vienna Rossini, two Antoni Katski BJ editions, and two Warsaw Giacomo Meyerbeer editions including 1837 Robert Diabel arr. Ignacy Feliks Dobrzynski and 1841 Mina).",
+	"creator_death_years": {
+		"Johannes de Werdena (?-1437) Autor": 1437,
+		"La Palu, Pierre de (1278-1342) Autor": 1342,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Piwarski, Jan Feliks (1794-1859). Rytownik": 1859,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Beyer, Karol (1817-1877)": 1877,
+		"Brandel, Konrad (1838-1920). Fotografie": 1920,
+		"Kątski, Antoni (1817-1889)": 1899,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Meyerbeer, Giacomo (1791-1864)": 1864
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johannes de Werdena - Sermones Dormi secure rubricated incunabulum leaf (Strasbourg Georg Husner 1487-1488, Polona SD Inc.F.1832)",
+			"description_en": "1487–1488 Strasbourg rubricated incunabulum leaf of \"Sermones Dormi secure de tempore et de sanctis\" by German Franciscan preacher Johannes von Werden (d. 1437), printed by Georg Husner; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1488"
+		},
+		{
+			"seq": 2,
+			"stem": "Cicero - Epistolae ad familiares 18 MP incunabulum title page (Venice Bartolomeo de Zani 1492, Polona SD Inc.F.1282 adl.)",
+			"description_en": "1492 Venice 18.3-megapixel incunabulum leaf of \"Epistolae ad familiares\" by Marcus Tullius Cicero (106–43 BCE) with commentaries by Ubertino da Crescentino and Martino Filetico, printed by Bartolomeo de Zani on 19 October 1492; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Cicero",
+				"National Library of Poland"
+			],
+			"author_override": "Marcus Tullius Cicero (106–43 BCE)",
+			"date_override": "1492-10-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Aldus Manutius and Marcus Musurus - Epistolae diversorum philosophorum Greek Aldine incunabulum Part II leaf (Venice 1499, Polona SD Inc.Qu.74a adl.)",
+			"description_en": "1499 Venice Aldine Press Greek incunabulum leaf (Part II) of \"Epistolae diversorum philosophorum, oratorum, rhetorum, Graece\" edited by Marcus Musurus (1470–1517) and printed by Aldus Manutius (ca. 1450–1515); National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Aldus Manutius",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Marcus Musurus (1470–1517, editor) and Aldus Manutius (ca. 1450–1515, printer)",
+			"date_override": "1499",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Pierre de La Palud - Sermones Thesauri novi 19 MP incunabulum leaf (Nuremberg Anton Koberger 1487, Polona SD Inc.F.1306)",
+			"description_en": "1487 Nuremberg 19.1-megapixel incunabulum opening leaf of \"Sermones Thesauri novi de tempore et de sanctis\" attributed to French Dominican theologian Pierre de La Palud (1278–1342), printed by Anton Koberger on 20 February 1487; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1487-02-20"
+		},
+		{
+			"seq": 8,
+			"stem": "Wiktor Kozlowski - Batailles d Aspern et d Essling 21-22 May 1809 51 MP military battle map (1811, Polona ZZK 46 087)",
+			"description_en": "1811 51.1-megapixel engraved military battle plan \"Batailles d'Aspern et d'Essling le 21 et 22 May 1809\" showing Danube bridges and troop formations drawn by Wiktor Kazimierz Grzegorz Kozłowski (1791–1858); National Library of Poland.",
+			"categories": [
+				"Battle of Aspern",
+				"Old maps of Austria",
+				"National Library of Poland"
+			],
+			"author_override": "Wiktor Kazimierz Grzegorz Kozłowski (1791–1858)",
+			"date_override": "1811",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Caliste Nalecz-Borzewski - Plan de la bataille de Vienne 12 September 1683 34 MP hand-colored map (Paris ca. 1835, Polona ZZK 28 021)",
+			"description_en": "Ca. 1835 Paris 34.0-megapixel hand-colored historical battle plan \"Plan de la bataille de Vienne livrée le 12 Septembre 1683\" by Caliste Nałęcz-Borzewski after Leander Anguissola (1652–1730) and Carlo Camucio (1706–1788); National Library of Poland.",
+			"categories": [
+				"Battle of Vienna",
+				"Old maps of Vienna",
+				"National Library of Poland"
+			],
+			"author_override": "Caliste Nałęcz-Borzewski (fl. 1835)",
+			"date_override": "1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Wspolczesny plan bitwy pod Beresteczkiem 30 June 1651 95 MP battle map (1842, Polona ZZK 9 732)",
+			"description_en": "1842 95.3-megapixel Polish historical military battle plan \"Współczesny plan bitwy pod Beresteczkiem 30 czerwca 1651\" depicting the Battle of Berestechko between the Polish-Lithuanian Commonwealth and Cossack-Tatar forces, copied from Dmitry Bantysh-Kamensky (1788–1850); National Library of Poland.",
+			"categories": [
+				"Battle of Berestechko",
+				"Old maps of Ukraine",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"author_override": "After Dmitry Bantysh-Kamensky (1788–1850)",
+			"date_override": "1842",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Schlacht bey Wagram 6 July 1809 56 MP Napoleonic battle map (1809, Polona ZZK 5 321)",
+			"description_en": "1809 56.1-megapixel contemporary engraved military battle map \"Schlacht bey Wagram am 6.ten July 1809\" showing French and Austrian deployments north of Vienna; National Library of Poland.",
+			"categories": [
+				"Battle of Wagram",
+				"Old maps of Austria",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous early 19th-century cartographer",
+			"date_override": "1809",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Matthaus Merian after Antonio Tempesta - Peace of Cambrai 55 MP historical etching (1615-1616, Polona G.30913 WAF.224)",
+			"description_en": "1615–1616 54.7-megapixel Baroque historical etching depicting the Peace of Cambrai by Swiss-German engraver Matthäus Merian the Elder (1593–1650) after Antonio Tempesta (1555–1630); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1616"
+		},
+		{
+			"seq": 15,
+			"stem": "Johann Elias Ridinger - Drawing the sword at a walk equestrian engraving (1734-1767, Polona G.32528)",
+			"description_en": "1734–1767 Baroque equestrian engraving \"Die Ziehung des Degens im Schritt = En tirant l'épée au pas\" by German printmaker Johann Elias Ridinger (1698–1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"18th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1767"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Feliks Piwarski - Lament Opatowski Renaissance relief 72 MP zincograph (1848, Polona G.50947 II)",
+			"description_en": "1848 71.6-megapixel print reproducing figures from the 16th-century bronze relief \"Lament Opatowski\" (Szydłowiecki tomb monument in Opatów Collegiate Church) by Polish artist Jan Feliks Piwarski (1794–1859); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1848"
+		},
+		{
+			"seq": 21,
+			"stem": "Jacques Callot - Les deux Turcs coiffes d un turban 23 MP etching (1617, Polona G.2674 Sz.)",
+			"description_en": "1617 22.9-megapixel Baroque costume etching \"Les deux Turcs coiffés d'un turban avec une aigrette\" (from the Capricci / Varie Figure series) by Lorraine printmaker Jacques Callot (1592–1635); National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1617"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Krzysztof Grotthus portrait photograph (Warsaw ca. 1844-1855, Polona KUL F-827)",
+			"description_en": "Ca. 1844–1855 Warsaw early portrait photograph of Krzysztof Grotthus by pioneering Polish photographer Karol Beyer (1818–1877); University Library of the Catholic University of Lublin (KUL).",
+			"categories": [
+				"Karol Beyer",
+				"1850s portrait photographs of men"
+			],
+			"author_override": "Karol Beyer (1818–1877)",
+			"date_override": "1855"
+		},
+		{
+			"seq": 23,
+			"stem": "Konrad Brandel after Franciszek Kostrzewski - Adwokat przed sprawa 33 MP albumen photograph (Warsaw Altenberg and Robitschek 1876, Polona F.56999 G)",
+			"description_en": "1876 Warsaw 33.4-megapixel albumen art reproduction photograph \"Adwokat przed sprawą\" (The Lawyer before the Trial) by Konrad Brandel (1838–1920) after a satirical genre drawing by Franciszek Kostrzewski (1826–1911), published by Altenberg i Robitschek; National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 24,
+			"stem": "Konrad Brandel - Adam Wojciechowski portrait photograph (Warsaw 1870-1879, Polona F.73825 W)",
+			"description_en": "1870–1879 Warsaw 12.6-megapixel studio carte-de-visite portrait photograph of Adam Wojciechowski by Polish photographer Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 25,
+			"stem": "Konrad Brandel after Franciszek Kostrzewski - Sprawa o ges 33 MP albumen photograph (Warsaw Altenberg and Robitschek 1876, Polona F.57001 G)",
+			"description_en": "1876 Warsaw 33.0-megapixel albumen art reproduction photograph \"Sprawa o gęś\" (The Lawsuit over a Goose) by Konrad Brandel (1838–1920) after a genre drawing by Franciszek Kostrzewski (1826–1911), published by Altenberg i Robitschek; National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 26,
+			"stem": "Konrad Brandel - Woman from the Swiacki and Korzeniowski family circle portrait photograph (Warsaw 1870-1875, Polona F.52529 W)",
+			"description_en": "1870–1875 Warsaw 13.8-megapixel studio carte-de-visite portrait photograph of a lady from the Świacki and Korzeniowski family circle by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Konrad Brandel - Polish writer Narcyza Zmichowska 16 MP portrait photograph (Warsaw before 1876, Polona F.2052 W)",
+			"description_en": "Pre-1876 Warsaw 15.9-megapixel studio oval portrait photograph of Polish novelist, poet, and women's rights pioneer Narcyza Żmichowska (1819–1876) by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"Narcyza Żmichowska",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 28,
+			"stem": "Konrad Brandel - Wladyslaw Kajetan Zarnowski portrait photograph (Warsaw ca. 1885, Polona F.94937)",
+			"description_en": "Ca. 1885 Warsaw studio portrait photograph of Władysław Kajetan Żarnowski by Polish photographer Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1880s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy t. 19, nr 488 (5 November 1874) 27 MP front page (Warsaw S. Lewental, Polona P.35004 A)",
+			"description_en": "5 November 1874 Warsaw 26.6-megapixel original-paper front page of the Polish illustrated weekly \"Kłosy\" (vol. 19, no. 488), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1874 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1874-11-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy t. 5, nr 113 (29 August 1867) front page (Warsaw S. Lewental, Polona P.35004 A)",
+			"description_en": "29 August 1867 Warsaw original-paper front page of the Polish illustrated weekly \"Kłosy\" (vol. 5, no. 113), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1867-08-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy t. 4, nr 84 (6 February 1867) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "6 February 1867 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 4, no. 84), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1867-02-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy t. 4, nr 100 (29 May 1867) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "29 May 1867 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 4, no. 100), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1867-05-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Antoni Katski - Trois meditations Op. 33 dedicated to Cherubini sheet music (Brussels L. Lahou 1845-1855, Polona BJ Muz. 14420 III)",
+			"description_en": "1845–1855 Brussels piano sheet music title page of \"Trois méditations pour le piano, Op. 33\" dedicated to Luigi Cherubini by Polish pianist Antoni Kątski (1817–1899), published by L. Lahou; Jagiellonian Library.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"author_override": "Antoni Kątski (1817–1899)",
+			"date_override": "1855"
+		},
+		{
+			"seq": 34,
+			"stem": "Gioachino Rossini arr. Anton Diabelli - Ouverture zu Oper Zelmira 22 MP sheet music (Vienna Artaria, Polona Mus.II.20.716 Cim.)",
+			"description_en": "Early 19th-century Vienna 22.3-megapixel piano overture title page of \"Ouverture zu Oper Zelmira\" by Gioachino Rossini (1792–1868), arranged by Anton Diabelli (1781–1858) and published by Artaria & Comp.; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Anton Diabelli",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 35,
+			"stem": "Gioachino Rossini - La Partenza piano four hands 22 MP sheet music (Vienna T. Mollo 1822, Polona Mus.II.20.718 Cim.)",
+			"description_en": "1822 Vienna 22.1-megapixel piano four-hands sheet music title page of \"La Partenza\" by Gioachino Rossini (1792–1868), published by Tranquillo Mollo; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 36,
+			"stem": "Antoni Katski - Ne m oubliez pas Op. 152 sheet music (Warsaw R. Friedlein 1853, Polona BJ Muz. 3082 III)",
+			"description_en": "1853 Warsaw ornate piano sheet music title page of \"Ne m'oubliez pas : romance sans paroles, Op. 152\" dedicated to Prince Kazimierz Lubomirski by Polish composer Antoni Kątski (1817–1899), published by Rudolf Friedlein; Jagiellonian Library.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"author_override": "Antoni Kątski (1817–1899)",
+			"date_override": "1853"
+		},
+		{
+			"seq": 38,
+			"stem": "Giacomo Meyerbeer arr. Ignacy Feliks Dobrzynski - Wyjatki z opery Robert Diabel sheet music (Warsaw G. Sennewald 1837, Polona Mus.III.162.190 Cim.)",
+			"description_en": "1837 Warsaw early piano sheet music title page of \"Wyjątki z opery Robert Diabeł\" (Robert le diable by Giacomo Meyerbeer, 1791–1864), arranged by Polish composer Ignacy Feliks Dobrzyński (1807–1867) and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 39,
+			"stem": "Giacomo Meyerbeer - Mina barcarolla Wybor spiewow 25 MP ornate sheet music (Warsaw 1841, Polona Mus.III.128.715 Cim.)",
+			"description_en": "1841 Warsaw 25.0-megapixel ornate lithographed vocal anthology title page for \"Mina : barcarolla\" by Giacomo Meyerbeer (1791–1864); National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		}
+	]
+}
