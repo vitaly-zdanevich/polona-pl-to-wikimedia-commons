@@ -1,0 +1,279 @@
+{
+	"batch": 220,
+	"summary_title": "Add Polona Batch 220 manifest and receipts",
+	"summary_body": "Adds 22 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1488-1520 early prints (1488 & 1490 Strasbourg Georg Husner Modus legendi abbreviaturas legal incunabula & 1520 Paris Guillaume Pepin Rosarium aureum at Franciscan Library), seven 47-161 MP 18th-19th-century maps & atlases (161 MP 1750 Homann Heirs Atlas Silesiae title page at KUL, 141 MP 1843 Vienna Franz Raffelsperger Bohemia, 105 MP 1855 Breslau Crimean War Special Karte der Krim, 100 MP 1824 Tarnopol District Galicia, 76 MP 1854 Winterthur Aleksander Stryjenski Duchy of Savoy, 58 MP 1859 Eduard Beck Bernese Oberland relief map, 47 MP ca. 1800 Johann Elert Bode celestial hemispheres), three 11-46 MP archival albumen photographs (two 46 MP 1880 Kolomyja Juliusz Dutkiewicz Pokucie exhibition views & 11 MP ca. 1870 Vienna verso-stamped Josef Lowy cabinet portrait of Japanese visitors with calligraphy signatures on verso), three 1878-1888 Klosy issues, and six 1838-1861 scores highlighted by 1838 Vienna Diabelli 24 MP Franz Liszt Erlkonig after Schubert, 1839 Lob der Thranen, and 1842 St. Petersburg Chopin Deux mazurkas executees par Fr. Liszt.",
+	"creator_death_years": {
+		"Beck, Eduard (1820-1900)": 1900,
+		"Raffelsperger, Franz (1793-1861)": 1861,
+		"Dutkiewicz, Juliusz": 1908,
+		"Löwy, Josef (1834-1902)": 1902,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Osborne, George Alexander (1806-1893)": 1893,
+		"Goria, Alexandre Édouard (1823-1860)": 1860,
+		"Ascher, Joseph (1829-1869)": 1869
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Guillaume Pepin - Rosarium aureum mysticum woodcut opening spread (Paris Claude Chevallon 1520, Polona Franciscan 7497 I)",
+			"description_en": "1520 Paris 16.4-megapixel Renaissance black-letter opening spread of \"Rosarium aureum mysticum\" by Dominican theologian Guillaume Pépin (1450-1533), published by Claude Chevallon; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"1520 books",
+				"Latin-language books",
+				"Books from France"
+			],
+			"author_override": "Guillaume Pépin (1450–1533)",
+			"date_override": "1520",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Modus legendi abbreviaturas cum aliis tractatibus iuridicis incunabulum title page (Strasbourg Georg Husner 1488, Polona SD Inc.F.1711 adl.)",
+			"description_en": "26 February 1488 Strasbourg 18.4-megapixel Gothic incunabulum title page of the medieval legal compendium \"Modus legendi abbreviaturas cum aliis tractatibus iuridicis\" (including Johannes Auerbach, Bartolus de Saxoferrato, Pope Innocent IV), printed by Georg Husner (Typographus Iordani); National Library of Poland.",
+			"categories": [
+				"1488 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"date_override": "1488-02-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Modus legendi abbreviaturas in utroque iure incunabulum title page (Strasbourg Georg Husner 1490, Polona SD Inc.F.1025)",
+			"description_en": "9 August 1490 Strasbourg 15.1-megapixel Gothic incunabulum title page of \"Modus legendi abbreviaturas in utroque iure sive processus iuris\", printed by Georg Husner (Typographus Iordani); National Library of Poland.",
+			"categories": [
+				"1490 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"date_override": "1490-08-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Eduard Beck - Carte de l Oberland bernois 58 MP Swiss relief map (Bern 1859, Polona ZZK 12 703)",
+			"description_en": "1859 Bern 57.6-megapixel Swiss chromolithographed topographic relief map \"Carte de l'Oberland bernois\" by Eduard Beck (1820-1900), published by Atelier de Relief topographique d'Édouard Beck; National Library of Poland.",
+			"categories": [
+				"Maps of the history of the canton of Bern",
+				"1859 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 7,
+			"stem": "Special Karte der Krim nach PPN Huot Crimean War 105 MP map with Sevastopol panoramas (Breslau 1855, Polona ZZK 662)",
+			"description_en": "1855 Breslau (Wrocław) 104.8-megapixel Crimean War map \"Special Karte der Krim nach P. P. N. Huot\" featuring inset mountain views and Sevastopol harbor plan, engraved by R. Flender and published by Johann Urban Kern (1811-1868); National Library of Poland.",
+			"categories": [
+				"Old maps of Crimea",
+				"Crimean War",
+				"1855 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1855",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Karte des Tarnopoler Kreises nach Liesganig Ternopil District 100 MP map (1824, Polona ZZK 1 408)",
+			"description_en": "1824 99.7-megapixel detailed Austrian Galician district map \"Karte des Tarnopoler Kreises: nach der Liesganig'schen Prov. Karte Galiziens\" depicting the Ternopil (Tarnopol) district in Podolia/Galicia; National Library of Poland.",
+			"categories": [
+				"Old maps of Ternopil Oblast",
+				"1824 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1824",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Johann Elert Bode - Celestial hemispheres and lunar phases 47 MP astronomical engraving (ca. 1800, Polona ZZK 0.164)",
+			"description_en": "Ca. 1800 46.5-megapixel copperplate astronomical star-chart sheet depicting the northern and southern celestial hemispheres and lunar phases, drawn by German astronomer Johann Elert Bode (1747-1826) and engraved by Friedrich Guimpel (1774-1839) and Carl Christian Glassbach; National Library of Poland.",
+			"categories": [
+				"Johann Elert Bode",
+				"Celestial maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1800",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Homann Heirs - Atlas Silesiae id est Ducatus Silesiae 161 MP title page (Nuremberg 1750, Polona KUL A-6)",
+			"description_en": "1750 Nuremberg 160.8-megapixel typographic folio title page of \"Atlas Silesiae, id est Ducatus Silesiae generaliter quatuor mappis nec non specialiter XVI mappis tot principatus repraesentantibus\" published by Homann Heirs; Catholic University of Lublin Library.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"1750 books",
+				"Silesia"
+			],
+			"date_override": "1750",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Franz Raffelsperger - Karte des Konigreiches Boehmen 141 MP typometric map (Vienna 1843, Polona ZZK 461)",
+			"description_en": "1843 Vienna 141.2-megapixel hand-colored typometric map \"Karte des Königreiches Boehmen\" printed by Austrian cartographer and inventor of typometric map printing Franz Raffelsperger (1793-1861); National Library of Poland.",
+			"categories": [
+				"Franz Raffelsperger",
+				"Old maps of Bohemia",
+				"1843 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 12,
+			"stem": "Aleksander Stryjenski - Carte du Duche de Savoie 76 MP lithographed map (Winterthur J. Wurster 1854, Polona ZZK 834)",
+			"description_en": "1854 Winterthur 76.1-megapixel detailed Alpine topographic map \"Carte du Duché de Savoie d'après la carte de l'état-major général\" compiled by Polish-Swiss military engineer and cartographer Aleksander Stryjeński (Alexandre Stryienski, 1803/1804-1875), published by J. Wurster & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of Savoie",
+				"1854 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Aleksander Stryjeński (1804–1875)",
+			"date_override": "1854",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Juliusz Dutkiewicz - Pokucie Czernelica Castle residential house of King John III Sobieski 46 MP albumen photograph (Kolomyja 1880, Polona F.12719)",
+			"description_en": "1880 Kołomyja 46.3-megapixel archival albumen photograph \"Pokucie, powiat horodeński: widok domu mieszkalnego wewnątrz zamku Czernelickiego w którym Król Jan III jako Hetman przebywał\" (Chernelytsia Castle residence where John III Sobieski stayed), photographed by Juliusz Dutkiewicz (1834-ca. 1908) for the 1880 Pokucie Ethnographic Exhibition; National Library of Poland.",
+			"categories": [
+				"Historical images of Chernelytsia",
+				"Juliusz Dutkiewicz",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 22,
+			"stem": "Juliusz Dutkiewicz - Pokucie Ethnographic Exhibition pavilion in Kolomyja 46 MP albumen photograph (1880, Polona F.12722)",
+			"description_en": "1880 Kołomyja 46.1-megapixel archival albumen photograph documenting the festively decorated wooden pavilion of the 1880 Pokucie Ethnographic Exhibition in Kołomyja (Kolomyia, Ukraine), photographed by Juliusz Dutkiewicz (1834-ca. 1908); National Library of Poland.",
+			"categories": [
+				"Juliusz Dutkiewicz",
+				"Kolomyia",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Josef Lowy - Group portrait of Japanese visitors in kimono cabinet photograph (Vienna ca. 1870, Polona F.15178)",
+			"description_en": "Ca. 1870 Vienna 10.6-megapixel archival albumen cabinet portrait of five Japanese visitors in traditional kimono seated in studio (associated with the early Meiji delegation / 1873 Vienna World's Fair), by Imperial Court photographer Josef Löwy (1834-1902), verso-stamped \"J. Löwy Wien\" with Japanese calligraphy inscriptions; National Library of Poland.",
+			"categories": [
+				"Photographs by Josef Löwy",
+				"19th-century photographs of Japan",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Klosy Vol. 27 No. 679 4 July 1878 front page (Warsaw Salomon Lewental 1878, Polona Klosy-1878-679)",
+			"description_en": "4 July 1878 Warsaw 25.1-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 27, No. 679), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1878 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1878-07-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy Vol. 37 No. 940 5 July 1883 front page (Warsaw Salomon Lewental 1883, Polona Klosy-1883-940)",
+			"description_en": "5 July 1883 Warsaw 25.1-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 37, No. 940), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1883 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1883-07-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 47 No. 1217 25 October 1888 front page (Warsaw Salomon Lewental 1888, Polona Klosy-1888-1217)",
+			"description_en": "25 October 1888 Warsaw 12.1-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 47, No. 1217), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1888 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1888-10-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Frederic Chopin - Deux mazurkas executees a St Petersbourg par Fr. Liszt blue-border 24 MP title page (Saint Petersburg M. Bernard 1842, Polona Mus.III.78.780)",
+			"description_en": "1842 Saint Petersburg 23.7-megapixel blue-ink ornamental title page of \"Deux mazurkas de Fr. Chopin exécutées à St. Pétersbourg par Fr. Liszt\" published by M. Bernard during Franz Liszt's historic 1842 Russian concert tour; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 28,
+			"stem": "Franz Liszt after Franz Schubert - Lob der Thranen 27 MP first edition title page (Vienna Tobias Haslinger 1839, Polona Mus.II.20.707)",
+			"description_en": "1839 Vienna 27.3-megapixel first-edition engraved title page of \"Lob der Thränen: Lied von Fr. Schubert für das Piano-Forte übertragen von F. Liszt\" (S. 557), published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Sheet music of Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 29,
+			"stem": "George Alexander Osborne after Rossini - Mi manca la voce Mose in Egitto title page (Mainz Schott 1852-1859, Polona Mus.III.69.317)",
+			"description_en": "1852-1859 Mainz 11.9-megapixel title page of \"Mi manca la voce de l'opéra Mosè in Egitto de Rossini transcrit pour piano\" by Irish composer George Alexander Osborne (1806-1893), published by B. Schott; National Library of Poland.",
+			"categories": [
+				"Mosè in Egitto",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852–1859"
+		},
+		{
+			"seq": 30,
+			"stem": "Alexandre Goria after Verdi - Rigoletto Illustrations Op. 94 30 MP title page (Mainz Schott 1858-1861, Polona Mus.III.146.138)",
+			"description_en": "1858-1861 Mainz 30.4-megapixel title page of \"Rigoletto, opéra de Verdi: Illustrations pour piano, Op. 94\" by French pianist Alexandre Édouard Goria (1823-1860), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Rigoletto",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858–1861"
+		},
+		{
+			"seq": 32,
+			"stem": "Joseph Ascher after Verdi - Minuetto di Rigoletto Op. 37 title page (Mainz Schott 1852-1859, Polona Mus.III.75.353)",
+			"description_en": "1852-1859 Mainz 11.8-megapixel title page of \"Minuetto di Rigoletto de Verdi pour piano, Op. 37\" by Dutch-French composer Joseph Ascher (1829-1869), published by Les Fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Rigoletto",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852–1859"
+		},
+		{
+			"seq": 33,
+			"stem": "Franz Liszt after Franz Schubert - Erlkonig S. 558 No. 4 24 MP first edition title page (Vienna Diabelli 1838, Polona Mus.III.106.330)",
+			"description_en": "1838 Vienna 24.0-megapixel first-edition title page of \"Erlkönig: Lied von Franz Schubert für das Piano-Forte übertragen von Fr. Liszt, No. 4\" (from 12 Lieder von Franz Schubert, S. 558), published by Anton Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"D 328 – Erlkönig, Op. 1 (Schubert)",
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		}
+	]
+}
