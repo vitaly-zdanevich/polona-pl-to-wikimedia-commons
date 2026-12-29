@@ -1,0 +1,396 @@
+{
+	"batch": 207,
+	"summary_title": "Add Polona Batch 207 manifest and receipts",
+	"summary_body": "Adds 31 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1533-1629 early prints (1533 Krakow Florian Ungler Christoph Hegendorff Compendiaria conscribendarum epistolarum ratio, 1573 Wittenberg Johann Graf von Hardeck Orationes duae incl. oration on the 1572 supernova/comet, 1629 Leipzig Johann Buchler Thesaurus Conscribendarum Epistolarum at BJ), five 32-179 MP 17th-18th-century maps (179 MP 1699 Petrus Schenk Silesia, 163 MP 1652 Claes Janszoon Visscher decorative border map of Italy, 125 MP 1618 Braun & Hogenberg hand-colored Zamosc fortress plan, 98 MP 1728 Pieter van der Aa Zamosc, 32 MP 1753 Elblag Johann Friedrich Endersch Zulawy/Vistula Delta three islands), five 6-130 MP master engravings (130 MP pre-1832 Pierre Charles Coqueret after Carle Vernet horses in stable, 57 MP pre-1641 Anthony van Dyck etching of Lucas Vorsterman at 5x higher res, 54 MP 1615-1616 Matthaus Merian after Tempesta Triumph of Charles V, 52 MP 1822 Paris after Horace Vernet Death of Prince Jozef Poniatowski, 1742 Fridrich/Rugendas equestrian portrait), seven 56-58 MP ca. 1880 Fratelli Alinari Florentine Renaissance art albumen prints (Baptistery South Doors by Andrea Pisano, Bargello Giambologna Mercury, five Palazzo Pitti masterpieces), four 1860-1874 Tygodnik Illustrowany issues (incl. 1874 Widoki Wilna & Brzegi Niemna), and seven 1840-1880 Schumann/Liszt/Mendelssohn scores (incl. 1880 Franz Liszt Polonaise from Tchaikovsky's Eugene Onegin).",
+	"creator_death_years": {
+		"Hegendorph, Christoph (1500-1540)": 1540,
+		"Buchler, Johann (1570-1640)": 1640,
+		"Visscher, Claes Janszoon (1587-1652)": 1652,
+		"Endersch, Johann Friedrich (1705-1769). Autor": 1769,
+		"Coqueret, Pierre Charles (1761-1832) Rytownik": 1832,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Van Dyck, Anton (1599-1641). Rytownik": 1641,
+		"Schumann, Robert (1810-1856) Kompozytor": 1856,
+		"Liszt, Ferenc (1811-1886) Kompozytor": 1886,
+		"Mendelssohn-Bartholdy, Felix (1809-1847)": 1847
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Christoph Hegendorff - Compendiaria conscribendarum epistolarum ratio woodcut title page (Krakow Florian Ungler 1533, Polona SD XVI.O.6437)",
+			"description_en": "1533 Kraków Renaissance title page of \"Compendiaria conscribendarum epistolarum ratio\" by German humanist and Lubrański Academy professor Christoph Hegendorff (Hegendorphinus, 1500-1540), printed by Florian Ungler; National Library of Poland.",
+			"categories": [
+				"1533 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1533"
+		},
+		{
+			"seq": 2,
+			"stem": "Johann Buchler - Thesaurus Conscribendarum Epistolarum title page (Leipzig Rehefeld and Grosse 1629, Polona BJ Bien. A. III. 20)",
+			"description_en": "1629 Leipzig 7.0-megapixel title page of \"Thesaurus Conscribendarum Epistolarum\" by German philologist Johann Buchler (1570-1640), printed for Elias Rehefeld and Johann Grosse; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1629 books",
+				"Latin-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1629"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Graf von Hardeck - Orationes duae una de legibus altera de cometa title page (Wittenberg 1573, Polona SD XVI.O.4345)",
+			"description_en": "1573 Wittenberg 8.3-megapixel Renaissance title page of \"Orationes duae, una de legibus et disciplina, altera de cometa inter Sidera lucente in mensem septimum\" (referring to the 1572 supernova / 'comet' visible for seven months), delivered by University of Wittenberg Rector Johann Graf von Hardeck and printed by Clemens Schleich and Anton Schöne; National Library of Poland.",
+			"categories": [
+				"1573 books",
+				"Latin-language books",
+				"Books from Germany",
+				"Tycho's Supernova",
+				"National Library of Poland"
+			],
+			"author_override": "Johann Graf von Hardeck (16th century)",
+			"date_override": "1573",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Claes Janszoon Visscher - Tabula Italiae Corsicae Sardiniae decorative border 163 MP map (Amsterdam 1652, Polona ZZK 14 081)",
+			"description_en": "1652 Amsterdam 163.3-megapixel Baroque copperplate carte-à-figures map \"Tabula Italiae, Corsicae, Sardiniae, et adjacentium regnorum\" framed by Italian city views and costume vignettes, by Claes Janszoon Visscher (1587-1652) and engraver Abraham Goos (1589-1640); National Library of Poland.",
+			"categories": [
+				"Claes Jansz. Visscher (II)",
+				"Old maps of Italy",
+				"1652 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 6,
+			"stem": "Pieter van der Aa - Zamoscium nova Poloniae civitas fortress plan 98 MP engraving (Leiden 1728, Polona ZZK 14 889)",
+			"description_en": "1728 Leiden 97.7-megapixel copperplate bird's-eye fortress plan \"Zamoscium: nova Poloniae civitas\" showing the Renaissance ideal city of Zamość founded by Jan Zamoyski, published by Pieter van der Aa (1659-1733); National Library of Poland.",
+			"categories": [
+				"Maps by Pieter van der Aa",
+				"Zamość",
+				"1728 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1728",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Georg Braun and Abraham Hogenberg - Zamoscium nova Poloniae civitas 125 MP hand-colored plan (Cologne 1618, Polona ZZK 19 244)",
+			"description_en": "1618 Cologne 124.7-megapixel hand-colored copperplate bird's-eye fortress plan \"Zamoscium: nova Poloniae civitas\" from \"Civitates Orbis Terrarum\" by Georg Braun (1541-1622) and engraver Abraham Hogenberg (fl. 1590-1656), published by Anton Hierat; National Library of Poland.",
+			"categories": [
+				"Braun & Hogenberg",
+				"Zamość",
+				"1618 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1618",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Petrus Schenk - Mappa geographica exactissima Silesiam 179 MP hand-colored map (Amsterdam 1699, Polona ZZK 14 626)",
+			"description_en": "1699 Amsterdam 178.8-megapixel hand-colored copperplate map \"Mappa geographica exactissima, continens imperatoris haereditarium dominium Silesiam\" published by Petrus Schenk the Elder (1660-1711); National Library of Poland.",
+			"categories": [
+				"Pieter Schenk (I)",
+				"Old maps of Silesia",
+				"1699 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1699",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Johann Friedrich Endersch - Mappa Geographica Trium Insularum in Prussia Zulawy 32 MP map (Elblag 1753, Polona ZZK 1 197)",
+			"description_en": "1753 Elbląg (Elbing) 32.2-megapixel copperplate map \"Mappa Geographica Trium Insularum in Prussia, quae Poloniarum Regni serenissimo paret\" depicting the Vistula Delta islands (Żuławy Wiślane) of Gdańsk, Malbork, and Elbląg, by Johann Friedrich Endersch (1705-1769); National Library of Poland.",
+			"categories": [
+				"Johann Friedrich Endersch",
+				"Żuławy Wiślane",
+				"1753 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1753"
+		},
+		{
+			"seq": 10,
+			"stem": "Pierre Charles Coqueret after Carle Vernet - Two horses in a stable with groom 130 MP aquatint (ante 1832, Polona G.32630)",
+			"description_en": "Pre-1832 130.0-megapixel French aquatint engraving depicting two horses in a stable with a groom sweeping straw, by Pierre Charles Coqueret (1761-1832) after Carle Vernet (1758-1836); National Library of Poland.",
+			"categories": [
+				"Pierre-Charles Coqueret",
+				"Carle Vernet",
+				"Horses in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1832"
+		},
+		{
+			"seq": 12,
+			"stem": "Matthaus Merian after Antonio Tempesta - Triumphal procession of Charles V and Ferdinand I 54 MP etching (1615-1616, Polona G.30914)",
+			"description_en": "1615-1616 54.4-megapixel Baroque etching depicting the triumphal procession of Emperor Charles V and Ferdinand I following the 1529 defense of Vienna, by Matthäus Merian (1593-1650) after Antonio Tempesta (1555-1630); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Charles V, Holy Roman Emperor",
+				"National Library of Poland"
+			],
+			"date_override": "1615–1616"
+		},
+		{
+			"seq": 13,
+			"stem": "Jacob Andreas Fridrich and Jeremias Gottlob Rugendas - Equestrian portrait Dux et Director Circuli Jos. Ant. Ernst (1742, Polona G.68569)",
+			"description_en": "1742 6.0-megapixel Baroque equestrian portrait engraving \"Dux et Director Circuli Jos. Ant. Ernst S.r Chürfurste Durchle in Baijrn\" after Jacob Andreas Fridrich (1684-1751) and Jeremias Gottlob Rugendas (1712-1772); National Library of Poland.",
+			"categories": [
+				"Jeremias Gottlob Rugendas",
+				"Equestrian portraits",
+				"National Library of Poland"
+			],
+			"date_override": "1742",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Anthony van Dyck - Portrait of engraver Lucas Vorsterman 57 MP Iconography etching (ante 1641, Polona G.29003)",
+			"description_en": "Pre-1641 56.8-megapixel Flemish Baroque etching portrait of engraver Lucas Vorsterman (1595-1675) from the \"Iconography\" series by Anthony van Dyck (1599-1641); National Library of Poland.",
+			"categories": [
+				"The 'Iconographie' by Anthony van Dyck",
+				"Lucas Vorsterman (I)",
+				"National Library of Poland"
+			],
+			"date_override": "before 1641"
+		},
+		{
+			"seq": 16,
+			"stem": "After Horace Vernet - Mort du prince Poniatowski Battle of Leipzig 52 MP aquatint (Paris Fontana 1822, Polona G.66570)",
+			"description_en": "1822 Paris 51.9-megapixel aquatint engraving \"Mort du prince Poniatowski\" depicting Marshal Prince Józef Poniatowski plunging on horseback into the White Elster River during the 1813 Battle of Leipzig, engraved by A. V. and P. T. after Horace Vernet (1789-1863) and published by Fontana; National Library of Poland.",
+			"categories": [
+				"Horace Vernet",
+				"Józef Antoni Poniatowski",
+				"National Library of Poland"
+			],
+			"author_override": "A. V. and P. T. after Horace Vernet (1789–1863)",
+			"date_override": "1822",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Fratelli Alinari - Florence Baptistery South Bronze Doors by Andrea Pisano 58 MP albumen photograph (ca. 1880, Polona F.12444)",
+			"description_en": "Ca. 1880 57.6-megapixel archival albumen photograph of the South Bronze Doors of the Florence Baptistery by Andrea Pisano with bronze frieze by Lorenzo Ghiberti, by Fratelli Alinari; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"South doors of the Baptistry (Florence)",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Fratelli Alinari - Andrea del Sarto Holy Family Palazzo Pitti 57 MP albumen print (ca. 1880, Polona F.12396)",
+			"description_en": "Ca. 1880 57.1-megapixel archival albumen photograph by Fratelli Alinari reproducing Andrea del Sarto's \"Holy Family\" in the Galleria Palatina (Palazzo Pitti), Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Galleria Palatina (Florence)",
+				"Andrea del Sarto",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Fratelli Alinari - The Concert Titian Palazzo Pitti 56 MP albumen print (ca. 1880, Polona F.12423)",
+			"description_en": "Ca. 1880 55.8-megapixel archival albumen photograph by Fratelli Alinari reproducing \"The Concert\" (\"Un concerto musicale\", traditionally attributed to Giorgione, now attributed to Titian) in the Galleria Palatina (Palazzo Pitti), Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Concert by Titian",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Fratelli Alinari - The Three Fates Le Parche Palazzo Pitti 58 MP albumen print (ca. 1880, Polona F.12495)",
+			"description_en": "Ca. 1880 57.6-megapixel archival albumen photograph by Fratelli Alinari reproducing \"The Three Fates\" (\"Le Parche\", historically attributed to Michelangelo, now attributed to Francesco Salviati) in the Galleria Palatina (Palazzo Pitti), Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"The Three Fates by Francesco Salviati",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Fratelli Alinari - Andrea del Sarto Annunciation Palazzo Pitti 58 MP albumen print (ca. 1880, Polona F.12395)",
+			"description_en": "Ca. 1880 58.0-megapixel archival albumen photograph by Fratelli Alinari reproducing Andrea del Sarto's \"Annunciation\" in the Galleria Palatina (Palazzo Pitti), Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Galleria Palatina (Florence)",
+				"Andrea del Sarto",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Giambologna Mercury bronze statue Bargello Florence 58 MP albumen print (ca. 1880, Polona F.12481)",
+			"description_en": "Ca. 1880 57.6-megapixel archival albumen photograph by Fratelli Alinari depicting Giambologna's Mannerist bronze statue \"Flying Mercury\" in the Museo Nazionale del Bargello, Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Mercury by Giambologna (Florence)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Fratelli Alinari - Portrait attributed to Andrea del Sarto Palazzo Pitti 58 MP albumen print (ca. 1880, Polona F.12499)",
+			"description_en": "Ca. 1880 58.2-megapixel archival albumen photograph by Fratelli Alinari reproducing the Renaissance portrait historically known as the Self-Portrait of Andrea del Sarto in the Galleria Palatina (Palazzo Pitti), Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Galleria Palatina (Florence)",
+				"Andrea del Sarto",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Tygodnik Illustrowany Vol. 1 No. 18 28 January 1860 front page (Warsaw Jozef Unger 1860, Polona mf. 32894)",
+			"description_en": "28 January 1860 Warsaw 17.8-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 1, No. 18), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1860 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1860-01-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 14 No. 348 29 August 1874 Widoki Wilna front page (Warsaw 1874, Polona mf. 32479)",
+			"description_en": "29 August 1874 Warsaw 17.5-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 14, No. 348) featuring a woodcut view of Vilnius (\"Widoki Wilna\"), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1874 in Poland",
+				"Vilnius in art",
+				"National Library of Poland"
+			],
+			"date_override": "1874-08-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Vol. 13 No. 331 27 January 1866 front page (Warsaw Jozef Unger 1866, Polona mf. 32388)",
+			"description_en": "27 January 1866 Warsaw 16.6-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 13, No. 331), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1866 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1866-01-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 13 No. 325 21 March 1874 Brzegi Niemna front page (Warsaw 1874, Polona mf. 32478)",
+			"description_en": "21 March 1874 Warsaw 17.5-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 13, No. 325) featuring a woodcut view of the Neman River banks (\"Brzegi Niemna\"), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1874 in Poland",
+				"Neman",
+				"National Library of Poland"
+			],
+			"date_override": "1874-03-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Robert Schumann - Phantasiestucke Op. 12 Nr. 3 Warum Jurgenson Edition title page (Moscow ca. 1868, Polona Mus.III.88.965)",
+			"description_en": "Ca. 1868 Moscow 23.9-megapixel Edition Jurgenson title page of \"Oeuvres complètes pour le piano\" by Robert Schumann (1810-1856) (Phantasiestücke Op. 12, No. 3 \"Warum?\"), edited by Nikolay Rubinstein (1835-1881) and Mily Balakirev (1837-1910); National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1868"
+		},
+		{
+			"seq": 30,
+			"stem": "Robert Schumann - Bilder aus Osten 6 Impromptus Op. 66 32 MP title page (Leipzig Fr. Kistner ca. 1880, Polona Mus.III.92.669)",
+			"description_en": "Ca. 1880 Leipzig 32.2-megapixel ornamental title page of \"Bilder aus Osten: 6 Impromptus, Op. 66\" by Robert Schumann (1810-1856), arranged for piano trio by Rudolph Palme (1834-1909) and published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Sheet music of Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Franz Liszt after Tchaikovsky - Polonaise aus Jewgeny Onegin title page (Hamburg D. Rahter 1880, Polona Mus.III.91.839)",
+			"description_en": "1880 Hamburg 21.2-megapixel first-edition title page of \"Polonaise aus Jewgeny Onegin, Oper von P. Tschaikowsky, für Piano von Franz Liszt\" (S. 429) by Franz Liszt (1811-1886) after Pyotr Ilyich Tchaikovsky (1840-1893), published by D. Rahter; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Eugene Onegin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Felix Mendelssohn - Andante und Variationen Op. 83a Allegro brillant Op. 92 title page (Leipzig Breitkopf ca. 1870, Polona Mus.III.75.744)",
+			"description_en": "Ca. 1870 Leipzig 10.5-megapixel title page of \"Original-Werke für das Pianoforte zu vier Händen: Andante und Variationen Op. 83a; Allegro brillant Op. 92\" by Felix Mendelssohn-Bartholdy (1809-1847), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Felix Mendelssohn - Der 42-ste Psalm Op. 42 Collection Litolff cover (Braunschweig 1874-1879, Polona Mus.II.27.624)",
+			"description_en": "1874-1879 Braunschweig 16.2-megapixel Collection Litolff cover of \"Der 42-ste Psalm, Op. 42\" by Felix Mendelssohn-Bartholdy (1809-1847), edited by Franz Abt (1819-1885) and published by Henry Litolff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1874–1879"
+		},
+		{
+			"seq": 34,
+			"stem": "Felix Mendelssohn - Lieder und Gesange mit Begleitung des Pianoforte 25 MP pink-ink cover (Leipzig Breitkopf 1840, Polona Mus.II.22.544)",
+			"description_en": "1840 Leipzig 25.2-megapixel oblong pink-ink ornamental cover of \"Lieder und Gesänge mit Begleitung des Pianoforte\" (No. 16, Volkslied \"Es ist bestimmt in Gottes Rath\") by Felix Mendelssohn-Bartholdy (1809-1847), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 35,
+			"stem": "Felix Mendelssohn - Sechs vierstimmige Lieder im Freien zu singen title page (Leipzig Breitkopf 1840, Polona Mus.II.23.286)",
+			"description_en": "1840 Leipzig 12.4-megapixel early title page of \"Sechs vierstimmige Lieder für Sopran, Alt, Tenor und Bass im Freien zu singen\" by Felix Mendelssohn-Bartholdy (1809-1847), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Felix Mendelssohn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		}
+	]
+}
