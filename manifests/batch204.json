@@ -1,0 +1,355 @@
+{
+	"batch": 204,
+	"summary_title": "Add Polona Batch 204 manifest and receipts",
+	"summary_body": "Adds 29 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1500-1609 Renaissance prints (1500 Haguenau Bernardino de' Bustis Rosarium sermonum incunabulum, 1517 Vienna Caspar Ursinus Velius woodcut border, 1582 Basel Johann Pistorius Polonicae historiae corpus, 1609 Leiden Janus Dousa Poemata), five 38-186 MP 17th-18th-century maps (186 MP 1772-1775 Homann Heirs Prussia & Netze District, 154 MP 1766 Berlin Academy Bavaria, 92 MP 1696 Erik Dahlbergh Poland, 63 MP 1742 J. M. Hase Western Arab Empire, 39 MP Seutter/Lotter Russian Empire), eight 35-99 MP engravings & architectural drawings (99 MP Raffaello Morghen after Raphael Theologia, 35 MP 1777-1778 Vincenzo Brenna polychrome villa wall elevation, six 37-38 MP William Hogarth engravings), one verso-stamped 27 MP ca. 1870 Walery Rzewuski portrait, four 1861-1865 Tygodnik Illustrowany issues, and seven 1822-1880 Hummel/Wieniawski/Liszt/Cramer scores (incl. Henryk Wieniawski Violin Concerto No. 2 Op. 22).",
+	"creator_death_years": {
+		"Does, Johan van der (1545-1604)": 1604,
+		"Pistorius, Johann (1546-1608)": 1608,
+		"Ursinus, Caspar Velius (1493-1539)": 1539,
+		"Dahlbergh, Erik (1625-1703)": 1703,
+		"Seutter, Matthäus (1678-1756)": 1756,
+		"Hase, Johann Matthias (1684-1742) Autor": 1742,
+		"Hogarth, William (1697-1764). Rytownik": 1764,
+		"Morghen, Rafaello (1758-1833) Rytownik": 1833,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Hummel, Johann Nepomuk (1778-1837) Kompozytor": 1837,
+		"Hummel, Johann Nepomuk (1778-1837). Kompozytor": 1837,
+		"Wieniawski, Henryk (1835-1880). Kompozytor": 1880,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Cramer, Johann Baptist (1771-1858). Kompozytor": 1858
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Bernardino de Bustis - Rosarium sermonum incunabulum title page (Haguenau Heinrich Gran 1500, Polona SD Inc.F.1788)",
+			"description_en": "1500 Haguenau 16.0-megapixel incunabulum title page of \"Rosarium sermonum praedicabilium\" (Parts I-II, with additions by Illuminatus Novariensis and Samuel Cassinensis) by Franciscan theologian Bernardino de' Bustis (ca. 1450-1513; erroneously attributed to Walter Burley in the Polona catalog record), printed by Heinrich Gran for Johann Rynman; National Library of Poland.",
+			"categories": [
+				"1500 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Bernardino de' Bustis (ca. 1450–1513)",
+			"date_override": "1500",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Janus Dousa - Poemata pleraque selecta title page (Leiden Thomas Basson 1609, Polona SD XVII.2.1117)",
+			"description_en": "1609 Leiden 4.6-megapixel title page of \"Iani Douzae a Noortwyck Poemata pleraque selecta\" by Dutch humanist Johan van der Does (Janus Dousa, 1545-1604), edited by Petrus Scriverius and printed by Thomas Basson; National Library of Poland.",
+			"categories": [
+				"Janus Dousa",
+				"1609 books",
+				"Latin-language books",
+				"Books from the Netherlands",
+				"National Library of Poland"
+			],
+			"date_override": "1609"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Pistorius - Polonicae historiae corpus title page (Basel Sebastian Henricpetri 1582, Polona SD XVI.F.159)",
+			"description_en": "1582 Basel 10.3-megapixel title page of \"Polonicae historiae corpus\" compiled by Johann Pistorius (1546-1608), collecting Latin historical chronicles of Poland by Maciej Miechowita, Marcin Kromer, Alessandro Guagnini, and others, printed by Sebastian Henricpetri; National Library of Poland.",
+			"categories": [
+				"1582 books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"History of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1582-09"
+		},
+		{
+			"seq": 5,
+			"stem": "Caspar Ursinus Velius - Epistolarum et epigrammatum liber woodcut title page (Vienna Johann Singriener 1517, Polona SD XVI.Qu.750)",
+			"description_en": "1517 Vienna 7.5-megapixel Renaissance woodcut-bordered title page of \"Casparis Ursini Velii Silesii Epistolarum et epigrammatum liber\" by Silesian humanist Caspar Ursinus Velius (1493-1539), printed by Johann Singriener; National Library of Poland.",
+			"categories": [
+				"1517 books",
+				"Latin-language books",
+				"Books from Austria",
+				"National Library of Poland"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 7,
+			"stem": "Erik Dahlbergh - Auctior et correctior tabula chorographica Regni Poloniae 92 MP map (Nuremberg Christoph Riegel 1696, Polona ZZK 6 558)",
+			"description_en": "1696 Nuremberg 91.9-megapixel Baroque copperplate map \"Auctior et correctior tabula chorographica Regni Poloniae\" charting King Charles X Gustav's campaigns in Poland, drawn by Erik Dahlbergh (1625-1703) for Samuel Pufendorf's chronicle, engraved by Louis Cordier and published by Christoph Riegel; National Library of Poland.",
+			"categories": [
+				"Erik Dahlbergh",
+				"Old maps of Poland",
+				"1696 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1696"
+		},
+		{
+			"seq": 8,
+			"stem": "Mappa Electoratus et Ducatus Bavariae Superioris et Inferioris 154 MP map (Berlin Royal Academy 1766, Polona ZZK 19 349)",
+			"description_en": "1766 Berlin 154.0-megapixel hand-colored copperplate map \"Mappa Electoratus et Ducatus Bavariae Superioris et Inferioris, Ducatus Neoburgensis cum Episcopatibus Frisingensi...\" published by the Royal Prussian Academy of Sciences based on Georg Philipp Finckh and Philipp Apian; National Library of Poland.",
+			"categories": [
+				"Old maps of Bavaria",
+				"1766 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1766",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Matthaus Seutter and Tobias Conrad Lotter - Imperium Russiae Magnae 39 MP map (Augsburg ante 1777, Polona ZZK 18 660)",
+			"description_en": "Pre-1777 Augsburg 38.5-megapixel hand-colored copperplate map \"Imperium Russiae Magnae juxta recentissimas observationes mappa geographica\" by Matthäus Seutter (1678-1756), engraved by Tobias Conrad Lotter (1717-1777); National Library of Poland.",
+			"categories": [
+				"Matthäus Seutter",
+				"Old maps of Russia",
+				"1770s maps",
+				"National Library of Poland"
+			],
+			"date_override": "before 1777"
+		},
+		{
+			"seq": 11,
+			"stem": "Homann Heirs - Tabula geographica totam Borussiam ut et Districtum Notecensem 186 MP map (Nuremberg 1772-1775, Polona ZZK 35 740)",
+			"description_en": "1772-1775 Nuremberg 186.0-megapixel hand-colored copperplate map \"Tabula geographica, totam Borussiam ut et Districtum Notecensem exhibens\" showing Prussia and the newly annexed Netze District (Noteć) after the First Partition of Poland, published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"Old maps of Prussia",
+				"1770s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1772–1775",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Johann Matthias Hase - Partes occidentaliores Imperii Arabici 63 MP historical map (Nuremberg 1742, Polona ZZK 5 037)",
+			"description_en": "1742 Nuremberg 62.9-megapixel hand-colored historical copperplate map \"Tabulae pars altera exhibens partes occidentaliores imperii Arabici tempore Mahmud Gaznevidae et Bouidarum\" showing the western lands of the Islamic Caliphate around AD 1000, by cartographer Johann Matthias Hase (1684-1742); National Library of Poland.",
+			"categories": [
+				"Johann Matthias Hase",
+				"1742 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1742"
+		},
+		{
+			"seq": 14,
+			"stem": "William Hogarth - The Distrest Poet 38 MP copperplate engraving (London 1740, Polona G.44991)",
+			"description_en": "1740 London 37.8-megapixel copperplate engraving \"The Distrest Poet\" by English satirist and printmaker William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"The Distrest Poet",
+				"National Library of Poland"
+			],
+			"date_override": "1740"
+		},
+		{
+			"seq": 15,
+			"stem": "William Hogarth - Second Stage of Cruelty 38 MP copperplate engraving (London 1751, Polona G.44981)",
+			"description_en": "1751 London 37.8-megapixel copperplate engraving \"The Second Stage of Cruelty\" from the series \"The Four Stages of Cruelty\" by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"The Four Stages of Cruelty",
+				"National Library of Poland"
+			],
+			"date_override": "1751"
+		},
+		{
+			"seq": 16,
+			"stem": "Raffaello Morghen after Raphael - Allegory of Theology 99 MP copperplate engraving (ca. 1780, Polona G.31791)",
+			"description_en": "Ca. 1780 99.2-megapixel Neoclassical copperplate engraving of \"Theologia\" (Allegory of Theology) from Raphael's Vatican Stanza della Segnatura ceiling medallion, drawn by Bernardino Nocchi (1741-1812) and engraved by Raffaello Morghen (1758-1833); National Library of Poland.",
+			"categories": [
+				"Raffaello Morghen",
+				"Raphael Rooms (Vatican Museums)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1780"
+		},
+		{
+			"seq": 17,
+			"stem": "William Hogarth - The Cockpit 38 MP copperplate engraving (London 1759, Polona G.44986)",
+			"description_en": "1759 London 37.8-megapixel satirical copperplate engraving \"The Cockpit\" by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"The Cockpit; or The Cock Fight (William Hogarth)",
+				"National Library of Poland"
+			],
+			"date_override": "1759"
+		},
+		{
+			"seq": 18,
+			"stem": "William Hogarth - Morning from The Four Times of Day 37 MP engraving (London 1738, Polona G.44976)",
+			"description_en": "1738 London 36.5-megapixel copperplate engraving \"Morning\" from the series \"The Four Times of Day\" (depicting Covent Garden) by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"Four Times of the Day by William Hogarth",
+				"National Library of Poland"
+			],
+			"date_override": "1738"
+		},
+		{
+			"seq": 19,
+			"stem": "William Hogarth - The Bruiser C. Churchill 38 MP satirical engraving (London 1763, Polona G.44998)",
+			"description_en": "1763 London 37.8-megapixel satirical copperplate engraving \"The Bruiser, C. Churchill\" depicting poet Charles Churchill as a Russian bear, by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"Prints by William Hogarth",
+				"Charles Churchill (satirist)",
+				"National Library of Poland"
+			],
+			"date_override": "1763"
+		},
+		{
+			"seq": 20,
+			"stem": "Vincenzo Brenna - Polychrome wall elevation of Hall with Frieze 35 MP architectural watercolor (1777-1778, Polona R.5027)",
+			"description_en": "1777-1778 34.8-megapixel polychrome watercolor architectural wall elevation \"Sala z fryzem (zachodni narożnik willi)\" showing Neoclassical grotesque fresco decoration with two windows, by Italian architect Vincenzo Brenna (1745-1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777–1778"
+		},
+		{
+			"seq": 21,
+			"stem": "William Hogarth - Before 38 MP copperplate engraving (London 1736, Polona G.44988)",
+			"description_en": "1736 London 37.8-megapixel copperplate engraving \"Before\" from the pair \"Before and After\" by William Hogarth (1697-1764); National Library of Poland.",
+			"categories": [
+				"Before and After (Hogarth) (Print) (Before)",
+				"National Library of Poland"
+			],
+			"date_override": "1736"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Portrait of Sabina Kuzniecowa with granddaughter 27 MP albumen print (Krakow ca. 1870, Polona F.121493)",
+			"description_en": "Ca. 1870 Kraków 26.8-megapixel archival albumen studio portrait of Sabina Kuzniecowa (née Wyszyńska) seated with her granddaughter, verso-stamped by photographer Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Vol. 12 No. 320 11 November 1865 front page (Warsaw Jozef Unger 1865, Polona mf. 32414)",
+			"description_en": "11 November 1865 Warsaw 17.4-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 12, No. 320), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-11-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Vol. 4 No. 102 7 September 1861 front page (Warsaw Jozef Unger 1861, Polona mf. 32897)",
+			"description_en": "7 September 1861 Warsaw 17.3-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 4, No. 102), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-09-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 12 No. 326 23 December 1865 front page (Warsaw Jozef Unger 1865, Polona mf. 32414)",
+			"description_en": "23 December 1865 Warsaw 17.8-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 12, No. 326), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-12-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 192 30 May 1863 front page (Warsaw Jozef Unger 1863, Polona mf. 32991)",
+			"description_en": "30 May 1863 Warsaw 16.9-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 7, No. 192), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1863-05-30",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Nepomuk Hummel - Sonaten und Stucke fur Pianoforte Edition Peters title page (Leipzig ca. 1880, Polona Mus.III.97.771)",
+			"description_en": "Ca. 1880 Leipzig & Berlin 19.1-megapixel Edition Peters title page of \"Sonaten und Stücke für Pianoforte\" by Johann Nepomuk Hummel (1778-1837), edited by Louis Köhler and Friedrich August Roitzsch; National Library of Poland.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Nepomuk Hummel - La bella capricciosa Polonaise Op. 55 title page (Leipzig Breitkopf and Hartel 1852, Polona Mus.III.87.776)",
+			"description_en": "1852 Leipzig 12.1-megapixel title page of \"La bella capricciosa: Polonaise pour le Piano, Op. 55\" by Johann Nepomuk Hummel (1778-1837), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 35,
+			"stem": "Henryk Wieniawski - Second Violin Concerto Op. 22 title page (Moscow A. Gutheil ca. 1880, Polona Mus.III.122.914)",
+			"description_en": "Ca. 1880 Moscow 22.1-megapixel title page of \"Second Concerto pour le violon avec accompagnement d'orchestre ou de piano, Op. 22\" by Polish violin virtuoso and composer Henryk Wieniawski (1835-1880), published by A. Gutheil; National Library of Poland.",
+			"categories": [
+				"Henryk Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Henryk Wieniawski - Kuyawiak Danse nationale polonaise title page (Moscow P. Jurgenson ca. 1870, Polona Mus.III.78.095)",
+			"description_en": "Ca. 1870 Moscow 12.4-megapixel title page of \"Kuyawiak: Danse nationale polonaise, 2de Mazourka pour violon avec accompagnement de Piano\" by Henryk Wieniawski (1835-1880), published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"Henryk Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Liszt - Mazurka brillante S. 221 title page (Leipzig B. Senff ca. 1860, Polona Mus.III.91.712)",
+			"description_en": "Ca. 1860 Leipzig 13.3-megapixel title page of \"Mazurka brillante pour le piano\" (S. 221) by Franz Liszt (1811-1886), published by Bartholf Senff; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 38,
+			"stem": "Johann Nepomuk Hummel - Quintetto title page (Vienna Tobias Haslinger 1822, Polona Mus.III.97.305)",
+			"description_en": "1822 Vienna 12.0-megapixel title page of \"Quintetto\" by Johann Nepomuk Hummel (1778-1837), published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 39,
+			"stem": "Johann Baptist Cramer - Etudes pour le piano forte title page (Vienna Tobias Haslinger 1824, Polona Mus.III.82.138)",
+			"description_en": "1824 Vienna 13.1-megapixel title page of \"Etudes pour le piano forte ou Exercices doigtés dans les différents tons\" by Johann Baptist Cramer (1771-1858), published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Johann Baptist Cramer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		}
+	]
+}
