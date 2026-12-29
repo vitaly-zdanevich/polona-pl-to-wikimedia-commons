@@ -1,0 +1,321 @@
+{
+	"batch": 211,
+	"summary_title": "Add Polona Batch 211 manifest and receipts",
+	"summary_body": "Adds 26 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five 1513-1634 early prints (1513 Vienna Wietor & Singriener Dialogus Philosophie at BJ, 1549 Konigsberg Jan Seklucjan Catechismus — landmark Polish Lutheran catechism, 1608 Hanau Bartholomaus Keckermann Disputationes Practicae at BJ, 1621 Krakow Wawrzyniec Smieszkowic Khotyn victory panegyric for Prince Wladyslaw IV Vasa, 1634 Krakow Daniel Otrebusz panegyric for Bishop Jakub Zadzik), four 60-175 MP maps (175 MP ca. 1760 Matthaus Seutter Grand Duchy of Lithuania, 162 MP ante 1715 Lower Saxon Circle, 142 MP 1638-1642 Jodocus Hondius Poland, 60 MP 1554 Basel Sebastian Munster Poland & Hungary woodcut map), seven 6-30 MP Daniel Chodowiecki copperplate etchings (incl. 30 MP King Henry II of England doing penance & 26 MP Emperor Henry IV at Canossa), three 1867-1870 Klosy issues (incl. 1870 No. 236 Rysunki Jana Matejki), and seven 1801-1883 Beethoven & Mozart scores highlighted by 1801 Leipzig A. Kuhnel Beethoven Symphony Op. 21, 1811 Vienna Artaria Marcia funebre, 1833 Egmont Overture, and 1883 Simrock Mozart Sonatas edited by Hugo Riemann.",
+	"creator_death_years": {
+		"Śmieszkowic, Wawrzyniec (1590-1646)": 1646,
+		"Keckermann, Bartłomiej (ok. 1572-1609)": 1609,
+		"Seklucjan, Jan (ok. 1510-1578)": 1578,
+		"Hondius, Jodocus (1594-1629). Autor": 1629,
+		"Seutter, Matthäus (1678-1756) Autor": 1756,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801) Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Mozart, Wolfgang Amadeus (1756-1791). Kompozytor": 1791
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Wawrzyniec Smieszkowic - Panegyricus principi Wladislao post confectum bellum Turcicum title page (Krakow 1621, Polona SD XVII.3.15155)",
+			"description_en": "1621 Kraków 17.2-megapixel title page of \"Panegyricus serenissimo Poloniae Sueciaeque principi Wladislao post confectum bellum Turcicum\" celebrating Prince Władysław IV Vasa's victory in the 1621 Khotyn campaign, by Kraków Academy professor and future rector Wawrzyniec Śmieszkowic (1590-1646), printed by Andrzej Piotrkowczyk; National Library of Poland.",
+			"categories": [
+				"Wladislaus IV of Poland",
+				"1621 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1621"
+		},
+		{
+			"seq": 2,
+			"stem": "Bartholomaus Keckermann - Disputationes Practicae Ethicae Oeconomicae Politicae title page (Hanau 1608, Polona BJ Bien. F. II. 11)",
+			"description_en": "1608 Hanau 18.4-megapixel title page of \"Disputationes Practicae, nempe Ethicae, Oeconomicae, Politicae\" (including Discursus politici) delivered at the Gdańsk Academic Gymnasium by philosopher Bartholomäus Keckermann (ca. 1572-1609), printed by Wilhelm Antonius; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1608 books",
+				"Latin-language books",
+				"Books from Germany",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1608"
+		},
+		{
+			"seq": 3,
+			"stem": "Dialogus Philosophie Codrus et Matusalem Renaissance title page (Vienna Wietor and Singriener 1513, Polona BJ St. Dr. Cim. 4196)",
+			"description_en": "1513 Vienna 24.6-megapixel Renaissance title page of \"Dialogus Philosophie, de ritu omni verborum venustate editus: Codrus & Matusalem\", printed by Hieronim Wietor and Johann Singriener; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"1513 books",
+				"Latin-language books",
+				"Books from Austria",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1513",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Daniel Otrebusz - Panegyricus Iacobo Zadzik Episcopo Cracoviensi heraldic title page (Krakow 1634, Polona SD W.1.3649)",
+			"description_en": "1634 Kraków 16.4-megapixel Baroque heraldic title page of \"Panegyricus Illustrissimo & Reverendissimo D. D. Iacobo Zadzik Episcopo Cracoviensi\" celebrating Bishop Jakub Zadzik's ingress to Kraków, by Daniel Otrebusz and printed by Maciej Jędrzejowczyk; National Library of Poland.",
+			"categories": [
+				"Jakub Zadzik",
+				"1634 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Daniel Otrebusz (17th century)",
+			"date_override": "1634",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Jan Seklucjan - Catechismus to iest Krotka a prosta starey wiary chrzescianskiey nauka title page (Konigsberg Jan Weinreich 1549, Polona SD XVI.O.6247 adl.)",
+			"description_en": "1549 Königsberg (Królewiec) red-and-black Polish Renaissance title page of \"Catechismus to iest Krotka a prosta starey wiary chrzescianskiey nauka\" (second edition, with primer \"Prosta nauka czytania i pisania\") by Lutheran theologian and publisher Jan Seklucjan (ca. 1510-1578), printed by Jan Weinreich; National Library of Poland.",
+			"categories": [
+				"1549 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1549"
+		},
+		{
+			"seq": 7,
+			"stem": "Jodocus Hondius - Poloniae Nova et Acurata Descriptio 142 MP hand-colored map (Amsterdam 1638-1642, Polona ZZK 14 776)",
+			"description_en": "1638-1642 Amsterdam 142.0-megapixel hand-colored Baroque copperplate map \"Poloniae Nova et Acurata Descriptio\" by Dutch cartographer Jodocus Hondius the Younger (1594-1629); National Library of Poland.",
+			"categories": [
+				"Jodocus Hondius II",
+				"Old maps of Poland",
+				"1640s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1638–1642"
+		},
+		{
+			"seq": 8,
+			"stem": "Matthaus Seutter - Novissima et accuratissima Magni Ducatus Lithuaniae 175 MP hand-colored map (Augsburg ca. 1760, Polona ZZK 14 623)",
+			"description_en": "Ca. 1760 Augsburg 174.9-megapixel hand-colored copperplate map \"Novissima et accuratissima Magni Ducatus Lithuaniae in suos palatinatus et castellanias divisae delineatio\" showing the Grand Duchy of Lithuania and Belarus, by Matthäus Seutter (1678-1756); National Library of Poland.",
+			"categories": [
+				"Matthäus Seutter",
+				"Old maps of the Grand Duchy of Lithuania",
+				"1760s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1760"
+		},
+		{
+			"seq": 9,
+			"stem": "Circulus Saxoniae Inferioris in omnes suos Status et Principatus 162 MP hand-colored map (Nuremberg ante 1715, Polona ZZK 507)",
+			"description_en": "Pre-1715 Nuremberg 161.6-megapixel hand-colored copperplate map \"Circulus Saxoniae Inferioris in omnes suos Status et Principatus accurate divisus\" showing the Lower Saxon Circle (Holstein, Mecklenburg, Brunswick, Magdeburg, Bremen); National Library of Poland.",
+			"categories": [
+				"Old maps of Lower Saxony",
+				"1710s maps",
+				"National Library of Poland"
+			],
+			"date_override": "before 1715",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Sebastian Munster - Poloniae et Ungariae nova descriptio 60 MP Renaissance woodcut map (Basel Heinrich Petri 1554, Polona ZZK 14 638)",
+			"description_en": "1554 Basel 59.5-megapixel Renaissance woodcut map \"Poloniae et Ungariae nova descriptio\" from Sebastian Münster's \"Cosmographia\" (1488-1552), printed by Heinrich Petri (1508-1579); National Library of Poland.",
+			"categories": [
+				"Maps by Sebastian Münster",
+				"Old maps of Poland",
+				"Old maps of Hungary",
+				"1554 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1554",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Illustration 10 to Sophiens Reise von Memel nach Sachsen etching (1777, Polona G.1228)",
+			"description_en": "1777 8.9-megapixel copperplate book illustration (No. 10) to Johann Timotheus Hermes's novel \"Sophiens Reise von Memel nach Sachsen\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Illustration to Marie-Joseph Chenier tragedy Charles IX 24 MP etching (1790, Polona G.1022)",
+			"description_en": "1790 23.5-megapixel copperplate etching illustrating Marie-Joseph Chénier's French Revolutionary tragedy \"Charles IX, ou la Saint-Barthélemy\" (\"Ihr schändet den Nahmen Medicis\") by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"St. Bartholomew's Day massacre",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - King Henry II of England doing penance at Canterbury 30 MP etching (1793, Polona G.941)",
+			"description_en": "1793 30.0-megapixel copperplate historical etching \"Heinrich II König von England als Büssende = Henri II Roi d'Angleterre en pénitent\" (King Henry II doing penance for the murder of Thomas Becket) by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Henry II of England",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Blessing of the daggers from Chenier tragedy Charles IX etching (1790, Polona G.1020)",
+			"description_en": "1790 6.0-megapixel copperplate etching illustrating Marie-Joseph Chénier's tragedy \"Charles IX, ou la Saint-Barthélemy\" (Cardinal of Lorraine blessing the conspirators) by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"St. Bartholomew's Day massacre",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Der beherzte Entschluss illustration to Gellert Fables etching (1776, Polona G.1437)",
+			"description_en": "1776 11.7-megapixel copperplate etching \"Der beherzte Entschluss\" illustrating Christian Fürchtegott Gellert's \"Fabeln und Erzählungen\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Christian Fürchtegott Gellert",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration 11 to Thomas Amory John Buncle etching (1778, Polona G.1255)",
+			"description_en": "1778 10.3-megapixel copperplate etching (No. 11) illustrating the German edition of Thomas Amory's \"Life of John Buncle\" by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Emperor Henry IV doing penance at Canossa 26 MP etching (1790, Polona G.992)",
+			"description_en": "1790 25.9-megapixel copperplate historical etching \"Kayser Heinrich IV als büssender = L'empereur Henry IV pénitent\" depicting the 1077 Walk to Canossa, by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Walk to Canossa",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 21,
+			"stem": "Klosy Vol. 10 No. 236 6 January 1870 Rysunki Jana Matejki front page (Warsaw Salomon Lewental 1870, Polona Klosy-1870-236)",
+			"description_en": "6 January 1870 Warsaw 24.8-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 10, No. 236) featuring woodcut drawings after Jan Matejko (\"Rysunki Jana Matejki\"), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1870 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1870-01-06",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Klosy Vol. 8 No. 191 25 February 1869 front page (Warsaw Salomon Lewental 1869, Polona Klosy-1869-191)",
+			"description_en": "25 February 1869 Warsaw 22.2-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 8, No. 191), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1869-02-25",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Klosy Vol. 5 No. 124 14 November 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-124)",
+			"description_en": "14 November 1867 Warsaw 13.1-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 5, No. 124), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-11-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Ludwig van Beethoven - Grande Simphonie Op. 21 dedicated to Baron van Swieten early title page (Leipzig A. Kuhnel 1801, Polona Mus.III.99.291)",
+			"description_en": "1801 Leipzig 10.8-megapixel early orchestral-parts title page of \"Grande Simphonie... dédiée à Son Excellence Monsieur le Baron van Swieten, Oeuvre XXI\" (Symphony No. 1 in C major, Op. 21) by Ludwig van Beethoven (1770-1827), published by Bureau de Musique de A. Kühnel; National Library of Poland.",
+			"categories": [
+				"Symphony No. 1 (Beethoven)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1801"
+		},
+		{
+			"seq": 25,
+			"stem": "Ludwig van Beethoven - Marcia funebre sulla morte d un Eroe Sonata Op. 26 early title page (Vienna Artaria 1811, Polona Mus.II.24.561)",
+			"description_en": "1811 Vienna 10.7-megapixel oblong early title page of \"Marcia funebre sulla morte d'un Eroe per il forte-piano\" (from Piano Sonata No. 12, Op. 26) by Ludwig van Beethoven (1770-1827), published by Artaria et Comp.; National Library of Poland.",
+			"categories": [
+				"Piano Sonata No. 12 (Beethoven)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1811"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig van Beethoven - Ouverture d Egmont Op. 84 four-hand piano 26 MP title page (Leipzig Breitkopf 1833, Polona Mus.III.105.583)",
+			"description_en": "1833 Leipzig 25.8-megapixel oblong title page of \"Ouverture d'Egmont arrangée pour le piano à quatre mains, Op. 84\" by Ludwig van Beethoven (1770-1827), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Ludwig van Beethoven",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 27,
+			"stem": "Ludwig van Beethoven - Sonaten fur Pianoforte illustrated Edition Peters title page (Leipzig ca. 1880, Polona Mus.II.23.279)",
+			"description_en": "Ca. 1880 Leipzig & Berlin 13.3-megapixel illustrated portrait-medallion Edition Peters title page of \"Sonaten für Pianoforte\" by Ludwig van Beethoven (1770-1827); National Library of Poland.",
+			"categories": [
+				"Sheet music of Ludwig van Beethoven",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Ludwig van Beethoven - Collection d Ouvertures pour piano a 4 mains Edition Peters cover (Leipzig ca. 1880, Polona Mus.II.21.861)",
+			"description_en": "Ca. 1880 Leipzig & Berlin 15.4-megapixel oblong Edition Peters illustrated cover of \"Collection d'Ouvertures pour piano à quatre mains\" by Ludwig van Beethoven (1770-1827); National Library of Poland.",
+			"categories": [
+				"Sheet music of Ludwig van Beethoven",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Wolfgang Amadeus Mozart - Sonaten fur Klavier edited by Hugo Riemann 29 MP title page (Berlin Simrock 1883, Polona Mus.III.86.342)",
+			"description_en": "1883 Berlin 28.8-megapixel title page of \"Sonaten für Klavier von W. A. Mozart\" edited by musicologist Hugo Riemann (1849-1919) and published by N. Simrock; National Library of Poland.",
+			"categories": [
+				"Sheet music of Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1883"
+		},
+		{
+			"seq": 30,
+			"stem": "Wolfgang Amadeus Mozart - Sonates pour Pianoforte et Violon No. 16 28 MP title page (Berlin Bote and Bock 1854, Polona Mus.III.94.392)",
+			"description_en": "1854 Berlin 27.9-megapixel illustrated title page of \"Collection d'Oeuvres Classiques: W. A. Mozart Sonates pour Pianoforte et Violon, No. 16\", published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Sheet music of Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1854"
+		}
+	]
+}
