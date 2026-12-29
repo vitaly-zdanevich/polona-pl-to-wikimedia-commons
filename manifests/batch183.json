@@ -1,0 +1,379 @@
+{
+	"batch": 183,
+	"summary_title": "Add Polona Batch 183 manifest and receipts",
+	"summary_body": "Crosses 4,900+ live audited Wikimedia Commons files! Adds 28 curated full-resolution public-domain scans from Polona.pl: six 1490-1516 incunabula and Renaissance prints highlighted by 1496 Nuremberg Anton Koberger 45 MP Johannes Nider Praeceptorium divinae legis (Franciscan Library), 1516 Krakow Jan Haller 29 MP ornate woodcut arch border Michal Falkener Expositio hymnorum (BJ), 1492 Venice 35 MP Johannes Faber Commentarius in Institutiones, 1490 Leipzig 23 MP Magnus Hundt Expositio Donati (BJ), 1492 Venice Macrobius, and 1496 Delft Christian Snellaert Expositio hymnorum, four 33-161 MP historic maps highlighted by 161 MP 1635 Blaeu/Kaspar Hennenberger hand-colored Prussia accurate descripta, 114 MP 1630 Henricus Hondius/Gerardus Mercator hand-colored Lithvania, 62 MP 1813 Vienna Austrian General Quartermaster Staff map of Austria, and 1824 Kassel Friedrich Sickler Schulatlas der alten Geographie (Lublin Public Library), two prints (1636 Jacques Callot Virgin and Child & 1778 Daniel Chodowiecki), six 1860-1890 archival photographs (63 MP Konrad Brandel photograph of Leopold Loffler's Return from Tatar Captivity & Polish national mourning portrait, two 1860 Adolphe Braun Swiss alpine landscape views, two verso-verified Maksymilian Fajans Warsaw portraits), four 1862-1868 Wikidata-linked Tygodnik Illustrowany issues, and six 1827-1860 scores (Sigismund Thalberg Fantaisie Op. 49 on Bellini's Beatrice di Tenda, 1836 Leipzig Friedrich Berr & Alexandre Fessy piano-clarinet Norma fantasy, and four Warsaw/BJ Jozef Stefani editions).",
+	"creator_death_years": {
+		"Nider, Ioannes": 1438,
+		"Hundt, Magnus (1449-1519)": 1519,
+		"Faber, Johannes (ok. 1470-1530) Autor": 1530,
+		"Michael Wratislaviensis (ok. 1460-1534)": 1534,
+		"Mercator, Gerard (1512-1594)": 1594,
+		"Sickler, Friedrich (1773-1836)": 1836,
+		"Hennenberger, Kaspar (1529-1600). Autor": 1600,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Braun, Adolphe (1812-1877)": 1877,
+		"Brandel, Konrad (1838-1920). Fotogarfie": 1920,
+		"Brandel, Konrad (1838-1920). Fotografie": 1920,
+		"Fajans, Maksymilian (1827-1890). Fotografie": 1890,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Berr, Friedrich (1794-1838)": 1838,
+		"Thalberg, Sigismond (1812-1871). Kompozytor": 1871
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Macrobius - In Somnium Scipionis expositio Saturnalia 19 MP incunabulum leaf (Venice Giovanni Rosso 1492, Polona SD Inc.F.1128 adl.)",
+			"description_en": "1492 Venice 19.4-megapixel incunabulum leaf of \"In Somnium Scipionis expositio; Saturnalia\" by late Roman author Ambrosius Theodosius Macrobius (fl. 5th century CE), printed by Giovanni Rosso (Ioannes Rubeus) on 29 June 1492; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"Macrobius",
+				"National Library of Poland"
+			],
+			"author_override": "Ambrosius Theodosius Macrobius (fl. 5th century CE)",
+			"date_override": "1492-06-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Expositio hymnorum cum notabili commento Dutch incunabulum title page (Delft Christian Snellaert 1496, Polona SD Inc.Qu.53 adl.)",
+			"description_en": "1496 Delft Dutch incunabulum title page of \"Expositio hymnorum, cum notabili commento\", printed by Christian Snellaert on 11 August 1496; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from the Netherlands",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (15th century), printed by Christian Snellaert",
+			"date_override": "1496-08-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Johannes Nider - Praeceptorium divinae legis 45 MP incunabulum title spread (Nuremberg Anton Koberger 1496, Polona Inc.46.II)",
+			"description_en": "1496 Nuremberg 45.0-megapixel incunabulum opening spread with monastery bookplate and title leaf of \"Praeceptorium divinae legis, sive Expositio decalogi\" by German Dominican theologian Johannes Nider (1380–1438), printed by Anton Koberger on 28 July 1496; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Johannes Nider"
+			],
+			"author_override": "Johannes Nider (1380–1438)",
+			"date_override": "1496-07-28"
+		},
+		{
+			"seq": 5,
+			"stem": "Magnus Hundt - Expositio Donati secundum viam doctoris sancti 23 MP incunabulum leaf (Leipzig Konrad Kachelofen 1490, Polona BJ St. Dr. Inc. 58)",
+			"description_en": "1490 Leipzig 22.6-megapixel incunabulum opening leaf of \"Expositio Donati secundum viam doctoris sancti\" by German philosopher, physician, and polymath Magnus Hundt (1449–1519), printed by Konrad Kachelofen; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Magnus Hundt"
+			],
+			"date_override": "1490"
+		},
+		{
+			"seq": 6,
+			"stem": "Johannes Faber - Commentarius in Institutiones 35 MP incunabulum leaf (Venice Andreas Calabrensis 1492, Polona SD Inc.F.1548 adl.)",
+			"description_en": "1492 Venice 35.0-megapixel legal incunabulum title leaf of \"Commentarius in Institutiones\" by Johannes Faber (ca. 1470–1530), edited by Pietro Albigniano Trezzio and printed by Andreas Calabrensis on 23 July 1492; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1492-07-23"
+		},
+		{
+			"seq": 7,
+			"stem": "Michal Falkener - Expositio hymnorum ornate woodcut arch 29 MP Renaissance title page (Krakow Jan Haller 1516, Polona BJ St. Dr. Cim. 4121)",
+			"description_en": "1516 Kraków 28.8-megapixel Renaissance red-and-black title page framed by an ornate Polish heraldic woodcut arch for \"Expositio hymnorumque interpretatio\" by Silesian-Polish astronomer and philosopher Michał Falkener of Wrocław (ca. 1460–1534), printed by Jan Haller; Jagiellonian Library.",
+			"categories": [
+				"16th-century books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1516"
+		},
+		{
+			"seq": 9,
+			"stem": "Gerardus Mercator and Henricus Hondius - Lithvania 114 MP hand-colored map (Amsterdam 1630, Polona ZZK 18 610)",
+			"description_en": "1630 Amsterdam 113.8-megapixel hand-colored copperplate map \"Lithvania\" of the Grand Duchy of Lithuania by Gerardus Mercator (1512–1594), published by Henricus Hondius (1597–1651); National Library of Poland.",
+			"categories": [
+				"Gerardus Mercator",
+				"Jodocus Hondius",
+				"Old maps of Lithuania",
+				"Old maps of Belarus",
+				"National Library of Poland"
+			],
+			"date_override": "1630"
+		},
+		{
+			"seq": 11,
+			"stem": "Austrian General Quartermaster Staff - Karte des Erzherzogthums Oesterreich Sheet 18 62 MP topographic map (Vienna 1813, Polona ZZK 11 920)",
+			"description_en": "1813 Vienna 61.7-megapixel engraved military topographic map sheet 18 from \"Karte des Erzherzogthums Oesterreich, ob und unter der Enns, und des Herzogthums Salzburg\" by the Imperial-Royal General Quartermaster Staff (K. K. General-Quartiermeister-Stab); National Library of Poland.",
+			"categories": [
+				"Old maps of Austria",
+				"National Library of Poland"
+			],
+			"author_override": "Imperial-Royal Austrian General Quartermaster Staff (K. K. General-Quartiermeister-Stab)",
+			"date_override": "1813",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Sickler - Schulatlas der alten Geographie 33 MP title page (Kassel J. J. Bohne 1824, Polona Lublin A.37)",
+			"description_en": "1824 Kassel 32.7-megapixel historical atlas title page of \"Schulatlas der alten Geographie\" by German classical scholar Friedrich Sickler (1773–1836), published by J. J. Bohné; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"19th-century books",
+				"German-language books",
+				"Books from Germany"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 13,
+			"stem": "Kaspar Hennenberger and Blaeu - Prussia accurate descripta 161 MP hand-colored map (Amsterdam 1635, Polona ZZK 5 542)",
+			"description_en": "1635 Amsterdam 160.9-megapixel hand-colored copperplate map \"Prussia accurate descripta\" by Prussian cartographer Kaspar Hennenberger (1529–1600), engraved and published by Willem Janszoon Blaeu (1571–1638) and Joan Blaeu (1596–1673); National Library of Poland.",
+			"categories": [
+				"Caspar Hennenberger",
+				"Willem Blaeu",
+				"Old maps of Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1635"
+		},
+		{
+			"seq": 16,
+			"stem": "Jacques Callot - Virgin and Child appearing above an altar etching (Paris Israel Henriet 1636, Polona G.2382 Sz.)",
+			"description_en": "1636 Paris devotional etching \"La Vierge et l'Enfant Jésus apparaissent dans un nuage au-dessus d'un autel\" by Lorraine printmaker Jacques Callot (1592–1635), published by Israël Henriet; National Library of Poland.",
+			"categories": [
+				"Jacques Callot",
+				"17th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1636"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Lauenburger Genealogischer Kalender 1779 Belausche sie etching (1778, Polona G.1263 Sz.)",
+			"description_en": "1778 literary genre etching (incipit \"Belausche sie, die dorten...\") for \"Lauenburger Genealogischer Kalender auf das Jahr 1779\" by Daniel Chodowiecki (1726–1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1778"
+		},
+		{
+			"seq": 25,
+			"stem": "Adolphe Braun - Swiss alpine river bridge 19 MP albumen landscape photograph (1860, Polona F.117252 III)",
+			"description_en": "1860 18.6-megapixel early alpine landscape albumen photograph from the series \"Widoki Szwajcarii\" (Views of Switzerland) showing a bridge over a Swiss river by French photographer Adolphe Braun (1812–1877); National Library of Poland.",
+			"categories": [
+				"Adolphe Braun",
+				"1860s photographs of Switzerland",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 26,
+			"stem": "Konrad Brandel - Woman in Polish national mourning dress portrait photograph (Warsaw ca. 1870, Polona F.2814)",
+			"description_en": "Ca. 1870 Warsaw studio carte-de-visite portrait photograph of an unidentified woman wearing Polish January Uprising national mourning dress by Konrad Brandel (1838–1920); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1870s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Konrad Brandel after Leopold Loffler - Return from Tatar Captivity Powrot z jasyru 63 MP photograph (Warsaw ca. 1870, Polona F.44448 IV A)",
+			"description_en": "Ca. 1870 Warsaw 62.8-megapixel albumen art reproduction photograph by Konrad Brandel (1838–1920) of Polish painter Leopold Löffler's (1827–1898) historical painting \"Powrót z jasyru\" (Return from Tatar Captivity); National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"Leopold Löffler",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Adolphe Braun - Swiss alpine lake with steamboat 18 MP albumen landscape photograph (1860, Polona F.117251 III)",
+			"description_en": "1860 18.4-megapixel early alpine landscape albumen photograph from the series \"Widoki Szwajcarii\" (Views of Switzerland) showing a paddle steamer on a mountain lake by French photographer Adolphe Braun (1812–1877); National Library of Poland.",
+			"categories": [
+				"Adolphe Braun",
+				"1860s photographs of Switzerland",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Maksymilian Fajans - Portrait of Dawidsen portrait photograph (Warsaw before 1890, Polona F.2411 W)",
+			"description_en": "Pre-1890 Warsaw 10.5-megapixel studio carte-de-visite portrait photograph of Dawidsen by Polish photographer Maksymilian Fajans (1827–1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"19th-century portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1890"
+		},
+		{
+			"seq": 30,
+			"stem": "Maksymilian Fajans - Portrait of an unidentified woman portrait photograph (Warsaw ca. 1860, Polona F.86067 W)",
+			"description_en": "Ca. 1860 Warsaw 11.4-megapixel studio carte-de-visite portrait photograph of an unidentified woman in crinoline dress by Maksymilian Fajans (1827–1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1860s portrait photographs of women",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany t. 5, nr 135 (26 April 1862) front page (Warsaw Jozef Unger, Polona mf. 32989)",
+			"description_en": "26 April 1862 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 5, no. 135), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1862 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1862-04-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Tygodnik Illustrowany t. 11, nr 300 (24 June 1865) front page (Warsaw Jozef Unger, Polona mf. 32413)",
+			"description_en": "24 June 1865 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 11, no. 300), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1865-06-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Tygodnik Illustrowany T. 15, nr 386 (16 February 1867) front page (Warsaw Jozef Unger, Polona mf. 32398)",
+			"description_en": "16 February 1867 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (vol. 15, no. 386), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1867-02-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Tygodnik Illustrowany Seria 2, t. 1, nr 1 (4 January 1868) front page (Warsaw Jozef Unger, Polona mf. 32476)",
+			"description_en": "4 January 1868 Warsaw front page of the Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, vol. 1, no. 1), published by Józef Unger (1817–1874); National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Józef Unger (publisher)",
+			"date_override": "1868-01-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Stefani - Mazur fantastyczny dedicated to Karolina Grisi 21 MP sheet music (Warsaw R. Friedlein ca. 1860, Polona Mus.III.128.858 Cim.)",
+			"description_en": "Ca. 1860 Warsaw 20.7-megapixel piano sheet music title page of \"Mazur fantastyczny : wykonany w czasie 6-ej Maskarady w T. W.\" dedicated to Karolina Grisi by Polish composer Józef Stefani (1800–1876), published by Rudolf Friedlein; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Friedrich Berr and Alexandre Fessy - 19e fantaisie concertante pour piano et clarinette on Bellini Norma sheet music (Leipzig F. Hofmeister 1836, Polona Mus.III.99.387 Cim.)",
+			"description_en": "1836 Leipzig chamber sheet music title page of \"19e fantaisie concertante pour piano et clarinette sur des motifs favoris de l'opéra de Norma de Bellini\" by Friedrich Berr (1794–1838) and Alexandre Fessy (1804–1856), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 38,
+			"stem": "Sigismund Thalberg - Fantaisie sur Beatrice di Tenda Op. 49 21 MP sheet music (Vienna P. Mechetti ca. 1850, Polona Mus.III.87.079)",
+			"description_en": "Ca. 1850 Vienna 21.0-megapixel piano sheet music title page of \"Fantaisie pour le piano sur des motifs de l'opéra Beatrice di Tenda de V. Bellini, Oeuvre 49\" by Sigismund Thalberg (1812–1871), published by Pietro Mechetti; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Vincenzo Bellini",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 39,
+			"stem": "Jozef Stefani - Mazur no 3 Warsaw 1856 ball sheet music (Warsaw I. Klukowski 1856-1860, Polona BJ Muz. 1061 III)",
+			"description_en": "1856–1860 Warsaw piano sheet music title page of \"Mazur no 3 : grany w dniu 26 maja 1856 r.\" by Polish composer Józef Stefani (1800–1876), published by Ignacy Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 40,
+			"stem": "Jozef Stefani - Dwa walce na piano-forte sheet music (Warsaw I. Klukowski 1827, Polona BJ Muz. 7442 II)",
+			"description_en": "1827 Warsaw early piano sheet music title page of \"Dwa walce : na piano-forte\" (G major and C major) by Polish composer Józef Stefani (1800–1876), published by Ignacy Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 41,
+			"stem": "Jozef Stefani - Polka tanczona przez P.P. Taglioni w balecie Zimowe zabawy sheet music (Warsaw G. Sennewald 1845, Polona Mus.III.75.560)",
+			"description_en": "1845 Warsaw piano sheet music title page of \"Polka : tańczona przez P.P. Taglioni w balecie Zimowe zabawy\" by Polish composer Józef Stefani (1800–1876), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		}
+	]
+}
