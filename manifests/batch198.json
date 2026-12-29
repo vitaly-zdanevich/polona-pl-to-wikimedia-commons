@@ -1,0 +1,350 @@
+{
+	"batch": 198,
+	"summary_title": "Add Polona Batch 198 manifest and receipts",
+	"summary_body": "Adds 26 curated full-resolution public-domain scans from Polona.pl (with automated COM:OVERCAT parent-category pruning): six 1476-1580 incunabula and Renaissance prints highlighted by 1476 Rome Georg Lauer 33 MP Gratian Decretum, 1498 Venice 18 MP Ovid Opera with woodcut scene, 1517 Krakow Jan Haller Battista Mantovano woodcut title border, 1513 Paris Jean Gerson De vita Spirituali, 1498 Venice Ludolf of Saxony, and 1580 Krakow Stephen Bathory mint privileges (Lublin), six 10-178 MP historic maps and atlases highlighted by 178 MP 1848 Warsaw Wilhelm Kolberg Plan Warszawy, 100 MP 1852 Stieler's Hand-Atlas, 83 MP 1737 Amsterdam Henri Abraham Chatelain Atlas historique, 51 MP 1852 Perthes Schul-Atlas der Alten Welt, 1773 Plan Kaminis, and 1772 Warsaw Dominik Szybinski Atlas dziecinny, seven 57-58 MP ca. 1880 Fratelli Alinari archival albumen photographs of Florentine Renaissance art and architecture (Ghiberti Gates of Paradise, Medici Chapel, Raphael, Perugino, Uffizi sculptures), two 1869 Wikidata-linked Tygodnik Illustrowany issues, and five 1848-1880 scores (Giuseppe Verdi Messa da Requiem & 1848 Warsaw I Lombardi, three Jozef Wieniawski editions including Souvenir de Lublin).",
+	"creator_death_years": {
+		"Gratianus (?-ok.1160) Autor": 1160,
+		"Gerson, Ioannes": 1429,
+		"Spagnoli, Giovanni Battista (1448-1516)": 1516,
+		"Ludolf z Saksonii (ok. 1300-ok. 1377) Autor": 1377,
+		"Owidiusz (43 p.n.e.-ok. 17) Autor": 17,
+		"Stieler, Adolf (1775-1836) Autor": 1836,
+		"Châtelain, Henri Abraham (1684-1743) Autor": 1743,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Verdi, Giuseppe (1813-1901)": 1901
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Privilegia In Rem Monetariam Ioannis Et Casparis Gobelii mint privilege title page (Krakow Mikolaj Szarfenberger 1580, Polona Lublin P-17-q-113)",
+			"description_en": "1580 Kraków 7.1-megapixel Renaissance title page of \"Privilegia In Rem Monetariam Ioannis Et Casparis Gobelii, Fratrum Germanorum\" containing minting privileges granted by King Stephen Báthory of Poland and Elector Augustus of Saxony, printed by Mikołaj Szarfenberger; Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"1580 books",
+				"Latin-language books",
+				"Books from Poland"
+			],
+			"date_override": "1580",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Gratian - Decretum cum apparatu Bartholomaei Brixiensis 33 MP rubricated incunabulum (Rome Georg Lauer 1476, Polona SD Inc.F.1636)",
+			"description_en": "1476 Rome 32.5-megapixel rubricated two-column glossed incunabulum leaf of Gratian's (d. ca. 1160) \"Decretum\" with the commentary apparatus of Bartholomaeus Brixiensis and Johannes Teutonicus, printed by Georg Lauer on 22 March 1476; National Library of Poland.",
+			"categories": [
+				"1476 books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1476-03-22"
+		},
+		{
+			"seq": 3,
+			"stem": "Jean Gerson - De vita Spirituali woodcut device spread (Paris 1513, Polona Franciscan 7359-7362 I/1)",
+			"description_en": "1513 Paris 11.3-megapixel double-page spread with woodcut printer's device of \"De vita Spirituali\" by French theologian Jean Gerson (1363–1429); Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Jean Gerson",
+				"1513 books",
+				"Latin-language books",
+				"Books from France"
+			],
+			"author_override": "Jean Gerson (1363–1429)",
+			"date_override": "1513"
+		},
+		{
+			"seq": 5,
+			"stem": "Battista Mantovano - Dialogus de vita beata Renaissance woodcut title border (Krakow Jan Haller 1517, Polona SD XVI.Qu.6455 adl.)",
+			"description_en": "1517 Kraków 8.3-megapixel Renaissance title page with ornate woodcut border of \"Dialogus fratris Baptistae Mantuani, Carmelitae Theologi, de vita beata\" by Italian humanist Giovanni Battista Spagnoli (1448–1516), printed by Jan Haller; National Library of Poland.",
+			"categories": [
+				"1517 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 6,
+			"stem": "Ludolf of Saxony - Meditationes de vita Christi incunabulum leaf (Venice Simon Bevilaqua 1498, Polona SD Inc.Qu.399)",
+			"description_en": "1498 Venice 6.6-megapixel incunabulum leaf of \"Meditationes de vita Christi\" by Carthusian theologian Ludolf of Saxony (ca. 1300–1377), printed by Simone Bevilacqua for Paganino de' Paganini on 7 December 1498; National Library of Poland.",
+			"categories": [
+				"1498 books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1498-12-07"
+		},
+		{
+			"seq": 7,
+			"stem": "Ovid - Opera with woodcut author vignette 18 MP incunabulum title leaf (Venice Christophorus de Pensis 1497-1498, Polona SD Inc.F.1119)",
+			"description_en": "1497–1498 Venice 17.7-megapixel incunabulum title page with Renaissance woodcut depicting Ovid and classical commentators from \"Opera, adiecta Vita Ovidii a Bono Accursio conscripta\" by Roman poet Ovid (43 BCE–ca. 17 CE), printed by Cristoforo de Pensi; National Library of Poland.",
+			"categories": [
+				"Ovid",
+				"1498 books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1498"
+		},
+		{
+			"seq": 8,
+			"stem": "Schul-Atlas der Alten Welt 51 MP historical atlas title page (Gotha Justus Perthes 1852, Polona ZZK 0.2 508)",
+			"description_en": "1852 Gotha 51.4-megapixel title and index page of \"Orbis Terrarum Antiquus : Schul-Atlas der Alten Welt\" published by Justus Perthes (with maps after d'Anville, Mannert, Ukert, and Kruse); National Library of Poland.",
+			"categories": [
+				"Justus Perthes",
+				"1852 books",
+				"German-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1852",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Adolf Stieler - Stieler's Hand-Atlas 31 Karten 100 MP engraved title page (Gotha Justus Perthes 1852, Polona ZZK 0.13)",
+			"description_en": "1852 Gotha 100.0-megapixel engraved title page with celestial-globe vignette of \"Hand-Atlas über alle Theile der Erde und über das Weltgebäude\" (31 maps) by German cartographer Adolf Stieler (1775–1836), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Adolf Stieler",
+				"Justus Perthes",
+				"1852 books",
+				"German-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 10,
+			"stem": "Dominik Szybinski - Atlas dziecinny czyli nowy sposob do nauczenia dzieci geografii title page (Warsaw Michal Groll 1772, Polona ZZK 0.904)",
+			"description_en": "1772 Warsaw 9.9-megapixel Polish Enlightenment textbook opening page of \"Atlas dziecinny czyli nowy sposób do nauczenia dzieci geografii\" translated and adapted by Piarist educator Dominik Gabriel Szybiński (1730–1799), published by Michał Gröll; National Library of Poland.",
+			"categories": [
+				"1772 books",
+				"Polish-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"author_override": "Dominik Gabriel Szybiński (1730–1799)",
+			"date_override": "1772",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Wilhelm Kolberg - Plan Warszawy 178 MP lithographed city map (Warsaw Herkner 1848, Polona ZZK 1 048)",
+			"description_en": "1848 Warsaw 177.6-megapixel lithographed city map \"Plan Warszawy\" with detailed street grid and index published by Wilhelm Kolberg (1807–1877) and printed at Herkner's lithographic workshop; National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1848 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Wilhelm Kolberg (1807–1877)",
+			"date_override": "1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Henri Abraham Chatelain - Atlas historique 83 MP red-and-black engraved title page (Amsterdam Zacharie Chatelain 1737, Polona ZZK 0.165)",
+			"description_en": "1737 Amsterdam 83.0-megapixel red-and-black engraved title page with allegorical vignette of \"Atlas historique, ou nouvelle introduction à l'histoire, à la chronologie & à la géographie ancienne et moderne\" by Henri Abraham Châtelain (1684–1743) with text by Nicolas Gueudeville, published by Zacharie Châtelain; National Library of Poland.",
+			"categories": [
+				"1737 books",
+				"French-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1737"
+		},
+		{
+			"seq": 14,
+			"stem": "Plan Kaminis 1773 19 MP hand-colored fortification map (1773, Polona ZZK 52 374 A)",
+			"description_en": "1773 19.3-megapixel hand-colored fortification plan \"Plan Kaminis\" (Kamianets-Podilskyi fortress on the Smotrych River meander), sponsored by C. de Reibnitz; National Library of Poland.",
+			"categories": [
+				"Old maps of Ukraine",
+				"Kamianets-Podilskyi Castle",
+				"1773 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1773",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Fratelli Alinari - Palazzo Pitti Portrait of Cardinal Bibbiena after Raphael 57 MP albumen photograph (Florence ca. 1880, Polona F.12401/IV)",
+			"description_en": "Circa 1880 Florence 57.1-megapixel archival albumen art-reproduction photograph by Fratelli Alinari documenting the portrait of Cardinal Bernardo Dovizi da Bibbiena (after Raphael) at the Galleria Palatina in Palazzo Pitti; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Fratelli Alinari - Uffizi Gallery Apollino classical sculpture 58 MP albumen photograph (Florence ca. 1880, Polona F.12464/IV)",
+			"description_en": "Circa 1880 Florence 57.6-megapixel archival albumen photograph by Fratelli Alinari depicting the classical marble sculpture \"Apollino\" (Medici Apollo) in the Uffizi Gallery; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Apollino (Uffizi)",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Fratelli Alinari - Uffizi Gallery Dancing Faun classical sculpture 58 MP albumen photograph (Florence ca. 1880, Polona F.12451/IV)",
+			"description_en": "Circa 1880 Florence 57.6-megapixel archival albumen photograph by Fratelli Alinari depicting the classical marble sculpture \"Dancing Faun\" (Fauno Danzante) in the Uffizi Gallery; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Fratelli Alinari - Florence Baptistery Gates of Paradise bronze doors by Lorenzo Ghiberti 58 MP photograph (Florence ca. 1880, Polona F.12445/IV)",
+			"description_en": "Circa 1880 Florence 57.6-megapixel archival albumen photograph by Fratelli Alinari depicting Lorenzo Ghiberti's East Bronze Doors (\"Gates of Paradise\") of the Florence Baptistery; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"The Gates of Paradise",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Fratelli Alinari - Medici Chapels interior of Cappella dei Principi 57 MP albumen photograph (Florence ca. 1880, Polona F.56025/IV A)",
+			"description_en": "Circa 1880 Florence 56.5-megapixel archival albumen architectural photograph by Fratelli Alinari showing the polychrome marble interior of the Cappella dei Principi in the Medici Chapels; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Interior of Cappella dei Principi",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Fratelli Alinari - Palazzo Pitti Adoration of the Child by Perugino 58 MP albumen photograph (Florence ca. 1880, Polona F.12419/IV)",
+			"description_en": "Circa 1880 Florence 57.7-megapixel archival albumen photograph by Fratelli Alinari documenting Pietro Perugino's \"Adoration of the Child\" at Palazzo Pitti; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Fratelli Alinari - Palazzo Pitti Madonna dell'Impannata by Raphael 57 MP albumen photograph (Florence ca. 1880, Polona F.12399/IV)",
+			"description_en": "Circa 1880 Florence 57.1-megapixel archival albumen photograph by Fratelli Alinari documenting Raphael's \"Madonna dell'Impannata\" at Palazzo Pitti; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Madonna dell'Impannata by Raphael",
+				"Albumen prints",
+				"1880s photographs of Italy",
+				"National Library of Poland"
+			],
+			"author_override": "Fratelli Alinari",
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 3 No. 55 illustrated weekly front page (Warsaw Jozef Unger 16 January 1869, Polona mf. 33063)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 2, Vol. 3, No. 55 (16 January 1869), featuring a hunting woodcut, published in Warsaw by Józef Unger (1817–1874); 17.3-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1869 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1869-01-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 3 No. 54 illustrated weekly front page (Warsaw Jozef Unger 9 January 1869, Polona mf. 33063)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 2, Vol. 3, No. 54 (9 January 1869), illustrating Ignacy Krasicki's fables, published in Warsaw by Józef Unger (1817–1874); 17.8-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1869 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1869-01-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Jozef Wieniawski - Valse de concert Op. 3 Kiev and Kamianets edition 22 MP title page (Kiev A. Kocipinski ca. 1860, Polona Mus.III.163.696)",
+			"description_en": "Circa 1860 Kiev, Kamianets-Podilskyi, and Zhytomyr 21.5-megapixel floral lithographed title page of \"Valse de concert pour le piano, op. 3\" by Józef Wieniawski (1837–1912), published by Antoni Kocipiński (1816–1866); National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Jozef Wieniawski - Souvenir de Lublin romance variee Op. 12 title page (Offenbach J. Andre 1857, Polona Mus.III.71.981)",
+			"description_en": "1857 Offenbach am Main 12.6-megapixel lithographed sheet music title page of \"Souvenir de Lublin : romance variée pour piano, op. 12\" by Polish pianist-composer Józef Wieniawski (1837–1912), published by Jean André; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1857"
+		},
+		{
+			"seq": 30,
+			"stem": "Giuseppe Verdi - Messa da Requiem Ricordi vocal-piano title page (Milan Ricordi ca. 1880, Polona Mus.II.23.846 Cim.)",
+			"description_en": "Circa 1880 Milan 15.7-megapixel sheet music title page of Giuseppe Verdi's (1813–1901) \"Messa da Requiem\" arranged for voices and piano by Michele Saladino (1835–1912), published by Ricordi; National Library of Poland.",
+			"categories": [
+				"Requiem (Verdi)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Giuseppe Verdi - I Lombardi alla prima crociata Visione 28 MP Warsaw score (Warsaw G. Sennewald 1848, Polona Mus.II.22.524 Cim.)",
+			"description_en": "1848 Warsaw 28.4-megapixel engraved vocal-piano score page of \"Visione\" from Giuseppe Verdi's (1813–1901) opera \"I Lombardi alla prima crociata\", published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"I Lombardi alla prima crociata",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Wieniawski - Deux idylles Op. 1 Epanchement and La barque 22 MP title page (Leipzig Fr. Kistner 1854, Polona Mus.III.110.019 Cim.)",
+			"description_en": "1854 Leipzig 22.1-megapixel lithographed sheet music title page of \"Deux idylles, op. 1: No. 1 Épanchement; No. 2 La barque\" by Józef Wieniawski (1837–1912), dedicated to Countess Marie de Keyserling and published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1854"
+		}
+	]
+}
