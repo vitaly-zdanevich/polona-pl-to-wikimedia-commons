@@ -1,0 +1,450 @@
+{
+	"batch": 203,
+	"summary_title": "Add Polona Batch 203 manifest and receipts",
+	"summary_body": "Adds 35 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1495-1625 early prints (1495 Paris Jean Philippe Thomas Becket Vita et processus incunabulum, 1565 Wittenberg Cyriacus Eding Vita Simsonis, 1625 Cologne Johann Tauler Franciscan Library spread), eight 38-118 MP historic maps highlighted by 1774 Leipzig Johanna Dorothea Sysang 38 MP 1683 Battle of Parkany plan, 1833 Warsaw A. Drozdowski 42 MP Powszechny doreczny atlas, and six 102-118 MP 1825-1835 Breslau Leuckart Silesian county maps (Pless/Pszczyna, Schonau/Swierzawa, hand-colored Rosenberg/Olesno, Lowenberg/Lwowek Slaski, Leobschutz/Glubczyce, Bunzlau/Boleslawiec), eight 6-62 MP master drawings and engravings (62 MP 1820 Zygmunt Vogel Prince Jozef Poniatowski Leipzig monument & 53 MP 1819 original colored Lazienki-Botanical Gardens plan, 37 MP ca. 1580 Jan Sadeler Moses and the Burning Bush BJ, 1646 Jeremiasz Falck Ianuarius & 1654 Boguslaw Radziwill, two Matthaus Merian portraits, 1835 Georg Friedrich Vogel Sigismund Chapel portrait), six 10-29 MP verso-verified 1866-1887 archival photographs (three 29 MP 1887 Neurdein French architectural views of Saint-Denis facade, Versailles Palace, and Moret-sur-Loing mill; three Kloch & Dutkiewicz Warsaw portraits), four 1863-1883 Wikidata-linked Tygodnik Illustrowany issues, and six 1831-1880 scores highlighted by the 1831 Leipzig Fr. Kistner 30 MP first edition of Robert Schumann's Abegg Variations Op. 1 and 1834 Johann Strauss I.",
+	"creator_death_years": {
+		"Tauler, Johann (ca 1300-1361)": 1361,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Vogel, Georg Friedrich (1797-1836)": 1836,
+		"Sadeler, Jan (1550-1600). Ryt": 1600,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Schumann, Robert (1810-1856)": 1856,
+		"Strauss, Johann (1804-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Vita et processus sancti Thomae Cantuariensis super libertate ecclesiastica incunabulum title page (Paris Jean Philippe 1495, Polona SD Inc.Qu.304)",
+			"description_en": "1495 Paris 9.8-megapixel incunabulum title page of \"Vita et processus s. Thomae super libertate ecclesiastica\" (the Quadrilogus life and martyrdom of Saint Thomas Becket), printed by Jean Philippe on 27 March 1495; National Library of Poland.",
+			"categories": [
+				"Thomas Becket",
+				"1495 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"date_override": "1495-03-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Cyriacus Eding - Vita Simsonis et Christi Filii Dei woodcut title spread (Wittenberg Lorenz Schwenck 1565, Polona SD XVI.Qu.6250 adl.)",
+			"description_en": "1565 Wittenberg 8.4-megapixel Renaissance title page spread with woodcut emblem of \"Vita Simsonis et Christi Filii Dei in hoc imago\" by Cyriacus Eding, printed by Lorenz Schwenck; National Library of Poland.",
+			"categories": [
+				"1565 books",
+				"Latin-language books",
+				"Books from Germany",
+				"National Library of Poland"
+			],
+			"author_override": "Cyriacus Eding (16th century)",
+			"date_override": "1565",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Johannes Tauler - Exercitia de Vita et Passione Salvatoris spread with Franciscan exlibris (Cologne Peter Henning 1625, Polona Franciscan 8846 I)",
+			"description_en": "1625 Cologne 8.8-megapixel red-and-black title page spread with monastic ex-libris of \"Exercitia de Vita et Passione Salvatoris Nostri Iesu Christi\" by German mystic Johannes Tauler (ca. 1300–1361), printed by Peter Henning; Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Johannes Tauler",
+				"1625 books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"date_override": "1625"
+		},
+		{
+			"seq": 5,
+			"stem": "A. Drozdowski - Powszechny doreczny atlas 15 maps 42 MP title page (Warsaw 1833, Polona ZZK 0.2 790)",
+			"description_en": "1833 Warsaw 42.1-megapixel lithographed title page of \"Powszechny doręczny atlas : złożony z 15 mapp\" compiled by A. Drozdowski; National Library of Poland.",
+			"categories": [
+				"1833 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"author_override": "A. Drozdowski (fl. 1833)",
+			"date_override": "1833",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Johanna Dorothea Sysang - Plan of the 1683 Battle of Parkany 38 MP copperplate battle map (Leipzig G. G. Sommer 1774, Polona ZZK 1 348)",
+			"description_en": "1774 Leipzig 38.0-megapixel copperplate military plan of the 1683 Battle of Párkány (Štúrovo / Esztergom on the Danube, King John III Sobieski's victory over the Ottoman Empire), engraved by Johanna Dorothea Sysang (1729–1791) for Guillaume Gottlob Sommer; National Library of Poland.",
+			"categories": [
+				"Battle of Párkány",
+				"1774 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Johanna Dorothea Sysang (1729–1791)",
+			"date_override": "1774",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Plesser Kreis 116 MP Upper Silesian county map Pszczyna district (Breslau F. E. C. Leuckart 1825-1835, Polona ZZK 5 709)",
+			"description_en": "1825–1835 Breslau (Wrocław) 115.6-megapixel lithographed Upper Silesian county map \"Plesser Kreis\" (Pszczyna / Pless district), drawn by J. B. R. Wiesner and published by F. E. C. Leuckart; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1830s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Schoenauer-Kreis 118 MP Lower Silesian county map Swierzawa district (Breslau F. E. C. Leuckart 1825-1835, Polona ZZK 5 699)",
+			"description_en": "1825–1835 Breslau (Wrocław) 118.4-megapixel lithographed Lower Silesian county map \"Schoenauer-Kreis\" (Świerzawa / Schönau an der Katzbach district), drawn by J. B. R. Wiesner and published by F. E. C. Leuckart; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1830s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Rosenberger Kreis 102 MP hand-colored Upper Silesian county map Olesno district (Breslau F. E. C. Leuckart 1825-1835, Polona ZZK 15 149)",
+			"description_en": "1825–1835 Breslau (Wrocław) 102.0-megapixel hand-colored lithographed Upper Silesian county map \"Rosenberger Kreis\" (Olesno / Rosenberg district), drawn by J. B. R. Wiesner and published by F. E. C. Leuckart; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1830s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Loewenberger-Kreis 105 MP hand-colored Lower Silesian county map Lwowek Slaski district (Breslau F. E. C. Leuckart 1825-1835, Polona ZZK 15 171)",
+			"description_en": "1825–1835 Breslau (Wrocław) 104.6-megapixel hand-colored lithographed Lower Silesian county map \"Loewenberger-Kreis\" (Lwówek Śląski / Löwenberg district), drawn by J. B. R. Wiesner and published by F. E. C. Leuckart; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1830s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Leobschutzer-Kreis 115 MP Upper Silesian county map Glubczyce district (Breslau F. E. C. Leuckart 1825-1835, Polona ZZK 5 705)",
+			"description_en": "1825–1835 Breslau (Wrocław) 114.7-megapixel lithographed Upper Silesian county map \"Leobschützer-Kreis\" (Głubczyce / Leobschütz district), drawn by J. B. R. Wiesner and published by F. E. C. Leuckart; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1830s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Bunzlauer-Kreis 116 MP Lower Silesian county map Boleslawiec district (Breslau F. E. C. Leuckart 1825-1835, Polona ZZK 5 695)",
+			"description_en": "1825–1835 Breslau (Wrocław) 115.7-megapixel lithographed Lower Silesian county map \"Bunzlauer-Kreis\" (Bolesławiec / Bunzlau district), drawn by J. B. R. Wiesner and published by F. E. C. Leuckart; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1830s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1835",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Jeremiasz Falck after Joachim von Sandrart - Ianuarius allegory of January 23 MP engraving (Amsterdam 1646, Polona G.24003)",
+			"description_en": "1646 Amsterdam 22.8-megapixel Baroque copperplate engraving \"Ianuarius\" (allegorical old man warming his hands by the fire, from the Twelve Months series with Latin verse by Caspar Barlaeus) by Jeremiasz Falck (ca. 1610–1677) after Joachim von Sandrart (1606–1688); National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Joachim von Sandrart",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1646"
+		},
+		{
+			"seq": 14,
+			"stem": "Jeremiasz Falck after Daniel Schultz - Portrait of Prince Boguslaw Radziwill engraving (Gdansk 1654, Polona G.10389)",
+			"description_en": "1654 Gdańsk 6.0-megapixel Baroque copperplate portrait engraving of Polish-Lithuanian magnate Prince Bogusław Radziwiłł (1620–1669) by Jeremiasz Falck (ca. 1610–1677) after Daniel Schultz (ca. 1615–1683), published by Jerzy Förster; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Bogusław Radziwiłł",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 15,
+			"stem": "Georg Friedrich Vogel - Portrait of King Sigismund I above the Sigismund Chapel at Wawel 17 MP engraving (1835, Polona G.3599/I)",
+			"description_en": "1835 17.3-megapixel copperplate engraving \"Króla Zygmunta obraz nad jagiellońską kaplicą w kościele katedralnym na zamku królewskim\" showing King Sigismund I the Old surrounded by coats of arms, by Georg Friedrich Vogel (1797–1836); National Library of Poland.",
+			"categories": [
+				"Sigismund I of Poland",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Sadeler I after Marten van Cleve - God appearing to Moses in the Burning Bush 37 MP engraving (Antwerp ca. 1580, Polona BJ Graf. I. 17509)",
+			"description_en": "Circa 1580 Antwerp 36.8-megapixel Flemish Renaissance copperplate engraving depicting God appearing to Moses in the Burning Bush (\"Ex ardente rubo, deus his cum Mose\") by Jan Sadeler I (1550–1600) after Marten van Cleve (ca. 1527–1581), published by Gérard de Jode; Jagiellonian Library.",
+			"categories": [
+				"Jan Sadeler (I)",
+				"16th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1580"
+		},
+		{
+			"seq": 17,
+			"stem": "Matthaus Merian - Portrait of Ernest Landgrave of Hesse-Rheinfels framed engraving (Frankfurt ante 1650, Polona G.13398/I)",
+			"description_en": "Mid-17th-century (before 1650) 17.9-megapixel copperplate portrait engraving with ornamental frame of Ernest, Landgrave of Hesse-Rheinfels (1623–1693), by Matthäus Merian the Elder (1593–1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Ernest, Landgrave of Hesse-Rotenburg",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1648"
+		},
+		{
+			"seq": 18,
+			"stem": "Matthaus Merian - Portrait of Marshal Jean du Caylar de Saint-Bonnet de Toiras framed engraving (Frankfurt ante 1650, Polona G.13406/I)",
+			"description_en": "Mid-17th-century (before 1650) 17.0-megapixel copperplate portrait engraving with ornamental frame of Marshal of France Jean du Caylar de Saint-Bonnet de Toiras (1585–1636) by Matthäus Merian the Elder (1593–1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1636"
+		},
+		{
+			"seq": 19,
+			"stem": "Zygmunt Vogel - Plan connecting Lazienki Park and Warsaw Botanical Garden 53 MP colored drawing (Warsaw 1819, Polona R.4696)",
+			"description_en": "1819 Warsaw 52.9-megapixel original watercolor-and-ink landscape architectural plan \"Plan połączenia Ogrodu Łazienkowskiego z Botanicznym\" by Polish royal architectural painter Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Łazienki Park in Warsaw",
+				"19th-century drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 20,
+			"stem": "Zygmunt Vogel - Monument to Prince Jozef Poniatowski in Leipzig 62 MP lithograph (Warsaw 1820, Polona G.2875/Sz.)",
+			"description_en": "1820 61.8-megapixel view print \"Pomnik postawiony Xięciu Józefowi Poniatowskiemu w Lipsku\" depicting the Leipzig memorial to Polish Marshal Prince Józef Poniatowski by Zygmunt Vogel (1764–1826); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Józef Antoni Poniatowski",
+				"19th-century prints",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 21,
+			"stem": "Kloch and Dutkiewicz - Cabinet portrait of Lucja Hornowska 24 MP photograph (Warsaw 1872, Polona F.52219/G)",
+			"description_en": "1872 Warsaw 24.0-megapixel studio cabinet albumen portrait of Łucja Hornowska (née Dunin-Borkowska) by Kloch & Dutkiewicz, confirmed by studio backmark and 1872 inscription on verso; National Library of Poland.",
+			"categories": [
+				"1870s portrait photographs",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite portrait of Madame Jefimowicz nee Lewicka (Warsaw 1866, Polona F.27463/W)",
+			"description_en": "1866 Warsaw 9.7-megapixel studio carte-de-visite albumen portrait of Mme Jefimowicz (née Lewicka) by Kloch & Dutkiewicz, confirmed by studio backmark and \"Année 1866\" inscription on verso; National Library of Poland.",
+			"categories": [
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "1866",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Neurdein Freres - Basilica of Saint-Denis west facade 29 MP albumen photograph (Paris ca. 1887, Polona F.73045/IV)",
+			"description_en": "Circa 1887 28.6-megapixel archival albumen architectural photograph \"Abbaye de Saint-Denis, façade de l'Église\" by Neurdein Frères (Étienne Neurdein, 1832–1918, and Louis-Antonin Neurdein, 1846–1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"West facade of Basilique Saint-Denis",
+				"Albumen prints",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"author_override": "Neurdein Frères (Étienne Neurdein, 1832–1918; Louis-Antonin Neurdein, 1846–1914)",
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Neurdein Freres - Palace of Versailles Cour Royale main facade 29 MP albumen photograph (Paris ca. 1887, Polona F.73014/IV)",
+			"description_en": "Circa 1887 29.0-megapixel archival albumen architectural photograph \"Palais de Versailles, façade principale\" showing the Cour Royale and equestrian statue of Louis XIV by Neurdein Frères (Étienne Neurdein, 1832–1918, and Louis-Antonin Neurdein, 1846–1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Palace of Versailles",
+				"Albumen prints",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"author_override": "Neurdein Frères (Étienne Neurdein, 1832–1918; Louis-Antonin Neurdein, 1846–1914)",
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Neurdein Freres - Moret-sur-Loing watermill and medieval bridge 29 MP albumen photograph (Paris ca. 1887, Polona F.73042/IV)",
+			"description_en": "Circa 1887 28.9-megapixel archival albumen landscape photograph \"Moret, le moulin\" depicting the historic watermill, bridge, and church of Moret-sur-Loing by Neurdein Frères (Étienne Neurdein, 1832–1918, and Louis-Antonin Neurdein, 1846–1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Moret-sur-Loing",
+				"Albumen prints",
+				"1880s photographs of France",
+				"National Library of Poland"
+			],
+			"author_override": "Neurdein Frères (Étienne Neurdein, 1832–1918; Louis-Antonin Neurdein, 1846–1914)",
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Kloch and Dutkiewicz - Carte-de-visite portrait of Marcjanna Marcelina Grabkowska 23 MP photograph (Warsaw ca. 1870, Polona F.99852/W)",
+			"description_en": "Circa 1870 Warsaw 23.0-megapixel studio carte-de-visite albumen seated portrait of Marcjanna Marcelina Grabkowska by Kloch & Dutkiewicz, confirmed by red studio backmark on verso; National Library of Poland.",
+			"categories": [
+				"1870s portrait photographs",
+				"Cartes de visite",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"author_override": "Zakład Fotograficzny Kloch i Dutkiewicz (Warsaw)",
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Series 4 Vol. 1 No. 15 Otton Hausner portrait front page (Warsaw 14 April 1883, Polona mf. 33539)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 4, Vol. 1, No. 15 (14 April 1883), featuring a woodcut portrait of Polish economist and parliamentarian Otton Hausner, published in Warsaw; 17.3-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1883 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1883-04-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 15 No. 379 illustrated weekly front page (Warsaw 3 April 1875, Polona mf. 32374)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Series 2, Vol. 15, No. 379 (3 April 1875), featuring an interior genre woodcut, published in Warsaw; 17.4-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1875 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1875-04-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Vol. 12 No. 307 illustrated portrait front page (Warsaw Jozef Unger 12 August 1865, Polona mf. 32414)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 12, No. 307 (12 August 1865), featuring a woodcut portrait medallion, published in Warsaw by Józef Unger (1817–1874); 18.4-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1865 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1865-08-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 7 No. 171 illustrated portrait front page (Warsaw Jozef Unger 3 January 1863, Polona mf. 32991)",
+			"description_en": "Front page of the Polish illustrated weekly \"Tygodnik Illustrowany\", Vol. 7, No. 171 (3 January 1863), featuring a woodcut portrait, published in Warsaw by Józef Unger (1817–1874); 14.2-megapixel scan from the National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1863 in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1863-01-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Robert Schumann - Myrthen Op. 25 No. 1 Liebeslied piano score (Leipzig ca. 1870, Polona Mus.III.88.074)",
+			"description_en": "Circa 1870 Leipzig 10.9-megapixel engraved score page of \"Liebeslied\" (Widmung, Op. 25 No. 1 from Myrthen) by Robert Schumann (1810–1856); National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Robert Schumann - Phantasiestucke Op. 12 Heft 2 title page (Leipzig Breitkopf und Hartel ca. 1870, Polona Mus.III.86.305)",
+			"description_en": "Circa 1870 Leipzig 12.2-megapixel lithographed sheet music title page of \"Phantasiestücke für das Pianoforte, op. 12, Heft 2\" by Robert Schumann (1810–1856), dedicated to Anna Robena Laidlaw and published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Robert Schumann - Manfred Op. 115 dramatic poem libretto title page (Leipzig Breitkopf und Hartel 1864, Polona Mus.II.24.378)",
+			"description_en": "1864 Leipzig 12.7-megapixel printed concert-text title page of Robert Schumann's (1810–1856) \"Manfred : Dramatisches Gedicht von Byron, op. 115\" with connecting text by Richard Pohl (1826–1896), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"1864 books",
+				"German-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 35,
+			"stem": "Robert Schumann - Kinderball Op. 130 six four-hand dances 27 MP title page (Leipzig Breitkopf und Hartel ca. 1880, Polona Mus.III.89.499)",
+			"description_en": "Circa 1880 Leipzig 27.3-megapixel decorative sheet music title page of \"Kinderball : Sechs leichte Tanzstücke für das Pianoforte zu 4 Händen, op. 130\" by Robert Schumann (1810–1856), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Robert Schumann - Theme sur le nom Abegg varie Op. 1 first edition 30 MP title page (Leipzig Fr. Kistner 1831, Polona Mus.III.110.149 Cim.)",
+			"description_en": "1831 Leipzig 29.8-megapixel engraved first-edition title page of Robert Schumann's (1810–1856) Opus 1, \"Thème sur le nom Abegg varié pour le piano-forte et dédié à Mademoiselle Pauline Comtesse d'Abegg\", published by Friedrich Kistner; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 38,
+			"stem": "Johann Strauss I - Das lieblichste Geschenk fur Damen 25 waltzes pink lithographed 27 MP title page (Regensburg Niedermayr ante 1834, Polona Mus.I.4312)",
+			"description_en": "Before 1834 Regensburg 26.9-megapixel pink-paper lithographed title page of \"Das lieblichste Geschenk für Damen : Eine Auswahl von 25 der beliebtesten Walzer von Strauß, Fahrbach & Lanner\" featuring Johann Strauss I (1804–1849), Joseph Lanner (1801–1843), and Friedrich Fahrbach (1809–1867); National Library of Poland.",
+			"categories": [
+				"Johann Strauss I",
+				"Joseph Lanner",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1834"
+		}
+	]
+}
