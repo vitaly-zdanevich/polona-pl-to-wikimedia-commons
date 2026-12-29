@@ -1,0 +1,374 @@
+{
+	"batch": 184,
+	"summary_title": "Add Polona Batch 184 manifest and receipts",
+	"summary_body": "Adds 28 curated full-resolution public-domain scans from Polona.pl: six 1476-1513 incunabula and Renaissance prints highlighted by ca. 1488 Erfurt 27 MP Henry of Langenstein Expositio super Orationem Dominicam rubricated spread (Franciscan Library), 1489 Leipzig Konrad Kachelofen 18 MP Gothic woodcut title Epistola de miseria curatorum (BJ), 1476 22 MP Pope Pius II Epistola ad Mahometum II (BJ), 1498 Venice Ugo Benzi Expositio super Aphorismos Hippocratis, 1500/01 Lyon Pierre Tartaret, and 1513 Strasbourg Pierio Valeriano, five 106-189 MP historic maps (189 MP ca. 1680 Janssonius Funen/Fionia, 162 MP 1813 London hand-colored Denmark & Sweden, 136 MP ca. 1848 Karpatskoe prostranstvo Ukraine & Volhynia, 136 MP ca. 1848 Volzhskoe prostranstvo Volga region, 106 MP ca. 1850 Warsaw Polish-language Mappa Danii), two prints (1833 Antoni Oleszczynski Hieronim Kleczkowski Lisowczycy commander and 1841 Kajetan Wincenty Kielisinski Z Sanockiego bagpiper), seven 1860-1877 archival photographs (six verso-verified Paris Disderi portraits including Prince Leon Sapieha, Prince Adam Sapieha, 27 MP Marshal Bernard-Pierre Magnan & 28 MP Kazimierz Wolowski, plus 25 MP Adolphe Braun carbon print after Jean-Jacques Henner L'Orpheline), one 1876 Wikidata-linked Klosy issue, and seven 1827-1886 scores (1860 Emanuel Kania after Moniuszko Hrabina, Jacques Offenbach, three Warsaw/BJ Jozef Stefani editions, and two Giacomo Meyerbeer editions).",
+	"creator_death_years": {
+		"Benzi, Ugo (1376-1439) Autor": 1439,
+		"Valeriano, Pierio (1477-ca 1558) Autor": 1558,
+		"Pius II (papież ; 1405-1464)": 1464,
+		"Tartaret, Pierre (?-1494) Autor": 1522,
+		"Henricus de Langenstein": 1397,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Disderi, André Adolphe Eugène (1819-1889)": 1889,
+		"Braun, Adolphe (1812-1877)": 1877,
+		"Kania, Emanuel (1827-1887)": 1887,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Meyerbeer, Giacomo (1791-1864)": 1864
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Ugo Benzi - Expositio super Aphorismos Hippocratis et super Commentum Galeni incunabulum title page (Venice Bonetus Locatellus 1498, Polona SD Inc.F.1056)",
+			"description_en": "1498 Venice 16.1-megapixel medical incunabulum title page of \"Expositio super Aphorismos Hippocratis et super Commentum Galeni\" by Italian physician and philosopher Ugo Benzi (1376–1439), printed by Bonetus Locatellus for Octavianus Scotus on 23 May 1498; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1490s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Italy",
+				"National Library of Poland"
+			],
+			"date_override": "1498-05-23"
+		},
+		{
+			"seq": 2,
+			"stem": "Pierio Valeriano - De honoribus Gurcensi Renaissance title page (Strasbourg Mathias Schurer 1513, Polona SD XVI.Qu.2669 adl.)",
+			"description_en": "1513 Strasbourg Renaissance title page of \"Pierii Valeriani De honoribus illustrissimo ac reverendissimo Gurcensi\" by Italian humanist Pierio Valeriano Bolzani (1477–ca. 1558), printed by Mathias Schürer in February 1513; National Library of Poland.",
+			"categories": [
+				"16th-century books",
+				"Latin-language books",
+				"Books from Germany",
+				"Piero Valeriano Bolzani",
+				"National Library of Poland"
+			],
+			"date_override": "1513-02"
+		},
+		{
+			"seq": 4,
+			"stem": "Epistola de miseria curatorum seu plebanorum Gothic woodcut 18 MP incunabulum title page (Leipzig Konrad Kachelofen 1489, Polona BJ St. Dr. Inc. 45)",
+			"description_en": "1489 Leipzig 18.3-megapixel incunabulum title page featuring a satirical Gothic woodcut of a parish priest surrounded by nine devils for \"Epistola de miseria curatorum seu plebanorum\", printed by Konrad Kachelofen; Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"15th-century woodcuts",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Anonymous (15th century), printed by Konrad Kachelofen",
+			"date_override": "1489",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Pope Pius II - Epistola ad Turcarum imperatorem Mahometum II 22 MP incunabulum leaf (1476, Polona BJ St. Dr. Inc. 86)",
+			"description_en": "1476 22.4-megapixel early incunabulum opening leaf of \"Epistola ad Turcarum imperatorem Mahometum II\" (famous letter to Ottoman Sultan Mehmed II) by Renaissance humanist Pope Pius II (Enea Silvio Piccolomini, 1405–1464); Jagiellonian Library.",
+			"categories": [
+				"Incunabula",
+				"1470s books",
+				"15th-century books",
+				"Latin-language books",
+				"Pius II"
+			],
+			"date_override": "1476"
+		},
+		{
+			"seq": 6,
+			"stem": "Pierre Tartaret - Expositio in Summulas Petri Hispani incunabulum title page (Lyon Nicolaus Wolff 1500, Polona SD Inc.Qu.122)",
+			"description_en": "1500/1501 Lyon incunabulum title page of \"Expositio in Summulas Petri Hispani\" by French scholastic philosopher Pierre Tartaret (d. 1522), printed by Nicolaus Wolff on 18 January 1500/01; National Library of Poland.",
+			"categories": [
+				"Incunabula",
+				"1500s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"author_override": "Pierre Tartaret (Petrus Tartaretus, d. 1522)",
+			"date_override": "1501-01-18"
+		},
+		{
+			"seq": 7,
+			"stem": "Henry of Langenstein - Expositio super Orationem Dominicam et Ave Maria rubricated 27 MP incunabulum spread (Erfurt ca. 1488, Polona Inc.44.II adl.)",
+			"description_en": "Ca. 1488 Erfurt 27.2-megapixel incunabulum double-page spread with hand-rubricated blue initial of \"Expositio super Orationem Dominicam et Ave Maria\" by German scholastic theologian and mathematician Henry of Langenstein (Henricus de Langenstein, 1325–1397); Franciscan Library (Zakon Franciszkanów).",
+			"categories": [
+				"Incunabula",
+				"1480s books",
+				"15th-century books",
+				"Latin-language books",
+				"Books from Germany"
+			],
+			"author_override": "Henry of Langenstein (Henricus de Langenstein, 1325–1397)",
+			"date_override": "1488"
+		},
+		{
+			"seq": 8,
+			"stem": "Mappa Danii Polish-language lithographed 106 MP map of Denmark (Warsaw J. Herkner ca. 1850, Polona ZZK 12 309)",
+			"description_en": "Ca. 1850 Warsaw 106.0-megapixel Polish-language lithographed map \"Mappa Danii\" showing the Kingdom of Denmark and Schleswig-Holstein, published by Litografia J. Herknera; National Library of Poland.",
+			"categories": [
+				"Old maps of Denmark",
+				"National Library of Poland"
+			],
+			"author_override": "Litografia J. Herknera (Warsaw)",
+			"date_override": "1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Johannes Janssonius - Nova et Accurata descriptio totius Fioniae Funen 189 MP map (Amsterdam ca. 1680, Polona ZZK 28 688)",
+			"description_en": "Ca. 1680 Amsterdam 189.1-megapixel copperplate map \"Nova et Accurata descriptio totius Fioniae vulgo Funen\" depicting the Danish island of Funen and surrounding straits, published by Johannes Janssonius (1588–1664); National Library of Poland.",
+			"categories": [
+				"Jan Janssonius",
+				"Old maps of Denmark",
+				"Funen",
+				"National Library of Poland"
+			],
+			"author_override": "Johannes Janssonius (1588–1664)",
+			"date_override": "1680",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Karpatskoe prostranstvo Volhynia Kyiv Chernihiv Poltava Podolia 136 MP Russian regional map (Saint Petersburg ca. 1848, Polona ZZK 5 032)",
+			"description_en": "Ca. 1848 Saint Petersburg 136.1-megapixel engraved regional map \"Karpatskoe prostranstvo\" covering the governorates of Volhynia, Kyiv, Chernihiv, Kursk, Poltava, and Podolia; National Library of Poland.",
+			"categories": [
+				"Old maps of Ukraine",
+				"Old maps of Russia",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous mid-19th-century Saint Petersburg cartographer",
+			"date_override": "1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Volzhskoe prostranstvo Volga region governorates 136 MP Russian regional map (Saint Petersburg ca. 1848, Polona ZZK 5 033)",
+			"description_en": "Ca. 1848 Saint Petersburg 135.8-megapixel engraved regional map \"Volzhskoe prostranstvo\" covering the Volga governorates of Yaroslavl, Kostroma, Nizhny Novgorod, Kazan, and Simbirsk; National Library of Poland.",
+			"categories": [
+				"Old maps of Russia",
+				"Volga",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous mid-19th-century Saint Petersburg cartographer",
+			"date_override": "1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "C. V. Lavoisne and John Walker - Geographical and statistical map of Denmark and Sweden 162 MP hand-colored map (London J. Barfield 1813, Polona ZZK 22 930)",
+			"description_en": "1813 London 162.0-megapixel hand-colored historical and statistical sheet \"Geographical and statistical map of Denmark and Sweden\" from Lavoisne's Historical Atlas, engraved by John Walker (1787–1873) and printed by John Barfield; National Library of Poland.",
+			"categories": [
+				"Old maps of Denmark",
+				"Old maps of Sweden",
+				"Old maps of Norway",
+				"National Library of Poland"
+			],
+			"author_override": "C. V. Lavoisne and C. Gros, engraved by John Walker (1787–1873)",
+			"date_override": "1813",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczynski - Hieronim Kleczkowski Lisowczycy cavalry commander in Bohemia engraving (1832-1833, Polona G.13972)",
+			"description_en": "1832–1833 equestrian historical copperplate engraving depicting Polish Lisowczycy light-cavalry commander Hieronim Kleczkowski in Bohemia by Antoni Oleszczyński (1794–1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Lisowczycy",
+				"19th-century engravings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 20,
+			"stem": "Kajetan Wincenty Kielisinski - Z Sanockiego folk bagpiper etching (1841, Polona G.1670 Sz.)",
+			"description_en": "1841 ethnographic etching \"Z Sanockiego\" depicting a seated folk bagpiper from the Sanok region of Subcarpathia by Kajetan Wincenty Kielisiński (1808–1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841-07-26"
+		},
+		{
+			"seq": 24,
+			"stem": "Andre-Adolphe-Eugene Disderi - Gentleman from the Mielecki family circle portrait photograph (Paris ca. 1865, Polona F.114037)",
+			"description_en": "Ca. 1865 Paris studio carte-de-visite portrait photograph of a gentleman from the Mielęcki family circle by French photographer André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Andre-Adolphe-Eugene Disderi - Prince Leon Sapieha portrait photograph (Paris ca. 1865, Polona F.15073)",
+			"description_en": "Ca. 1865 Paris studio carte-de-visite portrait photograph of Polish statesman and Marshal of the Diet of Galicia Prince Leon Ludwik Sapieha by André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"Leon Sapieha",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Andre-Adolphe-Eugene Disderi - Prince Adam Stanislaw Sapieha portrait photograph (Paris ca. 1865, Polona F.15076)",
+			"description_en": "Ca. 1865 Paris studio carte-de-visite portrait photograph of Polish nobleman and Galician politician Prince Adam Stanisław Sapieha by André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"Adam Stanisław Sapieha",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Andre-Adolphe-Eugene Disderi - Marshal Bernard-Pierre Magnan 27 MP portrait photograph (Paris 1860, Polona F.88347 W)",
+			"description_en": "1860 Paris 27.0-megapixel studio carte-de-visite portrait photograph of Marshal of France Bernard-Pierre Magnan (1791–1865) in uniform by André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"Bernard Pierre Magnan",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 28,
+			"stem": "Andre-Adolphe-Eugene Disderi - Standing gentleman beside studio table 21 MP portrait photograph (Paris 1860-1869, Polona F.87735 AFF.I-77)",
+			"description_en": "1860–1869 Paris 20.7-megapixel studio carte-de-visite portrait photograph of an unidentified gentleman by André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"1860s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 29,
+			"stem": "Adolphe Braun after Jean-Jacques Henner - L Orpheline 25 MP carbon print photograph (Paris before 1877, Polona F.80864 G)",
+			"description_en": "Pre-1877 Paris 24.6-megapixel archival carbon print art reproduction photograph by Adolphe Braun (1812–1877) of French painter Jean-Jacques Henner's (1829–1905) painting \"L'Orpheline\"; National Library of Poland.",
+			"categories": [
+				"Adolphe Braun",
+				"Jean-Jacques Henner",
+				"1870s photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 30,
+			"stem": "Andre-Adolphe-Eugene Disderi - Kazimierz Wolowski 28 MP oval portrait photograph (Paris ca. 1875, Polona F.88349 W)",
+			"description_en": "Ca. 1875 Paris 28.0-megapixel studio oval carte-de-visite portrait photograph of Kazimierz Wołowski by French photographer André-Adolphe-Eugène Disdéri (1819–1889); National Library of Poland.",
+			"categories": [
+				"André Adolphe Eugène Disdéri",
+				"1870s portrait photographs of men",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy t. 23, nr 593 (9 November 1876) front page (Warsaw S. Lewental, Polona mf.)",
+			"description_en": "9 November 1876 Warsaw front page of the Polish illustrated weekly \"Kłosy\" (vol. 23, no. 593), published by Salomon Lewental (1839–1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1876 newspapers",
+				"Polish-language magazines",
+				"National Library of Poland"
+			],
+			"author_override": "Salomon Lewental (publisher)",
+			"date_override": "1876-11-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Emanuel Kania after Stanislaw Moniuszko - Bronia i Dzidzi Hrabina Op. 20 sheet music (Warsaw G. Gebethner 1860, Polona Mus.III.75.672 Cim.)",
+			"description_en": "1860 Warsaw piano sheet music title page of \"Bronia i Dzidzi : romance et scherzo de l'opéra Hrabina (La Comtesse) de St. Moniuszko, Op. 20\" by Polish composer Emanuel Kania (1827–1887), published by G. Gebethner & Comp.; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Jacques Offenbach - Malzenstwo przy latarniach Le Mariage aux lanternes sheet music (Warsaw G. Sennewald ca. 1865, Polona Mus.III.80.761 Cim.)",
+			"description_en": "Ca. 1865 Warsaw Polish-edition piano sheet music title page of \"Wyjątki z operetki Małżeństwo przy latarniach\" (Le Mariage aux lanternes) by Jacques Offenbach (1819–1880), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Jacques Offenbach",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Stefani - Robert mazur w Nowej Arkadyi sheet music (Warsaw R. Friedlein 1830-1860, Polona BJ Muz. 1059 III)",
+			"description_en": "1830–1860 Warsaw piano sheet music title page of \"Robert mazur : grywany w Nowéj Arkadyi\" by Polish composer Józef Stefani (1800–1876), published by Rudolf Friedlein; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Stefani - Polonez z tematow opery Biala dama dedicated to L. A. Dmuszewski sheet music (Warsaw A. Brzezina ca. 1827, Polona BJ Muz. 6952 II)",
+			"description_en": "Ca. 1827 Warsaw early piano sheet music title page of \"Polonez z tematów opery Biała dama\" dedicated to National Theatre director Ludwik Adam Dmuszewski by Józef Stefani (1800–1876), published by A. Brzezina; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 36,
+			"stem": "Jozef Stefani after Francois-Adrien Boieldieu - Marsz i dwa walce z opery Dama Biala sheet music (Warsaw F. Klukowski ca. 1827, Polona BJ Muz. 18477 III)",
+			"description_en": "Ca. 1827 Warsaw early piano sheet music title page of \"Marsz i dwa walce z różnych motywów opery Dama Biała\" (La Dame blanche by Boieldieu) arranged by Józef Stefani (1800–1876), published by F. Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Józef Stefani",
+				"Sheet music",
+				"Title pages of sheet music"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 37,
+			"stem": "Giacomo Meyerbeer - 40 Melodies pour voix et piano sheet music (Paris Brandus ca. 1850, Polona Mus.II.26.112)",
+			"description_en": "Ca. 1850 Paris ornate vocal anthology title page of \"40 Mélodies à une et à plusieurs voix avec accompagnement de piano\" by Giacomo Meyerbeer (1791–1864), published by Brandus & Cie; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 38,
+			"stem": "Giacomo Meyerbeer - Robert Diabel Robert le diable No. 4 Cavatina 23 MP sheet music (Warsaw G. Sennewald 1880-1886, Polona Mus.III.150.935)",
+			"description_en": "1880–1886 Warsaw 22.6-megapixel Polish-edition opera title page of \"Robert Diabeł : opera w 5 aktach, No. 4, Cavatina\" (Robert le diable) by Giacomo Meyerbeer (1791–1864), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1886"
+		}
+	]
+}
