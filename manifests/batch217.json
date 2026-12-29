@@ -1,0 +1,250 @@
+{
+	"batch": 217,
+	"summary_title": "Add Polona Batch 217 manifest and receipts",
+	"summary_body": "Adds 20 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): 1525 Paris Claude Chevallon 22 MP Mikolaj z Blonia Tractatus sacerdotalis woodcut title page, five 64-194 MP maps (194 MP 1873 Warsaw Jakub Stanowski & August Lubomeski Geological Map of Greater Poland, 169 MP 1734 Homann Heirs Ingria/Saint Petersburg, 163 MP 1750 Carte de Pologne, 97 MP ca. 1850 Harbour of Piraeus chart, 64 MP 1593 Antwerp Gerard de Jode Silesia), four 5-40 MP Baroque etchings (two 40 MP 1633 Stefano della Bella Polish Embassy of Jerzy Ossolinski entering Rome frieze plates, 31 MP Della Bella Shipbuilding roundel, 1622-1629 Jacques Callot Conversion of Saint Paul), two 59 MP ca. 1870-1890 Adelphoi Zangaki Egyptian albumen photographs at KUL Library (Thebes Ramesseum panorama & Tomb of Seti I), three 1867-1868 Klosy issues, and five 1821-1880 Chopin/Auber/Jaell/Marks scores.",
+	"creator_death_years": {
+		"Mikołaj z Błonia (?-ca 1448)": 1448,
+		"Jode, Gérard de (1509-1591). Autor": 1591,
+		"Stanowski, Jakub (1818-1889). Autor": 1889,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Della Bella, Stefano (1610-1664). Rytownik": 1664,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Auber, Daniel François Esprit (1782-1871)": 1871,
+		"Jaëll, Alfred (1832-1882). Kompozytor": 1882
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Mikolaj z Blonia - Tractatus sacerdotalis de sacramentis woodcut title page (Paris Claude Chevallon 1525, Polona SD XVI.O.6449)",
+			"description_en": "1525 Paris 21.9-megapixel Renaissance woodcut-bordered title page of \"Tractatus sacerdotalis utilissimus domini Nicolai de Plove de sacramentis et divinis officiis\" by Polish canon lawyer Mikołaj z Błonia (Nicolaus de Blonie, d. ca. 1448), printed for Claude Chevallon; National Library of Poland.",
+			"categories": [
+				"1525 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"date_override": "1525"
+		},
+		{
+			"seq": 4,
+			"stem": "Chart and description of the Harbour of Piraeus 97 MP nautical chart (ca. 1850, Polona ZZK 5 035)",
+			"description_en": "Ca. 1850 97.4-megapixel hydrographic nautical chart \"Chart and description of the Harbour of Piraeus\" showing the port of Piraeus and surrounding Attica coastline near Athens; National Library of Poland.",
+			"categories": [
+				"Old maps of Piraeus",
+				"1850s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Gerard de Jode - Silesiae ducatus typice descriptus 64 MP Renaissance map (Antwerp 1593, Polona ZZK 48 979 A)",
+			"description_en": "1593 Antwerp 64.0-megapixel Flemish Renaissance copperplate map \"Silesiae ducatus typice descriptus\" from \"Speculum Orbis Terrae\" by Gerard de Jode (1509-1591), published by Paschasie and Cornelis de Jode; National Library of Poland.",
+			"categories": [
+				"Gerard de Jode",
+				"Old maps of Silesia",
+				"1593 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1593"
+		},
+		{
+			"seq": 6,
+			"stem": "Homann Heirs - Ingermanlandiae seu Ingriae novissima tabula Saint Petersburg 169 MP map (Nuremberg 1734, Polona ZZK 9 384)",
+			"description_en": "1734 Nuremberg 169.3-megapixel hand-colored copperplate map \"Ingermanlandiae seu Ingriae novissima tabula\" depicting Ingria, Saint Petersburg, Kronstadt, and Lake Ladoga with a naval cartouche, published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"Old maps of Ingria",
+				"1734 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1734",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Jakub Stanowski and August Lubomeski - Mappa geologiczna Wielkiego Ksiestwa Poznanskiego 194 MP geological map (Warsaw 1873, Polona ZZK 1 794)",
+			"description_en": "1873 Warsaw 194.3-megapixel chromolithographed geological map \"Mappa geologiczna Wielkiego Księstwa Poznańskiego\" (Grand Duchy of Posen / Greater Poland) by Jakub Stanowski (1818-1889), August Lubomęski (1820-1889), and Albin Kohn (1820-1880), published by Encyklopedia Rolnicza and printed by Władysław Walkiewicz (1833-1900); National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"Old maps of Greater Poland",
+				"1873 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1873",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Carte de Pologne 163 MP 18th-century copperplate map (1750, Polona ZZK 25 055)",
+			"description_en": "1750 163.3-megapixel hand-colored French-labeled copperplate map \"Carte de Pologne\" depicting the Polish-Lithuanian Commonwealth; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1750 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1750",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Jacques Callot - The Conversion of Saint Paul etching (1622-1629, Polona G.2390)",
+			"description_en": "1622-1629 4.8-megapixel Baroque etching \"La conversion de saint Paul\" (\"Salve salve quid me persequeris\") by Jacques Callot (1592-1635); National Library of Poland.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"Conversion of Saint Paul",
+				"National Library of Poland"
+			],
+			"date_override": "1622–1629"
+		},
+		{
+			"seq": 13,
+			"stem": "Stefano della Bella - Sailing ship construction roundel 31 MP etching (ante 1664, Polona G.53197)",
+			"description_en": "Pre-1664 31.3-megapixel Italian Baroque circular etching depicting shipbuilding and mariners along a shore, mounted in a blue border, by Stefano della Bella (1610-1664); National Library of Poland.",
+			"categories": [
+				"Prints by Stefano della Bella",
+				"Shipbuilding in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1664"
+		},
+		{
+			"seq": 17,
+			"stem": "Stefano della Bella - Entry of the Polish Ambassador Jerzy Ossolinski into Rome 1633 Plate 1 40 MP etching (Polona G.62909)",
+			"description_en": "1633 39.5-megapixel Italian Baroque panoramic frieze etching \"Entrata in Roma dell'Eccelmo Ambasciatore di Pollonia l'Anno MDCXXXIII\" (Plate 1) depicting the ceremonial procession of Polish Chancellor Jerzy Ossoliński's embassy entering Rome, by Stefano della Bella (1610-1664); National Library of Poland.",
+			"categories": [
+				"Prints by Stefano della Bella",
+				"Jerzy Ossoliński",
+				"National Library of Poland"
+			],
+			"date_override": "1633"
+		},
+		{
+			"seq": 18,
+			"stem": "Stefano della Bella - Entry of the Polish Ambassador Jerzy Ossolinski into Rome 1633 Plate 2 40 MP etching (Polona G.62910)",
+			"description_en": "1633 39.5-megapixel Italian Baroque panoramic frieze etching \"Entrata in Roma dell'Eccelmo Ambasciatore di Pollonia l'Anno MDCXXXIII\" (Plate 2, Polish cavalry and camels in procession) by Stefano della Bella (1610-1664); National Library of Poland.",
+			"categories": [
+				"Prints by Stefano della Bella",
+				"Jerzy Ossoliński",
+				"National Library of Poland"
+			],
+			"date_override": "1633"
+		},
+		{
+			"seq": 19,
+			"stem": "Adelphoi Zangaki - Thebes Ramesseum panoramic view 59 MP albumen photograph (1870-1890, Polona KUL F-644)",
+			"description_en": "1870-1890 58.8-megapixel archival albumen photograph \"Thèbes. Ramesseon vue panoramique\" depicting the mortuary temple of Ramesses II (Ramesseum) in Thebes, Egypt, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"Ramesseum"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Adelphoi Zangaki - Thebes Tomb of Seti I KV17 painted reliefs 59 MP albumen photograph (1870-1890, Polona KUL F-623)",
+			"description_en": "1870-1890 58.9-megapixel archival albumen photograph \"Thèbes. Intérieur de tombe de roi No 17\" showing ancient Egyptian reliefs inside the Tomb of Seti I (KV17) in the Valley of the Kings, by Adelphoi Zangaki (Zangaki Brothers); Catholic University of Lublin Library.",
+			"categories": [
+				"Photographs by Zangaki Brothers",
+				"KV17"
+			],
+			"date_override": "1870–1890",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy Vol. 5 No. 114 5 September 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-114)",
+			"description_en": "5 September 1867 Warsaw 13.1-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 5, No. 114), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-09-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 6 No. 144 2 April 1868 front page (Warsaw Salomon Lewental 1868, Polona Klosy-1868-144)",
+			"description_en": "2 April 1868 Warsaw 21.6-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 6, No. 144), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-04-02",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 4 No. 86 20 February 1867 front page (Warsaw Salomon Lewental 1867, Polona Klosy-1867-86)",
+			"description_en": "20 February 1867 Warsaw 14.1-megapixel front page of Polish illustrated weekly \"Kłosy\" (Vol. 4, No. 86), published by Salomon Lewental; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-02-20",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Frederic Chopin - Beliebte Clavier-Compositionen Nocturne Op. 9 No. 2 title page (Berlin C. Simon ca. 1880, Polona Mus.III.146.581)",
+			"description_en": "Ca. 1880 Berlin 13.4-megapixel title page of \"Friedrich Chopin's Beliebte Clavier-Compositionen\" (Nocturne Op. 9 No. 2) edited by Gustav Schumann (1815-1889) and published by Carl Simon; National Library of Poland.",
+			"categories": [
+				"Sheet music of nocturnes by Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Daniel Francois Esprit Auber - Ouverture Die Stumme von Portici title page (Vienna Joseph Czerny ca. 1829, Polona Mus.III.112.506)",
+			"description_en": "Early Vienna 21.1-megapixel oblong title page of \"Ouverture aus der Oper Die Stumme von Portici (La Muette de Portici) für das Piano Forte\" by Daniel François Esprit Auber (1782-1871), published by Joseph Czerny; National Library of Poland.",
+			"categories": [
+				"La muette de Portici",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1829"
+		},
+		{
+			"seq": 32,
+			"stem": "Alfred Jaell after Verdi - Il Trovatore Illustrations Op. 38 title page (Leipzig Hofmeister ca. 1855, Polona Mus.III.85.455)",
+			"description_en": "Ca. 1855 Leipzig 12.4-megapixel title page of \"Il Trovatore: Illustrations de l'Opéra de G. Verdi pour piano, Op. 38\" by Austrian pianist Alfred Jaëll (1832-1882), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Il trovatore",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 33,
+			"stem": "G. W. Marks pseudonym - La Traviata de Verdi four-hand Potpourri Op. 167 title page (Hamburg Aug. Cranz ca. 1860, Polona Mus.III.94.779)",
+			"description_en": "Ca. 1860 Hamburg 12.2-megapixel oblong title page of \"Collection de Potpourris sur les meilleurs opéras pour piano à quatre mains: La Traviata de Verdi, Op. 167\" issued under the Cranz house pseudonym G. W. Marks and published by August Cranz; National Library of Poland.",
+			"categories": [
+				"La traviata",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"author_override": "G. W. Marks (Aug. Cranz house pseudonym, ca. 1860)",
+			"date_override": "ca. 1860",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin - Oeuvres Completes Mazurkas title page (Paris E. Jung-Treuttel 1860-1880, Polona BJ Muz. 10799 III 2)",
+			"description_en": "1860-1880 Paris 10.5-megapixel title page of \"Oeuvres Complètes de Fr. Chopin: Piano — Mazurkas\" published by E. Jung-Treuttel; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1860–1880"
+		}
+	]
+}
