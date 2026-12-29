@@ -1,0 +1,396 @@
+{
+	"batch": 210,
+	"summary_title": "Add Polona Batch 210 manifest and receipts",
+	"summary_body": "Adds 31 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six 1496-1560 early prints (1496 Basel Michael Furter 30 MP Pope Gregory I Dialogi incunabulum at BJ, 1515 Paris Francesco Filelfo Convivia at BJ, two 1526 Lyon Sebastien Gryphius 30 MP Giasone del Maino woodcut-bordered Digest volumes, 1535 Krakow Hieronim Wietor Mikolaj Jaskier Speculum Saxonum, 1560 Wittenberg Bartolomej Georgijevic preface by Melanchthon), seven 69-190 MP 17th-19th-century maps (190 MP 1715-1724 J. B. Homann Bohemia/Silesia/Moravia/Lusatia, 186 MP 1775 Franz Ludwig Gussefeld Galicia & Lodomeria, 162 MP 1749 Tobias Mayer Silesia, 143 MP ca. 1680 Justus Danckerts Rhine River at 3.8x higher res, 108 MP 1692 Naples Bulifon Kingdom of Naples, 71 MP 1726 Muller/Kauffer Bohemia cartouche plate, 69 MP 1832 Felix Delamarche ancient Italy), eight 27-80 MP Baroque & Enlightenment engravings (three 80 MP hand-colored Johann Elias Ridinger wildlife plates, 75 MP ca. 1640 Matthaus Merian Cracovia panorama, 70 MP 1678 Jacob von Sandrart after Sadeler portrait of Krystof Harant, 1791 Daniel Chodowiecki Dance of Death Der Konig, two 34 MP engravings after Jacques Callot Les Gobbi), four 1860-1868 Tygodnik Illustrowany issues, and six 1853-1870 Stanislaw Moniuszko scores (incl. 32 MP 1853 Pierwszy Spiewnik Domowy & illustrated Verbum nobile cover).",
+	"creator_death_years": {
+		"Maino, Giasone (1435-1519)": 1519,
+		"Grzegorz I (papież ; około 540-604)": 604,
+		"Filelfo, Francesco (1398-1481)": 1481,
+		"Jaskier, Mikołaj (1504-1539) Autor": 1539,
+		"Georgijević, Bartolomej (1506-1566)": 1566,
+		"Müller, Johann Christoph (1673-1721). Autor": 1721,
+		"Mayer, Tobias (1723-1762). Autor": 1762,
+		"Güssefeld, Franz Ludwig (1744-1807). Autor": 1807,
+		"Delamarche, Félix. Autor Wydawca": 1835,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Merian, Matthäus (1593-1650)": 1650,
+		"Sandrart, Jacob von (1630-1708) Rytownik": 1708,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Giasone del Maino - Secunda super Digesto novo woodcut title page (Lyon Sebastien Gryphius 1526, Polona SD XVI.F.3332)",
+			"description_en": "1526 Lyon 29.8-megapixel Renaissance red-and-black woodcut-bordered title page of \"Iasonis Mayni Secunda super Digesto novo\" by Italian Renaissance jurist Giasone del Maino (1435-1519), printed by Sébastien Gryphius; National Library of Poland.",
+			"categories": [
+				"Giasone del Maino",
+				"1526 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"date_override": "1526"
+		},
+		{
+			"seq": 3,
+			"stem": "Pope Gregory I - Dialogorum libri quattuor incunabulum title page (Basel Michael Furter 1496, Polona BJ St. Dr. Inc. 287)",
+			"description_en": "1496 Basel 29.9-megapixel incunabulum title page of \"Dialogorum libri quattuor\" by Pope Gregory I (ca. 540-604), printed by Michael Furter; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Gregorius I Magnus",
+				"1496 books",
+				"Latin-language books",
+				"Books from Switzerland",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 4,
+			"stem": "Giasone del Maino - Secunda super Digesto veteri woodcut title page (Lyon Sebastien Gryphius 1526, Polona SD XVI.F.3331)",
+			"description_en": "1526 Lyon 29.7-megapixel Renaissance red-and-black woodcut-bordered title page of \"Iasonis Mayni Secunda super Digesto veteri\" by Italian jurist Giasone del Maino (1435-1519), printed by Sébastien Gryphius; National Library of Poland.",
+			"categories": [
+				"Giasone del Maino",
+				"1526 books",
+				"Latin-language books",
+				"Books from France",
+				"National Library of Poland"
+			],
+			"date_override": "1526"
+		},
+		{
+			"seq": 5,
+			"stem": "Francesco Filelfo - Conviviorum libri duo woodcut title page (Paris Hemon Le Fevre 1515, Polona BJ Bien. G. I. 7)",
+			"description_en": "1515 Paris 16.7-megapixel Renaissance red-and-black title page with printer's woodcut device of \"Conviviorum libri duo\" by Italian humanist Francesco Filelfo (1398-1481), printed for Hémon Le Fèvre; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Francesco Filelfo",
+				"1515 books",
+				"Latin-language books",
+				"Books from France",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1515"
+		},
+		{
+			"seq": 6,
+			"stem": "Mikolaj Jaskier - Juris provincialis quod Speculum Saxonum woodcut title page (Krakow Hieronim Wietor 1535, Polona SD XVI.F.798 adl.)",
+			"description_en": "May 1535 Kraków 18.5-megapixel Renaissance architectural woodcut-bordered title page of \"Iuris provincialis, quod Speculum Saxonum vulgo nuncupatur libri tres\" (Latin codification of the Sachsenspiegel for Poland) by Mikołaj Jaskier (1504-1539), printed by Hieronim Wietor; National Library of Poland.",
+			"categories": [
+				"Sachsenspiegel",
+				"1535 books",
+				"Latin-language books",
+				"Books from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1535-05"
+		},
+		{
+			"seq": 7,
+			"stem": "Bartolomej Georgijevic - Erzelung der Turckischen Keiser preface by Melanchthon title page (Wittenberg Hans Krafft 1560, Polona SD XVI.O.1088 adl.)",
+			"description_en": "1560 Wittenberg 5.7-megapixel red-and-black German Renaissance title page of \"Erzelung der Türckischen Keiser, Namen, Empter, Leben, Sitten und Tyranney\" by Croatian humanist Bartolomej Georgijević (1506-1566) with preface by Philipp Melanchthon, printed by Hans Krafft; National Library of Poland.",
+			"categories": [
+				"1560 books",
+				"German-language books",
+				"Books from Germany",
+				"Ottoman Empire",
+				"National Library of Poland"
+			],
+			"date_override": "1560"
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Christoph Muller and Michael Kauffer - Mappa chorographica Regni Bohemiae allegorical cartouche 71 MP plate (Augsburg 1726, Polona ZZK 20 851)",
+			"description_en": "1726 Augsburg 70.6-megapixel Baroque engraved allegorical corner plate (with Prague skyline and winged heralds) from \"Mappa chorographica novissima et completissima totius regni Bohemiae\" by Johann Christoph Müller (1673-1721) and Johann Wolfgang Wieland, engraved by Michael Kauffer (1673-1756); National Library of Poland.",
+			"categories": [
+				"Johann Christoph Müller",
+				"Old maps of Bohemia",
+				"1726 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1726"
+		},
+		{
+			"seq": 9,
+			"stem": "Tobias Mayer - Ducatus Silesiae Tabula geographica generalis 162 MP hand-colored map (Nuremberg Homann Heirs 1749, Polona ZZK 6 960)",
+			"description_en": "1749 Nuremberg 162.0-megapixel hand-colored copperplate map \"Ducatus Silesiae Tabula geographica generalis\" by German astronomer and cartographer Tobias Mayer (1723-1762), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Tobias Mayer",
+				"Maps by Homannsche Erben",
+				"Old maps of Silesia",
+				"1749 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1749"
+		},
+		{
+			"seq": 11,
+			"stem": "Justus Danckerts - Totius Fluminis Rheni Novissima Descriptio 143 MP hand-colored Rhine map (Amsterdam ca. 1680, Polona ZZK 2 924)",
+			"description_en": "Ca. 1680 Amsterdam 142.5-megapixel hand-colored copperplate two-tier river map \"Totius Fluminis Rheni Novissima Descriptio\" tracing the Rhine River from Switzerland to the North Sea, published by Justus Danckerts (1635-1701); National Library of Poland.",
+			"categories": [
+				"Justus Danckerts",
+				"Old maps of the Rhine",
+				"1680s maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1680",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Francesco Cassiano de Silva and Antonio Bulifon - Regno di Napoli 108 MP copperplate map (Naples 1692, Polona ZZK 0.1 147)",
+			"description_en": "1692 Naples 107.7-megapixel Baroque copperplate map \"Accuratissima e nuova delineazione del Regno di Napoli con le sue provincie distinte\" engraved by Francesco Cassiano de Silva and published by Antonio Bulifon (1649-1700); National Library of Poland.",
+			"categories": [
+				"Old maps of the Kingdom of Naples",
+				"1692 maps",
+				"National Library of Poland"
+			],
+			"author_override": "Francesco Cassiano de Silva (17th century); Antonio Bulifon (1649–1700)",
+			"date_override": "1692",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Baptist Homann - Regni Bohemiae Ducatus Silesiae Marchionatus Moraviae et Lusatiae 190 MP map (Nuremberg 1715-1724, Polona ZZK 8 766)",
+			"description_en": "1715-1724 Nuremberg 189.9-megapixel hand-colored copperplate map \"Regni Bohemiae, Ducatus Silesiae, Marchionatus Moraviae et Lusatiae tabula generalis\" depicting the Lands of the Bohemian Crown, published by Johann Baptist Homann (1664-1724); National Library of Poland.",
+			"categories": [
+				"Johann Baptist Homann",
+				"Old maps of Bohemia",
+				"1720s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1715–1724",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Franz Ludwig Gussefeld - Lubomeriae et Galliciae Regni Tabula Geographica 186 MP map (Nuremberg Homann Heirs 1775, Polona ZZK 3 299)",
+			"description_en": "1775 Nuremberg 186.3-megapixel hand-colored copperplate map \"Lubomeriae et Galliciae Regni Tabula Geographica\" showing the Kingdom of Galicia and Lodomeria after the First Partition of Poland, by Franz Ludwig Güssefeld (1744-1807), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Franz Ludwig Güssefeld",
+				"Maps by Homannsche Erben",
+				"Old maps of Galicia (Central Europe)",
+				"1775 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1775"
+		},
+		{
+			"seq": 15,
+			"stem": "Felix Delamarche - Italiae Antiquae Mappa Nova 69 MP historical map (Paris 1832, Polona ZZK 787)",
+			"description_en": "1832 Paris 69.3-megapixel hand-colored copperplate historical map \"Italiae Antiquae Mappa Nova\" depicting Ancient Italy, by French geographer Félix Delamarche (1779-1835); National Library of Poland.",
+			"categories": [
+				"Félix Delamarche",
+				"Old maps of Italy",
+				"1832 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 16,
+			"stem": "Johann Elias Ridinger - Cuniculus rabbits 80 MP hand-colored zoological engraving (Augsburg ante 1767, Polona G.9231)",
+			"description_en": "Pre-1767 Augsburg 80.1-megapixel hand-colored copperplate natural history engraving \"Cuniculus = Kaninchen, Killhase\" depicting European rabbits in a meadow, by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Rabbits in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 17,
+			"stem": "Johann Elias Ridinger - Mustela Foetida Martes polecat and marten 80 MP hand-colored engraving (Augsburg ante 1767, Polona G.9255)",
+			"description_en": "Pre-1767 Augsburg 80.1-megapixel hand-colored copperplate natural history engraving \"Mustela Foetida, Martes = Der Iltis, der Marder\" depicting a polecat and marten in a rocky landscape, by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Mustelidae in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 18,
+			"stem": "Johann Elias Ridinger - Lepus albus mountain hare 80 MP hand-colored engraving (Augsburg ante 1767, Polona G.9238)",
+			"description_en": "Pre-1767 Augsburg 80.1-megapixel hand-colored copperplate natural history engraving \"Lepus albus = Weisser Hase\" depicting mountain hares, by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Lepus in art",
+				"National Library of Poland"
+			],
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Der Konig Dance of Death 27 MP etching (Berlin 1791, Polona G.974)",
+			"description_en": "1791 26.7-megapixel copperplate etching \"Der König\" (The King) from the \"Dance of Death\" (\"Totentanz\") series by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Danse Macabre",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 20,
+			"stem": "Matthaus Merian - Cracovia panoramic view of Krakow 75 MP copperplate engraving (Frankfurt ca. 1640, Polona ZZK 18 650)",
+			"description_en": "Ca. 1640 Frankfurt am Main 75.1-megapixel Baroque copperplate panoramic view \"Cracovia\" depicting Kraków and Wawel Hill with heraldic medallions of Poland, Lithuania, and the Vasa kings, by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1640"
+		},
+		{
+			"seq": 21,
+			"stem": "After Jacques Callot - Two grotesque figures from Varie Figure Gobbi plates 1 and 17 34 MP etching (Polona G.2514)",
+			"description_en": "17th-century (after 1625) 33.7-megapixel copperplate etching copying two comic grotesque figures (Nos. 1 and 17) from Jacques Callot's series \"Varie Figure Gobbi\" (1592-1635); National Library of Poland.",
+			"categories": [
+				"Varie figure gobbi di Jacopo Callot",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (17th century) after Jacques Callot (1592–1635)",
+			"date_override": "after 1625",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "After Jacques Callot - Two grotesque figures from Varie Figure Gobbi plates 9 and 14 34 MP etching (Polona G.2502)",
+			"description_en": "17th-century (after 1625) 34.4-megapixel copperplate etching copying two comic grotesque figures (Nos. 9 and 14) from Jacques Callot's series \"Varie Figure Gobbi\" (1592-1635); National Library of Poland.",
+			"categories": [
+				"Varie figure gobbi di Jacopo Callot",
+				"National Library of Poland"
+			],
+			"author_override": "Anonymous (17th century) after Jacques Callot (1592–1635)",
+			"date_override": "after 1625",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Jacob von Sandrart after Aegidius Sadeler - Portrait of Krystof Harant 70 MP Baroque engraving (1678, Polona G.45570)",
+			"description_en": "1678 69.5-megapixel Baroque oval portrait engraving of Bohemian nobleman, traveler, and composer Kryštof Harant z Polžic a Bezdružic (1564-1621), engraved by Jacob von Sandrart (1630-1708) after Aegidius Sadeler (1570-1629); National Library of Poland.",
+			"categories": [
+				"Jacob von Sandrart",
+				"Kryštof Harant z Polžic a Bezdružic",
+				"National Library of Poland"
+			],
+			"date_override": "1678"
+		},
+		{
+			"seq": 24,
+			"stem": "Tygodnik Illustrowany Series 2 Vol. 2 No. 42 17 October 1868 front page (Warsaw Jozef Unger 1868, Polona mf. 32477)",
+			"description_en": "17 October 1868 Warsaw 19.1-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Series 2, Vol. 2, No. 42) featuring \"Typy i postacie ludowe\", published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-10-17",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Tygodnik Illustrowany Vol. 16 No. 430 21 December 1867 front page (Warsaw Jozef Unger 1867, Polona mf. 32460)",
+			"description_en": "21 December 1867 Warsaw 17.4-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 16, No. 430), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-12-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Vol. 6 No. 159 11 October 1862 Wladyslaw Syrokomla front page (Warsaw 1862, Polona mf. 32990)",
+			"description_en": "11 October 1862 Warsaw 17.1-megapixel memorial front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 6, No. 159) featuring a woodcut portrait of Polish-Belarusian poet Władysław Syrokomla (1823-1862), published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Władysław Syrokomla",
+				"1862 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1862-10-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Tygodnik Illustrowany Vol. 2 No. 53 29 September 1860 Franciszek Wenzyk front page (Warsaw 1860, Polona mf. 32895)",
+			"description_en": "29 September 1860 Warsaw 17.2-megapixel front page of Polish illustrated weekly \"Tygodnik Illustrowany\" (Vol. 2, No. 53) featuring a woodcut portrait of poet and dramatist Franciszek Wężyk, published by Józef Unger; National Library of Poland.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1860 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1860-09-29",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Stanislaw Moniuszko - Msza swieta na trzy glosy z organem title page (Warsaw ca. 1860, Polona BJ Muz. 55 III)",
+			"description_en": "Ca. 1860 Warsaw 14.2-megapixel title page of \"Msza święta na trzy głosy (dwa soprany i alt) z towarzyszeniem organu\" by Stanisław Moniuszko (1819-1872), Polish text by Antoni Edward Odyniec (1804-1885) and Latin translation by Józef Achilles Bonoldi (1821-1871); Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanislaw Moniuszko - Mazur baletowy z orkiestry na fortepian title page (Warsaw F. Hoesick 1866, Polona Mus.III.102.069)",
+			"description_en": "1866 Warsaw 13.6-megapixel title page of \"Mazur baletowy (z orkiestry) na fortepian\" dedicated to Roman Turczynowicz, by Stanisław Moniuszko (1819-1872), published by Ferdynand Hösick; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1866"
+		},
+		{
+			"seq": 31,
+			"stem": "Stanislaw Moniuszko - Straszny dwor The Haunted Manor Act 4 Aria Hanny title page (Warsaw Gebethner and Wolff 1865, Polona Mus.III.63.221)",
+			"description_en": "1865 Warsaw 13.1-megapixel first-year edition title page of \"Straszny dwór\" (The Haunted Manor, Act 4 No. 14 Aria Hanny) by Stanisław Moniuszko (1819-1872) with libretto by Jan Chęciński (1826-1874), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Straszny dwór",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 32,
+			"page_index": 1,
+			"stem": "Stanislaw Moniuszko - Verbum nobile illustrated opera cover (Warsaw Gebethner and Wolff ca. 1870, Polona BJ Muz. 1849 III 4)",
+			"description_en": "Ca. 1870 Warsaw 14.2-megapixel lithographed yellow ornamental title cover (page 2 of scan) of the one-act opera \"Verbum nobile\" by Stanisław Moniuszko (1819-1872) with libretto by Jan Chęciński (1826-1874), published by Gebethner & Wolff; Jagiellonian Library (Biblioteka Jagiellońska).",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanislaw Moniuszko - Pierwszy Spiewnik Domowy 32 MP second edition cover (Warsaw R. Friedlein 1853, Polona Mus.III.127.816)",
+			"description_en": "1853 Warsaw 31.5-megapixel ornamental lithographed title cover of \"Pierwszy Śpiewnik Domowy\" (second edition, containing \"Śpiew masek\") by Stanisław Moniuszko (1819-1872), published by R. Friedlein; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 34,
+			"stem": "Stanislaw Moniuszko - Mazur z opery Halka four-hand piano title page (Warsaw Gebethner 1858-1861, Polona Mus.III.71.000)",
+			"description_en": "1858-1861 Warsaw 12.6-megapixel early title page of \"Mazur z opery Halka\" by Stanisław Moniuszko (1819-1872), arranged for four-hand piano by Teodor Einert (1828-1866) and published by G. Gebethner & Spółka; National Library of Poland.",
+			"categories": [
+				"Halka",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858–1861"
+		}
+	]
+}
