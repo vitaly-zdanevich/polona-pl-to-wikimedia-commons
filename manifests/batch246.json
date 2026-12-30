@@ -1,0 +1,299 @@
+{
+	"batch": 246,
+	"summary_title": "Add Polona Batch 246 manifest and receipts",
+	"summary_body": "Adds 25 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): 1494 Nuremberg Anton Koberger Johannes Reuchlin Vocabularius breviloquus incunabulum, four 25-163 MP maps (163 MP 1715 Naval Battle of Rugen and Peenemunde Sconce, 97 MP Kilian Ponheimer Central European watersheds, 80 MP 1800 Weimar Vieth Atlas Orbis Antiqui, Leipzig Schreibers Erben world map), seven Baroque/19th-c. master drawings & prints (three full-color 1834-1839 Kajetan Kielisinski watercolors of medieval Krakow towers: Baszta Malarzy, Baszta Introligatorow, Baszta Iglarzy; two 66 MP Bartolomeo Francesco Rastrelli Fourth Winter Palace parquet floor watercolors; 43 MP 1630 Theodoor Galle Sancti Fundatores; Antoni Oleszczynski Jan Pawel Woronicz), four verso-stamped Walery Rzewuski Krakow portraits (1863 insurgent Lucjan Korulski, Maria Zaleska, Seweryn Korzelinski, Helena Rostworowska), two 24-25 MP full-color 1868 Klosy front pages (Nos. 165 & 169), and seven 1850-1880 Apolinary Katski, Antoni Katski, and Meyerbeer scores.",
+	"creator_death_years": {
+		"Reuchlin, Johannes (1455-1522) Autor": 1522,
+		"Ponheimer, Kilian (1757-1828). Autor": 1828,
+		"Vieth, Gerhard Ulrich Anton (1763-1836). Autor": 1836,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Galle, Theodore": 1633,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Kątski, Apolinary (1825-1879)": 1879,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Johannes Reuchlin - Vocabularius breviloquus incunabulum title page (Nuremberg Anton Koberger 21 February 1494, Polona SD Inc.Qu.118)",
+			"description_en": "21 February 1494 Nuremberg Gothic incunabulum title page of German humanist Johannes Reuchlin's (1455-1522) Latin dictionary \"Vocabularius breviloquus\" (with Guarino Veronese's Ars diphthongandi and Johannes Heynlin's De arte punctandi), printed by Anton Koberger (ca. 1440-1513); National Library of Poland.",
+			"categories": [
+				"Johannes Reuchlin",
+				"1494 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1494-02-21"
+		},
+		{
+			"seq": 3,
+			"stem": "Kilian Ponheimer - Central and Eastern European hydrographic watersheds Plan I 97 MP map (ca. 1800, Polona ZZK 3 384)",
+			"description_en": "Ca. 1790s-1810s 97.3-megapixel engraved hydrographic watershed map of Central and Eastern Europe (\"Plan I\") by Austrian cartographer and engraver Kilian Ponheimer (1757-1828); National Library of Poland.",
+			"categories": [
+				"Old maps of Europe",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1800"
+		},
+		{
+			"seq": 4,
+			"stem": "Gerhard Ulrich Anton Vieth - Atlas Orbis Antiqui double-plate ancient geography 80 MP map (Weimar Industrie-Comptoir 1800, Polona ZZK 0.539)",
+			"description_en": "1800 Weimar 79.6-megapixel engraved historical plate from Gerhard Ulrich Anton Vieth's (1763-1836) and Karl Philipp Funke's (1752-1807) \"Atlas Orbis Antiqui\", engraved by Wilhelm Sander (1766-1836); National Library of Poland.",
+			"categories": [
+				"Old maps of the world",
+				"1800 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1800"
+		},
+		{
+			"seq": 6,
+			"stem": "Georg Paul Busch - Naval Battle of Rugen and Ruden and Peenemunde Sconce 163 MP Great Northern War map (Berlin J. A. Rudiger 1715, Polona ZZK 8 082)",
+			"description_en": "1715 Berlin 162.8-megapixel double-panel copper engraving depicting the Great Northern War Naval Battle between Rügen and Ruden and the Plan of the Peenemünde Sconce (\"Renvoy der See-Battaille, zwischen Rügen und Ruden; Renvoy zum Plan von der Penemünder Schantz\"), engraved by Georg Paul Busch (d. 1756) and published by Johann Andreas Rüdiger (d. 1751); National Library of Poland.",
+			"categories": [
+				"Great Northern War",
+				"Old maps of Rügen",
+				"1715 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1715",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Schreibers Erben - Atlas selectus double-hemisphere hand-colored 25 MP world map (Leipzig ante 1866, Polona ZZK 0.168)",
+			"description_en": "Pre-1866 Leipzig 24.6-megapixel hand-colored engraved double-hemisphere world map from \"Atlas selectus von allen Königreichen und Ländern der Welt\", published by Schreibers Erben; National Library of Poland.",
+			"categories": [
+				"Old maps of the world",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1866",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Malarzy Painters Tower 22 MP watercolor drawing (1834-1839, Polona R.114 I)",
+			"description_en": "1834-1839 21.7-megapixel architectural watercolor drawing of the demolished medieval Painters' Tower (\"Baszta Malarzy\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 12,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Introligatorow Bookbinders Tower 24 MP watercolor drawing (1834-1839, Polona R.116 I)",
+			"description_en": "1834-1839 23.5-megapixel architectural watercolor drawing of the demolished medieval Bookbinders' Tower (\"Baszta Introligatorów\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 13,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Iglarzy Needlemakers Tower 19 MP watercolor drawing (1834-1839, Polona R.113 I)",
+			"description_en": "1834-1839 18.8-megapixel architectural watercolor drawing of the demolished medieval Needlemakers' Tower (\"Baszta Iglarzy\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Oleszczynski - Portrait of Polish poet and Archbishop Jan Pawel Woronicz engraving (1831-1840, Polona G.1662)",
+			"description_en": "1831-1840 character portrait engraving inscribed \"Woronicz\" by Polish printmaker Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"National Library of Poland"
+			],
+			"date_override": "1831-1840"
+		},
+		{
+			"seq": 16,
+			"stem": "Theodoor Galle and Cornelis Galle - Sancti Fundatores Religiosorum Ordinum 43 MP engraved title page (Antwerp 1630, Polona KUL AL-933)",
+			"description_en": "1630 Antwerp 42.9-megapixel Baroque architectural copper-engraved title page of \"Sancti Fundatores Religiosorum Ordinum in Ecclesia Laetiensis Monasterii Ordinis S. Benedicti\" by Flemish printmakers Theodoor Galle (1571-1633) and Cornelis Galle the Elder (1576-1650); University Library of the John Paul II Catholic University of Lublin.",
+			"categories": [
+				"Theodoor Galle",
+				"1630 prints",
+				"Katolicki Uniwersytet Lubelski Jana Pawła II"
+			],
+			"date_override": "1630"
+		},
+		{
+			"seq": 17,
+			"stem": "Bartolomeo Francesco Rastrelli - Fourth Winter Palace South Wing Room 13 parquet floor 66 MP watercolor design (ante 1762, Polona R.5395)",
+			"description_en": "Pre-1762 66.0-megapixel Baroque architectural watercolor and gouache design for the inlaid floral-medallion parquet floor of Room 13 in the South Wing of the Fourth Winter Palace, Saint Petersburg, by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1762"
+		},
+		{
+			"seq": 18,
+			"stem": "Bartolomeo Francesco Rastrelli - Fourth Winter Palace Empress Elizabeth apartment parquet floor 66 MP watercolor design (ante 1762, Polona R.5393)",
+			"description_en": "Pre-1762 66.0-megapixel Baroque architectural watercolor and gouache design for the ornate marquetry parquet floor in Empress Elizabeth Petrovna's residential apartments in the Fourth Winter Palace, Saint Petersburg, by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1762"
+		},
+		{
+			"seq": 21,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of 1863 January Uprising insurgent Lucjan Korulski (Krakow 1863, Polona F.6857 AFF.III-31)",
+			"description_en": "1863 Kraków 11.2-megapixel verso-stamped carte-de-visite albumen studio portrait of January Uprising insurgent Lucjan Korulski (inscribed on verso as fallen near Szklarz on 7 April 1863) in military uniform, photographed by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"January Uprising",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 23,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Maria Zaleska nee Mierzynska (Krakow ca. 1860, Polona F.13928)",
+			"description_en": "Ca. 1860 Kraków verso-stamped carte-de-visite albumen studio portrait of Maria Zaleska née Mierzyńska in full crinoline dress by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait probably of Seweryn Korzelinski (Krakow ca. 1860, Polona F.13953 AFF.I-13)",
+			"description_en": "Ca. 1860 Kraków verso-stamped carte-de-visite albumen studio portrait tentatively identified on verso as Polish traveler and writer Seweryn Korzeliński (1804-1876), photographed by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Carte-de-visite profile portrait of Countess Helena Rostworowska nee Moszynska (Krakow ca. 1870, Polona F.13972)",
+			"description_en": "Ca. 1870 Kraków verso-stamped carte-de-visite albumen studio portrait of Countess Helena Rostworowska née Moszyńska by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 7 No. 165 illustrated weekly 25 MP front page (Warsaw S. Lewental 27 August 1868, Polona P.35004 A)",
+			"description_en": "27 August 1868 Warsaw full-color 24.8-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 7, No. 165, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-08-27",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 7 No. 169 illustrated weekly 24 MP front page (Warsaw S. Lewental 24 September 1868, Polona P.35004 A)",
+			"description_en": "24 September 1868 Warsaw full-color 24.2-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 7, No. 169, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-09-24",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Apolinary Katski - Souvenir du 17me siecle mazurka Op. 7 blue floral title cover (Warsaw R. Friedlein 1850-1870, Polona BJ Muz.971 III)",
+			"description_en": "1850-1870 Warsaw blue ornamental lithographed sheet music cover of Polish violinist-composer Apolinary Kątski's (1825-1879) \"Souvenir du 17me siècle : mazurka pour le violon avec accompagnement d'orchestre, Op. 7\", published by R. Friedlein; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Apolinary Kątski",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1850-1870"
+		},
+		{
+			"seq": 29,
+			"page_index": 1,
+			"stem": "Antoni Katski - Les ruines de Hapsal Meditation Op. 174 piano score page (Moscow P. Jurgenson ca. 1870, Polona Mus.III.67.762)",
+			"description_en": "Ca. 1870 Moscow engraved piano sheet music opening page of Antoni Kątski's (1817-1899) \"Les ruines de Hapsal : Méditation, Op. 174\", published by Pyotr Jurgenson (1836-1904); National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Antoni Katski - Souvenir de l Exposition Fantaisie sur les airs russes Op. 315 title page (Moscow A. Gutheil ca. 1880, Polona Mus.III.67.761)",
+			"description_en": "Ca. 1880 Moscow engraved sheet music title page of Antoni Kątski's (1817-1899) \"Souvenir de l'Exposition : Fantaisie sur les airs russes pour le piano, Op. 315\", published by Alexander Gutheil (1818-1882); National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Apolinary Katski - La cascade caprice pour le violon Op. 3 title page (Leipzig F. Kistner ca. 1880, Polona Mus.III.66.386)",
+			"description_en": "Ca. 1880 Leipzig typographic sheet music title page of Polish violinist Apolinary Kątski's (1825-1879) \"La cascade : caprice pour le violon, Op. 3\", published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Apolinary Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Apolinary Katski - Wanda-mazour Op. 10 for violin and piano 22 MP title page (Warsaw R. Friedlein ca. 1850, Polona Mus.III.127.018 Cim.)",
+			"description_en": "Ca. 1850 Warsaw 22.4-megapixel lithographed sheet music title page of Apolinary Kątski's (1825-1879) \"Wanda-mazour pour le violon et piano, Op. 10\", published by R. Friedlein; National Library of Poland.",
+			"categories": [
+				"Apolinary Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"page_index": 1,
+			"stem": "Antoni Katski - Chanson d une Orpheline mazurka Op. 192 piano score page (Moscow A. Gutheil ca. 1880, Polona Mus.III.67.841)",
+			"description_en": "Ca. 1880 Moscow engraved piano sheet music opening page of Antoni Kątski's (1817-1899) \"Chanson d'une Orpheline : mazurka, Op. 192\", published by Alexander Gutheil; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Giacomo Meyerbeer edited by Mieczyslaw Horbowski - Perly i Kwiaty Jesli okrutny los 31 MP illustrated floral cover (Warsaw G. Sennewald 1878, Polona Mus.III.127.172 Cim.)",
+			"description_en": "1878 Warsaw 30.5-megapixel illustrated floral lithographed series cover (\"Perły i Kwiaty : zbiór ulubionych śpiewów zebranych staraniem Mieczysława Horbowskiego\") for Giacomo Meyerbeer's (1791-1864) arietta \"Jeśli okrutny los = Se il fato barbaro\", published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		}
+	]
+}
