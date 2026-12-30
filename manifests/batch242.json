@@ -1,0 +1,239 @@
+{
+	"batch": 242,
+	"summary_title": "Add Polona Batch 242 manifest and receipts",
+	"summary_body": "Adds 20 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two landmark 1473-1512 early prints (1512 Strasbourg Matthias Schurer full-page Renaissance allegorical woodcut title page of Nemesius of Emesa De homine / De anima — Wave 162 zero-image target for en:Nemesius & de:Matthias Schürer; 23 June 1473 Cologne Johann Schilling St. Fulgentius of Ruspe De fide ad Petrum Diaconum incunabulum), five Baroque/19th-c. master drawings & prints (66 MP Bartolomeo Francesco Rastrelli Imperial Winter Palace parquet watercolor & Third Winter Palace caryatid sketch, 63 MP Kajetan Wincenty Kielisinski after Norblin character studies & Old man in turban, Johann Elias Ridinger equestrian engraving), five verso-stamped 1869-1888 studio portraits (Edward Trzemeski Piotr & Marceli Madeyski + young woman, Awit Szubert Krakow, Walery Rzewuski Krakow, Jan Mieczkowski Benati in stage costume), full-color 24 MP 1873 Klosy Vol. 16 No. 395 front page, and seven 1821-1870 Rossini, Apolinary Katski, and Antoni Katski scores.",
+	"creator_death_years": {
+		"Nemesius (biskup Emezy ; ca 400-ca 450) Autor": 450,
+		"Fulgencjusz z Ruspe (św. ; 467-533) Autor": 533,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Trzemeski, Edward (1843-1905). Fotografie": 1905,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Kątski, Apolinary (1825-1879)": 1879,
+		"Kątski, Antoni (1817-1899)": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Nemesius of Emesa attributed to Gregory of Nyssa - Libri Octo De Homine De Anima woodcut border title page (Strasbourg Matthias Schurer 1512, Polona SD Inc.F.1286)",
+			"description_en": "1512 Strasbourg 18.3-megapixel full-page Renaissance allegorical woodcut title page (bearing Emperor Maximilian I's dedication inscription) of Bishop Nemesius of Emesa's (fl. ca. 390) philosophical anthropology treatise \"De natura hominis\" (published under the then-traditional attribution to St. Gregory of Nyssa as \"Libri Octo: I De Homine, II De Anima\"), printed in Strasbourg by Matthias Schürer (ca. 1470-1519); National Library of Poland.",
+			"categories": [
+				"1512 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1512"
+		},
+		{
+			"seq": 2,
+			"stem": "Fulgentius of Ruspe - De fide ad Petrum Diaconum incunabulum opening leaf (Cologne Johann Schilling 23 June 1473, Polona SD Inc.Qu.253)",
+			"description_en": "23 June 1473 Cologne early Gothic incunabulum opening leaf of St. Fulgentius of Ruspe's (467-533) theological treatise \"De fide ad Petrum Diaconum\" (then attributed to St. Augustine), printed in Cologne by Johann Schilling (Printer of Augustinus De fide); National Library of Poland.",
+			"categories": [
+				"1473 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1473-06-23"
+		},
+		{
+			"seq": 3,
+			"stem": "Kajetan Wincenty Kielisinski after Jean-Pierre Norblin - Study of characteristic Polish types 63 MP etching (8 March 1840, Polona G.1668 Sz.)",
+			"description_en": "8 March 1840 63.1-megapixel Polish genre etching of characteristic figure studies after Jean-Pierre Norblin de La Gourdaine (1745-1830) by Kajetan Wincenty Kielisiński (1808-1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1840 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1840-03-08"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Elias Ridinger - Das Compliment mit dem Degen dressage equestrian engraving (Augsburg 1734-1767, Polona G.32531)",
+			"description_en": "1734-1767 Augsburg Baroque classical dressage copper engraving (\"Das Compliment mit dem Degen zugleich den Kopf zur Erden werffend = Le compliment avec l'épée\") by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"National Library of Poland"
+			],
+			"date_override": "1734-1767"
+		},
+		{
+			"seq": 5,
+			"stem": "Bartolomeo Francesco Rastrelli - Third Winter Palace Throne Room caryatid sketch drawing (1732-1736, Polona R.5502)",
+			"description_en": "1732-1736 Baroque architectural sculptural sketch of a caryatid for the Throne Room of the Third Winter Palace in Saint Petersburg by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "1732-1736"
+		},
+		{
+			"seq": 6,
+			"stem": "Bartolomeo Francesco Rastrelli - Parquet pour les Apartements de Retirade de Sa Majeste Imperiale 66 MP watercolor drawing (ante 1762, Polona R.5391)",
+			"description_en": "Pre-1762 66.0-megapixel Baroque architectural watercolor design for an ornate marquetry parquet floor in the Imperial private apartments of the Fourth Winter Palace (\"Parquet pour les Apartements de Retirade de Sa Majesté Impériale\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1762"
+		},
+		{
+			"seq": 10,
+			"stem": "Kajetan Wincenty Kielisinski after Jozef Dembowski - Old man in turban etching (1835, Polona G.23759 I)",
+			"description_en": "1835 7.0-megapixel character portrait etching of a bearded elderly man in a turban (\"Starzec w turbanie\") by Kajetan Wincenty Kielisiński (1808-1849) after Józef Dembowski (1761-1831); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1835 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 12,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of bearded gentleman (Krakow ante 1888, Polona F.120920 AFF.III-151)",
+			"description_en": "Pre-1888 Kraków verso-stamped carte-de-visite albumen studio portrait of an unidentified gentleman by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1888"
+		},
+		{
+			"seq": 14,
+			"stem": "Edward Trzemeski - Group cabinet portrait of Piotr and Marceli Madeyski with companion 20 MP albumen photograph (Lviv 1870-1879, Polona F.1867 G)",
+			"description_en": "1870-1879 Lviv (Lwów) 20.0-megapixel verso-stamped cabinet-card studio group portrait of Piotr and Marceli Madeyski with an unidentified gentleman by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1879"
+		},
+		{
+			"seq": 15,
+			"stem": "Edward Trzemeski - Carte-de-visite portrait of young woman 11 MP albumen photograph (Lviv 1870-1879, Polona F.44737 AFF.III-68)",
+			"description_en": "1870-1879 Lviv (Lwów) 11.2-megapixel verso-stamped carte-de-visite albumen studio portrait of an unidentified young woman by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1879"
+		},
+		{
+			"seq": 16,
+			"stem": "Awit Szubert - Studio portrait of unidentified woman in dark dress 19 MP albumen photograph (Krakow ca. 1881, Polona F.76254 AFF.III-94)",
+			"description_en": "Ca. 1881 Kraków 18.7-megapixel verso-stamped albumen studio portrait of an unidentified woman by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1881"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Mieczkowski - Carte-de-visite stage portrait of Italian opera singer Benati (Warsaw 1869, Polona F.518)",
+			"description_en": "1869 Warsaw verso-stamped carte-de-visite albumen theatrical portrait of Italian opera singer Benati (inscribed \"Benati, Sångerska vid Italienska operan i Warschau 69\"), photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 18,
+			"stem": "Klosy Vol. 16 No. 395 illustrated weekly 24 MP front page (Warsaw S. Lewental 23 January 1873, Polona P.35004 A)",
+			"description_en": "23 January 1873 Warsaw full-color 23.9-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 16, No. 395, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1873-01-23",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Gioachino Rossini - Ouverture de l Opera Otello for pianoforte engraved title page (Warsaw F. Klukowski 1823, Polona BJ Muz.6091 IV)",
+			"description_en": "1823 Warsaw 16.5-megapixel oblong engraved piano score title page of Gioachino Rossini's (1792-1868) \"Ouverture de l'Opéra Otello\", published by Franciszek Klukowski; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Otello (Rossini)",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1823"
+		},
+		{
+			"seq": 20,
+			"stem": "Gioachino Rossini - Ouverture aus der Oper Torvaldo und Dorliska 22 MP engraved title page (Vienna Cappi und Diabelli 1821, Polona Mus.II.20.717 Cim.)",
+			"description_en": "1821 Vienna 22.0-megapixel oblong engraved piano score title page of Gioachino Rossini's (1792-1868) \"Ouverture für das Pianoforte aus der Oper Torvaldo und Dorliska\", published by Cappi und Diabelli; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1821"
+		},
+		{
+			"seq": 21,
+			"stem": "Gioachino Rossini - Arya z opery Wloszka w Algierze L italiana in Algeri 26 MP score page (Warsaw F. Klukowski 1826, Polona Mus.III.111.025 Cim.)",
+			"description_en": "1826 Warsaw 26.3-megapixel oblong engraved vocal-score opening page of Isabella's aria from Gioachino Rossini's (1792-1868) comic opera \"L'italiana in Algeri\" (\"Włoszka w Algierze\"), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"L'italiana in Algeri",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1826"
+		},
+		{
+			"seq": 22,
+			"stem": "Gioachino Rossini arranged by Franz Alexander Possinger - Ouverture zur Oper Othello 23 MP title page (Vienna A. Diabelli 1833, Polona Mus.III.162.589)",
+			"description_en": "1833 Vienna 22.8-megapixel engraved chamber-music title page of Gioachino Rossini's (1792-1868) \"Ouverture zur Oper Othello\" arranged by Franz Alexander Pössinger (1767-1827), published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Otello (Rossini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 23,
+			"stem": "Apolinary Katski - Le depart du chevalier Op. 11 violin and piano score title page (Mainz B. Schott 1856, Polona Mus.III.127.131 Cim.)",
+			"description_en": "1856 Mainz 12.4-megapixel engraved title page of Polish violinist-composer Apolinary Kątski's (1825-1879) \"Le départ du chevalier : morceau caractéristique pour violon avec accompagnement de piano, Op. 11\", published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Apolinary Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 24,
+			"stem": "Antoni Katski - Caprice heroique Reveil du lion Op. 115 1842 first edition 30 MP title page (Berlin A. M. Schlesinger 1842, Polona Mus.III.128.821 Cim.)",
+			"description_en": "1842 Berlin 30.3-megapixel first-edition engraved title page of Polish pianist-composer Antoni Kątski's (1817-1899) \"Caprice héroïque (Réveil du lion) pour le piano, Op. 115\", published by Ad. Mt. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 25,
+			"stem": "Antoni Katski - La Revue de Windsor Op. 269 25 MP title page (Mainz B. Schott ca. 1870, Polona Mus.III.66.761)",
+			"description_en": "Ca. 1870 Mainz 24.5-megapixel engraved title page of Polish pianist-composer Antoni Kątski's (1817-1899) \"La Revue de Windsor : morceau caractéristique pour le piano, Op. 269\", published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
