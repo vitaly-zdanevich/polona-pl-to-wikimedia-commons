@@ -1,0 +1,290 @@
+{
+	"batch": 263,
+	"summary_title": "Add Polona Batch 263 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1506-1532 Renaissance prints (47 MP 1532 Basel Simon Grynaeus & Johann Herwagen Novus orbis regionum ac insularum veteribus incognitarum with Maciej z Miechowa & Paolo Giovio, 26 MP 1511 Vienna Wietor/Singriener Giovanni Camers & Joachim Vadian Annotationes in Lucium Florum, 18 MP 1506 Krakow Jan Haller illuminated inner leaf of Laski's Statute, 1514 Krakow Jan Haller Cicero Epistolae breviores with Polish/Lithuanian heraldic woodcut), five 30-148 MP maps (148 MP 1797 Rome Cassini Poland Foglio secondo, 144 MP 1848 & 130 MP 1835 Engelhardt East Prussia sheets, 137 MP 1825 Leipzig Saxony postal map, 30 MP 1841 Berlin environs topographic map), seven 17th-19th c. master prints (106 MP 1652 Marc Bochart, 94 MP 1664 Guy Chamillard, 86 MP Cardinal Mazarin by Robert Nanteuil; 45 MP Lucas Kilian King Sigismund III Vasa; 33 MP Cornelis Galle after Rubens Death of Seneca; 47 MP Kwesta & 41 MP Les deux meres lithographs by Celestin Nanteuil), and seven 1845-1871 Stanislaw Moniuszko (Na kwaterze), Mozart, Johann Strauss I & II, and Josef Strauss scores.",
+	"creator_death_years": {
+		"Camers, Giovanni (?-1546)": 1546,
+		"Cassini, Giovanni Maria (1745-1824). Autor": 1824,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor": 1854,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor. Rysunki": 1854,
+		"Kilian, Lucas (1579-1637)": 1637,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Nanteuil, Célestin (1813-1873). Rytownik": 1873,
+		"Galle, Cornelis (1576-1650). Rytownik": 1650,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Mozart, Wolfgang Amadeus (1756-1791) Kompozytor": 1791,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Strauss, Josef (1827-1870)": 1870
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Simon Grynaeus - Novus orbis regionum ac insularum veteribus incognitarum Age of Discovery 47 MP title page (Basel Johann Herwagen 1532, Polona SD XVI.F.311 adl.)",
+			"description_en": "March 1532 Basel 46.7-megapixel first-edition folio title page with woodcut printer's device of Simon Grynaeus's (1493-1541) landmark Age of Discovery travel compilation \"Novus orbis regionum ac insularum veteribus incognitarum\" (containing voyages to America alongside Maciej z Miechowa's De Sarmatia and Paolo Giovio's Muscovy), printed by Johann Herwagen (1497-1558); National Library of Poland.",
+			"categories": [
+				"Simon Grynaeus",
+				"1532 books",
+				"Printer's marks",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1532-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Jan Laski - Commune inclyti Poloniae Regni privilegium Laski's Statute illuminated inner folio CLXXV 18 MP (Krakow Jan Haller 1506, Polona SD XVI.F.9)",
+			"description_en": "1506 Kraków 18.0-megapixel hand-illuminated interior folio (fol. CLXXV) with polychrome floral margin and illuminated initial D from Chancellor Jan Łaski's (1456-1531) \"Commune inclyti Poloniae Regni privilegium\" (Łaski's Statute), printed by Jan Haller; National Library of Poland.",
+			"categories": [
+				"Łaski's Statute",
+				"1506 books",
+				"Initials",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1506",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Giovanni Camers and Joachim Vadian - Annotationum in Lucium Florum libellus 26 MP Renaissance title page (Vienna Hieronim Wietor 1511, Polona SD XVI.Qu.918a adl.)",
+			"description_en": "1511 Vienna 26.2-megapixel Renaissance title page of Giovanni Camers's (d. 1546) commentary on Roman historian Florus with introductory Latin poem by Swiss humanist Joachim Vadian (1484-1551), printed by Hieronim Wietor and Johann Singriener for Leonhard and Lukas Alantsee; National Library of Poland.",
+			"categories": [
+				"Joachim Vadian",
+				"1511 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1511"
+		},
+		{
+			"seq": 5,
+			"stem": "Cicero - Epistolae breviores Polish-Lithuanian heraldic woodcut title page (Krakow Jan Haller 1514, Polona SD XVI.Qu.57)",
+			"description_en": "1514 Kraków early printed title page of Cicero's \"Epistolae breviores\" (with Josse Bade's treatise) featuring woodcut coats of arms of Poland, Lithuania (Pahonia), and Kraków, printed by Jan Haller; National Library of Poland.",
+			"categories": [
+				"Cicero",
+				"1514 books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1514",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Topographische Karte des Landes zunachst um Berlin Grunewald environs 30 MP map (Berlin Simon Schropp 1841, Polona ZZK S-21 432)",
+			"description_en": "1841 Berlin 29.7-megapixel hand-colored metallographed Prussian topographic sheet showing Grunewald and southwestern Berlin environs, published by Simon Schropp & Co.; National Library of Poland.",
+			"categories": [
+				"Old maps of Berlin",
+				"1841 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1841",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Giovanni Maria Cassini - La Polonia Foglio secondo Grand Duchy of Lithuania Belarus 148 MP map (Rome Calcografia Camerale 1797, Polona ZZK 28 613)",
+			"description_en": "1797 Rome 147.7-megapixel hand-colored copperplate map Sheet 2 (\"Foglio secondo\": Grand Duchy of Lithuania, Belarus, Courland, and Polesia) of Giovanni Maria Cassini's (1745-1824) \"La Polonia divisa nelle sue antiche province\", published by Calcografia Camerale; National Library of Poland.",
+			"categories": [
+				"Giovanni Maria Cassini",
+				"Old maps of Lithuania",
+				"Old maps of Belarus",
+				"1797 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 12,
+			"stem": "Post-Karte von dem Konigreiche Sachsen und den Herzoglich Sachsischen Landern 137 MP map (Leipzig Schreibers Erben 1825, Polona ZZK 12 650)",
+			"description_en": "1825 Leipzig 137.1-megapixel hand-colored engraved postal map of the Kingdom of Saxony and Saxon Duchies, engraved by Heinrich Leutemann (1814-1850) and published by Schreibers Erben; National Library of Poland.",
+			"categories": [
+				"Old maps of Saxony",
+				"1825 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1825",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen 130 MP topographic sheet (Berlin Simon Schropp 1835, Polona ZZK 10 085)",
+			"description_en": "1835 Berlin 129.7-megapixel hand-colored engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Heinrich Brose (1805-1868); National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen 144 MP topographic sheet (Berlin Simon Schropp 1848, Polona ZZK 10 120)",
+			"description_en": "1848 Berlin 143.9-megapixel hand-colored engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Karl Wilhelm Kolbe and Paulus Schmidt; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1848 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 15,
+			"stem": "Lucas Kilian - Oval portrait of King Sigismund III Vasa with Latin verse 45 MP engraving (1601-1625, Polona G.662 Sz.)",
+			"description_en": "1601-1625 44.7-megapixel copperplate oval portrait engraving of King Sigismund III Vasa of Poland and Sweden (1566-1632) in lace collar and armor with Latin elegiac couplets by Lucas Kilian (1579-1637); National Library of Poland.",
+			"categories": [
+				"Lucas Kilian",
+				"Sigismund III of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1601-1625"
+		},
+		{
+			"seq": 17,
+			"stem": "Robert Nanteuil - Oval portrait of Cardinal Jules Mazarin 86 MP engraving (ante 1678, Polona G.40052 WAF.1512)",
+			"description_en": "Pre-1678 85.5-megapixel copperplate oval portrait engraving of Cardinal Jules Mazarin (1602-1661) by French portraitist Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Jules Mazarin",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1678"
+		},
+		{
+			"seq": 18,
+			"stem": "Robert Nanteuil - Oval portrait of Marc Bochart de Champigny 106 MP engraving (1652, Polona G.30407 WAF.169)",
+			"description_en": "Ca. 1652 106.3-megapixel copperplate oval portrait engraving of French nobleman Marc Bochart de Champigny by Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Portrait engravings of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1652"
+		},
+		{
+			"seq": 19,
+			"stem": "Celestin Nanteuil - Les deux meres sheet music lithograph for Paul Henrion 41 MP (ca. 1852, Polona G.53552 I)",
+			"description_en": "Ca. 1852 41.1-megapixel French Romantic lithographed sheet-music vignette depicting two women with children in a rural scene for composer Paul Henrion's (1819-1901) romance \"Les deux mères\", by Célestin Nanteuil (1813-1873); National Library of Poland.",
+			"categories": [
+				"Célestin Nanteuil",
+				"1852 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1852"
+		},
+		{
+			"seq": 20,
+			"stem": "Celestin Nanteuil - Kwesta Charity collection quadrille lithograph 47 MP (ca. 1845, Polona G.53553 I)",
+			"description_en": "Ca. 1845 46.7-megapixel French Romantic sheet-music lithograph depicting a charity collection in an interior (\"Quadrille pour piano\") by Célestin Nanteuil (1813-1873); National Library of Poland.",
+			"categories": [
+				"Célestin Nanteuil",
+				"1845 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 21,
+			"stem": "Cornelis Galle the Elder after Peter Paul Rubens - The Death of Seneca 33 MP engraving (ante 1650, Polona G.31625)",
+			"description_en": "Pre-1650 32.9-megapixel Flemish Baroque copperplate engraving of \"The Death of Seneca\" (Lucius Annaeus Seneca standing in his bath dictating to scribes) by Cornelis Galle the Elder (1576-1650) after Peter Paul Rubens (1577-1640); National Library of Poland.",
+			"categories": [
+				"Cornelis Galle (I)",
+				"Lucius Annaeus Seneca",
+				"Peter Paul Rubens",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1650"
+		},
+		{
+			"seq": 22,
+			"stem": "Robert Nanteuil - Portrait of French magistrate Guy Chamillard 94 MP engraving (1664, Polona G.30483 WAF.179)",
+			"description_en": "1664 94.1-megapixel French Baroque copperplate oval portrait engraving of royal councillor Guy Chamillard (\"Guido Chamillard Regi a Consiliis et Libellorum Supplicum Magister\") by Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Portrait engravings of men",
+				"National Library of Poland"
+			],
+			"date_override": "1664"
+		},
+		{
+			"seq": 23,
+			"stem": "Stanislaw Moniuszko - Na kwaterze ballet two piano polkas 12 MP Warsaw title page (Warsaw Joseph Kaufmann 1871, Polona Mus.III.72.667 Cim.)",
+			"description_en": "1871 Warsaw 12.0-megapixel first-edition title page of two piano polkas arranged by Polish composer Stanisław Moniuszko (1819-1872) from his ballet \"Na kwaterze\" (On Quarters), published by Joseph Kaufmann; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 24,
+			"stem": "Wolfgang Amadeus Mozart - Collection complete des sonates ornamental 22 MP Paris title page (Paris Brandus and Schlesinger 1851-1854, Polona Mus.III.97.988-6)",
+			"description_en": "1851-1854 Paris 22.2-megapixel ornamental lithographed title page of Wolfgang Amadeus Mozart's (1756-1791) \"Collection complète des sonates\" (four-hand sonatas K. 358 and K. 381), published by Brandus et Cie / Maurice Schlesinger; National Library of Poland.",
+			"categories": [
+				"Wolfgang Amadeus Mozart",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1851-1854"
+		},
+		{
+			"seq": 25,
+			"stem": "Johann Strauss II - Satanella-Quadrille Op. 123 dedicated to Marie Taglioni 12 MP Vienna title page (Vienna T. Haslinger 1852-1859, Polona Mus.III.80.765 Cim.)",
+			"description_en": "1852-1859 Vienna 12.4-megapixel lithographed title page of Johann Strauss II's (1825-1899) \"Satanella-Quadrille\", Op. 123 (dedicated to celebrated ballerina Marie Taglioni), published by T. Haslinger; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 26,
+			"stem": "Johann Strauss I - Landlich sittlich Walzer Op. 198 calligraphic 12 MP Vienna title page (Vienna Haslinger 1846-1847, Polona Mus.II.24.562 Cim.)",
+			"description_en": "1846-1847 Vienna 11.8-megapixel engraved calligraphic title page of Johann Strauss I's (1804-1849) \"Ländlich, sittlich!\" Ländler-style waltzes, Op. 198, published by Tobias Haslinger's Widow and Son; National Library of Poland.",
+			"categories": [
+				"Johann Strauss I",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846-1847"
+		},
+		{
+			"seq": 27,
+			"stem": "Josef Strauss - Edelweiss Polka-Mazur Op. 148 floral 19 MP Vienna title page (Vienna Carl Haslinger 1863, Polona Mus.III.143.200)",
+			"description_en": "1863 Vienna 19.0-megapixel floral lithographed title page featuring edelweiss blossoms for Josef Strauss's (1827-1870) \"Edelweiss\" Polka-Mazurka, Op. 148, published by Carl Haslinger; National Library of Poland.",
+			"categories": [
+				"Josef Strauss",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 28,
+			"stem": "Johann Strauss II - Tausend und eine Nacht Walzer Op. 346 from Indigo 24 MP Vienna title page (Vienna C. A. Spina ca. 1870, Polona Mus.III.102.528)",
+			"description_en": "Ca. 1870 Vienna 23.9-megapixel title page of Johann Strauss II's (1825-1899) waltz \"Tausend und eine Nacht\" (One Thousand and One Nights), Op. 346, on themes from his operetta \"Indigo\", published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Johann Strauss I - Ulubiona galopada wenecka Venetian Galop 21 MP engraved score page (Warsaw Ignacy Klukowski ca. 1845, Polona Mus.II.17.879 Cim.)",
+			"description_en": "Ca. 1845 Warsaw 20.6-megapixel engraved piano score page of Johann Strauss I's (1804-1849) \"Ulubiona galopada wenecka\", published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Johann Strauss I",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		}
+	]
+}
