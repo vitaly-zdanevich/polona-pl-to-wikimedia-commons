@@ -1,0 +1,400 @@
+{
+	"batch": 235,
+	"summary_title": "Add Polona Batch 235 manifest and receipts",
+	"summary_body": "Adds 33 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four landmark 1469-1645 incunabula & early prints (1469 Rome Sweynheym & Pannartz Cardinal Bessarion Adversus calumniatorem Platonis 53 MP, ca. 1492-95 Leipzig Martin Landsberg Thomas Aquinas De vitiis et virtutibus, 1595 Lyon Francisco Valles De sacra philosophia, 1645 Krakow Jesuit panegyric for Pope Innocent X), seven 28-175 MP maps (175 MP 1768 Paris Georges-Louis Le Rouge Plan de Varsovie, 158 MP 1831 Gen. Henryk Dembinski campaign map, 148 MP 1824 Paris Aristide Michel Perrot Napoleon 1812 campaign, 113 MP 18th-c. Carte de Guienne after Petrus Bertius, 70 MP 1826 Plan of Warsaw, 64 MP 1789 Vienna F.J.J. von Reilly Poland map, ca. 1850 Isles Britanniques), eight Baroque/18th-19th c. prints & architectural drawings (66 MP Bartolomeo Francesco Rastrelli Fourth Winter Palace rosette parquet floor, Stanislaw Kostka Potocki & Piotr Aigner villa floor plan, Zygmunt Vogel antique portico watercolor, five Daniel Chodowiecki etchings), seven verso-stamped 1860-1880 albumen studio & city photographs (Adolphe Braun Bruges, four Edward Trzemeski Lviv portraits, Awit Szubert Krakow Jadwiga Janczewska, Jan Mieczkowski Warsaw), and seven 1828-1880 Osborne/Beriot/Bellini, Edward Wolff, Gustaw Roguski, Antoni Katski, Henri Herz, and Muzio Clementi scores.",
+	"creator_death_years": {
+		"Valles, Francisco (1524-1592)": 1592,
+		"Bessarion (1403-1472)": 1472,
+		"Tomasz z Akwinu (święty ; 1225-1274) Autor": 1274,
+		"Perrot, Aristide Michel (1793-1879)": 1879,
+		"Le Rouge, Georges-Louis (1712-179.)": 1790,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Potocki, Stanisław Kostka (1755-1821)": 1821,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Braun, Adolphe (1812-1877)": 1877,
+		"Trzemeski, Edward (1843-1905). Fotografie": 1905,
+		"Szubert, Awit (1837-1919)": 1919,
+		"Osborne, George Alexander (1806-1893)": 1893,
+		"Wolff, Edward (1816-1880)": 1880,
+		"Roguski, Gustaw (1839-1921)": 1921,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Kątski, Antoni (1817-1889)": 1899,
+		"Herz, Henri (1803-1888)": 1888,
+		"Clementi, Muzio (1752-1832)": 1832
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Francisco Valles - De sacra philosophia title page (Lyon Franciscus Faber 1595, Polona Franciscan Library 7673 I)",
+			"description_en": "1595 Lyon 16.0-megapixel Renaissance title page of Spanish royal physician and philosopher Francisco Vallés's (1524-1592) natural-philosophy treatise \"De iis quae scripta sunt physice in libris sacris, sive De sacra philosophia\", published by Franciscus Faber; Franciscan Library.",
+			"categories": [
+				"Francisco Valles",
+				"1595 books",
+				"Latin-language books"
+			],
+			"date_override": "1595"
+		},
+		{
+			"seq": 2,
+			"stem": "Cardinal Bessarion - Adversus calumniatorem Platonis editio princeps incunabulum 53 MP leaf (Rome Sweynheym and Pannartz 1469, Polona BJ St.Dr.Inc.760)",
+			"description_en": "1469 Rome 53.1-megapixel editio princeps incunabulum leaf of Byzantine scholar Cardinal Bessarion's (1403-1472) landmark Renaissance defense of Plato \"Adversus calumniatorem Platonis\" (responding to George of Trebizond), printed in Rome by Konrad Sweynheym and Arnold Pannartz; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Basilius Bessarion",
+				"1469 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1469"
+		},
+		{
+			"seq": 3,
+			"stem": "Krakow Jesuit College - Fortunata Innocentii X columba panegyric for Pope Innocent X and Giovanni de Torres 32 MP title page (Krakow 1645, Polona SD XVII.4.15357)",
+			"description_en": "1645 Kraków 32.4-megapixel Baroque title page of the Kraków Jesuit College panegyric \"Fortunata Innocentii X P.O.M. columba\" honoring Pope Innocent X and Apostolic Nuncio Giovanni de Torres; National Library of Poland.",
+			"categories": [
+				"Innocentius X",
+				"1645 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1645",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Thomas Aquinas - De vitiis et virtutibus sive Quaternarius rubricated incunabulum title page (Leipzig Martin Landsberg ca. 1492-1495, Polona SD Inc.Qu.299)",
+			"description_en": "Ca. 1492-1495 Leipzig rubricated Gothic incunabulum title page of St. Thomas Aquinas's (1225-1274) ethical treatise \"De vitiis et virtutibus, sive Quaternarius\", printed by Martin Landsberg (d. 1523); National Library of Poland.",
+			"categories": [
+				"Thomas Aquinas",
+				"1492 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1492-1495"
+		},
+		{
+			"seq": 5,
+			"stem": "Carte de Guienne with ancient and modern city names after Petrus Bertius 113 MP map (18th century, Polona ZZK 3 540)",
+			"description_en": "18th-century 112.5-megapixel engraved historical map of Guyenne (Aquitaine, France) showing ancient and modern town names traced after Petrus Bertius (1565-1629), \"Carte de Guienne avec les noms anciens et modernes des villes principales\"; National Library of Poland.",
+			"categories": [
+				"Old maps of Aquitaine",
+				"National Library of Poland"
+			],
+			"date_override": "18th century",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Carte des operations du corps d armee commande par le general polonais Henri Dembinski 158 MP November Uprising map (1831, Polona ZZK 1 399)",
+			"description_en": "1831 158.0-megapixel engraved military campaign map tracking General Henryk Dembiński's Polish army corps across Lithuania and Poland during the November Uprising (\"Carte des opérations du corps d'armée commandé par le général polonais Henri Dembinski en 1831\"), lithographed/published with Decaen; National Library of Poland.",
+			"categories": [
+				"November Uprising",
+				"Old maps of Poland",
+				"1831 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1831",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Franz Johann Joseph von Reilly - General Karte von der koeniglichen Republik Polen 64 MP hand-colored map (Vienna 1789, Polona ZZK 14 730)",
+			"description_en": "1789 Vienna 64.2-megapixel hand-colored engraved map of the Polish-Lithuanian Commonwealth and Prussia (\"General Karte von der königlichen Republik Polen\") with decorative heraldic cartouche by Franz Johann Joseph von Reilly (1766-1820) after Anton Friedrich Büsching (1724-1793); National Library of Poland.",
+			"categories": [
+				"Franz Johann Joseph von Reilly",
+				"Old maps of Poland",
+				"1789 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1789",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Plan Miasta Stolecznego Warszawy 70 MP lithographed city map (Warsaw Instytut Litograficzny Szkolny 1826, Polona ZZK 9 189)",
+			"description_en": "1826 Warsaw 69.7-megapixel lithographed city plan of Warsaw (\"Plan Miasta Stołecznego Warszawy : kopiowany w r. 1826\"), engraved by J. Sławiński (fl. 1801-1850) at the Warsaw School Lithographic Institute; National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1826 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1826",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Aristide Michel Perrot - Carte pour servir a l histoire de Napoleon et de la Grande Armee 1812 campaign 148 MP map (Paris Baudouin Freres 1824, Polona ZZK 34 732)",
+			"description_en": "1824 Paris 147.8-megapixel engraved campaign map of Napoleon's 1812 invasion of Russia (\"Carte pour servir à l'histoire de Napoléon et de la Grande Armée pendant l'année 1812\") by Aristide Michel Perrot (1793-1879) for Philippe-Paul de Ségur's history, engraved by L. Berthe and published by Baudouin Frères; National Library of Poland.",
+			"categories": [
+				"Maps of the French invasion of Russia",
+				"1824 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 11,
+			"stem": "Carte geographique des Isles Britanniques 28 MP engraved map (ca. 1850, Polona 6-VIII)",
+			"description_en": "Ca. 1850 28.3-megapixel French copper-engraved historical-geographical map of the British Isles (\"Carte géographique des Isles Britanniques\"); Voivodeship Public Library in Lublin.",
+			"categories": [
+				"Old maps of the British Isles",
+				"1850 maps"
+			],
+			"date_override": "ca. 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Georges-Louis Le Rouge - Plan de Varsovie dedicated to King Stanislas Augustus 175 MP map (Paris 1768, Polona ZZK 1 068)",
+			"description_en": "1768 Paris 175.3-megapixel monumental copper-engraved city plan of Warsaw dedicated to King Stanisław August Poniatowski (\"Plan de Varsovie : dédié à Stanislas Auguste Roi de Pologne, Grand Duc de Lithuanie\") by French royal geographer Georges-Louis Le Rouge (1712-ca. 1790); National Library of Poland.",
+			"categories": [
+				"Georges-Louis Le Rouge",
+				"Old maps of Warsaw",
+				"1768 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1768"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Der Freygeist illustration to Christian Furchtegott Gellert Fables etching (1776, Polona G.1435 Sz.)",
+			"description_en": "1776 13.3-megapixel copper etching (\"Der Freygeist...\") by Daniel Chodowiecki (1726-1801) illustrating Christian Fürchtegott Gellert's \"Fabeln und Erzählungen\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1776 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Johann Bunkel meets Marinda plate 12 20 MP etching (1778, Polona G.13323 II)",
+			"description_en": "1778 20.1-megapixel copper etching (Plate 12) by Daniel Chodowiecki (1726-1801) illustrating the German edition of Thomas Amory's novel \"Johann Bunkels Leben, Bemerkungen und Meinungen\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 15,
+			"stem": "Bartolomeo Francesco Rastrelli - Fourth Winter Palace rosette parquet floor design 66 MP watercolor drawing (ante 1762, Polona R.5398)",
+			"description_en": "Pre-1762 66.0-megapixel Baroque architectural watercolor and ink design for a geometric rosette parquet floor in the Fourth Winter Palace in Saint Petersburg by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1762"
+		},
+		{
+			"seq": 16,
+			"stem": "Stanislaw Kostka Potocki and Piotr Aigner - Neoclassical rectangular villa floor plan with risalit drawing (1781-1810, Polona R.4925)",
+			"description_en": "1781-1810 15.6-megapixel Polish Neoclassical architectural floor plan of a rectangular villa with central risalit by Stanisław Kostka Potocki (1755-1821) and Chrystian Piotr Aigner (1756-1841); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"Chrystian Piotr Aigner",
+				"National Library of Poland"
+			],
+			"date_override": "1781-1810"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Virtuous and Vicious Life etching (1777, Polona G.1232 Sz.)",
+			"description_en": "1777 10.6-megapixel moralizing copper etching (\"Życie cnotliwe i występne\") by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1777 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Maria geb. d. 25 April 1776 etching (1782, Polona G.1355 Sz.)",
+			"description_en": "1782 9.3-megapixel copper etching (\"Maria geb. d. 25 April 1776\") by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1782 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 19,
+			"stem": "Zygmunt Vogel - Antique portico with thatched semicircular Gothic portal architectural drawing (ca. 1800, Polona R.4719 WAF.50)",
+			"description_en": "Ca. 1800 7.2-megapixel architectural wash drawing depicting a classical colonnaded portico adjoining a semicircular thatched-roof pavilion with a Gothic portal by Polish painter and architect Zygmunt Vogel (1764-1826); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1800"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Schulmeisters Proposition de mariage du maitre d ecole plate 2 etching (1780, Polona G.1477 Sz.)",
+			"description_en": "1780 9.3-megapixel satirical copper etching (Plate 2, \"Heirats Antrag des Schulmeisters = Proposition de mariage du maître d'école\") by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1780 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of unidentified woman (Warsaw ca. 1870, Polona F.76462 AFF.III-96)",
+			"description_en": "Ca. 1870 Warsaw verso-stamped carte-de-visite albumen studio portrait of an unidentified woman by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 22,
+			"stem": "Adolphe Braun - Architectural view of Bruges 12 MP albumen photograph (ca. 1860, Polona F.80764 W)",
+			"description_en": "Ca. 1860 12.1-megapixel verso-stamped albumen architectural photograph of Bruges, Belgium, by French photographer Adolphe Braun (1812-1877); National Library of Poland.",
+			"categories": [
+				"Adolphe Braun",
+				"Bruges in the 19th century",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 23,
+			"stem": "Edward Trzemeski - Studio portrait of Natalia Dabrowska 13 MP albumen photograph (Lviv ca. 1875, Polona F.59278 W)",
+			"description_en": "Ca. 1875 Lviv (Lwów) 13.1-megapixel verso-stamped studio albumen portrait of Natalia Dąbrowska by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Edward Trzemeski - Studio portrait of unidentified bearded man 11 MP albumen photograph (Lviv 1869-1874, Polona F.44767 AFF.III-68)",
+			"description_en": "1869-1874 Lviv (Lwów) 10.6-megapixel verso-stamped studio albumen portrait of a bearded gentleman by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1869-1874"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Trzemeski - Studio portrait of unidentified gentleman 12 MP albumen photograph (Lviv 1875-1880, Polona F.89897 W)",
+			"description_en": "1875-1880 Lviv (Lwów) 11.6-megapixel verso-stamped studio albumen portrait of an unidentified man by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1875-1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Awit Szubert - Studio portrait of Jadwiga Janczewska 10 MP albumen photograph (Krakow ca. 1880, Polona Pamiatki 32)",
+			"description_en": "Ca. 1880 Kraków 9.8-megapixel verso-stamped studio albumen portrait of Jadwiga Janczewska by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Edward Trzemeski - Cabinet portrait of Albertyna Fedorowicz 21 MP albumen photograph (Lviv ca. 1870, Polona F.86735 G)",
+			"description_en": "Ca. 1870 Lviv (Lwów) 21.3-megapixel verso-stamped cabinet-card albumen portrait of Albertyna Fedorowicz by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "George Alexander Osborne and Charles de Beriot - Duo brillant on Bellini I Puritani 27 MP score title page (Mainz B. Schott ca. 1870, Polona Mus.III.146.242)",
+			"description_en": "Ca. 1870 Mainz 27.3-megapixel sheet music title page of \"Duo brillant pour piano et violon sur l'Opéra de Bellini I Puritani\" by George Alexander Osborne (1806-1893) and Charles de Bériot (1802-1870), published by B. Schott; National Library of Poland.",
+			"categories": [
+				"I puritani",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Edward Wolff - Valse a la Strauss for pianoforte engraved title page (Warsaw Klukowski 1834, Polona Mus.I.1932 Cim.)",
+			"description_en": "1834 Warsaw 8.7-megapixel early engraved sheet music title page of Polish pianist-composer Edward Wolff's (1816-1880) \"Valse (à la Strauss) composée pour le piano forte\", published by Klukowski; National Library of Poland.",
+			"categories": [
+				"Edward Wolff",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 30,
+			"stem": "Gustaw Roguski - Hommage a la memoire de Chopin fantaisie-mazurka Op. 6 title page (Warsaw Julian Muller 1860-1870, Polona BJ Muz.13977 III)",
+			"description_en": "1860-1870 Warsaw 13.8-megapixel sheet music title page of Polish composer Gustaw Roguski's (1839-1921) \"Hommage à la mémoire de Chopin : fantaisie-mazurka pour piano, Op. 6\", published by Julian Müller; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1860-1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Antoni Katski - Le Reveil du lion caprice heroique Op. 115 26 MP title cover (Berlin A. M. Schlesinger ca. 1880, Polona Mus.III.62.661)",
+			"description_en": "Ca. 1880 Berlin 25.8-megapixel lithographed sheet music title cover of Polish pianist-composer Antoni Kątski's (1817-1899) famous salon piece \"Réveil du lion : caprice héroïque pour piano, Op. 115\", published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Henri Herz - Galop a la giraffe for pianoforte engraved title page (Warsaw F. Klukowski ca. 1828, Polona BJ Muz.18481 III)",
+			"description_en": "Ca. 1828 Warsaw 12.5-megapixel engraved sheet music title page of Austrian-French pianist Henri Herz's (1803-1888) \"Galop à la giraffe pour le piano-forte\" (inspired by Zarafa the giraffe in Paris), published by F. Klukowski; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Henri Herz",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1828"
+		},
+		{
+			"seq": 33,
+			"stem": "Muzio Clementi - Zwei Sonaten fur zwei Pianoforte zu vier Haenden Edition Peters cover (Leipzig C. F. Peters ca. 1880, Polona Mus.III.147.025)",
+			"description_en": "Ca. 1880 Leipzig 20.6-megapixel Edition Peters pink ornamental cover of Muzio Clementi's (1752-1832) \"Zwei Sonaten für zwei Pianoforte zu vier Händen\", published by C. F. Peters; National Library of Poland.",
+			"categories": [
+				"Muzio Clementi",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Antoni Katski - Souvenir de Berlin grande valse Op. 146 illustrated title cover (Berlin T. Trautwein 1845-1850, Polona BJ Muz.14422 III)",
+			"description_en": "1845-1850 Berlin 13.4-megapixel lithographed sheet music cover of Polish pianist-composer Antoni Kątski's (1817-1899) \"Souvenir de Berlin : grande valse pour le piano, Op. 146\", published by T. Trautwein; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1845-1850"
+		}
+	]
+}
