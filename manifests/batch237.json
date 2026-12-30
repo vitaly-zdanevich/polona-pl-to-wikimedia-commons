@@ -1,0 +1,389 @@
+{
+	"batch": 237,
+	"summary_title": "Add Polona Batch 237 manifest and receipts",
+	"summary_body": "Adds 32 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five landmark 1487-1539 incunabula & Renaissance prints (ca. 1487 Leipzig Martin Landsberg Pseudo-Thomas Aquinas De natura universalis, 1506 Krakow Jan Haller Thomas Aquinas De ente et essentia triple-heraldry woodcut, 1521 Krakow Walenty Eck De versificandi arte woodcut border, 1528 Basel Froben St. Augustine Tomus Operum Vol. 7, 1539 Krakow Maciej Szarfenberg Jerzy Libanus De accentuum ecclesiasticorum), six 57-181 MP maps (181 MP 1831 Gotha Justus Perthes Joseph Christoph Bar Germany postal map, 145 MP 1844 Paris Becquet Moldavia/Bessarabia/Wallachia, 133 MP 1854 Paris Plon Grand Archipel d'Asie, 105 MP 1807 Paris Charles Dien Prussia/Poland war theater, 58 MP 1823 Vienna Battle of Marengo 1800, 57 MP 1826 Oder River at Oppeln), eight Daniel Chodowiecki etchings (five 24 MP 1790 Charles IX ou la Saint Barthelemy plates, Johann Bunkel #13, two Adelheid von Veltheim plates), six 1860-1885 archival photographs (28 MP Domenico Anderson Giovanni Bellini Baptism of Christ in Vicenza, 1879 Lviv Piotr Mieczkowski autographed Wladyslaw Belza, Jan Mieczkowski Helena Modrzejewska as Jolanta, Klementyna Hoffmanowa, Teodor Wosinski, Maksymilian Fajans Teofil Rogowski), and seven 1818-1868 Karol Kurpinski, Meyerbeer, Rossini, Donizetti, and Offenbach scores.",
+	"creator_death_years": {
+		"Pseudo-Thomas de Aquino ; Tomasz z Akwinu (św. ; 1225-1274)": 1274,
+		"Eck, Walenty (ok. 1494-1556)": 1556,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Tomasz z Akwinu (święty ; 1225-1274)": 1274,
+		"Bär, Joseph Christoph (1789-1848) Autor Rysunki": 1848,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Mieczkowski, Piotr (1849-1906)": 1906,
+		"Anderson, Domenico (1854-1938) Fotografie": 1938,
+		"Fajans, Maksymilian (1827-1890). Fotografie": 1890,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Offenbach, Jacques (1819-1880)": 1880
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Pseudo-Thomas Aquinas - De natura universalis De principio individuationis incunabulum title page (Leipzig Martin Landsberg ca. 1487, Polona BJ St.Dr.Inc.17)",
+			"description_en": "Ca. 1487 Leipzig 23.8-megapixel Gothic incunabulum title page of Pseudo-Thomas Aquinas's \"De natura universalis, De principio individuationis, De iudiciis astrorum\", printed by Martin Landsberg (d. 1523); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Thomas Aquinas",
+				"1487 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1487"
+		},
+		{
+			"seq": 3,
+			"stem": "Walenty Eck - De versificandi arte opusculum Renaissance woodcut border title page (Krakow Jan Bajer and Marek Szarfenberg 1521, Polona BJ St.Dr.Cim.4240)",
+			"description_en": "1521 Kraków 21.5-megapixel Renaissance title page with ornamental floral woodcut border from humanist Walenty Eck's (ca. 1494-1556) Latin poetics handbook \"De versificandi arte opusculum\" with prefatory verses by Rudolf Agricola Junior (ca. 1490-1521), printed in Kraków by Jan Bajer and Marek Szarfenberg; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1521 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1521"
+		},
+		{
+			"seq": 4,
+			"stem": "Jerzy Libanus - De accentuum ecclesiasticorum exquisita ratione title page (Krakow Maciej Szarfenberg 1539, Polona BJ St.Dr.Cim.416)",
+			"description_en": "1539 Kraków 11.2-megapixel Renaissance title page with Hebrew motto from Polish music theorist and Hellenist Jerzy Libanus's (1464-after 1546) liturgical chant treatise \"De accentuum ecclesiasticorum exquisita ratione\", printed in Kraków by Maciej Szarfenberg; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1539 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1539",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Saint Augustine edited by Erasmus - Tomus Operum Vol. 7 Froben caduceus title page (Basel Officina Frobeniana 1528, Polona Franciscan Library)",
+			"description_en": "October 1528 Basel 20.9-megapixel Renaissance title page with the Froben caduceus printer's mark from Vol. 7 of Erasmus of Rotterdam's (1467-1536) complete edition of St. Augustine of Hippo's (354-430) works (\"Tomus Operum Divi Aurelii Augustini Hipponensis episcopi\"), printed in Basel by the heirs of Johann Froben; Franciscan Library.",
+			"categories": [
+				"Augustinus",
+				"Johannes Froben",
+				"1528 books",
+				"Latin-language books"
+			],
+			"date_override": "1528-10"
+		},
+		{
+			"seq": 6,
+			"stem": "Thomas Aquinas - De ente et essentia Polish-Lithuanian-Krakow woodcut coats of arms title page (Krakow Jan Haller 1506, Polona SD XVI.Qu.227)",
+			"description_en": "1506 Kraków 20.4-megapixel Renaissance title page featuring woodcut coats of arms of Poland, Lithuania (Pahonia), and Kraków from St. Thomas Aquinas's (1225-1274) metaphysical treatise \"De ente et essentia\" with \"De natura accidentis\", printed by Jan Haller (ca. 1467-1525); National Library of Poland.",
+			"categories": [
+				"Thomas Aquinas",
+				"1506 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1506"
+		},
+		{
+			"seq": 7,
+			"stem": "Situations Plan von dem Oder Strom bei Oppelner Domainen 57 MP manuscript river map (1826, Polona ZZK 9 280)",
+			"description_en": "1826 57.2-megapixel hand-drawn watercolor hydrographic situation plan of the Oder River near Opole (\"Situations Plan von dem Oder Strom : bei Oppelner Domainen\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1826 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1826",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Charles Dien - Carte generale du Theatre de la guerre Prusse et Pologne 105 MP Napoleonic war map (Paris 1807, Polona ZZK 40 414 A)",
+			"description_en": "1807 Paris 105.4-megapixel wide copper-engraved Napoleonic Fourth Coalition war-theater map of Prussia and Poland (\"Carte générale du Théâtre de la guerre : comprenant les états prussiens, la Pologne...\"), published by Charles Dien; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"1807 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1807",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Carte ancienne et moderne des Pays Romans Moldavie Bessarabie Bucovine Valachie 145 MP map (Paris Becquet 1844, Polona ZZK 6 658)",
+			"description_en": "1844 Paris 145.1-megapixel lithographed historical and modern map of the Romanian lands — Moldavia, Bessarabia, Bukovina, and Wallachia (\"Carte ancienne et moderne des Pays Romans : de Moldavie, Bessarabie, Bucovine, Vallaquie...\"), lithographed by Becquet; National Library of Poland.",
+			"categories": [
+				"Old maps of Romania",
+				"1844 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1844",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Carte du Grand Archipel d Asie Voyage en Chine Jurien de la Graviere 133 MP map (Paris E. Plon 1854, Polona ZZK 9 542)",
+			"description_en": "1854 Paris 133.1-megapixel engraved map of Maritime Southeast Asia (\"Carte du Grand Archipel d'Asie\") illustrating Vice-Admiral Edmond Jurien de la Gravière's \"Voyage en Chine\", published by E. Plon, Nourrit & Cie and printed by E. Dufrénoy; National Library of Poland.",
+			"categories": [
+				"Old maps of Southeast Asia",
+				"1854 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1854",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Plan der Schlacht von Marengo am 14. Juni 1800 58 MP battle map (Vienna 1823, Polona ZZK 1 818)",
+			"description_en": "1823 Vienna 58.2-megapixel engraved military tactical plan of Napoleon's Battle of Marengo on 14 June 1800 (\"Plan der Schlacht von Marengo am 14. Juni 1800\"), engraved by Johann David; National Library of Poland.",
+			"categories": [
+				"Battle of Marengo",
+				"1823 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1823",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Joseph Christoph Bar and Franz Maximilian Diez - Post- und Reise-Karte von Deutschland 181 MP map (Gotha Justus Perthes 1831, Polona ZZK 12 783)",
+			"description_en": "1831 Gotha 180.8-megapixel engraved postal and travel map of Germany and neighboring lands (\"Post- und Reise-Karte von Deutschland und den anliegenden Ländern\") by Joseph Christoph Bär (1789-1848) and Franz Maximilian Diez (1757-1851), engraved by L. Thiel and published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Old maps of Germany",
+				"1831 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Johann Bunkel Arcadian scene plate 13 19 MP etching (1778, Polona G.13324 II)",
+			"description_en": "1778 19.2-megapixel copper etching (Plate 13) by Daniel Chodowiecki (1726-1801) illustrating the German edition of Thomas Amory's novel \"Johann Bunkels Leben, Bemerkungen und Meinungen\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Adelheid von Veltheim plate 4 etching (1783, Polona G.1320 Sz.)",
+			"description_en": "1783 8.9-megapixel copper etching (Plate 4, \"Sage mir, Trauter, warum du so trübe?\") by Daniel Chodowiecki (1726-1801) illustrating Gustav Friedrich Wilhelm Großmann's Singspiel \"Adelheid von Veltheim\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1783 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Charles IX ou la Saint Barthelemy Act I Scene 6 24 MP etching (1790, Polona G.1013 Sz.)",
+			"description_en": "1790 23.6-megapixel copper etching by Daniel Chodowiecki (1726-1801) illustrating Marie-Joseph Chénier's French Revolutionary tragedy \"Charles IX, ou la Saint-Barthélemy\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Charles IX ou la Saint Barthelemy Act III Scene 2 24 MP etching (1790, Polona G.1017 Sz.)",
+			"description_en": "1790 23.5-megapixel copper etching by Daniel Chodowiecki (1726-1801) illustrating Marie-Joseph Chénier's French Revolutionary tragedy \"Charles IX, ou la Saint-Barthélemy\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Charles IX ou la Saint Barthelemy Act IV Scene 5 24 MP etching (1790, Polona G.1019 Sz.)",
+			"description_en": "1790 23.7-megapixel copper etching by Daniel Chodowiecki (1726-1801) illustrating Marie-Joseph Chénier's French Revolutionary tragedy \"Charles IX, ou la Saint-Barthélemy\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Charles IX ou la Saint Barthelemy Act IV Scene 1 24 MP etching (1790, Polona G.1018 Sz.)",
+			"description_en": "1790 23.5-megapixel copper etching by Daniel Chodowiecki (1726-1801) illustrating Marie-Joseph Chénier's French Revolutionary tragedy \"Charles IX, ou la Saint-Barthélemy\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Charles IX ou la Saint Barthelemy Act II Scene 5 24 MP etching (1790, Polona G.1015 Sz.)",
+			"description_en": "1790 23.8-megapixel copper etching by Daniel Chodowiecki (1726-1801) illustrating Marie-Joseph Chénier's French Revolutionary tragedy \"Charles IX, ou la Saint-Barthélemy\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Adelheid von Veltheim plate 7 etching (1783, Polona G.1323 Sz.)",
+			"description_en": "1783 9.0-megapixel copper etching (Plate 7, \"Osmann, lass mich deine Stirne nicht immer so umwölkt sehen\") by Daniel Chodowiecki (1726-1801) illustrating Gustav Friedrich Wilhelm Großmann's Singspiel \"Adelheid von Veltheim\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1783 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Polish writer Klementyna Hoffmanowa (Warsaw ca. 1860, Polona F.13713)",
+			"description_en": "Ca. 1860 Warsaw verso-stamped carte-de-visite albumen reproduction portrait of Polish writer and educator Klementyna Hoffmanowa née Tańska (1798-1845) by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Klementyna Hoffmanowa",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 24,
+			"stem": "Piotr Mieczkowski - Carte-de-visite portrait of Polish poet Wladyslaw Belza dedicated to J. I. Kraszewski (Lviv 1879, Polona F.2303 W)",
+			"description_en": "1879 Lviv (Lwów) verso-stamped carte-de-visite albumen studio portrait of Polish Neo-Romantic poet Władysław Bełza (1847-1913) by Piotr Mieczkowski (1849-1906), bearing Bełza's verso autograph dedication dated 19 September 1879 to Józef Ignacy Kraszewski; National Library of Poland.",
+			"categories": [
+				"Władysław Bełza",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Jolanta in King Rene Daughter carte-de-visite (Warsaw June 1873, Polona F.400)",
+			"description_en": "June 1873 Warsaw verso-stamped carte-de-visite albumen studio portrait of Polish-American actress Helena Modrzejewska (Modjeska, 1840-1909) in the role of Jolanta in Henrik Hertz's \"King René's Daughter\" at the Warsaw Summer Theatre, photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1873-06"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Teodor Wosinski (Warsaw ca. 1870, Polona F.6778)",
+			"description_en": "Ca. 1870 Warsaw verso-stamped carte-de-visite albumen studio portrait of Teodor Wosiński by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Domenico Anderson - Giovanni Bellini Baptism of Christ in Santa Corona Vicenza 28 MP albumen photograph (ca. 1885, Polona F.17550 AFF.III-38)",
+			"description_en": "Ca. 1885 27.8-megapixel albumen art-reproduction photograph of Giovanni Bellini's Renaissance altarpiece \"The Baptism of Christ\" in the Church of Santa Corona, Vicenza, photographed by Domenico Anderson (1854-1938); National Library of Poland.",
+			"categories": [
+				"Domenico Anderson",
+				"Baptism of Christ by Giovanni Bellini",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 29,
+			"stem": "Maksymilian Fajans - Carte-de-visite portrait of Bank Polski director Teofil Rogowski 14 MP albumen photograph (Warsaw 1865-1868, Polona F.54669 W)",
+			"description_en": "1865-1868 Warsaw 13.9-megapixel verso-stamped carte-de-visite albumen studio portrait of Bank Polski director Teofil Rogowski by Polish photographer Maksymilian Fajans (1827-1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1865-1868"
+		},
+		{
+			"seq": 30,
+			"stem": "Giacomo Meyerbeer - Contredanses sur des themes de Le Prophete 19 MP score page (Warsaw J. Bernstein 1849, Polona Mus.II.21.804 Cim.)",
+			"description_en": "1849 Warsaw 19.4-megapixel lithographed piano sheet music page (No. 1 Pantalon) of \"Contredanses sur des thèmes de l'opéra Le Prophète\" after Giacomo Meyerbeer (1791-1864), published by J. Bernstein (lith. H. Hirszel); National Library of Poland.",
+			"categories": [
+				"Le prophète",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 31,
+			"stem": "Karol Kurpinski arranged by Jozef Brzowski - Dwie piesni polskie Warszawianka and Litwinka 32 MP title page (Warsaw R. Friedlein ca. 1860, Polona Mus.III.153.341)",
+			"description_en": "Ca. 1860 Warsaw 32.1-megapixel sheet music title page of Polish national composer Karol Kurpiński's (1785-1857) \"Dwie pieśni polskie\" (\"Warszawianka\" and \"Litwinka\"), arranged for piano by Józef Brzowski (1805-1888) and published by R. Friedlein; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Karol Kurpinski - Wyklad systematyczny zasad muzyki na klawikord engraved title page (Warsaw Franciszek Klukowski 1818, Polona Mus.II.17.726 Cim.)",
+			"description_en": "1818 Warsaw 9.8-megapixel oblong engraved title page of Karol Kurpiński's (1785-1857) pioneering Polish keyboard theory manual \"Wykład systematyczny zasad muzyki na klawikord\", published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1818"
+		},
+		{
+			"seq": 33,
+			"stem": "Gioachino Rossini - Chant romain L airain avait sonne l hymne score page (ca. 1830, Polona Mus.III.75.691 Cim.)",
+			"description_en": "Ca. 1830 11.6-megapixel engraved sheet music page of Gioachino Rossini's (1792-1868) \"Chant romain : L'airain avait sonné l'hymne\", arranged with harp or piano accompaniment; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 34,
+			"stem": "Gaetano Donizetti - La fille du Regiment No. 2 Couplets 28 MP Warsaw Teatr Wielki title page (Warsaw Ignacy Klukowski 1843, Polona Mus.II.22.529 Cim.)",
+			"description_en": "1843 Warsaw 27.5-megapixel engraved title page (\"Zbiór ulubionych aryi włoskich w Teatrze Wielkim\") for Gaetano Donizetti's (1797-1848) opera \"La fille du Régiment\", No. 2 Couplets, published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"La fille du régiment",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 35,
+			"stem": "Gaetano Donizetti - Don Pasquale Romance Bella siccome un angelo 28 MP score page (Vienna A. Diabelli 1843-1844, Polona Mus.II.22.520 Cim.)",
+			"description_en": "1843-1844 Vienna 27.9-megapixel engraved sheet music page of the romance \"Bella siccome un angelo\" from Gaetano Donizetti's (1797-1848) comic opera \"Don Pasquale\" (Philomele series), published by Anton Diabelli et Comp.; National Library of Poland.",
+			"categories": [
+				"Don Pasquale",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843-1844"
+		},
+		{
+			"seq": 36,
+			"stem": "Jacques Offenbach - Si c est aimer romanza from opera Robinson Crusoe title page (Krakow Kalina 1868, Polona BJ Muz.13798 III)",
+			"description_en": "1868 Kraków 13.2-megapixel sheet music title page (\"Kalina\", June 1868) of \"Si c'est aimer...\", romance from Jacques Offenbach's (1819-1880) opera \"Robinson Crusoé\"; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jacques Offenbach",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1868"
+		}
+	]
+}
