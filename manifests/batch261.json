@@ -1,0 +1,326 @@
+{
+	"batch": 261,
+	"summary_title": "Add Polona Batch 261 manifest and receipts",
+	"summary_body": "Adds 26 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six 1505-1627 Renaissance prints (1505 Venice Maurice O'Fihely Enchyridion fidei, 1521 Mainz Johann Schoffer Pomponio Leto woodcut border, four 25-49 MP Basel editions of Ambrogio Calepino's polyglot Dictionarium with Conrad Gesner Onomasticon from 1564, 1590, 1605, and 1627), seven 31-163 MP maps & plans (163 MP 1847 Kujawy Crown estates & forests, two 151 MP 1797 Rome Giovanni Maria Cassini maps of Poland Foglio terzo & quarto, 133 MP 1867 Paris Exposition Universelle palace & park plan, 78 MP 1827 Oder River Gross Dobern, 47 MP 1633 Siege of Smolensk plan, 1857 Wolfenbuttel Historical Atlas), six 17th-19th c. master prints & drawings (35 MP 1777-1778 Vincenzo Brenna classical interior polychromy watercolor, 34 MP 1823 Zygmunt Vogel catafalque of Prince Adam Kazimierz Czartoryski, 20 MP Lucas Kilian Mikolaj Krzysztof Radziwill Sierotka, 1828 Piwarski Bishop Adam Prosper Burzynski, 1828 Kilian Ponheimer the Elder landscape etching, 1836 Medyka Kielisinski peasant boy study), and seven Auber, Mendelssohn, and Giacomo Meyerbeer scores.",
+	"creator_death_years": {
+		"Leto, Pomponio (1428-1497) Autor": 1497,
+		"O'Fihely, Maurice (ca 1463-1513)": 1513,
+		"Calepino, Ambrogio (1435-ca 1510)": 1510,
+		"Calepinus, Ambrosius (ca 1435-ca 1510)": 1510,
+		"Calepino, Ambrogio (1435-ca 1510) Autor": 1510,
+		"Cassini, Giovanni Maria (1745-1824). Autor": 1824,
+		"Cassini, Giovanni Maria (1745-1824) Autor": 1824,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Ponheimer, Kilian (1757-1828)": 1828,
+		"Kilian, Lucas (1579-1637)": 1637,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Auber, Daniel François Esprit (1782-1871)": 1871,
+		"Mendelssohn-Bartholdy, Felix (1809-1847)": 1847,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pomponio Leto - Opera varia woodcut Renaissance title border (Mainz Johann Schoffer 1521, Polona SD XVI.O.1225)",
+			"description_en": "1521 Mainz woodcut-bordered Renaissance title page of Italian humanist Pomponio Leto's (1428-1497) \"Opera varia\" (with Heinrich Bebel's De Romanorum magistratibus), printed by Johann Schöffer (ca. 1475-1531); National Library of Poland.",
+			"categories": [
+				"Pomponio Leto",
+				"1521 books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1521"
+		},
+		{
+			"seq": 2,
+			"stem": "Maurice O'Fihely - Enchyridion fidei early Venetian 10 MP title page (Venice Simone da Lovere 1505, Polona SD Inc.Qu.149 adl.)",
+			"description_en": "2 June 1505 Venice 10.0-megapixel Gothic-type early printed title page of Irish Franciscan theologian and Archbishop of Tuam Maurice O'Fihely's (ca. 1463-1513) \"Enchyridion fidei\", printed by Simone da Lovere; National Library of Poland.",
+			"categories": [
+				"1505 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1505-06-02"
+		},
+		{
+			"seq": 3,
+			"stem": "Ambrogio Calepino and Conrad Gesner - Dictionarium 47 MP Renaissance title page (Basel Heinrich Petri and Hieronymus Curio 1564, Polona SD XVI.F.2690)",
+			"description_en": "August 1564 Basel 47.2-megapixel folio Renaissance title page with woodcut printer's device of Ambrogio Calepino's (1435-ca. 1510) polyglot \"Dictionarium\" with Conrad Gesner's (1516-1565) \"Onomasticon\", printed by Hieronymus Curio for Heinrich Petri; National Library of Poland.",
+			"categories": [
+				"Latin dictionaries",
+				"1564 books",
+				"National Library of Poland"
+			],
+			"date_override": "1564-08"
+		},
+		{
+			"seq": 4,
+			"stem": "Ambrogio Calepino - Dictionarium Undecim Linguarum eleven-language 49 MP title page (Basel Henricpetri 1627, Polona 1687 III Cim)",
+			"description_en": "1627 Basel 49.0-megapixel folio title page with Henricpetri woodcut printer's device of Ambrogio Calepino's (1435-ca. 1510) eleven-language \"Dictionarium Undecim Linguarum\" (including Polish, with Conrad Gesner's Onomasticon), printed by Sebastian Henricpetri; Czartoryski Library in Kraków.",
+			"categories": [
+				"Latin dictionaries",
+				"1627 books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1627"
+		},
+		{
+			"seq": 5,
+			"stem": "Ambrogio Calepino - Dictionarium Undecim Linguarum 41 MP Renaissance title page (Basel Sebastian Henricpetri 1590, Polona 1689 III Cim)",
+			"description_en": "September 1590 Basel 40.7-megapixel folio title page of Ambrogio Calepino's (1435-ca. 1510) eleven-language \"Dictionarium Undecim Linguarum\" with Conrad Gesner's \"Onomasticon\", printed by Sebastian Henricpetri (1546-1627); Czartoryski Library in Kraków.",
+			"categories": [
+				"Latin dictionaries",
+				"1590 books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1590-09"
+		},
+		{
+			"seq": 6,
+			"stem": "Ambrogio Calepino - Dictionarium Undecim Linguarum 25 MP title page (Basel Sebastian Henricpetri 1605, Polona SD XVII.4.3202)",
+			"description_en": "1605 Basel 24.5-megapixel folio title page of Ambrogio Calepino's (1435-ca. 1510) eleven-language \"Dictionarium Undecim Linguarum\" with Conrad Gesner's \"Onomasticon\", printed by Sebastian Henricpetri; National Library of Poland.",
+			"categories": [
+				"Latin dictionaries",
+				"1605 books",
+				"National Library of Poland"
+			],
+			"date_override": "1605"
+		},
+		{
+			"seq": 7,
+			"stem": "Giovanni Maria Cassini - La Polonia Foglio quarto southeastern Poland Ukraine Moldavia 151 MP map (Rome Calcografia Camerale 1797, Polona ZZK 28 615)",
+			"description_en": "1797 Rome 150.7-megapixel hand-colored copperplate map Sheet 4 (\"Foglio quarto\": Podolia, Ukraine, Moldavia, and Black Sea borderlands) of Italian cartographer Giovanni Maria Cassini's (1745-1824) \"La Polonia divisa nelle sue antiche province\", published by Calcografia Camerale; National Library of Poland.",
+			"categories": [
+				"Giovanni Maria Cassini",
+				"Old maps of Poland",
+				"Old maps of Ukraine",
+				"1797 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 8,
+			"stem": "Giovanni Maria Cassini - La Polonia Foglio terzo southwestern Poland and Carpathians 151 MP map (Rome Calcografia Camerale 1797, Polona ZZK 23 093)",
+			"description_en": "1797 Rome 151.0-megapixel copperplate map Sheet 3 (\"Foglio terzo\": Lesser Poland, Silesia, Galicia, and Hungary border with scenic cartouche) of Giovanni Maria Cassini's (1745-1824) \"La Polonia divisa nelle sue antiche province\", published by Calcografia Camerale; National Library of Poland.",
+			"categories": [
+				"Giovanni Maria Cassini",
+				"Old maps of Poland",
+				"1797 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 9,
+			"stem": "Theophil Konig - Historisch-geographischer Hand-Atlas 31 MP title spread (Wolfenbuttel L. Holle 1857, Polona ZZK 0.25)",
+			"description_en": "1857 Wolfenbüttel 30.9-megapixel title spread of Theophil König's \"Historisch-geographischer Hand-Atlas zur alten, mittlern und neuern Geschichte\" (Part 2), published by L. Holle; National Library of Poland.",
+			"categories": [
+				"1857 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1857",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Frezouls and Auguste Bousquel - Plan general du palais et du parc de l'Exposition Universelle de 1867 133 MP color map (Paris 1867, Polona ZZK 3 227)",
+			"description_en": "1867 Paris 132.6-megapixel color lithographed official site map of the Champ de Mars oval Exhibition Palace and national pavilions park for the 1867 Paris Exposition Universelle (\"Plan général du palais et du parc de l'Exposition Universelle de 1867\"), by Frezouls and Auguste Bousquel; National Library of Poland.",
+			"categories": [
+				"Exposition Universelle (1867)",
+				"Old maps of Paris",
+				"1867 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1867",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Plan oblezenia Smolenska w r. 1633 Siege of Smolensk 1633 historical 47 MP map (Lviv J. Kostkiewicz ca. 1860, Polona ZZK 28 555)",
+			"description_en": "Ca. 1860 47.3-megapixel lithographed historical battle plan of the 1633 Relief and Siege of Smolensk (\"Plan oblężenia Smoleńska w r. 1633\") after Brandenburg envoy Weinbeer's eyewitness drawing, lithographed by Ferdinand Zelinka (1828-1870) and Jędrzej Kostkiewicz; National Library of Poland.",
+			"categories": [
+				"Smolensk War",
+				"Old maps of Smolensk",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Situations Plan von dem Oder Strom near Gross Dobern Dobrzen Wielki 78 MP river survey map (1827, Polona ZZK 9 282)",
+			"description_en": "1827 78.2-megapixel hand-drawn Silesian river engineering map of the Oder River near Groß Döbern (Dobrzeń Wielki); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"Oder River",
+				"1827 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1827",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Stanislaw Krupinski - Plan polozenia dobr i lasow rzadowych w Okregu Ekonomicznym Kujawskim 163 MP map (1847, Polona ZZK 21 407)",
+			"description_en": "1847 163.0-megapixel hand-colored Polish Treasury Survey Department forestry and state-estates map of the Kujawy Economic District in the Warsaw Governorate by Stanisław Krupiński; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1847 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1847",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Jan Feliks Piwarski - Portrait of Bishop of Sandomierz Adam Prosper Burzynski 12 MP lithograph (1828, Polona G.33662)",
+			"description_en": "1828 12.1-megapixel lithographed portrait of Polish missionary, traveler to Egypt, and Bishop of Sandomierz Adam Prosper Burzyński (1755-1830) by Jan Feliks Piwarski (1794-1859); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Adam Prosper Burzyński",
+				"1828 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 16,
+			"stem": "Vincenzo Brenna - Classical Roman frescoes and barrel-vault room polychromy 35 MP architectural watercolor (1777-1778, Polona R.5029)",
+			"description_en": "1777-1778 34.8-megapixel hand-colored neoclassical architectural wall elevation and ceiling polychromy watercolor depicting Roman fresco motifs by Italian-Polish-Russian architect Vincenzo Brenna (1745-1820); National Library of Poland.",
+			"categories": [
+				"Vincenzo Brenna",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 17,
+			"stem": "Kilian Ponheimer the Elder - Pastoral wooded landscape with figures beside a stream etching (Vienna ante 1828, Polona G.68664)",
+			"description_en": "Pre-1828 Vienna copperplate landscape etching depicting two travelers beside a wooded stream by Austrian engraver Kilian Ponheimer the Elder (1757-1828); National Library of Poland.",
+			"categories": [
+				"Landscape prints",
+				"18th-century etchings",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1828"
+		},
+		{
+			"seq": 19,
+			"stem": "Lucas Kilian - Portrait of Prince Mikolaj Krzysztof Radziwill the Orphan 20 MP engraving (ante 1638, Polona G.3421 I)",
+			"description_en": "Pre-1638 19.9-megapixel copperplate oval portrait engraving of Lithuanian magnate, Voivode of Vilnius, and Holy Land pilgrim Prince Mikołaj Krzysztof Radziwiłł \"the Orphan\" (Sierotka, 1549-1616) by Lucas Kilian (1579-1637), published by Dominicus Custos; National Library of Poland.",
+			"categories": [
+				"Lucas Kilian",
+				"Mikołaj Radziwiłł the Orphan",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1638"
+		},
+		{
+			"seq": 20,
+			"stem": "Kajetan Kielisinski after Jan Piotr Norblin - Study of a Polish boy in tall cap and sash etching (Medyka 1836, Polona BJ Graf.I.8781)",
+			"description_en": "1836 Medyka genre etching of a Polish boy in a tall cap and patterned sash by Kajetan Kielisiński (1808-1849) after Jan Piotr Norblin (1745-1830); Biblioteka Jagiellońska.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1836 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 22,
+			"stem": "Zygmunt Vogel - Catafalque for the funeral of Prince Adam Kazimierz Czartoryski 34 MP lithograph (Warsaw Louis Rene Letronne 1823, Polona G.10906)",
+			"description_en": "1823 34.1-megapixel architectural lithograph by Zygmunt Vogel (1764-1826), published by Louis René Letronne (1790-1842), depicting the funeral catafalque erected for Prince Adam Kazimierz Czartoryski (1734-1823); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Adam Kazimierz Czartoryski",
+				"Catafalques",
+				"National Library of Poland"
+			],
+			"date_override": "1823"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Francois Esprit Auber - Die Braut La Fiancee Opern-Bibliothek 33 MP title page (Leipzig Philipp Reclam 1855, Polona Mus.II.30.779)",
+			"description_en": "1855 Leipzig 33.3-megapixel vocal-score title page of Daniel François Esprit Auber's (1782-1871) opera \"Die Braut\" (La Fiancée), published by Philipp Reclam jun.; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 24,
+			"stem": "Felix Mendelssohn - Piesn ludowa Songs Without Words Polish piano 14 MP title page (Warsaw Gebethner and Wolff ca. 1865, Polona BJ Muz.13882 III 3)",
+			"description_en": "Ca. 1865 Warsaw 14.1-megapixel ornamental lithographed title page (\"6 Ulubionych Pieśni bez słów\") of Felix Mendelssohn's (1809-1847) \"Pieśń ludowa\" in A minor, published by Gebethner & Wolff; Biblioteka Jagiellońska.",
+			"categories": [
+				"Felix Mendelssohn",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Giacomo Meyerbeer - Die Hugenotten full vocal score Vol. 1 11 MP title page (Leipzig Breitkopf and Hartel ca. 1875, Polona Mus.II.21.717-1)",
+			"description_en": "Ca. 1875 Leipzig 11.4-megapixel complete vocal-score title page (Vol. 1) of Giacomo Meyerbeer's (1791-1864) grand opera \"Die Hugenotten\" (Les Huguenots), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Les Huguenots",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Giacomo Meyerbeer - Hugonoci Polish vocal edition No. 5 ornamental 14 MP title page (Warsaw G. Sennewald ca. 1870, Polona Mus.III.93.889)",
+			"description_en": "Ca. 1870 Warsaw 13.7-megapixel ornamental lithographed title page of the Polish vocal edition of Giacomo Meyerbeer's (1791-1864) \"Hugonoci\" (Les Huguenots, No. 5 Act III Duet), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Les Huguenots",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Giacomo Meyerbeer - Die Hugenotten No. 17 Cavatine 12 MP Leipzig title page (Leipzig Breitkopf and Hartel ca. 1860, Polona Mus.III.95.864)",
+			"description_en": "Ca. 1860 Leipzig 12.3-megapixel ornamental title page of Giacomo Meyerbeer's (1791-1864) \"Die Hugenotten\" (No. 17 Soprano Cavatine \"Parmi les pleurs\"), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Les Huguenots",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 28,
+			"stem": "Giacomo Meyerbeer arranged by Johann Peter Pixis - Robert le Diable No. 18 Cavatine 15 MP title page (Berlin Schlesinger 1831, Polona Mus.III.96.480)",
+			"description_en": "1831 Berlin 14.5-megapixel premiere-year piano-vocal title page of Giacomo Meyerbeer's (1791-1864) grand opera \"Robert le Diable\" (No. 18 Cavatine, arranged by Johann Peter Pixis, 1788-1874), published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 29,
+			"stem": "Giacomo Meyerbeer translated by Jan Checinski - Odpust w Ploermel Dinorah Waltz 13 MP score page (Warsaw G. Sennewald ca. 1870, Polona Mus.III.92.598)",
+			"description_en": "Ca. 1870 Warsaw 13.1-megapixel engraved Polish vocal score page of the waltz from Giacomo Meyerbeer's (1791-1864) opera \"Le Pardon de Ploërmel\" (Dinorah, translated by Jan Chęciński), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Dinorah",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
