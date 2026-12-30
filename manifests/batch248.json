@@ -1,0 +1,280 @@
+{
+	"batch": 248,
+	"summary_title": "Add Polona Batch 248 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 36-184 MP maps & celestial atlas titles (184 MP 1798 Augsburg Johann Walch Cisalpine Republic, 77 MP 1872 Cologne Eduard Heis Neuer Himmels-Atlas, 66 MP 1703 Munich Heinrich Scherer Poland-Lithuania 1699, 36 MP 1811 Paris Eustache Herisson world map), five 19th-c. Polish master prints & watercolors (62 MP 1849 Jan Feliks Piwarski tomb slab of Mikolaj Szydlowiecki, two full-color Kajetan Kielisinski medieval Krakow towers Baszta Blacharzy & Baszta Bednarzy + Renaissance ruin drawing, 1832 Antoni Oleszczynski Faust Twardowski), seven verso-stamped 1860-1889 studio portraits (Jan Mieczkowski: painter Franciszek Zmurko, actor Jan Walery Krolikowski, Wilhelm Hirschberg, Kwiecinska, unidentified woman; Awit Szubert: Marian Kulczycki, Bronislaw Krause), and seven 1802-1882 Gounod, Henryk Wieniawski, Edward Wolff, Robert Schumann, and Joseph Haydn scores.",
+	"creator_death_years": {
+		"Walch, Johann (1757-1816)": 1816,
+		"Heis, Eduard (1806-1877). Autor": 1877,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Gounod, Charles (1818-1893)": 1893,
+		"Wieniawski, Henryk (1835-1880). Kompozytor": 1880,
+		"Wolff, Edward (1816-1880)": 1880,
+		"Schumann, Robert (1810-1856)": 1856,
+		"Haydn, Joseph (1732-1809)": 1809
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Heinrich Scherer - Polonia cum Lithuania et circumvicinis provinciis 1699 66 MP map (Munich J. K. Bencard 1703, Polona ZZK 53 746 A)",
+			"description_en": "1703 Munich 66.2-megapixel Baroque copper-engraved map of the Polish-Lithuanian Commonwealth as of 1699 (\"Polonia cum Lithuania et circumvicinis provinciis : Anno 1699\") with allegorical cartouche attributed to Jesuit geographer Heinrich Scherer (1628-1704) and published by Johann Kaspar Bencard (1649-1720); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1703 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1703",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Johann Walch - Carte de la Republique Cisalpine and Venetian territories 184 MP hand-colored map (Augsburg 1798, Polona ZZK 13 228)",
+			"description_en": "1798 Augsburg 184.4-megapixel hand-colored engraved Napoleonic-era map of Northern Italy showing the Cisalpine Republic and Austrian Venetian lands after the Treaty of Campo Formio (\"Carte de la République Cisalpine\") by Johann Walch (1757-1816); National Library of Poland.",
+			"categories": [
+				"Johann Walch (engraver)",
+				"Old maps of Italy",
+				"1798 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1798"
+		},
+		{
+			"seq": 4,
+			"stem": "Eduard Heis - Atlas Coelestis Novus Neuer Himmels-Atlas 77 MP bilingual title spread (Cologne M. DuMont-Schauberg 1872, Polona ZZK 0.79)",
+			"description_en": "1872 Cologne 77.4-megapixel Latin-German bilingual title spread of German astronomer Eduard Heis's (1806-1877) landmark naked-eye star atlas \"Atlas Coelestis Novus / Neuer Himmels-Atlas\", published by M. DuMont-Schauberg; National Library of Poland.",
+			"categories": [
+				"Eduard Heis",
+				"1872 books",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 5,
+			"stem": "Eustache Herisson - Nouvel atlas portatif double-hemisphere 36 MP world map (Paris Desray 1811, Polona ZZK 0.1 157)",
+			"description_en": "1811 Paris 36.1-megapixel copper-engraved double-hemisphere world map from \"Nouvel atlas portatif contenant la géographie universelle\", drawn by Eustache Hérisson (1759-1816), engraved by C. B. Glot, and published by Desray; National Library of Poland.",
+			"categories": [
+				"Old maps of the world",
+				"1811 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1811",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Kajetan Kielisinski - Ruins of a Polish Renaissance building with parapet attic 22 MP ink drawing (1837, Polona R.128 I)",
+			"description_en": "1837 22.2-megapixel architectural ink drawing depicting the ruins of a Polish Renaissance manor or town hall with ornamental parapet attic by Kajetan Wincenty Kielisiński (1808-1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 10,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Blacharzy Tinsmiths Tower 20 MP watercolor drawing (1834-1839, Polona R.115 I)",
+			"description_en": "1834-1839 19.5-megapixel architectural watercolor drawing of the demolished medieval Tinsmiths' Tower (\"Baszta Blacharzy\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 12,
+			"stem": "Jan Feliks Piwarski - Renaissance tomb slab of Mikolaj Szydlowiecki in Szydlowiec 62 MP zincograph (1849, Polona G.50948 II)",
+			"description_en": "1849 62.2-megapixel antiquarian zincograph/etching depicting the 16th-century Renaissance effigy tomb slab of Crown Treasurer Mikołaj Szydłowiecki (1480-1532) in St. Sigismund's Church, Szydłowiec, by Jan Feliks Piwarski (1794-1859); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Saint Sigismund church in Szydłowiec",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Oleszczynski - Faust Twardowski legendary Polish nobleman engraving (1832, Polona G.13965)",
+			"description_en": "1832 copper/steel engraving of legendary Polish Renaissance sorcerer Pan Twardowski (\"Faust Twardoski d'après un ancien tableau\") in his study by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Pan Twardowski",
+				"1832 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 15,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Bednarzy Coopers Tower 22 MP watercolor drawing (1834-1839, Polona R.101 I)",
+			"description_en": "1834-1839 21.5-megapixel architectural watercolor drawing of the demolished medieval Coopers' Tower (\"Baszta Bednarzy\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 17,
+			"stem": "Awit Szubert - Autographed carte-de-visite portrait of Marian Kulczycki 10 MP albumen photograph (Krakow ca. 1885, Polona F.41410 W)",
+			"description_en": "Ca. 1885 Kraków 10.4-megapixel verso-stamped carte-de-visite albumen studio portrait of Marian Kulczycki by Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 18,
+			"stem": "Awit Szubert - Carte-de-visite portrait of Bronislaw Krause 13 MP albumen photograph (Krakow 1880-1889, Polona F.85359 W)",
+			"description_en": "1880-1889 Kraków 13.3-megapixel verso-stamped carte-de-visite albumen studio portrait of Bronisław Krause by Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1889"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of unidentified woman seated by table (Warsaw 1860-1865, Polona F.2795)",
+			"description_en": "1860-1865 Warsaw verso-stamped carte-de-visite albumen studio portrait of an unidentified woman by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1865"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Autographed carte-de-visite portrait of Polish stage actor Jan Walery Krolikowski 12 MP albumen photograph (Warsaw ca. 1880, Polona F.76396 W)",
+			"description_en": "Ca. 1880 Warsaw 12.1-megapixel verso-stamped carte-de-visite albumen studio portrait of celebrated Polish dramatic actor Jan Walery Królikowski (1820-1886) by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Jan Walery Królikowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Pani Kwiecinska standing by urn (Warsaw 1861-1863, Polona F.27437)",
+			"description_en": "1861-1863 Warsaw verso-stamped carte-de-visite albumen studio portrait of Mrs. Kwiecińska by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1861-1863"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Carte-de-visite full-length portrait of physician Wilhelm Hirschberg (Warsaw ca. 1860, Polona F.48034)",
+			"description_en": "Ca. 1860 Warsaw verso-stamped carte-de-visite albumen studio portrait of Dr. Wilhelm Hirschberg by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Polish academic painter Franciszek Zmurko (Warsaw ante 1882, Polona F.3657)",
+			"description_en": "Pre-1882 Warsaw verso-stamped carte-de-visite albumen studio portrait of Polish academic painter Franciszek Żmurko (1859-1910) by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Franciszek Żmurko",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 24,
+			"stem": "Charles Gounod - Swiat Muzykalny Hymne a Sainte Cecile 21 MP Warsaw music periodical cover (Warsaw J. Kaufmann 1872, Polona Mus.III.162.115 Cim.)",
+			"description_en": "21 August 1872 Warsaw 20.7-megapixel lithographed cover of \"Świat Muzykalny\" featuring Charles Gounod's (1818-1893) \"Hymne à Sainte Cécile\", published by Józef Kaufmann; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872-08-21"
+		},
+		{
+			"seq": 25,
+			"page_index": 1,
+			"stem": "Charles Gounod arranged by Wilhelm Troschel - Romeo i Julia Waltz Polish vocal score page (Warsaw G. Sennewald ca. 1868, Polona Mus.III.154.748)",
+			"description_en": "Ca. 1868 Warsaw vocal-score opening page of Juliet's Waltz from Charles Gounod's (1818-1893) opera \"Roméo et Juliette\" with Polish lyrics by Jan Chęciński (1826-1874) arranged by Wilhelm Troschel (1823-1887), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Roméo et Juliette",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1868"
+		},
+		{
+			"seq": 26,
+			"stem": "Charles Gounod - Romeo et Juliette Valse pour le piano 22 MP pictorial lithographed cover (Warsaw J. Kaufmann ca. 1869, Polona Mus.III.154.696)",
+			"description_en": "Ca. 1869 Warsaw 21.7-megapixel pictorial lithographed sheet music cover of \"Roméo & Juliette : valse pour le piano\" after Charles Gounod (1818-1893), lithographed by J. Müller and published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Roméo et Juliette",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1869"
+		},
+		{
+			"seq": 27,
+			"stem": "Henryk Wieniawski arranged by Jozef Wieniawski - 1re Mazurka green floral title cover (Moscow P. Jurgenson ca. 1880, Polona Mus.III.81.485)",
+			"description_en": "Ca. 1880 Moscow green floral lithographed sheet music cover of Polish virtuoso Henryk Wieniawski's (1835-1880) \"1re Mazurka\" arranged for piano by Józef Wieniawski (1837-1912), published by Pyotr Jurgenson; National Library of Poland.",
+			"categories": [
+				"Henryk Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Edward Wolff - Grand duo dramatique on Carl Maria von Weber Euryanthe blue title cover (Mainz B. Schott 1852-1859, Polona Mus.III.85.108)",
+			"description_en": "1852-1859 Mainz blue-paper engraved four-hand piano score cover of Polish pianist-composer Edward Wolff's (1816-1880) \"Grand duo dramatique sur des motifs de l'opéra Euryanthe de C. M. de Weber\", published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Edward Wolff",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 29,
+			"stem": "Robert Schumann - Aria from Piano Sonata Op. 11 Echo Muzyczne score page (Warsaw Echo Muzyczne 1882, Polona Mus.III.127.187-22 Cim.)",
+			"description_en": "1882 Warsaw piano score page of the Aria from Robert Schumann's (1810-1856) Piano Sonata No. 1, Op. 11, published in Warsaw's \"Echo Muzyczne\"; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 30,
+			"stem": "Joseph Haydn - Echo pour 4 violons et 2 violoncelles early Paris engraved title page (Paris Imbault 1802, Polona Mus.III.82.001 Cim.)",
+			"description_en": "1802 Paris 14.1-megapixel early engraved chamber-music title page of Joseph Haydn's (1732-1809) \"Écho pour 4 violons & 2 violoncelles, composé pour être exécuté en deux appartements différents\", published by Jean-Jérôme Imbault; National Library of Poland.",
+			"categories": [
+				"Joseph Haydn",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1802"
+		}
+	]
+}
