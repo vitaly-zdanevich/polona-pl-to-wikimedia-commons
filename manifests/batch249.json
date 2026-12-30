@@ -1,0 +1,284 @@
+{
+	"batch": 249,
+	"summary_title": "Add Polona Batch 249 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 139-189 MP maps (189 MP ca. 1815 Berlin Simon Schropp Wege-Karte Bl. 4, 163 MP 1812 Vienna Josef Karl Eduard Hoser Riesengebirge/Karkonosze, 140 MP 1863 Warsaw Jozef Herkner Kingdom of Poland, 139 MP 1831 Paris Perrot/Tardieu Sir Walter Scott Scotland map), seven 17th-19th c. master prints & watercolors (68 MP 1649 Jonas Suyderhoef after Jan Harmensz. Muller Henricus Goltzius — 6x upgrade over NGA; 63 MP 1751-1753 Giandomenico Tiepolo after Giambattista Tiepolo Wurzburg Marriage of Barbarossa; 56 MP 1734-1736 Bartolomeo Francesco Rastrelli Summer Garden Cascade Loggia; 34 MP 1733 Ridinger Bears; three full-color Kajetan Kielisinski medieval Krakow fortification watercolors: Baszta Kaletnikow, Brama Wislna, Brama Grodzka), six verso-stamped Walery Rzewuski Krakow portraits (Princess Marcelina Czartoryska as Podkomorzyna in Pan Tadeusz, Krakow mayor Jozef Dietl, Anna z Mycielskich Lisicka, group of seven, Stadnicki family circle), and six 1825-1875 Jozef Wieniawski, Karol Kurpinski, Halevy, Thalberg, and Hummel scores.",
+	"creator_death_years": {
+		"Hoser, Josef Karl Eduard (1770-1848) Autor": 1848,
+		"Herkner, Józef (1802-1864) Autor Wydawca": 1864,
+		"Tiepolo, Giandomenico (1727-1804). Rytownik": 1804,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Suyderhoff, Jonas (ca 1613-1686). Ryt": 1686,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Halévy, Fromental (1799-1862). Kompozytor": 1862,
+		"Thalberg, Sigismond (1812-1871). Kompozytor": 1871,
+		"Hummel, Johann Nepomuk (1778-1837)": 1837
+	},
+	"items": [
+		{
+			"seq": 5,
+			"stem": "Josef Karl Eduard Hoser - Karte des Riesen-Gebirgs 1812 revised 163 MP mountain map (Vienna 1812, Polona ZZK 8 550)",
+			"description_en": "1812 Vienna 163.1-megapixel engraved topographic relief map of the Giant Mountains (\"Karte des Riesen-Gebirgs : nach den besten Hülfsmitteln und neuesten geographischen Ortsbestimmungen\") by Josef Karl Eduard Hoser (1770-1848), engraved by Keresztély Junker (1757-1841); National Library of Poland.",
+			"categories": [
+				"Krkonoše",
+				"Old maps of Silesia",
+				"1812 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1812"
+		},
+		{
+			"seq": 6,
+			"stem": "Simon Schropp - Wege-Karte durch Deutschland Frankreich Holland die Schweitz und Ober-Italien Bl. 4 189 MP road map (Berlin ca. 1815, Polona ZZK 12 784)",
+			"description_en": "Ca. 1815 Berlin 189.3-megapixel engraved European road map (Sheet 4: North Sea, Netherlands, northwestern Germany) compiled by Karl Friedrich von Klöden (1786-1856), Wilhelm Heinrich Matthias (1763-1833), and Johann Marius Friedrich Schmidt (1776-1849), engraved by Heinrich Kliewer and published by Simon Schropp & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of the Netherlands",
+				"Old maps of Germany",
+				"1815 maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1815",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Jozef Herkner - Mappa Krolestwa Polskiego 1863 edition 140 MP map (Warsaw 1863, Polona ZZK 5 493)",
+			"description_en": "1863 Warsaw 140.0-megapixel engraved statistical and administrative map of Congress Poland (\"Mappa Królestwa Polskiego : obejmująca wszystkie miasta ze statystyką, wsi znaczniejsze, miejsca fabryczne...\") by Polish cartographer Józef Herkner (1802-1864); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1863 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 8,
+			"stem": "Aristide Michel Perrot and Pierre Antoine Tardieu - Carte d Ecosse literary map for Sir Walter Scott novels 139 MP map (Paris 1831, Polona ZZK 13 203)",
+			"description_en": "1831 Paris 139.1-megapixel hand-colored engraved literary map of Scotland pinpointing locations from Sir Walter Scott's novels (\"Carte d'Écosse indiquant les lieux cités dans les ouvrages de Sir Walter Scott\"), drawn by Aristide Michel Perrot (1793-1879) and engraved by Pierre Antoine Tardieu (1784-1869) for A.-J.-B. Defauconpret's French edition; National Library of Poland.",
+			"categories": [
+				"Old maps of Scotland",
+				"Walter Scott",
+				"1831 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1831",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Giandomenico Tiepolo after Giambattista Tiepolo - Wurzburg Residence Marriage of Barbarossa putti detail 63 MP etching (1751-1753, Polona G.56880 II)",
+			"description_en": "1751-1753 63.0-megapixel Rococo copper etching by Giandomenico Tiepolo (1727-1804) after a detail of Giambattista Tiepolo's (1696-1770) Kaisersaal fresco cycle \"The Marriage of Frederick Barbarossa\" in the Würzburg Residence; National Library of Poland.",
+			"categories": [
+				"Giovanni Domenico Tiepolo",
+				"Würzburg Residence",
+				"National Library of Poland"
+			],
+			"date_override": "1751-1753"
+		},
+		{
+			"seq": 10,
+			"stem": "Johann Elias Ridinger - Forest bears hunting scene 34 MP copper engraving (Augsburg 1733, Polona G.32544)",
+			"description_en": "1733 Augsburg 34.2-megapixel Baroque wildlife copper engraving depicting bears in a wooded ravine by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"1733 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1733"
+		},
+		{
+			"seq": 11,
+			"stem": "Bartolomeo Francesco Rastrelli - Cascata loggia nel giardino d estate Summer Garden Saint Petersburg 56 MP architectural plan (1734-1736, Polona R.5360 WAF.97)",
+			"description_en": "1734-1736 56.3-megapixel Baroque architectural watercolor plan of a cascade pavilion loggia for the Summer Garden in Saint Petersburg (\"Cascata loggia nel giardino d'estate\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Summer Garden",
+				"National Library of Poland"
+			],
+			"date_override": "1734-1736"
+		},
+		{
+			"seq": 13,
+			"stem": "Jonas Suyderhoef after Jan Harmensz. Muller - Portrait of Hendrick Goltzius 68 MP Dutch Golden Age engraving (Haarlem Pieter Soutman 1649, Polona BJ Graf.I.23736)",
+			"description_en": "1649 Haarlem 68.1-megapixel Dutch Golden Age master portrait engraving of Mannerist printmaker and painter Hendrick Goltzius (1558-1617) within an allegorical cartouche by Jonas Suyderhoef (ca. 1613-1686) after Jan Harmensz. Muller (1571-1628), published by Pieter Soutman; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jonas Suyderhoef",
+				"Hendrick Goltzius",
+				"1649 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1649"
+		},
+		{
+			"seq": 14,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Kaletnikow Pursemakers Tower watercolor drawing (1834-1839, Polona R.111 II)",
+			"description_en": "1834-1839 architectural watercolor drawing of the demolished medieval Pursemakers' Tower (\"Baszta Kaletników\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 15,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Brama Wislna Vistula Gate 18 MP watercolor drawing (1834-1839, Polona R.98 I)",
+			"description_en": "1834-1839 18.3-megapixel architectural watercolor drawing of the demolished medieval Vistula Gate (\"Brama Wiślna\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 16,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Brama Grodzka Castle Gate 21 MP watercolor drawing (1834-1839, Polona R.105 I)",
+			"description_en": "1834-1839 20.6-megapixel architectural watercolor drawing of the demolished medieval Castle Gate (\"Brama Grodzka\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 17,
+			"stem": "Walery Rzewuski - Studio group portrait of seven people in theatrical folk costume (Krakow ca. 1880, Polona F.113799)",
+			"description_en": "Ca. 1880 Kraków verso-stamped albumen studio group portrait of seven sitters in traditional Polish festive costumes by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 18,
+			"stem": "Walery Rzewuski - Princess Marcelina Czartoryska as Podkomorzyna in Adam Mickiewicz Pan Tadeusz (Krakow 1873, Polona F.72774 G)",
+			"description_en": "1873 Kraków recto-imprinted albumen theatrical studio portrait of Polish pianist and philanthropist Princess Marcelina Czartoryska née Radziwiłł (1817-1894) dressed as Podkomorzyna from Adam Mickiewicz's \"Pan Tadeusz\", photographed by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Marcelina Czartoryska",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 19,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Krakow Mayor and physician Jozef Dietl (Krakow ca. 1870, Polona F.40175)",
+			"description_en": "Ca. 1870 Kraków verso-stamped carte-de-visite albumen studio portrait of Polish physician, Jagiellonian University rector, and Mayor of Kraków Józef Dietl (1804-1878) by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Józef Dietl",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 20,
+			"stem": "Walery Rzewuski - Group carte-de-visite portrait of men from the Stadnicki circle of Radawiec Wielki (Krakow ca. 1865, Polona F.15038)",
+			"description_en": "Ca. 1865 Kraków verso-stamped horizontal carte-de-visite albumen group portrait of ten gentlemen from the Stadnicki family circle of Radawiec Wielki and Osmolice by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 21,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of elderly lady from the Stadnicki family circle (Krakow 1873, Polona F.15024)",
+			"description_en": "1873 Kraków verso-stamped and dated (6 March 1873) carte-de-visite albumen studio portrait of an elderly woman from the Stadnicki family circle by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1873-03-06"
+		},
+		{
+			"seq": 23,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Polish writer Anna Lisicka nee Mycielska (Krakow ca. 1875, Polona F.113804)",
+			"description_en": "Ca. 1875 Kraków verso-stamped carte-de-visite albumen studio portrait of Polish writer Anna Lisicka née Mycielska (1832-1916) by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Jozef Wieniawski - Valse de concert pour le piano Op. 3 22 MP title cover (Berlin and Posen Bote und Bock ca. 1870, Polona Mus.III.78.723 Cim.)",
+			"description_en": "Ca. 1870 Berlin/Poznań 22.4-megapixel lithographed sheet music cover of Polish pianist-composer Józef Wieniawski's (1837-1912) \"Valse de concert pour le piano, Op. 3\", published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Kurpinski - Polonez na dzien 11 wrzesnia 1822 engraved oblong title page (Warsaw 1825, Polona Mus.II.17.299 Cim.)",
+			"description_en": "1825 Warsaw oblong engraved title page of Karol Kurpiński's (1785-1857) \"Polonez na dzień 11 września r. 1822\"; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Kurpinski - Polonoise Marciale pour le bal a la cour 25 mai 1829 engraved title page (Warsaw Andrzej Brzezina 1829, Polona Mus.II.17.305 Cim.)",
+			"description_en": "1829 Warsaw oblong engraved title page of Karol Kurpiński's (1785-1857) \"Polonoise Marciale composée pour le bal à la cour le 25 mai 1829\", published by A. Brzezina et Comp.; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 28,
+			"stem": "Fromental Halevy - Le Guitarrero No. 9 Duo Paris vocal score title page (Paris Maurice Schlesinger ca. 1850, Polona Mus.III.91.552)",
+			"description_en": "Ca. 1850 Paris 14.0-megapixel engraved vocal-score thematic title page of Fromental Halévy's (1799-1862) opéra comique \"Le Guitarréro\" (libretto by Eugène Scribe), published by Maurice Schlesinger; National Library of Poland.",
+			"categories": [
+				"Jacques Fromental Halévy",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 29,
+			"stem": "Sigismond Thalberg - Andante pour le Pianoforte Op. 32 24 MP title page (Leipzig Breitkopf and Hartel 1839, Polona Mus.III.127.138 Cim.)",
+			"description_en": "1839 Leipzig 23.8-megapixel first-edition engraved title page of Austrian-born virtuoso pianist Sigismond Thalberg's (1812-1871) \"Andante pour le Pianoforte, Oeuv. 32\", published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Nepomuk Hummel edited by Richard Metzdorff - Quintette Op. 87 Collection Litolff 21 MP cover (Braunschweig Henry Litolff 1875, Polona Mus.III.117.358)",
+			"description_en": "1875 Braunschweig 20.8-megapixel architectural lithographed Collection Litolff cover of Johann Nepomuk Hummel's (1778-1837) Piano Quintet in E-flat minor, Op. 87, edited by Richard Metzdorff (1844-1919) and published by Henry Litolff's Verlag; National Library of Poland.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875"
+		}
+	]
+}
