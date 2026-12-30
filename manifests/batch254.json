@@ -1,0 +1,353 @@
+{
+	"batch": 254,
+	"summary_title": "Add Polona Batch 254 manifest and receipts",
+	"summary_body": "Adds 28 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): seven 1480-1588 incunabula & Renaissance prints (1477-1480 Venice Nicolas Jenson & 1490 Strasbourg Johannes Gruninger St. Antoninus Summa theologica, 1531 Krakow Maciej Szarfenberg Maciej Franconius Cicero Epitome, 1534 Lyon Sebastien Gryphius Johannes Campensis Enchiridion Psalmorum, 1552 Geneva Henri Estienne Greek-Latin Calvin Rudimenta Fidei Christianae, 1564 Venice Berardo Bongiovanni, 1588 Krakow Aleksy Rodecki Marcello Squarcialupi against Simone Simoni), seven 11-148 MP maps & atlases (148 MP 1807 Paris Mentelle & Chanlaire Northern US & Canada, 133 MP 1824 Paris Battle of Borodino, 126 MP 1834 Berlin Kurts Germany, 100 MP 1834 Paris Vivien Kingdom of Poland, 76 MP 1765 London George Rollos Silesia, 65 MP 1835 Paris Dufour Mappemonde, 1791 Augsburg Heckel/Nilson Atlas fur die Jugend frontispiece), seven Baroque/19th-c. master prints (194 MP Ottobre & 190 MP Luglio Bartolozzi after Zocchi, 74 MP 1787 Bartolozzi after Angelica Kauffmann Colouring, 21 MP 1624 Raphael Sadeler Bavaria Sancta St. Carloman, Kielisinski Bagpiper & Man in turban, Gerard Edelinck Claude Berbier du Metz), ca. 1860 Rome Fratelli D'Alessandri Leon Rzewuski carte-de-visite, and six 1720-1872 scores (1720 London Handel Suites de Pieces pour le Clavecin first edition, 1829 Mainz Rossini Guillaume Tell, 1872 Milan Ricordi Verdi Aida polychrome cover, Donizetti Matinees musicales, Meyerbeer Huguenots, Handel Alexander's Fest).",
+	"creator_death_years": {
+		"Calvin, Jean (1509-1564)": 1564,
+		"Pierozzi, Antonin (św. ; 1389-1459) Autor": 1459,
+		"Franconius, Maciej ( -około 1552)": 1552,
+		"Bongiovanni, Berardo (ok. 1512-1574)": 1574,
+		"Squarcialupi, Marcello (1538-1592)": 1592,
+		"Dufour, Auguste Henri (1798-1865) Autor": 1865,
+		"Heckel, Johann Christoph. Autor": 1798,
+		"Vivien de Saint-Martin, Louis (1802-1897)": 1897,
+		"Kurts (?-1845)": 1845,
+		"Bartolozzi, Francesco (1727-1815)": 1815,
+		"Sadeler, Raphael (1584-1632)": 1632,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Edelinck, Gérard (1640-1707)": 1707,
+		"Rossini, Gioacchino (1792-1868). Kompozytor": 1868,
+		"Donizetti, Gaetano (1797-1848). Kompozytor": 1848,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864,
+		"Verdi, Giuseppe (1813-1901) Kompozytor": 1901,
+		"Händel, Georg Friedrich (1685-1759)": 1759
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johannes Campensis - Enchiridion Psalmorum woodcut Renaissance title page (Lyon Sebastien Gryphius 1534, Polona BJ St.Dr.Cim.1376)",
+			"description_en": "1534 Lyon Renaissance woodcut-bordered title page of Dutch Christian Hebraist Johannes Campensis's (Jan van Campen, ca. 1490-1538) \"Enchiridion Psalmorum\" (paraphrase of the Psalms from the Hebrew text), printed by Sébastien Gryphius; Jagiellonian Library.",
+			"categories": [
+				"1534 books",
+				"Psalms",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1534",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "John Calvin translated by Henri Estienne - Stoicheiosis Rudimenta Fidei Christianae Greek-Latin 26 MP spread (Geneva Henri Estienne 1552, Polona 1104 I Cim)",
+			"description_en": "1552 Geneva 26.1-megapixel opening spread with Greek-Latin title page of John Calvin's (1509-1564) Geneva Catechism \"Stoicheiosis tes Christianon pisteos = Rudimenta Fidei Christianae\", translated and printed by Henri Estienne (ca. 1528-1598); Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"John Calvin",
+				"1552 books",
+				"Greek-language books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1552"
+		},
+		{
+			"seq": 3,
+			"stem": "Antoninus of Florence - Summa theologica Tabula incunabulum 17 MP leaf (Venice Nicolas Jenson 1477-1480, Polona SD Inc.F.1807)",
+			"description_en": "1477-1480 Venice 16.5-megapixel Gothic incunabulum index leaf (\"Tabula\") from St. Antoninus of Florence's (1389-1459) \"Summa theologica\", printed by Nicolas Jenson (1420-1480); National Library of Poland.",
+			"categories": [
+				"Saint Antoninus of Florence",
+				"Nicolas Jenson",
+				"1480 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1477-1480"
+		},
+		{
+			"seq": 4,
+			"stem": "Maciej Franconius - Epitome eorum ferme omnium quae rhetores ex Cicerone 10 MP title page (Krakow Maciej Szarfenberg 1531, Polona BJ St.Dr.Cim.407)",
+			"description_en": "1531 Kraków 10.2-megapixel Renaissance title page of Maciej Franconius's (d. ca. 1552) rhetorical treatise on Cicero \"Epitome eorum ferme omnium quae rhetores in orationem venire adserunt\", printed by Maciej Szarfenberg; Jagiellonian Library.",
+			"categories": [
+				"1531 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1531"
+		},
+		{
+			"seq": 5,
+			"stem": "Antoninus of Florence - Summa theologica Part III incunabulum 19 MP title page (Strasbourg Johannes Gruninger 1490, Polona SD Inc.F.1289 III)",
+			"description_en": "1490 Strasbourg 19.3-megapixel Gothic incunabulum title page of Part III (\"Tertia pars Summae domini Antonini\") of St. Antoninus of Florence's (1389-1459) \"Summa theologica\", printed by Johannes Grüninger (1455-1531); National Library of Poland.",
+			"categories": [
+				"Saint Antoninus of Florence",
+				"1490 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1490"
+		},
+		{
+			"seq": 6,
+			"stem": "Berardo Bongiovanni - Brevis summa secundae partis Summae Theologiae 14 MP title page (Venice Andrea Arrivabene 1564, Polona SD XVI.O.6375)",
+			"description_en": "1564 Venice 14.0-megapixel woodcut-bordered title page of Papal Nuncio to Poland Berardo Bongiovanni's (ca. 1512-1574) summary of Thomas Aquinas's Summa Theologiae, printed by Andrea Arrivabene; National Library of Poland.",
+			"categories": [
+				"1564 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1564"
+		},
+		{
+			"seq": 7,
+			"stem": "Marcello Squarcialupi - Simonis Simonii Lucensis polemical treatise 18 MP title page (Krakow Aleksy Rodecki 1588, Polona BJ St.Dr.Cim.5116)",
+			"description_en": "1588 Kraków 17.9-megapixel Renaissance title page of Italian physician and Unitarian exile Marcello Squarcialupi's (1538-1592) polemical work against royal physician Simone Simoni (\"Simonis Simonii Lucensis primum Romani, tum Calviniani, deinde Lutherani...\"), printed in Kraków by Aleksy Rodecki (Typis Alexii Rodecii); Jagiellonian Library.",
+			"categories": [
+				"1588 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1588"
+		},
+		{
+			"seq": 8,
+			"stem": "Auguste Henri Dufour - Le globe Mappemonde double-hemisphere 65 MP world map (Paris Jules Renouard 1835, Polona ZZK 0.280)",
+			"description_en": "1835 Paris 65.4-megapixel hand-colored engraved double-hemisphere world map (\"Mappemonde\") from Auguste Henri Dufour's (1798-1865) \"Le globe : atlas classique universel\", published by Jules Renouard; National Library of Poland.",
+			"categories": [
+				"Auguste Henri Dufour",
+				"Old maps of the world",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 9,
+			"stem": "George Rollos - A new map of the Dutchy of Silesia 76 MP English map (London Stanley Crowder 1765, Polona ZZK 22 802)",
+			"description_en": "1765 London 75.7-megapixel engraved English map \"A new map of the Dutchy of Silesia drawn from the best authorities\" by George Rollos, published by Stanley Crowder (d. 1798); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1765 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1765",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Dmitry Buturlin and J. M. Darmet - Plan de la bataille de Borodino 133 MP battle map (Paris 1824, Polona ZZK 9 626)",
+			"description_en": "1824 Paris 133.1-megapixel hand-colored engraved battle plan of the 1812 Battle of Borodino (\"Plan de la bataille de Borodino livrée le 26 Août 1812\") from Dmitry Petrovich Buturlin's (1790-1849) campaign history, engraved by J. M. Darmet and J. M. Hacq; National Library of Poland.",
+			"categories": [
+				"Battle of Borodino",
+				"Old maps of Russia",
+				"1824 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1824",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Christoph Heckel engraved by Johann Esaias Nilson - Atlas fur die Jugend 11 MP engraved frontispiece (Augsburg Conrad Heinrich Stage 1791, Polona ZZK 0.4 013)",
+			"description_en": "1791 Augsburg 11.4-megapixel allegorical frontispiece engraving of children studying globes and maps by Johann Esaias Nilson (1721-1788) for Johann Christoph Heckel's (1747-1798) \"Atlas für die Jugend\"; National Library of Poland.",
+			"categories": [
+				"Johannes Esaias Nilson",
+				"1791 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 12,
+			"stem": "Edme Mentelle and Pierre Gregoire Chanlaire - Carte de la partie septentrionale des Etats-Unis Canada Nova Scotia 148 MP map (Paris 1807, Polona ZZK 5 048)",
+			"description_en": "1807 Paris 148.2-megapixel engraved French map of the northeastern United States, Gulf of Saint Lawrence, Canada, Nova Scotia, and Newfoundland by Edme Mentelle (1730-1815) and Pierre Grégoire Chanlaire (1758-1817), engraved by Antoine François Tardieu (1757-1822); National Library of Poland.",
+			"categories": [
+				"Old maps of Canada",
+				"1807 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1807",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Louis Vivien de Saint-Martin - Carte generale du Royaume de Pologne before the Partitions 100 MP map (Paris Menard and Desenne 1834, Polona ZZK 26 513)",
+			"description_en": "1834 Paris 100.2-megapixel hand-colored engraved historical map of the Polish-Lithuanian Commonwealth prior to the Partitions (\"Carte générale du Royaume de Pologne avant son démembrement\") by Louis Vivien de Saint-Martin (1802-1897), published by Ménard & Desenne; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1834 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 14,
+			"stem": "Kurts - Karte von Deutschland und angrenzenden Landern 126 MP engraved map sheet (Berlin Georg Reimer 1834, Polona ZZK 28 592-28 595)",
+			"description_en": "1834 Berlin 126.1-megapixel detailed engraved sheet of \"Karte von Deutschland mit beträchtlichen Theilen der angrenzenden Länder\" by Kurts (d. 1845), published by Georg Ernst Reimer (1804-1885); National Library of Poland.",
+			"categories": [
+				"Old maps of Germany",
+				"1834 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 17,
+			"stem": "Francesco Bartolozzi after Angelica Kauffmann - Colouring allegorical muse 74 MP sanguine stipple engraving (London Boydell 1787, Polona G.32939 WAF.502)",
+			"description_en": "1787 London 74.2-megapixel oval sanguine stipple engraving \"Colouring\" (allegorical figure of painting with palette and brushes) by Francesco Bartolozzi (1727-1815) after Angelica Kauffmann (1741-1807), published by John and Josiah Boydell; National Library of Poland.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"Angelica Kauffmann",
+				"Allegories of painting",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 18,
+			"stem": "Francesco Bartolozzi after Giuseppe Zocchi - Ottobre autumn harvest pastoral scene 194 MP engraving (Venice Joseph Wagner ca. 1761, Polona G.54027 WAF.1620)",
+			"description_en": "Ca. 1761 Venice 193.6-megapixel large-folio copperplate engraving \"Ottobre\" (October, from the Twelve Months series) by Francesco Bartolozzi (1727-1815) after Giuseppe Zocchi (1711-1767), published by Joseph Wagner (1706-1780); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"Giuseppe Zocchi",
+				"October in art",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1761"
+		},
+		{
+			"seq": 19,
+			"stem": "Francesco Bartolozzi after Giuseppe Zocchi - Luglio summer rural river scene 190 MP engraving (Venice Joseph Wagner ca. 1761, Polona G.54024 WAF.1620)",
+			"description_en": "Ca. 1761 Venice 190.2-megapixel large-folio copperplate engraving \"Luglio\" (July, from the Twelve Months series) by Francesco Bartolozzi (1727-1815) after Giuseppe Zocchi (1711-1767), published by Joseph Wagner (1706-1780); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"Giuseppe Zocchi",
+				"July in art",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1761"
+		},
+		{
+			"seq": 20,
+			"stem": "Raphael Sadeler after Johann Matthias Kager - S. Carlomanus Martelli Filius Bavaria Sancta 21 MP engraving (Munich 1624, Polona BJ Graf.I.17506)",
+			"description_en": "1624 Munich 21.3-megapixel copperplate engraving of Saint Carloman tending sheep (\"S. Carlomanus Martelli Filius, Boiorum Dominus\") from Matthäus Rader's (1561-1634) \"Bavaria Sancta\", engraved by Raphael Sadeler (1584-1632) after Johann Matthias Kager (1575-1634); Jagiellonian Library.",
+			"categories": [
+				"Raphael Sadeler",
+				"17th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1624"
+		},
+		{
+			"seq": 21,
+			"stem": "Kajetan Kielisinski after Jan Piotr Norblin - Polish peasant bagpiper Dudziarz 19 MP etching (1838, Polona G.14867 I)",
+			"description_en": "1838 19.1-megapixel genre etching of a Polish peasant bagpiper (\"Dudziarz\") by Kajetan Kielisiński (1808-1849) after Jan Piotr Norblin (1745-1830); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Bagpipers in art",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 22,
+			"stem": "Kajetan Kielisinski after Jan Piotr Norblin - Circular medallion portrait of a man in a turban 16 MP etching (1836, Polona G.23754 I)",
+			"description_en": "1836 16.0-megapixel circular medallion etching of a man wearing a turban by Kajetan Kielisiński (1808-1849) after Jan Piotr Norblin (1745-1830); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1836 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 23,
+			"stem": "Gerard Edelinck after Jean Tortebat - Portrait of French general Claude Berbier du Metz engraving (1700, 1843 impression, Polona G.1988)",
+			"description_en": "1700 copperplate portrait engraving (1843 impression) of French artillery general Claude Berbier du Metz (1638-1690) by Gérard Edelinck (1640-1707) after Jean Tortebat (1652-1718); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Portrait engravings of men",
+				"National Library of Poland"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli D'Alessandri - Portrait of Count Leon Rzewuski 11 MP albumen carte-de-visite (Rome ca. 1860, Polona F.15175 AFF.II-6)",
+			"description_en": "Ca. 1860 Rome 10.5-megapixel albumen carte-de-visite studio portrait of Polish nobleman and publicist Count Leon Rzewuski (1808-1869) by Fratelli D'Alessandri (Antonio D'Alessandri, 1818-1893, and Paolo Francesco D'Alessandri, 1824-1889), verso-stamped in Rome; National Library of Poland.",
+			"categories": [
+				"Fratelli D'Alessandri",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Gioachino Rossini - Ouverture de l'opera Guillaume Tell piano 27 MP title page (Mainz B. Schott's Sohne 1829, Polona Mus.III.96.557 Cim.)",
+			"description_en": "1829 Mainz 27.4-megapixel first-year piano arrangement title page of Gioachino Rossini's (1792-1868) \"Ouverture de l'opéra Guillaume Tell\", published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"William Tell (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 33,
+			"stem": "Gaetano Donizetti - Matinees musicales illustrated vignette 13 MP title page (Paris E. Gerard et Cie ca. 1860, Polona Mus.III.96.134)",
+			"description_en": "Ca. 1860 Paris 12.8-megapixel illustrated lithographed title page with architectural and scenic vignettes of Gaetano Donizetti's (1797-1848) \"Matinées musicales\" (French words by Émile Deschamps, dedicated to Queen Victoria and Prince Albert), published by E. Gérard et Cie; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 34,
+			"stem": "Giacomo Meyerbeer - Hugonoci Les Huguenots Act II Polish vocal 12 MP score page (Warsaw G. Sennewald ca. 1870, Polona Mus.III.95.869)",
+			"description_en": "Ca. 1870 Warsaw 12.1-megapixel engraved Polish vocal score page of an Act II excerpt from Giacomo Meyerbeer's (1791-1864) opera \"Les Huguenots\" (\"Hugonoci\"), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Les Huguenots",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Giuseppe Verdi - Aida Opera in 4 Atti No. 6 Scena Aida polychrome Egyptian 22 MP cover (Milan Edizioni Ricordi 1872, Polona Mus.III.95.848)",
+			"description_en": "1872 Milan 22.1-megapixel polychrome Egyptian-revival lithographed cover of the early Ricordi vocal edition of Giuseppe Verdi's (1813-1901) opera \"Aida\" (libretto by Antonio Ghislanzoni, No. 6 Scena Aida); National Library of Poland.",
+			"categories": [
+				"Aida",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 36,
+			"stem": "George Frideric Handel edited by Friedrich Chrysander - G. F. Handel's Werke Alexander's Fest 14 MP title page (Leipzig Breitkopf and Hartel 1862, Polona Mus.III.98.397-12)",
+			"description_en": "1862 Leipzig 14.3-megapixel German Handel Society complete-edition title page of George Frideric Handel's (1685-1759) ode \"Alexander's Fest oder die Macht der Tonkunst\" (text by John Dryden), edited by Friedrich Chrysander (1826-1901) and published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Georg Friedrich Händel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 37,
+			"stem": "George Frideric Handel - Suites de Pieces pour le Clavecin Premier volume 18 MP engraved first-edition score page (London ca. 1720, Polona Mus.III.672)",
+			"description_en": "Ca. 1720 London 18.0-megapixel engraved first-edition harpsichord score opening page (\"Suite Premiere pour le Clavecin - Prelude\") of George Frideric Handel's (1685-1759) \"Suites de Pièces pour le Clavecin, Premier volume\", printed for the author in London; National Library of Poland.",
+			"categories": [
+				"Georg Friedrich Händel",
+				"Sheet music",
+				"1720 books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1720"
+		}
+	]
+}
