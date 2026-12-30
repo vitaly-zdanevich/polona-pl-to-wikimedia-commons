@@ -1,0 +1,357 @@
+{
+	"batch": 233,
+	"summary_title": "Add Polona Batch 233 manifest and receipts",
+	"summary_body": "Adds 30 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five landmark 1493-1625 incunabula & Renaissance prints (ca. 1493 Rome Stephan Plannck Hippocrates De natura hominis incunabulum, 1509/1511 Krakow Jan Haller Jan z Glogowa Minoris Donati coats-of-arms woodcut title page, 1515 Strasbourg Matthias Schurer Otto of Freising Chronicle full-page woodcut border, 1519 Krakow Hieronim Wietor Walenty Eck Thurzo family history, 1625 Cologne Jean Chapeauville Tractatus de necessitate et modo ministrandi sacramenta tempore pestis — zero-image embed target for en:Jean Chapeauville), seven 40-184 MP maps (184 MP 1848 Berlin Ferdinand Bohm Central Europe railway/postal map, 183 MP & 40 MP 1786 Homann Heirs Germany postal map & stagecoach cartouche, 120 MP Paris Henri Plon Punic War Mediterranean, 115 MP 1868 Paris 9th-c. ethnographic Russia, 94 MP 1847 Handtke Prussian atlas title, 68 MP 1738 Fortress of Belgrade), five Baroque/18th-c. drawings & prints (141 MP 1756 Bartolomeo Francesco Rastrelli Winter Palace Chapel Pulpit & 66 MP parquet floor designs, 1832 Antoni Oleszczynski Tomb of Wladyslaw the White in Dijon, two Daniel Chodowiecki etchings), six archival photographs (four 108-111 MP Carlo Naya Venetian masterworks: Tintoretto St. Agnes & Crucifixion, Titian Assunta, Contarini Venus; two verso-stamped Ignacy Krieger Krakow studio portraits), and seven 1827-1880 Donizetti, Herz/Auber, Bellini/Troschel, Clementi, and Antoni Katski scores.",
+	"creator_death_years": {
+		"Chapeauville, Jean (1551-1617)": 1617,
+		"Eck, Walenty (ok. 1494-1556)": 1556,
+		"Jan z Głogowa (1445-1507)": 1507,
+		"Otto (biskup Fryzyngi ; ca 1111-1158)": 1158,
+		"Handtke, Friedrich H. (1815-1879) Autor": 1879,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Herz, Henri (1803-1888)": 1888,
+		"Bellini, Vincenzo (1801-1835)": 1835,
+		"Clementi, Muzio (1752-1832)": 1832,
+		"Kątski, Antoni (1817-1899)": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jean Chapeauville - Tractatus de necessitate et modo ministrandi sacramenta tempore pestis title page (Cologne Peter Cholinus 1625, Polona Franciscan Library 7770 I)",
+			"description_en": "1625 Cologne title page of Belgian theologian and Vicar General of Liège Jean Chapeauville's (1551-1617) plague pastoral treatise \"Tractatus de necessitate et modo ministrandi sacramenta tempore pestis\", printed by Peter Cholinus; Franciscan Library.",
+			"categories": [
+				"1625 books",
+				"Latin-language books"
+			],
+			"date_override": "1625"
+		},
+		{
+			"seq": 2,
+			"stem": "Walenty Eck - De antiquissima nominis et familiae Thurzonum origine title page (Krakow Hieronim Wietor 1519, Polona BJ St.Dr.Cim.4228)",
+			"description_en": "1519 Kraków 24.1-megapixel Renaissance title page of humanist Walenty Eck's (ca. 1494-1556) treatise on the Thurzó noble family \"De antiquissima nominis & familiae Thurzonum origine\", printed in Kraków by Hieronim Wietor; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1519 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1519"
+		},
+		{
+			"seq": 3,
+			"stem": "Hippocrates translated by Andreas Brentius - De natura hominis incunabulum opening leaf (Rome Stephan Plannck ca. 1493, Polona SD Inc.Qu.54)",
+			"description_en": "Ca. 1493 Rome incunabulum opening leaf (dedication by translator Andreas Brentius to Pope Sixtus IV) of the Latin edition of Hippocrates's medical treatise \"De natura hominis\" (including the Hippocratic Oath), printed by Stephan Plannck; National Library of Poland.",
+			"categories": [
+				"Hippocrates",
+				"1493 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1493",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Jan z Glogowa - Minoris Donati de octo partibus orationis woodcut coats-of-arms title page (Krakow Jan Haller 1509-1511, Polona SD XVI.Qu.7048)",
+			"description_en": "1509-1511 Kraków 20.7-megapixel Renaissance title page with heraldic woodcuts of Poland, Lithuania, and Kraków from Polish astronomer and philosopher Jan z Głogowa's (1445-1507) Latin grammar commentary \"Minoris Donati de octo partibus orationis compendiosa interpretatio\", printed by Jan Haller; National Library of Poland.",
+			"categories": [
+				"1511 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1511"
+		},
+		{
+			"seq": 5,
+			"stem": "Otto of Freising - Rerum ab origine mundi chronicle full-page woodcut title page (Strasbourg Matthias Schurer 1515, Polona SD Z.A.101)",
+			"description_en": "March 1515 Strasbourg 18.2-megapixel first-edition Renaissance full-page architectural woodcut title border of Bishop Otto of Freising's (ca. 1111-1158) world chronicle \"Rerum ab origine mundi ad ipsius usque tempora gestarum libri octo\" with Rahewin's continuation, printed by Matthias Schürer; National Library of Poland.",
+			"categories": [
+				"Otto of Freising",
+				"1515 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1515-03"
+		},
+		{
+			"seq": 7,
+			"stem": "Homann Heirs - Neue und vollstaendige Postkarte durch ganz Deutschland 183 MP postal map (Nuremberg 1786, Polona ZZK 3 820)",
+			"description_en": "1786 Nuremberg 183.2-megapixel engraved general postal route map of Germany and neighboring lands (\"Neue und vollstaendige Postkarte durch ganz Deutschland\") by Homannsche Erben; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"1786 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1786",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Erhard Georges Schieble and Henri Plon - Carte du Bassin de la Mediterranee First Punic War 120 MP map (Paris ante 1872, Polona ZZK 829)",
+			"description_en": "Pre-1872 Paris 120.2-megapixel color-printed historical map of the Mediterranean Basin at the start of the First Punic War (\"Carte du Bassin de la Méditerranée au commencement de la 1ère guerre punique\"), engraved by Erhard Georges Schieble (1821-1880) and published by Henri Plon (1806-1872); National Library of Poland.",
+			"categories": [
+				"Old maps of the Mediterranean Sea",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Homann Heirs - Neue und vollstaendige Postkarte stagecoach dedication cartouche 40 MP sheet (Nuremberg 1786, Polona ZZK 44 115)",
+			"description_en": "1786 Nuremberg 39.5-megapixel engraved title and dedication cartouche sheet depicting a Thurn und Taxis imperial mail coach dedicated to Prince Carl Anselm von Thurn und Taxis, from Homannsche Erben's \"Neue und vollstaendige Postkarte durch ganz Deutschland\"; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"1786 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1786",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Carte ethnographique de la Russie au IXe siecle 115 MP historical map (Paris Gide Lemercier 1868, Polona ZZK 9 484)",
+			"description_en": "1868 Paris 115.2-megapixel lithographed historical ethnographic map of 9th-century Eastern Europe and Kievan Rus' (\"Carte ethnographique de la Russie et des contrées environnantes au IXe siècle\"), published by Gide and printed by Imprimerie Lemercier; National Library of Poland.",
+			"categories": [
+				"Old maps of Russia",
+				"1868 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1868",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Neu accurater Plan der Haubt Vostung Belgrad 68 MP hand-colored fortress plan (1738, Polona ZZK 4 406)",
+			"description_en": "1738 67.5-megapixel hand-colored engraved fortification plan of Belgrade at the confluence of the Sava and Danube rivers during the Austro-Turkish War (\"Neu accurater Plan der Haubt Vöstung Belgrad\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Belgrade",
+				"1738 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1738",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Ferdinand Bohm - Post-Karte von Mittel-Europa with railways 184 MP map (Berlin F. A. Herbig 1848, Polona ZZK 20 630)",
+			"description_en": "1848 Berlin 184.2-megapixel engraved postal and early railway network map of Central Europe (\"Post-Karte von Mittel-Europa mit Bezeichnung der fahrbahren Eisenbahnen\") compiled by Ferdinand Böhm (1818-1889), published by Friedrich August Herbig (1794-1849); National Library of Poland.",
+			"categories": [
+				"Old maps of Central Europe",
+				"1848 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich H. Handtke - Hand-Atlas des Preussischen Staats 94 MP atlas title page (Glogau C. Flemming 1847, Polona ZZK 0.290)",
+			"description_en": "1847 Glogau (Głogów) 93.8-megapixel lithographed title page of \"Hand-Atlas des Preussischen Staats in 36 Blättern\" by Friedrich H. Handtke (1815-1879), published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"1847 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 15,
+			"stem": "Bartolomeo Francesco Rastrelli - Chaire de la chapelle du nouveau Palais d'Hiver pulpit 141 MP architectural drawing (Saint Petersburg 1756, Polona R.5278-WAF.85)",
+			"description_en": "1755-1756 Saint Petersburg 141.2-megapixel Baroque architectural elevation drawing of the ornate sculpted pulpit and staircase for the Imperial Chapel of the new Winter Palace (\"Chaire de la chapelle du nouveau Palais de Pierre d'Hiver\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "1755-1756"
+		},
+		{
+			"seq": 16,
+			"stem": "Bartolomeo Francesco Rastrelli - Fourth Winter Palace two inlaid parquet floor designs 66 MP watercolor drawing (Saint Petersburg ante 1762, Polona R.5394)",
+			"description_en": "Pre-1762 Saint Petersburg 66.0-megapixel pen-and-watercolor architectural drawing presenting two intricate inlaid wood parquet floor designs for rooms in the Fourth Winter Palace by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1762"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski - Le tombeau de Vladislas le Blanc Saint-Benigne Dijon 11 MP engraving (Paris 1832, Polona G.14007)",
+			"description_en": "1832 Paris 11.3-megapixel steel engraving depicting the medieval funerary effigy slab of Piast Prince Władysław the White (d. 1388) in Saint-Bénigne Abbey, Dijon (\"Le tombeau de Vladislas Le Blanc conservé dans l'église de St. Bénigne à Dijon\") by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Władysław the White",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Entfuhrers Proposition de mariage du ravisseur etching (1780, Polona G.1487-Sz)",
+			"description_en": "1780 bilingual German-French literary book-illustration etching \"Heirats Antrag des Entführers = Proposition de mariage du ravisseur\" (Plate 12) by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"National Library of Poland"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Gil Blas Vol. 6 title page with vignette etching (Berlin Christian Friedrich Himburg 1779, Polona G.1305-Sz)",
+			"description_en": "1779 Berlin 24.1-megapixel title page with engraved vignette for Volume 6 of Alain-René Lesage's \"Gil Blas von Santillana\", etched by Daniel Chodowiecki (1726-1801) and published by Christian Friedrich Himburg; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Gil Blas",
+				"National Library of Poland"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 23,
+			"stem": "Carlo Naya - Jacopo Tintoretto Miracle of Saint Agnes 109 MP albumen print (Venice ante 1882, Polona F.18050-AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 108.6-megapixel large-format archival albumen photograph of Jacopo Tintoretto's altarpiece \"The Miracle of Saint Agnes\" in the Church of Madonna dell'Orto, Venice, by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Jacopo Tintoretto",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 24,
+			"stem": "Carlo Naya - Giovanni Contarini after Titian Reclining Venus 110 MP albumen print (Venice ante 1882, Polona F.18040-AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.3-megapixel large-format archival albumen photograph of Giovanni Contarini's Venetian painting of Reclining Venus after Titian by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Contarini",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 25,
+			"stem": "Carlo Naya - Titian Assumption of the Virgin Assunta Frari detail 111 MP albumen print (Venice ante 1882, Polona F.18035-AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 111.1-megapixel large-format archival albumen photograph of the central Virgin Mary detail from Titian's \"Assumption of the Virgin\" (Assunta) in Santa Maria Gloriosa dei Frari, Venice, by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Titian",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 26,
+			"stem": "Carlo Naya - Jacopo Tintoretto Crucifixion detail 108 MP albumen print (Venice ante 1882, Polona F.18052-AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 107.9-megapixel large-format archival albumen photograph of the central detail from Jacopo Tintoretto's monumental \"Crucifixion\" in the Scuola Grande di San Rocco, Venice, by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Jacopo Tintoretto",
+				"Scuola Grande di San Rocco (Venice)",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 27,
+			"stem": "Ignacy Krieger - Oval portrait of an unidentified lady cabinet photograph (Krakow 1875-1880, Polona F.72944-G)",
+			"description_en": "1875-1880 Kraków 10.7-megapixel studio oval-mounted cabinet portrait photograph of an unidentified woman in dark lace dress by Ignacy Krieger (1820-1889), imprinted I. Krieger Fotograf w Krakowie on recto and verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"National Library of Poland"
+			],
+			"date_override": "1875-1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Ignacy Krieger - Portrait of an unidentified bearded gentleman carte-de-visite photograph (Krakow ca. 1880, Polona F.52173-W)",
+			"description_en": "Ca. 1880 Kraków studio carte-de-visite portrait photograph of an unidentified mustachioed gentleman by Ignacy Krieger (1820-1889), imprinted I. Krieger w Krakowie on recto and verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Gaetano Donizetti - Lucia di Lammermoor No. 3 Cavatina Fra poco a me ricovero sheet music (Warsaw I. Klukowski ca. 1845, Polona Mus.II.20.874 Cim)",
+			"description_en": "Ca. 1845 Warsaw 28.2-megapixel oblong engraved first page of Edgardo's cavatina \"Fra poco a me ricovero\" (No. 3) from Gaetano Donizetti's \"Lucia di Lammermoor\", published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Lucia di Lammermoor",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 31,
+			"stem": "Henri Herz after Daniel Auber - Rondo brillante sur La Neige Op. 14 title page (Vienna A. Diabelli 1827-1828, Polona Mus.II.23.699 Cim)",
+			"description_en": "1827-1828 Vienna 21.5-megapixel oblong engraved title page of \"Rondo brillante pour le piano-forte sur un air favori de l'opéra La Neige\" (by Daniel Auber), Op. 14, by Henri Herz (1803-1888), published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1827-1828"
+		},
+		{
+			"seq": 32,
+			"stem": "Vincenzo Bellini arranged by Wilhelm Troschel - Norma wyjatek z tercetu sheet music (Warsaw G. Sennewald ca. 1860, Polona Mus.III.147.740)",
+			"description_en": "Ca. 1860 Warsaw 22.9-megapixel engraved first page of an excerpt from the trio in Vincenzo Bellini's opera \"Norma\" arranged for voice and piano by Wilhelm Troschel (1823-1887), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Norma (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Muzio Clementi - Sonaten fur das Pianoforte allein No. 3 ornamental title page (Offenbach J. Andre ca. 1850, Polona Mus.III.146.436)",
+			"description_en": "Ca. 1850 Offenbach am Main 29.8-megapixel rose-and-green ornamental lithographed title page of \"Sonaten für das Pianoforte allein, No. 3\" by Muzio Clementi (1752-1832), published by Johann André; National Library of Poland.",
+			"categories": [
+				"Muzio Clementi",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 34,
+			"stem": "Vincenzo Bellini - La Sonnambula No. 2 Bouquet de melodies blue floral title page (Warsaw J. Bernstein ca. 1860, Polona Mus.III.153.933)",
+			"description_en": "Ca. 1860 Warsaw 26.0-megapixel blue-ink floral lithographed title page of \"Nouvelle Série: Bouquet de mélodies pour le piano, No. 2, La Somnambula de Bellini\", published by J. Bernstein; National Library of Poland.",
+			"categories": [
+				"La sonnambula",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Vincenzo Bellini arranged by Wilhelm Troschel - Norma wyjatek z finalu aktu II sheet music (Warsaw G. Sennewald ca. 1880, Polona Mus.III.147.738)",
+			"description_en": "Ca. 1880 Warsaw 25.2-megapixel engraved first page of an excerpt from the Act II finale of Vincenzo Bellini's opera \"Norma\" arranged by Wilhelm Troschel (1823-1887), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Norma (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Antoni Katski - Ah ch'io t'amo romance sans paroles Echo Muzyczne sheet music (Warsaw 1879, Polona Mus.III.162.149 Cim)",
+			"description_en": "16 September 1879 Warsaw 11.8-megapixel engraved first page of Antoni Kątski's (1817-1899) piano piece \"Ah! ch'io t'amo: romance sans paroles\", published in Echo Muzyczne edited by Wincenty Kruziński; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1879-09-16"
+		}
+	]
+}
