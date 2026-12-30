@@ -1,0 +1,361 @@
+{
+	"batch": 234,
+	"summary_title": "Add Polona Batch 234 manifest and receipts",
+	"summary_body": "Adds 30 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six 1473-1629 incunabula & Renaissance prints (1473/1474 Chelmno Niccolo Sagundino De origine et familia Turcorum, 1489 Leipzig Moritz Brandis Opusculum de arte moriendi, 1490 Basel Fagifacetus, 1509 Venice Ovid Ars amandi, 1558 Basel Johann Oporinus Marcin Kromer De origine et rebus gestis Polonorum 2nd ed., 1629 Poznan Maciej Pstrokonski Monita Domestica), four 19-130 MP maps (130 MP 1835 Engelhardt Prussia/Kurische Nehrung sheet, 101 MP 1849 Vienna Artaria/Fried Hungary, 68 MP 1838 Oder River Sakrau plan, 1738 Paris West Africa coast), seven Baroque/18th-19th c. prints & drawings (95 MP 1839 Seweryn Oleszczynski Wilhelmina Bronikowska, 80 MP Johann Elias Ridinger hand-colored Rangifer reindeer, 58 MP 1759 Bartolomeo Francesco Rastrelli Fourth Winter Palace gallery section, four Daniel Chodowiecki etchings), four verso-stamped Jan Mieczkowski Warsaw carte-de-visite portraits (Aleksander Bronikowski, Benati in Le nozze di Figaro, Desiree Artot, Zofia Kirkor-Kiedrowska), two full-color Klosy front pages (1865 Vol. 1 No. 7 and 1867 Vol. 5 No. 127), and seven 1820-1880 Meyerbeer, Katski, and Rossini scores (including ca. 1870 Warsaw G. Sennewald Meyerbeer Na morze cover for zero-image Wave 157 pl:Gustaw Karol Sennewald).",
+	"creator_death_years": {
+		"Kromer, Marcin (1512-1589)": 1589,
+		"Pstrokoński, Maciej (około 1553-1609)": 1609,
+		"Sagundino, Niccolo (1400-1463)": 1463,
+		"Valentinus (ca 100-ca 165)": 165,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor Rysunki": 1854,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Rossini, Gioacchino (1792-1868)": 1868
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Marcin Kromer - De origine et rebus gestis Polonorum libri XXX second edition title page (Basel Johann Oporinus 1558, Polona SD XVI.F.403)",
+			"description_en": "September 1558 Basel 21.2-megapixel second-edition Renaissance title page of Polish historian and Prince-Bishop of Warmia Marcin Kromer's (1512-1589) chronicle \"De origine et rebus gestis Polonorum libri XXX\" with funeral oration for King Sigismund I, printed by Johann Oporinus (1507-1568) with preface by Francesco Robortello (1516-1567); National Library of Poland.",
+			"categories": [
+				"Martinus Cromerus",
+				"1558 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1558-09"
+		},
+		{
+			"seq": 2,
+			"stem": "Ovid with Bartolomeo Merula commentary - Libri de arte amandi et de remedio amoris woodcut title page (Venice Giovanni Tacuino 1509, Polona SD XVI.F.3165)",
+			"description_en": "19 September 1509 Venice Renaissance woodcut title page of Ovid's \"Libri de arte amandi et de remedio amoris\" with commentary by Bartolomeo Merula, printed by Giovanni Tacuino (Ioannes de Tridino); National Library of Poland.",
+			"categories": [
+				"Ovid",
+				"1509 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1509-09-19",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Maciej Pstrokonski - De recte gerendo episcopatu monita domestica title page (Poznan Marcin Starczewski 1629, Polona BJ Bien.E.I.16a)",
+			"description_en": "1629 Poznań 19.6-megapixel Baroque title page of Polish Bishop of Kuyavia and Grand Chancellor of the Crown Maciej Pstrokoński's (ca. 1553-1609) pastoral counsel \"De recte gerendo episcopatu monita domestica\", printed by Marcin Starczewski; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1629 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1629"
+		},
+		{
+			"seq": 4,
+			"stem": "Niccolo Sagundino - De origine et familia Turcorum incunabulum opening leaf (Chelmno ca. 1473-1474, Polona BJ St.Dr.Inc.195)",
+			"description_en": "Ca. 1473-1474 Chełmno 26.7-megapixel incunabulum opening leaf of Greek-Venetian humanist Niccolò Sagundino's (1400-1463) historical treatise on the Ottoman Empire \"De origine et familia Turcorum\", printed by the Printer of Pope Leo I's Sermons; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1474 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1474"
+		},
+		{
+			"seq": 5,
+			"stem": "Reinerus Alemannicus and Sebastian Brant - Fagifacetus sive De moribus et facetiis mensae incunabulum title page (Basel Michael Furter 1490, Polona BJ St.Dr.Inc.211)",
+			"description_en": "1490 Basel 25.7-megapixel incunabulum title page of the medieval Latin-German table-manners poem \"Fagifacetus, sive De moribus et facetiis mensae\" by Reinerus Alemannicus with German translation by Sebastian Brant (1458-1521), printed by Michael Furter; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1490 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1490",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Opusculum de arte moriendi incunabulum title page (Leipzig Moritz Brandis 1489, Polona BJ St.Dr.Inc.114)",
+			"description_en": "1489 Leipzig 20.2-megapixel Gothic incunabulum title page of \"Opusculum de arte moriendi\" (Ars moriendi devotional treatise), printed by Moritz Brandis; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1489 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1489"
+		},
+		{
+			"seq": 9,
+			"stem": "Franz Fried and Joseph List - Magyar-Orszag General Post- und Strassen-Karte von Ungarn und Siebenburgen 101 MP map (Vienna Artaria 1849, Polona 196-VIII)",
+			"description_en": "1849 Vienna 100.7-megapixel engraved postal and road map of the Kingdom of Hungary and Grand Principality of Transylvania (\"Magyar-Ország : General-, Post- und Strassen-Karte des Königreichs Ungarn und des Grossfürstenthums Siebenbürgen\"), drawn by Franz Fried (ca. 1790-after 1866), engraved by Joseph List (1805-1835), published by Artaria & Comp.; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"Old maps of Hungary",
+				"1849 maps"
+			],
+			"date_override": "1849",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Carte de la Coste Occidentale d Afrique from 12 N to 11 S 19 MP nautical map (Paris 1738, Polona 52-IX)",
+			"description_en": "1738 Paris 19.1-megapixel copper-engraved nautical chart of the West Coast of Africa from 12° N to 11° S latitude (\"Carte de la Coste Occidentale d'Afrique : depuis le XIIe Dégré de Latitude Septentrionale jusqu'au XIe Dégré de Latitude Méridionale\"); Voivodeship Public Library in Lublin.",
+			"categories": [
+				"Old maps of West Africa",
+				"1738 maps"
+			],
+			"date_override": "1738",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen Curonian Spit Baltic coast 130 MP sheet (Berlin Simon Schropp 1835, Polona ZZK 10 075)",
+			"description_en": "1835 Berlin 129.5-megapixel engraved topographic sheet of East Prussia and the Curonian Spit Baltic coast from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by J. C. Richter and published by Simon Schropp & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of East Prussia",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 15,
+			"stem": "Situations Plan von dem Oder Strom Vorwerk Sakrau 68 MP manuscript river map (1838, Polona ZZK 9 289)",
+			"description_en": "1838 68.2-megapixel hand-drawn hydrographic situation plan of the Oder River at Vorwerk Sakrau (\"Situations Plan von dem Oder Strom : Vorwerk Sakrau\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1838 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1838",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration 3 to Preussisch-Brandenburgische Staatsgeschichte 42 MP etching (1789, Polona G.1026 Sz.)",
+			"description_en": "1789 41.8-megapixel historical copper etching by Daniel Chodowiecki (1726-1801), Plate 3 illustrating \"Preussisch-Brandenburgische Staatsgeschichte\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1789 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 17,
+			"stem": "Johann Elias Ridinger - Rangifer Rennthier hand-colored reindeer 80 MP engraving (Augsburg ante 1767, Polona G.9277 II)",
+			"description_en": "Pre-1767 Augsburg 80.1-megapixel hand-colored natural-history copper engraving of a reindeer (\"Rangifer = Rennthier\") by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Rangifer tarandus (illustrations)",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1767"
+		},
+		{
+			"seq": 18,
+			"stem": "Bartolomeo Francesco Rastrelli - Section of gallery in Fourth Winter Palace Saint Petersburg 58 MP architectural drawing (1759, Polona R.5270 WAF.84)",
+			"description_en": "1759 58.3-megapixel Baroque architectural cross-section drawing (Plate 11°) of a state gallery in the Fourth Winter Palace in Saint Petersburg by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "1759"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg Servitoer plate 3 etching (1783, Polona G.1331 Sz.)",
+			"description_en": "1783 10.7-megapixel copper etching (Plate 3, \"Servitör\") by Daniel Chodowiecki (1726-1801) illustrating Johann Gottwerth Müller's satirical novel \"Siegfried von Lindenberg\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1783 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Der Polyhistor illustration to Christian Furchtegott Gellert Fables etching (1776, Polona G.1439 Sz.)",
+			"description_en": "1776 10.9-megapixel copper etching (\"Der Polyhistor: Zurück!...\") by Daniel Chodowiecki (1726-1801) illustrating Christian Fürchtegott Gellert's \"Fabeln und Erzählungen\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1776 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Krancken Proposition de mariage du malade plate 9 etching (1780, Polona G.1484 Sz.)",
+			"description_en": "1780 9.6-megapixel satirical copper etching (Plate 9, \"Heirats Antrag des Krancken = Proposition de mariage du malade\") by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1780 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 23,
+			"stem": "Seweryn Oleszczynski - Portrait of Wilhelmina Bronikowska 95 MP lithograph (1839, Polona G.9672 III)",
+			"description_en": "1839 95.0-megapixel portrait lithograph of Wilhelmina Bronikowska by Polish printmaker Seweryn Oleszczyński (1801-1876); National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"1839 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Aleksander Bronikowski (Warsaw 1870-1879, Polona F.48078 AFF.III-74)",
+			"description_en": "1870-1879 Warsaw verso-stamped carte-de-visite albumen studio portrait of Aleksander Bronikowski by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1879"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of opera singer Benati in Mozart Le nozze di Figaro (Warsaw 1869, Polona F.519)",
+			"description_en": "1869 Warsaw verso-stamped carte-de-visite albumen studio portrait of opera singer Benati in stage costume for W. A. Mozart's \"Le nozze di Figaro\", photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"Le nozze di Figaro",
+				"National Library of Poland"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 28,
+			"stem": "Jan Mieczkowski - Carte-de-visite stage portrait of opera soprano Desiree Artot (Warsaw ca. 1870, Polona F.620)",
+			"description_en": "Ca. 1870 Warsaw verso-stamped carte-de-visite albumen studio portrait of Belgian opera soprano Désirée Artôt (1835-1907) in stage costume, photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Désirée Artôt",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Zofia Kirkor-Kiedrowska (Warsaw 1887, Polona F.3027)",
+			"description_en": "1887 Warsaw verso-stamped carte-de-visite albumen studio portrait of Zofia Kirkor-Kiedrowska (Grabska), photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1887"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 1 No. 7 illustrated weekly front page (Warsaw S. Lewental 16 August 1865, Polona P.35004 A)",
+			"description_en": "16 August 1865 Warsaw full-color 13.9-megapixel front page of the early Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 1, No. 7, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1865 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1865-08-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 5 No. 127 illustrated weekly front page (Warsaw S. Lewental 5 December 1867, Polona P.35004 A)",
+			"description_en": "5 December 1867 Warsaw full-color 14.6-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 5, No. 127, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1867-12-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Giacomo Meyerbeer - Robert der Teufel Oper in 5 Acten score title page (Berlin A. M. Schlesinger 1831, Polona Mus.III.108.050)",
+			"description_en": "1831 Berlin 23.9-megapixel first-year German edition score title page of Giacomo Meyerbeer's (1791-1864) grand opera \"Robert der Teufel\" (libretto by Eugène Scribe, translated by Theodor Hell), published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 34,
+			"stem": "Giacomo Meyerbeer translated by Jan Checinski - Na morze Piesni obce ornamental blue title cover (Warsaw Gustaw Karol Sennewald ca. 1870, Polona Mus.III.65.538)",
+			"description_en": "Ca. 1870 Warsaw blue ornamental sheet music cover (\"Pieśni obce\") of Giacomo Meyerbeer's (1791-1864) song \"Na morze\" with Polish lyrics by Jan Chęciński (1826-1874), published by Gustaw Karol Sennewald (1832-1896) and printed in Leipzig by C. G. Röder; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Giacomo Meyerbeer arranged by Wilhelm Troschel - Prorok arioso Fides score title page (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.154.055)",
+			"description_en": "Ca. 1880 Warsaw 21.7-megapixel sheet music title page of the arioso \"Fides\" from Giacomo Meyerbeer's (1791-1864) opera \"Le Prophète\" (\"Prorok\"), arranged by Wilhelm Troschel (1823-1887) and published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Le prophète",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Antoni Katski - Picciola 5 Valses pour piano Op. 39 score title page (Paris Mme Lemoine ca. 1840, Polona Mus.II.23.709 Cim.)",
+			"description_en": "Ca. 1840 Paris 11.8-megapixel engraved title page of Polish pianist-composer Antoni Kątski's (1817-1899) \"Picciola : 5 Valses pour piano, Op. 39\", published by Mme Lemoine et Cie.; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 37,
+			"stem": "Gioachino Rossini - Cyrulik Sewilski Andante for pianoforte engraved title page (Warsaw Andrzej Brzezina 1825, Polona Mus.II.24.754 Cim.)",
+			"description_en": "1825 Warsaw 12.5-megapixel engraved sheet music title page of the Andante from Gioachino Rossini's (1792-1868) opera \"Il barbiere di Siviglia\" (\"Cyrulik Sewilski\") arranged for pianoforte, published by Andrzej Brzezina (ca. 1795-1831); National Library of Poland.",
+			"categories": [
+				"Il barbiere di Siviglia (Rossini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 38,
+			"stem": "Gioachino Rossini edited by Anton Diabelli - Drey Maersche aus der Oper Tancred 27 MP score page (Vienna A. Diabelli ca. 1820, Polona Mus.III.128.849 Cim.)",
+			"description_en": "Ca. 1820 Vienna 26.9-megapixel engraved sheet music of \"Drey Märsche aus der Oper Tancred für das Piano-Forte\" from Gioachino Rossini's (1792-1868) opera \"Tancredi\", edited and published by Anton Diabelli (1781-1858); National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Tancredi",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1820"
+		},
+		{
+			"seq": 39,
+			"stem": "Gioachino Rossini - Sroka zlodziej Kawatina Jaka radosc for fortepiano 28 MP title page (Warsaw Franciszek Klukowski 1825, Polona Mus.III.111.015 Cim.)",
+			"description_en": "1825 Warsaw 28.4-megapixel engraved sheet music title page of the cavatina \"Jaka radość\" from Gioachino Rossini's (1792-1868) opera \"La gazza ladra\" (\"Sroka złodziej\") for fortepiano, published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"La gazza ladra",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		}
+	]
+}
