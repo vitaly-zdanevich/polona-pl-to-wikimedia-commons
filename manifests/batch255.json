@@ -1,0 +1,352 @@
+{
+	"batch": 255,
+	"summary_title": "Add Polona Batch 255 manifest and receipts",
+	"summary_body": "Adds 28 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1553-1585 Renaissance prints (1553 Krakow Lazarz Andrysowic Wojciech Nowopolczyk Scopus biblicus, 1560 Dillingen Stanislaus Hosius De expresso Dei verbo, 1569 Wroclaw Kryspin Szarfenberg Erasmus De civilitate morum puerilium, 1585 Leipzig Johann Wigand De Stancarismo), seven 27-105 MP maps & plans (105 MP 1834 Paris Vivien Nouveau Royaume de Pologne, 97 MP 1783 Paris Le Clerc/Tardieu Kungur Ice Cave underground labyrinth, 87 MP 1848 Warsaw Mateusz Zdanowicz Holy Spirit Hospital grounds, 76 MP 1789 Vienna Reilly/Busching Poland, 65 MP 1851 Russian Hydrographic Dept Hogland Island northern bay, 35 MP 1787 Krakow city plan, 27 MP 1824 Vilnius Miklaszewski/Lelewel Poland), six Baroque/19th-c. master prints & drawings (192 MP Bartolozzi after Zocchi Settembre, 157 MP 1822 Zygmunt Vogel catafalque of Stanislaw Kostka Potocki, 37 MP 1791 Jan Piotr Norblin Swearing of the Constitution of 3 May 1791, three Kajetan Kielisinski after Norblin etchings including 38 MP Hetman Ivan Mazepa), four 1870-1880 albumen photographs (Mien & Sebald Krakow portrait of playwright Michal Balucki; three 43-56 MP Fratelli Alinari views of Florence Palazzo Vecchio courtyard, Lucca San Frediano mosaic, Lucca Santa Maria della Rosa Gothic window), and seven 1836-1880 Johann Strauss I, Gaetano Donizetti, and Daniel Auber scores.",
+	"creator_death_years": {
+		"Hozjusz, Stanisław (1504-1579)": 1579,
+		"Nowopolczyk, Wojciech (ca 1504-1559)": 1559,
+		"Erazm z Rotterdamu (1467-1536)": 1536,
+		"Wigand, Johann (1523-1587)": 1587,
+		"Vivien de Saint-Martin, Louis (1802-1897)": 1897,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Bartolozzi, Francesco (1727-1815)": 1815,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Norblin, Jan Piotr (1745-1830)": 1830,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Donizetti, Gaetano (1797-1848). Kompozytor": 1848,
+		"Donizetti, Gaetano (1797-1848) Kompozytor": 1848,
+		"Auber, Daniel François Esprit (1782-1871)": 1871
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanislaus Hosius - De expresso Dei verbo ad Sigismundum Augustum 10 MP title page (Dillingen Sebald Mayer 1560, Polona SD XVI.O.601)",
+			"description_en": "1560 Dillingen 9.9-megapixel Renaissance title page of Cardinal Stanislaus Hosius's (Stanisław Hozjusz, 1504-1579) Counter-Reformation treatise \"De expresso Dei verbo ad Sigismundum Augustum Poloniae Regem\", printed by Sebald Mayer; National Library of Poland.",
+			"categories": [
+				"Stanisław Hozjusz",
+				"1560 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1560"
+		},
+		{
+			"seq": 3,
+			"stem": "Wojciech Nowopolczyk - Scopus biblicus Veteris et Novi Testamenti title page (Krakow Lazarz Andrysowic 1553, Polona Scopus 1553)",
+			"description_en": "1553 Kraków Renaissance title page of Polish humanist theologian Wojciech Nowopolczyk's (Albertus Novicampianus, ca. 1504-1559) \"Scopus biblicus Veteris et Novi Testamenti\", dedicated to King John Sigismund Zápolya and printed by Łazarz Andrysowic (d. 1577); National Library of Poland.",
+			"categories": [
+				"1553 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1553"
+		},
+		{
+			"seq": 4,
+			"stem": "Erasmus of Rotterdam - De civilitate morum puerilium Gorlitz Gymnasium 10 MP title page (Wroclaw Kryspin Szarfenberg 1569, Polona BJ St.Dr.Cim.1157)",
+			"description_en": "1569 Wrocław 10.4-megapixel Renaissance schoolbook title page of Desiderius Erasmus's (1467-1536) \"De civilitate morum puerilium\" with preface by Peter Vietz (1519-1581) for the Görlitz Gymnasium, printed by Crispinus Scharffenberg; Jagiellonian Library.",
+			"categories": [
+				"Desiderius Erasmus",
+				"1569 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1569"
+		},
+		{
+			"seq": 5,
+			"stem": "Johann Wigand - De Stancarismo dogmata et argumenta treatise against Francesco Stancaro title page (Leipzig Georg Deffner 1585, Polona SD XVI.Qu.1572 adl.)",
+			"description_en": "1585 Leipzig Renaissance title page of Lutheran theologian and Bishop of Pomesania Johann Wigand's (1523-1587) polemical work \"De Stancarismo dogmata et argumenta cum solutionibus\" (against Francesco Stancaro's Christological teachings), printed by Georg Deffner for Henning Grosse; National Library of Poland.",
+			"categories": [
+				"1585 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1585"
+		},
+		{
+			"seq": 6,
+			"stem": "Mateusz Zdanowicz - Plan gruntow Szpitala Miejskiego Sw. Ducha Polkow near Warsaw 87 MP plan (Warsaw 1848, Polona ZZK 3 939)",
+			"description_en": "1848 Warsaw 87.0-megapixel engraved cadastral land plan of the Holy Spirit Municipal Hospital estate bordering Polków near Warsaw (after the 1738 survey) by Mateusz Zdanowicz; National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1848 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Jozef Miklaszewski and Teodor Waga after Joachim Lelewel - Maly atlas do historyi polskiej 27 MP map (Vilnius Jozef Zawadzki 1824, Polona ZZK 0.88)",
+			"description_en": "1824 Vilnius 27.2-megapixel engraved historical map of medieval Poland from Józef Miklaszewski's (d. 1833) and Teodor Waga's (1739-1801) \"Mały atlas do historyi polskiey\" after Joachim Lelewel (1786-1861), published by Józef Zawadzki; National Library of Poland.",
+			"categories": [
+				"Joachim Lelewel",
+				"Old maps of Poland",
+				"1824 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1824",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Louis Vivien de Saint-Martin - Carte du nouveau Royaume de Pologne 105 MP map (Paris Menard and Desenne 1834, Polona ZZK 26 512)",
+			"description_en": "1834 Paris 104.7-megapixel hand-colored engraved map of Congress Poland and neighboring Prussian and Austrian territories (\"Carte du nouveau Royaume de Pologne\") by Louis Vivien de Saint-Martin (1802-1897), published by Ménard & Desenne; National Library of Poland.",
+			"categories": [
+				"Old maps of Congress Poland",
+				"1834 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 9,
+			"stem": "Franz Johann Joseph von Reilly after Anton Friedrich Busching - General Karte von der koniglichen Republik Polen 76 MP map (Vienna 1789, Polona ZZK 2 906)",
+			"description_en": "1789 Vienna 76.4-megapixel hand-colored copperplate map of the Polish-Lithuanian Commonwealth and Prussia (\"General Karte von der königlichen Republik Polen\") published by Franz Johann Joseph von Reilly (1766-1820) after Anton Friedrich Büsching (1724-1793); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1789 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1789",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Nicolas-Gabriel Le Clerc engraved by Pierre Francois Tardieu - Plan et coupe horizontale du labyrinthe souterrain de Koungour Kungur Ice Cave 97 MP map (Paris Froulle 1783, Polona ZZK 3 778)",
+			"description_en": "1783 Paris 97.4-megapixel engraved horizontal plan and section of the Kungur Ice Cave underground labyrinth in the Urals (\"Plan et coupe horisontale du labyrinte souterrain de Koungour\") from Nicolas-Gabriel Le Clerc's (1726-1798) Russian history, engraved by Pierre François Tardieu (1711-1771) and published by Froullé; National Library of Poland.",
+			"categories": [
+				"Cave Kungurskaya",
+				"Old maps of Russia",
+				"1783 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1783",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Plan Krakowa z 1787 roku city plan of Krakow from Filip Lichocki work 35 MP map (Krakow Ignacy Grebel 1787, Polona ZZK 1 263)",
+			"description_en": "1787 Kraków 34.5-megapixel engraved historical city plan of Kraków with numbered architectural legend from Filip Lichocki's work, published by Antoni Ignacy Grebel (1741-1790); National Library of Poland.",
+			"categories": [
+				"Old maps of Kraków",
+				"1787 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1787",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Russian Hydrographic Department - Plan severnoi bukhty na ostrove Goglande Hogland Island Suurkyla Bay 65 MP nautical chart (1851, Polona ZZK 1 533)",
+			"description_en": "1851 64.6-megapixel engraved Russian Hydrographic Department nautical chart of the northern bay of Hogland Island in the Gulf of Finland (\"Plan severnoi bukhty na ostrove Goglande / Suur-Kyulla Lakht\"); National Library of Poland.",
+			"categories": [
+				"Hogland",
+				"Old nautical charts",
+				"1851 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1851",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Kajetan Kielisinski after Jan Piotr Norblin - Portrait of Cossack Hetman Ivan Mazepa 38 MP etching (1836, Polona G.3287 I)",
+			"description_en": "1836 38.3-megapixel portrait etching of Ukrainian Cossack Hetman Ivan Mazepa (1639-1709) by Kajetan Kielisiński (1808-1849) after Jan Piotr Norblin (1745-1830); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Ivan Mazepa",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 15,
+			"stem": "Kajetan Kielisinski after Jan Piotr Norblin - Character study of human heads and a sheep head 61 MP etching (1840, Polona G.23787 I)",
+			"description_en": "1840 61.2-megapixel character-study etching of three expressive human heads and a sheep head by Kajetan Kielisiński (1808-1849) after Jan Piotr Norblin (1745-1830); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1840 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 16,
+			"stem": "Kajetan Kielisinski after Jan Piotr Norblin - Peasant child in oversized clothes 22 MP etching (1836, Polona G.23747 I)",
+			"description_en": "1836 22.2-megapixel genre etching of a Polish peasant child wearing an oversized coat and tall fur cap by Kajetan Kielisiński (1808-1849) after Jan Piotr Norblin (1745-1830); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1836 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 17,
+			"stem": "Francesco Bartolozzi after Giuseppe Zocchi - Settembre autumn grape harvest pastoral scene 192 MP engraving (Venice Joseph Wagner ca. 1761, Polona G.54026 WAF.1620)",
+			"description_en": "Ca. 1761 Venice 191.8-megapixel large-folio copperplate engraving \"Settembre\" (September, from the Twelve Months series) by Francesco Bartolozzi (1727-1815) after Giuseppe Zocchi (1711-1767), published by Joseph Wagner (1706-1780); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"Giuseppe Zocchi",
+				"September in art",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1761"
+		},
+		{
+			"seq": 18,
+			"stem": "Zygmunt Vogel - Catafalque for the funeral of Stanislaw Kostka Potocki 157 MP lithograph (Warsaw Louis Rene Letronne 1822, Polona G.10934)",
+			"description_en": "1822 Warsaw 157.2-megapixel monumental lithograph by Zygmunt Vogel (1764-1826), printed at Louis René Letronne's (1790-1842) workshop, depicting the neoclassical funeral catafalque erected for Polish statesman Stanisław Kostka Potocki (1755-1821); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Stanisław Kostka Potocki (1755-1821)",
+				"Catafalques",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Piotr Norblin - Swearing of the Constitution of 3 May 1791 at the Royal Castle in Warsaw 37 MP wash drawing (1791, Polona R.4312 WAF.9)",
+			"description_en": "1791 36.5-megapixel eyewitness sepia wash drawing by Jean-Pierre Norblin de La Gourdaine (Jan Piotr Norblin, 1745-1830) depicting King Stanisław August Poniatowski and the Great Sejm swearing the Constitution of 3 May 1791 in the Senators' Chamber of the Royal Castle in Warsaw; National Library of Poland.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Constitution of 3 May 1791",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 22,
+			"stem": "Mien and Sebald - Studio portrait of Polish playwright Michal Balucki albumen photograph (Krakow ca. 1880, Polona F.3369)",
+			"description_en": "Ca. 1880 Kraków albumen studio portrait of Polish novelist and comedic playwright Michał Bałucki (1837-1901) by Juliusz Mien (1842-1905) and Józef Sebald (1853-1931), signed on mount and stamped on verso (ul. Sławkowska 31, Kraków); National Library of Poland.",
+			"categories": [
+				"Michał Bałucki",
+				"1880s photographs of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Lucca Basilica of San Frediano 13th-century facade mosaic 43 MP albumen photograph (ca. 1880, Polona F.20821 F.T.IV A)",
+			"description_en": "Ca. 1880 42.9-megapixel albumen architectural photograph by Fratelli Alinari (Ed.ne Alinari, Florence) showing the 13th-century golden Ascension mosaic on the upper facade of the Basilica of San Frediano in Lucca; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"San Frediano (Lucca)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Fratelli Alinari - Lucca Church of Santa Maria della Rosa 14th-century Gothic window 45 MP albumen photograph (ca. 1880, Polona F.20820 F.T.IV A)",
+			"description_en": "Ca. 1880 44.5-megapixel albumen architectural photograph by Fratelli Alinari (Ed.ne Alinari, Florence) showing a 14th-century Gothic trifora window of the Church of Santa Maria della Rosa in Lucca; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Santa Maria della Rosa (Lucca)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Fratelli Alinari - Florence Palazzo Vecchio Michelozzo courtyard 56 MP albumen photograph (ca. 1870, Polona F.12366 IV)",
+			"description_en": "Ca. 1870 56.3-megapixel albumen architectural photograph by Fratelli Alinari (Ed.ne Alinari, Florence) of the Renaissance inner courtyard of Palazzo Vecchio in Florence with Verrocchio's Putto with Dolphin fountain; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Palazzo Vecchio",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Johann Strauss I - Heimath-Klange Waltzes Polish piano 14 MP title page (Warsaw F. Klukowski ca. 1836, Polona BJ Muz.19861 III)",
+			"description_en": "Ca. 1836 Warsaw 13.9-megapixel calligraphic title page of Johann Strauss I's (1804-1849) waltzes \"Heimath-Klänge\" (\"Naynowsze walce pod tytułem Heimath-Klänge\"), published by F. Klukowski; Jagiellonian Library.",
+			"categories": [
+				"Johann Strauss I",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1836"
+		},
+		{
+			"seq": 30,
+			"stem": "Gaetano Donizetti - Ispirazioni viennesi blue ornamental 21 MP title page (Vienna Pietro Mechetti 1842-1843, Polona Mus.III.97.678)",
+			"description_en": "1842-1843 Vienna 20.5-megapixel blue lithographed ornamental title page of Gaetano Donizetti's (1797-1848) vocal collection \"Ispirazioni viennesi\" (Italian poems by Carlo Guaita, 1813-1846), published by Pietro Mechetti; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842-1843"
+		},
+		{
+			"seq": 31,
+			"stem": "Gaetano Donizetti - Lucrezia Borgia No. 1 Cavatina engraved 22 MP vocal score page (Warsaw Ignacy Klukowski 1843, Polona Mus.III.111.037 Cim.)",
+			"description_en": "1843 Warsaw 21.9-megapixel engraved vocal score page (No. 1 Cavatina) from Gaetano Donizetti's (1797-1848) opera \"Lucrezia Borgia\", published by Ignacy Klukowski (1804-1865); National Library of Poland.",
+			"categories": [
+				"Lucrezia Borgia (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 32,
+			"stem": "Gaetano Donizetti - Lucia di Lammermoor No. 3b Recitativo e Cavatina 14 MP title page (Berlin Schlesinger ca. 1880, Polona Mus.III.91.510)",
+			"description_en": "Ca. 1880 Berlin 13.5-megapixel title page of Gaetano Donizetti's (1797-1848) opera \"Lucia di Lammermoor\" (No. 3b Recitativo e Cavatina, libretto by Salvatore Cammarano), published by Schlesinger; National Library of Poland.",
+			"categories": [
+				"Lucia di Lammermoor",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Gaetano Donizetti - Lucrezia Borgia No. 2 Scene und Romanze 24 MP title page (Leipzig Breitkopf and Hartel 1839, Polona Mus.III.95.936)",
+			"description_en": "1839 Leipzig 23.7-megapixel ornamental title page of Gaetano Donizetti's (1797-1848) opera \"Lucrezia Borgia\" (No. 2 Scene und Romanze, libretto by Felice Romani), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Lucrezia Borgia (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 34,
+			"stem": "Daniel Francois Esprit Auber - Milosc i pustota Polish vocal score page (Warsaw 1841, Polona Mus.III.128.712 Cim.)",
+			"description_en": "1841 Warsaw engraved Polish vocal score page (\"Miłość i pustota\") set to music by Daniel François Esprit Auber (1782-1871); National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1841",
+			"page_index": 1
+		},
+		{
+			"seq": 35,
+			"stem": "Daniel Francois Esprit Auber - Wyjatki do grania z opery Niema z Portici 21 MP Polish title page (Warsaw Ignacy Klukowski 1835-1845, Polona Mus.II.17.887 Cim.)",
+			"description_en": "1835-1845 Warsaw 20.7-megapixel calligraphic title page of piano excerpts from Daniel François Esprit Auber's (1782-1871) opera \"La Muette de Portici\" (\"Niema z Portici\"), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"La muette de Portici",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1835-1845"
+		}
+	]
+}
