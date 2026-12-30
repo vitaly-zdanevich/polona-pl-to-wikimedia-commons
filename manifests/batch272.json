@@ -1,0 +1,280 @@
+{
+	"batch": 272,
+	"summary_title": "Add Polona Batch 272 manifest and receipts",
+	"summary_body": "Adds 22 curated full-resolution scans (COM:OVERCAT parent-pruned): 1523 Basel Fenestella woodcut border and 1528 Krakow Statuta Gnesnensis, six 17-131 MP maps (131 MP 1847 Utorop saltworks forestry, 125 MP 1862 Kamianets-Podilskyi estate & elevations, 94 MP 1784 Tulcea, 78 MP 1824 Vivien de Saint-Martin Poland, 62 MP 1850 Dufour Poland, 1757 Venice), 107 MP 1743 Bartolomeo Rastrelli imperial bedroom ceiling watercolor, five master prints (158 MP Burzynski, 96 MP Wladyslaw III, 57 MP Wladyslaw Wezyk, 43 MP Smuglewicz by Piwarski; 72 MP Ridinger bear), 78 MP Roberto Rive Colosseum interior albumen print, and seven Mozart, Liszt, Schubert, Johann Strauss II, and Eduard Strauss scores.",
+	"creator_death_years": {
+		"Floccus, Andreas (?-1452)": 1452,
+		"Vivien de Saint-Martin, Louis (1802-1897) Autor": 1897,
+		"Dufour, Auguste Henri (1798-1865) Autor Wydawca": 1865,
+		"Ridinger, Johann Elias (1698-1767). Rytownik": 1767,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Rive, Roberto (?-1889)": 1889,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Schubert, Franz (1797-1828) Kompozytor": 1828,
+		"Strauss, Johann (1825-1899). Kompozytor": 1899,
+		"Strauss, Eduard (1835-1916) Kompozytor": 1916
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Andreas Floccus (pseudo-Fenestella) - De magistratibus sacerdotiisque Romanorum Basel 1523 woodcut title page (Polona SD Z.A.31)",
+			"description_en": "Elaborate Renaissance woodcut-bordered title page of L. Fenestellae (Andreas Floccus, d. 1452) De magistratibus sacerdotiisque Romanorum libellus (with Pomponio Leto and Valerius Probus), printed in Basel by Valentinus Curio in May 1523. National Library of Poland (SD Z.A.31 adl.), 5.9 MP full-resolution scan.",
+			"categories": [
+				"1523 books",
+				"Latin-language books",
+				"16th-century books from Switzerland",
+				"16th-century woodcuts",
+				"Title pages"
+			],
+			"date_override": "1523-05"
+		},
+		{
+			"seq": 4,
+			"stem": "Statuta provinciae Gnesnensis antiqua et nova - Kraków 1528 woodcut title page (Polona SD XVI.Qu.1663)",
+			"description_en": "Woodcut title page of Statuta provinciae Gnesnensis antiqua et nova revisa diligenter et emendata, edited by Primate Jan Łaski (1456–1531) and printed in Kraków by Maciej Szarfenberg for Marek Szarfenberg on 7 May 1528. National Library of Poland (SD XVI.Qu.1663), 11.5 MP full-resolution scan.",
+			"categories": [
+				"1528 books",
+				"Latin-language books",
+				"16th-century books from Poland",
+				"16th-century woodcuts",
+				"Title pages",
+				"Jan Łaski"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1528-05-07",
+			"author_override": "Jan Łaski (1456–1531), printed by Maciej Szarfenberg (d. 1547)"
+		},
+		{
+			"seq": 7,
+			"stem": "Plan of part of Kamianets-Podilskyi with stone manor house architectural elevations 1862 125 MP (Polona ZZK 1 332)",
+			"description_en": "Hand-drawn colored cadastral plan and architectural elevation sheet of an estate in Kamianets-Podilskyi (Podolia), dated 1862. National Library of Poland (ZZK 1 332), 124.7 MP full-resolution scan.",
+			"categories": [
+				"1862 maps",
+				"Manuscript maps",
+				"Kamianets-Podilskyi"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1862",
+			"author_override": "Anonymous surveyor (Kamianets-Podilskyi, 1862)"
+		},
+		{
+			"seq": 9,
+			"stem": "Louis Vivien de Saint-Martin - Carte du nouveau Royaume de Pologne Paris 1824 78 MP (Polona ZZK 37 134)",
+			"description_en": "Hand-outlined copperplate map Carte du nouveau Royaume de Pologne relevant de la Russie avec les parties limitrophes, compiled by Louis Vivien de Saint-Martin (1802–1897), engraved by Giraldon-Bovinet, and published in Paris by Ménard et Desenne in 1824. National Library of Poland (ZZK 37 134), 77.6 MP full-resolution scan.",
+			"categories": [
+				"1824 maps",
+				"Old maps of Poland",
+				"Congress Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 10,
+			"stem": "Wald Karte des K.K. Saline Utorop Forstbezirkes - Carpathian forestry map Młodiatyn 1847 131 MP (Polona ZZK 2 002)",
+			"description_en": "Hand-drawn colored forestry survey Wald Karte des für den Betrieb der K.K. Saline Utorop ausgemittelten Forstbezirkes (Forestry map of the Utorop imperial saltworks in eastern Galicia / Pokuttia), drawn at Młodiatyn in 1847. National Library of Poland (ZZK 2 002), 131.3 MP full-resolution scan.",
+			"categories": [
+				"1847 maps",
+				"Manuscript maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1847",
+			"author_override": "Anonymous imperial forestry surveyor (Młodiatyn, 1847)"
+		},
+		{
+			"seq": 11,
+			"stem": "Carta Generale inserviente al teatro della Guerra presente - Venice Pietro Bassaglia 1757 title page (Polona ZZK 51 629 A)",
+			"description_en": "Title page of Sesto Prospetto del Teatro della Guerra presente fra le Potenze Alleate e S. M. Prussiana (Seven Years' War map series covering Lusatia, Silesia, and Moravia), printed in Venice by Pietro Bassaglia in 1757. National Library of Poland (ZZK 51 629 A), 17.3 MP full-resolution scan.",
+			"categories": [
+				"1757 books",
+				"Italian-language books",
+				"Seven Years' War",
+				"Title pages"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1757",
+			"author_override": "Published by Pietro Bassaglia (Venice, 1757)"
+		},
+		{
+			"seq": 13,
+			"stem": "Pierre-François Tardieu and Nicolas-Gabriel Le Clerc - Plan de l Attaque du Retranchement près de Tultschi (Tulcea) Paris 1784 94 MP (Polona ZZK 3 776)",
+			"description_en": "Engraved Russo-Turkish War military plan Plan de l'Attaque du Retranchement, du Camp, et de la Flotte des Turcs par le Général Weisman près de Tultschi (Tulcea on the Danube), engraved by Pierre-François Tardieu (1711–1771) for Nicolas-Gabriel Le Clerc's Histoire de la Russie, Paris 1784. National Library of Poland (ZZK 3 776), 93.9 MP full-resolution scan.",
+			"categories": [
+				"1784 maps",
+				"Old maps of the Danube",
+				"Russo-Turkish War (1768–1774)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1784",
+			"author_override": "Pierre-François Tardieu (1711–1771) and Nicolas-Gabriel Le Clerc (1726–1798)"
+		},
+		{
+			"seq": 14,
+			"stem": "Auguste Henri Dufour and Feliks Wrotnowski - Carte physique hydrographique et routière de la Pologne Paris 1850 62 MP (Polona ZZK 10 172)",
+			"description_en": "Map sheet from Carte physique, hydrographique et routière de la Pologne dans ses anciennes limites (covering Pomerania and the Baltic coast), by Auguste Henri Dufour (1798–1865) and Feliks Wrotnowski (1803–1871) after Wojciech Chrzanowski (1793–1861), published in Paris in 1850. National Library of Poland (ZZK 10 172), 61.8 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of the Polish-Lithuanian Commonwealth",
+				"Auguste Henri Dufour"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 15,
+			"stem": "Johann Elias Ridinger - Der Bär erschreckt (Startled bear) copperplate engraving ante 1767 72 MP (Polona G.48472-I)",
+			"description_en": "Natural history and hunting copperplate engraving Der Bär erschreckt (Startled bear in a forest clearing), engraved by Johann Elias Ridinger (1698–1767) in Augsburg before 1767. National Library of Poland (G.48472/I), 71.6 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Bears in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1767"
+		},
+		{
+			"seq": 16,
+			"stem": "Bartolomeo Francesco Rastrelli - Plafond pour la chambre à coucher de Sa Majesté Impériale ceiling watercolor 1743 107 MP (Polona R.5282-WAF.85)",
+			"description_en": "Original Russian Baroque interior ceiling design in ink and pastel watercolor Plafond pour la chambre à coucher de Sa Majesté Impériale (Ceiling design for the Empress's bedroom), by Bartolomeo Francesco Rastrelli (ca. 1700–1771), dated 1743. National Library of Poland (R.5282/WAF.85), 106.5 MP full-resolution scan.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1743"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Feliks Piwarski - Portrait of Bishop Adam Prosper Burzyński lithograph 1828 158 MP (Polona G.9685-III)",
+			"description_en": "Large-format tonal lithograph portrait of Adam Prosper Burzyński (1753–1830), Bishop of Sandomierz and Senator of the Kingdom of Poland, drawn by Jan Feliks Piwarski (1794–1859) in 1828. National Library of Poland (G.9685/III), 158.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"19th-century portrait lithographs",
+				"Roman Catholic Diocese of Sandomierz"
+			],
+			"use_artwork_template": true,
+			"date_override": "1828"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Feliks Piwarski after Franciszek Smuglewicz - Portrait of painter Franciszek Smuglewicz zincograph Warsaw 1851 43 MP (Polona G.515-Sz.6)",
+			"description_en": "Zincograph portrait of Polish-Lithuanian neoclassical painter Franciszek Smuglewicz (1745–1807) after his self-portrait, drawn by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Zincography Workshop in Warsaw, 1851. National Library of Poland (G.515/Sz.6), 43.2 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Franciszek Smuglewicz",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1851"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Feliks Piwarski after Marcello Bacciarelli - King Władysław III of Poland lithograph 1820-1823 96 MP (Polona G.10652-III)",
+			"description_en": "Lithographed portrait of King Władysław III of Poland and Hungary (1424–1444, fallen at the Battle of Varna), drawn by Jan Feliks Piwarski (1794–1859) after Marcello Bacciarelli (1731–1818) in 1820–1823. National Library of Poland (G.10652/III), 95.6 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1820–1823"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Feliks Piwarski - Portrait of writer and traveler Władysław Wężyk zincograph Warsaw 1840-1849 57 MP (Polona G.588-Sz)",
+			"description_en": "Zincograph portrait of Polish Romantic writer and Middle East traveler Władysław Wężyk (1816–1848), drawn by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Zincography Workshop in Warsaw, 1840–1849. National Library of Poland (G.588/Sz.), 56.9 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1840–1849"
+		},
+		{
+			"seq": 26,
+			"stem": "Roberto Rive - Interior of the Colosseum in Rome albumen photograph ca 1875 78 MP (Polona F.12878-IV A)",
+			"description_en": "Large-format albumen print Roma, Interno del Colosseo showing the excavated hypogeum and tiered arcades of the Flavian Amphitheatre, photographed by Roberto Rive (d. 1889) around 1875. National Library of Poland (F.12878/IV A), 77.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Roberto Rive",
+				"Colosseum",
+				"1870s photographs of Rome"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Wolfgang Amadeus Mozart arr. Joseph Huglmann - Quintuor III piano four hands Vienna ca 1810 title page (Polona Mus.II.21.532 Cim.)",
+			"description_en": "Calligraphic engraved title page of Wolfgang Amadeus Mozart's (1756–1791) Quintuor III arranged for piano four hands by Joseph Huglmann (1768–1839), published in Vienna around 1810. National Library of Poland (Mus.II.21.532 Cim.), 24.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1810s music"
+			],
+			"date_override": "ca. 1810"
+		},
+		{
+			"seq": 31,
+			"stem": "Franz Liszt after Mikhail Wielhorsky - Autrefois (Lyubila ya) Moscow Jurgenson ca 1880 score (Polona Mus.III.92.236)",
+			"description_en": "First score page of Franz Liszt's (1811–1886) piano transcription Autrefois (Любила я) of the romance by Count Mikhail Wielhorsky (1788–1856), published in Moscow by P. Jurgenson around 1880. National Library of Poland (Mus.III.92.236), 29.2 MP full-resolution scan.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Franz Liszt after Eduard Lassen - Aus der Musik zu Hebbels Nibelungen und Goethes Faust S. 496 Breslau 1878-1879 title page (Polona Mus.III.91.466)",
+			"description_en": "Title page of Franz Liszt's (1811–1886) piano transcriptions from Eduard Lassen's (1830–1904) incidental music to Hebbel's Nibelungen and Goethe's Faust (S. 496), published in Breslau by Julius Hainauer in 1878–1879. National Library of Poland (Mus.III.91.466), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Franz Liszt",
+				"1870s music"
+			],
+			"date_override": "1878–1879"
+		},
+		{
+			"seq": 33,
+			"stem": "Franz Schubert - Rondeau Notre amitié est invariable Op. 138 Hamburg Böhme ca 1860 title page (Polona Mus.III.96.244)",
+			"description_en": "Engraved title page of Franz Schubert's (1797–1828) Rondeau in D major, Op. posth. 138 (\"Notre amitié est invariable\") for piano four hands, published in Hamburg by J. A. Böhme around 1860. National Library of Poland (Mus.III.96.244), 20.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Franz Schubert",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Strauss II - Newa-Polka Warsaw Kaufmann ca 1865 title page (Polona Mus.III.162.226 Cim.)",
+			"description_en": "Series title page Danses Nouvelles pour le Piano par Jean et Joseph Strauss for Johann Strauss II's (1825–1899) Newa-Polka, published in Warsaw by Joseph Kaufmann around 1865. National Library of Poland (Mus.III.162.226 Cim.), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 35,
+			"stem": "Eduard Strauss - Mit zartem Colorit Polka-Mazur Op. 201 Hamburg Cranz 1882 illustrated title page (Polona Mus.III.72.476)",
+			"description_en": "Illustrated palette-and-brush title page of Eduard Strauss's (1835–1916) Mit zartem Colorit, Polka-Mazur Op. 201, published in Hamburg by August Cranz in 1882. National Library of Poland (Mus.III.72.476), 21.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Eduard Strauß",
+				"1880s music"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 36,
+			"stem": "Eduard Strauss after Franz von Suppé - Boccaccio-Walzer Op. 175 Hamburg Cranz 1879 title page (Polona Mus.III.94.235)",
+			"description_en": "Ornamental title page of Eduard Strauss's (1835–1916) Boccaccio-Walzer, Op. 175 on themes from Franz von Suppé's (1819–1895) operetta Boccaccio, published in Hamburg by August Cranz in 1879. National Library of Poland (Mus.III.94.235), 20.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Eduard Strauß",
+				"1870s music"
+			],
+			"date_override": "1879"
+		}
+	]
+}
