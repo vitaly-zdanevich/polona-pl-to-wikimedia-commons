@@ -1,0 +1,270 @@
+{
+	"batch": 269,
+	"summary_title": "Add Polona Batch 269 manifest and receipts",
+	"summary_body": "Adds 21 curated full-resolution scans (COM:OVERCAT parent-pruned): six 56-142 MP maps (142 MP 1870 Perthes/Petermann Franco-Prussian War to Paris, 140 MP 1803 Reichard Africa, 130 MP 1816 Ambrozewicz Mozejki estate manuscript, 127 MP 1666 hand-colored Janssonius Atlas contractus frontispiece, 94 MP 1784 Weissman Danube campaign, 56 MP 1809 Marengo campaign), eight 44-86 MP master prints & drawings (86 MP 1825 Zygmunt Vogel Gothic castle watercolor, 84 MP & 82 MP Bernhard Vogel mezzotints of Wilhelm Friedrich of Brandenburg-Ansbach & Johann Karl Loffelholz, 72 MP 1778 Brenna/Smuglewicz oval hall section, 68 MP & 57 MP Lucas Kilian Ferdinando II de Medici & Johan Baner, 48 MP Georg Friedrich Vogel Sigismund I, 44 MP Wolfgang Kilian Thomas Fairfax), and seven Hummel, Handel, Auber, and Strauss II Baron Cyganski scores.",
+	"creator_death_years": {
+		"Janssonius, Johannes (1588-1664) Autor Wydawca": 1664,
+		"Reichard, Christian Gottlieb (1758-1837). Autor": 1837,
+		"Ambrożewicz, J": 1870,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Kilian, Wolfgang (1581-1662). Rytownik": 1662,
+		"Kilian, Lucas (1579-1637) Rytownik": 1637,
+		"Kilian, Lucas (1579-1637). Rytownik": 1637,
+		"Vogel, Georg Friedrich (1797-1836)": 1836,
+		"Vogel, Zygmunt (1764-1826) Rysunki": 1826,
+		"Vogel, Bernhard (1683-1737). Ryt": 1737,
+		"Hummel, Johann Nepomuk (1778-1837) Kompozytor": 1837,
+		"Händel, Georg Friedrich (1685-1759). Kompozytor": 1759,
+		"Auber, Daniel François Esprit (1782-1871)": 1871,
+		"Strauss, Johann (1825-1899). Kompozytor": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Haupt-Karte zum Feldzuge der Reserve-Armee in Italien im Jahre 8 (1800 Marengo campaign) 1809 56 MP (Polona ZZK 19 112)",
+			"description_en": "Haupt-Karte zum Feldzuge der Reserve-Armee in Italien im Jahre 8 (Napoleon's 1800 Italian campaign across the Alps and Marengo, with chronological tables of marches and engagements), published in 1809. National Library of Poland (ZZK 19 112), 55.5 MP full-resolution scan.",
+			"categories": [
+				"1809 maps",
+				"Old maps of Italy",
+				"War of the Second Coalition"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1809",
+			"author_override": "Anonymous military cartographer (1809)"
+		},
+		{
+			"seq": 3,
+			"stem": "Johannes Janssonius - Atlas contractus Pars Posterior hand-colored frontispiece Amsterdam 1666 127 MP (Polona ZZK 0.2 552 b)",
+			"description_en": "Hand-colored and gilt-heightened engraved allegorical title page of Joannis Janssonii Atlantis Contracti Pars Posterior (compendium of the Atlas Maior by Johannes Janssonius, 1588–1664, and Henricus Hondius, 1597–1651), published in Amsterdam by the heirs of Janssonius in 1666. National Library of Poland (ZZK 0.2 552 b Adl.), 127.0 MP full-resolution scan.",
+			"categories": [
+				"1666 books",
+				"Latin-language books",
+				"Hand-colored prints",
+				"Title pages",
+				"Jan Janssonius"
+			],
+			"date_override": "1666"
+		},
+		{
+			"seq": 4,
+			"stem": "Pierre-François Tardieu and Nicolas-Gabriel Le Clerc - Plan des expéditions du Général Weissman (Danube Tulcea Isaccea) Paris 1784 94 MP (Polona ZZK 3 777)",
+			"description_en": "Engraved military plan Plan des expéditions faites par le Général Weissman de l'autre côté du Danube contre Tultschi & Isaktschi (Russo-Turkish War Danube crossings at Tulcea and Isaccea), engraved by Pierre-François Tardieu (1711–1771) for Nicolas-Gabriel Le Clerc's Histoire de la Russie, Paris 1784. National Library of Poland (ZZK 3 777), 94.2 MP full-resolution scan.",
+			"categories": [
+				"1784 maps",
+				"Old maps of the Danube",
+				"Russo-Turkish War (1768–1774)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1784",
+			"author_override": "Pierre-François Tardieu (1711–1771) and Nicolas-Gabriel Le Clerc (1726–1798)"
+		},
+		{
+			"seq": 5,
+			"stem": "August Petermann - Justus Perthes Specialkarte von der deutschen Grenze bis Paris Gotha 1870 142 MP (Polona ZZK 3 213)",
+			"description_en": "Justus Perthes' Specialkarte von der deutschen Grenze bis Paris, mit einem Plan von Paris und Umgegend (Franco-Prussian War theater map from the German border to Paris with inset fortification plan of Paris), edited by August Heinrich Petermann (1822–1878) and published in Gotha by Justus Perthes in 1870. National Library of Poland (ZZK 3 213), 141.5 MP full-resolution scan.",
+			"categories": [
+				"1870 maps",
+				"Old maps of France",
+				"Franco-Prussian War",
+				"August Heinrich Petermann"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1870",
+			"author_override": "August Heinrich Petermann (1822–1878); pub. Justus Perthes (Gotha)"
+		},
+		{
+			"seq": 7,
+			"stem": "Christian Gottlieb Reichard - Atlas des ganzen Erdkreises Africa sheet Weimar 1803 140 MP (Polona ZZK 0.396)",
+			"description_en": "Hand-outlined copperplate map of Africa from Christian Gottlieb Reichard's (1758–1837) Atlas des ganzen Erdkreises (cubical gnomonic projection), published in Weimar by Verlag des Landes-Industrie-Comptoirs in 1803. National Library of Poland (ZZK 0.396), 139.7 MP full-resolution scan.",
+			"categories": [
+				"1803 maps",
+				"Old maps of Africa",
+				"Christian Gottlieb Reichard"
+			],
+			"date_override": "1803"
+		},
+		{
+			"seq": 8,
+			"stem": "J. Ambrożewicz - Mappa folwarku Możeyki (Antonosza estate of Marshal of Trakai Romer) manuscript survey 1816 130 MP (Polona ZZK 1 431)",
+			"description_en": "Hand-drawn colored manuscript cadastral map Mappa folwarku Możeyki belonging to the Antonosza estate of Marshal of Trakai Romer (Grand Duchy of Lithuania), with decorative cartouche, compass star, and tree vignettes, surveyed by J. Ambrożewicz in 1816. National Library of Poland (ZZK 1 431), 129.6 MP full-resolution scan.",
+			"categories": [
+				"1816 maps",
+				"Manuscript maps",
+				"Old maps of Lithuania"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1816",
+			"author_override": "J. Ambrożewicz (surveyor, 1816)"
+		},
+		{
+			"seq": 9,
+			"stem": "Vincenzo Brenna and Franciszek Smuglewicz - Longitudinal section of an oval hall with two basins watercolor 1777-1778 72 MP (Polona R.5010)",
+			"description_en": "Neoclassical architectural watercolor and ink elevation showing a longitudinal section of a domed oval hall with two basins in a Roman antique villa, drawn by Vincenzo Brenna (1745–1820) and Franciszek Smuglewicz (1745–1807) in 1777–1778. National Library of Poland (R.5010), 72.4 MP full-resolution scan.",
+			"categories": [
+				"Vincenzo Brenna",
+				"Franciszek Smuglewicz",
+				"18th-century architectural drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1777–1778"
+		},
+		{
+			"seq": 10,
+			"stem": "Wolfgang Kilian - Portrait of Thomas Fairfax 3rd Lord Fairfax of Cameron copperplate engraving ante 1662 44 MP (Polona G.9534-I)",
+			"description_en": "Copperplate portrait engraving of English Parliamentary general Thomas Fairfax, 3rd Lord Fairfax of Cameron (1612–1671), engraved by Wolfgang Kilian (1581–1662) in Augsburg before 1662. National Library of Poland (G.9534/I), 44.0 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Wolfgang Kilian",
+				"Thomas Fairfax, 3rd Lord Fairfax of Cameron",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1662"
+		},
+		{
+			"seq": 11,
+			"stem": "Lucas Kilian - Portrait of Swedish Field Marshal Johan Banér copperplate engraving ante 1637 57 MP (Polona G.45668)",
+			"description_en": "Baroque copperplate portrait engraving of Swedish Thirty Years' War Field Marshal Johan Banér (1596–1641) framed by military trophies, engraved by Lucas Kilian (1579–1637) in Augsburg before 1637. National Library of Poland (G.45668/AFG.60/IV), 57.0 MP full-resolution scan.",
+			"categories": [
+				"Lucas Kilian",
+				"Johan Banér",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1637"
+		},
+		{
+			"seq": 12,
+			"stem": "Lucas Kilian - Portrait of Ferdinando II de Medici Grand Duke of Tuscany engraving 1628 68 MP (Polona G.9540-II)",
+			"description_en": "Copperplate portrait engraving of Ferdinando II de' Medici, Grand Duke of Tuscany (1610–1670) at age eighteen, engraved by Lucas Kilian (1579–1637) in Augsburg in 1628. National Library of Poland (G.9540/II), 67.6 MP full-resolution scan.",
+			"categories": [
+				"Lucas Kilian",
+				"Ferdinando II, Grand Duke of Tuscany",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "1628"
+		},
+		{
+			"seq": 13,
+			"stem": "Georg Friedrich Vogel - King Sigismund I painting above the Sigismund Chapel in Wawel Cathedral engraving 1835 48 MP (Polona G.7056-I)",
+			"description_en": "Copperplate engraving depicting the full-length portrait of King Sigismund I the Old surrounded by royal and provincial coats of arms above the Jagiellonian (Sigismund) Chapel in Wawel Cathedral, engraved by Georg Friedrich Vogel (1797–1836) in 1835. National Library of Poland (G.7056/I), 48.0 MP full-resolution scan.",
+			"categories": [
+				"Sigismund I of Poland",
+				"Wawel Cathedral",
+				"19th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1835"
+		},
+		{
+			"seq": 14,
+			"stem": "Zygmunt Vogel - Gothic castle architectural fantasy sepia wash and watercolor drawing 1825 86 MP (Polona R.58-Sz)",
+			"description_en": "Romantic sepia wash and watercolor architectural capriccio depicting a sprawling Gothic castle complex across a wooded plain with figures, painted by Zygmunt Vogel (1764–1826) in 1825. National Library of Poland (R.58/Sz.), 86.0 MP full-resolution scan.",
+			"categories": [
+				"Zygmunt Vogel",
+				"19th-century watercolor paintings",
+				"Castles in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "1825"
+		},
+		{
+			"seq": 15,
+			"stem": "Bernhard Vogel after Johann Kupetzky and Johann Gottfried Hopfer - Wilhelm Friedrich Margrave of Brandenburg-Ansbach mezzotint ante 1737 84 MP (Polona BJ Graf. I. 23449)",
+			"description_en": "Mezzotint portrait of Wilhelm Friedrich, Margrave of Brandenburg-Ansbach (1686–1723) in armor holding a baton, engraved by Bernhard Vogel (1683–1737) in Augsburg after Johann Kupetzky (1666–1740) and Johann Gottfried Hopfer (1690–1740). Jagiellonian Library (BJ Graf. I. 23449), 84.4 MP full-resolution scan.",
+			"categories": [
+				"Bernhard Vogel",
+				"Margraves of Brandenburg-Ansbach",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1701–1737"
+		},
+		{
+			"seq": 16,
+			"stem": "Bernhard Vogel after Georg Blendinger - Portrait of Nuremberg patrician Johann Karl Löffelholz von Kolberg mezzotint ca 1714 82 MP (Polona BJ Graf. I. 23484)",
+			"description_en": "Mezzotint portrait of Nuremberg senator and patrician Johann Karl Löffelholz von Kolberg (1673–1756) framed by drapery and coat of arms, engraved by Bernhard Vogel (1683–1737) after Georg Blendinger (1667–1741) in Augsburg around 1714. Jagiellonian Library (BJ Graf. I. 23484), 81.6 MP full-resolution scan.",
+			"categories": [
+				"Bernhard Vogel",
+				"18th-century portrait prints",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1714"
+		},
+		{
+			"seq": 17,
+			"stem": "Johann Nepomuk Hummel - Piano Concerto in A minor Op. 85 Berlin Bote & Bock ante 1873 title page (Polona Mus.III.88.270)",
+			"description_en": "Illustrated floral title page of Collection des Oeuvres Classiques featuring Johann Nepomuk Hummel's (1778–1837) Piano Concerto in A minor, Op. 85, published in Berlin by Ed. Bote & G. Bock before 1873. National Library of Poland (Mus.III.88.270), 20.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Nepomuk Hummel",
+				"1870s music"
+			],
+			"date_override": "ante 1873"
+		},
+		{
+			"seq": 18,
+			"stem": "George Frideric Handel ed. Rudolf Strobl - Courante piano score Warsaw 1882 title page (Polona Mus.III.91.728)",
+			"description_en": "Title page of Répertoire des Pièces Classiques et Modernes pour Piano edited by Warsaw Conservatory professor Rudolf Strobl (1831–1915), featuring George Frideric Handel's (1685–1759) Courante, published in Warsaw by L. Polak in 1882. National Library of Poland (Mus.III.91.728), 12.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Georg Friedrich Händel",
+				"1880s music"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 19,
+			"stem": "George Frideric Handel ed. Johann Otto Heinrich Schaum - G. F. Haendel s Werke Berlin 1824-1825 title page (Polona Mus.II.23.687 Cim.)",
+			"description_en": "Engraved title page of G. F. Haendel's Werke in vollständiger Original-Partitur, edited with German text by Johann Otto Heinrich Schaum (1763–1834) and dedicated to King Frederick William III of Prussia, published in Berlin by E. H. G. Christiani in 1824–1825. National Library of Poland (Mus.II.23.687 Cim.), 25.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Georg Friedrich Händel",
+				"1820s music"
+			],
+			"date_override": "1824–1825"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Auber - La muette de Portici (Niema z Portici) Arya Elwiry Warsaw Sennewald 1840 title page (Polona Mus.III.111.028 Cim.)",
+			"description_en": "Engraved title page of Arya Elwiry (Powabie dostojeństwa) from Daniel François Esprit Auber's (1782–1871) grand opera La muette de Portici (Polish: Niema z Portici), published in Warsaw by Gustaw Sennewald in 1840. National Library of Poland (Mus.III.111.028 Cim.), 20.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"La muette de Portici",
+				"1840s music"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Auber arr. Tomasz Napoleon Nidecki - Le cheval de bronze (Koń spiżowy) No. 2 Warsaw 1839 title page (Polona Mus.III.127.962 Cim.)",
+			"description_en": "Engraved title page of Ulubione śpiewy z opery Koń spiżowy (Le cheval de bronze), No. 2, music by Daniel Auber (1782–1871) arranged for voice and piano by Tomasz Napoleon Nidecki (1807–1852), published in Warsaw by Gustaw Sennewald in 1839. National Library of Poland (Mus.III.127.962 Cim.), 29.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Daniel-François-Esprit Auber",
+				"1830s music"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Auber - Le domino noir No. 7 Couplets Mainz Schott 1837-1838 title page (Polona Mus.III.98.576 Cim.)",
+			"description_en": "Engraved title page of Daniel Auber's (1782–1871) opéra comique Le domino noir, No. 7 Couplets, published in Mainz by B. Schott's Söhne in 1837–1838. National Library of Poland (Mus.III.98.576 Cim.), 32.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Le domino noir"
+			],
+			"date_override": "1837–1838"
+		},
+		{
+			"seq": 23,
+			"stem": "Johann Strauss II - Der Zigeunerbaron (Baron Cygański) Potpourri Echo Muzyczne Warsaw 1885 score (Polona Mus.III.85.610)",
+			"description_en": "First page of Potpourri from Johann Strauss II's (1825–1899) operetta Der Zigeunerbaron (Polish: Baron Cygański), published as a musical supplement to Echo Muzyczne, Teatralne i Artystyczne in Warsaw in 1885. National Library of Poland (Mus.III.85.610), 31.0 MP full-resolution scan.",
+			"categories": [
+				"Der Zigeunerbaron"
+			],
+			"date_override": "1885"
+		}
+	]
+}
