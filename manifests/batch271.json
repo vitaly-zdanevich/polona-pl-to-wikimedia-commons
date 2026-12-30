@@ -1,0 +1,381 @@
+{
+	"batch": 271,
+	"summary_title": "Add Polona Batch 271 manifest and receipts",
+	"summary_body": "Adds 30 curated full-resolution scans (COM:OVERCAT parent-pruned): 1511 Krakow Ungler hand-rubricated Cleofilo woodcut, 1597 Konigsberg Artomedes, 1675 Krakow Gutowski, six 14-184 MP maps (184 MP 1796 Wilkinson Bay of Gibraltar, 179 MP 1792 Schanz Sandomierz/Plawo colony, 148 MP 1868 Rzeszow Olchowa, 136 MP 1782 Beaurain Alsace/Lorraine, 114 MP 1830 Barcelona Reino de Polonia, 1700 Sanson), 176 MP 1748 Bartolomeo Rastrelli Tsarskoye Selo Hermitage elevation watercolor, seven 17th-18th c. Kilian & Norblin master prints (Spener, Besold, John Frederick of Wurttemberg, Trauttmannsdorff, Khiesel), three 78-82 MP Giacomo Brogi & Roberto Rive Rome/Florence albumen prints, three Klosy front pages (1867 No. 91 Jan Matejko, 1886 No. 1075, 1888 No. 1206), and seven Hummel, Auber, Wieniawski, Liszt, and Dobrzynski scores.",
+	"creator_death_years": {
+		"Artomedes, Sebastian (1544-1602)": 1602,
+		"Cleofilo, Francesco Ottavio (1447-1490)": 1490,
+		"Gutowski, Walerian ( -1693)": 1693,
+		"Schanz, Christian August": 1850,
+		"Sanson, Nicolas (1600-1667) Autor": 1667,
+		"Beaurain, Jean (1696-1771)": 1771,
+		"Kilian, Wolfgang (1581-1662) Rytownik": 1662,
+		"Kilian, Wolfgang (1581-1662). Rytownik": 1662,
+		"Kilian, Lucas (1579-1637). Rytownik": 1637,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Norblin, Jan Piotr (1745-1830). Rytownik": 1830,
+		"Kilian, Bartholomäus (1630-1696). Ryt": 1696,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Rive, Roberto (?-1889)": 1889,
+		"Hummel, Johann Nepomuk (1778-1837). Kompozytor": 1837,
+		"Auber, Daniel François Esprit (1782-1871) Kompozytor": 1871,
+		"Wieniawski, Józef (1837-1912). Kompozytor": 1912,
+		"Hummel, Johann Nepomuk (1778-1837) Kompozytor": 1837,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Sebastian Artomedes - Micarum sacrarum modiolus Königsberg 1597 title page (Polona SD XVI.O.6072)",
+			"description_en": "Title page of Micarum sacrarum modiolus et Relliquiarum Artomedaearum libellus by Königsberg Lutheran theologian and poet Sebastian Artomedes (1544–1602), printed in Königsberg by Georg Osterberger in 1597. National Library of Poland (SD XVI.O.6072 adl.), 4.2 MP full-resolution scan.",
+			"categories": [
+				"1597 books",
+				"Latin-language books",
+				"16th-century books from Germany",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1597"
+		},
+		{
+			"seq": 2,
+			"stem": "Francesco Ottavio Cleofilo - De poetarum coetu libellus Kraków 1511 Ungler hand-rubricated woodcut title page 26 MP (Polona SD XVI.Qu.920)",
+			"description_en": "Hand-rubricated Renaissance woodcut title page of Italian humanist Francesco Ottavio Cleofilo's (1447–1490) De poetarum coetu libellus (with verses by Wawrzyniec Korwin, Rudolf Agricola the Younger, and Walenty Eck), printed in Kraków by Florian Ungler on 15 February 1511. National Library of Poland (SD XVI.Qu.920 adl.), 25.7 MP full-resolution scan.",
+			"categories": [
+				"1511 books",
+				"Latin-language books",
+				"16th-century books from Poland",
+				"16th-century woodcuts",
+				"Title pages"
+			],
+			"date_override": "1511-02-15"
+		},
+		{
+			"seq": 3,
+			"stem": "Walerian Gutowski - Panegiryczne niektóre dyskursy duchowne i różne insze kazania Kraków 1675 title page (Polona 7705 I)",
+			"description_en": "Title page of Panegiryczne niektóre dyskursy duchowne i różne insze kazania by Polish Franciscan royal preacher Walerian Gutowski (1629–1693), printed in Kraków by the heirs of Krzysztof Schedel in 1675. Franciscan Order collection (7705 I), 26.7 MP full-resolution scan.",
+			"categories": [
+				"1675 books",
+				"Polish-language books",
+				"Title pages"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 4,
+			"stem": "Christian August Schanz - Plan of the German colony at Pławo (Sandomierz estate) Nisko 1792 179 MP (Polona ZZK 2 033)",
+			"description_en": "Hand-drawn colored cadastral survey Plan von dem in der K.K. Kammeral Herrschaft Sendomir in den Tuszower Schlüssel bey Plawo angelegten Deutschen Colonie-Dorf (Pławo German settlement in the Sandomierz crown estate), drawn by Christian August Schanz in Nisko, 1792. National Library of Poland (ZZK 2 033), 179.3 MP full-resolution scan.",
+			"categories": [
+				"1792 maps",
+				"Manuscript maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1792",
+			"author_override": "Christian August Schanz (surveyor, Nisko, 1792)"
+		},
+		{
+			"seq": 5,
+			"stem": "Nicolas Sanson - Atlas portatif et nouveau du voyageur pour les dix-sept Provinces des Pays-Bas Amsterdam ca 1700 title page (Polona ZZK 0.375)",
+			"description_en": "Red-and-black printed title page of Nicolas Sanson's (1600–1667) Atlas portatif et nouveau du voyageur pour les dix-sept Provinces des Pays-Bas, published in Amsterdam by Pierre Mortier (1661–1712) around 1700. National Library of Poland (ZZK 0.375), 13.9 MP full-resolution scan.",
+			"categories": [
+				"1700 books",
+				"French-language books",
+				"Nicolas Sanson",
+				"Title pages"
+			],
+			"date_override": "ca. 1700"
+		},
+		{
+			"seq": 7,
+			"stem": "Situations-Plan des Olchowa vulgo Księżymost-Baches - Rzeszów hand-colored hydrographic plan 1868 148 MP (Polona ZZK 1 963)",
+			"description_en": "Hand-drawn colored hydrographic engineering map Situations-Plan des Olchowa vulgo Księżymost-Baches bei Księżymost (Rzeszów district, Galicia), surveyed in 1868. National Library of Poland (ZZK 1 963), 147.6 MP full-resolution scan.",
+			"categories": [
+				"1868 maps",
+				"Manuscript maps",
+				"Old maps of Galicia (Central Europe)",
+				"Rzeszów"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868",
+			"author_override": "Anonymous Galician hydrographic surveyor (Rzeszów, 1868)"
+		},
+		{
+			"seq": 8,
+			"stem": "Robert Wilkinson - The Bay of Gibraltar with plan of the town rock and fortifications London ca 1796 184 MP (Polona ZZK 23 720)",
+			"description_en": "Hand-colored nautical and fortification chart The Bay of Gibraltar with a plan of the town, rock, and fortifications, published in London by Robert Wilkinson (d. ca. 1825) around 1796 after Jorge Próspero de Verboom (1665–1744). National Library of Poland (ZZK 23 720), 184.0 MP full-resolution scan.",
+			"categories": [
+				"1790s maps",
+				"Old maps of Gibraltar"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1796",
+			"author_override": "Published by Robert Wilkinson (d. ca. 1825) after Jorge Próspero de Verboom (1665–1744)"
+		},
+		{
+			"seq": 9,
+			"stem": "Jean de Beaurain - Carte d une partie de la Lorraine de l Alsace et de la Franche-Comté Paris 1782 136 MP (Polona ZZK 159)",
+			"description_en": "Military theater map Carte d'une partie de la Lorraine, de l'Alsace et de la Franche-Comté by royal geographer Jean de Beaurain (1696–1771) and Philippe-Henri de Grimoard (1753–1815), published in Paris in 1782. National Library of Poland (ZZK 159), 135.6 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of Alsace",
+				"Old maps of Lorraine"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 11,
+			"stem": "Ramon Alabern i Casas - Reino de Polonia Spanish map of Congress Poland Barcelona ca 1830 114 MP (Polona ZZK 14 728)",
+			"description_en": "Hand-outlined Spanish copperplate map Reino de Polonia, o sea la parte unida a la Rusia por el repartimiento de 1795 (Congress Kingdom of Poland), engraved by Ramon Alabern i Casas (1811–1888) in Barcelona around 1830. National Library of Poland (ZZK 14 728), 113.9 MP full-resolution scan.",
+			"categories": [
+				"1830 maps",
+				"Old maps of Poland",
+				"Congress Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1830",
+			"author_override": "Engraved by Ramon Alabern i Casas (1811–1888, Barcelona)"
+		},
+		{
+			"seq": 12,
+			"stem": "Wolfgang Kilian - Portrait of Siegmund Friedrich von Trauttmannsdorff copperplate engraving ante 1662 72 MP (Polona G.45659)",
+			"description_en": "Baroque copperplate portrait engraving of Styrian nobleman Siegmund Friedrich von Trauttmannsdorff (1571–1631), engraved by Wolfgang Kilian (1581–1662) in Augsburg before 1662. National Library of Poland (G.45659/AFG.60/IV), 71.9 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Wolfgang Kilian",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1662"
+		},
+		{
+			"seq": 13,
+			"stem": "Wolfgang Kilian - Portrait of jurist Christoph Besold copperplate engraving 1638-1662 76 MP (Polona G.30170-WAF.138)",
+			"description_en": "Copperplate portrait engraving of German jurist and political philosopher Christoph Besold (1577–1638), engraved by Wolfgang Kilian (1581–1662) between 1638 and 1662. National Library of Poland (G.30170/WAF.138), 76.2 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Wolfgang Kilian",
+				"Christoph Besold",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "1638–1662"
+		},
+		{
+			"seq": 14,
+			"stem": "Lucas Kilian - Portrait of John Frederick Duke of Württemberg copperplate engraving ante 1637 74 MP (Polona G.25502-II)",
+			"description_en": "Copperplate portrait engraving of John Frederick, Duke of Württemberg (1582–1628), engraved by Lucas Kilian (1579–1637) in Augsburg before 1637. National Library of Poland (G.25502/II), 73.6 MP full-resolution scan.",
+			"categories": [
+				"Lucas Kilian",
+				"John Frederick, Duke of Württemberg",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1637"
+		},
+		{
+			"seq": 15,
+			"stem": "Bartolomeo Francesco Rastrelli - Façade du Grand Hermitage à Tsarskoye Selo watercolor elevation 1748 176 MP (Polona R.5311-WAF.89)",
+			"description_en": "Original Russian Baroque architectural elevation drawing in ink and watercolor Façade du Grand Hermitage qui a été bâti dans le vieux jardin de Tsarskoye Selo (Hermitage Pavilion in Catherine Park, Tsarskoye Selo), by imperial court architect Bartolomeo Francesco Rastrelli (ca. 1700–1771), dated 1748. National Library of Poland (R.5311/WAF.89), 176.0 MP full-resolution scan.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Catherine Park",
+				"18th-century architectural drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1748"
+		},
+		{
+			"seq": 16,
+			"stem": "Jean-Pierre Norblin de la Gourdaine - Portrait of a Polish nobleman in a fur cap etching 1778 18 MP (Polona G.61566-I)",
+			"description_en": "Rembrandt-inspired etching depicting a bearded Polish nobleman in a fur kołpak cap in profile, etched by Jean-Pierre Norblin de la Gourdaine (1745–1830) in 1778. National Library of Poland (G.61566/I), 17.5 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1778"
+		},
+		{
+			"seq": 17,
+			"stem": "Lucas Kilian - Portrait of Sophia Margareta Princess of Anhalt-Bernburg copperplate engraving 1628 51 MP (Polona G.25769-I)",
+			"description_en": "Copperplate portrait engraving of Princess Sophia Margareta (1615–1673), engraved by Lucas Kilian (1579–1637) in Augsburg in 1628. National Library of Poland (G.25769/I), 50.8 MP full-resolution scan.",
+			"categories": [
+				"Lucas Kilian",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "1628"
+		},
+		{
+			"seq": 18,
+			"stem": "Wolfgang Kilian - Portrait of Hans Jakob Khiesel von Kaltenbrunn copperplate engraving ante 1662 69 MP (Polona G.45549)",
+			"description_en": "Copperplate portrait engraving of Imperial count and Styrian statesman Hans Jakob Khiesel von Kaltenbrunn (1565–1638), engraved by Wolfgang Kilian (1581–1662) before 1662. National Library of Poland (G.45549/AFG.60/IV), 68.5 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Wolfgang Kilian",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1662"
+		},
+		{
+			"seq": 19,
+			"stem": "Bartholomäus Kilian after Johann Georg Wagner - Portrait of theologian Philipp Jacob Spener engraving 1683 60 MP (Polona BJ Graf. I. 23463)",
+			"description_en": "Baroque copperplate portrait engraving of Lutheran theologian and founder of Pietism Philipp Jacob Spener (1635–1705), engraved by Bartholomäus Kilian (1630–1696) after Johann Georg Wagner (1642–1686) in 1683. Jagiellonian Library (BJ Graf. I. 23463), 59.8 MP full-resolution scan.",
+			"categories": [
+				"Bartholomäus Kilian",
+				"Philipp Jacob Spener",
+				"17th-century engraved portraits",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1683"
+		},
+		{
+			"seq": 21,
+			"stem": "Giacomo Brogi - Rome Ponte Sant Angelo and Castel Sant Angelo albumen photograph ca 1875 78 MP (Polona F.12888-IV A)",
+			"description_en": "Large-format albumen print Roma, Ponte e Castello Sant'Angelo across the Tiber, photographed by Giacomo Brogi (1822–1881, Edizioni Brogi Firenze) around 1875. National Library of Poland (F.12888/IV A), 77.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Ponte Sant'Angelo (Rome)",
+				"1870s photographs of Rome"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Roberto Rive - Florence Baptistery Gates of Paradise bronze doors albumen photograph ca 1870 81 MP (Polona F.12895-IV A)",
+			"description_en": "Large-format albumen print Firenze, Porta di bronzo del Battistero (Lorenzo Ghiberti's Gates of Paradise at the Florence Baptistery), photographed by Roberto Rive (d. 1889) around 1870. National Library of Poland (F.12895/IV A), 81.3 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Roberto Rive",
+				"Baptistry (Florence)",
+				"Florence in the 1870s"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Giacomo Brogi - Roman Forum with Temple of Saturn albumen photograph ca 1870 82 MP (Polona F.12892-IV A)",
+			"description_en": "Large-format albumen print Roma, Foro Romano showing the columns of the Temple of Saturn and the Arch of Septimius Severus, photographed by Giacomo Brogi (1822–1881) around 1870. National Library of Poland (F.12892/IV A), 81.8 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"Forum Romanum",
+				"1870s photographs of Rome"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Kłosy Vol. 42 No. 1075 (4 February 1886) front page (Polona P.35004 A)",
+			"description_en": "Illustrated front page of Warsaw cultural weekly Kłosy, Vol. 42, No. 1075 (4 February 1886), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 25.1 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1886 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1886-02-04",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 28,
+			"stem": "Kłosy Vol. 4 No. 91 (27 March 1867) front page with portrait of painter Jan Matejko (Polona P.35004 A)",
+			"description_en": "Illustrated front page of Warsaw cultural weekly Kłosy, Vol. 4, No. 91 (27 March 1867), featuring a wood-engraved portrait of historical painter Jan Matejko (1838–1893), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"Jan Matejko",
+				"1867 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867-03-27",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 29,
+			"stem": "Kłosy Vol. 47 No. 1206 (9 August 1888) front page (Polona P.35004 A)",
+			"description_en": "Illustrated front page of Warsaw cultural weekly Kłosy, Vol. 47, No. 1206 (9 August 1888), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 25.0 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1888 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1888-08-09",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Nepomuk Hummel - Grosses Quintett Op. 87 Vienna Haslinger 1821-1822 title page (Polona Mus.III.97.013)",
+			"description_en": "Engraved title page of Johann Nepomuk Hummel's (1778–1837) Piano Quintet in E-flat minor, Op. 87, dedicated to Grand Duchess Maria Pavlovna of Russia, published in Vienna by Tobias Haslinger in 1821–1822. National Library of Poland (Mus.III.97.013), 14.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Nepomuk Hummel",
+				"1820s music"
+			],
+			"date_override": "1821–1822"
+		},
+		{
+			"seq": 31,
+			"stem": "Daniel Auber - Le Domino noir No. 2 Couplets Paris Brandus 1851-1852 title page (Polona Mus.III.64.380)",
+			"description_en": "Title page of Daniel Auber's (1782–1871) opéra comique Le Domino noir (libretto by Eugène Scribe), No. 2 Couplets sung by Laure Cinti-Damoreau, published in Paris by Brandus et Cie in 1851–1852. National Library of Poland (Mus.III.64.380), 26.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Le domino noir",
+				"1850s music"
+			],
+			"date_override": "1851–1852"
+		},
+		{
+			"seq": 32,
+			"stem": "Józef Wieniawski - Souvenir de Lublin Op. 12 Kyiv Antoni Kocipiński ca 1865 title page (Polona Mus.III.108.455)",
+			"description_en": "Title page of Józef Wieniawski's (1837–1912) Souvenir de Lublin, Romance variée pour piano, Op. 12, published in Kyiv by Antoni Kocipiński around 1865. National Library of Poland (Mus.III.108.455), 13.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Nepomuk Hummel - La Bella Capricciosa Op. 55 Polonaise Braunschweig Litolff ca 1880 title page (Polona Mus.III.88.283)",
+			"description_en": "Decorative engraved title page of Johann Nepomuk Hummel's (1778–1837) La Bella Capricciosa, Polonaise pour le piano, Op. 55, published in Braunschweig and New York by Henry Litolff's Verlag around 1880. National Library of Poland (Mus.III.88.283), 20.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Nepomuk Hummel",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt - Ungarischer Sturm-Marsch S. 232 Berlin Schlesinger ca 1880 title page (Polona Mus.III.91.471)",
+			"description_en": "Title page of Franz Liszt's (1811–1886) Ungarischer Sturm-Marsch (S. 232, revised 1876 edition) for pianoforte, published in Berlin by Schlesinger around 1880. National Library of Poland (Mus.III.91.471), 12.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Franz Liszt",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Ignacy Feliks Dobrzyński - Variations de concert sur une masure favorite Warsaw 1834 title page (Polona Mus.III.83.734 Cim)",
+			"description_en": "Engraved calligraphic title page of Ignacy Feliks Dobrzyński's (1807–1867) Variations de concert pour le piano-forte sur une masure favorite, self-published in Warsaw in 1834. National Library of Poland (Mus.III.83.734 Cim), 12.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1830s music"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 36,
+			"stem": "Ignacy Feliks Dobrzyński - Sestetto Op. 39 Violoncello II part ca 1845 (Polona Mus.III.80.687 Cim.)",
+			"description_en": "First music page of the Violoncello II part from Ignacy Feliks Dobrzyński's (1807–1867) String Sextet in E-flat major, Op. 39, published around 1845. National Library of Poland (Mus.III.80.687 Cim.), 18.0 MP full-resolution scan.",
+			"categories": [
+				"Sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1840s music"
+			],
+			"date_override": "ca. 1845"
+		}
+	]
+}
