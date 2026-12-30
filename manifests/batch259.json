@@ -1,0 +1,301 @@
+{
+	"batch": 259,
+	"summary_title": "Add Polona Batch 259 manifest and receipts",
+	"summary_body": "Adds 25 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): seven 14-159 MP maps & atlases (three 133-159 MP 1819-1835 Friedrich Bernhard Engelhardt East/West Prussia sheets, 112 MP 1807 Paris Battle of Prague 1757 plan, 85 MP 1858 Marymont Ruda estate plan, 76 MP 1827 Oder River Sacrau plan, 1692 Amsterdam Nicolas Sanson Atlas nouveau de France title page), seven 17th-18th c. master prints (124 MP ca. 1701 Jean Audran after Antoine Coypel Tasso Jerusalem Delivered, 77 MP 1605 Lucas Kilian King Sigismund III Vasa, 64 MP 1652 Jeremias Falck Achacy Przylecki, 58 MP Adriaen Collaert after Hans Bol Creation & 10 MP Venus, 38 MP 1645 Jeremias Falck Nicolaus Copernicus, 35 MP 1621 Lucas Kilian Bishop Eustachy Wollowicz of Vilnius), five 1866-1887 albumen photographs (two 29 MP Freres Neurdein views of Moret-sur-Loing Porte du Pont & Bayeux Cathedral apse; three Kloch & Dutkiewicz Warsaw portraits of Tadeusz Wilkonski, ballerina Anna Dzenkalska, and Zelenski circle), and six 1855-1885 Henryk Wieniawski (26 MP 2nd Polonaise Brillante Op. 21) and Jozef Wieniawski scores.",
+	"creator_death_years": {
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor": 1854,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor Rysunki": 1854,
+		"Sanson, Nicolas (1600-1667). Autor": 1667,
+		"Collaert, Adriaen (ca 1560-1618). Ryt": 1618,
+		"Kilian, Lucas (1579-1637)": 1637,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Audran, Jean (1667-1756). Rytownik": 1756,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Wieniawski, Henryk (1835-1880)": 1880
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen engraved title sheet 137 MP (Berlin Simon Schropp 1835, Polona ZZK 10 074)",
+			"description_en": "1835 Berlin 137.2-megapixel engraved calligraphic title sheet for Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Carl Maré (1772-1835) and published by Simon Schropp & Compagnie; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 2,
+			"stem": "Situations Plan von dem Oder Strom near Sacrau Zakrzow 76 MP river survey map (1827, Polona ZZK 9 281)",
+			"description_en": "1827 75.5-megapixel hand-drawn hydrographic river engineering plan of the Oder River near Sacrau (Zakrzów, Silesia); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"Oder River",
+				"1827 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1827",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen topographic sheet 133 MP map (Berlin Simon Schropp ante 1835, Polona ZZK 10 363)",
+			"description_en": "Pre-1835 Berlin 133.4-megapixel engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Heinrich Brose (1805-1868) and published by Simon Schropp & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1835"
+		},
+		{
+			"seq": 4,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen Section II 159 MP map (Berlin Simon Schropp 1819, Polona ZZK 10 356)",
+			"description_en": "1819 Berlin 159.3-megapixel hand-colored engraved Section II topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by J. C. Richter and published by Simon Schropp & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1819 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 5,
+			"stem": "Mikolaj Nipanicz - Plan folwarku Rudy Marymont Agronomic Institute Warsaw 85 MP survey map (1858, Polona 29-XVI)",
+			"description_en": "1858 84.5-megapixel hand-drawn estate survey plan of the Ruda grange belonging to the Marymont Agronomic Institute near Warsaw, surveyed by Mikołaj and Jan Nipanicz; Lublin Regional Public Library.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1858 maps"
+			],
+			"date_override": "1858",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Nicolas Sanson - Atlas nouveau du voyageur pour le Royaume de France two-color 14 MP title page (Amsterdam Pierre Mortier 1692, Polona ZZK 0.2 717)",
+			"description_en": "1692 Amsterdam 13.8-megapixel two-color red-and-black title page of French cartographer Nicolas Sanson's (1600-1667) \"Atlas nouveau du voyageur pour le Royaume de France\", published by Pieter Mortier (1661-1712); National Library of Poland.",
+			"categories": [
+				"Nicolas Sanson",
+				"1692 books",
+				"National Library of Poland"
+			],
+			"date_override": "1692"
+		},
+		{
+			"seq": 8,
+			"stem": "Antoine-Henri Jomini and Samuel Weibel - Plan de la bataille de Prague 6 May 1757 112 MP battle map (Paris Giguet and Michaud 1807, Polona ZZK 2 253)",
+			"description_en": "1807 Paris 111.9-megapixel engraved military battle plan of the 6 May 1757 Battle of Prague between Prussian and Austrian armies, from Antoine-Henri Jomini's (1779-1869) treatise, drawn by Samuel Weibel (1771-1846) and published by Giguet & Michaud; National Library of Poland.",
+			"categories": [
+				"Battle of Prague (1757)",
+				"1807 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1807",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Adriaen Collaert - Venus and Cupid in ornamental Renaissance grotesque frame 10 MP engraving (Flanders 1575-1618, Polona BJ Graf.I.9003)",
+			"description_en": "1575-1618 10.4-megapixel Flemish Mannerist copperplate engraving of Venus and Cupid surrounded by a dense floral and grotesque strapwork border by Adriaen Collaert (ca. 1560-1618); Biblioteka Jagiellońska.",
+			"categories": [
+				"Adriaen Collaert",
+				"Venus (planet) in art",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1575-1618"
+		},
+		{
+			"seq": 11,
+			"stem": "Adriaen Collaert after Hans Bol - The Creation of the World Invisibilia Dei 58 MP engraving (1575-1618, Polona BJ Graf.I.9034)",
+			"description_en": "1575-1618 57.7-megapixel Flemish Mannerist copperplate engraving of the Creation of the World with animals, Adam and Eve, and Latin inscription (\"Invisibilia Dei a creatura mundi...\") by Adriaen Collaert (ca. 1560-1618) after Hans Bol (1534-1593); Biblioteka Jagiellońska.",
+			"categories": [
+				"Adriaen Collaert",
+				"Creation according to Genesis",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1575-1618"
+		},
+		{
+			"seq": 12,
+			"stem": "Lucas Kilian - Portrait of Bishop of Vilnius Eustachy Wollowicz 35 MP engraving (1621, Polona G.619 Sz.)",
+			"description_en": "1621 34.8-megapixel copperplate allegorical-framed portrait engraving of Bishop of Vilnius and Deputy Chancellor of Lithuania Eustachy Wołłowicz (1572-1630) by German master Lucas Kilian (1579-1637); National Library of Poland.",
+			"categories": [
+				"Lucas Kilian",
+				"Eustachy Wołłowicz",
+				"National Library of Poland"
+			],
+			"date_override": "1621"
+		},
+		{
+			"seq": 13,
+			"stem": "Lucas Kilian - Portrait of King Sigismund III Vasa of Poland and Sweden 77 MP engraving (1605, Polona G.667 Sz.)",
+			"description_en": "1605 77.4-megapixel copperplate oval portrait engraving of King Sigismund III Vasa (1566-1632) from Sebastian Petrycy's 1605 Kraków edition of Aristotle's Politics, engraved by Lucas Kilian (1579-1637); National Library of Poland.",
+			"categories": [
+				"Lucas Kilian",
+				"Sigismund III of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1605"
+		},
+		{
+			"seq": 14,
+			"stem": "Jeremias Falck after Daniel Schultz - Portrait of Castellan of Oswiecim Achacy Przylecki 64 MP engraving (Gdansk Jerzy Forster 1652, Polona G.1536 Sz.)",
+			"description_en": "1652 Gdańsk 63.5-megapixel copperplate oval portrait engraving of Polish nobleman and Castellan of Oświęcim Achacy Przyłęcki by Jeremias Falck (ca. 1610-1677) after Daniel Schultz (ca. 1615-1683), published by Jerzy Förster; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Portrait engravings of men",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 15,
+			"stem": "Jean Audran after Antoine Coypel - Rinaldo and Armida from Torquato Tasso Jerusalem Delivered 124 MP engraving (ca. 1701, Polona G.31653 WAF.305)",
+			"description_en": "Ca. 1701 124.3-megapixel large-folio French Baroque copperplate engraving illustrating Torquato Tasso's \"Jerusalem Delivered\" by Jean Audran (1667-1756) after Antoine Coypel (1661-1722); National Library of Poland.",
+			"categories": [
+				"Jean Audran",
+				"Gerusalemme liberata",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1701"
+		},
+		{
+			"seq": 16,
+			"stem": "Jeremias Falck - Portrait of astronomer Nicolaus Copernicus with Latin verse by Caspar Barlaeus 38 MP engraving (1645, Polona G.269)",
+			"description_en": "1645 37.6-megapixel Baroque copperplate portrait engraving of Polish astronomer Nicolaus Copernicus (1473-1543) holding a lily of the valley, with Latin epigram by Caspar Barlaeus (1584-1648), engraved by Gdańsk master Jeremias Falck (ca. 1610-1677); National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Nicolaus Copernicus",
+				"National Library of Poland"
+			],
+			"date_override": "1645"
+		},
+		{
+			"seq": 17,
+			"stem": "Freres Neurdein - Moret-sur-Loing medieval Porte du Pont gateway 29 MP albumen photograph (ca. 1887, Polona F.73051 IV)",
+			"description_en": "Ca. 1887 29.0-megapixel architectural albumen photograph of the medieval fortified Porte du Pont gatehouse in Moret-sur-Loing, France, by Frères Neurdein (Étienne Neurdein, 1832-1918, and Antonin Neurdein, 1846-1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Porte de Bourgogne (Moret-sur-Loing)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 18,
+			"stem": "Freres Neurdein - Bayeux Cathedral Gothic apse and crossing tower 29 MP albumen photograph (ca. 1885, Polona F.73048 IV)",
+			"description_en": "Ca. 1885 28.9-megapixel architectural albumen photograph of the Gothic apse and central spire of Bayeux Cathedral in Normandy by Frères Neurdein (Étienne Neurdein, 1832-1918, and Antonin Neurdein, 1846-1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Cathédrale Notre-Dame de Bayeux",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Kloch and Dutkiewicz - Portrait of Tadeusz Wilkonski albumen carte-de-visite (Warsaw 1866-1873, Polona F.48045 AFF.III-74)",
+			"description_en": "1866-1873 Warsaw albumen carte-de-visite studio portrait of Tadeusz Wilkoński (inscribed on verso) by Kloch & Dutkiewicz (Ferdynand Kloch and Melecjusz Dutkiewicz, 1836-1898), stamped on mount and verso; National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"1860s photographs of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1866-1873",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Kloch and Dutkiewicz - Portrait of woman from the Stanislaw Zelenski family circle albumen carte-de-visite (Warsaw 1870-1880, Polona F.43039)",
+			"description_en": "1870-1880 Warsaw albumen carte-de-visite studio portrait of a woman from the Stanisław Żeleński family circle, verso-stamped by Kloch & Dutkiewicz (Ferdynand Kloch and Melecjusz Dutkiewicz, 1836-1898); National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"1870s photographs of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Kloch and Dutkiewicz - Portrait of Warsaw ballet soloist Anna Dzenkalska albumen carte-de-visite (Warsaw ca. 1880, Polona F.543)",
+			"description_en": "Ca. 1880 Warsaw albumen carte-de-visite studio portrait of Warsaw ballet soloist Anna Dzenkalska by Kloch & Dutkiewicz (Ferdynand Kloch and Melecjusz Dutkiewicz, 1836-1898), signed on mount; National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"Ballet dancers from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Jozef Wieniawski - Troisieme Polonaise Op. 27 piano 11 MP score page (Leipzig C. F. Kahnt 1880-1885, Polona Mus.III.63.174)",
+			"description_en": "1880-1885 Leipzig 11.3-megapixel engraved piano score opening page of Polish pianist-composer Józef Wieniawski's (1837-1912) \"Troisième Polonaise\", Op. 27 (dedicated to Princess Maria Czetwertyńska), published by C. F. Kahnt; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1885"
+		},
+		{
+			"seq": 26,
+			"stem": "Jozef Wieniawski - Souvenir d'une valse Op. 18 piano 10 MP score page (Leipzig C. F. Kahnt 1850-1880, Polona Mus.III.63.173)",
+			"description_en": "1850-1880 Leipzig 10.1-megapixel engraved piano score page of Józef Wieniawski's (1837-1912) \"Souvenir d'une valse\", Op. 18, published by C. F. Kahnt; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850-1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Henryk Wieniawski - 2me Polonaise brillante Op. 21 for violin and orchestra or piano 26 MP title page (Mainz B. Schott 1875-1876, Polona Mus.III.128.987 Cim.)",
+			"description_en": "1875-1876 Mainz 26.2-megapixel ornamental title page of Polish virtuoso violinist Henryk Wieniawski's (1835-1880) \"2me Polonaise brillante\", Op. 21, published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Henryk Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1875-1876"
+		},
+		{
+			"seq": 28,
+			"stem": "Jozef Wieniawski - Deuxieme Etude de concert Op. 36 14 MP title page (Leipzig Fr. Kistner 1874-1879, Polona Mus.III.73.231)",
+			"description_en": "1874-1879 Leipzig 13.6-megapixel ornamental lithographed title page of Józef Wieniawski's (1837-1912) \"Deuxième Étude de concert\" for piano, Op. 36, published by Fr. Kistner; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1874-1879"
+		},
+		{
+			"seq": 29,
+			"stem": "Jozef Wieniawski - Valse de concert Op. 3 piano 23 MP engraved score page (Berlin and Poznan Bote and Bock 1853-1855, Polona Mus.III.153.503)",
+			"description_en": "1853-1855 Berlin/Poznań 23.3-megapixel engraved piano score opening page of Józef Wieniawski's (1837-1912) \"Valse de concert\", Op. 3, published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853-1855"
+		},
+		{
+			"seq": 30,
+			"stem": "Jozef Wieniawski - Pensee fugitive Op. 8 ornamental 15 MP title page (Berlin and Poznan Bote and Bock ca. 1855, Polona BJ Muz.14443 III)",
+			"description_en": "Ca. 1855 Berlin/Poznań 15.2-megapixel ornamental title page of Józef Wieniawski's (1837-1912) \"Pensée fugitive\" for piano, Op. 8, published by Ed. Bote & G. Bock; Biblioteka Jagiellońska.",
+			"categories": [
+				"Józef Wieniawski",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1855"
+		}
+	]
+}
