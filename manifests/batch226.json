@@ -1,0 +1,229 @@
+{
+	"batch": 226,
+	"summary_title": "Add Polona Batch 226 manifest and receipts",
+	"summary_body": "Adds 18 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five 68-181 MP maps & city plans (181 MP 1797 Augsburg Johann Walch General-Charte of Prussia, 174 MP 1846 Wilhelm Kolberg / Herkner hand-colored Plan Warszawy, 118 MP 1866 Teofil Zebrawski Plan Krakowa, 91 MP 1848 Jozef Herkner Plan czesci Warszawy z roku 1667, 68 MP 1789 Siena Bartolomeo Borghi La Polonia Propria), five 48-181 MP Polish historical drawings & prints (three Michal Stachowicz 1820-1821 Jagiellonian Library watercolors: 181 MP Academia Cracoviensis, 60 MP Bishop Jan Chojenski, 53 MP Bishop Franciszek Krasinski; 147 MP 1806 Zygmunt Vogel / Jan Zachariasz Frey Kazimierz Castle; 48 MP 1831 F. C. Dietrich border guard officer), three archival photographs (59 MP ca. 1875 Felix Bonfils Wadi-el-Kelt Monastery of St. George, 1884 Edward Trzemeski actress Aniela Aszpergerowa 50th stage jubilee, ca. 1880 Ignacy Krieger King John III Sobieski), and five 1840-1860 Chopin/Grimm, Nowakowski, Chwatal, Marks, and Rossini/Czerny scores.",
+	"creator_death_years": {
+		"Borghi, Bartolomeo (1750-1821). Autor": 1821,
+		"Żebrawski, Teofil (1800-1887)": 1887,
+		"Dietrich, Friedrich Christoph (1779-1847). Rytownik": 1847,
+		"Stachowicz, Michał (1768-1825)": 1825,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Nowakowski, Józef (1800-1865)": 1865,
+		"Chwatal, Franz Xaver (1808-1879)": 1879,
+		"Rossini, Gioacchino (1792-1868) Kompozytor": 1868
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Bartolomeo Borghi - La Polonia Propria divisa ne suoi palatinati 68 MP map (Siena Pazzini Carli 1789, Polona ZZK 14 691)",
+			"description_en": "1789 Siena 68.1-megapixel hand-colored Italian map of the Polish-Lithuanian Commonwealth divided into voivodeships (\"La Polonia Propria divisa ne suoi palatinati\") by Bartolomeo Borghi (1750-1821), published by Pazzini Carli e Figli; National Library of Poland.",
+			"categories": [
+				"Bartolomeo Borghi",
+				"1789 maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Walch - General-Charte uber die sammtlich Koeniglich Preussischen Staaten 181 MP map (Augsburg 1797, Polona ZZK 10 146)",
+			"description_en": "1797 Augsburg 180.8-megapixel hand-colored general map of the Prussian monarchy following the Third Partition of Poland (\"General-Charte über die sämtlich Koeniglich Preussischen Staaten nach astronomischen Beobachtungen\") by Johann Walch (1757-1816); National Library of Poland.",
+			"categories": [
+				"Johann Walch (engraver)",
+				"Old maps of Prussia",
+				"1797 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1797",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Jozef Herkner - Plan czesci Warszawy z roku 1667 Starozytnosci Warszawskie 91 MP plan (Warsaw 1848, Polona ZZK 6 147)",
+			"description_en": "1848 Warsaw 90.5-megapixel historical reconstruction plan of central Warsaw in 1667 (\"Plan części Warszawy z roku 1667 dołączony do dzieła Starożytności Warszawskie\"), engraved by Józef Herkner (1802-1864); National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1848 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Teofil Zebrawski - Plan Krakowa 118 MP city map (Krakow D. E. Friedlein 1866, Polona ZZK 1 280)",
+			"description_en": "1866 Kraków 118.0-megapixel detailed city plan of Kraków by Polish architect, engineer, and cartographer Teofil Żebrawski (1800-1887), prepared with Ambroży Grabowski (1782-1868) and published by Księgarnia D. E. Friedleina; National Library of Poland.",
+			"categories": [
+				"Teofil Żebrawski",
+				"Old maps of Kraków",
+				"1866 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1866"
+		},
+		{
+			"seq": 8,
+			"stem": "Wilhelm Kolberg and Jozef Herkner - Plan Warszawy 174 MP hand-colored city map (Warsaw 1846, Polona ZZK 1 049)",
+			"description_en": "1846 Warsaw 173.6-megapixel hand-colored lithographed city plan of Warsaw (\"Plan Warszawy\") published by Wilhelm Kolberg (1807-1877) and printed at Litografia Józefa Herknera; National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1846 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1846",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Christoph Dietrich after Jan Feliks Piwarski - Nadstraznik celno-graniczny senior border guard 48 MP aquatint (Warsaw ca. 1831, Polona G.23901-I)",
+			"description_en": "Ca. 1831 Warsaw 47.7-megapixel uniform aquatint depicting a senior Polish customs and border guard in greatcoat and forage cap (\"Nadstrażnik celno-graniczny w płaszczu i furażerce\"), engraved by Friedrich Christoph Dietrich (1779-1847) after Jan Feliks Piwarski (1794-1859); National Library of Poland.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Jan Feliks Piwarski",
+				"National Library of Poland"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 13,
+			"stem": "Michal Stachowicz - Bishop Jan Chojenski Ioannes Choinski 60 MP wash drawing (Krakow 1820-1821, Polona BJ Graf.I.R.1167)",
+			"description_en": "1820-1821 Kraków 59.5-megapixel monochrome wash portrait drawing of Bishop of Kraków and Crown Grand Chancellor Jan Chojeński (1486-1538, \"Ioannes Choiński Princeps Episcopus Cracoviensis\") by Michał Stachowicz (1768-1825); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Michał Stachowicz",
+				"Jan Chojeński",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1820-1821"
+		},
+		{
+			"seq": 14,
+			"stem": "Michal Stachowicz - Academia Cracoviensis Jagiellonian University assembly 181 MP drawing (Krakow 1820-1821, Polona BJ Graf.I.R.1109)",
+			"description_en": "1820-1821 Kraków 181.0-megapixel monumental sepia-wash historical drawing depicting the Kraków Academy (Jagiellonian University) hall during the reign of King Sigismund III Vasa (\"Academia Cracoviensis multis calamitatibus afflicta...\") by Michał Stachowicz (1768-1825); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Michał Stachowicz",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1820-1821"
+		},
+		{
+			"seq": 15,
+			"stem": "Michal Stachowicz - Bishop Franciszek Krasinski Franciscus Krasinski 53 MP wash drawing (Krakow 1820-1821, Polona BJ Graf.I.R.1156)",
+			"description_en": "1820-1821 Kraków 52.6-megapixel monochrome wash portrait drawing of Bishop of Kraków and Polish statesman Franciszek Krasiński (1525-1577, \"Franciscus Krasiński Princeps Episcopus Cracoviensis\") by Michał Stachowicz (1768-1825); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Michał Stachowicz",
+				"Franciszek Krasiński",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1820-1821"
+		},
+		{
+			"seq": 16,
+			"stem": "Zygmunt Vogel and Jan Zachariasz Frey - Widok zamku w Kazimierzu Dolnym 147 MP etching (Warsaw 1806, Polona A.2984-G.XIX-V-20)",
+			"description_en": "1806 Warsaw 146.8-megapixel etching \"Widok zamku w Kazimierzu = Vue du château de Kazimierz\" (ruins of Kazimierz Dolny Castle) from \"Zbiór widoków sławniejszych pamiątek narodowych\", drawn by Zygmunt Vogel (1764-1826) and etched by Jan Zachariasz Frey (1769-1829); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Jan Zachariasz Frey",
+				"Kazimierz Dolny Castle",
+				"National Library of Poland"
+			],
+			"date_override": "1806"
+		},
+		{
+			"seq": 17,
+			"stem": "Edward Trzemeski - Actress Aniela Aszpergerowa 50th stage jubilee portrait photograph (Lviv 1884, Polona F.721-III)",
+			"description_en": "1884 Lviv (Lwów) commemorative cabinet portrait photograph of Polish stage actress Aniela Aszpergerowa (1816-1902) surrounded by celebratory laurel wreaths on the 50th anniversary of her stage career, photographed by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Aniela Aszpergerowa",
+				"1884 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 21,
+			"stem": "Felix Bonfils - Wadi-el-Kelt Monastery of Saint George Couvent Saint-Elie 59 MP albumen print (ca. 1875, Polona F.22690-IV A)",
+			"description_en": "Ca. 1875 58.7-megapixel large-format albumen photograph of the cliffside Monastery of Saint George of Choziba in Wadi Qelt (\"Wadi-el-Kelt, couvent St.-Élie = Convent of St. Elias\") by Félix Bonfils (1831-1885); National Library of Poland.",
+			"categories": [
+				"Félix Bonfils",
+				"Wadi Qelt",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 23,
+			"stem": "Ignacy Krieger - Krol Jan Sobieski portrait print reproduction photograph (Krakow ca. 1880, Polona F.9864-G)",
+			"description_en": "Ca. 1880 Kraków 10.0-megapixel albumen cabinet photograph reproducing an oval portrait engraving of King John III Sobieski (\"Król Jan Sobieski\") by Ignacy Krieger (1820-1889), imprinted I. Krieger w Krakowie on recto and verso; National Library of Poland.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"John III of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Frederic Chopin transcribed by Carl Grimm - Quatre mazurkas Op. 33 pour violoncelle et piano title page (Leipzig Breitkopf and Hartel 1859, Polona Mus.III.162.068 Cim)",
+			"description_en": "1859 Leipzig 10.1-megapixel sheet music title page of Frédéric Chopin's \"Quatre mazurkas\", Op. 33, transcribed for violoncello and piano by German cellist Carl (Charles) Grimm (1819-1888), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Mazurkas by Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 30,
+			"stem": "Jozef Nowakowski - Contredanses francaises sur Lucie de Lammermoor de Donizetti title page (Warsaw Fr. Spiess 1841, Polona Mus.II.21.800 Cim)",
+			"description_en": "1841 Warsaw 10.4-megapixel rose-bordered lithographed sheet music title page of \"Contredanses françaises sur des motifs favoris de l'opéra Lucie de Lammermoor de Donizetti\" by Polish composer and Chopin friend Józef Nowakowski (1800-1865), published by Fr. Spiess & Comp.; National Library of Poland.",
+			"categories": [
+				"Józef Nowakowski",
+				"Lucia di Lammermoor",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 31,
+			"stem": "Franz Xaver Chwatal - Schneeflocken Op. 60 Galopp uber Die Tochter des Regiments title page (Magdeburg Heinrichshofen 1843, Polona Mus.III.86.114)",
+			"description_en": "1843 Magdeburg 12.0-megapixel sheet music title page of \"Bouquet de Bal / Schneeflocken\", Op. 60, containing a galop on themes from Gaetano Donizetti's \"La fille du régiment\" by Franz Xaver Chwatal (1808-1879), published by Heinrichshofen; National Library of Poland.",
+			"categories": [
+				"La fille du régiment",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 32,
+			"stem": "G. W. Marks - Potpourri a quatre mains sur Norma de Bellini Op. 84 title page (Hamburg Aug. Cranz ca. 1840, Polona Mus.III.105.586)",
+			"description_en": "Ca. 1840 Hamburg 25.6-megapixel engraved sheet music title page of \"Potpourri pour le pianoforte à quatre mains sur des motifs de l'opéra Norma de V. Bellini\", Op. 84, published under the August Cranz house pseudonym G. W. Marks; National Library of Poland.",
+			"categories": [
+				"Norma (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 34,
+			"stem": "Gioachino Rossini arranged by Carl Czerny - Stabat Mater a quatre mains No. 4 title page (Mainz Schott ca. 1860, Polona Mus.III.97.691)",
+			"description_en": "Ca. 1860 Mainz 22.6-megapixel ornamental sheet music title page of Gioachino Rossini's \"Stabat Mater\" arranged for piano four hands by Carl Czerny (1791-1857), No. 4 Air de basse, published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Stabat Mater",
+				"Gioachino Rossini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
