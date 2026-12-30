@@ -1,9 +1,12 @@
 '''Unit tests for Wikimedia Commons upload retry behavior in `commons_ops`.'''
 
 import hashlib
+import io
+import json
 from pathlib import Path
 import sys
 from types import ModuleType, SimpleNamespace
+import urllib.error
 
 import pytest
 
@@ -152,3 +155,31 @@ def test_upload_to_commons_raises_exists_error_when_live_sha1_differs(
 
 	assert calls['upload'] == 1
 	assert calls['sleep'] == 0
+
+
+def test_check_commons_sha1_retries_transient_timeout(monkeypatch: pytest.MonkeyPatch) -> None:
+	'''Transient network timeouts in `check_commons_sha1` must be retried instead of aborting a batch.'''
+	attempts = {'open': 0, 'sleep': 0}
+
+	class _FakeResp(io.BytesIO):
+		def __enter__(self) -> '_FakeResp':
+			return self
+
+		def __exit__(self, *_args: object) -> None:
+			return None
+
+	def _fake_urlopen(_req: object, timeout: int = 25) -> _FakeResp:
+		attempts['open'] += 1
+		if attempts['open'] == 1:
+			raise urllib.error.URLError('timed out')
+		body = json.dumps({'query': {'allimages': [{'title': 'File:Existing.jpg'}]}}).encode('utf-8')
+		return _FakeResp(body)
+
+	monkeypatch.setattr(commons_ops.urllib.request, 'urlopen', _fake_urlopen)
+	monkeypatch.setattr(commons_ops.time, 'sleep', lambda _s: attempts.__setitem__('sleep', attempts['sleep'] + 1))
+
+	titles = commons_ops.check_commons_sha1('a' * 40)
+
+	assert titles == ['File:Existing.jpg']
+	assert attempts['open'] == 2
+	assert attempts['sleep'] == 1

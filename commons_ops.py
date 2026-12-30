@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import time
 from typing import Any
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -57,8 +58,8 @@ def parse_allimages_sha1_response(payload: dict[str, Any]) -> list[str]:
 	return titles
 
 
-def check_commons_sha1(sha1_hex: str, timeout: int = 25) -> list[str]:
-	'''Query Wikimedia Commons `allimages` API to see if an identical SHA-1 exists.'''
+def check_commons_sha1(sha1_hex: str, timeout: int = 25, max_attempts: int = 4) -> list[str]:
+	'''Query Wikimedia Commons `allimages` API to see if an identical SHA-1 exists, retrying transient timeouts.'''
 	params = urllib.parse.urlencode({
 		'action': 'query',
 		'list': 'allimages',
@@ -67,9 +68,16 @@ def check_commons_sha1(sha1_hex: str, timeout: int = 25) -> list[str]:
 	})
 	url = f'{COMMONS_API_URL}?{params}'
 	req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
-	with urllib.request.urlopen(req, timeout=timeout) as resp:
-		payload = json.loads(resp.read().decode('utf-8', 'replace'))
-	return parse_allimages_sha1_response(payload)
+	for attempt in range(1, max_attempts + 1):
+		try:
+			with urllib.request.urlopen(req, timeout=timeout) as resp:
+				payload = json.loads(resp.read().decode('utf-8', 'replace'))
+			return parse_allimages_sha1_response(payload)
+		except (urllib.error.URLError, TimeoutError, OSError):
+			if attempt >= max_attempts:
+				raise
+			time.sleep(2 * attempt)
+	raise RuntimeError('check_commons_sha1 exhausted retries unexpectedly')
 
 
 def _format_institution(institution_name: str) -> str:
