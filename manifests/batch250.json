@@ -1,0 +1,278 @@
+{
+	"batch": 250,
+	"summary_title": "Add Polona Batch 250 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1806-1826 maps & atlas plates (43 MP 1826 & 1806 Wroclaw Wilhelm Gottlieb Korn Polish pocket atlas double-hemisphere world map & allegorical title page; 39 MP 1821 Turin Italian map of Poland), five Baroque/19th-c. master prints & architectural watercolors (113 MP 1732-1736 Bartolomeo Francesco Rastrelli Winter Palace Gallery interior elevation; 67 MP 1830 Antoni & Wladyslaw Oleszczynski Queen Jadwiga; 27 MP 1843 Prince Adam Jerzy Czartoryski before Pulawy Gothic House; two full-color Kajetan Kielisinski medieval Krakow fortification watercolors: Baszta Pasnikow & Baszta Prochowa), seven verso-stamped Jan Mieczkowski Warsaw photographs (1861-1865 Krakowskie Przedmiescie Street in Warsaw, ca. 1887 autographed Cameroon explorer Stefan Szolc-Rogozinski in sailor uniform, 27 MP Maria Sobanska z Potulickich, four Warsaw portraits up to 28 MP), full-color 25 MP 1888 Klosy Vol. 46 No. 1192 front page, and seven 1840-1880 Schubert Op. 52 Ave Maria, Meyerbeer, Rossini, Gounod, and Donizetti scores.",
+	"creator_death_years": {
+		"Oleszczyński, Antoni (1794-1879). Rytownik": 1879,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Rossini, Gioacchino (1792-1868). Kompozytor": 1868,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864,
+		"Schubert, Franz (1797-1828)": 1828,
+		"Gounod, Charles (1818-1893)": 1893,
+		"Donizetti, Gaetano (1797-1848)": 1848
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Polonia secondo le Osservazioni dell Accademia di Parigi 39 MP Italian map (Turin Luigi Soffietti 1821, Polona ZZK 54 809 A)",
+			"description_en": "1821 Turin 39.2-megapixel Italian copper-engraved map of Poland (\"Polonia : Secondo le Osservazioni dell'Accademia di Parigi\") after Claude Buffier (1661-1737), printed by Luigi Soffietti; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1821 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1821",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Wilhelm Gottlieb Korn and Wilhelm Sander - Atlas kieszonkowy allegorical engraved Polish title page (Wroclaw 1806, Polona ZZK 0.3 634)",
+			"description_en": "1806 Wrocław (Breslau) allegorical copper-engraved title page of the Polish pocket atlas \"Atlas kieszonkowy z czternastu kart złożony\", engraved by Wilhelm Sander (1766-1836) and printed by Wilhelm Gottlieb Korn (1739-1806); National Library of Poland.",
+			"categories": [
+				"1806 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1806",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Wilhelm Gottlieb Korn and Wilhelm Sander - Atlas kieszonkowy Mappa Mundi hand-colored 43 MP world map (Wroclaw 1826, Polona ZZK 0.2 136)",
+			"description_en": "1826 Wrocław (Breslau) 42.8-megapixel hand-colored double-hemisphere world map (\"Mappa Mundi\") from the Polish pocket atlas \"Atlas kieszonkowy z dwunastu kart złożony\", engraved by Wilhelm Sander (1766-1836) and published by Wilhelm Gottlieb Korn's firm; National Library of Poland.",
+			"categories": [
+				"Old maps of the world",
+				"1826 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1826",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Antoni Oleszczynski and Wladyslaw Oleszczynski - Queen Jadwiga of Poland 67 MP historical engraving (1830, Polona G.56777 II)",
+			"description_en": "1830 67.0-megapixel historical engraving with French biographical caption depicting Queen Jadwiga of Poland (1373/74-1399) by Antoni Oleszczyński (1794-1879) and Władysław Oleszczyński (1808-1866); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Jadwiga of Poland",
+				"1830 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 10,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Pasnikow Belt-makers Tower 19 MP watercolor drawing (1834-1839, Polona R.123 I)",
+			"description_en": "1834-1839 19.0-megapixel architectural watercolor drawing of the demolished medieval Belt-makers' Tower (\"Baszta Paśników\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 11,
+			"stem": "Kajetan Kielisinski after Jerzy Glogowski - Medieval Krakow fortifications Baszta Prochowa Gunpowder Tower 19 MP watercolor drawing (1834-1839, Polona R.112 I)",
+			"description_en": "1834-1839 18.9-megapixel architectural watercolor drawing of the demolished medieval Gunpowder Tower (\"Baszta Prochowa\") of Kraków's city fortifications by Kajetan Wincenty Kielisiński (1808-1849) after Jerzy Głogowski (1777-1838); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Defensive walls in Kraków in art",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1839"
+		},
+		{
+			"seq": 12,
+			"stem": "Bartolomeo Francesco Rastrelli - Decoration interieure de la Galerie du Palais d Hiver No. 6 113 MP watercolor elevation (1732-1736, Polona R.5269 WAF.84)",
+			"description_en": "1732-1736 113.1-megapixel Baroque architectural elevation watercolor of the interior decoration of the Gallery in the Third Winter Palace in Saint Petersburg (\"Copie de la décoration intérieure de la Gallerie du Palais d'Hiver, No. 6\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "1732-1736"
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Oleszczynski - Prince Adam Jerzy Czartoryski before the Gothic House in Pulawy 27 MP engraving (1843, Polona G.549 Sz.)",
+			"description_en": "1843 27.3-megapixel portrait engraving of Polish statesman Prince Adam Jerzy Czartoryski (1770-1861) seated in front of the Gothic House in Puławy, dedicated to Lord Dudley Coutts Stuart (1803-1854), engraved by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Adam Jerzy Czartoryski",
+				"1843 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 15,
+			"stem": "Jan Mieczkowski - Studio portrait of unidentified young woman 28 MP albumen photograph (Warsaw ca. 1880, Polona F.29940 W)",
+			"description_en": "Ca. 1880 Warsaw 28.3-megapixel verso-stamped albumen studio portrait of an unidentified young woman by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Mieczkowski - Krakowskie Przedmiescie Street in Warsaw early street view 10 MP albumen photograph (Warsaw 1861-1865, Polona F.96108 W)",
+			"description_en": "1861-1865 Warsaw 10.4-megapixel verso-stamped early urban albumen photograph showing Krakowskie Przedmieście Street in Warsaw by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Krakowskie Przedmieście Street in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1861-1865"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of unidentified young woman (Warsaw 1870, Polona F.29930)",
+			"description_en": "1870 Warsaw verso-stamped carte-de-visite albumen studio portrait of an unidentified woman by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Mieczkowski - Autographed carte-de-visite portrait of Cameroon explorer Stefan Szolc-Rogozinski in sailor uniform (Warsaw ca. 1887, Polona F.40776)",
+			"description_en": "Ca. 1887 Warsaw verso-stamped and autographed carte-de-visite albumen studio portrait of Polish explorer of Cameroon Stefan Szolc-Rogoziński (1861-1896) in sailor uniform, photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Stefan Szolc-Rogoziński",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1887"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of uniformed bearded gentleman (Warsaw 1873-1889, Polona F.72956)",
+			"description_en": "1873-1889 Warsaw verso-stamped carte-de-visite albumen studio portrait of an unidentified uniformed bearded gentleman by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1873-1889"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Studio portrait of young woman in lace dress 19 MP albumen photograph (Warsaw 1872, Polona F.44798 AFF.III-69)",
+			"description_en": "1872 Warsaw 18.7-megapixel verso-stamped albumen studio portrait of an unidentified young woman by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Studio portrait of Countess Maria Sobanska nee Potulicka 27 MP albumen photograph (Warsaw ca. 1875, Polona F.105740 W)",
+			"description_en": "Ca. 1875 Warsaw 26.9-megapixel verso-stamped albumen studio portrait of Maria Sobańska née Potulicka by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 22,
+			"stem": "Klosy Vol. 46 No. 1192 illustrated weekly 25 MP front page (Warsaw S. Lewental 3 May 1888, Polona P.35004 A)",
+			"description_en": "3 May 1888 Warsaw full-color 25.0-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 46, No. 1192, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1888 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1888-05-03",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Gioachino Rossini arranged by Wilhelm Troschel - Otello Aria 24 MP vocal score page (Warsaw G. Sennewald ca. 1880, Polona Mus.III.92.218)",
+			"description_en": "Ca. 1880 Warsaw 23.9-megapixel engraved vocal-score opening page of an aria from Gioachino Rossini's (1792-1868) opera \"Otello\" arranged by Wilhelm Troschel (1823-1887), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Otello (Rossini)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 24,
+			"stem": "Giacomo Meyerbeer - Ouverture de l opera Les Huguenots four-hand piano 30 MP title page (Leipzig Breitkopf and Hartel ca. 1870, Polona Mus.III.85.549)",
+			"description_en": "Ca. 1870 Leipzig 30.3-megapixel oblong engraved four-hand piano score title page of the Overture to Giacomo Meyerbeer's (1791-1864) grand opera \"Les Huguenots\", published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Les Huguenots",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"page_index": 1,
+			"stem": "Gioachino Rossini - La Gazza Ladra Overture Collection Litolff piano score page (Braunschweig Henry Litolff ca. 1870, Polona Mus.III.95.881)",
+			"description_en": "Ca. 1870 Braunschweig engraved piano sheet music opening page of the Overture to Gioachino Rossini's (1792-1868) opera \"La gazza ladra\", published by Henry Litolff's Verlag; National Library of Poland.",
+			"categories": [
+				"La gazza ladra",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Giacomo Meyerbeer - Collection des Melodies Guide au bord ta nacelle blue ornamental cover (Paris G. Brandus et S. Dufour ca. 1850, Polona Mus.III.96.137)",
+			"description_en": "Ca. 1850 Paris blue architectural lithographed series cover (\"Collection des Mélodies et Morceaux de Chant divers\") for Giacomo Meyerbeer's (1791-1864) song \"Guide au bord ta nacelle\", published by G. Brandus et S. Dufour; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 27,
+			"stem": "Franz Schubert - Sieben Gesaenge aus Walter Scott Fraulein vom See Op. 52 No. 6 Ave Maria 25 MP portrait cover (Vienna A. Diabelli ca. 1840, Polona Mus.III.163.604)",
+			"description_en": "Ca. 1840 Vienna 25.1-megapixel lithographed ornamental title cover with portrait medallion for Franz Schubert's (1797-1828) \"Sieben Gesänge aus Walter Scott's Fräulein vom See, Op. 52, No. 6: Ellens dritter Gesang (Ave Maria)\", published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"D 839 – Ave Maria, Op. 52 No. 6 (Schubert)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 28,
+			"stem": "Charles Gounod - Angeli Custodes Mass No. 4 O salutaris London title page (London Goddard and Co. 1873, Polona Mus.II.29.344-4)",
+			"description_en": "1873 London first-edition title page of Charles Gounod's (1818-1893) Latin-English mass \"Angeli Custodes, No. 4: O salutaris\", published by Goddard & Co.; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 29,
+			"stem": "Gaetano Donizetti - Bouquet de Melodies No. 4 Lucia di Lammermoor floral title cover (Warsaw J. Bernstein 1849, Polona Mus.III.105.149)",
+			"description_en": "1849 Warsaw floral lithographed series cover (\"Bouquet de Mélodies pour le Piano, No. 4: Lucia di Lammermoor\") after Gaetano Donizetti (1797-1848), published by J. Bernstein; National Library of Poland.",
+			"categories": [
+				"Lucia di Lammermoor",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		}
+	]
+}
