@@ -1,0 +1,405 @@
+{
+	"batch": 258,
+	"summary_title": "Add Polona Batch 258 manifest and receipts",
+	"summary_body": "Adds 33 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two 1510-1513 Renaissance prints (1510 Venice Giovanni & Bernardino Rosso Pliny the Younger Epistolae, 1513 Vienna Alantsee Antonio Geraldini Bucolicon), seven 67-195 MP maps & plans (195 MP 1837 Berlin Poland, 179 MP 1773 Tobias Mayer/Homann Heirs Poland, 169 MP 1782 Rudziany/Zybaly estate survey, 153 MP 1855 Berlin German railways, 153 MP 1868 Vienna Galicia & Bukovina, 109 MP 1823 Brest-Litovsk & Terespol plan, 67 MP 1858 Battle of Zielence 1792 plan), seven Baroque/18th-c. master prints (141 MP Raffaello Morghen Mass at Bolsena & 132 MP Preaching of St. John the Baptist, 115 MP 1779 Bartolozzi Mary Queen of Scots & James I, 113 MP Robert Nanteuil Georges de Scudery, 70 MP & 66 MP Gerard Edelinck Sebastien de Pontault de Beaulieu & Isaac de Benserade, 1650 Willem Hondius King John II Casimir), seven 1866-1887 albumen photographs (75 MP Kloch & Dutkiewicz Warsaw panorama from Praga, Helena Modrzejewska, Jan Dunin-Borkowski, Antonina Proszkowska, Wilkonski circle; Freres Neurdein 55 MP Paris Saint-Germain-des-Pres & Avignon Papal Palace), three 25-26 MP 1868-1873 Klosy front pages (Nos. 153, 217, 422), and seven Johann Strauss II, Antoni Katski, and Johann Nepomuk Hummel scores.",
+	"creator_death_years": {
+		"Geraldini, Antonio, (1449-1489)": 1489,
+		"Pliniusz Młodszy (ok. 61-ok. 114)": 114,
+		"Mayer, Tobias (1723-1762)": 1762,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Bartolozzi, Francesco (1727-1815). Rytownik": 1815,
+		"Morghen, Rafaello (1758-1833) Rytownik": 1833,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Hondius, Wilhelm (post 1597-1652)": 1652,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Kątski, Antoni (1817-1899). Kompozytor": 1899,
+		"Kątski, Antoni (1817-1899) Kompozytor": 1899,
+		"Hummel, Johann Nepomuk (1778-1837)": 1837
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Antonio Geraldini - Bucolicon Latin pastoral poems 21 MP Renaissance title page (Vienna Leonhard and Lukas Alantsee 1513, Polona BJ St.Dr.Cim.4190)",
+			"description_en": "1513 Vienna 21.4-megapixel Renaissance title page of Italian humanist poet Antonio Geraldini's (1449-1489) Latin eclogues \"Bucolicon\" (with introductory hendecasyllables by Philippus Gundelius), published by Leonhard and Lukas Alantsee; Biblioteka Jagiellońska.",
+			"categories": [
+				"1513 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1513"
+		},
+		{
+			"seq": 2,
+			"stem": "Pliny the Younger - Epistolarum libri novem with Giovanni Maria Cattaneo commentary 20 MP Renaissance title page (Venice Rosso 1510, Polona SD XVI.F.2307)",
+			"description_en": "14 December 1510 Venice 20.3-megapixel Renaissance title page of Pliny the Younger's (ca. 61-ca. 114) \"Epistolae\", letters to Emperor Trajan, and \"Panegyricus\" with commentary by Giovanni Maria Cattaneo, printed by Giovanni and Bernardino Rosso; National Library of Poland.",
+			"categories": [
+				"Plinius Minor",
+				"1510 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1510-12-14"
+		},
+		{
+			"seq": 4,
+			"stem": "Ubersichts-Karte der Eisenbahnen Post- und Dampfschiff-Verbindungen in Deutschland 153 MP map (Berlin Decker 1855, Polona ZZK 10 151)",
+			"description_en": "1855 Berlin 152.8-megapixel lithographed map of railway, postal, and steamship connections in Germany and neighboring Central European states, published by the Royal Prussian Court Printing Office (Decker) and lithographed by Leopold Kraatz; National Library of Poland.",
+			"categories": [
+				"Old maps of Germany",
+				"Rail transport in Germany",
+				"1855 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1855",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Karte neu und alt Polen 195 MP bilingual German-Polish map of Poland (Berlin 1837, Polona ZZK 5 424)",
+			"description_en": "1837 Berlin 194.6-megapixel engraved bilingual map of New and Old Poland (\"Karte neu und alt Polen\" at 1:3,400,000 scale), engraved by Schmelzer; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1837 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1837",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Plan Goroda Bresta Litovskago i Mestecka Terespolja 109 MP bilingual plan of Brest-Litovsk and Terespol (1823, Polona ZZK 5 389-1-9)",
+			"description_en": "1823 109.3-megapixel bilingual Russian-French topographic plan of Brest-Litovsk (Brest, Belarus) and Terespol on the Bug and Mukhavets rivers prior to the 1830s demolition of the historic old town for Brest Fortress, compiled by the Quartermaster General Staff of the Army of Congress Poland; National Library of Poland.",
+			"categories": [
+				"Old maps of Belarus",
+				"Terespol",
+				"1823 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1823",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Mappa geometryczna trzech wsi Rudzian Zybalow i Galazerow Antonosz estate 169 MP survey map (1782, Polona ZZK 3 063)",
+			"description_en": "1782 169.3-megapixel hand-drawn Polish-Lithuanian cadastral estate map of the three villages Rudziany, Zybały, and Gałażery belonging to the Antonosz estate; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1782 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1782",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich von Smitt - Plan des Gefechts bei Zielince Battle of Zielence 1792 67 MP battle map (Leipzig Winter 1858, Polona ZZK 9 748)",
+			"description_en": "1858 Leipzig/Heidelberg 66.9-megapixel engraved military battle plan of the 1792 Battle of Zieleńce near Zasław (\"III Plan des Gefechts bei Zielince ohnweit Zaslaw\"), from Friedrich von Smitt's (1788-1865) history, engraved by Oscar Fürstenau; National Library of Poland.",
+			"categories": [
+				"Battle of Zieleńce",
+				"1858 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1858",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Tobias Mayer - Mappa geographica Regni Poloniae 179 MP hand-colored map of Poland (Nuremberg Homann Heirs 1773, Polona ZZK 1 614)",
+			"description_en": "1773 Nuremberg 179.2-megapixel hand-colored copperplate map of the Polish-Lithuanian Commonwealth (\"Mappa geographica Regni Poloniae\") by astronomer and cartographer Tobias Mayer (1723-1762), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Tobias Mayer",
+				"Old maps of Poland",
+				"1773 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1773"
+		},
+		{
+			"seq": 10,
+			"stem": "General-Karte des Konigreiches Galizien und des Herzogthumes Bukowina 153 MP map (Vienna k.k. Militar-Geographisches Institut 1868, Polona ZZK 23 316)",
+			"description_en": "1868 Vienna 152.9-megapixel detailed Austrian Imperial-Royal Military Geographical Institute map of the Kingdom of Galicia and Lodomeria and the Duchy of Bukovina; National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Bukovina",
+				"1868 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1868",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Gerard Edelinck - Portrait of French poet Isaac de Benserade 66 MP engraving (1700, Polona G.21830 II)",
+			"description_en": "1700 65.9-megapixel copperplate oval portrait engraving of French poet and Académie française member Isaac de Benserade (1613-1691) by Gérard Edelinck (1640-1707); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Isaac de Benserade",
+				"National Library of Poland"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 12,
+			"stem": "Gerard Edelinck - Portrait of military engineer Sebastien de Pontault de Beaulieu 70 MP engraving (1700, Polona G.26225 II)",
+			"description_en": "1700 69.9-megapixel copperplate oval portrait engraving of French military engineer and cartographer Sébastien de Pontault de Beaulieu (ca. 1612-1674) by Gérard Edelinck (1640-1707); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Sébastien Pontault de Beaulieu",
+				"National Library of Poland"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 13,
+			"stem": "Francesco Bartolozzi after Federico Zuccaro - Mary Queen of Scots with young James I 115 MP engraving (London 1779, Polona G.32230 WAF.366)",
+			"description_en": "1779 114.6-megapixel full-length copperplate double portrait engraving of Mary, Queen of Scots (1542-1587) with her son James VI and I by Francesco Bartolozzi (1727-1815) after Spiridione Roma and Federico Zuccaro; National Library of Poland.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"Mary, Queen of Scots",
+				"National Library of Poland"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 14,
+			"stem": "Raffaello Morghen after Raphael - The Mass at Bolsena Pio Sexto 141 MP engraving (Rome Giovanni Volpato ca. 1784, Polona G.31302 WAF.266)",
+			"description_en": "Ca. 1784 Rome 140.8-megapixel large-folio copperplate engraving after Raphael's Vatican fresco \"The Mass at Bolsena\", dedicated to Pope Pius VI, engraved by Raffaello Morghen (1758-1833) after Stefano Tofanelli and published by Giovanni Volpato; National Library of Poland.",
+			"categories": [
+				"Raffaello Morghen",
+				"Stanza di Eliodoro",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1784"
+		},
+		{
+			"seq": 15,
+			"stem": "Robert Nanteuil - Portrait of French writer Georges de Scudery 113 MP engraving (ante 1678, Polona G.30503 WAF.182)",
+			"description_en": "Pre-1678 113.3-megapixel copperplate oval portrait engraving of French novelist and dramatist Georges de Scudéry (1601-1667) by Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Georges de Scudéry",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1678"
+		},
+		{
+			"seq": 16,
+			"stem": "Raffaello Morghen after Guido Reni - The Preaching of Saint John the Baptist 132 MP engraving (ante 1800, Polona G.31786 WAF.325)",
+			"description_en": "Pre-1800 132.4-megapixel large-folio copperplate engraving of Saint John the Baptist preaching in the wilderness by Raffaello Morghen (1758-1833) after Guido Reni (1575-1642) and Stefano Tofanelli; National Library of Poland.",
+			"categories": [
+				"Raffaello Morghen",
+				"Saint John the Baptist in art",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1800"
+		},
+		{
+			"seq": 18,
+			"stem": "Willem Hondius after Daniel Schultz - Portrait of King John II Casimir Vasa 12 MP engraving (1650, Polona G.221 Sz.6)",
+			"description_en": "1650 11.7-megapixel copperplate oval portrait engraving of King John II Casimir Vasa of Poland and Grand Duke of Lithuania (1609-1672) by Willem Hondius (after 1597-1652) after court painter Daniel Schultz (ca. 1615-1683); National Library of Poland.",
+			"categories": [
+				"Willem Hondius",
+				"John II Casimir of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 19,
+			"stem": "Freres Neurdein - Avignon Cathedral Papal Throne 13 MP albumen photograph (ca. 1885, Polona F.27060 II)",
+			"description_en": "Ca. 1885 12.6-megapixel architectural albumen photograph by French photographic studio Frères Neurdein (Étienne Neurdein, 1832-1918, and Antonin Neurdein, 1846-1914) showing the 14th-century papal throne inside Avignon Cathedral; National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Cathédrale Notre-Dame des Doms d'Avignon",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 20,
+			"stem": "Kloch and Dutkiewicz - Portrait of woman from the Wilkonski family circle albumen carte-de-visite (Warsaw 1866-1873, Polona F.48093 AFF.III-74)",
+			"description_en": "1866-1873 Warsaw albumen carte-de-visite studio portrait of a woman from the Wilkoński family circle by Kloch & Dutkiewicz (Ferdynand Kloch and Melecjusz Dutkiewicz, 1836-1898), stamped on mount and verso; National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"1860s photographs of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1866-1873",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Kloch and Dutkiewicz - Portrait of Antonina Proszkowska nee Wilkonska albumen carte-de-visite (Warsaw ca. 1866, Polona F.48428 AFF.III-74)",
+			"description_en": "Ca. 1866 Warsaw albumen carte-de-visite studio portrait of Antonina Proszkowska née Wilkońska (inscribed on verso) by Kloch & Dutkiewicz (Ferdynand Kloch and Melecjusz Dutkiewicz, 1836-1898), stamped on mount and verso; National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"1860s photographs of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1866",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Kloch and Dutkiewicz - Panorama of Warsaw across the Vistula River from Praga 75 MP albumen photograph (Warsaw 1866-1873, Polona F.41144 IV A)",
+			"description_en": "1866-1873 Warsaw 74.8-megapixel early albumen cityscape panorama of Warsaw Old Town and the Vistula River viewed from the Praga bank by Warsaw photographic studio Kloch & Dutkiewicz (Ferdynand Kloch and Melecjusz Dutkiewicz, 1836-1898); National Library of Poland.",
+			"categories": [
+				"Warsaw in the 1860s",
+				"Vistula in Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1866-1873",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Kloch and Dutkiewicz - Portrait of Jan Dunin-Borkowski albumen carte-de-visite (Warsaw 1869, Polona F.52210)",
+			"description_en": "1869 Warsaw albumen carte-de-visite studio portrait of Jan Dunin-Borkowski (inscribed on verso) by Kloch & Dutkiewicz (Ferdynand Kloch and Melecjusz Dutkiewicz, 1836-1898), stamped on mount and verso; National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"1860s photographs of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1869",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Kloch and Dutkiewicz - Studio portrait of Polish actress Helena Modrzejewska albumen carte-de-visite (Warsaw ca. 1870, Polona F.403)",
+			"description_en": "Ca. 1870 Warsaw albumen carte-de-visite studio portrait of renowned Polish actress Helena Modrzejewska (Helena Modjeska, 1840-1909) by Kloch & Dutkiewicz (Ferdynand Kloch and Melecjusz Dutkiewicz, 1836-1898), stamped on mount and verso; National Library of Poland.",
+			"categories": [
+				"Helena Modrzejewska",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Freres Neurdein - Paris Church of Saint-Germain-des-Pres street view 55 MP albumen photograph (Paris ca. 1887, Polona F.20870 F.T.IV A)",
+			"description_en": "Ca. 1887 Paris 54.9-megapixel architectural street-view albumen photograph of the Abbey Church of Saint-Germain-des-Prés with horse-drawn omnibus by Frères Neurdein (Étienne Neurdein, 1832-1918, and Antonin Neurdein, 1846-1914); National Library of Poland.",
+			"categories": [
+				"Neurdein",
+				"Église Saint-Germain-des-Prés",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1887",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 9 No. 217 26 August 1869 illustrated wooden church procession 26 MP front page (Warsaw S. Lewental 1869, Polona P.35004 A)",
+			"description_en": "26 August 1869 Warsaw 26.0-megapixel illustrated front page of Polish weekly \"Kłosy\" (Vol. 9, No. 217, published by Salomon Lewental) featuring a wood engraving of a village wooden church and procession; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 newspapers",
+				"National Library of Poland"
+			],
+			"date_override": "1869-08-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 17 No. 422 31 July 1873 Warsaw industrial factory view 25 MP front page (Warsaw S. Lewental 1873, Polona P.35004 A)",
+			"description_en": "31 July 1873 Warsaw 25.4-megapixel illustrated front page of Polish weekly \"Kłosy\" (Vol. 17, No. 422, published by Salomon Lewental) featuring a wood engraving of a steam-powered industrial factory complex in Warsaw; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 newspapers",
+				"National Library of Poland"
+			],
+			"date_override": "1873-07-31",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 6 No. 153 4 June 1868 illustrated scenic valley landscape 25 MP front page (Warsaw S. Lewental 1868, Polona P.35004 A)",
+			"description_en": "4 June 1868 Warsaw 24.5-megapixel illustrated front page of Polish weekly \"Kłosy\" (Vol. 6, No. 153, published by Salomon Lewental) featuring a mountain valley landscape wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 newspapers",
+				"National Library of Poland"
+			],
+			"date_override": "1868-06-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Johann Strauss II - Myrthenbluten Walzer Op. 395 green ornamental 12 MP St. Petersburg cover (St. Petersburg A. Buttner ca. 1880, Polona Mus.III.75.377)",
+			"description_en": "Ca. 1880 Saint Petersburg 11.9-megapixel green-tinted ornamental lithographed title page of Johann Strauss II's (1825-1899) \"Myrthenblüten\" Waltz, Op. 395, published by A. Büttner; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Strauss II - Zartobliwa polka Polish piano 20 MP score page (Warsaw Bernstein ca. 1860, Polona Mus.III.110.131 Cim.)",
+			"description_en": "Ca. 1860 Warsaw 20.2-megapixel engraved piano score page of Johann Strauss II's (1825-1899) \"Żartobliwa polka\", published by Bernstein; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Antoni Katski - Sokol Romances and Songs 28 MP St. Petersburg lithographed cover (St. Petersburg M. Bernard 1856, Polona Mus.III.127.028 Cim.)",
+			"description_en": "December 1856 Saint Petersburg 27.6-megapixel Russian lithographed vocal collection cover featuring a lyre and portrait vignette for Polish pianist-composer Antoni Kątski's (1817-1899) \"Sokol\", published by M. Bernard; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1856-12-22"
+		},
+		{
+			"seq": 32,
+			"stem": "Antoni Katski - Polonez Op. 162 piano 21 MP engraved score page (Warsaw Karol Bernstein ca. 1870, Polona Mus.III.78.744 Cim.)",
+			"description_en": "Ca. 1870 Warsaw 21.1-megapixel engraved piano score page of Polish composer Antoni Kątski's (1817-1899) \"Polonez\", Op. 162, published by Karol Bernstein; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Antoni Katski - Le Reveil du Lion Caprice heroique Op. 115 22 MP title page (Berlin and Poznan Bote and Bock ca. 1873, Polona Mus.III.94.340)",
+			"description_en": "Ca. 1873 Berlin/Poznań 21.9-megapixel title page of Antoni Kątski's (Antoine de Kontski, 1817-1899) celebrated concert piece \"Le Réveil du Lion : caprice héroïque\", Op. 115, published by E. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Nepomuk Hummel - 1tes Trio fur Pianoforte Violine und Violoncell Op. 12 13 MP title page (Vienna Tobias Haslinger 1824, Polona Mus.III.83.747 Cim.)",
+			"description_en": "1824 Vienna 13.4-megapixel engraved title page of Johann Nepomuk Hummel's (1778-1837) Piano Trio No. 1, Op. 12, published by Tobias Haslinger (1787-1842); National Library of Poland.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 35,
+			"stem": "Johann Nepomuk Hummel - Grande Sonata per il Clavicembalo o Piano Forte con Mandolina o Violino 26 MP title page (Vienna L. Maisch 1809-1814, Polona Mus.II.22.535 Cim.)",
+			"description_en": "1809-1814 Vienna 26.0-megapixel engraved calligraphic title page of Johann Nepomuk Hummel's (1778-1837) \"Grande Sonata\" for harpsichord or piano with obligato mandolin or violin, published by L. Maisch; National Library of Poland.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1809-1814"
+		}
+	]
+}
