@@ -1,0 +1,367 @@
+{
+	"batch": 273,
+	"summary_title": "Add Polona Batch 273 manifest and receipts",
+	"summary_body": "Adds 29 curated full-resolution scans (COM:OVERCAT parent-pruned): 1650 Krakow Sebastian Stawicki Jasna Gora sermon, six 56-174 MP maps (174 MP 1689 Rome Cantelli Prussia, 134 MP 1765 Bauer Battle of Krefeld, 83 MP Bug River mills, 80 MP 1840 Kalisz macadam roads, 79 MP 1772 Crimea, 56 MP Zolkiew border), eight master prints (120 MP Bartholomaus Kilian Wolfgang Endter, Philipp Kilian Anton Ulrich, Wolfgang Philipp Kilian John II Casimir, 1594 Sadeler St. William, 67 MP Oleszczynski Michal Glinski, two 80 MP hand-colored Martin Elias Ridinger anteater & wolverine/raccoon, 71 MP Ridinger bear), six 18-57 MP albumen photographs (1888 Friedrich Albert Schwartz Tangermunde & Wernigerode town halls, 1860 Adolphe Braun Zurich Town Hall, three Fratelli Alinari Florence views/reproductions), 1861 Tygodnik Illustrowany No. 83, and seven Strauss I/II and Mendelssohn scores.",
+	"creator_death_years": {
+		"Stawicki, Sebastian (1622-1670)": 1670,
+		"Cantelli, Giacomo (1643-1695) Autor": 1695,
+		"Bauer, Friedrich Wilhelm von (1731-1783)": 1783,
+		"Kilian, Bartholomäus (1630-1696). Rytownik": 1696,
+		"Kilian, Wolfgang Philipp (1654-1732)": 1732,
+		"Kilian, Philipp (1628-1693). Ryt": 1693,
+		"Sadeler, Raphael (ok. 1560-ok. 1632). Ryt": 1632,
+		"Oleszczyński, Antoni (1794-1879). Rytownik": 1879,
+		"Ridinger, Martin Elias (ca 1730-1780)": 1780,
+		"Ridinger, Johann Elias (1698-1767). Rytownik": 1767,
+		"Schwartz, Friedrich Albert (1836-1906)": 1906,
+		"Braun, Adolphe (1812-1877)": 1877,
+		"Strauss, Johann (1804-1849). Kompozytor": 1849,
+		"Strauss, Johann (1825-1899). Kompozytor": 1899,
+		"Strauss, Johann (1825-1899) Kompozytor": 1899,
+		"Mendelssohn-Bartholdy, Felix (1809-1847)": 1847
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Sebastian Stawicki - Ołtarz Jasna Góra dedication sermon Kraków 1650 title page (Polona BJ St. Dr. Aug. 3065)",
+			"description_en": "Baroque typographic title page of Ołtarz według wizerunku od Boga Mojżeszowi podanego by Polish preacher Sebastian Stawicki (1622–1670), celebrating the solemn translation of the Black Madonna to the new high altar funded by Chancellor Jerzy Ossoliński at Jasna Góra, printed in Kraków by Łukasz Kupisz in 1650. Jagiellonian Library (BJ St. Dr. Aug. 3065), 21.9 MP full-resolution scan.",
+			"categories": [
+				"1650 books",
+				"Polish-language books",
+				"Jasna Góra",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 3,
+			"stem": "Plan of part of the Bug River in Lublin Governorate showing watermills 1837-1844 83 MP (Polona ZZK 24 135)",
+			"description_en": "Hand-drawn manuscript hydrographic map Plan chasti reki Buga tekushchei v predelakh Liublinskoi Gubernii (Section of the Western Bug River in Lublin Governorate marking watermills), drawn between 1837 and 1844. National Library of Poland (ZZK 24 135), 82.9 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Manuscript maps",
+				"Western Bug"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1837–1844",
+			"author_override": "Anonymous surveyor (Lublin Governorate, 1837–1844)"
+		},
+		{
+			"seq": 4,
+			"stem": "Giacomo Cantelli - La Prussia Divisa in Reale e Ducale Rome De Rossi 1689 174 MP (Polona ZZK 18 606)",
+			"description_en": "Copperplate map La Prussia Divisa in Reale che appartiene al Rè di Polonia et in Ducale che spetta all'Elettore di Brandeburgo (Royal Prussia and Ducal Prussia), by Italian cartographer Giacomo Cantelli da Vignola (1643–1695), engraved by Antonio Barbey and published in Rome by Giovanni Giacomo De Rossi in 1689. National Library of Poland (ZZK 18 606), 174.2 MP full-resolution scan.",
+			"categories": [
+				"1689 maps",
+				"Old maps of Prussia",
+				"Giacomo Cantelli da Vignola"
+			],
+			"date_override": "1689"
+		},
+		{
+			"seq": 5,
+			"stem": "Christoph Hermann von Manstein - Nouvelle carte de la Crimée (1736-1738 campaigns) Lyon 1772 79 MP (Polona ZZK 1 388)",
+			"description_en": "Engraved military map Nouvelle carte de la Crimée selon le dessein des ingénieurs russes (Crimean Peninsula, Sea of Azov, and marches of Field Marshal Münnich and General Lacy in 1736–1738), from Christoph Hermann von Manstein's (1711–1757) Mémoires, engraved by J. J. Rolffsen and published in Lyon by Jean-Marie Bruyset in 1772. National Library of Poland (ZZK 1 388), 79.0 MP full-resolution scan.",
+			"categories": [
+				"1772 maps",
+				"Old maps of Crimea"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1772",
+			"author_override": "Christoph Hermann von Manstein (1711–1757), engraved by J. J. Rolffsen"
+		},
+		{
+			"seq": 8,
+			"stem": "Plan traktów w gubernii kaliskiej - macadamized road network plan of Kalisz Governorate 1840 80 MP (Polona ZZK 3 001)",
+			"description_en": "Hand-drawn colored transport map Plan traktów w gubernii kaliskiej z projektem wyrobienia znaczniejszych na sposób Macadama (Road network of Kalisz Governorate with planned macadam highways), dated 1840. National Library of Poland (ZZK 3 001), 79.9 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Manuscript maps",
+				"Old maps of Greater Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840",
+			"author_override": "Anonymous road engineer (Kalisz Governorate, 1840)"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Wilhelm von Bauer - Plan de la Bataille de Creveld (23 June 1758) The Hague 1765 134 MP (Polona ZZK 8 858)",
+			"description_en": "Seven Years' War battle map Plan de la Bataille de Creveld donnée le 23 Juin 1758 (Battle of Krefeld), surveyed by Friedrich Wilhelm von Bauer (1731–1783), engraved by Jakob van der Schley (1715–1779), and published in The Hague by Pierre Gosse and Daniel Pinet in 1765. National Library of Poland (ZZK 8 858), 133.7 MP full-resolution scan.",
+			"categories": [
+				"1765 maps",
+				"Battle of Krefeld",
+				"Old maps of Krefeld"
+			],
+			"date_override": "1765"
+		},
+		{
+			"seq": 10,
+			"stem": "Situations-Plan des Zolkiewer Kreisgrenze Grenzbezirks - hand-colored Galician border map 1815-1867 56 MP (Polona ZZK 5 818)",
+			"description_en": "Hand-drawn colored administrative map Situations-Plan des zu erklärenden Grenzbezirks von der Zolkiewer Kreisgrenze (Border district between Galicia / Zhovkva district and Kingdom of Poland), drawn between 1815 and 1867. National Library of Poland (ZZK 5 818), 56.4 MP full-resolution scan.",
+			"categories": [
+				"Maps made in the 19th century",
+				"Manuscript maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1815–1867",
+			"author_override": "Anonymous Galician surveyor (1815–1867)"
+		},
+		{
+			"seq": 11,
+			"stem": "Bartholomäus Kilian - Portrait of Nuremberg printer Wolfgang Endter copperplate engraving 1655-1696 120 MP (Polona G.30201-WAF.143)",
+			"description_en": "Baroque copperplate portrait engraving of Nuremberg publisher and bookseller Wolfgang Endter (1593–1659), engraved by Bartholomäus Kilian (1630–1696) between 1655 and 1696. National Library of Poland (G.30201/WAF.143), 120.0 MP full-resolution scan.",
+			"categories": [
+				"Bartholomäus Kilian",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "1655–1696"
+		},
+		{
+			"seq": 12,
+			"stem": "Wolfgang Philipp Kilian - Portrait of King John II Casimir Vasa copperplate engraving 1692 (Polona G.9906-III)",
+			"description_en": "Oval copperplate portrait engraving Joannes Casimirus Rex Poloniae (King John II Casimir Vasa, 1609–1672), engraved by Wolfgang Philipp Kilian (1654–1732) in 1692. National Library of Poland (G.9906/III), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"John II Casimir of Poland",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "1692"
+		},
+		{
+			"seq": 13,
+			"stem": "Philipp Kilian - Portrait of Anton Ulrich Duke of Brunswick-Wolfenbüttel copperplate engraving 1655-1693 39 MP (Polona BJ Graf. I. 23686)",
+			"description_en": "Baroque copperplate portrait engraving of Anthony Ulrich, Duke of Brunswick-Wolfenbüttel (1633–1714), engraved by Philipp Kilian (1628–1693) and published in Nuremberg by Johann Hoffmann. Jagiellonian Library (BJ Graf. I. 23686), 39.4 MP full-resolution scan.",
+			"categories": [
+				"Philipp Kilian",
+				"Anthony Ulrich, Duke of Brunswick-Wolfenbüttel",
+				"17th-century engraved portraits",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1655–1693"
+		},
+		{
+			"seq": 14,
+			"stem": "Raphael Sadeler after Maarten de Vos - Saint William of Aquitaine hermit engraving Munich 1594 23 MP (Polona BJ Graf. I. 17503)",
+			"description_en": "Copperplate engraving depicting Saint William of Gellone (Aquitaine) as a penitent hermit beside a rock overhang from Solitudo sive Vitae Patrum Eremicolarum, engraved by Raphael Sadeler (ca. 1560–ca. 1632) after Maarten de Vos (1532–1603) in Munich, 1594. Jagiellonian Library (BJ Graf. I. 17503), 22.6 MP full-resolution scan.",
+			"categories": [
+				"Raphael Sadeler",
+				"16th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1594"
+		},
+		{
+			"seq": 15,
+			"stem": "Antoni Oleszczyński - Historical scene of Prince Michał Gliński engraving ante 1850 67 MP (Polona G.56776-II)",
+			"description_en": "Historical steel/copperplate engraving illustrating Lithuanian-Ruthenian magnate Prince Michał Gliński (ca. 1470–1534), engraved by Antoni Oleszczyński (1794–1879) before 1850. National Library of Poland (G.56776/II), 67.0 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Michał Gliński",
+				"19th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1850"
+		},
+		{
+			"seq": 16,
+			"stem": "Martin Elias Ridinger - Tamandua (Anteater) hand-colored natural history engraving ca 1767 80 MP (Polona G.9224-II)",
+			"description_en": "Hand-colored natural history copperplate engraving Tamandua = Ameisenschlucker (Anteaters beneath a tree), engraved by Martin Elias Ridinger (ca. 1730–1780) in Augsburg around 1767. National Library of Poland (G.9224/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Martin Elias Ridinger",
+				"Hand-colored prints",
+				"Anteaters in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1767"
+		},
+		{
+			"seq": 17,
+			"stem": "Martin Elias Ridinger - Gulo and Raton (Wolverine and Raccoon) hand-colored engraving ca 1767 80 MP (Polona G.9265-II)",
+			"description_en": "Hand-colored natural history copperplate engraving Gulo, Raton animal Americanum = Vielfrass, Raton (Wolverine and raccoon), engraved by Martin Elias Ridinger (ca. 1730–1780) in Augsburg around 1767. National Library of Poland (G.9265/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Martin Elias Ridinger",
+				"Hand-colored prints",
+				"18th-century prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1767"
+		},
+		{
+			"seq": 18,
+			"stem": "Johann Elias Ridinger - Der Bär im Lager an den Pratzen saugend copperplate engraving ante 1767 71 MP (Polona G.48473-I)",
+			"description_en": "Natural history copperplate engraving Der Bär im Lager an den Pratzen saugend (Bear resting in its den licking its paws), engraved by Johann Elias Ridinger (1698–1767) in Augsburg before 1767. National Library of Poland (G.48473/I), 71.3 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Bears in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1767"
+		},
+		{
+			"seq": 20,
+			"stem": "Friedrich Albert Schwartz - Tangermünde Town Hall Brick Gothic gable albumen photograph 1888 27 MP (Polona F-952)",
+			"description_en": "Architectural albumen photograph of the Brick Gothic east gable of Tangermünde Town Hall (Rathaus Tangermünde, Saxony-Anhalt), photographed by Berlin architectural photographer Friedrich Albert Schwartz (1836–1906) in 1888. Catholic University of Lublin Library (F-952), 26.6 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Friedrich Albert Schwartz",
+				"Rathaus Tangermünde",
+				"Albumen prints"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 21,
+			"stem": "Friedrich Albert Schwartz - Wernigerode Town Hall half-timbered facade albumen photograph 1888 27 MP (Polona F-962)",
+			"description_en": "Architectural albumen photograph of the medieval half-timbered Wernigerode Town Hall (Rathaus Wernigerode, Harz), photographed by Friedrich Albert Schwartz (1836–1906) in 1888. Catholic University of Lublin Library (F-962), 27.4 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Friedrich Albert Schwartz",
+				"Wernigerode",
+				"Albumen prints"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 22,
+			"stem": "Adolphe Braun - Zurich Town Hall (Rathaus Zürich) on the Limmat albumen photograph 1860 18 MP (Polona F.117250-III)",
+			"description_en": "Early architectural albumen photograph of Rathaus Zürich (Zurich Town Hall along the Limmat River), photographed by Adolphe Braun (1812–1877) in 1860. National Library of Poland (F.117250/III), 18.4 MP full-resolution scan.",
+			"categories": [
+				"Adolphe Braun",
+				"Rathaus Zürich",
+				"Zürich in the 1860s"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Florence Uffizi Francesco Albani Dance of the Cupids albumen photograph ca 1880 56 MP (Polona F.12430-IV)",
+			"description_en": "Large-format albumen reproduction print Firenze, R. Galleria Uffizi: Danza di Genii by Francesco Albani, published by Fratelli Alinari (ed.ne Alinari) around 1880. National Library of Poland (F.12430/IV), 55.8 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Uffizi",
+				"Albumen prints"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890)"
+		},
+		{
+			"seq": 24,
+			"stem": "Fratelli Alinari - Florence Palazzo Pitti courtyard facade by Bartolomeo Ammannati albumen photograph ca 1870 56 MP (Polona F.12372-IV)",
+			"description_en": "Large-format architectural albumen print Firenze, R. Palazzo Pitti, la parte posteriore (Bartolomeo Ammannati courtyard facade and Boboli amphitheater view), published by Fratelli Alinari around 1870. National Library of Poland (F.12372/IV), 56.3 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Palazzo Pitti",
+				"Florence in the 1870s"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1870",
+			"author_override": "Fratelli Alinari (Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890)"
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Florence Galleria Palatina Perugino Lamentation over the Dead Christ albumen photograph ca 1880 57 MP (Polona F.12418-IV)",
+			"description_en": "Large-format albumen reproduction print Firenze, R. Galleria Pitti: La Deposizione di Croce by Pietro Perugino, published by Fratelli Alinari around 1880. National Library of Poland (F.12418/IV), 57.0 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Galleria Palatina (Florence)",
+				"Albumen prints"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890)"
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 83 (27 April 1861) front page with Gothic chalice wood engraving (Polona 1861)",
+			"description_en": "Illustrated front page of Polish weekly magazine Tygodnik Illustrowany, Vol. 3, No. 83 (27 April 1861), featuring a wood engraving of a medieval chalice (Kielich mszalny), published in Warsaw by Józef Unger (1817–1874). National Library of Poland, 17.3 MP full-resolution scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-04-27",
+			"author_override": "Published by Józef Unger (1817–1874)"
+		},
+		{
+			"seq": 27,
+			"stem": "Johann Strauss I - Leitartikel Walzer Warsaw Kaufmann ca 1860 title page (Polona Mus.III.79.995)",
+			"description_en": "Series title page Danses Nouvelles pour le Piano for Johann Strauss I's (1804–1849) Leitartikel Walzer, published in Warsaw by Joseph Kaufmann around 1860. National Library of Poland (Mus.III.79.995), 24.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 28,
+			"stem": "Johann Strauss II - Newa-Polka Op. 288 Warsaw Kaufmann 1862-1865 score (Polona Mus.III.116.660)",
+			"description_en": "First score page of Johann Strauss II's (1825–1899) Newa-Polka (Polka française), Op. 288, published in Warsaw by Joseph Kaufmann in 1862–1865. National Library of Poland (Mus.III.116.660), 27.2 MP full-resolution scan.",
+			"categories": [
+				"Sheet music",
+				"Johann Strauss II",
+				"1860s music"
+			],
+			"date_override": "1862–1865"
+		},
+		{
+			"seq": 29,
+			"stem": "Johann Strauss II - Patronessen Walzer Op. 266 St Petersburg Büttner ca 1865 title page (Polona Mus.III.72.510)",
+			"description_en": "Catalog series title page for Johann Strauss II's (1825–1899) Patronessen-Walzer, Op. 266, published in St. Petersburg by A. Büttner around 1865. National Library of Poland (Mus.III.72.510), 19.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Strauss II - Louischen Polka française Op. 339 Vienna Spina ca 1870 title page (Polona Mus.III.96.111)",
+			"description_en": "Floral calligraphic title page of Johann Strauss II's (1825–1899) Louischen, Polka française, Op. 339, published in Vienna by C. A. Spina around 1870. National Library of Poland (Mus.III.96.111), 21.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Strauss II - Deutsche Walzer Op. 220 Vienna Haslinger 1859 illustrated title page (Polona Mus.III.96.956)",
+			"description_en": "Illustrated oblong title page depicting allegorical Germania and eagle for Johann Strauss II's (1825–1899) Deutsche Walzer, Op. 220, published in Vienna by Carl Haslinger in 1859. National Library of Poland (Mus.III.96.956), 20.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1850s music"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 32,
+			"stem": "Felix Mendelssohn - Lieder ohne Worte (Songs without Words) Book 1 London Addison & Hollier ca 1850 title page (Polona Mus.III.145.884)",
+			"description_en": "Ornamental title page of Felix Mendelssohn's (1809–1847) Lieder ohne Worte = Songs without Words, Book 1 No. 1, published in London by Addison & Hollier around 1850. National Library of Poland (Mus.III.145.884), 22.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Felix Mendelssohn",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Felix Mendelssohn - Trois Caprices Op. 33 No. 2 Paris Brandus 1846 score (Polona Mus.III.162.035 Cim.)",
+			"description_en": "Opening score page of Felix Mendelssohn's (1809–1847) Trois Caprices pour le piano, Op. 33, No. 2, published in Paris by Brandus et Cie in 1846. National Library of Poland (Mus.III.162.035 Cim.), 25.2 MP full-resolution scan.",
+			"categories": [
+				"Sheet music",
+				"Felix Mendelssohn",
+				"1840s music"
+			],
+			"date_override": "1846"
+		}
+	]
+}
