@@ -1,0 +1,361 @@
+{
+	"batch": 266,
+	"summary_title": "Add Polona Batch 266 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution scans (COM:OVERCAT parent-pruned): seven 1514-1567 Renaissance prints (1529 Basel Caelius Aurelianus editio princeps, 1514 Nuremberg Ptolemy/Werner Geographia, 1517 Basel Bartolo, 1528 Basel Froben Augustine, three 1563-1567 Basel Herberstein Moscoviter wunderbare Historien including Vasili III woodcut), four 12-172 MP maps (172 MP 1710 Majer/Homann Wurttemberg, 142 MP 1662 Blaeu Dnieper, 122 MP 1819 Barbie du Bocage, 41 MP 1838 Ghent, 1846 Landeck), eight master prints (129 MP & 53 MP Celestin Nanteuil, 105 MP Robert Nanteuil Charles-Maurice Le Tellier, 86 MP Antoni Oleszczynski St. Hyacinth, Seweryn Oleszczynski Bonawentura Kudlicz, three Merian portraits), and seven Gounod, Bach/Jadassohn, Chopin, and Verdi scores.",
+	"creator_death_years": {
+		"Caelius Aurelianus": 500,
+		"Herberstein, Siegmund von (1486-1566)": 1566,
+		"Klaudiusz Ptolemeusz (ok. 100-ok. 168)": 168,
+		"Bartolo da Sassoferrato (1314-1357) Autor": 1357,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Blaeu, Joan (1596-1673) Autor Wydawca": 1673,
+		"Barbié du Bocage, Jean Denis (1760-1825). Autor": 1825,
+		"Majer, Johann (1608-1674)": 1712,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Nanteuil, Célestin (1813-1873). Rytownik": 1873,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893,
+		"Bach, Johann Sebastian (1685-1750)": 1750,
+		"Gounod, Charles François (1818-1893)": 1893,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Verdi, Giuseppe (1813-1901). Kompozytor": 1901,
+		"Verdi, Giuseppe (1813-1901) Kompozytor": 1901
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Caelius Aurelianus and Oribasius - Tardarum passionum libri V editio princeps Basel 1529 title page (Polona SD XVI.F.886)",
+			"description_en": "Title page of the 1529 editio princeps of Caelii Aureliani Siccensis Tardarum passionum libri V together with Oribasius's Euporiston, edited by Johann Sichard (1499–1552) and printed in Basel by Heinrich Petri in August 1529. National Library of Poland (SD XVI.F.886 adl.), 20.5 MP full-resolution scan.",
+			"categories": [
+				"1529 books",
+				"Latin-language books",
+				"Medicine in the 16th century",
+				"16th-century books from Switzerland",
+				"Title pages",
+				"Ancient Roman medicine"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1529-08",
+			"author_override": "Caelius Aurelianus (5th century) and Oribasius (326–403), ed. Johann Sichard (1499–1552)"
+		},
+		{
+			"seq": 2,
+			"stem": "Siegmund von Herberstein - Moscoviter wunderbare Historien Basel 1563 title page 24 MP (Polona SD XVI.F.885)",
+			"description_en": "Title page with Basel printer's mark of Siegmund von Herberstein's (1486–1566) Moscoviter wunderbare Historien (German edition of Rerum Moscoviticarum Commentarii translated by Heinrich Pantaleon), printed in Basel by Nikolaus Brylinger and Marx Russinger in 1563. National Library of Poland (SD XVI.F.885 adl.), 24.1 MP full-resolution scan.",
+			"categories": [
+				"1563 books",
+				"German-language books",
+				"16th-century books from Switzerland",
+				"Title pages",
+				"Printer's marks",
+				"Sigismund von Herberstein"
+			],
+			"date_override": "1563"
+		},
+		{
+			"seq": 3,
+			"stem": "Siegmund von Herberstein - Moscoviter wunderbare Historien Basel 1567 title page 20 MP (Polona SD XVI.F.535)",
+			"description_en": "Title page of the 1567 Basel edition of Siegmund von Herberstein's (1486–1566) Moscoviter wunderbare Historien, translated by Heinrich Pantaleon and printed by the heirs of Nikolaus Brylinger and Marx Russinger. National Library of Poland (SD XVI.F.535 adl.), 20.4 MP full-resolution scan.",
+			"categories": [
+				"1567 books",
+				"German-language books",
+				"16th-century books from Switzerland",
+				"Title pages",
+				"Printer's marks",
+				"Sigismund von Herberstein"
+			],
+			"date_override": "1567"
+		},
+		{
+			"seq": 4,
+			"stem": "Siegmund von Herberstein - Moscoviter wunderbare Historien Basel 1567 woodcut portrait of Grand Prince Vasili III 25 MP (Polona SD XVI.F.621)",
+			"description_en": "Full-page Renaissance woodcut portrait of Grand Prince Vasili III of Moscow enthroned (with Latin/German verse caption) from the 1567 Basel edition of Siegmund von Herberstein's (1486–1566) Moscoviter wunderbare Historien. National Library of Poland (SD XVI.F.621), 25.4 MP full-resolution scan.",
+			"categories": [
+				"1567 books",
+				"16th-century woodcuts",
+				"Vasily III, Grand Prince of Moscow",
+				"Sigismund von Herberstein"
+			],
+			"date_override": "1567"
+		},
+		{
+			"seq": 5,
+			"stem": "Claudius Ptolemy tr. Johannes Werner - Nova translatio primi libri Geographiae Nuremberg 1514 title page (Polona SD XVI.F.564)",
+			"description_en": "Title page of Johannes Werner's (1468–1528) Nova translatio primi libri Geographiae Cl. Ptolomaei (including Werner's treatise on four cordiform map projections and Regiomontanus's letter on the armillary meteoroscope), printed in Nuremberg by Johann Stuchs on 4 November 1514. National Library of Poland (SD XVI.F.564 adl.), 20.9 MP full-resolution scan.",
+			"categories": [
+				"1514 books",
+				"Latin-language books",
+				"16th-century books from Germany",
+				"Title pages",
+				"Ptolemy"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1514-11-04",
+			"author_override": "Claudius Ptolemy (ca. 100–ca. 168), tr. Johannes Werner (1468–1528)"
+		},
+		{
+			"seq": 6,
+			"stem": "Bartolo da Sassoferrato and Giovanni d Andrea - In utriusque iuris libros introductorium Basel 1517 woodcut title (Polona SD XVI.O.1226)",
+			"description_en": "Rubricated woodcut-bordered title page of In utriusque iuris libros introductorium, compiling legal treatises by Bartolo da Sassoferrato (1314–1357) and Giovanni d'Andrea (ca. 1270–1348), printed in Basel by Adam Petri in 1517. National Library of Poland (SD XVI.O.1226), 4.4 MP full-resolution scan.",
+			"categories": [
+				"1517 books",
+				"Latin-language books",
+				"16th-century books from Switzerland",
+				"16th-century woodcuts",
+				"Title pages",
+				"Bartolus de Saxoferrato"
+			],
+			"date_override": "1517"
+		},
+		{
+			"seq": 7,
+			"stem": "Saint Augustine ed. Erasmus - Tertius Tomus Operum Basel 1528 Froben title page (Polona 1528)",
+			"description_en": "Title page with Froben caduceus printer's mark of Volume 3 of the Opera Omnia of Saint Augustine of Hippo (354–430), edited by Erasmus of Rotterdam (1467–1536) and printed in Basel by the heirs of Johann Froben in 1528. Franciscan Order collection, 14.1 MP full-resolution scan.",
+			"categories": [
+				"1528 books",
+				"Latin-language books",
+				"16th-century books from Switzerland",
+				"Title pages",
+				"Printer's marks",
+				"Augustinus",
+				"Desiderius Erasmus"
+			],
+			"date_override": "1528"
+		},
+		{
+			"seq": 9,
+			"stem": "Nouveau plan de la ville de Gand - L. Defferrez engraved city map of Ghent 1838 41 MP (Polona ZZK 692)",
+			"description_en": "Nouveau plan de la ville de Gand dressé d'après de nouveaux matériaux jusqu'à 1838 (Engraved city plan of Ghent with marginal architectural elevations of civic monuments), engraved by L. Defferrez in Ghent, 1838. National Library of Poland (ZZK 692), 41.1 MP full-resolution scan.",
+			"categories": [
+				"1838 maps",
+				"Old maps of Ghent"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1838",
+			"author_override": "L. Defferrez (engraver, Ghent, 1838)"
+		},
+		{
+			"seq": 10,
+			"stem": "Joan Blaeu after Guillaume Le Vasseur de Beauplan - Tractus Borysthenis vulgo Dniepr (Cherkasy to mouth) Amsterdam 1662 142 MP (Polona ZZK 1 553)",
+			"description_en": "Tractus Borysthenis, vulgo Dniepr et Niepr dicti a civitate Czyrkassi ad ostia (Lower course of the Dnieper River from Cherkasy through the rapids to the Black Sea), published in Amsterdam by Joan Blaeu (1596–1673) in Atlas Maior, 1662. National Library of Poland (ZZK 1 553), 141.5 MP full-resolution scan.",
+			"categories": [
+				"1662 maps",
+				"Old maps of Ukraine",
+				"Joan Blaeu"
+			],
+			"date_override": "1662"
+		},
+		{
+			"seq": 11,
+			"stem": "Jean-Denis Barbié du Bocage - Recueil de cartes géographiques (Voyage du jeune Anacharsis) world map Paris 1819 122 MP (Polona ZZK 0.117)",
+			"description_en": "Historical geographic map from Jean-Denis Barbié du Bocage's (1760–1825) Recueil de cartes géographiques, plans, vues et médailles de l'ancienne Grèce relatifs au Voyage du jeune Anacharsis, published in Paris by Garnéry in 1819. National Library of Poland (ZZK 0.117), 121.5 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Maps of ancient Greece",
+				"Jean-Denis Barbié du Bocage"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 12,
+			"stem": "Schlesischer Bäder-Atlas - Umgegend von Landeck (Lądek-Zdrój) Breslau 1846 spa map (Polona ZZK 0.93)",
+			"description_en": "Umgegend von Landeck (Map of the spa town of Bad Landeck / Lądek-Zdrój and surrounding Silesian hills) from Schlesischer Bäder-Atlas, engraved by Heinrich Mahlmann (1812–1848) and published in Breslau by Eduard Trewendt in 1846. National Library of Poland (ZZK 0.93), 12.3 MP full-resolution scan.",
+			"categories": [
+				"1846 maps",
+				"Old maps of Silesia",
+				"Lądek-Zdrój"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1846",
+			"author_override": "Heinrich Mahlmann (1812–1848); pub. Eduard Trewendt (Breslau)"
+		},
+		{
+			"seq": 15,
+			"stem": "Johann Majer and Johann Baptist Homann - Ducatus Würtenbergici hand-colored map with coats of arms Nuremberg 1710 172 MP (Polona ZZK 2 201)",
+			"description_en": "Hand-colored copperplate map Ducatus Würtenbergici cum locis limitaneis (Duchy of Württemberg framed by heraldic shields of towns and domains), surveyed by Johann Majer (1641–1712) and published in Nuremberg by Johann Baptist Homann (1664–1724) in 1710. National Library of Poland (ZZK 2 201), 171.8 MP full-resolution scan.",
+			"categories": [
+				"1710 maps",
+				"Old maps of Württemberg",
+				"Maps by Johann Baptist Homann"
+			],
+			"date_override": "1710"
+		},
+		{
+			"seq": 16,
+			"stem": "Matthäus Merian - Portrait of John VIII Count of Nassau-Siegen copperplate engraving ca 1635 (Polona G.13367-I)",
+			"description_en": "Baroque copperplate portrait engraving of John VIII, Count of Nassau-Siegen (1583–1638) from Theatrum Europaeum, engraved by Matthäus Merian the Elder (1593–1650) around 1635. National Library of Poland (G.13367/I), 16.5 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"John VIII, Count of Nassau-Siegen",
+				"Theatrum Europaeum"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1635"
+		},
+		{
+			"seq": 17,
+			"stem": "Matthäus Merian - Portrait of Thomas Howard 14th Earl of Arundel copperplate engraving ante 1650 (Polona G.13418-I)",
+			"description_en": "Baroque copperplate portrait engraving of English art collector and statesman Thomas Howard, 14th Earl of Arundel (1585–1646) from Theatrum Europaeum, engraved by Matthäus Merian the Elder (1593–1650) before 1650. National Library of Poland (G.13418/I), 13.6 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Thomas Howard, 21st Earl of Arundel",
+				"Theatrum Europaeum"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1650"
+		},
+		{
+			"seq": 18,
+			"stem": "Matthäus Merian - Portrait of William Louis Count of Nassau-Dillenburg copperplate engraving 1635-1650 (Polona G.13372-I)",
+			"description_en": "Baroque copperplate portrait engraving of William Louis, Count of Nassau-Dillenburg (1560–1620), Stadtholder of Friesland, from Theatrum Europaeum, engraved by Matthäus Merian the Elder (1593–1650) between 1635 and 1650. National Library of Poland (G.13372/I), 16.1 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"William Louis, Count of Nassau-Dillenburg",
+				"Theatrum Europaeum"
+			],
+			"use_artwork_template": true,
+			"date_override": "1635–1650"
+		},
+		{
+			"seq": 19,
+			"stem": "Célestin Nanteuil - The Wanderer (Wędrowiec) Romantic lithograph 1841 53 MP (Polona G.53556-I)",
+			"description_en": "Romantic lithograph depicting a bearded traveler seated beside a rocky path with a staff, created by French artist Célestin Nanteuil (1813–1873) in 1841. National Library of Poland (G.53556/I), 53.3 MP full-resolution scan.",
+			"categories": [
+				"Célestin Nanteuil",
+				"19th-century lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841"
+		},
+		{
+			"seq": 20,
+			"stem": "Célestin Nanteuil - Souvenirs Romantic allegorical lithograph 1855 129 MP (Polona G.23236-III)",
+			"description_en": "Romantic allegorical lithograph Souvenirs showing an elderly scholar surrounded by dreamlike visionary figures, created by French printmaker Célestin Nanteuil (1813–1873) in 1855. National Library of Poland (G.23236/III), 128.8 MP full-resolution scan.",
+			"categories": [
+				"Célestin Nanteuil",
+				"19th-century lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1855"
+		},
+		{
+			"seq": 21,
+			"stem": "Robert Nanteuil - Portrait of Charles-Maurice Le Tellier Archbishop of Reims engraving 1663 105 MP (Polona G.30421-WAF.172)",
+			"description_en": "Copperplate portrait engraving of French prelate and bibliophile Charles-Maurice Le Tellier (1642–1710), later Archbishop of Reims, framed in an octagonal medallion with coat of arms, engraved by Robert Nanteuil (1623–1678) in 1663. National Library of Poland (G.30421/WAF.172), 104.8 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "1663"
+		},
+		{
+			"seq": 22,
+			"stem": "Seweryn Oleszczyński - Portrait of Polish actor Bonawentura Kudlicz lithograph Warsaw 1838 34 MP (Polona G.33857-WAF.641)",
+			"description_en": "Lithographed portrait of Polish actor, director, and pedagogue Bonawentura Kudlicz (1780–1848), drawn by Seweryn Oleszczyński (1801–1876) and printed at the Bank of Poland Lithography Workshop in Warsaw, 1838. National Library of Poland (G.33857/WAF.641), 34.0 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Bonawentura Kudlicz",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1838"
+		},
+		{
+			"seq": 23,
+			"stem": "Antoni Oleszczyński after Franciszek Paszkowski - Sanctus Hyacinthus (Saint Hyacinth of Poland) engraving 1851 86 MP (Polona G.24079-II)",
+			"description_en": "Steel/copperplate religious engraving Sanctus Hyacinthus (Saint Hyacinth of Poland, ca. 1185–1257) with architectural sanctuary scene, engraved by Antoni Oleszczyński (1794–1879) after Franciszek Paszkowski (1778–1856) in 1851. National Library of Poland (G.24079/II), 86.3 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Hyacinth of Poland",
+				"19th-century prints",
+				"Christian prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1851"
+		},
+		{
+			"seq": 24,
+			"stem": "Charles Gounod - Faust No. 19 Dall avito suol natal vocal score Paris ca 1870 (Polona Mus.III.95.861)",
+			"description_en": "Opening music page of cavatina No. 19 Dall'avito suol natal from Charles Gounod's (1818–1893) opera Faust, published in Paris by Choudens around 1870. National Library of Poland (Mus.III.95.861), 12.0 MP full-resolution scan.",
+			"categories": [
+				"Sheet music of Charles Gounod",
+				"Faust (opera)",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Johann Sebastian Bach arr. Salomon Jadassohn - Passionsmusik nach dem Evangelisten Johannes Leipzig 1880-1885 title page (Polona Mus.II.22.678)",
+			"description_en": "Title page of Johann Sebastian Bach's (1685–1750) St John Passion (Passionsmusik nach dem Evangelisten Johannes, BWV 245) in piano-vocal score arranged by Salomon Jadassohn (1831–1902), published in Leipzig by Breitkopf & Härtel in 1880–1885. National Library of Poland (Mus.II.22.678), 15.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Johann Sebastian Bach",
+				"1880s music"
+			],
+			"date_override": "1880–1885"
+		},
+		{
+			"seq": 26,
+			"stem": "Charles Gounod - La regina di Saba No. 8 Coro ed invocazione Milan Casa Ricordi ca 1865 title page (Polona BJ Muz. 13864 III 8)",
+			"description_en": "Title page of Italian vocal-piano edition of Charles Gounod's (1818–1893) opera La regina di Saba (La Reine de Saba, libretto by Jules Barbier and Michel Carré), No. 8 Coro ed invocazione, published in Milan by Casa Ricordi around 1865. Jagiellonian Library (BJ Muz. 13864 III 8), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Charles Gounod",
+				"La Reine de Saba (opera)",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Frédéric Chopin - Marche funèbre from Piano Sonata No. 2 Op. 35 Paris E. Heu ca 1880 title page (Polona Mus.III.161.007)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) Marche funèbre pour le piano from Piano Sonata No. 2, Op. 35 (\"exécutée aux funérailles de l'auteur\"), published in Paris by E. Heu around 1880. National Library of Poland (Mus.III.161.007), 10.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Piano Sonata No. 2 (Chopin)",
+				"Sheet music of Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Giuseppe Verdi - Il Trovatore No. 6 Stride la Vampa Paris Escudier ca 1870 title page (Polona Mus.III.91.592)",
+			"description_en": "Ornamental title page of Giuseppe Verdi's (1813–1901) Il Trovatore (libretto by Salvadore Cammarano), No. 6 Canzone Stride la vampa, published in Paris by Léon Escudier around 1870. National Library of Poland (Mus.III.91.592), 25.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Il trovatore",
+				"Sheet music of Giuseppe Verdi",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Giuseppe Verdi - La Traviata Scena ed aria Attendo attendo Warsaw Sennewald ca 1870 score (Polona Mus.III.94.195)",
+			"description_en": "Opening vocal-piano score page of Scena ed aria \"Attendo, attendo\" from Giuseppe Verdi's (1813–1901) opera La Traviata, published in Warsaw by Gustaw Sennewald around 1870. National Library of Poland (Mus.III.94.195), 23.7 MP full-resolution scan.",
+			"categories": [
+				"Sheet music of Giuseppe Verdi",
+				"La traviata",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Giuseppe Verdi - Un Ballo in Maschera No. 15 Teco io sto Vienna Spina ca 1862 title page (Polona Mus.III.95.863)",
+			"description_en": "Title page of Giuseppe Verdi's (1813–1901) Un Ballo in Maschera (libretto by Antonio Somma), No. 15 duet \"Teco io sto. Gran Dio\", published in Vienna by C. A. Spina around 1862. National Library of Poland (Mus.III.95.863), 22.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Un ballo in maschera",
+				"Sheet music of Giuseppe Verdi",
+				"1860s music"
+			],
+			"date_override": "ca. 1862"
+		}
+	]
+}
