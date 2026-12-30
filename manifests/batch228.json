@@ -1,0 +1,369 @@
+{
+	"batch": 228,
+	"summary_title": "Add Polona Batch 228 manifest and receipts",
+	"summary_body": "Adds 30 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1494-1638 prints (1494 Paris Michel Le Noir woodcut incunabulum De vitiis et virtutibus, 1512 Strasbourg Hieronymus Brunschwig Liber de arte distillandi furnace woodcut, 1638 Gdansk Johann Pauli De Liberalitate), eight 37-182 MP maps highlighted by three 178-182 MP sheets of Ernst Heinrich Beyrich's 1865 Geological Map of Lower Silesia (Bl. 1 Lowenberg, Bl. 3 Breslau, Bl. 5 Waldenburg), 119 MP 1782 Paris Rizzi Zannoni Poland, 101 MP 1809-1819 Louis Haryng Warsaw environs, 80 MP 1811 Leipzig Germany, and 1697/1729 Cluver maps, eight Baroque drawings & prints led by six original Bartolomeo Francesco & Bartolomeo Carlo Rastrelli Saint Petersburg palace/sculpture drawings (up to 108 MP), Johann Elias Ridinger, and General Karol Sierakowski, four color 1866-1868 Klosy front pages (Nos. 70, 146, 158, 167), and seven 1813-1885 scores (Beyer, Oesten, Ernst David Wagner — zero-image embed target for de:Ernst David Wagner, Josef Strauss/Offenbach, Liszt/Chopin, Gelinek/Rossini).",
+	"creator_death_years": {
+		"Brunschwig, Hieronymus (ca 1450-1512)": 1512,
+		"Beyrich, Ernst Heinrich (1815-1896). Autor": 1896,
+		"Rizzi Zannoni, Giovanni Antonio (1736-1814) Autor": 1814,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Beyer, Ferdinand (1803-1863)": 1863,
+		"Oesten, Max (1843-1917). Opracowanie": 1917,
+		"Wagner, Ernst David (1806-1883) Kompozytor": 1883,
+		"Strauss, Josef (1827-1870)": 1870,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Jelinek, Josef (1758-1825)": 1825
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Pauli and Henryk Nicolai - De Liberalitate Modestia et cognatis Virtutibus title page (Gdansk Georg Rhete 1638, Polona BJ St.Dr.Neolat.937-1-30)",
+			"description_en": "1638 Gdańsk 15.8-megapixel academic philosophical disputation title page \"De Liberalitate, Modestia, & cognatis Virtutibus\" held at the Gdańsk Academic Gymnasium under Professor Henryk Nicolai (1605-1660) with respondent Johann Pauli, printed by Georg Rhete; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1638 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1638",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Pseudo-Thomas Aquinas - De vitiis et virtutibus Quaternarius Michel Le Noir woodcut incunabulum title page (Paris 1494, Polona BJ St.Dr.Inc.3078)",
+			"description_en": "1494 Paris incunabulum title page of \"De vitiis et virtutibus, sive Quaternarius\" (attributed to Pseudo-Thomas Aquinas) featuring the large armorial woodcut printer's device of Michel Le Noir; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1494 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1494",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Hieronymus Brunschwig - Liber de arte distillandi de compositis distillation furnace woodcut title page (Strasbourg Johannes Gruninger 1512, Polona SD XVI.F.1350)",
+			"description_en": "1512 Strasbourg 20.5-megapixel first-edition Renaissance woodcut title spread of Hieronymus Brunschwig's (ca. 1450-1512) landmark pharmaceutical and distillation treatise \"Liber de arte distillandi de compositis\" depicting an apothecary laboratory furnace, printed by Johannes Grüninger; National Library of Poland.",
+			"categories": [
+				"Hieronymus Brunschwig",
+				"1512 books",
+				"German-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1512"
+		},
+		{
+			"seq": 4,
+			"stem": "Louis Haryng - Plan des environs de Varsovie 101 MP topographical map (1809-1819, Polona ZZK 5 997)",
+			"description_en": "1809-1819 101.2-megapixel French-language topographical map of Warsaw and surrounding Vistula valley settlements (\"Plan des environs de Varsovie\") by Louis Haryng; National Library of Poland.",
+			"categories": [
+				"Old maps of Warsaw",
+				"1810s maps",
+				"National Library of Poland"
+			],
+			"date_override": "1809-1819",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Johann Conrad Hinrichs - Nouvelle carte de l'Allemagne routes de postes 80 MP map (Leipzig 1811, Polona ZZK 1 892)",
+			"description_en": "1811 Leipzig 80.4-megapixel hand-colored Napoleonic postal map of Germany and neighboring states (\"Nouvelle carte de l'Allemagne et des états qui l'avoisinent contenant toutes les routes de postes\"), engraved by Fr. E. Müller and published by Johann Conrad Hinrichs (1763-1813); National Library of Poland.",
+			"categories": [
+				"1811 maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1811",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Ernst Heinrich Beyrich - Geologische Karte von dem Niederschlesischen Gebirge Bl. 3 Breslau 178 MP geological map (Berlin 1865, Polona ZZK 26 844)",
+			"description_en": "1865 Berlin 178.2-megapixel chromolithographed Sheet 3 (Breslau / Wrocław) from \"Geologische Karte von dem Niederschlesischen Gebirge und den angrenzenden Gegenden\" by Ernst Heinrich Beyrich (1815-1896), Gustav Rose (1798-1873), Justus Roth (1818-1892), and Wilhelm Runge, published by Simon Schropp; National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"Old maps of Silesia",
+				"1865 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 7,
+			"stem": "Philipp Cluver and Pieter de Coup - Italiae Gallicae sive Galliae Cisalpinae 37 MP map (Amsterdam 1729, Polona ZZK 22 816)",
+			"description_en": "1729 Amsterdam 36.9-megapixel engraved historical map of Cisalpine Gaul / Northern Italy (\"Italiae Gallicae sive Galliae Cisalpinae conterminarumque terrarum vetus et nova descriptio\") after Philipp Clüver (1580-1622), published by Pieter de Coup (1684-1731); National Library of Poland.",
+			"categories": [
+				"Philipp Clüver",
+				"Old maps of Italy",
+				"1729 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1729",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Philipp Cluver and Johann Wolters - Veteris et novae Regni Poloniae Magnique Ducatus Lithuaniae 47 MP map (Amsterdam 1697, Polona ZZK 5 371)",
+			"description_en": "1697 Amsterdam 47.1-megapixel engraved map of the Polish-Lithuanian Commonwealth (\"Veteris et novae Regni Poloniae Magnique Ducatus Lithuaniae cum suis palatinatibus ac confiniis descriptio\") after Philipp Clüver (1580-1622), published by Johann Wolters; National Library of Poland.",
+			"categories": [
+				"Philipp Clüver",
+				"1697 maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1697",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Ernst Heinrich Beyrich - Geologische Karte von dem Niederschlesischen Gebirge Bl. 1 Lowenberg 180 MP geological map (Berlin 1865, Polona ZZK 26 842)",
+			"description_en": "1865 Berlin 179.5-megapixel chromolithographed Sheet 1 (Löwenberg / Lwówek Śląski) from \"Geologische Karte von dem Niederschlesischen Gebirge und den angrenzenden Gegenden\" by Ernst Heinrich Beyrich (1815-1896), Gustav Rose, Justus Roth, and Wilhelm Runge, published by Simon Schropp; National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"Old maps of Silesia",
+				"1865 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 10,
+			"stem": "Giovanni Antonio Rizzi Zannoni - Carte generale de la Pologne 119 MP map (Paris Jean Lattre 1782, Polona ZZK 14 832)",
+			"description_en": "1782 Paris 118.6-megapixel engraved map \"Carte générale de la Pologne avec tous les États qui en dépendent\" by Giovanni Antonio Rizzi Zannoni (1736-1814), published by Jean Lattré; National Library of Poland.",
+			"categories": [
+				"Giovanni Antonio Rizzi Zannoni",
+				"1782 maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 11,
+			"stem": "Ernst Heinrich Beyrich - Geologische Karte von dem Niederschlesischen Gebirge Bl. 5 Waldenburg 182 MP geological map (Berlin 1865, Polona ZZK 26 846)",
+			"description_en": "1865 Berlin 182.4-megapixel chromolithographed Sheet 5 (Waldenburg / Wałbrzych coal basin) from \"Geologische Karte von dem Niederschlesischen Gebirge und den angrenzenden Gegenden\" by Ernst Heinrich Beyrich (1815-1896), Gustav Rose, Justus Roth, and Wilhelm Runge, published by Simon Schropp; National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"Old maps of Silesia",
+				"1865 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 12,
+			"stem": "Bartolomeo Carlo Rastrelli - Saint Matthew sculptural drawing (ca. 1736, Polona R.5495)",
+			"description_en": "Ca. 1736 Saint Petersburg pen-and-wash Baroque sculpture design drawing depicting Saint Matthew the Evangelist with angel (\"St. Mateo\") by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"Saint Matthew",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1736"
+		},
+		{
+			"seq": 13,
+			"stem": "After Aleksander Ludwik Molinari - Portrait of General Karol Sierakowski 45 MP lithograph (1825-1850, Polona G.10461-II)",
+			"description_en": "1825-1850 45.4-megapixel lithograph portrait of Polish artillery general and Kościuszko Uprising commander Karol Sierakowski (1752-1820, \"Karol Sierakowski, generał artylleryi\") after Aleksander Ludwik Molinari (1805-1868); National Library of Poland.",
+			"categories": [
+				"Karol Sierakowski",
+				"19th-century lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1825-1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Bartolomeo Francesco Rastrelli - Copie de la facade du Palais d'Ete Saint Petersburg Summer Palace 70 MP elevation (1732, Polona R.5324-WAF.91)",
+			"description_en": "1732 Saint Petersburg 69.6-megapixel Baroque architectural elevation drawing of the Summer Palace of Empress Anna Ioannovna facing the Neva River (\"Copie de la façade du Palais d'Été bâti vis à vis la grande rivière\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1732"
+		},
+		{
+			"seq": 15,
+			"stem": "Johann Elias Ridinger - Den Kopf an dem Degen prasentirend in Courbetten equestrian engraving (Augsburg 1734-1767, Polona G.32530)",
+			"description_en": "1734-1767 Augsburg dressage equestrian copperplate engraving (\"Den Kopf an dem Degen präsentirend in Courbetten = En présentant la tête dans les courbettes\") by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"National Library of Poland"
+			],
+			"date_override": "1734-1767"
+		},
+		{
+			"seq": 16,
+			"stem": "Bartolomeo Francesco Rastrelli - Prospect du trone de la Grande Salle du nouveau Palais d'Hiver 59 MP drawing (Saint Petersburg 1759, Polona R.5267-WAF.84)",
+			"description_en": "1759 Saint Petersburg 59.3-megapixel Baroque architectural elevation drawing of the Imperial Throne baldachin for the Great Hall of the new Winter Palace (\"Prospect du trône de la Grande Salle du nouveau Palais d'Hiver\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "1759"
+		},
+		{
+			"seq": 17,
+			"stem": "Bartolomeo Francesco Rastrelli - Throne Room architectural section drawing 108 MP (ante 1771, Polona R.5331-WAF.92)",
+			"description_en": "Pre-1771 Saint Petersburg 107.8-megapixel architectural wall-section drawing of an imperial throne room by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1771"
+		},
+		{
+			"seq": 18,
+			"stem": "Bartolomeo Francesco Rastrelli - Two caryatid wall ornament sketches for Third Winter Palace Throne Room (1732-1736, Polona R.5491)",
+			"description_en": "1732-1736 Saint Petersburg pen-and-wash decorative architectural sketch of two sculpted caryatid pilasters for the Throne Room of the Third Winter Palace by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "1732-1736"
+		},
+		{
+			"seq": 19,
+			"stem": "Bartolomeo Carlo Rastrelli - Baroque funerary monument design with portrait bust drawing (1703-1715, Polona R.5512)",
+			"description_en": "1703-1715 Baroque sculptural design drawing for a nobleman's funerary monument crowned with a sculpted portrait bust and allegorical figures, by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1703-1715"
+		},
+		{
+			"seq": 21,
+			"stem": "Klosy Vol. 6 No. 146 16 April 1868 front page Rysunki Jana Matejki (Warsaw Salomon Lewental 1868, Polona P.35004 A-1868-146)",
+			"description_en": "16 April 1868 Warsaw 24.4-megapixel front page of the illustrated weekly \"Kłosy\" (Vol. 6, No. 146), published by Salomon Lewental, featuring a wood engraving after Jan Matejko (\"Rysunki Jana Matejki\"); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-04-16",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 22,
+			"stem": "Klosy Vol. 7 No. 167 10 September 1868 front page (Warsaw Salomon Lewental 1868, Polona P.35004 A-1868-167)",
+			"description_en": "10 September 1868 Warsaw 24.5-megapixel front page of the illustrated weekly \"Kłosy\" (Vol. 7, No. 167), published by Salomon Lewental, featuring a mountain waterfall wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-09-10",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Klosy Vol. 7 No. 158 9 July 1868 front page (Warsaw Salomon Lewental 1868, Polona P.35004 A-1868-158)",
+			"description_en": "9 July 1868 Warsaw 24.5-megapixel front page of the illustrated weekly \"Kłosy\" (Vol. 7, No. 158), published by Salomon Lewental, featuring an architectural wood engraving of a historic manor; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1868-07-09",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Klosy Vol. 3 No. 70 31 October 1866 front page (Warsaw Salomon Lewental 1866, Polona P.35004 A-1866-70)",
+			"description_en": "31 October 1866 Warsaw 14.3-megapixel front page of the illustrated weekly \"Kłosy\" (Vol. 3, No. 70), published by Salomon Lewental, featuring a wood-engraved portrait; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1866 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1866-10-31",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Ferdinand Beyer - Repertoire des jeunes pianistes La Favorite de Donizetti title page (Mainz Schott ca. 1855, Polona Mus.III.75.395)",
+			"description_en": "Ca. 1855 Mainz 11.8-megapixel rose-paper sheet music title page of \"Répertoire des jeunes pianistes\" (8e Suite on Gaetano Donizetti's \"La Favorite\") by Ferdinand Beyer (1803-1863), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Ferdinand Beyer",
+				"La Favorite",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 26,
+			"stem": "Max Oesten after Franz Schubert - Lieder von Franz Schubert Standchen Op. 131 No. 2 title page (Berlin C. Simon 1885, Polona Mus.III.91.678)",
+			"description_en": "1885 Berlin 30.5-megapixel sheet music title page of \"Lieder von Franz Schubert: Concertmässig als Duos für Harmonium und Pianoforte\" (Op. 131, No. 2 Ständchen) arranged by Max Oesten (1843-1917), published by Carl Simon; National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 27,
+			"stem": "Ernst David Wagner after Franz Schubert - Melodies de Schubert Op. 40 No. 12 Am Meer title page (Berlin Schlesinger ca. 1880, Polona Mus.III.93.548)",
+			"description_en": "Ca. 1880 Berlin 23.0-megapixel sheet music title page of \"Mélodies de Schubert transcrites pour piano d'une manière facile\", Op. 40 (No. 12 Am Meer, lyrics by Heinrich Heine), transcribed by German composer and music director Ernst David Wagner (1806-1883), published by Schlesinger (Robert Lienau); National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Josef Strauss after Jacques Offenbach - Quadrille uber Grossherzogin von Gerolstein sheet music (Warsaw J. Kaufmann ca. 1870, Polona Mus.III.162.235 Cim)",
+			"description_en": "Ca. 1870 Warsaw 13.8-megapixel engraved first page of Josef Strauss's (1827-1870) \"Quadrille über beliebte Motive der Offenbach'schen Oper Grossherzogin von Gerolstein\", published by Joseph Kaufmann; National Library of Poland.",
+			"categories": [
+				"Josef Strauss",
+				"La Grande-Duchesse de Gérolstein",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Jacques Offenbach arranged by Josef Strauss - La belle Helene Quadrille title page (Warsaw J. Kaufmann ca. 1865, Polona Mus.III.102.095 Cim)",
+			"description_en": "Ca. 1865 Warsaw 12.0-megapixel sheet music title page of \"La belle Hélène, opéra bouffe de J. Offenbach: Quadrille par Strauss\", published by Joseph Kaufmann; National Library of Poland.",
+			"categories": [
+				"La Belle Hélène",
+				"Josef Strauss",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Franz Liszt after Frederic Chopin - 6 Chants polonais Op. 74 de Fr. Chopin title page (Berlin Schlesinger ca. 1875, Polona Mus.III.72.768 Cim)",
+			"description_en": "Ca. 1875 Berlin 12.9-megapixel engraved title page of Franz Liszt's (1811-1886) piano transcriptions \"6 Chants polonais, Op. 74 de Fr. Chopin\", dedicated to Princess Marie zu Hohenlohe-Schillingsfürst, published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 31,
+			"stem": "Josef Gelinek after Gioachino Rossini - Variations No. 96 sur Di tanti palpiti de Tancredi title page (Berlin F. S. Lischke 1813, Polona Mus.II.20.733 Cim)",
+			"description_en": "1813 Berlin 21.8-megapixel oblong engraved title page of \"Variations pour le piano-forte, No. 96, sur la cavatine Di tanti palpiti de l'opéra Tancredi\" by Josef Gelinek (1758-1825) on Gioachino Rossini's opera, published by F. S. Lischke; National Library of Poland.",
+			"categories": [
+				"Tancredi",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1813"
+		}
+	]
+}
