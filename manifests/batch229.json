@@ -1,0 +1,335 @@
+{
+	"batch": 229,
+	"summary_title": "Add Polona Batch 229 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): seven landmark 1468-1588 incunabula & Renaissance prints (1468-1469 Strasbourg Johann Mentelin St. Augustine De arte praedicandi, 1485 Leipzig Konrad Kachelofen, 1492 Lubeck Bartholomaeus Ghotan & 1500 Nuremberg Anton Koberger St. Bridget Revelationes, 1518 Vienna woodcut Heinrich Schreiber/Grammateus barrel-gauging treatise, 1563 Nysa Johann Cruciger, 1588 Basel Reinhold Heidenstein De bello Moscovitico at Czartoryski Library), seven 33-184 MP maps (184 MP & 180 MP 1865 Beyrich Lower Silesia Bl. 4 Hirschberg & Bl. 2 Liegnitz, 183 MP ca. 1854 Hermann Berghaus Ottoman Empire, 165 MP 1751 Homann Heirs Dresden-Warsaw road map, 120 MP 1716 C. V. de Orken Plan de Lublin, 38 MP 1812 Leopold Goluchowski Plan of Lubartow & Leczna — zero-image embed target for pl:Leopold Gołuchowski, 1708 Daniel de la Feuille world map), four Baroque/Polish drawings & prints (Bartolomeo Carlo & Francesco Rastrelli, Antoni Oleszczynski Prussian Homage, Michal Stachowicz Tomb of Casimir the Great), three verso-stamped Edward Trzemeski Lviv portraits (Teofila Nowakowska & Seweryn Skrzynski), and six 1838-1885 Liszt/Schubert/Mendelssohn, Florian Hermann, Grigory Khodorovsky, and Edward Wolff scores.",
+	"creator_death_years": {
+		"Brygida (święta ; 1303-1373) Autor": 1373,
+		"Schreiber, Heinrich (1492-1525)": 1525,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Heidenstein, Reinhold (1533-1620)": 1620,
+		"Gołuchowski, Leopold (ca 1780-1822)": 1822,
+		"Beyrich, Ernst Heinrich (1815-1896). Autor": 1896,
+		"La Feuille, Daniel de (1640-1709) Autor Wydawca": 1709,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Stachowicz, Michał (1768-1825)": 1825,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Hermann, Florian": 1892,
+		"Hodorovs'kij, Grigorìj Kostântinovič (1853-1927)": 1927,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Wolff, Edward (1816-1880)": 1880
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Bridget of Sweden - Revelationes Vita abbreviata s. Birgittae incunabulum opening leaf (Lubeck Bartholomaeus Ghotan 1492, Polona SD Inc.F.1133)",
+			"description_en": "1492 Lübeck 18.2-megapixel first-edition incunabulum leaf with woodcut initial of Saint Bridget of Sweden's (1303-1373) \"Revelationes\", with prefaces by Cardinal Juan de Torquemada and Mathias of Linköping, printed by Bartholomaeus Ghotan for Vadstena Abbey; National Library of Poland.",
+			"categories": [
+				"Bridget Haraldsdotter",
+				"1492 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1492"
+		},
+		{
+			"seq": 2,
+			"stem": "Heinrich Schreiber Grammateus - Libellus de compositione regularum pro vasorum mensuratione woodcut title page (Vienna Lukas Alantsee 1518, Polona BJ St.Dr.Cim.4732)",
+			"description_en": "1518 Vienna 22.1-megapixel Renaissance architectural woodcut-bordered title page of mathematician Heinrich Schreiber's (Henricus Grammateus, 1492-1525) barrel-gauging treatise \"Libellus de compositione regularum pro vasorum mensuratione\", published by Lukas Alantsee; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1518 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1518"
+		},
+		{
+			"seq": 3,
+			"stem": "Pseudo-Thomas Aquinas - Tractatus solennis de arte et vero modo predicandi incunabulum title page (Leipzig Konrad Kachelofen 1485, Polona BJ St.Dr.Inc.2839)",
+			"description_en": "1485 Leipzig 22.3-megapixel gothic incunabulum title page of \"Tractatus solennis de arte et vero modo predicandi\" (Pseudo-Thomas Aquinas), printed by Konrad Kachelofen; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1485 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1485",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Augustine of Hippo - De arte praedicandi De doctrina christiana lib. IV rubricated incunabulum (Strasbourg Johann Mentelin 1468-1469, Polona SD Inc.F.1275 adl)",
+			"description_en": "1468-1469 Strasbourg 14.5-megapixel early incunabulum opening leaf with hand-rubricated red initial and paragraph marks of Saint Augustine of Hippo's (354-430) \"De arte praedicandi\" (Book IV of De doctrina christiana), printed by Johann Mentelin (1410-1478); National Library of Poland.",
+			"categories": [
+				"Augustinus",
+				"1469 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1469"
+		},
+		{
+			"seq": 5,
+			"stem": "Reinhold Heidenstein - De bello Moscovitico quod Stephanus Rex Poloniae gessit title page (Basel Konrad Waldkirch 1588, Polona Czartoryski 208 II Cim)",
+			"description_en": "1588 Basel 20.3-megapixel title page with woodcut printer's device of royal secretary Reinhold Heidenstein's (1533-1620) chronicle of King Stephen Báthory's Livonian War campaigns \"De bello Moscovitico quod Stephanus Rex Poloniae gessit commentariorum libri VI\", printed by Konrad Waldkirch; Princes Czartoryski Library, Kraków.",
+			"categories": [
+				"1588 books",
+				"Latin-language books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1588"
+		},
+		{
+			"seq": 6,
+			"stem": "De origine v. evangelii ecloga Tityrus with Hartmann Schopper epigram title page (Nysa Johann Cruciger 1563, Polona SD XVI.Qu.1102 adl)",
+			"description_en": "1563 Nysa (Neisse) Renaissance title page of \"De origine v. evangelii eiusque praecipuis ministris et propugnatoribus ecloga Tityrus\" with epigram by Hartmann Schopper (ca. 1542-1595), printed by Johann Cruciger; National Library of Poland.",
+			"categories": [
+				"1563 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1563",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Bridget of Sweden - Revelationes hand-rubricated incunabulum opening leaf (Nuremberg Anton Koberger 1500, Polona SD Inc.F.1783)",
+			"description_en": "21 September 1500 Nuremberg 18.5-megapixel hand-rubricated two-column incunabulum opening leaf of Saint Bridget of Sweden's (1303-1373) \"Revelationes\", printed by Anton Koberger (ca. 1440-1513); National Library of Poland.",
+			"categories": [
+				"Bridget Haraldsdotter",
+				"1500 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1500-09-21"
+		},
+		{
+			"seq": 8,
+			"stem": "Hermann Berghaus and Friedrich von Stulpnagel - Ubersichts-Karte des Turkischen Reichs 183 MP Ottoman Empire map (Gotha Justus Perthes ca. 1854, Polona ZZK 13 158)",
+			"description_en": "Ca. 1854 Gotha 182.6-megapixel hand-colored Crimean War era overview map of the Ottoman Empire in Europe and Asia (\"Übersichts-Karte des Türkischen Reichs in Europa und Asien\") by Hermann Berghaus (1828-1890) using Friedrich von Stülpnagel's data, published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Hermann Berghaus",
+				"Old maps of the Ottoman Empire",
+				"1854 maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1854",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Leopold Goluchowski - Plan miasta Lubartowa i Leczny 38 MP dual town map (1812, Polona ZZK 6 940)",
+			"description_en": "1812 38.4-megapixel hand-colored dual town plan of Lubartów and Łęczna along the Wieprz River (\"Plan miasta Lubartowa i Łęczny\") drawn by Duchy of Warsaw Army captain Leopold Gołuchowski (ca. 1780-1822); National Library of Poland.",
+			"categories": [
+				"Lubartów",
+				"Łęczna",
+				"1812 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1812"
+		},
+		{
+			"seq": 11,
+			"stem": "Ernst Heinrich Beyrich - Geologische Karte von dem Niederschlesischen Gebirge Bl. 2 Liegnitz 180 MP geological map (Berlin 1865, Polona ZZK 26 843)",
+			"description_en": "1865 Berlin 180.0-megapixel chromolithographed Sheet 2 (Liegnitz / Legnica) from \"Geologische Karte von dem Niederschlesischen Gebirge und den angrenzenden Gegenden\" by Ernst Heinrich Beyrich (1815-1896), Gustav Rose, Justus Roth, and Wilhelm Runge, published by Simon Schropp; National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"Old maps of Silesia",
+				"1865 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 12,
+			"stem": "Ernst Heinrich Beyrich - Geologische Karte von dem Niederschlesischen Gebirge Bl. 4 Hirschberg 184 MP geological map (Berlin 1865, Polona ZZK 26 845)",
+			"description_en": "1865 Berlin 184.1-megapixel chromolithographed Sheet 4 (Hirschberg / Jelenia Góra and the Karkonosze Mountains) from \"Geologische Karte von dem Niederschlesischen Gebirge und den angrenzenden Gegenden\" by Ernst Heinrich Beyrich (1815-1896), Gustav Rose, Justus Roth, and Wilhelm Runge, published by Simon Schropp; National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"Old maps of Silesia",
+				"1865 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 13,
+			"stem": "C. V. de Orken - Plan de la Ville et Fauxbourgs de Lublin 120 MP city map (Lublin 1716, Polona WBP Lublin 1-VI)",
+			"description_en": "1716 119.7-megapixel historic manuscript-style plan of the city and suburbs of Lublin (\"Plan De la Ville et Fauxbourgs de Lublin\") by C. V. de Örken; Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"Old maps of Lublin",
+				"1716 maps"
+			],
+			"date_override": "1716",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel de la Feuille - Mappemonde planisphere ou carte generale du Monde 33 MP world map (Amsterdam 1708, Polona ZZK 5 278)",
+			"description_en": "1708 Amsterdam 32.6-megapixel double-hemisphere world map with polar and astronomical corner vignettes (\"Mapemonde planisphère ou carte générale du Monde\") by Daniel de la Feuille (1640-1709); National Library of Poland.",
+			"categories": [
+				"Daniel de La Feuille",
+				"Old maps of the world",
+				"1708 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1708"
+		},
+		{
+			"seq": 15,
+			"stem": "Homann Heirs - Polnische Reise Karte von Dresden nach Warschau 165 MP road map (Nuremberg 1751, Polona ZZK 14 864)",
+			"description_en": "1751 Nuremberg 165.4-megapixel two-strip Saxon-Polish royal travel route map from Dresden to Warsaw via Breslau and via Großglogau (\"Polnische Reise Karte über die vornehmsten Passagen von Dresden nach Warschau\"), published by Homannsche Erben; National Library of Poland.",
+			"categories": [
+				"Maps by Homannsche Erben",
+				"Old maps of Poland",
+				"1751 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1751",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 16,
+			"stem": "Bartolomeo Carlo Rastrelli - Tomb design for Marshal Noel Bouton de Chamilly drawing (1715, Polona R.5508)",
+			"description_en": "1715 Baroque sculptural drawing proposing an apse tomb monument for Marshal of France Noël Bouton de Chamilly (1636-1715) by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"Noël Bouton de Chamilly",
+				"National Library of Poland"
+			],
+			"date_override": "1715"
+		},
+		{
+			"seq": 18,
+			"stem": "Bartolomeo Francesco Rastrelli - Rococo palace interior wall ornament architectural sketch (1751-1760, Polona R.5500)",
+			"description_en": "1751-1760 Saint Petersburg pen-and-wash Rococo interior wall and molding ornament design drawing by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1751-1760"
+		},
+		{
+			"seq": 20,
+			"stem": "Antoni Oleszczynski - Prussian Homage Albert of Prussia kneeling before King Sigismund I engraving (1829-1844, Polona G.1957)",
+			"description_en": "1829-1844 historical steel engraving depicting Duke Albert of Prussia paying feudal homage in Kraków in 1525 (titled \"Albrecht xiążę pruskie oddaje hołd...\") by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Prussian Homage",
+				"National Library of Poland"
+			],
+			"date_override": "1829-1844"
+		},
+		{
+			"seq": 23,
+			"stem": "Michal Stachowicz - Tomb of King Casimir III the Great in Wawel Cathedral pencil drawing (Krakow 1817-1818, Polona R.385-I)",
+			"description_en": "1817-1818 Kraków architectural pencil drawing of the Gothic marble tomb canopy of King Casimir III the Great in Wawel Cathedral by Michał Stachowicz (1768-1825); National Library of Poland.",
+			"categories": [
+				"Michał Stachowicz",
+				"Wawel Cathedral",
+				"National Library of Poland"
+			],
+			"date_override": "1817-1818"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Trzemeski - Actress Teofila Nowakowska in stage role cabinet photograph (Lviv ca. 1880, Polona F.460)",
+			"description_en": "Ca. 1880 Lviv (Lwów) studio cabinet portrait photograph of Polish stage actress Teofila Nowakowska in costume by Edward Trzemeski (1843-1905), imprinted E. Trzemeski we Lwowie on recto and verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Edward Trzemeski - Portrait of Seweryn Skrzynski carte-de-visite photograph (Lviv ca. 1875, Polona F.15087)",
+			"description_en": "Ca. 1875 Lviv (Lwów) studio carte-de-visite portrait photograph of Seweryn Skrzyński by Edward Trzemeski (1843-1905), imprinted E. Trzemeski we Lwowie ul. Kopernika L. 9 on recto and verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Edward Trzemeski - Actress Teofila Nowakowska as Cleopatra cabinet photograph (Lviv ca. 1875, Polona F.700-G)",
+			"description_en": "Ca. 1875 Lviv (Lwów) studio full-length cabinet photograph of Polish actress Teofila Nowakowska in theatrical costume as Cleopatra by Edward Trzemeski (1843-1905), imprinted E. Trzemeski we Lwowie on recto and verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 32,
+			"stem": "Florian Hermann after Stanislaw Moniuszko - Chant du soir Variation concertante Op. 56 illustrated title page (Hamburg D. Rahter 1881, Polona Mus.III.162.946)",
+			"description_en": "1881 Hamburg / Saint Petersburg 24.2-megapixel green-ink illustrated lithographed title page of \"Chant du soir: mélodie de Stanislas Moniuszko, variation concertante pour piano\" (Op. 56) by Florian Hermann (1822-1892), published by D. Rahter and A. Büttner; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1881"
+		},
+		{
+			"seq": 33,
+			"stem": "Grigory Khodorovsky after Stanislaw Moniuszko - La Fileuse transcription en forme d'etude sheet music (Kyiv L. Idzikowski ca. 1885, Polona Mus.III.66.227)",
+			"description_en": "Ca. 1885 Kyiv (Kijów) 13.1-megapixel engraved first page of \"La Fileuse\" (Stanisław Moniuszko's \"Prząśniczka\") transcribed as a concert piano etude by Grigory Konstantinovich Khodorovsky (1853-1927), published by Leon Idzikowski; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt after Franz Schubert - Gretchen am Spinnrade Lieder fur das Pianoforte No. 8 title page (Vienna A. Diabelli 1838, Polona Mus.III.79.451 Cim)",
+			"description_en": "1838 Vienna 24.0-megapixel first-edition engraved title page of Franz Liszt's piano transcription of Franz Schubert's song \"Gretchen am Spinnrade\" (No. 8 from Zwölf Lieder von Franz Schubert), published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"D 118 – Gretchen am Spinnrade, Op. 2",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt after Felix Mendelssohn - Hochzeitmarsch und Elfenreigen Sommernachtstraum title page (Leipzig Breitkopf and Hartel 1880-1885, Polona Mus.III.64.072)",
+			"description_en": "1880-1885 Leipzig 12.1-megapixel engraved title page of Franz Liszt's virtuoso piano paraphrase \"Hochzeitmarsch und Elfenreigen aus der Musik zu Shakespeares Sommernachtstraum von Felix Mendelssohn-Bartholdy\", dedicated to Sophie Bohrer, published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"A Midsummer Night's Dream (Mendelssohn)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1885"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt after Franz Schubert - Standchen aus Schwanengesang first edition title page (Vienna Tobias Haslinger 1839, Polona Mus.II.20.708 Cim)",
+			"description_en": "1839 Vienna 26.6-megapixel sunburst-illustrated first-edition engraved title page of Franz Liszt's piano transcription of Franz Schubert's \"Ständchen\" from Schwanengesang, published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Schwanengesang (Franz Schubert)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 37,
+			"stem": "Edward Wolff and Charles de Beriot - Duo brillant sur Le Prophete de Meyerbeer Op. 72 title page (Mainz Schott 1850, Polona Mus.III.164.029)",
+			"description_en": "1850 Mainz 21.4-megapixel sheet music title page of \"Duo brillant pour piano et violon sur des motifs du Prophète, opéra de G. Meyerbeer\", Op. 72, composed jointly by Polish pianist Edward Wolff (1816-1880) and Belgian violinist Charles Auguste de Bériot (1802-1870), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Le prophète",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		}
+	]
+}
