@@ -1,0 +1,404 @@
+{
+	"batch": 256,
+	"summary_title": "Add Polona Batch 256 manifest and receipts",
+	"summary_body": "Adds 33 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): seven 1481-1610 incunabula & Renaissance prints (36 MP 1506 Krakow Jan Haller Commune inclyti Poloniae Regni privilegium / Laski's Statute woodcut of King Alexander Jagiellon & Polish Sejm, 24 MP ca. 1481 Cologne Bartholomaus von Unckel illuminated St. Jerome De viris illustribus, 1495 Venice Arrivabene & 1499 Venice Paganino Paganini printer's device Battista Trovamala Summa casuum conscientiae, 1510 Strasbourg Missale Cracoviense red-and-black liturgical leaf, 1511 Vienna Hieronim Wietor Wolfgang Wintperger De thermis, 1610 Cologne Johann Wild), five 13-192 MP maps & atlases (192 MP 1743 Nuremberg Homann Heirs Johann Matthias Hase Europe, 164 MP 1817 Vienna Artaria Nordmann Poland, 140 MP 1820 Leipzig Streit Ottoman Empire, 64 MP 1766 Paris Desnos armillary spheres plate, 1857 Breslau Town Hall lithographed map wrapper), seven Renaissance/Baroque master prints (118 MP ca. 1784 Raffaello Morghen after Raphael Strength Prudence and Temperance, 71 MP ante 1616 Hendrick Goltzius chiaroscuro woodcut Triumph of Galatea, 29 MP 1586 Hendrick Goltzius Marcus Calpurnius Flamma, 67 MP 1700 Gerard Edelinck Duc de Sully, 40 MP 1624 Matthaus Merian Die Claus, 24 MP 1594 Jan Sadeler Saint Andrew Zorard, 21 MP 1652 Wenceslaus Hollar Queen Mariana of Austria), seven 42-57 MP Fratelli Alinari Italian architectural albumen photographs (Pavia San Pietro in Ciel d'Oro, Florence Santa Croce, SS. Annunziata, Loggia dei Lanzi & Medici Lion, Lucca medieval relief, Venice panorama from San Giorgio Maggiore), and seven 1830-1880 Daniel Auber, Franz Schubert, George Frideric Handel, and Charles Gounod/Bach scores.",
+	"creator_death_years": {
+		"Trovamala, Battista Autor": 1496,
+		"Łaski, Jan st. ([1455-1531,kodyfikator i wydawca statutów])": 1531,
+		"Hieronim (święty ; około 340-około 420)": 420,
+		"Wintperger, Wolfgangus": 1526,
+		"Wild, Johann (1495-1554)": 1554,
+		"Desnos, Louis Charles (1725-1805). Autor Wydawca": 1805,
+		"Streit, Friedrich Wilhelm (1772-1839)": 1839,
+		"Hase, Johann Matthias (1684-1742). Autor": 1742,
+		"Morghen, Rafaello (1758-1833) Rytownik": 1833,
+		"Merian, Matthäus (1593-1650). Ryt": 1650,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Hollar, Václav (1607-1677). Rytownik": 1677,
+		"Goltzius, Hendrick (1558-1616). Rytownik": 1616,
+		"Sadeler, Jan (1550-1600). Ryt": 1600,
+		"Auber, Daniel François Esprit (1782-1871)": 1871,
+		"Schubert, Franz (1797-1828)": 1828,
+		"Händel, Georg Friedrich (1685-1759). Kompozytor": 1759,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Battista Trovamala - Summa casuum conscientiae incunabulum leaf with Paganino Paganini woodcut printer's device (Venice Paganino Paganini 1499, Polona SD Inc.Qu.221)",
+			"description_en": "21 December 1499 Venice incunabulum opening page bearing the woodcut printer's device of Paganino Paganini (Paganinus de Paganinis, ca. 1450-1538), from Battista Trovamala's (d. 1496) \"Summa casuum conscientiae\"; National Library of Poland.",
+			"categories": [
+				"1499 books",
+				"Printer's marks",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1499-12-21"
+		},
+		{
+			"seq": 2,
+			"stem": "Jan Laski - Commune inclyti Poloniae Regni privilegium Laski's Statute woodcut of King Alexander Jagiellon and Polish Sejm 36 MP (Krakow Jan Haller 1506, Polona 13 III Cim)",
+			"description_en": "27 January 1506 Kraków 35.9-megapixel full-page Renaissance woodcut title leaf of Chancellor Jan Łaski's (1456-1531) \"Commune inclyti Poloniae Regni privilegium\" (Łaski's Statute), depicting King Alexander Jagiellon presiding over the Polish Sejm surrounded by coats of arms, printed by Jan Haller; Princes Czartoryski Library in Kraków.",
+			"categories": [
+				"Łaski's Statute",
+				"1506 books",
+				"Latin-language books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1506-01-27"
+		},
+		{
+			"seq": 3,
+			"stem": "Jerome Gennadius and Isidore of Seville - De viris illustribus illuminated incunabulum 24 MP opening leaf (Cologne Bartholomaus von Unckel ca. 1481, Polona BJ St.Dr.Inc.320)",
+			"description_en": "Ca. 1481 Cologne 23.6-megapixel Gothic incunabulum opening leaf with hand-illuminated blue-and-red initial P from St. Jerome's, Gennadius's, and Isidore of Seville's \"De viris illustribus\", printed by Bartholomäus von Unckel; Jagiellonian Library.",
+			"categories": [
+				"1481 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1481"
+		},
+		{
+			"seq": 4,
+			"stem": "Wolfgang Wintperger - De thermis et earum origine ac natura balneology treatise 17 MP title page (Vienna Hieronim Wietor and Johann Singriener 1511, Polona SD XVI.Qu.6054)",
+			"description_en": "13 May 1511 Vienna 17.1-megapixel Renaissance title page of physician Wolfgang Wintperger's (d. 1526) medical treatise on thermal baths \"De thermis et earum origine ac natura\" (with verses by Joachim Vadian), printed by Hieronim Wietor (ca. 1480-1546) and Johann Singriener; National Library of Poland.",
+			"categories": [
+				"1511 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1511-05-13"
+		},
+		{
+			"seq": 5,
+			"stem": "Johann Wild - Examen Ordinandorum title page with printer's vignette (Cologne Peter Henning 1610, Polona BJ Bien.A.III.8)",
+			"description_en": "1610 Cologne title page with woodcut vignette of Franciscan preacher Johann Wild's (1495-1554) \"Examen Ordinandorum\", edited by Johannes Holthusius and published by Peter Henning; Jagiellonian Library.",
+			"categories": [
+				"1610 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1610"
+		},
+		{
+			"seq": 6,
+			"stem": "Battista Trovamala - Summa casuum conscientiae incunabulum flyleaf with early Polish Franciscan rubricated note (Venice Giorgio Arrivabene 1495, Polona SD Inc.Qu.9)",
+			"description_en": "9 September 1495 Venice incunabulum flyleaf from Battista Trovamala's (d. 1496) \"Summa casuum conscientiae\" (printed by Giorgio Arrivabene) featuring a late 15th/early 16th-century rubricated Polish Franciscan manuscript prayer (\"Confessio fratrum minorum polonorum\"); National Library of Poland.",
+			"categories": [
+				"1495 books",
+				"National Library of Poland"
+			],
+			"date_override": "1495-09-09"
+		},
+		{
+			"seq": 7,
+			"stem": "Missale Cracoviense two-color red-and-black liturgical 13 MP printed leaf (Strasbourg Johann Knobloch 1510, Polona SD XVI.Qu.772)",
+			"description_en": "14 October 1510 Strasbourg 12.7-megapixel two-color red-and-black liturgical printed leaf from the \"Missale Cracoviense\", printed by Johann Knobloch (d. 1528) for Kraków publisher Mikołaj Szykwik; National Library of Poland.",
+			"categories": [
+				"1510 books",
+				"Missals",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1510-10-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Plan der Umgegend von Breslau lithographed cover with view of Wroclaw Town Hall 13 MP (Breslau Joh. Urban Kern 1857, Polona ZZK 12 542)",
+			"description_en": "1857 Breslau (Wrocław) 12.5-megapixel lithographed map wrapper featuring a finely drawn view of Wrocław Old Town Hall (\"Plan der Umgegend von Breslau\", compiled by Hans von Aigner, lithographed by R. Flender), published by Joh. Urban Kern; National Library of Poland.",
+			"categories": [
+				"Wrocław Town Hall",
+				"1857 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1857",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "A. P. H. Nordmann - Carte du ci-devant Royaume de Pologne engraved title and key 164 MP map sheet (Vienna Artaria 1817, Polona ZZK 21 263)",
+			"description_en": "1817 Vienna 164.0-megapixel bilingual French-German engraved map title and hydrographic sheet of A. P. H. Nordmann's \"Carte du ci-devant Royaume de Pologne\" (compiled from Gilly, Liesganig, Mayer von Heldensfeld, Textor, Schrötter, and Suchtelen), published by Artaria & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1817 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1817",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Louis Charles Desnos - Atlas general et elementaire Ptolemaic and Copernican armillary spheres 64 MP plate (Paris 1766, Polona ZZK 0.60)",
+			"description_en": "1766 Paris 64.3-megapixel hand-colored engraved cosmographical plate showing twin armillary spheres from Louis Charles Desnos's (1725-1805) \"Atlas général et élémentaire\"; National Library of Poland.",
+			"categories": [
+				"Armillary spheres in art",
+				"1766 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1766"
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Wilhelm Streit - Charte des Osmanischen Reichs in Europa und Asien 140 MP map (Leipzig J. C. Hinrichs ca. 1820, Polona ZZK 9 320)",
+			"description_en": "Ca. 1820 Leipzig 140.1-megapixel hand-colored engraved map of the Ottoman Empire in Europe and Asia (\"Charte des Osmanischen Reichs in Europa u. Asien\") by Friedrich Wilhelm Streit (1772-1839), published by J. C. Hinrichs; National Library of Poland.",
+			"categories": [
+				"Old maps of the Ottoman Empire",
+				"1820 maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1820"
+		},
+		{
+			"seq": 14,
+			"stem": "Johann Matthias Hase - Europa secundum legitimas projectionis stereographicae regulas 192 MP map (Nuremberg Homann Heirs 1743, Polona ZZK 10 756 A)",
+			"description_en": "1743 Nuremberg 191.6-megapixel hand-colored copperplate stereographic projection map of Europe (\"Europa secundum legitimas projectionis stereographicae regulas\") by Johann Matthias Hase (1684-1742), published by Homann Heirs; National Library of Poland.",
+			"categories": [
+				"Johann Matthias Hase",
+				"Old maps of Europe",
+				"1743 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1743"
+		},
+		{
+			"seq": 15,
+			"stem": "Raffaello Morghen after Raphael and Stefano Tofanelli - Strength Prudence and Temperance Pio Sexto 118 MP engraving (Rome Giovanni Volpato ca. 1784, Polona G.31304 WAF.266)",
+			"description_en": "Ca. 1784 Rome 117.8-megapixel large-folio copperplate engraving after Raphael's Vatican fresco \"Cardinal and Theological Virtues\" (Strength, Prudence, and Temperance), dedicated to Pope Pius VI, engraved by Raffaello Morghen (1758-1833) after Stefano Tofanelli and published by Giovanni Volpato (1733-1803); National Library of Poland.",
+			"categories": [
+				"Raffaello Morghen",
+				"Stanza della Segnatura",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1784"
+		},
+		{
+			"seq": 16,
+			"stem": "Matthaus Merian - Die Claus Alpine forest gorge landscape 40 MP engraving (Strasbourg Peter Aubry 1624, Polona BJ Graf.I.17553)",
+			"description_en": "1624 Strasbourg 39.7-megapixel copperplate landscape engraving \"Die Claus\" (Alpine rocky pass with travelers and pack animals) by Matthäus Merian (1593-1650), published by Peter Aubry; Jagiellonian Library.",
+			"categories": [
+				"Matthäus Merian",
+				"1624 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1624"
+		},
+		{
+			"seq": 17,
+			"stem": "Gerard Edelinck - Portrait of Maximilien de Bethune Duke of Sully 67 MP engraving (1700, Polona G.21831 II)",
+			"description_en": "1700 66.6-megapixel copperplate oval portrait engraving of French statesman Maximilien de Béthune, Duke of Sully (1559-1641) by Gérard Edelinck (1640-1707); National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Maximilien de Béthune, duc de Sully",
+				"National Library of Poland"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 18,
+			"stem": "Wenceslaus Hollar - Oval portrait of Queen Mariana of Austria 21 MP etching (1652, Polona G.45419)",
+			"description_en": "1652 20.8-megapixel oval portrait etching of Queen Mariana of Austria (\"Anna Maria Austriaca Hispaniarum et Indiarum Regina\", 1634-1696) by Wenceslaus Hollar (Václav Hollar, 1607-1677); National Library of Poland.",
+			"categories": [
+				"Wenzel Hollar",
+				"Mariana of Austria",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 19,
+			"stem": "Hendrick Goltzius - Marcus Calpurnius Flamma from the Roman Heroes series 29 MP engraving (1586, Polona G.62874 I)",
+			"description_en": "1586 29.3-megapixel Mannerist copperplate engraving of Roman hero Marcus Calpurnius Flamma from the \"Roman Heroes\" series by Dutch master Hendrick Goltzius (1558-1616); National Library of Poland.",
+			"categories": [
+				"Hendrick Goltzius",
+				"1586 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1586"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Sadeler after Maerten de Vos - Saint Andrew Zorard hermit in cave 24 MP engraving (Munich 1594, Polona BJ Graf.I.17494)",
+			"description_en": "1594 Munich 24.2-megapixel copperplate engraving of Central European hermit Saint Andrew Zorard (Święty Andrzej Świerad) by Jan Sadeler (1550-1600) after Maerten de Vos (1532-1603); Jagiellonian Library.",
+			"categories": [
+				"Jan Sadeler (I)",
+				"Andrew Zorard",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1594"
+		},
+		{
+			"seq": 21,
+			"stem": "Hendrick Goltzius - Triumph of Galatea oval chiaroscuro woodcut 71 MP (ante 1616, Polona G.26020 II)",
+			"description_en": "Pre-1616 71.4-megapixel oval chiaroscuro woodcut \"Triumph of Galatea\" (sea nymph riding a dolphin shell chariot) by Dutch master Hendrick Goltzius (1558-1616); National Library of Poland.",
+			"categories": [
+				"Hendrick Goltzius",
+				"Triumph of Galatea",
+				"Chiaroscuro woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1616"
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Pavia Basilica of San Pietro in Ciel d'Oro Romanesque portal 42 MP albumen photograph (ca. 1880, Polona F.20835 F.T.IV A)",
+			"description_en": "Ca. 1880 42.1-megapixel albumen architectural photograph by Fratelli Alinari (Ed.ne Alinari, Florence) of the Romanesque main portal of the Basilica of San Pietro in Ciel d'Oro in Pavia; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"San Pietro in Ciel d'Oro (Pavia)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Fratelli Alinari - Florence Basilica of Santa Croce interior nave 56 MP albumen photograph (ca. 1880, Polona F.12410 IV)",
+			"description_en": "Ca. 1880 55.8-megapixel albumen architectural photograph by Fratelli Alinari (Ed.ne Alinari, Florence) of the Gothic interior nave of the Basilica of Santa Croce in Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Santa Croce (Florence)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Florence Piazza and Basilica della Santissima Annunziata 49 MP albumen photograph (ca. 1880, Polona F.12493 IV)",
+			"description_en": "Ca. 1880 49.2-megapixel albumen architectural photograph by Fratelli Alinari (Ed.ne Alinari, Florence) looking across Piazza della Santissima Annunziata toward the Basilica of Santissima Annunziata in Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Santissima Annunziata (Florence)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Fratelli Alinari - Florence Loggia dei Lanzi on Piazza della Signoria 57 MP albumen photograph (ca. 1870, Polona F.12392 IV)",
+			"description_en": "Ca. 1870 57.0-megapixel albumen architectural photograph by Fratelli Alinari (Ed.ne Alinari, Florence) of the Loggia dei Lanzi on Piazza della Signoria in Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Loggia dei Lanzi",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Fratelli Alinari - Lucca Pinacoteca medieval marble relief from Santa Maria Forisportam 43 MP albumen photograph (ca. 1880, Polona F.20825 F.T.IV A)",
+			"description_en": "Ca. 1880 42.8-megapixel albumen photograph by Fratelli Alinari (Ed.ne Alinari, Florence) of a medieval carved marble ambo or choir-screen fragment from Santa Maria Forisportam in the Pinacoteca of Lucca; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Lucca",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Fratelli Alinari - Florence Loggia dei Lanzi Medici Lion by Flaminio Vacca 56 MP albumen photograph (ca. 1880, Polona F.12479 IV)",
+			"description_en": "Ca. 1880 55.8-megapixel albumen photograph by Fratelli Alinari of Flaminio Vacca's marble Medici Lion sculpture flanking the steps of the Loggia dei Lanzi in Florence; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Medici lions",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Fratelli Alinari - Venice panorama of Piazza San Marco from San Giorgio Maggiore 56 MP albumen photograph (ca. 1880, Polona F.12368 IV)",
+			"description_en": "Ca. 1880 56.3-megapixel albumen architectural panorama by Fratelli Alinari (Ed.ne Alinari, Florence) of Venice, the Doge's Palace, and the pre-1902 Campanile of San Marco seen from San Giorgio Maggiore; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Venice in the 1880s",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Daniel Francois Esprit Auber - Le Domino noir No. 16 bis Cantique thematic 14 MP title page (Paris Brandus et Cie ca. 1870, Polona Mus.III.91.603)",
+			"description_en": "Ca. 1870 Paris 14.1-megapixel thematic title page of Daniel François Esprit Auber's (1782-1871) opéra comique \"Le Domino noir\" (libretto by Eugène Scribe, No. 16 bis Cantique), published by Brandus et Cie; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Daniel Francois Esprit Auber - Barcarole de l'opera La Muette de Portici 11 MP Warsaw title page (Warsaw A. Brzezina 1832, Polona Mus.II.28.876 Cim.)",
+			"description_en": "1832 Warsaw 11.2-megapixel engraved calligraphic title page of \"Barcarole de l'opéra La Muette de Portici\" by Daniel François Esprit Auber (1782-1871), published by A. Brzezina & Comp.; National Library of Poland.",
+			"categories": [
+				"La muette de Portici",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 32,
+			"stem": "Daniel Francois Esprit Auber - Die Stumme von Portici La Muette de Portici No. 3 La guarache 11 MP title page (Leipzig H. A. Probst ca. 1830, Polona Mus.III.85.996)",
+			"description_en": "Ca. 1830 Leipzig 11.0-megapixel thematic vocal title page of Daniel François Esprit Auber's (1782-1871) opera \"Die Stumme von Portici\" (La Muette de Portici, No. 3 La guarache), published by H. A. Probst; National Library of Poland.",
+			"categories": [
+				"La muette de Portici",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 33,
+			"stem": "Daniel Francois Esprit Auber - Haydee ou Le secret blue floral 12 MP title page (Warsaw J. Bernstein 1849, Polona Mus.III.105.151)",
+			"description_en": "1849 Warsaw 11.7-megapixel blue lithographed floral-bordered title page of piano melodies from Daniel François Esprit Auber's (1782-1871) opéra comique \"Haydée ou Le secret\", published by J. Bernstein; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Schubert - Pieces pour piano illustrated portrait-bust 14 MP cover (Leipzig C. F. Peters ca. 1870, Polona Mus.II.22.359)",
+			"description_en": "Ca. 1870 Leipzig 14.4-megapixel Edition Peters illustrated title cover featuring a portrait bust of Franz Schubert (1797-1828) flanked by musical putti for \"Pièces pour piano\"; National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "George Frideric Handel - Sarabande und Gigue in E minor piano 12 MP score page (St. Petersburg B. Bessel ca. 1880, Polona Mus.III.83.647)",
+			"description_en": "Ca. 1880 Saint Petersburg 11.7-megapixel engraved piano score page of George Frideric Handel's (1685-1759) \"Sarabande und Gigue\" in E minor, published by B. Bessel & Cie.; National Library of Poland.",
+			"categories": [
+				"Georg Friedrich Händel",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Charles Gounod after Johann Sebastian Bach - Modlitwa wysluchana Ave Maria Polish 12 MP vocal score page (Warsaw Gebethner and Wolff ca. 1870, Polona Mus.III.75.528)",
+			"description_en": "Ca. 1870 Warsaw 12.0-megapixel engraved Polish vocal score page of Charles Gounod's (1818-1893) \"Ave Maria\" meditation on Johann Sebastian Bach's C-major Prelude (\"Modlitwa wysłuchana\", Polish translation by Jan Chęciński), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Ave Maria (Bach/Gounod)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
