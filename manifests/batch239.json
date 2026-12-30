@@ -1,0 +1,342 @@
+{
+	"batch": 239,
+	"summary_title": "Add Polona Batch 239 manifest and receipts",
+	"summary_body": "Adds 28 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two landmark 1505-1636 early prints (1505 Krakow Kasper Hochfeder Francesco Filelfo Breviores Epistolae — Wave 160 zero-image target for pl:Kasper Hochfeder; 1636 Rostock Theodor Mollmann under Johann Reinboth Exercitationum Ethicarum Duodecima & Ultima — Wave 160 zero-image target for de:Johann Reinboth), seven 33-171 MP maps (171 MP 1841 Berlin Engelhardt/Bembe & 132 MP 1835 Engelhardt/Mare East Prussia sheets, 166 MP 1773 Nuremberg Homann Heirs/Tobias Mayer post-First-Partition Regni Poloniae, 150 MP 1767 Paris Desnos Plan de Versailles, 139 MP ca. 1840 Paris Georg Michel Bauerkeller full-color Frankfurt am Main, 87 MP 1738 hand-colored Petrovaradin Fortress plan, 33 MP 1770 Warsaw Bartolomeo de Folino Poland-Lithuania), seven 1782-1838 master prints (32 MP Antoni Oleszczynski Marina Mniszech, six Daniel Chodowiecki historical etchings including Gustavus Adolphus, Joan of Arc, Ludwig der Eiserne, Marie von Brabant), five Jan Mieczkowski Warsaw studio portraits (Aleksander Fredro, Jozefa Rutkowska, Paulina z Krasinskich Gorska, Wladyslaw Florjanski, unidentified woman), and seven 1830-1878 Offenbach, Adolf Rzepko/Moniuszko, Henri Herz, Bellini, and Handel/Chrysander scores.",
+	"creator_death_years": {
+		"Filelfo, Francesco (1398-1481)": 1481,
+		"Bauerkeller, Georg Michel (1805-1886)": 1886,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor Rysunki": 1854,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor. Rysunki": 1854,
+		"Mayer, Tobias (1723-1762)": 1762,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Rzepko, Adolf (1825-1892)": 1892,
+		"Herz, Henri (1803-1888) Kompozytor": 1888,
+		"Bellini, Vincenzo (1801-1835). Kompozytor": 1835,
+		"Händel, Georg Friedrich (1685-1759)": 1759
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Theodor Mollmann under Johann Reinboth - Exercitationum Ethicarum Duodecima et Ultima De Virtutibus Intellectualibus title page (Rostock Johann Richel heirs 1636, Polona BJ Bien.F.IV.2-12)",
+			"description_en": "1636 Rostock 20.9-megapixel academic disputation title page of \"Exercitationum Ethicarum Duodecima & Ultima. De Virtutibus Intellectualibus\", defended by Theodor Möllmann under the presidency of Lutheran theologian Johann Reinboth (1609-1673) at the University of Rostock and printed by the heirs of Johann Richel; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1636 books",
+				"Latin-language books",
+				"Universität Rostock",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1636",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Francesco Filelfo - Breviores elegantioresque Epistolae early Krakow title page (Krakow Kasper Hochfeder 1505, Polona BJ St.Dr.Cim.4838)",
+			"description_en": "1505 Kraków 27.4-megapixel Gothic Renaissance title page of Italian humanist Francesco Filelfo's (1398-1481) \"Breviores elegantioresque Epistolae\", printed in Kraków by Kasper Hochfeder (fl. 1491-1509, founder of Poland's first permanent printing press); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Francesco Filelfo",
+				"1505 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1505"
+		},
+		{
+			"seq": 4,
+			"stem": "Georg Michel Bauerkeller - Neuester Plan der freyen Stadt Frankfurt am Main und Sachsenhausen 139 MP color map (Paris C. R. Brunnarius ca. 1840, Polona ZZK 10 128)",
+			"description_en": "Ca. 1840 Paris 138.9-megapixel color-lithographed city plan of Frankfurt am Main and Sachsenhausen (\"Neuester Plan der freyen Stadt Frankfurt am Main und Sachsenhausen\") by Georg Michel Bauerkeller (1805-1886), published by C. R. Brunnarius; National Library of Poland.",
+			"categories": [
+				"Old maps of Frankfurt am Main",
+				"1840 maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 5,
+			"stem": "Louis Charles Desnos and Blaizot - Plan de Versailles dedicated to Comte de Noailles 150 MP map (Paris and Versailles 1767, Polona ZZK 16 373)",
+			"description_en": "1767 Paris/Versailles 149.8-megapixel monumental copper-engraved plan of the Palace, gardens, and town of Versailles (\"Plan de Versailles : Dédié à Monseigneur le comte de Noailles\"), published by Louis Charles Desnos (1725-1805) and Blaizot; National Library of Poland.",
+			"categories": [
+				"Old maps of Versailles",
+				"1767 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1767",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Friedrich Bernhard Engelhardt engraved by Carl Mare - Karte von Ost-Preussen Litthauen West-Preussen 132 MP sheet (Berlin Simon Schropp 1835, Polona ZZK 10 080)",
+			"description_en": "1835 Berlin 131.5-megapixel engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Carl Mare (1772-1835) and published by Simon Schropp & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of East Prussia",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 7,
+			"stem": "Friedrich Bernhard Engelhardt engraved by Wilhelm Bembe and Heinrich Kliewer - Karte von Ost-Preussen Litthauen West-Preussen 171 MP sheet (Berlin Simon Schropp 1841, Polona ZZK 10 359)",
+			"description_en": "1841 Berlin 170.9-megapixel engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Wilhelm Bembé (1792-1869) and Heinrich Kliewer (fl. 1793-1840), published by Simon Schropp & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of East Prussia",
+				"1841 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 8,
+			"stem": "Bartolomeo de Folino - Carte generale et nouvelle de toute la Pologne et du Grand Duche de Lithuanie 33 MP map (Warsaw Michal Groll 1770, Polona ZZK 8 177)",
+			"description_en": "1770 Warsaw 33.2-megapixel hand-colored copper-engraved map of the Polish-Lithuanian Commonwealth (\"Carte générale et nouvelle de toutte la Pologne, du Grand Duché de Lithuanie et des païs limitrofes\"), engraved by Bartolomeo de Folino (1730-after 1808) and published by Michał Gröll; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1770 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1770",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Neuer und accurater Plan von der Stadt und Vestung Peterwardein Petrovaradin 87 MP hand-colored fortress plan (1738, Polona ZZK 4 405)",
+			"description_en": "1738 86.7-megapixel hand-colored engraved plan of the Danube town and star fortress of Petrovaradin (\"Neuer und accurater Plan von der Stadt und Vestung Peterwardejn\"); National Library of Poland.",
+			"categories": [
+				"Petrovaradin Fortress",
+				"Old maps of Vojvodina",
+				"1738 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1738",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Tobias Mayer and Homann Heirs - Mappa geographica Regni Poloniae First Partition edition 166 MP hand-colored map (Nuremberg 1773, Polona ZZK 6 962)",
+			"description_en": "1773 Nuremberg 166.4-megapixel hand-colored engraved map of Poland-Lithuania showing the 1772 First Partition boundaries (\"Mappa geographica Regni Poloniae\") originally compiled by Tobias Mayer (1723-1762) and revised/published by Homannsche Erben; National Library of Poland.",
+			"categories": [
+				"Tobias Mayer",
+				"Maps by Homannsche Erben",
+				"Old maps of Poland",
+				"1773 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1773"
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Gustav Adolphs Tod Mort de Gustave-Adolphe plate 9 26 MP etching (1790, Polona G.996 Sz.)",
+			"description_en": "1790 26.3-megapixel historical copper etching (Plate 9, \"Gustav Adolphs Tod = Mort de Gustave-Adolphe\") depicting the death of King Gustavus Adolphus of Sweden at Lützen, by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Gustav II Adolf of Sweden",
+				"1790 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Illustration to Louis-Elisabeth de Tressan Huon de Bordeaux etching (1782, Polona G.1354 Sz.)",
+			"description_en": "1782 9.5-megapixel copper etching by Daniel Chodowiecki (1726-1801) illustrating Louis-Élisabeth de La Vergne de Tressan's chivalric romance \"Huon de Bordeaux\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1782 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Oleszczynski - Marina Mniszech Tzarine de Moscovie 32 MP portrait engraving (1837-1838, Polona G.6605 I)",
+			"description_en": "1837-1838 31.5-megapixel portrait engraving of Tsaritsa Marina Mniszech (1588-1614, inscribed \"Marina Mniszech : Tzarine de Moskovie\") by Polish printmaker Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Marina Mniszech",
+				"National Library of Poland"
+			],
+			"date_override": "1837-1838"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Johanna d Arc von Orleans Jeanne d Arc plate 7 29 MP etching (1793, Polona G.937 Sz.)",
+			"description_en": "1793 29.1-megapixel historical copper etching (Plate 7, \"Johanna d'Arcq von Orleans = Jeanne d'Arcq d'Orléans\") depicting Joan of Arc on horseback by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Jeanne d'Arc in art",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Ludwig der Eiserne Landgraf in Thuringen in einer Dorfschmiede 29 MP etching (1793, Polona G.935 Sz.)",
+			"description_en": "1793 29.3-megapixel historical copper etching (\"Ludwig der Eiserne Landgraf in Thüringen in einer Dorffschmiede\") depicting Landgrave Louis II of Thuringia at the village forge by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Maria von Brabant wife of Duke Louis II the Severe 29 MP etching (1793, Polona G.934 Sz.)",
+			"description_en": "1793 29.1-megapixel historical copper etching (\"Ludwigs des Strengen unglückliche Gemahlin Marie von Brabant\") by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration 7 to Fanny Burney Cecilia Fardeau charmant etching (1787, Polona G.1392 Sz.)",
+			"description_en": "1787 8.0-megapixel copper etching (Plate 7, \"Fardeau charmant, ah ne m'abandonne jamais\") by Daniel Chodowiecki (1726-1801) illustrating Fanny Burney's novel \"Cecilia\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Jozefa Rutkowska (Warsaw ca. 1865, Polona F.593)",
+			"description_en": "Ca. 1865 Warsaw carte-de-visite albumen studio portrait of Józefa Rutkowska with recto studio credit by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Carte-de-visite oval portrait of unidentified woman (Warsaw ca. 1863, Polona F.119321 W)",
+			"description_en": "Ca. 1863 Warsaw verso-stamped carte-de-visite albumen studio portrait of an unidentified woman in crinoline dress by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Carte-de-visite profile portrait of Wladyslaw Florjanski (Warsaw 1872, Polona F.120899 AFF.III-151)",
+			"description_en": "1872 Warsaw verso-stamped carte-de-visite albumen studio portrait tentatively identified as Polish opera tenor Władysław Florjański (1854-1911), photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Paulina z Krasinskich Gorska (Warsaw ca. 1880, Polona F.13967)",
+			"description_en": "Ca. 1880 Warsaw carte-de-visite albumen studio portrait of Paulina Górska née Krasińska (of Sterdyń) by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Carte-de-visite oval portrait of Polish playwright Aleksander Fredro (Warsaw ca. 1860, Polona F.6720)",
+			"description_en": "Ca. 1860 Warsaw verso-stamped carte-de-visite albumen studio portrait of Polish Romantic playwright and poet Count Aleksander Fredro (1793-1876) by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Aleksander Fredro",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 27,
+			"stem": "Jacques Offenbach - Orfeusz w piekle Nr 6 Hymn Eurydyki 33 MP Polish vocal score page (Warsaw J. Kaufmann 1864, Polona Mus.III.111.111 Cim.)",
+			"description_en": "1864 Warsaw 32.8-megapixel Polish vocal-score sheet music page of \"Nr 6: Hymn Eurydyki\" from Jacques Offenbach's (1819-1880) operetta \"Orphée aux enfers\" (\"Orfeusz w piekle\"), published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Orphée aux Enfers",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 28,
+			"stem": "Jacques Offenbach - Quadrille sur Le mariage aux lanternes 23 MP ornamental title cover (Warsaw G. Sennewald ca. 1870, Polona Mus.III.78.810 Cim.)",
+			"description_en": "Ca. 1870 Warsaw 22.8-megapixel ornamental lithographed sheet music cover of \"Quadrille sur des motifs de l'opérette Le mariage aux lanternes\" by Jacques Offenbach (1819-1880), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Jacques Offenbach",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Adolf Rzepko after Stanislaw Moniuszko - Fleurs melodiques No. 9 Une fille menagere 24 MP score page (Warsaw Gebethner and Wolff 1872, Polona Mus.III.162.627)",
+			"description_en": "1872 Warsaw 24.2-megapixel four-hand piano sheet music page of No. 9 \"Une fille ménagère\" from Adolf Rzepko's (1825-1892) \"Fleurs mélodiques\" on themes by Stanisław Moniuszko (1819-1872), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 30,
+			"stem": "Henri Herz - Fantaisie du couronnement Op. 104 31 MP score page (ca. 1850, Polona Mus.III.97.010)",
+			"description_en": "Ca. 1850 31.3-megapixel engraved piano sheet music opening page of Henri Herz's (1803-1888) \"Fantaisie du couronnement, Op. 104\"; National Library of Poland.",
+			"categories": [
+				"Henri Herz",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 31,
+			"stem": "Vincenzo Bellini - Norma Recitativo e Duetto 28 MP London vocal score page (London T. Boosey ca. 1832, Polona Mus.III.94.737)",
+			"description_en": "Ca. 1832 London 28.1-megapixel early engraved vocal score page (Recitativo e Duetto) of Vincenzo Bellini's (1801-1835) tragic opera \"Norma\" (libretto by Felice Romani, dedicated to Niccolò Zingarelli), published by T. Boosey & Co.; National Library of Poland.",
+			"categories": [
+				"Norma (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1832"
+		},
+		{
+			"seq": 32,
+			"stem": "Vincenzo Bellini - Die Nachtwandlerin La Sonnambula Klavierauszug 27 MP title page (Hamburg A. Cranz ca. 1850, Polona Mus.III.94.760)",
+			"description_en": "Ca. 1850 Hamburg 26.6-megapixel engraved piano-vocal score title page of Vincenzo Bellini's (1801-1835) opera \"Die Nachtwandlerin (La Sonnambula)\", published by August Cranz; National Library of Poland.",
+			"categories": [
+				"La sonnambula",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "George Frideric Handel edited by Friedrich Chrysander - Werke Lfg. 39 La Resurrezione embossed gold-on-black cover (Leipzig Deutsche Handelgesellschaft 1878, Polona Mus.III.98.397-39)",
+			"description_en": "1878 Leipzig 14.9-megapixel gold-embossed black publisher's cover of Vol. 39 (\"La Resurrezione : oratorio\") from the Deutsche Händelgesellschaft complete edition of George Frideric Handel's (1685-1759) works edited by Friedrich Chrysander (1826-1901); National Library of Poland.",
+			"categories": [
+				"Georg Friedrich Händel",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		}
+	]
+}
