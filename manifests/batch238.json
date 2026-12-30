@@ -1,0 +1,358 @@
+{
+	"batch": 238,
+	"summary_title": "Add Polona Batch 238 manifest and receipts",
+	"summary_body": "Adds 29 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three landmark 1468-1505 incunabula & early prints (ca. 1468-1469 Strasbourg Johann Mentelin St. Augustine De arte praedicandi, 1494 Venice Giovanni Tacuino Ovid De arte amandi, 1505 Basel Michael Furter Caccialupi & Sebastian Brant De modo studendi in utroque iure), seven 67-187 MP maps (187 MP 1840 Gotha Justus Perthes Joseph Christoph Bar Germany postal map, 149 MP 1805 Berlin Schrotter Pomerania/Hel Peninsula Sect. 4, 123 MP 1868 Paris Pierre Bineteau Carte historico-politique de la Russie, 121 MP 1854 Paris Leonard Chodzko Slavic/Magyar/Romanian ethnographic map, 115 MP 1872 Vienna Wilhelm Reinlander Battle of Borodino 1812, 82 MP 1785 Augsburg Johann Martin Will hand-colored Plan of Antwerp, 67 MP 1858 Friedrich von Smitt & Oscar Furstenau Battle of Rymnik 1789 — Wave 159 zero-image target for de:Friedrich von Smitt), eight Renaissance-19th c. master prints (77 MP 1593 Raphael Sadeler after Jacopo Bassano Supper at Emmaus, 33 MP Ridinger Der beherzt Adonis, Antoni Oleszczynski Jan Tarnowski & Kilinski/Smigielski, four Daniel Chodowiecki etchings), five verso-stamped 1867-1880 albumen portraits (Awit Szubert Krakow 29 MP Kocyan & Michal Naimski, Jan Mieczkowski Helena Modrzejewska as Juliet & Balcewicz woman, Edward Trzemeski Lviv), and six 1817-1880 Karol Kurpinski, Rossini, Bellini, and Adolf Rzepko/Moniuszko scores.",
+	"creator_death_years": {
+		"Caccialupi, Giovanni Battista (ca 1420-1496) : Brant, Sebastian (1458-1521)": 1521,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Bär, Joseph Christoph (1789-1848)": 1848,
+		"Schrötter, Friedrich Leopold von (1743-1815) Autor": 1815,
+		"Chodźko, Leonard (1800-1871). Autor": 1871,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Sadeler, Raphael (ok. 1560-ok. 1632)": 1632,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Trzemeski, Edward (1843-1905). Fotografie": 1905,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Bellini, Vincenzo (1801-1835)": 1835,
+		"Rzepko, Adolf (1825-1892)": 1892
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Ovid with Bartolomeo Merula commentary - De arte amandi et De remedio amoris incunabulum title page (Venice Giovanni Tacuino 1494, Polona SD Inc.F.1107)",
+			"description_en": "5 July 1494 Venice 17.8-megapixel incunabulum title page with printer's device of Ovid's \"De arte amandi; De remedio amoris\" with commentary by Bartolomeo Merula, printed in Venice by Giovanni Tacuino (Ioannes Tacuinus); National Library of Poland.",
+			"categories": [
+				"Ovid",
+				"1494 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1494-07-05",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Giovanni Battista Caccialupi and Sebastian Brant - De modo studendi in utroque iure title page (Basel Michael Furter 1505, Polona BJ St.Dr.Inc.2663)",
+			"description_en": "1 August 1505 Basel 23.7-megapixel Gothic title page of jurist Giovanni Battista Caccialupi's (ca. 1420-1496) and humanist Sebastian Brant's (1458-1521) legal handbook \"Expositiones sive declarationes omnium titulorum iuris tam civilis quam canonici; De modo studendi in utroque iure\", printed by Michael Furter; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Sebastian Brant",
+				"1505 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1505-08-01"
+		},
+		{
+			"seq": 3,
+			"stem": "Saint Augustine - De arte praedicandi De doctrina christiana lib. IV incunabulum opening leaf (Strasbourg Johann Mentelin ca. 1468-1469, Polona SD Inc.F.1425)",
+			"description_en": "Ca. 1468-1469 Strasbourg 15.8-megapixel early incunabulum opening leaf of St. Augustine of Hippo's (354-430) \"De arte praedicandi\" (Book IV of \"De doctrina christiana\"), printed by Strasbourg's first printer Johann Mentelin (1410-1478); National Library of Poland.",
+			"categories": [
+				"Augustinus",
+				"1469 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1468-1469"
+		},
+		{
+			"seq": 4,
+			"stem": "Friedrich von Smitt engraved by Oscar Furstenau - Plan der Schlacht am Rymnik 11-22 September 1789 67 MP battle map (Leipzig and Heidelberg Winter 1858, Polona ZZK 1 439)",
+			"description_en": "1858 Leipzig/Heidelberg 66.8-megapixel engraved military tactical plan of the Battle of Rymnik on 11/22 September 1789 (\"1 Plan der Schlacht am Rymnik den 11/22 September 1789\") from Russian-German military historian Friedrich von Smitt's (1787-1865) Suvorov monograph, engraved by Oscar Fürstenau (d. 1872) and published by G. F. Winter'sche Verlagshandlung; National Library of Poland.",
+			"categories": [
+				"Battle of Rymnik",
+				"1858 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1858",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Pierre Bineteau - Carte historico-politique de la Russie 123 MP historical map (Paris Arthus-Bertrand 1868, Polona ZZK 878)",
+			"description_en": "1868 Paris 122.5-megapixel color-printed historical-political map of Russia's territorial growth (\"Carte historico-politique de la Russie : pour servir à l'explication de l'Appendice Ier du Tome Ier\"), engraved by Pierre Bineteau (1839-1900) and published by Arthus-Bertrand (Imp. Lemercier); National Library of Poland.",
+			"categories": [
+				"Old maps of Russia",
+				"1868 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1868",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Joseph Christoph Bar and Franz Maximilian Diez - Post- und Reise-Karte von Deutschland 1840 edition 187 MP map (Gotha Justus Perthes 1840, Polona ZZK 12 844)",
+			"description_en": "1840 Gotha 186.5-megapixel revised edition engraved postal and travel map of Germany and neighboring countries (\"Post- und Reise-Karte von Deutschland und den anliegenden Ländern\") by Joseph Christoph Bär (1789-1848) and Franz Maximilian Diez (1757-1851), engraved by L. Thiel and published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Old maps of Germany",
+				"1840 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 7,
+			"stem": "Wilhelm Reinlander - Plan zur Schlacht von Borodino am 7. September 1812 115 MP battle map (Vienna L. W. Seidel 1872, Polona ZZK 1 825)",
+			"description_en": "1872 Vienna 115.4-megapixel engraved military tactical plan of the Battle of Borodino on 7 September 1812 (\"Plan zur Schlacht von Borodino am 7ten September 1812\") by Austro-Hungarian military strategist Wilhelm Reinländer (1829-1910), published by L. W. Seidel & Sohn; National Library of Poland.",
+			"categories": [
+				"Maps of the Battle of Borodino",
+				"1872 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1872",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Leopold von Schrotter - Karte von Ost-Preussen und West-Preussen Section 4 Pomerania and Hel Peninsula 149 MP map (Berlin Simon Schropp 1805, Polona ZZK 1 195)",
+			"description_en": "1805 Berlin 149.3-megapixel engraved topographic map (Section 4: Baltic Sea coast, Pomerania, and Hel Peninsula) from Friedrich Leopold von Schrötter's (1743-1815) \"Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen\", engraved by Heinrich Kliewer (fl. 1793-1840) and published by Simon Schropp & Comp.; National Library of Poland.",
+			"categories": [
+				"Old maps of Pomerania",
+				"Old maps of West Prussia",
+				"1805 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1805"
+		},
+		{
+			"seq": 10,
+			"stem": "Leonard Chodzko - Carte des pays habites par les peuples d origine Slave Magyare et Roumaine 1848 121 MP ethnographic map (Paris Delarue 1854, Polona ZZK 23 499)",
+			"description_en": "1854 Paris 120.6-megapixel lithographed ethnographic map of Central and Eastern Europe in 1848 (\"Carte des pays habités par les peuples d'origine Slave, Magyare et Roumaine d'après leur état en 1848\") by Polish historian Leonard Chodźko (1800-1871) with Mikołaj Ambroży Kubalski (1794-1875) and Paul Raymond (1833-1878), published by Delarue; National Library of Poland.",
+			"categories": [
+				"Leonard Chodźko",
+				"Ethnographic maps of Europe",
+				"1854 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1854"
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Martin Will - Plan der Stadt Antwerpen an der Schelde 82 MP hand-colored city plan (Augsburg 1785, Polona ZZK 3 957)",
+			"description_en": "1785 Augsburg 82.4-megapixel hand-colored copper-engraved fortified city plan of Antwerp on the Scheldt in the Austrian Netherlands (\"Plan der Stadt Antwerpen an der Schelde in oestreichischen Niederlanden\"), published by Johann Martin Will (1727-1806); National Library of Poland.",
+			"categories": [
+				"Old maps of Antwerp",
+				"1785 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1785",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Johann Elias Ridinger - Der beherzt Adonis Adonis Magnanimus 33 MP engraving (Augsburg ante 1767, Polona G.9402)",
+			"description_en": "Pre-1767 Augsburg 33.1-megapixel copper engraving \"Der beherzt Adonis = Adonis Magnanimus\" depicting the mythological hunter with hounds by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Adonis",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1767"
+		},
+		{
+			"seq": 13,
+			"stem": "Antoni Oleszczynski - Double portrait of Jan Kilinski and Adam Smigielski engraving (1839-1842, Polona G.248)",
+			"description_en": "1839-1842 14.2-megapixel steel/copper double portrait engraving of Kościuszko Uprising leader Jan Kiliński (1760-1819) and cavalry commander Adam Śmigielski (d. 1716) by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Jan Kiliński",
+				"National Library of Poland"
+			],
+			"date_override": "1839-1842"
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Oleszczynski after Marcello Bacciarelli - Hetman Jan Tarnowski 31 MP portrait engraving (1825-1850, Polona G.61631 I)",
+			"description_en": "1825-1850 31.1-megapixel portrait engraving of Grand Crown Hetman Jan Amor Tarnowski (1488-1561) by Antoni Oleszczyński (1794-1879) after Marcello Bacciarelli (1731-1818); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Jan Tarnowski",
+				"National Library of Poland"
+			],
+			"date_override": "1825-1850"
+		},
+		{
+			"seq": 15,
+			"stem": "Raphael Sadeler after Jacopo Bassano - Supper at Emmaus 77 MP Flemish engraving (1593, Polona G.24061 III)",
+			"description_en": "1593 76.7-megapixel Renaissance Flemish copper engraving of the Supper at Emmaus (\"Wieczerza w Emaus\") by Raphael Sadeler I (ca. 1560-ca. 1632) after Jacopo Bassano (ca. 1510-1592); National Library of Poland.",
+			"categories": [
+				"Raphael Sadeler",
+				"Supper at Emmaus",
+				"1593 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1593"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration 10 to Fanny Burney Cecilia etching (1787, Polona G.1162 Sz.)",
+			"description_en": "1787 12.2-megapixel copper etching (Plate 10, \"Juste Ciel! Se peut-il que ce soit la Cécile?\") by Daniel Chodowiecki (1726-1801) illustrating Fanny Burney's novel \"Cecilia\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration 9 to Fanny Burney Cecilia etching (1787, Polona G.1155 Sz.)",
+			"description_en": "1787 10.8-megapixel copper etching (Plate 9, \"Je m'y oppose!\") by Daniel Chodowiecki (1726-1801) illustrating Fanny Burney's novel \"Cecilia\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Pauvre et simple Colombe etching (1787, Polona G.1161 Sz.)",
+			"description_en": "1787 12.2-megapixel copper etching (\"Pauvre et simple Colombe!\") by Daniel Chodowiecki (1726-1801) illustrating Fanny Burney's novel \"Cecilia\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Jacques d Armagnac Duke of Nemours in prison plate 10 30 MP etching (1793, Polona G.940 Sz.)",
+			"description_en": "1793 29.6-megapixel historical copper etching (Plate 10, \"Jacob von Armagnac Herzog von Nemours im Gefängniß = Jacques d'Armagnac de Nemours en prison\") by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1793 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 20,
+			"stem": "Edward Trzemeski - Carte-de-visite portrait of mustachioed gentleman 11 MP albumen photograph (Lviv 1869-1871, Polona F.44763 AFF.III-68)",
+			"description_en": "1869-1871 Lviv (Lwów) 10.9-megapixel verso-stamped carte-de-visite albumen studio portrait of an unidentified gentleman by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1869-1871"
+		},
+		{
+			"seq": 21,
+			"stem": "Awit Szubert - Cabinet portrait inscribed Kocyan 29 MP albumen photograph (Krakow ca. 1880, Polona F.99799 W)",
+			"description_en": "Ca. 1880 Kraków 28.9-megapixel verso-stamped cabinet-card albumen studio portrait (tentatively inscribed \"Kocyan (?)\" on verso) by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 22,
+			"stem": "Awit Szubert - Studio portrait of Michal Naimski 10 MP albumen photograph (Krakow ca. 1880, Polona F.81455 W)",
+			"description_en": "Ca. 1880 Kraków 9.5-megapixel verso-stamped studio albumen portrait of Michał Naimski by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Juliet in Shakespeare Romeo and Juliet carte-de-visite (Warsaw 1867-1876, Polona F.410)",
+			"description_en": "1867-1876 Warsaw verso-stamped carte-de-visite albumen studio portrait of Polish-American actress Helena Modrzejewska (Modjeska, 1840-1909) as Juliet in William Shakespeare's \"Romeo and Juliet\", photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1867-1876"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of woman from the Balcewicz family (Warsaw 1870-1879, Polona F.88305)",
+			"description_en": "1870-1879 Warsaw verso-stamped carte-de-visite albumen studio portrait of a woman from the Balcewicz family by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1879"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Kurpinski and Maurice Pion - Wesele w Ojcowie ballet piano score 29 MP ornamental cover (Vilnius 1850, Polona Mus.III.111.061 Cim.)",
+			"description_en": "1850 Vilnius 29.3-megapixel blue ornamental piano score cover of Karol Kurpiński's (1785-1857) celebrated Polish national ballet \"Wesele w Ojcowie\" (Wedding in Ojców), choreographed by Maurice Pion (1801-1869); National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Kurpinski - Taniec polski polonaise for 120 performers piano score title page (Warsaw Franciszek Klukowski 1825, Polona Mus.II.21.761 Cim.)",
+			"description_en": "1825 Warsaw 10.5-megapixel engraved sheet music title page of Karol Kurpiński's (1785-1857) \"Taniec polski\" (lyrics by Ludwik Osiński and Franciszek Grzymała), published by Franciszek Klukowski; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 30,
+			"stem": "Gioachino Rossini - Tancredi melodramma eroico Klavierauszug 22 MP title page (Leipzig Breitkopf and Hartel 1817, Polona Mus.III.127.228 Cim.)",
+			"description_en": "1817 Leipzig 21.5-megapixel early German vocal-score engraved title page of Gioachino Rossini's (1792-1868) heroic opera \"Tancredi\" (\"Tankred, Klavierauszug\"), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Tancredi",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1817"
+		},
+		{
+			"seq": 31,
+			"stem": "Vincenzo Bellini - Romanza ultima composizione L Aurora d Italia e di Germania 23 MP cover (Vienna Pietro Mechetti ca. 1840, Polona Mus.III.118.792)",
+			"description_en": "Ca. 1840 Vienna 22.7-megapixel engraved series title page (\"L'Aurora d'Italia e di Germania\") for Vincenzo Bellini's (1801-1835) \"Romanza : ultima composizione\", published by Pietro Mechetti qm Carlo; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 32,
+			"stem": "Adolf Rzepko after Stanislaw Moniuszko - Fleurs melodiques Op. 15 four-hand piano series 25 MP cover (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.162.630)",
+			"description_en": "Ca. 1880 Warsaw 25.2-megapixel lithographed series title cover of Polish composer Adolf Rzepko's (1825-1892, pen name R. Adolf) \"Fleurs mélodiques, Op. 15\" four-hand piano arrangements on themes by Stanisław Moniuszko (1819-1872), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 33,
+			"page_index": 1,
+			"stem": "Adolf Rzepko after Stanislaw Moniuszko - Fleurs melodiques No. 7 Zal dziewczyny Le Regret d une fille score page (Warsaw Gebethner and Wolff 1872, Polona Mus.III.162.625)",
+			"description_en": "1872 Warsaw four-hand piano sheet music opening page of No. 7 \"Żal dziewczyny / Le Regret d'une fille\" from Adolf Rzepko's (1825-1892) \"Fleurs mélodiques\" after Stanisław Moniuszko (1819-1872), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		}
+	]
+}
