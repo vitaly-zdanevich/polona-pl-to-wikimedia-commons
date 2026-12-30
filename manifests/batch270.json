@@ -1,0 +1,352 @@
+{
+	"batch": 270,
+	"summary_title": "Add Polona Batch 270 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution scans (COM:OVERCAT parent-pruned): three 1495-1500 incunabula (1500 Venice Pomponio Leto, two 1495 Strasbourg Husner St. Bonaventure Opuscula volumes), 1527 Krakow Statuta Gnesnensis woodcut, 1570 Leipzig Scheffer, 1623 Birkowski, seven 9-195 MP maps (195 MP 1701 Riga/Dvina crossing, 170 MP Chodzko Poland, 152 MP 1710 Siege of Vyborg, 143 MP 1868 Rzeszow Zawadka, 133 MP 1797 Mentelle Poland, 42 MP 1806 Battle of Austerlitz, 1840 Polotsk 1579), six master prints (111 MP Parr after Canaletto Ranelagh Gardens, 100 MP Bronikowski & Marie Taglioni by Seweryn Oleszczynski, 50 MP Jeremias Falck Concordia, Leczyca Castle), 76 MP Giovanni Battista Brusa Venice Scala dei Giganti albumen print, 1861 Tygodnik Illustrowany No. 67, and six Dobrzynski, Chopin, and Strauss II scores.",
+	"creator_death_years": {
+		"Leto, Pomponio (1428-1497) Autor": 1497,
+		"Scheffer, Sebastian": 1574,
+		"Bonawentura (święty ; ok. 1221-1274) Autor": 1274,
+		"Birkowski, Fabian (1566-1636)": 1636,
+		"Korkunov, Mihail Andreevič (1806-1858)": 1858,
+		"Chodźko, Leonard (1800-1871)": 1871,
+		"Mentelle, Edme (1730-1815). Autor Wydawca": 1815,
+		"Falck, Jeremiasz (ca 1610-1677). Rytownik": 1677,
+		"Parr, Nathaniel (?-1751)": 1751,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Brusa, Giovanni Battista": 1920,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867,
+		"Chopin, Fryderyk (1810-1849) Kompozytor": 1849,
+		"Strauss, Johann (1825-1899). Kompozytor": 1899,
+		"Strauss, Johann (1825-1899) Kompozytor": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pomponio Leto - Romanae historiae compendium Venice 1500 incunabulum title page (Polona SD Inc.Qu.51)",
+			"description_en": "Incunabulum title page of Italian humanist Pomponio Leto's (1428–1497) Romanae historiae compendium ab interitu Gordiani Iunioris usque ad Iustinum III, printed in Venice by Bernardinus de Vitalibus on 12 December 1500. National Library of Poland (SD Inc.Qu.51), 8.1 MP full-resolution scan.",
+			"categories": [
+				"1500 books",
+				"Latin-language books",
+				"Pomponio Leto",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1500-12-12"
+		},
+		{
+			"seq": 2,
+			"stem": "Sebastian Scheffer - Epigrammatum libellus Leipzig 1570 title page (Polona SD XVI.O.1072)",
+			"description_en": "Title page of Sebastiani Schefferi Aldenbergensis Epigrammatum libellus by German humanist Sebastian Scheffer (1546–1574), printed in Leipzig by Hans Rambau (Johannes Rhamba) in 1570. National Library of Poland (SD XVI.O.1072 adl.), 5.5 MP full-resolution scan.",
+			"categories": [
+				"1570 books",
+				"Latin-language books",
+				"16th-century books from Germany",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1570"
+		},
+		{
+			"seq": 4,
+			"stem": "Saint Bonaventure - Opuscula Prima pars Strasbourg 1495 Husner incunabulum title page (Polona SD Inc.F.1434)",
+			"description_en": "Incunabulum title page of Egregium opus subtilitate et devoto exercitio praecellens parvorum opusculorum Doctoris Seraphici Sancti Bonaventurae, Prima pars (Volume 1), printed in Strasbourg by Georg Husner in 1495. National Library of Poland (SD Inc.F.1434), 15.8 MP full-resolution scan.",
+			"categories": [
+				"1495 books",
+				"Latin-language books",
+				"Bonaventura",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 5,
+			"stem": "Saint Bonaventure - Opuscula Secunda pars Strasbourg 1495 Husner incunabulum title page (Polona SD Inc.F.1435)",
+			"description_en": "Incunabulum title page of Opuscula of Saint Bonaventure (ca. 1221–1274), Secunda pars (Volume 2), printed in Strasbourg by Georg Husner in 1495. National Library of Poland (SD Inc.F.1435), 14.9 MP full-resolution scan.",
+			"categories": [
+				"1495 books",
+				"Latin-language books",
+				"Bonaventura",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 6,
+			"stem": "Statuta provinciae Gnesnensis antiqua et nova - Kraków 1527 Maciej Szarfenberg woodcut title page (Polona SD XVI.Qu.1574)",
+			"description_en": "Renaissance woodcut title page of Statuta nova inclitae provinciae Gnesnensis, commissioned by Primate Jan Łaski (1456–1531) and printed in Kraków by Maciej Szarfenberg in 1527, depicting Saint Adalbert and Archbishop Jan Łaski flanking the Korab coat of arms. National Library of Poland (SD XVI.Qu.1574), 8.5 MP full-resolution scan.",
+			"categories": [
+				"1527 books",
+				"Latin-language books",
+				"16th-century books from Poland",
+				"16th-century woodcuts",
+				"Title pages",
+				"Jan Łaski"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1527",
+			"author_override": "Jan Łaski (1456–1531), printed by Maciej Szarfenberg (d. 1547)"
+		},
+		{
+			"seq": 7,
+			"stem": "Fabian Birkowski - Kazania na święta doroczne Kraków 1623 rubricated woodcut title page (Polona SD.XVII.4.613 II)",
+			"description_en": "Red-and-black woodcut-bordered title page of Kazania na święta doroczne (Sermons for Annual Feasts) by Polish Dominican court preacher Fabian Birkowski (1566–1636), printed in Kraków by Andrzej Piotrkowczyk in 1623. National Library of Poland (SD.XVII.4.613 II), 18.8 MP full-resolution scan.",
+			"categories": [
+				"1623 books",
+				"Polish-language books",
+				"Fabian Birkowski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1623"
+		},
+		{
+			"seq": 8,
+			"stem": "Situations-Plan des Zawadka-Baches bei Rzeszów - hand-colored hydrographic plan 1868 143 MP (Polona ZZK 1 960)",
+			"description_en": "Hand-drawn colored hydrographic engineering map Situations-Plan des Isła vulgo Zawadka-Baches (Zawadka stream near Rzeszów in Galicia, surveyed 20–22 August 1868). National Library of Poland (ZZK 1 960), 143.3 MP full-resolution scan.",
+			"categories": [
+				"1868 maps",
+				"Manuscript maps",
+				"Old maps of Galicia (Central Europe)",
+				"Rzeszów"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868",
+			"author_override": "Anonymous Galician hydrographic surveyor (Rzeszów, 1868)"
+		},
+		{
+			"seq": 9,
+			"stem": "Mikhail Korkunov - Karta operacyj wojennych w wyprawie Polaków 1579 i plany Połocka Wrocław 1840 title page (Polona ZZK 8 001)",
+			"description_en": "Title page of Mikhail Andreyevich Korkunov's (1806–1858) Karta operacyj wojennych w wyprawie Polaków naprzeciw Rossyanom w roku 1579 i plany ówczesnego miasta Połocka (Campaign of King Stephen Báthory and plans of Polotsk in 1579 after Stanisław Pachołowiecki), published in Wrocław by Zygmunt Schletter in 1840. National Library of Poland (ZZK 8 001), 8.7 MP full-resolution scan.",
+			"categories": [
+				"1840 books",
+				"Polish-language books",
+				"Siege of Polotsk (1579)",
+				"Title pages"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 10,
+			"stem": "Plan der Schlacht bey Austerlitz am zweiten December 1805 - Weimar Geographisches Institut 1806 42 MP (Polona ZZK 825)",
+			"description_en": "Hand-colored tactical battle map Plan der Schlacht bey Austerlitz am zweiten December 1805 (Battle of Austerlitz / Battle of the Three Emperors), published in Weimar by the Geographisches Institut in 1806. National Library of Poland (ZZK 825), 42.3 MP full-resolution scan.",
+			"categories": [
+				"1806 maps",
+				"Maps of the Battle of Austerlitz"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1806",
+			"author_override": "Geographisches Institut (Weimar, 1806)"
+		},
+		{
+			"seq": 12,
+			"stem": "Leonard Chodźko - Carte générale routière historique et statistique des États de l ancienne République de Pologne 1840 170 MP (Polona M-6884)",
+			"description_en": "Hand-colored map Carte générale routière, historique et statistique des États de l'ancienne République de Pologne (Rzeczpospolita Polska, with historical border overlays and Baltic inset), compiled by Leonard Chodźko (1800–1871), 1840. Nicolaus Copernicus University Library in Toruń (M-6884), 170.3 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of the Polish-Lithuanian Commonwealth",
+				"Leonard Chodźko"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 13,
+			"stem": "Edme Mentelle and Pierre-Grégoire Chanlaire - Carte de l ancien Royaume de Pologne partagé Paris 1797 133 MP (Polona ZZK 14 836)",
+			"description_en": "Hand-outlined copperplate map Carte de l'ancien Royaume de Pologne partagé entre la Russie, la Prusse et l'Autriche (Partitions of Poland–Lithuania), by Edme Mentelle (1730–1815) and Pierre-Grégoire Chanlaire (1758–1817), published in Paris in 1797. National Library of Poland (ZZK 14 836), 132.9 MP full-resolution scan.",
+			"categories": [
+				"1797 maps",
+				"Old maps of the Polish-Lithuanian Commonwealth",
+				"Partitions of Poland"
+			],
+			"date_override": "1797"
+		},
+		{
+			"seq": 14,
+			"stem": "Crossing of the Dvina and Battle of Riga 1701 - Russian General Staff bilingual map St Petersburg 1819 195 MP (Polona ZZK 1 838)",
+			"description_en": "Bilingual Russian-French Great Northern War battle map Plan du passage de la Dvina par l'armée suédoise et du combat près de Riga le 28 juin 1701 (Crossing of the Daugava / Dvina River at Riga), compiled by Aleksandr Khatov (1781–1846) and Dmitry Buturlin (1790–1849), published by the Russian General Staff in St. Petersburg, 1819. National Library of Poland (ZZK 1 838), 194.9 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Old maps of Riga",
+				"Great Northern War"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "Aleksandr Khatov (1781–1846) and Dmitry Buturlin (1790–1849)"
+		},
+		{
+			"seq": 15,
+			"stem": "Siege of Vyborg 1710 - Russian General Staff bilingual military plan St Petersburg 1819 152 MP (Polona ZZK 1 843)",
+			"description_en": "Bilingual Russian-French Great Northern War siege map Plan du siège de Wibourg en Finlande (Siege of Vyborg by Russian forces in 1710), compiled by Aleksandr Khatov (1781–1846) and engraved by Aleksandr Fridriks, published in St. Petersburg in 1819. National Library of Poland (ZZK 1 843), 151.6 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Old maps of Vyborg",
+				"Great Northern War"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "Aleksandr Khatov (1781–1846), engraved by Aleksandr Fridriks"
+		},
+		{
+			"seq": 16,
+			"stem": "Jeremias Falck - Concordia allegorical copperplate engraving 1649 50 MP (Polona G.1509-Sz)",
+			"description_en": "Baroque copperplate engraving Concordia depicting a standing allegorical female figure holding olive branches, engraved by Jeremias Falck (ca. 1610–1677) in 1649. National Library of Poland (G.1509/Sz.), 50.3 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Jeremias Falck in the National Library in Warsaw",
+				"17th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1649"
+		},
+		{
+			"seq": 18,
+			"stem": "Nathaniel Parr after Canaletto - A View of the Rotundo House and Gardens at Ranelagh Jubilee Ball London 1751 111 MP (Polona G.14568-Sz)",
+			"description_en": "Copperplate perspective view A View of the Rotundo House and Gardens at Ranelagh with an exact representation of the Jubilee Ball (24 May 1751), engraved by Nathaniel Parr (d. 1751) after Canaletto (1697–1768) and published in London by Robert Sayer and Henry Overton in 1751. National Library of Poland (G.14568/Sz.), 110.5 MP full-resolution scan.",
+			"categories": [
+				"Ranelagh Gardens",
+				"Canaletto",
+				"18th-century prints",
+				"London in the 18th century"
+			],
+			"use_artwork_template": true,
+			"date_override": "1751"
+		},
+		{
+			"seq": 19,
+			"stem": "Seweryn Oleszczyński - Ruins of Łęczyca Castle drawn from nature lithograph Warsaw 1833 (Polona BJ Graf. I.R. 19671)",
+			"description_en": "Lithograph Szczątki Zamku Łęczyckiego zdjęte z natury w roku 1833 (Ruins of the Royal Castle in Łęczyca drawn from life), created by Seweryn Oleszczyński (1801–1876) at the Bank of Poland Lithography Workshop in Warsaw, 1833. Jagiellonian Library (BJ Graf. I.R. 19671), 5.6 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Łęczyca Castle",
+				"19th-century lithographs",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833"
+		},
+		{
+			"seq": 21,
+			"stem": "Antoni Oleszczyński - Double portrait of Henri de Bourbon Duke of Montpensier and François de Bourbon Prince of Conti ca 1838 (Polona G.2000)",
+			"description_en": "Double portrait engraving of French Renaissance princes Henri de Bourbon, Duke of Montpensier (1573–1608) and François de Bourbon, Prince of Conti (1558–1614), engraved by Antoni Oleszczyński (1794–1879) after Corneille de Lyon and Léopold Massard around 1838. National Library of Poland (G.2000), 7.2 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1838"
+		},
+		{
+			"seq": 22,
+			"stem": "Seweryn Oleszczyński - Portrait of ballerina Marie Taglioni lithograph Warsaw 1838 21 MP (Polona G.10575-III)",
+			"description_en": "Lithographed portrait of Romantic ballerina Marie Taglioni (1804–1884) commemorating her guest performances in Warsaw, drawn by Seweryn Oleszczyński (1801–1876) and printed at the Bank of Poland Lithography Workshop in 1838. National Library of Poland (G.10575/III), 20.7 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Marie Taglioni",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1838"
+		},
+		{
+			"seq": 23,
+			"stem": "Seweryn Oleszczyński - Portrait of Józef Bronikowski lithograph 1839 100 MP (Polona G.9674-III)",
+			"description_en": "Large-format lithographed portrait of Józef Bronikowski, drawn by Seweryn Oleszczyński (1801–1876) in 1839. National Library of Poland (G.9674/III), 100.2 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1839"
+		},
+		{
+			"seq": 26,
+			"stem": "Giovanni Battista Brusa - Venice Doge s Palace Scala dei Giganti albumen photograph ca 1875 76 MP (Polona F.12887-IV A)",
+			"description_en": "Large-format albumen print Venezia, Scala dei Giganti dalla corte dei Senatori (Giants' Staircase in the courtyard of the Doge's Palace, Venice), photographed by Giovanni Battista Brusa (1830–1920) around 1875. National Library of Poland (F.12887/IV A), 76.1 MP full-resolution scan.",
+			"categories": [
+				"Doge's Palace (Venice)",
+				"Venice in the 1870s",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 67 (5 January 1861) illustrated front page (Polona 1861)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Tygodnik Illustrowany, Vol. 3, No. 67 (5 January 1861), published in Warsaw by Józef Unger (1817–1874). National Library of Poland, 17.2 MP full-resolution scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-01-05",
+			"author_override": "Published by Józef Unger (1817–1874)"
+		},
+		{
+			"seq": 32,
+			"stem": "Ignacy Feliks Dobrzyński - Monbar czyli Flibustierowie Op. 30 No. 3 Warsaw ca 1864 title page (Polona BJ Muz. 4960 III 3)",
+			"description_en": "Title page with thematic incipits of Ignacy Feliks Dobrzyński's (1807–1867) three-act opera Monbar czyli Flibustierowie (libretto by Seweryna Duchińska and Ludwik Paprocki), No. 3 Recitativo e romanza, published in Warsaw by Gebethner & Wolff around 1864. Jagiellonian Library (BJ Muz. 4960 III 3), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1864"
+		},
+		{
+			"seq": 33,
+			"stem": "Ignacy Feliks Dobrzyński - Mazurek na 4 ręce dedicated to Zofia Skarbek illustrated title page Warsaw ca 1855 (Polona BJ Muz. 14441 III)",
+			"description_en": "Illustrated lithographed title page depicting dancing peasants for Ignacy Feliks Dobrzyński's (1807–1867) Mazurek for piano four hands dedicated to Countess Zofia Skarbek, published in Warsaw by Gustaw Sennewald around 1855. Jagiellonian Library (BJ Muz. 14441 III), 13.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 34,
+			"stem": "Ignacy Feliks Dobrzyński - Szkoła na fortepian poświęcona rodakom Warsaw ca 1845 title page (Polona Mus.III.78.709 Cim.)",
+			"description_en": "Title page of Ignacy Feliks Dobrzyński's (1807–1867) piano method Szkoła na fortepian poświęcona rodakom, published in Warsaw by Gustaw Sennewald (printed by Breitkopf & Härtel) around 1845. National Library of Poland (Mus.III.78.709 Cim.), 22.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1840s music"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 36,
+			"stem": "Frédéric Chopin - Waltz in A-flat major and Mazurka Op. 17 No. 4 score ca 1885 (Polona Mus.III.88.186)",
+			"description_en": "Engraved piano score page of Frédéric Chopin's (1810–1849) Waltz in A-flat major (paired with Mazurka in A minor, Op. 17 No. 4), published around 1885. National Library of Poland (Mus.III.88.186), 22.5 MP full-resolution scan.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 37,
+			"stem": "Johann Strauss II - Lagunen-Walzer Op. 411 Eine Nacht in Venedig St Petersburg illustrated title page ca 1880 (Polona Mus.III.102.530)",
+			"description_en": "Illustrated lithographed title page with Venetian gondola vignette for the Russian edition of Johann Strauss II's (1825–1899) Lagunen-Walzer, Op. 411 from Eine Nacht in Venedig, published in St. Petersburg by A. Büttner around 1880. National Library of Poland (Mus.III.102.530), 23.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Eine Nacht in Venedig"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Johann Strauss II - Frühlingsstimmen Walzer Op. 410 Hamburg Cranz 1883 illustrated title page (Polona Mus.III.95.877)",
+			"description_en": "Illustrated floral title page of the first edition of Johann Strauss II's (1825–1899) waltz Frühlingsstimmen (Voices of Spring), Op. 410 (lyrics by Richard Genée), published in Hamburg by August Cranz in 1883. National Library of Poland (Mus.III.95.877), 22.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frühlingsstimmen",
+				"1880s music"
+			],
+			"date_override": "1883"
+		}
+	]
+}
