@@ -1,0 +1,284 @@
+{
+	"batch": 262,
+	"summary_title": "Add Polona Batch 262 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1513-1535 Renaissance prints (1513 Vienna Wietor/Singriener Lefevre d'Etaples Aristotle moral philosophy, 1533 Wittenberg Georg Rhau Johannes Despauterius woodcut title, 1533 Hagenau Johann Virdung Nova medicinae methodus astrological medical woodcut, 17 MP 1535 Krakow Hieronim Wietor Mikolaj Jaskier Speculum Saxonum woodcut title), six 121-169 MP maps (169 MP 1782 Ozierzynciszki estate survey, 121 MP 1839 Oder River Zelasno-Czarnowasy plan, four 130-166 MP 1835-1863 Friedrich Bernhard Engelhardt East/West Prussia sheets), seven 17th-c. master portrait engravings (72 MP Gerard Edelinck King Louis XIV; six 11-17 MP Matthaus Merian Thirty Years' War portraits of Queen Elizabeth of Bohemia, Infanta Isabella Clara Eugenia, Duke Julius Friedrich of Wurttemberg, Queen Maria Eleonora of Sweden, Anton Wolff von Todenwarth, and Elector George William of Brandenburg), and six 1842-1880 scores (including 22 MP satirical Napoleon Debicki Krynolina polka lithograph cover, 28 MP Johann Strauss II Juristen Ball Tanze, Eljen a Magyar, Franz Schubert Op. 70, Dresden Franz Schubert, and Rossini Il barbiere di Siviglia).",
+	"creator_death_years": {
+		"Lefèvre d'Étaples, Jacques (1450?-1536)": 1536,
+		"De Spauter, Johannes (1460-1520) Autor": 1520,
+		"Virdung, Johann (1463-1538)": 1538,
+		"Jaskier, Mikołaj (1504-1539)": 1539,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor. Rysunki": 1854,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor Rysunki": 1854,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Schubert, Franz (1808-1878)": 1878,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Schubert, Franz (1797-1828)": 1828,
+		"Rossini, Gioacchino (1792-1868). Kompozytor": 1868
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jacques Lefevre d'Etaples - Compendium philosophiae moralis ex Aristotelis Ethicorum 19 MP title page (Vienna Hieronim Wietor 1513, Polona SD XVI.Qu.177)",
+			"description_en": "1 December 1513 Vienna 19.1-megapixel Renaissance title page of French humanist Jacques Lefèvre d'Étaples's (ca. 1450-1536) commentary on Aristotle's Ethics and Politics, printed by Hieronim Wietor and Johann Singriener for Leonhard and Lukas Alantsee; National Library of Poland.",
+			"categories": [
+				"Jacques Lefèvre d'Étaples",
+				"1513 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1513-12-01"
+		},
+		{
+			"seq": 2,
+			"stem": "Johannes Despauterius - Libellus ex arte versificatoria woodcut Renaissance title page (Wittenberg Georg Rhau 1533, Polona SD XVI.O.1227)",
+			"description_en": "1533 Wittenberg woodcut-bordered Renaissance title page of Flemish grammarian Johannes Despauterius's (Jan De Spauter, 1460-1520) Latin prosody manual \"Libellus ex arte versificatoria\" (with Johannes Murmellius), printed by Georg Rhau (1488-1548); National Library of Poland.",
+			"categories": [
+				"Johannes Despauterius",
+				"1533 books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1533"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Virdung - Nova medicinae methodus curandi morbos ex mathematica scientia astrological woodcut title spread (Hagenau Valentin Kobian 1533, Polona SD XVI.Qu.2111)",
+			"description_en": "March 1533 Hagenau Renaissance title page spread with allegorical woodcut border of German physician and astrologer Johann Virdung's (1463-1538) astrological medical treatise \"Nova medicinae methodus curandi morbos ex mathematica scientia deprompta\", printed by Valentin Kobian (d. 1543); National Library of Poland.",
+			"categories": [
+				"1533 books",
+				"History of medicine",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1533-03"
+		},
+		{
+			"seq": 5,
+			"stem": "Mikolaj Jaskier - Iuris provincialis quod Speculum Saxonum vulgo nuncupatur woodcut 17 MP title page (Krakow Hieronim Wietor 1535, Polona SD XVI.F.456)",
+			"description_en": "May 1535 Kraków 16.7-megapixel full-page Renaissance woodcut-framed title page of Kraków municipal secretary Mikołaj Jaskier's (1504-1539) Latin codification of the Sachsenspiegel (\"Speculum Saxonum\") for Polish towns, printed by Hieronim Wietor; National Library of Poland.",
+			"categories": [
+				"Sachsenspiegel",
+				"1535 books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1535-05"
+		},
+		{
+			"seq": 6,
+			"stem": "Mappa reprezentujaca obreb wsi Ozierzynciszek i folwarku Sulipie 169 MP Polish-Lithuanian estate survey map (1782, Polona ZZK 1 494)",
+			"description_en": "1782 168.5-megapixel hand-drawn Polish-Lithuanian cadastral estate map of Ozierzynciszki village and the Sulipie grange; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1782 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1782",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Situations Plan von dem Oder Strom Zelasno to Czarnowasy 121 MP river engineering map (1839, Polona ZZK 9 290)",
+			"description_en": "1839 121.3-megapixel hand-drawn Silesian river survey plan of the Oder River from Żelazna to Czarnowąsy near Opole; National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"Oder River",
+				"1839 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1839",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen 154 MP topographic sheet (Berlin Simon Schropp 1863, Polona ZZK 10 119)",
+			"description_en": "1863 Berlin 153.5-megapixel engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Wilhelm Bembé and Heinrich Kliewer; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1863 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen 130 MP topographic sheet (Berlin Simon Schropp 1835, Polona ZZK 10 077)",
+			"description_en": "1835 Berlin 130.4-megapixel hand-colored engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Karl Wilhelm Kolbe (1792-1849) and Paulus Schmidt; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen 166 MP topographic sheet (Berlin Simon Schropp 1849, Polona ZZK 10 087)",
+			"description_en": "1849 Berlin 166.1-megapixel hand-colored engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Johann Carl Richter (1759-1832); National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1849 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen 132 MP topographic sheet (Berlin Simon Schropp 1835, Polona ZZK 10 360)",
+			"description_en": "1835 Berlin 131.7-megapixel hand-colored engraved topographic sheet from Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", engraved by Wilhelm Bembé and Heinrich Kliewer; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1835 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 14,
+			"stem": "Gerard Edelinck after Jean de La Haye - Portrait of King Louis XIV of France in armor 72 MP engraving (ante 1700, Polona G.7248 III)",
+			"description_en": "Pre-1700 72.4-megapixel French Baroque copperplate portrait engraving of King Louis XIV of France (1638-1715) in armor holding a marshal's baton by Gérard Edelinck (1640-1707) after Jean de La Haye; National Library of Poland.",
+			"categories": [
+				"Gérard Edelinck",
+				"Louis XIV of France",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1700"
+		},
+		{
+			"seq": 16,
+			"stem": "Matthaus Merian - Portrait of Elizabeth Stuart Queen of Bohemia 13 MP Theatrum Europaeum engraving (ante 1650, Polona G.13401 I)",
+			"description_en": "Pre-1650 13.2-megapixel copperplate oval portrait engraving of Elizabeth Stuart, Queen of Bohemia (\"The Winter Queen\", 1596-1662) from \"Theatrum Europaeum\" by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Elizabeth Stuart, Queen of Bohemia",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1650"
+		},
+		{
+			"seq": 17,
+			"stem": "Matthaus Merian - Portrait of Infanta Isabella Clara Eugenia of Spain 16 MP Theatrum Europaeum engraving (1635-1650, Polona G.13370 I)",
+			"description_en": "1635-1650 16.3-megapixel copperplate oval portrait engraving of Infanta Isabella Clara Eugenia of Spain (1566-1633) in Franciscan habit from \"Theatrum Europaeum\" by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Infanta Isabella Clara Eugenia of Spain",
+				"National Library of Poland"
+			],
+			"date_override": "1635-1650"
+		},
+		{
+			"seq": 18,
+			"stem": "Matthaus Merian - Portrait of Duke Julius Friedrich of Wurttemberg-Weiltingen 17 MP Theatrum Europaeum engraving (ante 1650, Polona G.13420 I)",
+			"description_en": "Pre-1650 16.5-megapixel copperplate oval portrait engraving of Duke Julius Friedrich of Württemberg-Weiltingen (1588-1635) from \"Theatrum Europaeum\" by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Julius Frederick, Duke of Württemberg-Weiltingen",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1650"
+		},
+		{
+			"seq": 19,
+			"stem": "Matthaus Merian - Portrait of Queen Maria Eleonora of Sweden 11 MP Theatrum Europaeum engraving (ante 1650, Polona G.13381 I)",
+			"description_en": "Pre-1650 10.9-megapixel copperplate oval portrait engraving of Queen Maria Eleonora of Brandenburg, Queen consort of Sweden (1599-1655) from \"Theatrum Europaeum\" by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Maria Eleonora of Brandenburg",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1650"
+		},
+		{
+			"seq": 20,
+			"stem": "Matthaus Merian - Portrait of Hesse-Darmstadt Chancellor Anton Wolff von Todenwarth 14 MP engraving (ante 1650, Polona G.13414 I)",
+			"description_en": "Pre-1650 13.6-megapixel copperplate oval portrait engraving of Hesse-Darmstadt Chancellor and diplomat Anton Wolff von Todenwarth (1592-1641) from \"Theatrum Europaeum\" by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Portrait engravings of men",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1650"
+		},
+		{
+			"seq": 21,
+			"stem": "Matthaus Merian - Portrait of Elector George William of Brandenburg 14 MP Theatrum Europaeum engraving (1635-1650, Polona G.13376 I)",
+			"description_en": "1635-1650 13.9-megapixel copperplate oval portrait engraving of Elector George William of Brandenburg and Duke of Prussia (1595-1640) from \"Theatrum Europaeum\" by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"George William, Elector of Brandenburg",
+				"National Library of Poland"
+			],
+			"date_override": "1635-1650"
+		},
+		{
+			"seq": 22,
+			"stem": "Francois Schubert - Souvenir a Bilse Moment musical pour piano 12 MP Warsaw title page (Warsaw J. Kaufmann ca. 1870, Polona Mus.III.67.879)",
+			"description_en": "Ca. 1870 Warsaw 11.6-megapixel rose-tinted lithographed title page of Dresden composer François Schubert's (Franz Anton Schubert, 1808-1878) \"Moment musical\" (Souvenir à Bilse), published by J. Kaufmann & Comp.; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Johann Strauss II - Juristen Ball Tanze Walzer Op. 177 calligraphic 28 MP Warsaw title page (Warsaw J. Muller ca. 1870, Polona Mus.III.154.236)",
+			"description_en": "Ca. 1870 Warsaw 28.1-megapixel calligraphic lithographed title page of Johann Strauss II's (1825-1899) \"Juristen-Ball-Tänze\" Waltz, Op. 177, published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Johann Strauss II - Eljen a Magyar Schnell-Polka Op. 332 piano 21 MP score page (Warsaw Julian Muller ca. 1860, Polona Mus.III.110.134 Cim.)",
+			"description_en": "Ca. 1860 Warsaw 20.8-megapixel engraved piano score opening page of Johann Strauss II's (1825-1899) \"Éljen a Magyar!\" quick polka, Op. 332, published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 26,
+			"stem": "Franz Schubert - Quintette et sextuor Op. 70 cello part 23 MP engraved score page (Paris Richault 1842, Polona Mus.III.145.933)",
+			"description_en": "1842 Paris 23.1-megapixel engraved cello score page of Franz Schubert's (1797-1828) Op. 70 chamber arrangement published by Richault; National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 27,
+			"stem": "E. Schubert illustrated by Napoleon Debicki - Krynolina Polka satirical crinoline lithographed 22 MP cover (Warsaw Karol Bernstein ca. 1865, Polona Mus.III.96.544)",
+			"description_en": "Ca. 1865 Warsaw 21.7-megapixel humorous lithographed sheet-music cover by Polish caricaturist Napoleon Dębicki (1820-1865) satirizing 19th-century crinoline fashion for E. Schubert's \"Krynolina : Polka\", published by Karol Bernstein; National Library of Poland.",
+			"categories": [
+				"Crinolines in art",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Gioachino Rossini - Il barbiere di Siviglia full orchestral score title page (Milan G. Ricordi ca. 1880, Polona Mus.I.2173)",
+			"description_en": "Ca. 1880 Milan orchestral score title page of Gioachino Rossini's (1792-1868) comic opera \"Il barbiere di Siviglia\", published by G. Ricordi & C.; National Library of Poland.",
+			"categories": [
+				"Il barbiere di Siviglia (Rossini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
