@@ -1,0 +1,413 @@
+{
+	"batch": 236,
+	"summary_title": "Add Polona Batch 236 manifest and receipts",
+	"summary_body": "Adds 34 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five landmark 1516-1607 Renaissance prints (ca. 1605-1607 Rakow Sebastian Sternacki Fausto Sozzini / Walenty Smalc Polish Brethren treatise — Wave 158 zero-image target for pl:Sebastian Sternacki; 1531 Basel Froben Lazare de Baif De re vestimentaria — Wave 158 zero-image target for de:Lazare de Baif; ca. 1537 Krakow Helena Unglerowa Aemilius Macer herbal; 1516 Vienna Hieronim Wietor Diodorus Siculus; 1528 Haguenau Celsus De re medica), seven 54-195 MP maps (195 MP ante 1866 Millet & Aleksander Zakrzewski Carte de France Saint-Cyr, 185 MP 1853 Haiti Artibonite Province, 180 MP ante 1778 Lotter Reuss-Plauen, 176 MP 1790 Donop County of Lippe, 133 MP 1824 Paris Vivien de Saint-Martin Prussia, 67 MP 1858 Smitt & Furstenau Storming of Ismail 1790, 54 MP 1831 Berlin Schropp Poland), eight Daniel Chodowiecki etchings (four 23-27 MP 1791 Totentanz plates + Camille & Sophiens Reise plates), six verso-stamped Warsaw studio portraits (Jan Mieczkowski: Julian Dobrski, Gabriella Delassau, Wincenty Pol, Stanislaw Moniuszko; Maksymilian Fajans: Niedzialkowska, opera singer Carioli), two 24-25 MP full-color Klosy front pages (1875 Vol. 21 No. 540 and 1878 Vol. 27 No. 691), and six 1825-1880 Brahms, Rossini, and Offenbach scores.",
+	"creator_death_years": {
+		"Socyn, Faust (1539-1604)": 1604,
+		"Baïf, Lazare de (1496-1547) Autor": 1547,
+		"Vivien de Saint-Martin, Louis (1802-1897)": 1897,
+		"Schulz, Johannes Gottlieb (1766-1827)": 1827,
+		"Donop, Wilhelm Gottlieb Levin, von (1741-1819)": 1819,
+		"Millet, Romain Charles (1794-1850)": 1850,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Fajans, Maksymilian (1827-1890). Fotografie": 1890,
+		"Brahms, Johannes (1833-1897)": 1897,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Offenbach, Jacques (1819-1880)": 1880
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Fausto Sozzini edited by Walenty Smalc - Pontificios sua dogmata Rakow press title page (Rakow Sebastian Sternacki ca. 1605-1607, Polona SD XVII.2.770)",
+			"description_en": "Ca. 1605-1607 Raków Polish Brethren (Socinian) title page of Fausto Sozzini's (1539-1604) theological polemic \"Pontificios sua dogmata et ritus Ecclesiae auctoritate minime tutari posse\", edited by Walenty Smalc (Valentin Schmalz, 1572-1622) and printed at Raków by Sebastian Sternacki (1574-1635); National Library of Poland.",
+			"categories": [
+				"Fausto Sozzini",
+				"1607 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1605-1607"
+		},
+		{
+			"seq": 2,
+			"stem": "Aemilius Macer commented by Szymon z Lowicza - De herbarum virtutibus woodcut title page (Krakow Helena Unglerowa ca. 1537, Polona SD XVI.O.467)",
+			"description_en": "Ca. 1537 Kraków Renaissance title page of the classical botanical-medical poem \"Aemilius Macer De herbarum virtutibus cum veris figuris herbarum\" with commentary by Szymon z Łowicza, printed in Kraków by Helena Unglerowa (d. 1551, Officina Ungleriana); National Library of Poland.",
+			"categories": [
+				"1537 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1537",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Diodorus Siculus translated by Angelo Cospi - Libri duo de Philippi regis Macedoniae opening leaf (Vienna Hieronim Wietor 1516, Polona SD XVI.F.859)",
+			"description_en": "August 1516 Vienna 14.6-megapixel Renaissance print of Diodorus Siculus's Greek history of Philip of Macedon translated into Latin by Angelo Cospi (1430-1516) with John Zonaras's Life of Alexander, printed in Vienna by Hieronim Wietor (ca. 1480-1546/1547); National Library of Poland.",
+			"categories": [
+				"Diodorus Siculus",
+				"1516 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1516-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Lazare de Baif - Opus de re vestimentaria et De vasculorum materiis Froben title page (Basel Hieronymus Froben 1531, Polona SD XVI.O.1270)",
+			"description_en": "March 1531 Basel Renaissance title page with the Froben caduceus printer's device from French humanist Lazare de Baïf's (1496-1547) archaeological treatises \"Opus de re vestimentaria\" and \"De vasculorum materiis ac varietate tractatus\", printed in Basel by Hieronymus Froben, Johann Herwagen, and Nikolaus Episcopius; National Library of Poland.",
+			"categories": [
+				"Johannes Froben",
+				"1531 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1531-03"
+		},
+		{
+			"seq": 5,
+			"stem": "Aulus Cornelius Celsus - De re medica libri octo Renaissance title page (Haguenau Johann Setzer 1528, Polona SD XVI.O.1294)",
+			"description_en": "1528 Haguenau Renaissance title page of Roman encyclopedist Aulus Cornelius Celsus's medical classic \"De re medica libri octo\" together with Quintus Serenus Sammonicus's verse medical precepts, printed by Johann Setzer (d. 1532); National Library of Poland.",
+			"categories": [
+				"Aulus Cornelius Celsus",
+				"1528 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1528",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Louis Vivien de Saint-Martin - Carte generale du Royaume de Prusse 133 MP map (Paris Menard et Desenne 1824, Polona ZZK 46 402 A)",
+			"description_en": "1824 Paris 133.3-megapixel engraved map of the Kingdom of Prussia including its Rhine provinces (\"Carte générale du Royaume de Prusse : où sont comprises toutes ses nouvelles acquisitions sur le Rhin\") by French geographer Louis Vivien de Saint-Martin (1802-1897), engraved by Giraldon-Bovinet and published by Ménard et Desenne; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1824 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 8,
+			"stem": "Simon Schropp - Karte von dem Koenigreich Polen Grossherzogthum Posen 54 MP map (Berlin 1831, Polona 9-II)",
+			"description_en": "1831 Berlin 54.3-megapixel copper-engraved map of the Kingdom of Poland, Grand Duchy of Posen, and adjoining Russian, Austrian, and Prussian territories published by Simon Schropp et Comp.; Voivodeship Public Library in Lublin.",
+			"categories": [
+				"Old maps of Poland",
+				"1831 maps"
+			],
+			"date_override": "1831",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Carte d une partie de l ile Haiti Province de l Artibonite 185 MP map (1853, Polona ZZK 1 496)",
+			"description_en": "1853 184.6-megapixel detailed regional map of the Artibonite Province of Haiti (\"Carte d'une partie de l'île Haïti dressée pour servir à la description de la Province de l'Artibonite\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Haiti",
+				"1853 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1853",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Tobias Conrad Lotter and Johannes Gottlieb Schulz - Comitum Ruthenorum de Plauia Reuss-Plauen 180 MP map (Augsburg ante 1778, Polona ZZK 2 829)",
+			"description_en": "Pre-1778 Augsburg 180.2-megapixel hand-colored engraved regional map of the territories of the Counts of Reuss-Plauen (\"Delineatio Geographica Specialis Territorii Celsissimorum S.R.I. Comitum Ruthenorum De Plauia Utriusque Lineae\") by Johannes Gottlieb Schulz (1766-1827), published by Tobias Conrad Lotter (1717-1777) and engraved by Georg Friedrich Lotter (1744-1801); National Library of Poland.",
+			"categories": [
+				"Tobias Conrad Lotter",
+				"Old maps of Thuringia",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1778"
+		},
+		{
+			"seq": 12,
+			"stem": "Wilhelm Gottlieb Levin von Donop - Karte von der Grafschaft Lippe 176 MP map (Lemgo 1790, Polona ZZK 27 965)",
+			"description_en": "1790 Lemgo 176.0-megapixel engraved regional map of the County of Lippe (\"Karte von der Grafschaft Lippe : mit den beiden angränzenden paderbornisch-lippeschen Sammtämtern Oldenburg und Stoppelberg\") by Wilhelm Gottlieb Levin von Donop (1741-1819), drawn by Georg Friedrich Jonas Frentzel (1754-1799); National Library of Poland.",
+			"categories": [
+				"Principality of Lippe",
+				"Old maps of North Rhine-Westphalia",
+				"1790 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 13,
+			"stem": "Romain Charles Millet engraved by Aleksander Zakrzewski - Carte de France Ecole speciale militaire de Saint-Cyr II tableau 195 MP map (ante 1866, Polona ZZK 3 228)",
+			"description_en": "Pre-1866 194.6-megapixel lithographed military-geography map of France for candidates of the École spéciale militaire de Saint-Cyr (\"Carte de France à l'usage des candidats à l'École spéciale militaire de St Cyr, IIème tableau\") by Romain Charles Millet (1794-1850), engraved by Polish emigré cartographer Aleksander Zakrzewski (1799-1866); National Library of Poland.",
+			"categories": [
+				"Old maps of France",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1866"
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich von Smitt engraved by Oscar Furstenau - Plan der Ersturmung von Ismail 11-22 December 1790 67 MP battle map (Leipzig and Heidelberg Winter 1858, Polona ZZK 9 747)",
+			"description_en": "1858 Leipzig/Heidelberg 66.6-megapixel engraved military plan of Suvorov's storming of Izmail Fortress on 11/22 December 1790 (\"II Plan der Erstürmung von Ismail den 11/22 December 1790\") from Friedrich von Smitt's (1788-1865) history, engraved by Oscar Fürstenau (d. 1872) and published by G. F. Winter'sche Verlagshandlung; National Library of Poland.",
+			"categories": [
+				"Siege of Izmail (1790)",
+				"1858 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1858",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Totentanz Die Schildwache 23 MP etching (1791, Polona G.978 Sz.)",
+			"description_en": "1791 23.1-megapixel copper etching \"Die Schildwache\" (The Sentry) from the Dance of Death (Totentanz) series by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1791 prints",
+				"Danse Macabre",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Totentanz Das Freudenmaedchen 27 MP etching (1791, Polona G.970 Sz.)",
+			"description_en": "1791 26.6-megapixel copper etching \"Das Freudenmädchen\" from the Dance of Death (Totentanz) series by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1791 prints",
+				"Danse Macabre",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Totentanz Der Papst 26 MP etching (1791, Polona G.973 Sz.)",
+			"description_en": "1791 25.5-megapixel copper etching \"Der Papst\" (The Pope) from the Dance of Death (Totentanz) series by Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1791 prints",
+				"Danse Macabre",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Totentanz Das Kind 25 MP etching (1791, Polona G.977 Sz.)",
+			"description_en": "1791 24.9-megapixel copper etching \"Das Kind\" (The Child) from the Dance of Death (Totentanz) series by Daniel Chodowiecki (1726-1801); National Library of Poland impression.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1791 prints",
+				"Danse Macabre",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Camille oder Briefe zweyer Maedchen Milady Sechs Tropfen etching (1787, Polona G.1202 Sz.)",
+			"description_en": "1787 11.0-megapixel copper etching (\"Milady! Sechs Tropfen alle viertel Stunde...\") by Daniel Chodowiecki (1726-1801) illustrating \"Camille oder Briefe zweyer Mädchen aus unserm Zeitalter\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Camille oder Briefe zweyer Maedchen Wirklich sah Miss etching (1787, Polona G.1203 Sz.)",
+			"description_en": "1787 10.7-megapixel copper etching (\"Wirklich sah Miss...\") by Daniel Chodowiecki (1726-1801) illustrating \"Camille oder Briefe zweyer Mädchen aus unserm Zeitalter\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Sophiens Reise von Memel nach Sachsen plate 11 etching (1777, Polona G.1229 Sz.)",
+			"description_en": "1777 8.9-megapixel copper etching (Plate 11) by Daniel Chodowiecki (1726-1801) illustrating Johann Timotheus Hermes's novel \"Sophiens Reise von Memel nach Sachsen\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1777 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Sophiens Reise von Memel nach Sachsen plate 6 etching (1777, Polona G.1224 Sz.)",
+			"description_en": "1777 8.3-megapixel copper etching (Plate 6) by Daniel Chodowiecki (1726-1801) illustrating Johann Timotheus Hermes's novel \"Sophiens Reise von Memel nach Sachsen\"; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1777 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of opera tenor Julian Dobrski (Warsaw ca. 1878, Polona F.486)",
+			"description_en": "Ca. 1878 Warsaw verso-stamped carte-de-visite albumen studio portrait of Polish opera tenor Julian Dobrski (1811-1886) by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Julian Dobrski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1878"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Gabriella Delassau (Warsaw ca. 1870, Polona F.621)",
+			"description_en": "Ca. 1870 Warsaw verso-stamped carte-de-visite albumen studio portrait of Gabriella Delassau by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Polish poet and geographer Wincenty Pol (Warsaw ca. 1861 print 1874, Polona F.6731)",
+			"description_en": "Ca. 1861 (printed 1874) Warsaw verso-stamped carte-de-visite albumen studio portrait of Polish Romantic poet and geographer Wincenty Pol (1807-1872) by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Wincenty Pol",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Polish composer Stanislaw Moniuszko (Warsaw ca. 1865, Polona F.2025)",
+			"description_en": "Ca. 1865 Warsaw verso-stamped carte-de-visite albumen studio portrait of Polish national opera composer Stanisław Moniuszko (1819-1872), photographed by Jan Mieczkowski (1830-1889) and distributed by J. Kaufmann & E. Hoesick; National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Stanisław Moniuszko",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Maksymilian Fajans - Carte-de-visite portrait of Pani Niedzialkowska 14 MP albumen photograph (Warsaw ca. 1860, Polona F.54667 W)",
+			"description_en": "Ca. 1860 Warsaw 13.5-megapixel verso-stamped carte-de-visite albumen studio portrait of Mrs. Niedziałkowska by Polish photographer Maksymilian Fajans (1827-1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Maksymilian Fajans - Carte-de-visite portrait of opera singer Carioli 11 MP albumen photograph (Warsaw ante 1881, Polona F.45036 W)",
+			"description_en": "Pre-1881 Warsaw 11.3-megapixel verso-stamped carte-de-visite albumen studio portrait of opera singer Carioli by Polish photographer Maksymilian Fajans (1827-1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1881"
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 27 No. 691 illustrated weekly 24 MP front page (Warsaw S. Lewental 26 September 1878, Polona P.35004 A)",
+			"description_en": "26 September 1878 Warsaw full-color 23.9-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 27, No. 691, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1878 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1878-09-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 21 No. 540 illustrated weekly 25 MP front page (Warsaw S. Lewental 4 November 1875, Polona P.35004 A)",
+			"description_en": "4 November 1875 Warsaw full-color 24.8-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 21, No. 540, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1875 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1875-11-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Johannes Brahms - Volkslied 27 MP score title page (Leipzig Breitkopf and Hartel ca. 1865, Polona Mus.III.146.519)",
+			"description_en": "Ca. 1865 Leipzig 27.4-megapixel sheet music title page of Johannes Brahms's (1833-1897) \"Volkslied\", published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Johannes Brahms",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 33,
+			"stem": "Johannes Brahms - Vier Gesaenge Op. 43 No. 1bis Von ewiger Liebe ornamental 26 MP cover (Leipzig J. Rieter-Biedermann ca. 1880, Polona Mus.III.144.665)",
+			"description_en": "Ca. 1880 Leipzig 25.7-megapixel ornamental sheet music title cover of Johannes Brahms's (1833-1897) \"Vier Gesänge Op. 43, No. 1bis: Von ewiger Liebe\" (text by Josef Wenzig), published by J. Rieter-Biedermann; National Library of Poland.",
+			"categories": [
+				"Johannes Brahms",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Gioachino Rossini - La donna del lago Duo No. 5 Elena 21 MP score title page (Paris Carli ca. 1840, Polona Mus.III.64.377)",
+			"description_en": "Ca. 1840 Paris 21.0-megapixel engraved sheet music title page of \"Duo della Donna del Lago, No. 5: Elena\" from Gioachino Rossini's (1792-1868) opera \"La donna del lago\", published by Carli; National Library of Poland.",
+			"categories": [
+				"La donna del lago",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 35,
+			"stem": "Jacques Offenbach - Orfeusz w piekle Nr 4 spiew Johna Styxa illustrated title cover (Warsaw J. Kaufmann ca. 1860, Polona Mus.III.82.121 Cim.)",
+			"description_en": "Ca. 1860 Warsaw 13.1-megapixel illustrated Polish sheet music cover of \"Orfeusz w piekle, nr 4: śpiew Johna Styxa\" from Jacques Offenbach's (1819-1880) operetta \"Orphée aux enfers\", published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Orphée aux Enfers",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 36,
+			"stem": "Gioachino Rossini - Cyrulik Sewilski Quintetto for pianoforte engraved title page (Warsaw Andrzej Brzezina 1825, Polona Mus.II.24.756 Cim.)",
+			"description_en": "1825 Warsaw 12.5-megapixel engraved sheet music title page of the Quintetto from Gioachino Rossini's (1792-1868) opera \"Il barbiere di Siviglia\" (\"Cérulik Sewilski\") arranged for pianoforte, published by Andrzej Brzezina (ca. 1795-1831); National Library of Poland.",
+			"categories": [
+				"Il barbiere di Siviglia (Rossini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 38,
+			"stem": "Gioachino Rossini - Der Barbier von Sevilla Il Barbiere di Siviglia piano score title page (Leipzig Friedlein and Hirsch ante 1854, Polona Mus.II.21.963)",
+			"description_en": "Pre-1854 Leipzig 16.2-megapixel engraved piano score title page of Gioachino Rossini's (1792-1868) comic opera \"Der Barbier von Sevilla = Il Barbiere di Seviglia\", published by Friedlein & Hirsch; National Library of Poland.",
+			"categories": [
+				"Il barbiere di Siviglia (Rossini)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1854"
+		}
+	]
+}
