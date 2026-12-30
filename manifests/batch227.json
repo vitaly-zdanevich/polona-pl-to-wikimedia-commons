@@ -1,0 +1,237 @@
+{
+	"batch": 227,
+	"summary_title": "Add Polona Batch 227 manifest and receipts",
+	"summary_body": "Adds 19 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): five 11-184 MP maps & atlases (184 MP 1741 Paris Georges-Louis Le Rouge Theatre de la guerre en Silesie with Breslau inset, 135 MP 1848 Berlin Karte des Bromberger Kreises, 91 MP 1788 London Mirabeau Atlas de la Monarchie Prussienne title page, 46 MP 1791 hand-colored Plan des Weichselflusses bey Podgorze 1789, 1845 Wroclaw Joachim Lelewel Atlas historyczny do Dziejow Polski), five 8-73 MP 17th-19th c. prints (73 MP pre-1650 Hendrick Hondius after Paul Vredeman de Vries Ionica Odor 21x upgrade, 68 MP 1656 Jeremias Falck Johann Mochinger 3.2x upgrade, 49 MP ca. 1650 Jeremias Falck Bishop Stanislaw Pstrokonski portrait — zero-image embed target for pl:Stanisław Pstrokoński, 39 MP 1659 Jeremias Falck Catafalque of Jakob Stuve, 1829-1859 Jan Feliks Piwarski Hugo Kollataj), three verso-stamped 1871-1882 portraits (Victor Angerer Casimir de Vaux, two Konrad Brandel Warsaw portraits), and six 1822-1860 scores (Bronislaw Dobrzynski, Anton Diabelli Nabucco, Charles Voss Il trovatore, Ferdinand Beyer Lucrezia Borgia, Rossini Zelmira waltz, Theodor Dohler L'elisir d'amore).",
+	"creator_death_years": {
+		"Mirabeau, Honoré-Gabriel Riqueti de (1749-1791) Autor": 1791,
+		"Lelewel, Joachim (1786-1861)": 1861,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Hondius, Henricus (1573-1650). Rytownik": 1650,
+		"Angerer, Victor (1839-1894)": 1894,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Dobrzyński, Bronisław": 1915,
+		"Diabelli, Anton (1781-1858). Kompozytor": 1858,
+		"Voss, Charles (1815-1882) Kompozytor": 1882,
+		"Beyer, Ferdinand (1803-1863) Kompozytor": 1863,
+		"Döhler, Theodor (1814-1856)": 1856
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Plan des Weichselflusses bey Podgorze aufgenommen in Jahren 1789 46 MP hand-colored river map (1791, Polona ZZK 46 886 A)",
+			"description_en": "1791 46.2-megapixel hand-colored hydrographic plan of the Vistula River at Podgórze near Kraków surveyed in 1789 (\"Plan des Weichselflusses bey Podgorze aufgenommen in Jahren 1789\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Kraków",
+				"Maps of Vistula",
+				"1791 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1791",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Karte des Bromberger Kreises Regierungs-Bezirk Bromberg 135 MP map (Berlin C. Heymann 1848, Polona ZZK 1 731)",
+			"description_en": "1848 Berlin 135.3-megapixel large-scale lithographed map of Kreis Bromberg (Bydgoszcz County, \"Karte des Bromberger Kreises: Regr.-Bezk. Bromberg\"), lithographed by Hermann Delius and Nowack, published by Carl Heymann; National Library of Poland.",
+			"categories": [
+				"Old maps of Bydgoszcz",
+				"1848 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Honore-Gabriel Riqueti de Mirabeau - Atlas de la Monarchie Prussienne 91 MP title page (London 1788, Polona SD XVIII.4.1164)",
+			"description_en": "1788 London 91.4-megapixel first-edition title page of \"Atlas de la Monarchie Prussienne\" accompanying Honoré-Gabriel Riqueti, Comte de Mirabeau's (1749-1791) political treatise on Prussia; National Library of Poland.",
+			"categories": [
+				"Honoré Mirabeau",
+				"1788 books",
+				"French-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1788"
+		},
+		{
+			"seq": 6,
+			"stem": "Joachim Lelewel - Atlas historyczny do Dziejow Polski historical map (Wroclaw Zygmunt Schletter 1845, Polona WBP Lublin A.226)",
+			"description_en": "1845 Wrocław 11.2-megapixel historical map plate from \"Atlas historyczny do Dziejów Polski\" by Polish historian and cartographer Joachim Lelewel (1786-1861), published by Zygmunt Schletter; Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"Joachim Lelewel",
+				"1845 maps",
+				"Old maps of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 8,
+			"stem": "Georges-Louis Le Rouge - Theatre de la guerre en Silesie with Breslau inset 184 MP map (Paris 1741, Polona ZZK 26 593)",
+			"description_en": "1741 Paris 184.3-megapixel hand-colored First Silesian War map \"Théâtre de la guerre en Silésie: nouvelle carte\" with a detailed inset fortification plan of Breslau (Wrocław) by royal geographer Georges-Louis Le Rouge (1712-ca. 1790); National Library of Poland.",
+			"categories": [
+				"Georges-Louis Le Rouge",
+				"Old maps of Silesia",
+				"1741 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1741",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Jeremias Falck after Adolf Boy - Catafalque of Jakob Stuve in Gdansk 39 MP engraving (Gdansk 1659, Polona G.1507-Sz)",
+			"description_en": "1659 Gdańsk 39.0-megapixel baroque funerary engraving depicting the catafalque of Jakob Stüve inscribed \"Sey Getrue bis in den Tod so wil ich dir die Krone des Lebens geben\", engraved by Jeremias Falck (ca. 1610-1677) after Adolf Boy (1612-post 1686); National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"1659 engravings",
+				"National Library of Poland"
+			],
+			"date_override": "1659"
+		},
+		{
+			"seq": 12,
+			"stem": "Jan Feliks Piwarski after Jan Nepomucen Glowacki - Portrait of Hugo Kollataj zincograph (Warsaw 1829-1859, Polona G.256)",
+			"description_en": "1829-1859 Warsaw zincograph portrait of Polish Enlightenment statesman and co-author of the Constitution of 3 May 1791 Hugo Kołłątaj (1750-1812), printed by Jan Feliks Piwarski (1794-1859) after Jan Nepomucen Głowacki (1802-1847) at Cynkografia Banku Polskiego; National Library of Poland.",
+			"categories": [
+				"Hugo Kołłątaj",
+				"Jan Feliks Piwarski",
+				"National Library of Poland"
+			],
+			"date_override": "1829-1859"
+		},
+		{
+			"seq": 13,
+			"stem": "Hendrick Hondius after Paul Vredeman de Vries - Ionica Odor Ionic Order and Sense of Smell 73 MP engraving (ante 1650, Polona G.24047-II)",
+			"description_en": "Pre-1650 73.2-megapixel Dutch architectural perspective engraving \"Ionica, Odor\" combining the Ionic architectural order with an allegory of the sense of smell, engraved by Hendrick Hondius (1573-1650) after Paul Vredeman de Vries (1567-ca. 1630); National Library of Poland.",
+			"categories": [
+				"Hendrik Hondius (I)",
+				"Paul Vredeman de Vries",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1650"
+		},
+		{
+			"seq": 14,
+			"stem": "Jeremias Falck after Peeter Danckers de Rij - Portrait of Bishop Stanislaw Pstrokonski 49 MP engraving (Gdansk ca. 1650, Polona G.10370-III)",
+			"description_en": "Ca. 1650 Gdańsk 49.4-megapixel baroque copperplate portrait engraving of Stanisław z Bużenina Pstrokoński (d. 1657), Bishop of Chełm and administrator of Tyniec Abbey (\"Illustrissimus ac reverendissimus dominus dn. Stanislaus de Buzenin Pstrokonski episcopus chelmensis\"), engraved by Jeremias Falck (ca. 1610-1677) after Peeter Danckers de Rij (1605-1661), published by Georg Förster; National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Peeter Danckers de Rij",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1650"
+		},
+		{
+			"seq": 15,
+			"stem": "Jeremias Falck after Adolf Boy - Portrait of Johann Mochinger 68 MP engraving (Gdansk 1656, Polona G.57649-II)",
+			"description_en": "1656 Gdańsk 68.0-megapixel copperplate portrait engraving of Gdańsk Lutheran theologian and rhetorician Johann Mochinger (1603-1652, \"Ut Mochingerus tabula spectitur in illa...\"), engraved by Jeremias Falck (ca. 1610-1677) after Adolf Boy (1612-post 1686); National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"National Library of Poland"
+			],
+			"date_override": "1656"
+		},
+		{
+			"seq": 18,
+			"stem": "Victor Angerer - Standing portrait of Casimir de Vaux cabinet photograph (Vienna May 1882, Polona F.15204)",
+			"description_en": "May 1882 Vienna studio full-length standing cabinet portrait photograph of Casimir de Vaux by Victor Angerer (1839-1894), imprinted Angerer Wien on recto and stamped Victor Angerer Wien dated Mai 882 on verso; National Library of Poland.",
+			"categories": [
+				"Viktor Angerer",
+				"1882 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882-05"
+		},
+		{
+			"seq": 19,
+			"stem": "Konrad Brandel - Portrait of two young boys from the Fitzke Heise Guthke families photograph (Warsaw ca. 1880, Polona F.119098-AFF.III-148)",
+			"description_en": "Ca. 1880 Warsaw studio cabinet portrait photograph of two young boys from the Fitzke, Heise, Guthke, Willimek, and Liebchen families by Konrad Brandel (1838-1920), imprinted Brandel Warszawa on recto and verso; National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 20,
+			"stem": "Konrad Brandel - Portrait of an elderly woman in lace bonnet carte-de-visite photograph (Warsaw March 1871, Polona F.120937-AFF.III-151)",
+			"description_en": "March 1871 Warsaw carte-de-visite seated portrait photograph of an elderly woman wearing a lace bonnet by Konrad Brandel (1838-1920), stamped K. Brandel i S-ka and inscribed Marzec 1871 on verso; National Library of Poland.",
+			"categories": [
+				"Konrad Brandel",
+				"1871 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1871-03"
+		},
+		{
+			"seq": 28,
+			"stem": "Bronislaw Dobrzynski - Czy to szczescie mazurek do spiewu Op. 5 title page (Warsaw R. Friedlein ca. 1860, Polona Mus.III.63.805)",
+			"description_en": "Ca. 1860 Warsaw 12.3-megapixel ornamental sheet music title page of the song mazurka \"Czy to szczęście?\" (Op. 5) with lyrics by Władysław Bogusławski (1838-1909) and music by Bronisław Dobrzyński (1837-1915), published by R. Friedlein; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Anton Diabelli - Drittes Potpourri nach Motiven der Oper Nabucodonosor von Verdi title page (Vienna A. Diabelli 1843, Polona Mus.III.94.786)",
+			"description_en": "1843 Vienna 12.1-megapixel engraved \"Euterpe\" series title page of \"Drittes Potpourri nach Motiven der Oper Nabucodonosor von Giuseppe Verdi\" for piano four hands by Anton Diabelli (1781-1858), published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Anton Diabelli",
+				"Nabucco (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 30,
+			"stem": "Charles Voss - Morceaux de Salon du Jour Op. 265 No. 1 Miserere de Il trovatore de Verdi illustrated title page (Offenbach Jean Andre 1860, Polona Mus.III.96.730)",
+			"description_en": "1860 Offenbach 20.8-megapixel illustrated lithographed sheet music title page of \"Morceaux de Salon du Jour\", Op. 265 No. 1 (\"Miserere\" from Giuseppe Verdi's \"Il trovatore\") by Charles Voss (1815-1882), published by Jean André; National Library of Poland.",
+			"categories": [
+				"Il trovatore",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Ferdinand Beyer - Revue melodique Lucrezia Borgia de Donizetti four hands sheet music (Mainz Schott 1858, Polona Mus.III.87.404)",
+			"description_en": "1858 Mainz 17.9-megapixel engraved first page of \"Revue mélodique\" (piano four hands fantasy on Gaetano Donizetti's opera \"Lucrezia Borgia\") by Ferdinand Beyer (1803-1863), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Ferdinand Beyer",
+				"Lucrezia Borgia (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 32,
+			"stem": "Walzer nach einem Thema aus der neuen Oper Zelmira von Rossini sheet music (Berlin E. H. G. Christiani ca. 1822, Polona Mus.II.22.505 Cim)",
+			"description_en": "Ca. 1822 Berlin 9.7-megapixel engraved piano waltz \"Walzer nach einem Thema aus der neuen Oper Zelmira von Rossini\", published by E. H. G. Christiani; National Library of Poland.",
+			"categories": [
+				"Zelmira",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1822",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Theodor Dohler - Fantaisie ou Potpourri sur L'Elisir d'amore de Donizetti Op. 14 sheet music (Vienna Tobias Haslinger 1836, Polona Mus.III.162.539)",
+			"description_en": "1836 Vienna 12.2-megapixel engraved opening page of \"Fantaisie ou Potpourri sur des thèmes favoris de l'opéra L'Elisir d'amore, musique de Donizetti\", Op. 14, by Theodor Döhler (1814-1856), published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Theodor Döhler",
+				"L'elisir d'amore",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		}
+	]
+}
