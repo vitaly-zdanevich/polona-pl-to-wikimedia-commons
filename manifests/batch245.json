@@ -1,0 +1,246 @@
+{
+	"batch": 245,
+	"summary_title": "Add Polona Batch 245 manifest and receipts",
+	"summary_body": "Adds 20 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four landmark 1503-1569 early prints (1503 Strasbourg Martin Flach jr. Mikolaj z Blonia Tractatus sacerdotalis at Czartoryski Library; 1518 Krakow Pomponio Leto De Romanorum Magistratibus woodcut border; 1518 Krakow Jacques Lefevre d'Etaples; 1569 Krakow Jan Herburt z Fulsztyna Locorum de fide), five 18th-19th c. master prints (152 MP 1839 Seweryn Oleszczynski Leontyna Halpertowa — 5x upgrade over Commons; 45 MP Antoni Oleszczynski Death of Hetman Stefan Czarniecki in Sokolowka 1665 & Louis de Bourbon; 20 MP Kielisinski peasant woman; Ridinger equestrian engraving), six 1862-1888 Krakow studio portraits (five Walery Rzewuski portraits including autographed playwright Wincenty Bobrowski, Kasztelan Lempicki, Maria Haberman, Mycielski & Ramult family circles; Awit Szubert actress Aleksandra Lude), and five 1820-1885 scores (1820 Warsaw Letronne lithographed Karol Kurpinski Kalmora Overture — Wave 164 zero-image target for pl:Kalmora; Kurpinski Taniec polski, Donizetti Matinee musicale, Hummel/Strobl Scherzo, Halevy L'Eclair).",
+	"creator_death_years": {
+		"Mikołaj z Błonia ( -ca 1448)": 1448,
+		"Herburt, Jan (post 1524-1577)": 1577,
+		"Leto, Pomponio (1428-1497)": 1497,
+		"Lefèvre d'Étaples, Jacques (1450?-1536)": 1536,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Oleszczyński, Antoni (1794-1879) Rytownik": 1879,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Donizetti, Gaetano (1797-1848). Kompozytor": 1848,
+		"Hummel, Johann Nepomuk (1778-1837)": 1837,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Halévy, Fromental (1799-1862). Kompozytor": 1862
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Mikolaj z Blonia - Tractatus sacerdotalis de sacramentis Gothic title page (Strasbourg Martin Flach jr. 1503, Polona Czartoryski 922 II Cim)",
+			"description_en": "1503 Strasbourg 17.7-megapixel Gothic title page of Polish medieval canonist Mikołaj z Błonia's (d. ca. 1448) widely printed liturgical manual \"Tractatus sacerdotalis de sacramentis deque divinis officiis\", printed in Strasbourg by Martin Flach the Younger (d. 1539); Princes Czartoryski Library, Kraków.",
+			"categories": [
+				"1503 books",
+				"Latin-language books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1503"
+		},
+		{
+			"seq": 2,
+			"stem": "Jan Herburt z Fulsztyna - Locorum de fide communium Latinopolonorum liber I title page (Krakow Mateusz Siebeneicher 8 March 1569, Polona SD XVI.Qu.709)",
+			"description_en": "8 March 1569 Kraków Renaissance bilingual Polish-Latin title page of Polish humanist, jurist, and Castellan of Sanok Jan Herburt z Fulsztyna's (after 1524-1577) \"Locorum de fide communium Latinopolonorum liber I\", printed by Mateusz Siebeneicher; National Library of Poland.",
+			"categories": [
+				"1569 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1569-03-08"
+		},
+		{
+			"seq": 3,
+			"stem": "Pomponio Leto - De Romanorum Magistratibus Sacerdotiis Iurisperitis et legibus 29 MP Renaissance woodcut border title page (Krakow 1518, Polona BJ St.Dr.Cim.4223)",
+			"description_en": "1518 Kraków 28.5-megapixel Renaissance title page with full-page architectural woodcut border of Italian humanist Julius Pomponius Laetus's (Pomponio Leto, 1428-1497) antiquarian handbook \"De Romanorum Magistratibus, Sacerdotiis, Iurisperitis & legibus Libellus\"; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Pomponio Leto",
+				"1518 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1518"
+		},
+		{
+			"seq": 4,
+			"stem": "Jacques Lefevre d Etaples - Utilissima Introductio in libros de anima Aristotelis Gothic title page (Krakow Heinrich Auerbach 1518, Polona BJ St.Dr.Cim.4216)",
+			"description_en": "1518 Kraków 19.5-megapixel Gothic Renaissance title page of French humanist Jacques Lefèvre d'Étaples's (ca. 1450-1536) \"Utilissima Introductio in libros de anima Aristotelis\" with Josse Clichtove's scholia, edited/published by Heinrich Auerbach (1482-1542); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jacques Lefèvre d'Étaples",
+				"1518 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1518"
+		},
+		{
+			"seq": 5,
+			"stem": "Antoni Oleszczynski after Jacques Lubin - Portrait of Louis de Bourbon engraving (1843, Polona G.1986)",
+			"description_en": "1843 portrait engraving of Louis de Bourbon by Antoni Oleszczyński (1794-1879) after Jacques Lubin (ca. 1659-after 1703); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"1843 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 7,
+			"stem": "Seweryn Oleszczynski - Portrait of Polish actress Leontyna Halpertowa 152 MP lithograph (1839, Polona G.9871 III)",
+			"description_en": "1839 152.0-megapixel master portrait lithograph of celebrated Polish dramatic actress Leontyna Halpertowa née Żuczkowska (1803-1895) by Seweryn Oleszczyński (1801-1876); National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Leontyna Halpertowa",
+				"1839 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 8,
+			"stem": "Antoni Oleszczynski - Skon Stefana Czarnieckiego w Sokolowce 1665 45 MP historical engraving (1832-1843, Polona G.7455 I)",
+			"description_en": "1832-1843 44.8-megapixel historical engraving depicting the death of Polish Field Crown Hetman Stefan Czarniecki in Sokołówka in 1665 (\"Skon Stefana Czarnieckiego w Sokołówce r. 1665\") by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Stefan Czarniecki",
+				"National Library of Poland"
+			],
+			"date_override": "1832-1843"
+		},
+		{
+			"seq": 10,
+			"stem": "Kajetan Wincenty Kielisinski - Peasant woman with spade hoe and bundle 20 MP etching (23 July 1839, Polona G.1666 Sz.)",
+			"description_en": "23 July 1839 20.1-megapixel Polish folk genre etching of a peasant woman carrying a spade, hoe, and bundle by Kajetan Wincenty Kielisiński (1808-1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1839 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839-07-23"
+		},
+		{
+			"seq": 12,
+			"stem": "Johann Elias Ridinger - Die Levade mit der Lantse dressage equestrian engraving (Augsburg 1734-1767, Polona G.32522)",
+			"description_en": "1734-1767 Augsburg Baroque classical dressage copper engraving (\"Die levade mit der lantse, bey ansprengung des cariers = Le levade de la lance en commençant la carrière\") by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"National Library of Poland"
+			],
+			"date_override": "1734-1767"
+		},
+		{
+			"seq": 13,
+			"stem": "Walery Rzewuski - Cabinet portrait of woman from the Mycielski family circle 12 MP albumen photograph (Krakow ante 1888, Polona F.120060 III)",
+			"description_en": "Pre-1888 Kraków 12.2-megapixel verso-stamped albumen studio portrait of a woman from the Mycielski family circle by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1888"
+		},
+		{
+			"seq": 14,
+			"stem": "Walery Rzewuski - Decorative-bordered portrait of Maria Haberman nee Muhlbach (Krakow ca. 1873, Polona F.119361 W)",
+			"description_en": "Ca. 1873 Kraków verso-stamped carte-de-visite albumen studio portrait of Maria Haberman née Mühlbach within an ornamental gilt floral frame by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 15,
+			"stem": "Walery Rzewuski - Studio portrait of couple from the Ramult family circle 10 MP albumen photograph (Krakow ante 1888, Polona F.119781 AFF.III-149)",
+			"description_en": "Pre-1888 Kraków 10.4-megapixel verso-stamped albumen studio portrait of a married couple from the Ramułt family circle by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1888"
+		},
+		{
+			"seq": 16,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Kasztelan Lempicki reading (Krakow 1862-1867, Polona F.13844)",
+			"description_en": "1862-1867 Kraków verso-stamped carte-de-visite albumen studio portrait of Kasztelan Łempicki seated reading by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1862-1867"
+		},
+		{
+			"seq": 17,
+			"stem": "Walery Rzewuski - Autographed carte-de-visite portrait of Polish playwright Wincenty Bobrowski (Krakow 1868-1870, Polona F.13847)",
+			"description_en": "1868-1870 Kraków verso-stamped carte-de-visite albumen studio portrait of Polish comic playwright Wincenty Bobrowski (1832-1899) bearing his humorous verso autograph dated 1869, photographed by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1868-1870"
+		},
+		{
+			"seq": 19,
+			"stem": "Awit Szubert - Theatrical cabinet portrait of Polish actress Aleksandra Lude 18 MP albumen photograph (Krakow ca. 1881, Polona F.1912 III)",
+			"description_en": "Ca. 1881 Kraków 17.6-megapixel recto-imprinted cabinet albumen theatrical portrait of Polish stage actress Aleksandra Lüde (1853-1920) by Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1881"
+		},
+		{
+			"seq": 22,
+			"stem": "Gaetano Donizetti - Matinee musicale dedicated to Queen Victoria No. 7 L addio title page (Milan F. Lucca ca. 1850, Polona Mus.III.91.512)",
+			"description_en": "Ca. 1850 Milan 13.3-megapixel lithographed sheet music title page of Gaetano Donizetti's (1797-1848) \"Matinée musicale dédiée à S. M. La Reine Victoria d'Angleterre, No. 7: L'addio = Der Abschied\", published by Francesco Lucca; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 23,
+			"stem": "Johann Nepomuk Hummel edited by Rudolf Strobl - Scherzo 27 MP piano score page (Warsaw Gebethner and Wolff 1885, Polona Mus.III.105.043)",
+			"description_en": "1885 Warsaw 26.9-megapixel engraved piano sheet music opening page of Johann Nepomuk Hummel's (1778-1837) \"Scherzo\" edited by Warsaw Conservatory professor Rudolf Strobl (1831-1915), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Kurpinski - Uwertura z opery Kalmora for pianoforte 18 MP lithographed title page (Warsaw Ludwik Letronne 1820, Polona BJ Muz.6082 IV)",
+			"description_en": "1820 Warsaw 17.5-megapixel first-year oblong lithographed title page of Polish composer Karol Kurpiński's (1785-1857) \"Uwertura z opery Kalmora\" arranged for pianoforte (opera premiered in Warsaw on 10 March 1820), printed at Ludwik Letronne's Warsaw lithographic workshop; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 26,
+			"stem": "Fromental Halevy - L Eclair Act 3 No. 11 Romance vocal score page (Paris Henri Lemoine ca. 1860, Polona Mus.III.96.136)",
+			"description_en": "Ca. 1860 Paris 12.3-megapixel engraved vocal-score opening page of Act 3, No. 11 Romance from Fromental Halévy's (1799-1862) opéra comique \"L'Éclair\", published by Henri Lemoine (1786-1854); National Library of Poland.",
+			"categories": [
+				"Jacques Fromental Halévy",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Kurpinski - Taniec polski polonaise for 120 performers Brzezina edition title page (Warsaw A. Brzezina 1827-1830, Polona BJ Muz.18381 III)",
+			"description_en": "1827-1830 Warsaw 14.1-megapixel oblong engraved title page of Karol Kurpiński's (1785-1857) \"Taniec polski\" (lyrics by Ludwik Osiński and Franciszek Grzymała), published by A. Brzezina i Kompania; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1827-1830"
+		}
+	]
+}
