@@ -1,0 +1,334 @@
+{
+	"batch": 252,
+	"summary_title": "Add Polona Batch 252 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1497-1641 early prints (1497 Florence Filippo Giunta editio princeps Greek incunabulum of Zenobius Epitome proverbiorum, ca. 1498 Milan rubricated incunabulum of Philippus de Monte Calerio, 1641 Brunswick Compendium opticum), six 20-111 MP maps & atlases (111 MP 1819 Engelhardt Kingdom of Poland & 22 MP East Prussia index, 87 MP 1868 Russian Sydow physical atlas, 66 MP 1804 Rome Partitioned Poland, 44 MP ca. 1848 Paris Fremin Mappemonde, 1858 Weimar Kiepert Atlas der Alten Welt), six Baroque/19th-c. master prints (114 MP & 80 MP Martin Elias Ridinger equestrian & Ovis plates, 74 MP 1782 Bartolozzi after Angelica Kauffmann Shakespeare's Tomb, 27 MP Hieronymus Wierix King Henry III, 11.5 MP 1852 Antoni Oleszczynski Juliusz Slowacki, 10.7 MP 1791 Bartolozzi Carl Gottfried Woide), six verso-stamped Rzewuski studio portraits (Walery Rzewuski: young Wladyslaw Zelenski, Tadeusz Zuk-Skarszewski, Jozef Szujski, Boleslaw Ladnowski as Ojciec Marek, Barbara Zulinska; Boleslaw Rzewuski: Mrozowski sisters), and six 1840-1870 Beethoven, Johann Strauss I & II (including 1867 Warsaw Blue Danube), and Franz Schubert scores.",
+	"creator_death_years": {
+		"Sydow, Emil von (1812-1873). Autor": 1873,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor": 1854,
+		"Engelhardt, Friedrich Bernhard (1768-1854)": 1854,
+		"Kiepert, Heinrich (1818-1899) Autor Rysunki": 1899,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Ridinger, Martin Elias (ca 1730-1780) Rytownik": 1780,
+		"Ridinger, Martin Elias (ca 1730-1780)": 1780,
+		"Bartolozzi, Francesco (1727-1815)": 1815,
+		"Wierix, Hieronymus (1553-1619)": 1619,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Rzewuski, Walery (1837-1888). Fotorgafie": 1888,
+		"Rzewuski, Bolesław (ca 1845-1880)": 1880,
+		"Beethoven, Ludwig van (1770-1827) Kompozytor": 1827,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Schubert, Franz (1797-1828)": 1828
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Compendium opticum allegorical engraved title page (Brunswick Andreas Duncker 1641, Polona SD XVII.2.7669 adl.)",
+			"description_en": "1641 Brunswick engraved allegorical title page of \"Compendium opticum : ex praelectionibus insignis cujusdam mathematici collectum\", printed by Andreas Duncker (1613-1657) for Gottfried Müller; National Library of Poland.",
+			"categories": [
+				"Optics",
+				"1641 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1641",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Philippus de Monte Calerio - Dominicale seu Compendium postillae rubricated incunabulum 22 MP opening spread (Milan Uldericus Scinzenzeler ca. 1498, Polona Inc.48.II)",
+			"description_en": "Ca. 1498 Milan 21.6-megapixel rubricated incunabulum opening spread with hand-painted red initials from Franciscan friar Philippus de Monte Calerio's \"Dominicale seu Compendium postillae, abbreviatum per Ionselmum de Canova\", printed by Ulrich Scinzenzeler; Franciscan Order Library.",
+			"categories": [
+				"1498 books",
+				"Latin-language books"
+			],
+			"date_override": "ca. 1498",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Zenobius - Epitome proverbiorum Tarrhaei et Didymi Greek editio princeps incunabulum 24 MP opening page (Florence Filippo Giunta 1497, Polona BJ St.Dr.Inc.122)",
+			"description_en": "1497 Florence 24.1-megapixel Greek incunabulum editio princeps opening page of 2nd-century sophist Zenobius's \"Epitome proverbiorum Tarrhaei et Didymi\" (Επιτομή των Ταρραίου και Διδύμου παροιμιών), printed by Filippo Giunta and Benedetto Riccardini; Jagiellonian Library.",
+			"categories": [
+				"1497 books",
+				"Greek-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1497",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 7,
+			"stem": "Emil von Sydow - Uchebnyi atlas Russian edition physical map of Europe 87 MP double-page spread (Gotha Justus Perthes 1868, Polona ZZK 0.24)",
+			"description_en": "1868 Gotha 86.7-megapixel chromolithographed double-page physical map spread from the Russian-language edition of German cartographer Emil von Sydow's (1812-1873) \"Uchebnyi atlas\" (School Atlas), published by Justus Perthes; National Library of Poland.",
+			"categories": [
+				"Emil von Sydow",
+				"Old maps of Europe",
+				"1868 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen index sheet 22 MP map (Berlin Simon Schropp 1819, Polona ZZK 10 358)",
+			"description_en": "1819 Berlin 22.2-megapixel engraved sectional index sheet for Friedrich Bernhard Engelhardt's (1768-1854) \"Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte\", published by Simon Schropp & Compagnie; National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1819 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von dem Konigreich Pohlen Gross-Herzogthum Posen 111 MP map (Berlin Simon Schropp 1819, Polona M-3061)",
+			"description_en": "1819 Berlin 110.7-megapixel engraved map of the Kingdom of Poland, Grand Duchy of Posen, and neighboring states by Friedrich Bernhard Engelhardt (1768-1854), engraved by Carl Maré and published by Simon Schropp & Comp.; Nicolaus Copernicus University Library.",
+			"categories": [
+				"Old maps of Poland",
+				"1819 maps"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 11,
+			"stem": "Heinrich Kiepert - Historisch-geographischer Atlas der Alten Welt illustrated title page (Weimar Geographisches Institut 1858, Polona A.81)",
+			"description_en": "1858 Weimar 20.3-megapixel illustrated title page with terrestrial and armillary globes from Heinrich Kiepert's (1818-1899) \"Historisch-geographischer Atlas der Alten Welt\", published by the Geographisches Institut.",
+			"categories": [
+				"Heinrich Kiepert",
+				"1858 maps",
+				"Title pages"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 12,
+			"stem": "Antoine-Remy Fremin - Petit atlas de geographie classique Mappemonde double-hemisphere 44 MP world map (Paris Auguste Logerot ca. 1848, Polona ZZK 0.1 156)",
+			"description_en": "Ca. 1848 Paris 44.2-megapixel hand-colored engraved double-hemisphere world map (\"Mappemonde\") from \"Petit atlas de géographie classique et universel\", compiled by Antoine-Remy Frémin and published by Auguste Logerot (1804-1876); National Library of Poland.",
+			"categories": [
+				"Old maps of the world",
+				"1848 maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1848",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "La Polonia divisa fra La Russia la Prussia e L'Austria 66 MP map of Partitioned Poland (Rome 1804, Polona ZZK 37 133)",
+			"description_en": "1804 Rome 65.5-megapixel hand-colored Italian engraved map of the Polish-Lithuanian lands partitioned among Russia, Prussia, and Austria (\"La Polonia divisa fra La Russia, la Prussia e l'Austria\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1804 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1804",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Oleszczynski after Wladyslaw Oleszczynski - Medallion portrait of poet Juliusz Slowacki 12 MP engraving (1852, Polona G.3460)",
+			"description_en": "1852 11.5-megapixel steel engraving by Antoni Oleszczyński (1794-1879) after sculptor Władysław Oleszczyński's (1808-1866) medallion portrait of Polish Romantic poet Juliusz Słowacki (1809-1849); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Juliusz Słowacki",
+				"1852 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 15,
+			"stem": "Martin Elias Ridinger after Johann Elias Ridinger - Horse with attendant in landscape 114 MP engraving (Augsburg ante 1780, Polona G.32538 WAF.422)",
+			"description_en": "Pre-1780 Augsburg 113.7-megapixel equestrian copperplate engraving of a horse and groom by Martin Elias Ridinger (ca. 1730-1780) after Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Martin Elias Ridinger",
+				"Horses in art",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1780"
+		},
+		{
+			"seq": 17,
+			"stem": "Martin Elias Ridinger after Johann Elias Ridinger - Ovis Das Schaf sheep 80 MP hand-colored zoological engraving (Augsburg ca. 1767, Polona G.9272 II)",
+			"description_en": "Ca. 1767 Augsburg 80.1-megapixel hand-colored zoological copperplate engraving \"Ovis = Das Schaf\" (domestic sheep) by Martin Elias Ridinger (ca. 1730-1780) after Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Martin Elias Ridinger",
+				"Ovis aries (illustrations)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1767"
+		},
+		{
+			"seq": 18,
+			"stem": "Francesco Bartolozzi after Angelica Kauffmann - Shakespeare's Tomb 74 MP sanguine stipple engraving (London Antonio Cesare De Poggi 1782, Polona G.32941 WAF.502)",
+			"description_en": "2 July 1782 London 74.3-megapixel sanguine stipple engraving \"Shakespeare's Tomb\" (allegorical muse crowning William Shakespeare's monument) by Francesco Bartolozzi (1727-1815) after Angelica Kauffmann (1741-1807), published by Antonio Cesare De Poggi; National Library of Poland.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"Angelica Kauffmann",
+				"William Shakespeare",
+				"National Library of Poland"
+			],
+			"date_override": "1782-07-02"
+		},
+		{
+			"seq": 19,
+			"stem": "Hieronymus Wierix - Portrait of King Henry III of France and Poland with French verse 27 MP engraving (1571-1600, Polona G.66972 III)",
+			"description_en": "1571-1600 26.5-megapixel copperplate portrait engraving of Henry III of France and Poland (1551-1589) with French verse caption (\"Peintre afin que ton art imite la Nature...\") by Flemish engraver Hieronymus Wierix (1553-1619); National Library of Poland.",
+			"categories": [
+				"Hieronymus Wierix",
+				"Henry III of Poland and France",
+				"National Library of Poland"
+			],
+			"date_override": "1571-1600"
+		},
+		{
+			"seq": 20,
+			"stem": "Francesco Bartolozzi - Portrait of orientalist Carl Gottfried Woide 11 MP stipple engraving (1791, Polona G.10669)",
+			"description_en": "1791 10.7-megapixel oval stipple engraving portrait of German-British orientalist and Coptic scholar Carl Gottfried Woide (Charles Godfrey Woide, 1725-1790) by Francesco Bartolozzi (1727-1815); National Library of Poland.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"1791 prints",
+				"Portrait engravings of men",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 22,
+			"stem": "Walery Rzewuski - Studio portrait of young Wladyslaw Zelenski 28 MP albumen carte-de-visite (Krakow ca. 1870, Polona F.43089 W)",
+			"description_en": "Ca. 1870 Kraków 27.9-megapixel albumen carte-de-visite studio portrait of young Władysław Żeleński (stamped on verso by Walery Rzewuski's Kraków studio, ul. Podwale 27B); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 23,
+			"stem": "Walery Rzewuski - Portrait of writer Tadeusz Zuk-Skarszewski 13 MP albumen carte-de-visite (Krakow ca. 1885, Polona F.72801 W)",
+			"description_en": "Ca. 1885 Kraków 13.0-megapixel albumen carte-de-visite studio portrait of Polish writer and journalist Tadeusz Żuk-Skarszewski (1858-1933) by Walery Rzewuski (1837-1888), signed on mount and verso; National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Studio standing portrait attributed to historian Jozef Szujski 10 MP albumen carte-de-visite (Krakow ante 1883, Polona F.3172 W)",
+			"description_en": "Pre-1883 Kraków 9.8-megapixel albumen carte-de-visite full-length studio portrait attributed to Polish historian Józef Szujski (1835-1883), photographed and verso-stamped by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Józef Szujski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1883"
+		},
+		{
+			"seq": 26,
+			"stem": "Boleslaw Rzewuski - Portrait of the Mrozowski sisters albumen carte-de-visite (Radom 1870-1879, Polona F.76425 AFF.III-96)",
+			"description_en": "1870-1879 Radom albumen carte-de-visite studio portrait of the Mrozowski sisters by Bolesław Rzewuski (ca. 1845-1880), stamped \"B. Rzewuski w Radomiu\" on mount and verso; National Library of Poland.",
+			"categories": [
+				"Cartes de visite",
+				"1870s photographs of Poland",
+				"Radom",
+				"National Library of Poland"
+			],
+			"date_override": "1870-1879"
+		},
+		{
+			"seq": 27,
+			"stem": "Walery Rzewuski - Actor Boleslaw Ladnowski as Father Marek in Konfederaci barscy 34 MP cabinet photograph (Krakow 1872, Polona F.72779 G)",
+			"description_en": "1872 Kraków 34.1-megapixel theatrical albumen cabinet photograph of Polish actor Bolesław Ładnowski (1841-1911) in the role of Father Marek in Adam Mickiewicz's \"Konfederaci barscy\", photographed by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Bolesław Ładnowski",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 28,
+			"stem": "Walery Rzewuski - Portrait of Barbara Zulinska 11 MP albumen carte-de-visite (Krakow ante 1874, Polona F.41741 W)",
+			"description_en": "Pre-1874 Kraków 10.7-megapixel albumen carte-de-visite studio portrait of Barbara Żulińska (inscribed on verso as mother of Roman, Józef, and Kazimierz Żuliński) by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1874"
+		},
+		{
+			"seq": 29,
+			"stem": "Ludwig van Beethoven edited by Ignaz Moscheles - Piano Sonata Op. 101 ornamental 23 MP title page (Stuttgart Eduard Hallberger ca. 1870, Polona Mus.III.93.529)",
+			"description_en": "Ca. 1870 Stuttgart 23.2-megapixel ornamental title page of Ludwig van Beethoven's (1770-1827) Piano Sonata in A major, Op. 101 (dedicated to Dorothea von Ertmann), edited by Ignaz Moscheles (1794-1870) and published by Eduard Hallberger; National Library of Poland.",
+			"categories": [
+				"Ludwig van Beethoven",
+				"Ignaz Moscheles",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Strauss II - Erinnerung an Covent Garden Walzer Op. 329 calligraphic 13 MP title page (Warsaw Julian Muller ca. 1865, Polona Mus.III.102.070 Cim.)",
+			"description_en": "Ca. 1865 Warsaw 12.5-megapixel calligraphic title page of Johann Strauss II's (1825-1899) waltz on English folk melodies \"Erinnerung an Covent Garden\", Op. 329, published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Strauss II - An der schonen blauen Donau The Blue Danube Waltz 14 MP Warsaw title page (Warsaw Joseph Kaufmann 1867, Polona Mus.III.162.216 Cim.)",
+			"description_en": "August 1867 Warsaw 13.7-megapixel lithographed series title page (\"Danses Nouvelles par Jean et Joseph Strauss\") for an early Warsaw edition of Johann Strauss II's (1825-1899) \"An der schönen blauen Donau\" (The Blue Danube), published by Joseph Kaufmann; National Library of Poland.",
+			"categories": [
+				"An der schönen blauen Donau",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1867-08-10"
+		},
+		{
+			"seq": 32,
+			"stem": "Johann Strauss I - Ulubiona galopada wenecka Venetian Galop 18 MP Polish title page (Warsaw Ignacy Klukowski ca. 1845, Polona Mus.II.21.817 Cim.)",
+			"description_en": "Ca. 1845 Warsaw 18.3-megapixel engraved title page of Johann Strauss I's (1804-1849) \"Ulubiona galopada wenecka\" for piano, published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Johann Strauss I",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Schubert - Spiew pielgrzyma pictorial lithographed 26 MP title page (ca. 1840, Polona Mus.III.128.926 Cim.)",
+			"description_en": "Ca. 1840 26.1-megapixel pictorial lithographed title page of Polish vocal adaptation \"Śpiew pielgrzyma\" set to music by Franz Schubert (1797-1828), with a mountain pilgrim vignette; National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Schubert translated by Jan Checinski - Serenada Polish vocal edition 12 MP title page (Warsaw R. Friedlein ca. 1850, Polona Mus.III.63.789)",
+			"description_en": "Ca. 1850 Warsaw 12.4-megapixel lithographed floral-bordered title page of Franz Schubert's (1797-1828) \"Serenada\" (Ständchen) in Polish translation by Jan Chęciński (1826-1874), published by R. Friedlein; National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		}
+	]
+}
