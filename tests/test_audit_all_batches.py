@@ -41,3 +41,9 @@ def test_post_api_json_retries_transient_429_and_empty_body(monkeypatch: pytest.
 	out = audit_all_batches.post_api_json({'action': 'query'}, {'User-Agent': 'test'})
 	assert calls['n'] == 3
 	assert out == {'query': {}}
+
+
+def test_audit_chunk_sizes_use_mediawiki_max_50() -> None:
+	'''File and category query chunk sizes use MediaWiki standard 50-title limit to scale past 7,000+ files.'''
+	assert audit_all_batches.FILE_CHUNK_SIZE == 50
+	assert audit_all_batches.CATEGORY_CHUNK_SIZE == 50

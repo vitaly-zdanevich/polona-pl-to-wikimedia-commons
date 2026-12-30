@@ -18,6 +18,8 @@ import urllib.request
 
 USER_AGENT = 'polona-commons-uploader/1.0 (https://commons.wikimedia.org/wiki/Category:Files_from_Polona)'
 API_URL = 'https://commons.wikimedia.org/w/api.php'
+FILE_CHUNK_SIZE = 50
+CATEGORY_CHUNK_SIZE = 50
 WARNING_SUBSTRINGS = (
 	'error',
 	'incorrect',
@@ -109,8 +111,8 @@ def main() -> None:
 	warnings: list[tuple[str, str]] = []
 	cat_to_files: dict[str, list[str]] = {}
 
-	for i in range(0, len(titles), 20):
-		chunk = titles[i:i + 20]
+	for i in range(0, len(titles), FILE_CHUNK_SIZE):
+		chunk = titles[i:i + FILE_CHUNK_SIZE]
 		params: dict[str, str] = {
 			'action': 'query',
 			'format': 'json',
@@ -147,17 +149,17 @@ def main() -> None:
 			if 'continue' not in res:
 				break
 			params.update(res['continue'])
-			time.sleep(0.3)
+			time.sleep(0.2)
 		for t, cset in per_file_cats.items():
 			if 'Category:Files from Polona' not in cset:
 				missing_polona_cat.append(t)
-		time.sleep(0.4)
+		time.sleep(0.2)
 
 	cat_list = sorted(cat_to_files)
 	redlinks: list[str] = []
 	soft_redirs: list[str] = []
-	for i in range(0, len(cat_list), 40):
-		chunk = cat_list[i:i + 40]
+	for i in range(0, len(cat_list), CATEGORY_CHUNK_SIZE):
+		chunk = cat_list[i:i + CATEGORY_CHUNK_SIZE]
 		params = {
 			'action': 'query',
 			'format': 'json',
@@ -179,8 +181,8 @@ def main() -> None:
 			if 'continue' not in res:
 				break
 			params.update(res['continue'])
-			time.sleep(0.3)
-		time.sleep(0.4)
+			time.sleep(0.2)
+		time.sleep(0.2)
 
 	total_bytes = sum(int(r.get('bytes', 0)) for r in uploaded)
 	print(

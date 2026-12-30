@@ -26,6 +26,7 @@ from typing import Any
 
 
 COAUTHOR = 'Co-authored-by: OpenAI ChatGPT <noreply@openai.com>'
+AUDIT_TIMEOUT_SECONDS = 900
 AUDIT_LINE_RE = re.compile(
 	r'GLOBAL LIVE AUDIT:\s*checked=(\d+),\s*total_mib=([\d.]+),\s*missing_files=(\d+),'
 	r'\s*missing_polona_cat=(\d+),\s*warnings=(\d+).*?redlinks=(\d+).*?soft_redirs=(\d+)'
@@ -106,6 +107,21 @@ def _run_step(cmd: list[str], *, cwd: Path, log_path: Path, timeout: int) -> str
 	return proc.stdout
 
 
+def _run_audit_with_retry(repo: Path, audit_log: Path) -> str:
+	'''Run `audit_all_batches.py` with scaled timeout, retrying once on timeout or transient network error.'''
+	cmd = [sys.executable, 'audit_all_batches.py']
+	try:
+		return _run_step(cmd, cwd=repo, log_path=audit_log, timeout=AUDIT_TIMEOUT_SECONDS)
+	except subprocess.TimeoutExpired:
+		time.sleep(5.0)
+		return _run_step(cmd, cwd=repo, log_path=audit_log, timeout=AUDIT_TIMEOUT_SECONDS)
+	except RuntimeError as exc:
+		if 'NameResolutionError' in str(exc) or 'ConnectionError' in str(exc) or 'ReadTimeout' in str(exc):
+			time.sleep(5.0)
+			return _run_step(cmd, cwd=repo, log_path=audit_log, timeout=AUDIT_TIMEOUT_SECONDS)
+		raise
+
+
 def _git_tag_exists(repo: Path, tag: str) -> bool:
 	'''Return True if git tag already exists locally.'''
 	proc = subprocess.run(['git', 'tag', '-l', tag], cwd=str(repo), capture_output=True, text=True)
@@ -146,16 +162,9 @@ def process_job(job: QueuedBatchJob, repo: Path, log_dir: Path, *, skip_upload: 
 	batch_count = len(uploaded_rows)
 	batch_mib = sum(int(r.get('bytes', 0)) for r in uploaded_rows) / 1048576.0
 
-	# 2. Live Commons audit (retry once on transient DNS/network hiccup)
+	# 2. Live Commons audit (retry once on timeout or transient DNS/network hiccup)
 	audit_log = log_dir / f'batch{job.batch}_audit.log'
-	try:
-		audit_out = _run_step([sys.executable, 'audit_all_batches.py'], cwd=repo, log_path=audit_log, timeout=420)
-	except RuntimeError as exc:
-		if 'NameResolutionError' in str(exc) or 'ConnectionError' in str(exc) or 'ReadTimeout' in str(exc):
-			time.sleep(5.0)
-			audit_out = _run_step([sys.executable, 'audit_all_batches.py'], cwd=repo, log_path=audit_log, timeout=420)
-		else:
-			raise
+	audit_out = _run_audit_with_retry(repo, audit_log)
 	audit = parse_audit_summary(audit_out)
 	total_gib = audit['total_mib'] / 1024.0
 
