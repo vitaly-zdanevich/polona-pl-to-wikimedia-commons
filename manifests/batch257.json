@@ -1,0 +1,402 @@
+{
+	"batch": 257,
+	"summary_title": "Add Polona Batch 257 manifest and receipts",
+	"summary_body": "Adds 32 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six 1488-1557 incunabula & Renaissance prints (1488 Nuremberg Anton Koberger illuminated Battista Trovamala Summa casuum conscientiae, ca. 1500 Lyon Guillaume Durand Speculum iudiciale, 1502 Venice Opusculum multarum bonarum rerum, 1508 Cologne Matthew of Krakow Confessionale woodcut title page, 1510 Strasbourg Missale Cracoviense woodcut title page, 1557 Basel Heinrich Petri Giovanni Camers & Joachim Vadian Solinus Polyhistor), three 167-184 MP maps (184 MP 1836 Stuttgart Georg Gottlieb Pusch Geognostische General-Karte of Poland & Galicia, 171 MP 1782 Antonosk/Wizdewy estate survey map, 167 MP 1849 Gustav von Stolnicki Jaworow Przemysl Circle cadastral map), six Baroque/19th-c. master prints (123 MP Robert Nanteuil Le Bassin, 114 MP 1822 Zygmunt Vogel catafalque of General Stanislaw Mokronowski, 82 MP Jan Sadeler Saint Mary of Egypt, 72 MP 1837 Adolf Piwarski chemist Adam Maksymilian Kitajewski, 60 MP Matthaus Merian fortified view of Elbing/Elblag, 27 MP 1841 Adolf Piwarski Warsaw ballerina Konstancja Turczynowicz), seven 57-60 MP ca. 1880 Fratelli Alinari Florence albumen photographs (Medici Chapels Tomb of Lorenzo de' Medici, Bargello San Giovannino relief, five Palazzo Pitti Raphael/Andrea del Sarto/Fra Bartolomeo documentary prints), four 1867-1868 Klosy illustrated front pages (Nos. 85, 109 Paris 1867 Exposition conservatory, 123, 143), and six 1855-1885 Schumann, Czerny, Johann Strauss II, Camille Schubert, and Franz Schubert (Karol Bernstein Warsaw Córka rybaka) scores.",
+	"creator_death_years": {
+		"Trovamala, Battista Autor": 1496,
+		"Mateusz z Krakowa (ok. 1345-1410) Autor": 1410,
+		"Camers, Giovanni (?-1546)": 1546,
+		"Durand, Guillaume (ok. 1230-1296) Autor": 1296,
+		"Pusch, Jerzy Bogumił (1791-1846). Autor": 1846,
+		"Piwarski, Adolf (1817-1870)": 1870,
+		"Sadeler, Jan (1550-1600)": 1600,
+		"Merian, Matthäus (1593-1650)": 1650,
+		"Nanteuil, Robert (1623-1678)": 1678,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Schumann, Robert (1810-1856)": 1856,
+		"Czerny, Carl (1791-1857)": 1857,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Schubert, Camille (1810-1889)": 1889,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Schubert, Franz (1797-1828)": 1828
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Battista Trovamala - Summa casuum conscientiae illuminated gold-and-blue initial incunabulum 19 MP page (Nuremberg Anton Koberger 1488, Polona SD Inc.F.1764 adl.)",
+			"description_en": "14 April 1488 Nuremberg 19.1-megapixel Gothic incunabulum opening leaf with hand-illuminated gold, blue, and crimson initial A (\"Abbas\") from Battista Trovamala's (d. 1496) \"Summa casuum conscientiae\", printed by Anton Koberger (ca. 1440-1513); National Library of Poland.",
+			"categories": [
+				"1488 books",
+				"Initials",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1488-04-14"
+		},
+		{
+			"seq": 2,
+			"stem": "Missale Cracoviense two-color woodcut Renaissance 11 MP title page (Strasbourg Johann Knobloch 1510, Polona SD XVI.Qu.1491)",
+			"description_en": "14 October 1510 Strasbourg 11.2-megapixel two-color red-and-black Renaissance title page with woodcut initial of the \"Missale Cracoviense\", printed by Johann Knobloch (d. 1528) for Kraków publisher Mikołaj Szykwik; National Library of Poland.",
+			"categories": [
+				"1510 books",
+				"Missals",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1510-10-14",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Matthew of Krakow - Confessionale de modo confitendi et de puritate conscientiae woodcut title page (Cologne Martin von Werden 1508, Polona SD XVI.O.4939)",
+			"description_en": "1508 Cologne early printed title page with religious woodcut of \"Confessionale seu libellus optimus ... de modo confitendi et de puritate conscientiae\" (printed under the traditional attribution to Thomas Aquinas, authored by Matthew of Kraków, ca. 1345-1410), printed by Martin von Werden; National Library of Poland.",
+			"categories": [
+				"1508 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1508"
+		},
+		{
+			"seq": 5,
+			"stem": "Giovanni Camers and Joachim Vadian - Commentaria in C. Iulii Solini Polyhistora and Pomponius Mela 20 MP spread (Basel Heinrich Petri 1557, Polona SD XVI.F.2178 adl.)",
+			"description_en": "August 1557 Basel 20.3-megapixel Renaissance title page spread of Giovanni Camers's (d. 1546) and Joachim Vadian's (1484-1551) geographical and historical commentaries on Solinus, Lucius Florus, and Pomponius Mela, printed by Heinrich Petri (1508-1579); National Library of Poland.",
+			"categories": [
+				"Joachim Vadian",
+				"1557 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1557-08"
+		},
+		{
+			"seq": 6,
+			"stem": "Guillaume Durand - Speculum iudiciale rubricated incunabulum 34 MP leaf (Lyon Johannes Siber ca. 1498-1500, Polona SD Inc.F.1624)",
+			"description_en": "Ca. 1498-1500 Lyon 34.0-megapixel Gothic incunabulum leaf with red-and-blue rubrication from canon lawyer Guillaume Durand's (ca. 1230-1296) \"Speculum iudiciale\" with commentaries by Giovanni d'Andrea and Baldo degli Ubaldi, printed by Johannes Siber; National Library of Poland.",
+			"categories": [
+				"1500 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1500"
+		},
+		{
+			"seq": 7,
+			"stem": "Opusculum multarum bonarum rerum Augustine Bernard Anselm Peter Damian title page (Venice Albertino da Lessona 1502, Polona SD Inc.Qu.282 adl.)",
+			"description_en": "1502 Venice early printed Gothic title page with manuscript annotations of \"Opusculum multarum bonarum rerum refertum\" (writings of St. Augustine, St. Bernard of Clairvaux, St. Peter Damian, and St. Anselm of Canterbury), printed by Albertino da Lessona; National Library of Poland.",
+			"categories": [
+				"1502 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1502",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Georg Gottlieb Pusch - Geognostische General-Karte von den Konigreichen Polen und Galizien 184 MP geological legend sheet (Stuttgart J. G. Cotta 1836, Polona ZZK 1 795)",
+			"description_en": "1836 Stuttgart 183.9-megapixel hand-colored geological map sheet with stratigraphic color legend and Baltic coast from Georg Gottlieb Pusch's (Jerzy Bogumił Pusch, 1791-1846) \"Geognostische General-Karte von den Königreichen Polen und Galizien\", published by J. G. Cotta; National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"1836 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 10,
+			"stem": "Mappa geometryczna dwu wsi Antonoskich Wizdewow i Szlotyszek 171 MP Polish-Lithuanian estate survey map (1782, Polona ZZK 1 498)",
+			"description_en": "1782 170.7-megapixel hand-drawn Polish-Lithuanian cadastral estate survey map of the two villages of Wizdewy and Szlotyszki (\"Mappa geometryczna dwu wsi Antonoskich Wizdewow y Szlotyszek\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1782 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1782",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Gustav von Stolnicki - Karte der in Przemysler Kreise gelegenen Herrschaft Jaworow 167 MP Galician cadastral map (1849, Polona ZZK 47 342 A)",
+			"description_en": "1849 167.1-megapixel hand-colored Austrian Galician cadastral survey map of the Imperial Estate of Jaworów (Yavoriv) in the Przemyśl Circle by Gustav von Stolnicki; National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"Yavoriv",
+				"1849 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1849",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Adolf Piwarski - Portrait of Warsaw ballet dancer Konstancja Turczynowicz 27 MP lithograph (Warsaw J. Herkner 1841, Polona G.10608 III)",
+			"description_en": "1841 Warsaw 26.6-megapixel lithographed portrait of Warsaw prima ballerina Konstancja Turczynowicz (1818-1880) by Adolf Piwarski (1817-1870), printed at Józef Herkner's workshop; National Library of Poland.",
+			"categories": [
+				"Adolf Piwarski",
+				"1841 lithographs",
+				"Ballet dancers from Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 15,
+			"stem": "Jan Sadeler after Peter Candid - Saint Mary of Egypt penitent in wilderness 82 MP engraving (ante 1600, Polona G.9336 I)",
+			"description_en": "Pre-1600 82.4-megapixel copperplate devotional engraving of Saint Mary of Egypt (\"S. Maria Aegyptia\") with Latin verse by Jan Sadeler (1550-1600) after Peter Candid (ca. 1548-1628); National Library of Poland.",
+			"categories": [
+				"Jan Sadeler (I)",
+				"Mary of Egypt",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1600"
+		},
+		{
+			"seq": 18,
+			"stem": "Adolf Piwarski after Antoni Brodowski - Portrait of Polish chemist Adam Maksymilian Kitajewski 72 MP lithograph (1837, Polona G.6229 III)",
+			"description_en": "1837 72.1-megapixel lithographed portrait of Warsaw University chemistry professor Adam Maksymilian Kitajewski (1789-1837) by Adolf Piwarski (1817-1870) after Antoni Brodowski (1784-1832); National Library of Poland.",
+			"categories": [
+				"Adolf Piwarski",
+				"Chemists from Poland",
+				"1837 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 19,
+			"stem": "Matthaus Merian - Wahre Contrafactur der Statt Elbing fortified view of Elblag 60 MP engraving (1626-1650, Polona G.788 Sz.)",
+			"description_en": "1626-1650 60.2-megapixel copperplate bird's-eye fortified town view of Elbląg (\"Wahre Contrafactur der Statt Elbing\") showing Swedish bastion fortifications by Matthäus Merian (1593-1650); National Library of Poland.",
+			"categories": [
+				"Matthäus Merian",
+				"Elbląg",
+				"National Library of Poland"
+			],
+			"date_override": "1626-1650"
+		},
+		{
+			"seq": 20,
+			"stem": "Robert Nanteuil published by Thomas Major - Le Bassin man with pitcher 123 MP engraving (ca. 1675, Polona G.31639 WAF.303)",
+			"description_en": "Ca. 1675 122.9-megapixel copperplate genre engraving \"Le Bassin\" (bearded man in broad-brimmed hat holding a metal basin and pitcher) attributed to Robert Nanteuil (1623-1678), later London impression published by Thomas Major (1720-1799); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"17th-century engravings",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1675"
+		},
+		{
+			"seq": 21,
+			"stem": "Zygmunt Vogel - Catafalque for the funeral of General Stanislaw Mokronowski 114 MP lithograph (Warsaw Louis Rene Letronne 1822, Polona G.10931 III)",
+			"description_en": "1822 Warsaw 113.9-megapixel architectural lithograph by Zygmunt Vogel (1764-1826), published by Louis René Letronne (1790-1842), depicting the funeral catafalque erected for Kościuszko Uprising General Stanisław Mokronowski (1761-1821); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Stanisław Mokronowski",
+				"Catafalques",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 22,
+			"stem": "Fratelli Alinari - Florence Palazzo Pitti Portrait of Maddalena Doni detail after Raphael 57 MP albumen photograph (ca. 1880, Polona F.12415 IV)",
+			"description_en": "Ca. 1880 57.0-megapixel documentary albumen photograph by Fratelli Alinari (Florence) of Raphael's \"Portrait of Maddalena Doni\" (detail) in the Galleria Palatina of Palazzo Pitti; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Magdalena Strozzi's portrait paintings by Raffaello Sanzio",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Florence Palazzo Pitti Madonna in Glory with Four Saints after Andrea del Sarto 57 MP albumen photograph (ca. 1880, Polona F.12398 IV)",
+			"description_en": "Ca. 1880 57.1-megapixel documentary albumen photograph by Fratelli Alinari (Florence) of Andrea del Sarto's \"Madonna in Glory with Four Saints\" in the Galleria Palatina of Palazzo Pitti; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Galleria Palatina (Florence)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 24,
+			"stem": "Fratelli Alinari - Florence Palazzo Pitti Portrait of Tommaso Inghirami after Raphael 57 MP albumen photograph (ca. 1880, Polona F.12414 IV)",
+			"description_en": "Ca. 1880 57.0-megapixel documentary albumen photograph by Fratelli Alinari (Florence) of Raphael's \"Portrait of Tommaso Inghirami\" (Fedra) in the Galleria Palatina of Palazzo Pitti; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Tommaso Inghirami",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Florence Medici Chapels Tomb of Lorenzo de' Medici by Michelangelo 60 MP albumen photograph (ca. 1880, Polona F.12357 IV)",
+			"description_en": "Ca. 1880 59.6-megapixel architectural and sculptural albumen photograph by Fratelli Alinari (Florence) of Michelangelo's Tomb of Lorenzo de' Medici, Duke of Urbino (with Dawn and Dusk) in the New Sacristy of the Medici Chapels; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Tomb of Lorenzo de' Medici, Duke of Urbino",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 26,
+			"stem": "Fratelli Alinari - Florence Palazzo Pitti Portrait of Pope Leo X with Two Cardinals after Raphael 58 MP albumen photograph (ca. 1880, Polona F.12413 IV)",
+			"description_en": "Ca. 1880 58.3-megapixel documentary albumen photograph by Fratelli Alinari (Florence) of Raphael's \"Portrait of Pope Leo X with Two Cardinals\" in Palazzo Pitti; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Leo X with Cardinals Giulio de' Medici and Luigi de' Rossi by Raphael",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 27,
+			"stem": "Fratelli Alinari - Florence Palazzo Pitti Saint Mark Evangelist after Fra Bartolomeo 58 MP albumen photograph (ca. 1880, Polona F.12473 IV)",
+			"description_en": "Ca. 1880 57.6-megapixel documentary albumen photograph by Fratelli Alinari (Florence) of Fra Bartolomeo's \"Saint Mark the Evangelist\" in the Galleria Palatina of Palazzo Pitti; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Galleria Palatina (Florence)",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 28,
+			"stem": "Fratelli Alinari - Florence Bargello National Museum San Giovannino relief 58 MP albumen photograph (ca. 1880, Polona F.12483 IV)",
+			"description_en": "Ca. 1880 57.6-megapixel sculptural albumen photograph by Fratelli Alinari (Florence) of the Renaissance marble relief \"San Giovannino\" (Young Saint John the Baptist, traditionally attributed to Donatello / Desiderio da Settignano) in the Bargello National Museum; National Library of Poland.",
+			"categories": [
+				"Fotografia Alinari",
+				"Museo del Bargello",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy Vol. 4 No. 85 13 February 1867 featuring Wladyslaw Anczyc portrait front page (Warsaw S. Lewental 1867, Polona P.35004 A)",
+			"description_en": "13 February 1867 Warsaw 13.9-megapixel illustrated front page of Polish weekly \"Kłosy\" (Vol. 4, No. 85, published by Salomon Lewental) featuring a wood-engraved portrait of Polish writer Władysław Ludwik Anczyc; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"Władysław Ludwik Anczyc",
+				"1867 newspapers",
+				"National Library of Poland"
+			],
+			"date_override": "1867-02-13",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy Vol. 5 No. 123 7 November 1867 illustrated winter landscape front page (Warsaw S. Lewental 1867, Polona P.35004 A)",
+			"description_en": "7 November 1867 Warsaw 14.7-megapixel illustrated front page of Polish weekly \"Kłosy\" (Vol. 5, No. 123, published by Salomon Lewental) featuring a lakeside winter landscape wood engraving; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers",
+				"National Library of Poland"
+			],
+			"date_override": "1867-11-07",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 6 No. 143 26 March 1868 illustrated interior wood engraving 24 MP front page (Warsaw S. Lewental 1868, Polona P.35004 A)",
+			"description_en": "26 March 1868 Warsaw 24.3-megapixel illustrated front page of Polish weekly \"Kłosy\" (Vol. 6, No. 143, published by Salomon Lewental) featuring a full-width wood-engraved interior genre scene; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 newspapers",
+				"National Library of Poland"
+			],
+			"date_override": "1868-03-26",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy Vol. 5 No. 109 1 August 1867 Paris 1867 Exposition Universelle conservatory front page (Warsaw S. Lewental 1867, Polona P.35004 A)",
+			"description_en": "1 August 1867 Warsaw 14.5-megapixel illustrated front page of Polish weekly \"Kłosy\" (Vol. 5, No. 109, published by Salomon Lewental) featuring a wood engraving of the tropical botanical conservatory at the 1867 Paris Exposition Universelle; National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"Exposition Universelle (1867)",
+				"1867 newspapers",
+				"National Library of Poland"
+			],
+			"date_override": "1867-08-01",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 33,
+			"stem": "Robert Schumann - Novelletten Op. 21 Heft 4 dedicated to Adolf Henselt 21 MP title page (Leipzig Breitkopf and Hartel ca. 1870, Polona Mus.III.88.274)",
+			"description_en": "Ca. 1870 Leipzig 20.5-megapixel engraved title page of Robert Schumann's (1810-1856) \"Novelletten für das Pianoforte\", Op. 21, Book 4 (dedicated to Adolf von Henselt), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Robert Schumann",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Carl Czerny - L'art de delier les doigts Op. 740 ornamental 25 MP Warsaw title page (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.144.525)",
+			"description_en": "Ca. 1880 Warsaw 25.1-megapixel ornamental title page of Carl Czerny's (1791-1857) \"L'art de délier les doigts (Die Kunst der Fingerfertigkeit)\", 24 piano etudes from Op. 740, published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Carl Czerny",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Johann Strauss II - Sangerslust-Polka Op. 328 piano 24 MP score page (Warsaw F. Hosick 1872, Polona Mus.III.108.333)",
+			"description_en": "1872 Warsaw 23.5-megapixel engraved piano score page of Johann Strauss II's (1825-1899) \"Sängerslust-Polka\", Op. 328, published by F. Hösick; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 36,
+			"stem": "Camille Schubert - The Lancer's Les Lanciers quadrille cavalry lithographed 15 MP cover (Mainz B. Schott's Sohne 1880-1885, Polona Mus.III.71.985)",
+			"description_en": "1880-1885 Mainz 14.5-megapixel lithographed equestrian cover showing a mounted lancer for French composer Camille Schubert's (1810-1889) \"The Lancer's = Les Lanciers : célèbre quadrille anglais\", published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Title pages of sheet music",
+				"Lancers in art",
+				"National Library of Poland"
+			],
+			"date_override": "1880-1885"
+		},
+		{
+			"seq": 37,
+			"stem": "Johann Strauss II - Kunstler-Leben Artist's Life Waltz calligraphic 14 MP Warsaw title page (Warsaw Julian Muller ca. 1870, Polona Mus.III.162.220 Cim.)",
+			"description_en": "Ca. 1870 Warsaw 13.7-megapixel calligraphic title page of Johann Strauss II's (1825-1899) waltz \"Künstler-Leben\" (Artist's Life), published by Julian Müller; National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Franz Schubert translated by Jan Checinski - Corka rybaka pictorial lithographed 12 MP cover (Warsaw Karol Bernstein ca. 1855, Polona Mus.III.99.370 Cim.)",
+			"description_en": "Ca. 1855 Warsaw 11.8-megapixel pictorial lithographed cover (seaside vignette of a fisherman's daughter) of Franz Schubert's (1797-1828) song \"Córka rybaka\" in Polish translation by Jan Chęciński (1826-1874), published by Karol Bernstein (1820-1890); National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1855"
+		}
+	]
+}
