@@ -1,0 +1,266 @@
+{
+	"batch": 243,
+	"summary_title": "Add Polona Batch 243 manifest and receipts",
+	"summary_body": "Adds 22 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): three 1501-1606 early prints (1501 Metz Kasper Hochfeder / Jan Haller Jan z Glogowa Questiones librorum de anima, 1604 Ursel Giles of Rome Commentationes Physicae, 1606 Vilnius Jan Karcan Cicero O powinnosciach — Wave 163 zero-image target for be:Ян Карцан), five Baroque/19th-c. master prints & drawings (64 MP & 56 MP Kajetan Wincenty Kielisinski after Norblin character studies, 25 MP Old Jewish man in hat, Od Stryia Galician costume, Bartolomeo Carlo Rastrelli Marshal Chamilly tomb design), seven verso-stamped Krakow studio photographs (47 MP Awit Szubert Dobrowolski/Michalska group & Pawel Jaglarz; five Walery Rzewuski portraits including autographed Adam Asnyk, Stanislaw Tarnowski, Pelagia Czacka, Ignacy Chylewski), and seven 1825-1860 scores (58 MP Apolinary Katski Le Diable, hand-colored Johann & Josef Strauss Hinter den Coulissen, illustrated 1844 Rossini L'Esperance, Rossini Stabat Mater & La Gazza ladra, Meyerbeer Robert le Diable, St. Petersburg Antoni Katski).",
+	"creator_death_years": {
+		"Jan z Głogowa (1445-1507)": 1507,
+		"Aegidius (Romanus) (1245-1316)": 1316,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Kątski, Apolinary (1825-1879)": 1879,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Strauss, Johann (1825-1899)": 1899
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Jan z Glogowa - Questiones librorum de anima magistri Johannis Versoris Gothic title page (Metz Kasper Hochfeder for Jan Haller 1501, Polona BJ St.Dr.Cim.5605)",
+			"description_en": "1501 Metz 19.1-megapixel Gothic title page of Kraków scholar Jan z Głogowa's (1445-1507) philosophical commentary \"Questiones librorum de anima magistri Johannis Versoris\", printed by Kasper Hochfeder at the expense of Kraków publisher Jan Haller (ca. 1467-1525); Jagiellonian Library, Kraków.",
+			"categories": [
+				"1501 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1501"
+		},
+		{
+			"seq": 4,
+			"stem": "Giles of Rome Aegidius Romanus - Commentationes Physicae et Metaphysicae ornamental title page (Ursel Cornelius Sutorius 1604, Polona Franciscan Library 7837 I)",
+			"description_en": "1604 Ursel 21.0-megapixel Renaissance title page of medieval scholastic theologian Giles of Rome's (Aegidius Romanus, 1245-1316) Aristotelian commentaries \"Commentationes Physicae et Metaphysicae\", printed by Cornelius Sutorius for Jonas Rosa; Franciscan Library.",
+			"categories": [
+				"Giles of Rome",
+				"1604 books",
+				"Latin-language books"
+			],
+			"date_override": "1604"
+		},
+		{
+			"seq": 5,
+			"stem": "Cicero translated by Stanislaw Koszutski and Bieniasz Budny - O powinnosciach wszech stanow ludzi Vilnius title page (Vilnius Jan Karcan 1606, Polona SD XVII.3.1552)",
+			"description_en": "1606 Vilnius Polish-language Renaissance title page of Marcus Tullius Cicero's \"De officiis\" (\"O powinnościach wszech stanów ludzi\", translated by Stanisław Koszutski, d. 1559) together with \"De senectute\" and \"De amicitia\" translated by Bieniasz Budny (d. after 1624), printed in Vilnius by Jan Karcan (d. ca. 1611); National Library of Poland.",
+			"categories": [
+				"Cicero",
+				"1606 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1606",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Kajetan Wincenty Kielisinski after Jean-Pierre Norblin - Six characteristic Polish portrait studies 56 MP etching (8 March 1840, Polona G.23789 I)",
+			"description_en": "8 March 1840 55.6-megapixel Polish genre etching of six characteristic head and figure studies after Jean-Pierre Norblin de La Gourdaine (1745-1830) by Kajetan Wincenty Kielisiński (1808-1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1840 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1840-03-08"
+		},
+		{
+			"seq": 10,
+			"stem": "Kajetan Wincenty Kielisinski - Old Jewish man in wide-brimmed hat 25 MP etching (1835, Polona G.23756 I)",
+			"description_en": "1835 25.1-megapixel Polish genre portrait etching of a bearded elderly Jewish man wearing a wide-brimmed hat (\"Stary Żyd w kapeluszu\") by Kajetan Wincenty Kielisiński (1808-1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1835 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 11,
+			"stem": "Bartolomeo Carlo Rastrelli - Baroque pillar tomb design for Marshal Noel Bouton de Chamilly drawing (1715, Polona R.5513)",
+			"description_en": "1715 Baroque sculptural elevation drawing for the pillar tomb monument of Marshal Noël Bouton de Chamilly by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1715"
+		},
+		{
+			"seq": 12,
+			"stem": "Kajetan Wincenty Kielisinski after Jean-Pierre Norblin - Characteristic Polish folk types 64 MP etching (7 March 1840, Polona G.1667 Sz.)",
+			"description_en": "7 March 1840 63.7-megapixel Polish genre etching of characteristic folk portrait studies after Jean-Pierre Norblin de La Gourdaine (1745-1830) by Kajetan Wincenty Kielisiński (1808-1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1840 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1840-03-07"
+		},
+		{
+			"seq": 13,
+			"stem": "Kajetan Wincenty Kielisinski - Od Stryia Galician peasant woman from Stryi etching (ca. 1841, Polona G.1684 Sz.)",
+			"description_en": "Ca. 1841 14.5-megapixel ethnographic costume etching of a peasant woman from the Stryi region of Galicia (\"Od Stryia\") by Kajetan Wincenty Kielisiński (1808-1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1841"
+		},
+		{
+			"seq": 14,
+			"stem": "Awit Szubert - Cabinet group portrait of Bronislaw Dobrowolski Maria Michalska and Helena Dobrowolska 47 MP albumen photograph (Krakow ca. 1870, Polona F.99812 G)",
+			"description_en": "Ca. 1870 Kraków 46.5-megapixel studio cabinet-card albumen group portrait of Bronisław Dobrowolski with Maria Michalska and Helena Dobrowolska by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 15,
+			"stem": "Awit Szubert - Carte-de-visite portrait of Pawel Jaglarz 17 MP albumen photograph (Krakow 1885, Polona F.35979 W)",
+			"description_en": "1885 Kraków 16.9-megapixel verso-stamped carte-de-visite albumen studio portrait of Paweł Jaglarz by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 16,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of January Uprising veteran Ignacy Chylewski (Krakow ca. 1880, Polona F.120896 AFF.III-151)",
+			"description_en": "Ca. 1880 Kraków verso-stamped carte-de-visite albumen studio portrait of 1863 January Uprising veteran Ignacy Chylewski by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 17,
+			"stem": "Walery Rzewuski - Cabinet portrait of young gentleman 25 MP albumen photograph (Krakow 1874-1878, Polona F.72183 AFF.III-107)",
+			"description_en": "1874-1878 Kraków 24.5-megapixel verso-stamped cabinet-card albumen studio portrait of an unidentified young man by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "1874-1878"
+		},
+		{
+			"seq": 18,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Countess Pelagia Czacka nee Sapieha (Krakow ca. 1885, Polona F.15063)",
+			"description_en": "Ca. 1885 Kraków verso-stamped and autographed carte-de-visite albumen studio portrait of Countess Pelagia Czacka née Sapieha by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 19,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Polish literary historian Count Stanislaw Tarnowski (Krakow ante 1863, Polona F.15099)",
+			"description_en": "Pre-1863 Kraków verso-stamped and autographed carte-de-visite albumen studio portrait of Polish literary historian and future Jagiellonian University rector Count Stanisław Tarnowski (1837-1917) by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Stanisław Tarnowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1863"
+		},
+		{
+			"seq": 20,
+			"stem": "Walery Rzewuski - Autographed carte-de-visite portrait of Polish poet Adam Asnyk 1879 (Krakow ca. 1879, Polona F.6788)",
+			"description_en": "Ca. 1879 Kraków verso-stamped carte-de-visite albumen studio portrait of Polish Positivist poet and dramatist Adam Asnyk (1838-1897), signed and dated \"Adam Asnyk 14/6 1879\" on recto, photographed by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Adam Asnyk",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 21,
+			"stem": "Giacomo Meyerbeer - Bouquet de melodies No. 11 Robert le Diable blue floral cover (Warsaw J. Bernstein 1850, Polona Mus.III.75.355)",
+			"description_en": "1850 Warsaw 12.3-megapixel blue floral lithographed sheet music cover (\"Bouquet de Mélodies pour le Piano, No. 11: Robert le Diable\") after Giacomo Meyerbeer (1791-1864), published by J. Bernstein; National Library of Poland.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 22,
+			"stem": "Gioachino Rossini - Stabat Mater No. 8 Air et choeur Inflammatus 27 MP title page (Mainz B. Schott 1842, Polona Mus.III.104.251)",
+			"description_en": "1842 Mainz 27.0-megapixel first-year German edition engraved vocal score title page of Gioachino Rossini's (1792-1868) \"Stabat Mater\" (No. 8 Air et choeur \"Inflammatus\"), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Stabat Mater",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 23,
+			"stem": "Apolinary Katski - Le Diable mazur Op. 9 58 MP score opening page (Mainz B. Schott 1852-1859, Polona Mus.III.62.662)",
+			"description_en": "1852-1859 Mainz 58.1-megapixel engraved sheet music opening page of Polish violinist-composer Apolinary Kątski's (1825-1879) \"Le Diable : mazur, Op. 9\", published by B. Schott's Söhne; National Library of Poland.",
+			"categories": [
+				"Apolinary Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 24,
+			"stem": "Antoni Katski - Le reveil du lion caprice heroique Op. 115 St. Petersburg edition cover (Saint Petersburg M. Bernard ca. 1860, Polona Mus.III.106.891)",
+			"description_en": "Ca. 1860 Saint Petersburg 12.4-megapixel Russian edition sheet music title cover of Antoni Kątski's (1817-1899) \"Le réveil du lion : caprice héroïque pour le piano, Op. 115\", published by Matvey Bernard (1793-1871); National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Gioachino Rossini - L Esperance Die Hoffnung illustrated lithographed 22 MP title cover (Mainz B. Schott 1844, Polona Mus.III.100.027)",
+			"description_en": "1844 Mainz 21.8-megapixel pictorial lithographed sheet music cover of Gioachino Rossini's (1792-1868) three-voice chorus \"L'Espérance = Die Hoffnung\" (French lyrics by Hippolyte Lucas, 1807-1878; German translation by Friedrich Melchior Gredy, 1805-1869), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Gioachino Rossini",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 26,
+			"stem": "Gioachino Rossini - Ouverture aus der Oper La Gazza ladra 26 MP series title page (Warsaw Andrzej Brzezina ca. 1825, Polona Mus.II.24.570 Cim.)",
+			"description_en": "Ca. 1825 Warsaw 26.0-megapixel oblong engraved series title page (\"Rossini Ouvertures arrangées pour le Piano-Forte\", La Gazza ladra) of Gioachino Rossini (1792-1868), published by Andrzej Brzezina (ca. 1795-1831); National Library of Poland.",
+			"categories": [
+				"La gazza ladra",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1825"
+		},
+		{
+			"seq": 27,
+			"stem": "Johann Strauss II and Josef Strauss - Hinter den Coulissen Quadrille hand-colored theatrical title cover (Warsaw Julian Muller ca. 1860, Polona Mus.III.162.200 Cim.)",
+			"description_en": "Ca. 1860 Warsaw hand-colored lithographed theatrical sheet music title cover of \"Hinter den Coulissen : Quadrille nach beliebten Motiven\" by Johann Strauss II (1825-1899) and Josef Strauss (1827-1870), published by Julian Müller (ca. 1825-1905); National Library of Poland.",
+			"categories": [
+				"Johann Strauss II",
+				"Josef Strauss",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
