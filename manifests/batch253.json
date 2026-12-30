@@ -1,0 +1,292 @@
+{
+	"batch": 253,
+	"summary_title": "Add Polona Batch 253 manifest and receipts",
+	"summary_body": "Adds 24 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four 1489-1530 incunabula & early prints (1489 Strasbourg Martin Flach & 1492 Venice Giorgio Arrivabene Angelo da Chivasso Summa angelica, 1490 Strasbourg Johannes Gruninger St. Antoninus of Florence Summa theologica, 1530 Basel Johann Bebel Fragmenta vetustissimorum autorum), five 13-166 MP maps & atlases (166 MP 1856 Warsaw Jerzy Egloff postal/industrial map of Congress Poland, 140 MP 1739 Amsterdam Henri Abraham Chatelain heraldic map of Sicily & Naples, 109 MP 1827 Poznan Stanislaw Plater Mappa Polski, 62 MP Paris Partitions of Poland, 1835 Paris Auguste Henri Dufour Le globe), four Baroque/19th-c. master prints & drawings (80 MP ante 1767 Johann Elias Ridinger hand-colored Leo Marinus sea lions, 77 MP ante 1858 Jan Feliks Piwarski King Wladyslaw Jagiello, 1836 Kielisinski after Norblin Man in turban, 1796-1797 Stanislaw Kostka Potocki villa elevation), five verso-stamped Walery Rzewuski Krakow photographs (Teresa Sobanska, Kazimierz Romanski & Zofia Kossak engagement, Kocyan, three women playfully binding naturalist Antoni Waga, 1863 portrait), and six 1810-1880 Charles Gounod (Faust, Messe breve, vocal scores) and Joseph Haydn Die Schopfung scores.",
+	"creator_death_years": {
+		"Angelo da Chivasso (ok. 1410-1495) Autor": 1495,
+		"Pierozzi, Antonin (św. ; 1389-1459) Autor": 1459,
+		"Châtelain, Henri Abraham (1684-1743) Autor": 1743,
+		"Dufour, Auguste Henri (1798-1865) Autor": 1865,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Potocki, Stanisław Kostka (1755-1821)": 1821,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Gounod, Charles (1818-1893)": 1893,
+		"Haydn, Joseph (1732-1809)": 1809
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Angelo da Chivasso - Summa angelica de casibus conscientiae Venetian incunabulum title page (Venice Giorgio Arrivabene 1492, Polona SD Inc.Qu.311)",
+			"description_en": "4 June 1492 Venice incunabulum title page with early Latin manuscript annotations of Angelo Carletti da Chivasso's (ca. 1410-1495) \"Summa angelica de casibus conscientiae\" with additions by Girolamo Tornieli, printed by Giorgio Arrivabene; National Library of Poland.",
+			"categories": [
+				"1492 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1492-06-04"
+		},
+		{
+			"seq": 2,
+			"stem": "Antoninus of Florence - Summa theologica Repertorium incunabulum 19 MP title page (Strasbourg Johannes Gruninger 1490, Polona SD Inc.F.1289 I)",
+			"description_en": "1490 Strasbourg 18.8-megapixel Gothic incunabulum title page (\"Repertorium sive inventarium totius Summae domini Antonini archiepiscopi florentini\") of St. Antoninus of Florence's (1389-1459) \"Summa theologica\", printed by Johannes Grüninger (1455-1531); National Library of Poland.",
+			"categories": [
+				"Saint Antoninus of Florence",
+				"1490 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1490"
+		},
+		{
+			"seq": 3,
+			"stem": "Angelo da Chivasso - Summa angelica de casibus conscientiae Strasbourg incunabulum 13 MP title page (Strasbourg Martin Flach 1489, Polona SD Inc.F.1004)",
+			"description_en": "31 October 1489 Strasbourg 12.6-megapixel Gothic incunabulum title page with rubricated manuscript notes of Angelo Carletti da Chivasso's (ca. 1410-1495) \"Summa angelica de casibus conscientiae\", printed by Martin Flach (1440-1500); National Library of Poland.",
+			"categories": [
+				"1489 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1489-10-31"
+		},
+		{
+			"seq": 5,
+			"stem": "Myrsilus Lesbius and ancient fragments - Fragmenta vetustissimorum autorum 19 MP Renaissance title page (Basel Johann Bebel 1530, Polona XVI 64)",
+			"description_en": "1530 Basel 19.0-megapixel Renaissance title page of \"Fragmenta vetustissimorum autorum summo studio ac diligentia nunc recognita\" (Myrsilus Lesbius, Cato, Archilochus, Berosus, Manetho, Metasthenes, Xenophon, Quintus Fabius Pictor, Gaius Sempronius, Sextus Julius Frontinus), printed by Johann Bebel; Płock Scientific Society Library.",
+			"categories": [
+				"1530 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1530",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Stanislaw Plater - Mappa Polski i krajow okolicznych fortified towns and highways 109 MP map (Poznan 1827, Polona ZZK 1 651)",
+			"description_en": "1827 Poznań 109.3-megapixel hand-colored engraved map of Poland and neighboring countries showing fortified towns, canals, and paved roads (\"Mappa Polski i krajów okolicznych\"), compiled by Stanisław Plater (1784-1851) and engraved by Józef Sławiński; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1827 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1827",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Henri Abraham Chatelain - Atlas historique genealogical and heraldic map of Sicily and Naples 140 MP plate (Amsterdam 1708-1739, Polona ZZK 0.2 994)",
+			"description_en": "1708-1739 Amsterdam 139.8-megapixel engraved genealogical, heraldic, and cartographic plate of the Kingdoms of Naples and Sicily from Henri Abraham Châtelain's (1684-1743) \"Atlas historique\"; National Library of Poland.",
+			"categories": [
+				"Atlas historique (1705-1739)",
+				"Old maps of Sicily",
+				"Old maps of the Kingdom of Naples",
+				"National Library of Poland"
+			],
+			"date_override": "1708-1739"
+		},
+		{
+			"seq": 9,
+			"stem": "Jerzy Egloff - Karta pocztowa i przemyslowa Krolestwa Polskiego postal and industrial 166 MP map (Warsaw Franciszek Spiess 1856, Polona ZZK 10 416)",
+			"description_en": "1856 Warsaw 166.3-megapixel bilingual Polish-German hand-colored postal and industrial map of Congress Poland (\"Karta pocztowa i przemysłowa Królestwa Polskiego / Post- und Industrie-Karte des Königreichs Polen\") by Jerzy Egloff, published by Franciszek Spiess; National Library of Poland.",
+			"categories": [
+				"Old maps of Congress Poland",
+				"1856 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1856",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Carte historique de la Pologne showing the Partitions of Poland 62 MP map (Paris ante 1850, Polona ZZK 25 053)",
+			"description_en": "Pre-1850 Paris 62.4-megapixel hand-colored French historical map of the Partitions of Poland in 1772, 1794, 1795, 1807, and 1815 (\"Carte historique de la Pologne\"), engraved by Thierry; National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"Partitions of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Auguste Henri Dufour - Le globe atlas classique universel 13 MP title page (Paris Jules Renouard 1835, Polona A.80)",
+			"description_en": "1835 Paris 12.8-megapixel illustrated title page with twin terrestrial hemispheres from Auguste Henri Dufour's (1798-1865) \"Le globe : atlas classique universel de géographie ancienne et moderne\" (with Adriano Balbi and Edme-François Jomard), published by Jules Renouard.",
+			"categories": [
+				"Auguste Henri Dufour",
+				"1835 maps",
+				"Title pages"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 13,
+			"stem": "Jan Feliks Piwarski after Marcello Bacciarelli - Portrait of King Wladyslaw II Jagiello 77 MP lithograph (ante 1858, Polona G.10650 III)",
+			"description_en": "Pre-1858 76.7-megapixel lithographed portrait of King Władysław II Jagiełło of Poland and Grand Duke of Lithuania by Jan Feliks Piwarski (1794-1859) after Marcello Bacciarelli (1731-1818); National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Wladislaus II of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1858"
+		},
+		{
+			"seq": 15,
+			"stem": "Johann Elias Ridinger - Leo Marinus See Loewe sea lions 80 MP hand-colored zoological engraving (Augsburg ante 1767, Polona G.9271 II)",
+			"description_en": "Pre-1767 Augsburg 80.1-megapixel hand-colored zoological copperplate engraving \"Leo Marinus = See Loewe\" (male and female sea lions on coastal rocks) by Johann Elias Ridinger (1698-1767); National Library of Poland.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Sea lions in art",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1767"
+		},
+		{
+			"seq": 17,
+			"stem": "Kajetan Kielisinski after Jan Piotr Norblin - Bearded man in a turban etching (1836, Polona G.23749)",
+			"description_en": "1836 etching of a bearded man in a turban by Kajetan Kielisiński (1808-1849) after Jan Piotr Norblin (1745-1830); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1836 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 20,
+			"stem": "Stanislaw Kostka Potocki - Architectural study of a neoclassical villa with portico and dome (1796-1797, Polona R.4886)",
+			"description_en": "1796-1797 ink architectural plan and elevation study of a neoclassical villa with portico and central dome by Polish statesman and architect Stanisław Kostka Potocki (1755-1821); National Library of Poland.",
+			"categories": [
+				"Stanisław Kostka Potocki (1755-1821)",
+				"Architectural drawings",
+				"National Library of Poland"
+			],
+			"date_override": "1796-1797"
+		},
+		{
+			"seq": 21,
+			"stem": "Walery Rzewuski - Portrait of Teresa Sobanska nee Potulicka 27 MP albumen carte-de-visite (Krakow ca. 1870, Polona F.105741 W)",
+			"description_en": "Ca. 1870 Kraków 26.9-megapixel oval vignette albumen carte-de-visite studio portrait of Teresa Sobańska née Potulicka by Walery Rzewuski (1837-1888), signed on mount and verso; National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Engagement portrait of Kazimierz Romanski and Zofia Kossak 26 MP albumen cabinet photograph (Krakow ca. 1878, Polona F.33928 G)",
+			"description_en": "Ca. 1878 Kraków 25.7-megapixel albumen cabinet studio engagement portrait of Kazimierz Romański and Zofia Kossak by Walery Rzewuski (1837-1888), signed on mount and verso; National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1878"
+		},
+		{
+			"seq": 25,
+			"stem": "Walery Rzewuski - Portrait of Kocyan 29 MP albumen carte-de-visite (Krakow 14 January 1880, Polona F.99798 W)",
+			"description_en": "14 January 1880 Kraków 28.9-megapixel albumen carte-de-visite studio portrait inscribed \"Kocyan\" on verso, photographed and stamped by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1880-01-14"
+		},
+		{
+			"seq": 26,
+			"stem": "Walery Rzewuski - Three young women playfully binding naturalist Antoni Waga with straw rope 27 MP cabinet photograph (Krakow ca. 1875, Polona F.82272 G)",
+			"description_en": "Ca. 1875 Kraków 27.0-megapixel staged studio albumen cabinet photograph showing three young women in folk attire playfully binding Polish naturalist Antoni Waga (1799-1890) with a straw rope, by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Antoni Waga",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Walery Rzewuski - Full-length portrait of an unidentified man in insurgent-era coat 27 MP albumen carte-de-visite (Krakow ca. 1863, Polona F.29970 W)",
+			"description_en": "Ca. 1863 Kraków 26.7-megapixel full-length albumen carte-de-visite studio portrait of an unidentified Polish man in January Uprising-era czamara coat, verso-stamped by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 29,
+			"stem": "Charles Gounod translated by Jan Checinski - Gdzie z toba plynac mam Ou voulez-vous aller barcarolle 12 MP score page (Warsaw F. Hosick ca. 1880, Polona Mus.III.119.621)",
+			"description_en": "Ca. 1880 Warsaw 12.2-megapixel bilingual Polish-French vocal barcarolle score page of Charles Gounod's (1818-1893) \"Où voulez-vous aller?\" (\"Gdzie z tobą płynąć mam?\"), translated by Jan Chęciński (1826-1874) and published by F. Hösick; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Charles Gounod - Medja spiew arabski Polish vocal score 22 MP page (Warsaw G. Sennewald ca. 1865, Polona Mus.III.150.092)",
+			"description_en": "Ca. 1865 Warsaw 21.7-megapixel engraved vocal score page of Charles Gounod's (1818-1893) \"Medja : śpiew arabski\" with Polish lyrics by Feliks Schober (1846-1879), edited by Jan Ludwik Quattrini and published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Charles Gounod - Messe breve pour les morts Requiem 11 MP London title page (London Goddard and Co. 1873, Polona Mus.II.29.345)",
+			"description_en": "1873 London 11.4-megapixel title page with facsimile composer signature of Charles Gounod's (1818-1893) \"Messe brève pour les morts : A Requiem\", published by Goddard & Co.; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 32,
+			"stem": "Charles Gounod - Messe breve en ut majeur pour trois voix d'hommes 11 MP Paris title page (Paris Choudens 1871, Polona Mus.II.29.343)",
+			"description_en": "1871 Paris 11.3-megapixel title page of Charles Gounod's (1818-1893) \"Messe brève en ut majeur à trois voix d'hommes avec accompagnement d'orgue ou harmonium\", published by Choudens; National Library of Poland.",
+			"categories": [
+				"Charles Gounod",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 33,
+			"stem": "Charles Gounod - Faust Polish vocal edition No. 1 Siebel aria ornamental 13 MP title page (Warsaw G. Sennewald ca. 1880, Polona Mus.III.63.838-1)",
+			"description_en": "Ca. 1880 Warsaw 12.6-megapixel ornamental lithographed title page of the Polish vocal edition of Charles Gounod's (1818-1893) opera \"Faust\" (No. 1, Siebel's aria, Polish words by Leopold Matuszyński), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Faust (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Joseph Haydn arranged by August Eberhard Muller - Oratorium Die Schopfung 22 MP piano-vocal title page (Leipzig Breitkopf and Hartel ca. 1810, Polona Mus.II.20.740 Cim.)",
+			"description_en": "Ca. 1810 Leipzig 21.5-megapixel early title page of Joseph Haydn's (1732-1809) oratorio \"Die Schöpfung\" (The Creation) in piano-vocal arrangement by August Eberhard Müller (1767-1817), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"The Creation (Haydn)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1810"
+		}
+	]
+}
