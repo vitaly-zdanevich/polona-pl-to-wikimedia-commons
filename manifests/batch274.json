@@ -1,0 +1,373 @@
+{
+	"batch": 274,
+	"summary_title": "Add Polona Batch 274 manifest and receipts",
+	"summary_body": "Adds 29 curated full-resolution scans (COM:OVERCAT parent-pruned): three 1670-1677 Polish Baroque sermon imprints (Kalisz Lorencowicz & Krakow Rychlowski), seven 53-181 MP maps (181 MP 1776 Tielke Bunzelwitz fortified camp, 176 MP 1808 Walch Germany, 175 MP 1762 Tirregaille Plan de la ville de Varsovie, 133 MP 1755 Beaurain Flanders, 121 MP 1848 Peczenizyn Carpathian forestry, 94 MP 1784 Battle of Kagul, 53 MP 1811 Lipszky Hungary), eight master prints (80 MP hand-colored Martin Elias Ridinger Sus, Kilian portraits of Duke John Ernest IV, Westerstetten, Polheim, Lubomirski, Samuel Faber, Piwarski Staszic Rod ludzki, Oleszczynski St. Casimir miracle), three 57-59 MP Fratelli Alinari Florence albumen prints, 1866 Klosy No. 61, and seven Josef Strauss, Liszt, J. S. Bach, and 1828 Hummel scores.",
+	"creator_death_years": {
+		"Lorencowicz, Aleksander (1605-1675)": 1675,
+		"Rychłowski, Franciszek (ca 1611-1673)": 1673,
+		"Beaurain, Jean (1696-1771). Autor Wydawca": 1771,
+		"Ricaud de Tirregaille, Pierre (ca 1725-post 1772)": 1772,
+		"Ridinger, Martin Elias (ca 1730-1780)": 1780,
+		"Kilian, Wolfgang Philipp (1654-1732). Rytownik": 1732,
+		"Kilian, Wolfgang Philipp (1654-1732). Ryt": 1732,
+		"Oleszczyński, Antoni (1794-1879) Rytownik": 1879,
+		"Piwarski, Jan Feliks (1794-1859). Rytownik": 1859,
+		"Kilian, Wolfgang Philipp (1654-1732)": 1732,
+		"Kilian, Wolfgang (1581-1662). Rytownik": 1662,
+		"Kilian, Lucas (1579-1637) Rytownik": 1637,
+		"Strauss, Josef (1827-1870) Kompozytor": 1870,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Liszt, Ferenc (1811-1886) Kompozytor": 1886,
+		"Bach, Emanuel (fl. 1858-1888)": 1911,
+		"Bach, Johann Sebastian (1685-1750)": 1750,
+		"Hummel, Johann Nepomuk (1778-1837). Kompozytor": 1837
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Aleksander Lorencowicz - Kazania na niedziele całego roku Part 2 Kalisz Jesuit Press 1671 title page (Polona SD XVII.4.3119)",
+			"description_en": "Title page of Kazania na niedziele całego roku, Część wtóra (Sunday Sermons, Part 2) by Polish Jesuit provincial Aleksander Lorencowicz (1609–1675), printed at the Jesuit College Press in Kalisz in 1671. National Library of Poland (SD XVII.4.3119 II adl.), 20.0 MP full-resolution scan.",
+			"categories": [
+				"1671 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1671"
+		},
+		{
+			"seq": 3,
+			"stem": "Aleksander Lorencowicz - Kazania pogrzebne Kalisz Jesuit Press 1670 title page 21 MP (Polona SD XVII.4.2136)",
+			"description_en": "Title page of Kazania pogrzebne miane w różnych żałobnych okazyach (Funeral Sermons) by Polish Jesuit provincial Aleksander Lorencowicz (1609–1675), printed at the Jesuit College Press in Kalisz in 1670. National Library of Poland (SD XVII.4.2136), 20.6 MP full-resolution scan.",
+			"categories": [
+				"1670 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1670"
+		},
+		{
+			"seq": 4,
+			"stem": "Franciszek Rychłowski - Kazania na święta Panny Przenajświętszej Kraków 1677 title page (Polona SD XVII.4.2681)",
+			"description_en": "Rubricated ornamental title page of Kazania na święta Panny Przenajświętszej (Marian Feast Sermons) by Polish Franciscan preacher Franciszek Rychłowski (ca. 1611–1673), printed in Kraków at the Academic Press in 1677. National Library of Poland (SD XVII.4.2681 adl.), 15.9 MP full-resolution scan.",
+			"categories": [
+				"1677 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1677"
+		},
+		{
+			"seq": 5,
+			"stem": "János Lipszky and Joseph Stöber - General-Charte des Königreiches Ungarn title sheet Vienna Pest 1811 53 MP (Polona ZZK 13 200)",
+			"description_en": "Engraved cartouche sheet of General-Charte des Königreiches Ungarn mit Einschluss von Siebenbürgen, Slavonien und Croatien (Kingdom of Hungary, Transylvania, Slavonia, and Croatia), edited by Edmund von Zuccheri after János Lipszky (1766–1826), engraved by Joseph Stöber (1768–1852), Vienna and Pest, 1811. National Library of Poland (ZZK 13 200), 53.2 MP full-resolution scan.",
+			"categories": [
+				"1811 maps",
+				"Old maps of Hungary",
+				"Old maps of Croatia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1811",
+			"author_override": "Edmund von Zuccheri after János Lipszky (1766–1826), engraved by Joseph Stöber (1768–1852)"
+		},
+		{
+			"seq": 6,
+			"stem": "Wald Karte der Peczenizyner Staatsherrschafts Abtheilung - Carpathian forestry survey Młodiatyn 1848 121 MP (Polona ZZK 2 003)",
+			"description_en": "Hand-drawn colored forestry survey Wald Karte der in der Peczenizyner Staatsherrschafts Abtheilung gelegenen 4 Forst Reviere (Pechenizhyn state domain forest districts in eastern Galicia), drawn at Młodiatyn in 1848. National Library of Poland (ZZK 2 003), 121.2 MP full-resolution scan.",
+			"categories": [
+				"1848 maps",
+				"Manuscript maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1848",
+			"author_override": "Anonymous imperial forestry surveyor (Młodiatyn, 1848)"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Gottlieb Tielke - Plan des Königl. Preussischen verschanzten Lagers bei Bunzelwitz 1761 Freiberg 1776 181 MP (Polona ZZK 3 508)",
+			"description_en": "Seven Years' War fortification plan Plan des Königl. Preussischen verschanzten Lagers bey Bunzelwitz (Frederick II's fortified camp at Bunzelwitz / Bolesławice in Silesia, 1761), by military engineer Johann Gottlieb Tielke (1731–1787), engraved by Gotthelf Wilhelm Weise (1751–1810) in 1776. National Library of Poland (ZZK 3 508), 180.7 MP full-resolution scan.",
+			"categories": [
+				"1776 maps",
+				"Old maps of Silesia",
+				"Seven Years' War"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1776",
+			"author_override": "Johann Gottlieb Tielke (1731–1787), engraved by Gotthelf Wilhelm Weise (1751–1810)"
+		},
+		{
+			"seq": 8,
+			"stem": "Jean de Beaurain - Histoire militaire de Flandres 1690-1694 campaign map Paris 1755 133 MP (Polona ZZK 0.632)",
+			"description_en": "Fold-out Nine Years' War military campaign map from Jean de Beaurain's (1696–1771) Histoire militaire de Flandres depuis l'année 1690 jusqu'en 1694, published in Paris in 1755. National Library of Poland (ZZK 0.632), 133.1 MP full-resolution scan.",
+			"categories": [
+				"1755 maps",
+				"Old maps of Flanders",
+				"Nine Years' War"
+			],
+			"date_override": "1755"
+		},
+		{
+			"seq": 9,
+			"stem": "Pierre-François Tardieu and Nicolas-Gabriel Le Clerc - Plan de la bataille de Kagul 1770 Paris 1784 94 MP (Polona ZZK 3 774)",
+			"description_en": "Engraved Russo-Turkish War battle plan Plan de la bataille et de la victoire remportée par les Russes sur les Turcs (Battle of Kagul, 1770), engraved by Pierre-François Tardieu (1711–1771) for Nicolas-Gabriel Le Clerc's Histoire de la Russie, Paris 1784. National Library of Poland (ZZK 3 774), 93.6 MP full-resolution scan.",
+			"categories": [
+				"1784 maps",
+				"Battle of Kagul"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1784",
+			"author_override": "Pierre-François Tardieu (1711–1771) and Nicolas-Gabriel Le Clerc (1726–1798)"
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Walch - Karte von Deutschland nach den Säkularisationen Augsburg 1808 176 MP (Polona ZZK 2 968)",
+			"description_en": "Hand-colored map Karte von Deutschland nach den Säkularisationen und Entschädigungen des Reichs-Deputations-Schlusses (Germany after the 1803 German Mediatisation), published in Augsburg by Johann Walch in 1808. National Library of Poland (ZZK 2 968), 175.5 MP full-resolution scan.",
+			"categories": [
+				"1808 maps",
+				"Old maps of Germany",
+				"Johann Walch (engraver)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1808",
+			"author_override": "Johann Walch (1757–1815, Augsburg)"
+		},
+		{
+			"seq": 12,
+			"stem": "Pierre Ricaud de Tirregaille - Plan de la ville de Varsovie dedicated to King Augustus III 1762 175 MP (Polona ZZK 20 561)",
+			"description_en": "Landmark hand-colored Baroque urban map Plan de la ville de Varsovie dédié à S. M. Auguste III Roi de Pologne (first comprehensive surveyed street and palace plan of Warsaw), surveyed by French architect-engineer Pierre Ricaud de Tirregaille (ca. 1725–post 1772) in 1762. National Library of Poland (ZZK 20 561), 175.2 MP full-resolution scan.",
+			"categories": [
+				"1762 maps",
+				"Old maps of Warsaw",
+				"Pierre Ricaud de Tirregaille"
+			],
+			"date_override": "1762"
+		},
+		{
+			"seq": 13,
+			"stem": "Martin Elias Ridinger - Sus Porcus (Domestic pigs at a sty) hand-colored natural history engraving ca 1767 80 MP (Polona G.9261-II)",
+			"description_en": "Hand-colored natural history copperplate engraving Sus = Porcus (Domestic swine resting beside a thatched shelter), engraved by Martin Elias Ridinger (ca. 1730–1780) in Augsburg around 1767. National Library of Poland (G.9261/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Martin Elias Ridinger",
+				"Hand-colored prints",
+				"Pigs in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1767"
+		},
+		{
+			"seq": 14,
+			"stem": "Wolfgang Philipp Kilian - Portrait of historian Samuel Faber copperplate engraving ante 1732 (Polona G.30103-WAF.129)",
+			"description_en": "Copperplate portrait engraving of Nuremberg historian and poet Samuel Faber (1657–1716), engraved by Wolfgang Philipp Kilian (1654–1732) before 1732. National Library of Poland (G.30103/WAF.129), 11.6 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"18th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1732"
+		},
+		{
+			"seq": 15,
+			"stem": "Wolfgang Philipp Kilian - Portrait of John Ernest IV Duke of Saxe-Coburg-Saalfeld copperplate engraving 1700-1729 75 MP (Polona BJ Graf. I. 23450)",
+			"description_en": "Baroque copperplate portrait engraving of John Ernest IV, Duke of Saxe-Coburg-Saalfeld (1658–1729), engraved by Wolfgang Philipp Kilian (1654–1732) between 1700 and 1729. Jagiellonian Library (BJ Graf. I. 23450), 75.2 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"John Ernest, Duke of Saxe-Coburg-Saalfeld",
+				"18th-century portrait prints",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1700–1729"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczyński after Peeter Danckers de Rij - Miracle of the resurrection of a girl at Saint Casimir s tomb in Vilnius 1845-1849 26 MP (Polona T.XII-1277)",
+			"description_en": "Steel engraving Cud wskrzeszenia dzieweczki przy grobie św. Kazimierza (Miracle at the tomb of Saint Casimir Jagiellon in Vilnius Cathedral), engraved by Antoni Oleszczyński (1794–1879) after Peeter Danckers de Rij (1605–1661) in 1845–1849. Public Voivodeship Library in Lublin (T.XII/1277), 26.3 MP full-resolution scan.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Saint Casimir",
+				"19th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1845–1849"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Feliks Piwarski after Antoni Blank - Illustration to Stanisław Staszic Ród ludzki etching ca 1820 50 MP (Polona G.31079-WAF.244)",
+			"description_en": "Neoclassical allegorical etching illustrating Stanisław Staszic's philosophical poem Ród ludzki (\"Tak pokoleniom pierwszym ich pierwsi ojcowie...\"), etched by Jan Feliks Piwarski (1794–1859) after Antoni Blank (1785–1844) around 1820. National Library of Poland (G.31079/WAF.244), 50.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Stanisław Staszic",
+				"19th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1820"
+		},
+		{
+			"seq": 18,
+			"stem": "Wolfgang Philipp Kilian - Portrait of Polish Field Crown Hetman Jerzy Sebastian Lubomirski engraving 1692 (Polona G.3249)",
+			"description_en": "Oval copperplate portrait engraving Georgius Sebastianus Lubomirski (Grand Marshal and Field Crown Hetman of Poland, 1616–1667), engraved by Wolfgang Philipp Kilian (1654–1732) in 1692. National Library of Poland (G.3249), 10.6 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"Jerzy Sebastian Lubomirski",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "1692"
+		},
+		{
+			"seq": 19,
+			"stem": "Wolfgang Kilian - Portrait of Johann Christoph von Westerstetten Prince-Bishop of Eichstätt engraving ante 1662 73 MP (Polona G.25508-II)",
+			"description_en": "Copperplate portrait engraving of Johann Christoph von Westerstetten (1563–1637), Prince-Bishop of Eichstätt, framed by heraldic cartouches, engraved by Wolfgang Kilian (1581–1662) before 1662. National Library of Poland (G.25508/II), 72.5 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Wolfgang Kilian",
+				"Johann Christoph von Westerstetten",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1662"
+		},
+		{
+			"seq": 20,
+			"stem": "Lucas Kilian - Portrait of Austrian statesman Gundacker von Polheim copperplate engraving ca 1619 68 MP (Polona G.45565)",
+			"description_en": "Ornate allegorical copperplate portrait engraving of Austrian statesman Gundacker von Polheim (1575–1644), engraved by Lucas Kilian (1579–1637) in Augsburg around 1619. National Library of Poland (G.45565/AFG.60/IV), 68.2 MP full-resolution scan.",
+			"categories": [
+				"Lucas Kilian",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1619"
+		},
+		{
+			"seq": 21,
+			"stem": "Fratelli Alinari - Florence Uffizi Raphael Madonna del Cardellino albumen photograph ca 1880 57 MP (Polona F.12403-IV)",
+			"description_en": "Large-format albumen reproduction print Firenze, R. Galleria Uffizi: La Madonna del Cardellino (Madonna of the Goldfinch by Raphael), published by Fratelli Alinari (ed.ne Alinari) around 1880. National Library of Poland (F.12403/IV), 57.1 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Raphael",
+				"Albumen prints"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890)"
+		},
+		{
+			"seq": 22,
+			"stem": "Fratelli Alinari - Florence Palazzo Pitti Raphael Madonna del Baldacchino albumen photograph ca 1875 57 MP (Polona F.12400-IV)",
+			"description_en": "Large-format albumen reproduction print Firenze, R. Galleria Pitti: La Madonna detta del Baldacchino (Madonna of the Canopy by Raphael), published by Fratelli Alinari (ed.ne Alinari) around 1875. National Library of Poland (F.12400/IV), 57.1 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Raphael",
+				"Albumen prints"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1875",
+			"author_override": "Fratelli Alinari (Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890)"
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Florence Medici Chapels Michelangelo Tomb of Giuliano de Medici albumen photograph ca 1880 59 MP (Polona F.12358-IV)",
+			"description_en": "Large-format sculptural albumen print Firenze, Cappelle Medicee: Monumento di Giuliano duca di Nemours (Michelangelo's Tomb of Giuliano de' Medici with Night and Day), photographed by Fratelli Alinari around 1880. National Library of Poland (F.12358/IV), 58.7 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Tomb of Giuliano de' Medici, Duke of Nemours",
+				"Florence in the 1880s"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890)"
+		},
+		{
+			"seq": 28,
+			"stem": "Kłosy Vol. 3 No. 61 (29 August 1866) front page (Polona P.35004 A)",
+			"description_en": "Illustrated front page of Warsaw cultural weekly Kłosy, Vol. 3, No. 61 (29 August 1866), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1866 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1866-08-29",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 29,
+			"stem": "Josef Strauss - Wiener Leben Polka française Op. 218 Vienna Spina ca 1867 illustrated title page (Polona Mus.III.89.474)",
+			"description_en": "Illustrated title page with Vienna skyline vignette for Josef Strauss's (1827–1870) Wiener Leben, Polka française Op. 218, published in Vienna by C. A. Spina around 1867. National Library of Poland (Mus.III.89.474), 23.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Josef Strauss",
+				"1860s music"
+			],
+			"date_override": "ca. 1867"
+		},
+		{
+			"seq": 30,
+			"stem": "Franz Liszt - Années de pèlerinage Italie Canzonetta del Salvator Rosa Mainz Schott 1858 illustrated title page (Polona Mus.III.94.929)",
+			"description_en": "Baroque-scroll illustrated first-edition title page of Franz Liszt's (1811–1886) Canzonetta del Salvator Rosa from Années de pèlerinage, Deuxième année: Italie (S. 161, No. 3), published in Mainz by B. Schott's Söhne in 1858. National Library of Poland (Mus.III.94.929), 14.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Franz Liszt",
+				"1850s music"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 31,
+			"stem": "Franz Liszt after Richard Wagner - O du mein holder Abendstern Tannhäuser Leipzig Kistner ca 1880 title page (Polona Mus.III.96.196)",
+			"description_en": "Ornamental engraved title page of Franz Liszt's (1811–1886) piano transcription of Recitativ und Romanze \"O du mein holder Abendstern\" from Richard Wagner's (1813–1883) opera Tannhäuser, published in Leipzig by Fr. Kistner around 1880. National Library of Poland (Mus.III.96.196), 20.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Franz Liszt",
+				"Tannhäuser (Wagner)",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Emanuel Bach - Kwiaty polskie potpourri illustrated folk title page Warsaw ca 1860 (Polona BJ Muz. 1150 III)",
+			"description_en": "Illustrated lithographed title page with Polish folk musicians and dancers for Emanuel Bach's (1842–1911) Kwiaty polskie (Potpourri of Polish national melodies), published in Warsaw by E. Wende i S-ka around 1860. Jagiellonian Library (BJ Muz. 1150 III), 12.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Sebastian Bach ed. Griepenkerl and Roitzsch - Compositionen für die Orgel Vol. 5 Leipzig Peters ca 1880 title page (Polona Mus.III.147.021-5)",
+			"description_en": "Illustrated pipe-organ title page of Johann Sebastian Bach's (1685–1750) Compositionen für die Orgel, Band 5, edited by Friedrich Conrad Griepenkerl (1782–1849) and Friedrich August Roitzsch (1805–1889), published in Leipzig by C. F. Peters around 1880. National Library of Poland (Mus.III.147.021/5), 23.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Johann Sebastian Bach",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Sebastian Bach ed. Robert Franz - Zwanzig geistliche Lieder (Schemelli) Leipzig Leuckart 1884 title page (Polona Mus.II.20.178)",
+			"description_en": "Title page of Zwanzig geistliche Lieder from the Schemelli Gesangbuch by Johann Sebastian Bach (1685–1750), arranged for voice and piano by Robert Franz (1815–1892), published in Leipzig by F. E. C. Leuckart in 1884. National Library of Poland (Mus.II.20.178), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Johann Sebastian Bach",
+				"1880s music"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 35,
+			"stem": "Johann Nepomuk Hummel - Ausführliche theoretisch-practische Anweisung zum Piano-Forte-Spiel Vienna Haslinger 1828 title page (Polona Mus.III.99.884-1)",
+			"description_en": "First-edition engraved title page with imperial Russian double-headed eagle of Johann Nepomuk Hummel's (1778–1837) landmark piano treatise Ausführliche theoretisch-practische Anweisung zum Piano-Forte-Spiel, dedicated to Emperor Nicholas I of Russia and published in Vienna by Tobias Haslinger in 1828. National Library of Poland (Mus.III.99.884/1 Cim.), 28.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Nepomuk Hummel",
+				"1820s music"
+			],
+			"date_override": "1828"
+		}
+	]
+}
