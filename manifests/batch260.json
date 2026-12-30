@@ -1,0 +1,347 @@
+{
+	"batch": 260,
+	"summary_title": "Add Polona Batch 260 manifest and receipts",
+	"summary_body": "Adds 28 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six 1505-1612 Renaissance prints (39 MP 1515 Basel St. Augustine De summa Trinitate architectural woodcut border, 29 MP 1507 Krakow Jan Haller Cicero Oratio pro Cn. Pompeio with Polish/Lithuanian/Krakow coats of arms, 21 MP 1553 Lyon Johann Wild, 19 MP 1505 Krakow Kasper Hochfeder Filelfo, 1536 Lyon Renaissance medical compendium Morbi Gallici curandi ratio, 1612 Wittenberg Balthasar Meisner epigrams), eight 55-162 MP maps & atlases (162 MP 1850 & 128 MP 1854-1867 Vienna Galicia/Bukovina judicial maps, 122 MP 1849 Plan der alten Weichsel & Danzig, 85 MP 1833 Augsburg Walch Germany, 84 MP 1760 Leipzig Dutch East Indies, 67 MP 1863 Paris Tardieu/Vuillemin/Malte-Brun Atlas title, 65 MP 1804 Schrotter East Prussia, 55 MP 1772 Plan de la Ville d'Otzakow / Ochakiv 1737), six 17th-19th c. master prints (133 MP Marie de Bouthillier, 119 MP Edouard Mole, 86 MP Cardinal Mazarin, 23 MP Gilles Menage by Robert Nanteuil; 95 MP 1654 Jeremias Falck Boguslaw Leszczynski; 29 MP 1841 Celestin Nanteuil L'Ange Fidele), 73 MP post-1867 Vienna Victor Angerer photographic plate from Artur Grottger Im Thale der Thranen, and seven Daniel Auber, Ferdinand Beyer, and Johann Strauss I scores.",
+	"creator_death_years": {
+		"Wild, Johann (1495-1554)": 1554,
+		"Filelfo, Francesco (1398-1481)": 1481,
+		"Augustyn (św. ; 354-430)": 430,
+		"Schrötter, Friedrich Leopold von (1743-1815) Autor": 1815,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Nanteuil, Célestin (1813-1873). Rytownik": 1873,
+		"Grottger, Artur (1837-1867)": 1867,
+		"Auber, Daniel François Esprit (1782-1871)": 1871,
+		"Beyer, Ferdinand (1803-1863) Kompozytor": 1863,
+		"Strauss, Johann (1804-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pietro Andrea Mattioli and Renaissance physicians - Morbi Gallici curandi ratio medical compendium title page (Lyon Scipione de Gabiano 1536, Polona SD XVI.O.6541)",
+			"description_en": "August 1536 Lyon Renaissance medical compendium title page of \"Morbi Gallici curandi ratio exquisitissima\" featuring treatises by Pietro Andrea Mattioli (1500-1577), Niccolò Massa, Nicolaus Pol, Benedetto Vittori, Juan Almenar, and Angelo Bolognini, published by Scipione de Gabiano; National Library of Poland.",
+			"categories": [
+				"1536 books",
+				"History of medicine",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1536-08",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Johann Wild - In sacrosanctum Iesu Christi Evangelium secundum Ioannem 21 MP Renaissance title page (Lyon Guillaume Rouille 1553, Polona BJ Bien.H.IV.6)",
+			"description_en": "1553 Lyon 21.2-megapixel Renaissance title page of Franciscan exegete Johann Wild's (1495-1554) Gospel of John commentary, printed by Guillaume Rouillé; Biblioteka Jagiellońska.",
+			"categories": [
+				"1553 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1553"
+		},
+		{
+			"seq": 3,
+			"stem": "Francesco Filelfo - Breviores elegantioresque Epistolae 19 MP early Krakow title page (Krakow Kasper Hochfeder 1505, Polona BJ St.Dr.Cim.4076)",
+			"description_en": "1505 Kraków 19.0-megapixel early printed title page of Italian Renaissance humanist Francesco Filelfo's (1398-1481) Latin letters \"Breviores elegantioresque Epistolae\", printed in Kraków by Kasper Hochfeder; Biblioteka Jagiellońska.",
+			"categories": [
+				"Francesco Filelfo",
+				"1505 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1505"
+		},
+		{
+			"seq": 4,
+			"stem": "Cicero - Oratio pro Cn. Pompeio Magno heraldic woodcut 29 MP title page (Krakow Jan Haller 1507, Polona BJ St.Dr.Cim.4085)",
+			"description_en": "1507 Kraków 28.8-megapixel early printed title page of Cicero's \"Oratio pro Cn. Pompeio Magno\" featuring a woodcut triptych of the coats of arms of Poland, Lithuania (Pahonia), and Kraków, printed by Jan Haller; Biblioteka Jagiellońska.",
+			"categories": [
+				"Cicero",
+				"1507 books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1507",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Epigrammata quibus Balthasari Meisnero ornamental woodcut title page (Wittenberg Johann Gormann 1612, Polona SD XVII.3.12771 adl.)",
+			"description_en": "January 1612 Wittenberg woodcut-bordered academic congratulatory title page honoring Lutheran theologian Balthasar Meisner (1587-1626) on his doctorate in theology, printed by Johann Gormann (d. 1628); National Library of Poland.",
+			"categories": [
+				"1612 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1612-01-21",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Augustine of Hippo - De summa Trinitate architectural Renaissance woodcut 39 MP title page (Basel Koberger and Adam Petri 1515, Polona 2325 III Cim)",
+			"description_en": "1515 Basel 39.3-megapixel two-color red-and-black full-page Renaissance architectural woodcut title border of St. Augustine of Hippo's (354-430) \"De summa Trinitate\" with François de Meyronnes commentary, printed by Adam Petri for Johannes Koberger; Czartoryski Library in Kraków.",
+			"categories": [
+				"Augustinus",
+				"1515 books",
+				"16th-century woodcuts",
+				"Latin-language books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1515"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Walch - Karte von Deutschland 85 MP hand-colored map (Augsburg 1833, Polona 103-VIII)",
+			"description_en": "1833 Augsburg 84.9-megapixel hand-colored engraved map of Germany (\"Karte von Deutschland nach der gegenwärtigen Eintheilung\") published by Johann Walch's firm; Lublin Regional Public Library.",
+			"categories": [
+				"Old maps of Germany",
+				"1833 maps"
+			],
+			"date_override": "1833",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Pfeffer - Plan der alten Weichsel Neufahr bis Weichselmunde und Danzig 122 MP map (Gdansk B. Kabus 1849, Polona ZZK 1 356)",
+			"description_en": "1849 Gdańsk (Danzig) 121.8-megapixel engraved hydrographic and coastal map of the Old Vistula from Neufähr to Weichselmünde (Wisłoujście) and the fortified city of Gdańsk by Pfeffer, published by B. Kabus; National Library of Poland.",
+			"categories": [
+				"Old maps of Gdańsk",
+				"1849 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1849",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Christoph Hermann von Manstein - Plan de la Ville d'Otzakow Ochakiv 1737 siege 55 MP map (Lyon Jean-Marie Bruyset 1772, Polona ZZK 1 386)",
+			"description_en": "1772 Lyon 54.6-megapixel engraved military fortress plan of the 1737 Russian siege and capture of Ochakiv (\"Plan de la Ville d'Otzakow, prise par les Russes l'an 1737\") from Christoph Hermann von Manstein's (1711-1757) memoirs, published by Jean-Marie Bruyset; National Library of Poland.",
+			"categories": [
+				"Ochakiv",
+				"Old maps of Ukraine",
+				"1772 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1772",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 10,
+			"stem": "Ambroise Tardieu and Alexandre Vuillemin - Atlas universel de geographie Malte-Brun 67 MP title page (Paris Furne 1863, Polona ZZK 0.4 305)",
+			"description_en": "1863 Paris 67.1-megapixel engraved title page of \"Atlas universel de géographie ancienne et moderne\" for Conrad Malte-Brun's \"Géographie universelle\", compiled by Ambroise Tardieu (1788-1841), updated by Alexandre Vuillemin (1812-1886), and published by Furne; National Library of Poland.",
+			"categories": [
+				"1863 books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1863",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Uibersichts Karte der neu organisirten Gerichts und Verwaltungs Bezirke Galizien Bukowina 128 MP map (Vienna 1854-1867, Polona ZZK 1 762)",
+			"description_en": "1854-1867 Vienna 127.8-megapixel zincographed administrative and judicial district overview map of the Crownlands of Galicia, Lodomeria, Kraków, and Bukovina (after Bernhard Biller, printed by F. Wernigk); National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Bukovina",
+				"National Library of Poland"
+			],
+			"date_override": "1854-1867",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Uibersichts Karte der neu organisirten Gerichts und Verwaltungs Bezirke Galizien Bukowina hand-colored 162 MP map (Vienna 1850, Polona ZZK 1 845)",
+			"description_en": "1850 Vienna 162.3-megapixel hand-colored administrative and judicial district overview map of the Crownlands of Galicia, Lodomeria, Kraków, and Bukovina (after Bernhard Biller and Joseph Marx von Liechtenstern); National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Bukovina",
+				"1850 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Leopold von Schrotter - Karte von Ost-Preussen Section 6 index sheet 65 MP map (Berlin Simon Schropp 1802-1804, Polona ZZK 13 690)",
+			"description_en": "1802-1804 Berlin 65.3-megapixel hand-colored engraved general index sheet for Friedrich Leopold von Schrötter's (1743-1815) monumental \"Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen\", engraved by Carl Jäck (1763-1809); National Library of Poland.",
+			"categories": [
+				"Old maps of Prussia",
+				"1804 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1802-1804"
+		},
+		{
+			"seq": 14,
+			"stem": "Jan Wagenaar - Neue Karte des Oestlichen Theiles der Welt Dutch East Indies voyages 84 MP map (Leipzig Weidmann 1760, Polona ZZK 4 537)",
+			"description_en": "1760 Leipzig 83.9-megapixel copperplate map of Asia, the Indian Ocean, East Indies, and Australia (\"Neue Karte des Oestlichen Theiles der Welt zur Erläuterung der Seezüge Niederländer nach Ostindien\") illustrating Dutch voyages from Jan Wagenaar's (1709-1773) history; National Library of Poland.",
+			"categories": [
+				"Old maps of Asia",
+				"Old maps of the Indian Ocean",
+				"1760 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1760",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Jeremias Falck after Daniel Schultz - Portrait of Grand Treasurer Boguslaw Leszczynski 95 MP engraving (ante 1654, Polona G.33634 WAF.610)",
+			"description_en": "Pre-1654 95.1-megapixel Baroque copperplate oval portrait engraving of Polish Grand Treasurer and Deputy Chancellor Bogusław Leszczyński (1614-1659) by Jeremias Falck (ca. 1610-1677) after Daniel Schultz (ca. 1615-1683); National Library of Poland.",
+			"categories": [
+				"Jeremias Falck",
+				"Bogusław Leszczyński",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1654"
+		},
+		{
+			"seq": 16,
+			"stem": "Robert Nanteuil - Portrait of Marie de Bouthillier Comtesse de Chavigny 133 MP engraving (1656, Polona G.30521 WAF.184)",
+			"description_en": "1656 133.4-megapixel French Baroque copperplate oval portrait engraving of Marie de Bouthillier by Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Engraved portraits of women",
+				"National Library of Poland"
+			],
+			"date_override": "1656"
+		},
+		{
+			"seq": 17,
+			"stem": "Robert Nanteuil - Portrait of French scholar Gilles Menage 23 MP engraving (1652, Polona G.30398 WAF.168)",
+			"description_en": "1652 22.8-megapixel copperplate oval portrait engraving of French philologist and writer Gilles Ménage (1613-1692) by Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Gilles Ménage",
+				"National Library of Poland"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 18,
+			"stem": "Robert Nanteuil - Portrait of Cardinal Jules Mazarin in oak-leaf border 86 MP engraving (1656, Polona G.40053 WAF.1512)",
+			"description_en": "1656 86.3-megapixel copperplate portrait engraving of Cardinal Jules Mazarin (1602-1661) set in an ornate oak-leaf rectangular frame by Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Jules Mazarin",
+				"National Library of Poland"
+			],
+			"date_override": "1656"
+		},
+		{
+			"seq": 19,
+			"stem": "Robert Nanteuil - Portrait of Parlement President Edouard Mole 119 MP engraving (1653, Polona G.30498 WAF.181)",
+			"description_en": "Ca. 1653 118.6-megapixel French Baroque copperplate oval portrait engraving of Édouard Molé (1540-1614), President of the Parlement of Paris, by Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Robert Nanteuil",
+				"Portrait engravings of men",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1653"
+		},
+		{
+			"seq": 22,
+			"stem": "Celestin Nanteuil - L'Ange Fidele Romantic sheet-music lithograph 29 MP (Paris 1841, Polona G.53492 I)",
+			"description_en": "1841 28.5-megapixel French Romantic lithograph depicting a guardian angel watching over a sleeping maiden for the romance \"L'Ange Fidèle\" by Célestin Nanteuil (1813-1873); National Library of Poland.",
+			"categories": [
+				"Célestin Nanteuil",
+				"1841 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 24,
+			"stem": "Artur Grottger photographed by Victor Angerer - Im Thale der Thranen Valley of Tears 73 MP albumen plate (Vienna post-1867, Polona A.4921 F.XIX-V-2)",
+			"description_en": "Post-1867 Vienna 72.6-megapixel albumen photographic plate by Victor Angerer (1839-1894) reproducing Polish Romantic artist Artur Grottger's (1837-1867) chalk drawing cycle \"Im Thale der Thränen\" (In the Valley of Tears); National Library of Poland.",
+			"categories": [
+				"Artur Grottger",
+				"Albumen prints",
+				"National Library of Poland"
+			],
+			"date_override": "post 1867"
+		},
+		{
+			"seq": 27,
+			"stem": "Daniel Francois Esprit Auber - Fra Diavolo No. 7 thematic 22 MP title page (Mainz B. Schott ca. 1850, Polona Mus.III.95.978)",
+			"description_en": "Ca. 1850 Mainz 22.0-megapixel thematic title page of Daniel François Esprit Auber's (1782-1871) opera \"Fra Diavolo\" (libretto by Eugène Scribe, arranged by Victor Rifaut, No. 7 \"Ne craignez rien Milord\"), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Fra Diavolo",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 28,
+			"stem": "Daniel Francois Esprit Auber - La Muette de Portici No. 5 Barcarole 24 MP title page (Hamburg August Cranz ca. 1870, Polona Mus.III.95.959)",
+			"description_en": "Ca. 1870 Hamburg 23.6-megapixel bilingual French-German title page of Daniel François Esprit Auber's (1782-1871) opera \"La Muette de Portici\" (No. 5 Barcarole), published by August Cranz; National Library of Poland.",
+			"categories": [
+				"La muette de Portici",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Ferdinand Beyer - Revue melodique Op. 112 ornamental arch 21 MP title page (Mainz B. Schott 1859-1861, Polona Mus.III.96.733)",
+			"description_en": "1859-1861 Mainz 21.2-megapixel ornamental lithographed arch title page of German composer Ferdinand Beyer's (1803-1863) four-hand opera fantasy collection \"Revue mélodique\", Op. 112 (on motifs by Carl Maria von Weber), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Ferdinand Beyer",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1859-1861"
+		},
+		{
+			"seq": 30,
+			"stem": "Daniel Francois Esprit Auber arranged by Ignacy Feliks Dobrzynski - Marco Spada No. 1 Serenada 24 MP Warsaw title page (Warsaw G. Sennewald ca. 1860, Polona Mus.III.163.822)",
+			"description_en": "Ca. 1860 Warsaw 24.4-megapixel title page of Polish vocal edition of Daniel François Esprit Auber's (1782-1871) opéra comique \"Marco Spada\" (No. 1 Serenada, Polish translation by Jan Chęciński, piano arrangement by Ignacy Feliks Dobrzyński, 1807-1867), published by Gustaw Sennewald; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Ignacy Feliks Dobrzyński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Daniel Francois Esprit Auber - Spiewka tyrolska z opery Narzeczona La Fiancee 20 MP Polish title page (Warsaw Ignacy Klukowski 1850, Polona Mus.III.111.023 Cim.)",
+			"description_en": "1850 Warsaw 20.4-megapixel engraved calligraphic title page of \"Śpiewka tyrolska\" from Daniel François Esprit Auber's (1782-1871) opera \"La Fiancée\" (\"Narzeczona\"), published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Daniel-François-Esprit Auber",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 32,
+			"stem": "Johann Strauss I - Latonen-Walzer Op. 143 calligraphic 22 MP Vienna title page (Vienna Tobias Haslinger 1842, Polona Mus.II.22.457 Cim.)",
+			"description_en": "1842 Vienna 21.9-megapixel engraved calligraphic title page of Johann Strauss I's (1804-1849) \"Latonen-Walzer\", Op. 143, published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Johann Strauss I",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Strauss I - Die Wettrenner Walzer Op. 131 blue-bordered 22 MP Vienna title page (Vienna Tobias Haslinger 1841, Polona Mus.II.22.460 Cim.)",
+			"description_en": "1841 Vienna 22.0-megapixel blue-framed engraved title page of Johann Strauss I's (1804-1849) \"Die Wettrenner\" Waltz, Op. 131, published by Tobias Haslinger; National Library of Poland.",
+			"categories": [
+				"Johann Strauss I",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		}
+	]
+}
