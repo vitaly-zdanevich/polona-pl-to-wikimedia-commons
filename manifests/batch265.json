@@ -1,0 +1,320 @@
+{
+	"batch": 265,
+	"summary_title": "Add Polona Batch 265 manifest and receipts",
+	"summary_body": "Adds 24 curated full-resolution scans (COM:OVERCAT parent-pruned): four 1546-1586 Renaissance imprints (1546 Konigsberg Camerarius/Isinder, two 1556 Basel Froben St. Augustine folios, 1586 Rome Thomas Aquinas), seven 130-187 MP maps (187 MP 1804 Czarny Dunajec cadastral map, 174 MP 1831 Chodzko/Dufour Poland, 167 MP 1850 Krakow Great Fire plan, 149 MP Arabia & Ritter Galicia, 146 MP 1858 Hecquard Upper Albania, 130 MP Engelhardt), six master prints (94 MP Kielisinski Ivan Mazepa, 80 MP Ridinger Taurus Hispanicus, 66 MP 1649 Merian Tallinn & Narva, Merian Rantzau & Henri de Rohan), and seven Mozart, Beethoven, Czerny, and Kurpinski scores.",
+	"creator_death_years": {
+		"Tomasz z Akwinu (święty ; 1225-1274)": 1274,
+		"Camerarius, Joachim (1500-1574)": 1574,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor Rysunki": 1854,
+		"Moscherosch à Wisselsheim, Philippus Antonius": 1850,
+		"Hecquard, Hyacinthe Louis (1814-1866)": 1866,
+		"Chodźko, Leonard (1800-1871)": 1871,
+		"Ritter, Karl (1779-1859). Autor": 1859,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Beethoven, Ludwig van (1770-1827) Kompozytor": 1827,
+		"Czerny, Carl (1791-1857). Kompozytor": 1857,
+		"Czerny, Carl (1791-1857) Kompozytor": 1857,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Kurpiński, Karol (1785-1857). Kompozytor": 1857
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "In Omnia D. Aurelii Augustini Scripta Indices Duo - Basel 1556 Froben & Episcopius title page (Polona 1556)",
+			"description_en": "Title page with Froben caduceus printer's mark of In Omnia D. Aurelii Augustini Scripta Indices Duo (Two complete indexes to the works of Saint Augustine), printed in Basel by Hieronymus Froben and Nicolaus Episcopius in 1556. Franciscan Order collection, 23.0 MP full-resolution scan.",
+			"categories": [
+				"1556 books",
+				"Latin-language books",
+				"16th-century books from Switzerland",
+				"Title pages",
+				"Printer's marks",
+				"Augustinus"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1556",
+			"author_override": "Printed by Hieronymus Froben (1501–1563) and Nicolaus Episcopius (1501–1564)"
+		},
+		{
+			"seq": 4,
+			"stem": "Thomas Aquinas - Supplementum ad Tertiam Partem Summae Theologiae Rome 1586 title page (Polona BJ Bien. G. III. 8a)",
+			"description_en": "Title page of Supplementum ad Tertiam Partem Summae Theologiae by Saint Thomas Aquinas (1225–1274), edited by Antonius Senensis and printed in Rome at the Stamperia del Popolo Romano in 1586. Jagiellonian Library (BJ Bien. G. III. 8 a), 16.0 MP full-resolution scan.",
+			"categories": [
+				"1586 books",
+				"Latin-language books",
+				"16th-century books from Rome",
+				"Title pages",
+				"Thomas Aquinas",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1586"
+		},
+		{
+			"seq": 5,
+			"stem": "Joachim Camerarius tr. Melchior Isinder - Libellus de invocatione sanctorum Königsberg 1546 title page (Polona BJ St. Dr. Cim. 567)",
+			"description_en": "Title page of Joachim Camerarius's (1500–1574) Libellus de invocatione sanctorum, translated from Greek into Latin by Melchior Isinder (1520–1588) and printed in Königsberg by Johann Weinreich in April 1546. Jagiellonian Library (BJ St. Dr. Cim. 567), 11.8 MP full-resolution scan.",
+			"categories": [
+				"1546 books",
+				"Latin-language books",
+				"Title pages",
+				"Joachim Camerarius the Elder",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1546"
+		},
+		{
+			"seq": 6,
+			"stem": "Saint Augustine ed. Erasmus - Tomus Sextus Operum Basel 1556 Froben title page 27 MP (Polona 1556)",
+			"description_en": "Title page with Froben caduceus woodcut printer's mark of Volume 6 of the Opera Omnia of Saint Augustine of Hippo (354–430), edited by Erasmus of Rotterdam (1467–1536) and printed in Basel by Officina Frobeniana in 1556. Franciscan Order collection, 27.0 MP full-resolution scan.",
+			"categories": [
+				"1556 books",
+				"Latin-language books",
+				"16th-century books from Switzerland",
+				"Title pages",
+				"Printer's marks",
+				"Augustinus",
+				"Desiderius Erasmus"
+			],
+			"date_override": "1556"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen sheet Berlin 1835 130 MP (Polona ZZK 10 082)",
+			"description_en": "Topographical map sheet from Friedrich Bernhard Engelhardt's (1768–1854) Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte, engraved by Heinrich Kliewer and Wilhelm Bembé and published by Simon Schropp & Comp. in Berlin, 1835. National Library of Poland (ZZK 10 082), 130.4 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of East Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 10,
+			"stem": "Philippus Antonius Moscherosch - Mappa geometrica Czarny Dunajec and Stare Bystre border dispute 1804 187 MP (Polona ZZK 2 048)",
+			"description_en": "Hand-drawn colored manuscript cadastral map Mappa geometrica representans controversiam inter Pagos Regios Czarny Dunajec et Stare Bystre (Boundary dispute between the royal Podhale villages of Czarny Dunajec and Stare Bystre), surveyed by Philippus Antonius Moscherosch à Wisselsheim in 1804. National Library of Poland (ZZK 2 048), 186.6 MP full-resolution scan.",
+			"categories": [
+				"1804 maps",
+				"Manuscript maps",
+				"Lesser Poland",
+				"Czarny Dunajec"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1804",
+			"author_override": "Philippus Antonius Moscherosch à Wisselsheim (active 1804)"
+		},
+		{
+			"seq": 11,
+			"stem": "Hyacinthe Hecquard - Carte de la Haute Albanie ou Guegaria (Pachalik de Scutari) Paris 1858 146 MP (Polona 1-VIII)",
+			"description_en": "Carte de la Haute Albanie ou Guégarie, comprenant le Pachalik de Scutari (Map of Upper Albania / Ghegeria and the Pashalik of Shkodër), drawn by French diplomat Hyacinthe Louis Hecquard (1814–1866) and printed by Imprimerie Lemercier in Paris, 1858. Public Voivodeship Library in Lublin (1/VIII), 145.8 MP full-resolution scan.",
+			"categories": [
+				"1858 maps",
+				"Old maps of Albania",
+				"Old maps of Montenegro"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 12,
+			"stem": "Carte de l Arabie after Carsten Niebuhr and d Anville - Paris Edme Mentelle ca 1780 149 MP (Polona ZZK 5 044)",
+			"description_en": "Carte de l'Arabie d'après les différents morceaux qu'a donnés M. Niebuhr et d'après M. d'Anville (Map of the Arabian Peninsula based on Carsten Niebuhr and Jean-Baptiste Bourguignon d'Anville), compiled with Pierre Antoine Tardieu and published by Edme Mentelle in Paris around 1780. National Library of Poland (ZZK 5 044), 148.7 MP full-resolution scan.",
+			"categories": [
+				"1780s maps",
+				"Old maps of the Arabian Peninsula"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1780",
+			"author_override": "Edme Mentelle (1730–1815) after Carsten Niebuhr (1733–1815) and Jean-Baptiste Bourguignon d'Anville (1697–1782)"
+		},
+		{
+			"seq": 13,
+			"stem": "Plan de la ville de Cracovie showing the 18 July 1850 Great Fire - Geneva 1850 167 MP (Polona ZZK 22 210)",
+			"description_en": "Plan de la ville de Cracovie avec l'indication des désastres que le terrible incendie qui éclata le 18 Juillet 1850 y a causés (Plan of Kraków marking the devastated zone of the Great Fire of 1850, with vignette views of Wawel and Kraków churches), compiled by Niewiarowski and lithographed by Schmid in Geneva, 1850. National Library of Poland (ZZK 22 210), 166.9 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Kraków",
+				"Kraków Fire of 1850"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1850",
+			"author_override": "Niewiarowski; Lith. de Schmid (Geneva)"
+		},
+		{
+			"seq": 14,
+			"stem": "Leonard Chodźko and Auguste Henri Dufour - Carte routière historique et statistique des états de l ancienne Pologne Paris 1831 174 MP (Polona ZZK 14 886)",
+			"description_en": "Carte routière, historique et statistique des états de l'ancienne Pologne (Road, historical, and statistical map of the pre-partition Polish–Lithuanian Commonwealth), prepared by Leonard Chodźko (1800–1871) and cartographer Auguste Henri Dufour (1798–1865), published in Paris by Charles Simonneau in 1831. National Library of Poland (ZZK 14 886), 174.3 MP full-resolution scan.",
+			"categories": [
+				"1831 maps of Poland",
+				"Old maps of the Polish-Lithuanian Commonwealth",
+				"Auguste Henri Dufour",
+				"Leonard Chodźko"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 15,
+			"stem": "Karl Ritter - Administrativ-Karte von den Königreichen Galizien und Lodomerien title sheet Vienna 1855 149 MP (Polona ZZK 49 596 A)",
+			"description_en": "Title sheet of Administrativ-Karte von den Königreichen Galizien und Lodomerien mit dem Grossherzogthume Krakau und den Herzogthümern Auschwitz, Zator und Bukowina, authored by Karl Ritter (1779–1859) and published in Vienna by Artaria & Co. in 1855. National Library of Poland (ZZK 49 596 A), 148.6 MP full-resolution scan.",
+			"categories": [
+				"1855 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Maps by Artaria & Co."
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 16,
+			"stem": "Johann Elias Ridinger after Johann Georg de Hamilton - Taurus Hispanicus (Spanischer Stier) hand-colored engraving ante 1767 80 MP (Polona G.9252-II)",
+			"description_en": "Hand-colored copperplate engraving Taurus Hispanicus = Spanischer Stier (Spanish bull), engraved by Johann Elias Ridinger (1698–1767) after Johann Georg de Hamilton (1672–1737) in Augsburg before 1767. National Library of Poland (G.9252/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Cattle in art",
+				"Hand-colored prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1767"
+		},
+		{
+			"seq": 19,
+			"stem": "Kajetan Wincenty Kielisiński after Jean-Pierre Norblin - Portrait of Ivan Mazepa etching 1836 94 MP (Polona BJ Graf. I. 8768)",
+			"description_en": "Etched portrait of Cossack Hetman Ivan Mazepa (1639–1709) by Kajetan Wincenty Kielisiński (1808–1849) after Jean-Pierre Norblin de la Gourdaine (1745–1830), etched in Medyka in 1836. Jagiellonian Library (BJ Graf. I. 8768), 93.5 MP full-resolution scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Portraits of Ivan Mazepa",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1836"
+		},
+		{
+			"seq": 20,
+			"stem": "Kajetan Wincenty Kielisiński after Jean-Pierre Norblin - Portrait studies and sheep head etching Sieniawa 1840 (Polona BJ Graf. I. 8735)",
+			"description_en": "Sheet of etched portrait character studies and a sheep head by Kajetan Wincenty Kielisiński (1808–1849) after Jean-Pierre Norblin de la Gourdaine (1745–1830), created in Sieniawa in 1840. Jagiellonian Library (BJ Graf. I. 8735), 5.0 MP full-resolution scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"19th-century etchings",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1840"
+		},
+		{
+			"seq": 21,
+			"stem": "Matthäus Merian - Portrait of Marshal Josias de Rantzau copperplate engraving ca 1645-1650 (Polona G.13395-I)",
+			"description_en": "Baroque copperplate portrait engraving of Marshal of France Josias von Rantzau (1609–1650) from Theatrum Europaeum, engraved by Matthäus Merian the Elder (1593–1650) between 1645 and 1650. National Library of Poland (G.13395/I), 16.5 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Josias von Rantzau",
+				"Theatrum Europaeum"
+			],
+			"use_artwork_template": true,
+			"date_override": "1645–1650"
+		},
+		{
+			"seq": 22,
+			"stem": "Matthäus Merian - Portrait of Henri II Duke of Rohan copperplate engraving ante 1650 (Polona G.13400-I)",
+			"description_en": "Baroque copperplate portrait engraving of Huguenot leader Henri II, Duke of Rohan (1579–1638) from Theatrum Europaeum, engraved by Matthäus Merian the Elder (1593–1650) before 1650. National Library of Poland (G.13400/I), 17.3 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"House of Rohan",
+				"Theatrum Europaeum"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1650"
+		},
+		{
+			"seq": 23,
+			"stem": "Matthäus Merian - Panoramas of Reval (Tallinn) and Narva copperplate engraving 1649 66 MP (Polona G.5413-II)",
+			"description_en": "Double copperplate cityscape showing panoramic views of Reval (Tallinn) and Narva in Estonia, engraved by Matthäus Merian the Elder (1593–1650) in 1649. National Library of Poland (G.5413/II), 65.7 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Old maps of Tallinn",
+				"Narva"
+			],
+			"use_artwork_template": true,
+			"date_override": "1649"
+		},
+		{
+			"seq": 24,
+			"stem": "Wolfgang Amadeus Mozart - Grand Concerto pour le Piano-Forte Oeuvre 4me Offenbach 1802 title page (Polona Mus.II.20.722 Cim.)",
+			"description_en": "Engraved title page of Wolfgang Amadeus Mozart's (1756–1791) Grand Concerto pour le Piano-Forte, Oeuvre 4me, Livre 2, published in Offenbach am Main by Johann André in 1802. National Library of Poland (Mus.II.20.722 Cim.), 22.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1800s music"
+			],
+			"date_override": "1802"
+		},
+		{
+			"seq": 25,
+			"stem": "Wolfgang Amadeus Mozart arr. Carl Czerny - Requiem KV 626 for solo piano Vienna 1828 title page (Polona Mus.II.20.738 Cim.)",
+			"description_en": "Title page of Wolfgang Amadeus Mozart's (1756–1791) Requiem, K. 626, arranged for solo pianoforte by Carl Czerny (1791–1857) and dedicated to Abbé Maximilian Stadler (1748–1833), published in Vienna by Diabelli & Comp. in 1828. National Library of Poland (Mus.II.20.738 Cim.), 23.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Requiem, K. 626 (Mozart)",
+				"Carl Czerny",
+				"1820s music"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig van Beethoven arr. Carl Czerny - Symphony No. 9 Op. 125 four-hands piano title page Leipzig ca 1850 (Polona Mus.III.96.229)",
+			"description_en": "Title page of Collection complète des Sinfonies de L. v. Beethoven, No. 9 in D minor, Op. 125, arranged for piano four hands by Carl Czerny (1791–1857), published in Leipzig by F. Kistner around 1850. National Library of Poland (Mus.III.96.229), 23.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Symphony No. 9 (Beethoven)",
+				"Carl Czerny",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 27,
+			"stem": "Carl Czerny - Quatre Sonatines faciles et progressives Op. 439 No. 2 Berlin 1838-1839 title page (Polona Mus.II.23.656 Cim.)",
+			"description_en": "Ornamental engraved title page of Carl Czerny's (1791–1857) Quatre Sonatines faciles et progressives, Op. 439, No. 2, published in Berlin by Ed. Bote & G. Bock in 1838–1839. National Library of Poland (Mus.II.23.656 Cim.), 26.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Czerny",
+				"1830s music"
+			],
+			"date_override": "1838–1839"
+		},
+		{
+			"seq": 28,
+			"stem": "Carl Czerny - L etude de la velocite (Die Schule der Geläufigkeit) Warsaw ca 1880 title page (Polona Mus.III.89.583-4)",
+			"description_en": "Decorative series title page Choix d'Études pour le piano for Carl Czerny's (1791–1857) L'étude de la vélocité (Die Schule der Geläufigkeit, Op. 299), published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.89.583/4), 21.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Czerny",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Kurpiński - Vier Polnische National Lieder (Mazur Chłopickiego) Braunschweig 1830-1835 title page (Polona BJ Muz. 18460 III)",
+			"description_en": "Lithographed title page with crowned Polish eagle vignette of Vier Polnische National Lieder (including Mazur Chłopickiego), music by Karol Kurpiński (1785–1857), German translation by Dr. Schönbeck, published in Braunschweig by J. P. Spehr in 1830–1835. Jagiellonian Library (BJ Muz. 18460 III), 14.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1830–1835"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Kurpiński - Szarlatan czyli Wskrzeszanie umarłych Act I No. 3 Spiewka Fantasiusa Warsaw 1828 score (Polona Mus.II.21.309)",
+			"description_en": "Engraved score of Śpiewka Fantasiusa (Act I, No. 3) from Karol Kurpiński's (1785–1857) two-act comic opera Szarlatan czyli Wskrzeszanie umarłych (libretto by Alojzy Żółkowski, 1777–1822), printed in Warsaw by Józef Węcki in 1828. National Library of Poland (Mus.II.21.309), 14.5 MP full-resolution scan.",
+			"categories": [
+				"Sheet music",
+				"Karol Kurpiński",
+				"1820s music"
+			],
+			"date_override": "1828"
+		}
+	]
+}
