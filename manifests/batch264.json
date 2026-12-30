@@ -1,0 +1,305 @@
+{
+	"batch": 264,
+	"summary_title": "Add Polona Batch 264 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution scans (COM:OVERCAT parent-pruned): 1506 hand-colored Laski Statute, 1516 Venice Giunta Krakow Breviary, 1521 Solfa plague treatise, seven 30-190 MP maps (190 MP 1863 Artaria Poland railways, 187 MP 1710 Homann Prussia, three 134-164 MP Engelhardt East Prussia sheets, two Berlin maps), six master prints (80 MP Ridinger Capra & Taurus Domesticus, three Jeremias Falck portraits of Ferber, Waclaw Leszczynski, Hieronim Radziejowski, Piwarski Bacciarelli), and seven Kurpinski, Verdi, Dobrzynski, and Haydn scores.",
+	"creator_death_years": {
+		"Solfa, Jan Benedykt (1483-1564)": 1564,
+		"Homann, Johann Baptista (1664-1724)": 1724,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor Rysunki": 1854,
+		"Engelhardt, Friedrich Bernhard (1768-1854) Autor. Rysunki": 1854,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Verdi, Giuseppe (1813-1901). Kompozytor": 1901,
+		"Verdi, Giuseppe (1813-1901) Kompozytor": 1901,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867,
+		"Haydn, Joseph (1732-1809). Kompozytor": 1809
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Breviarium secundum usum insignis ecclesiae Cracoviensis - Venice 1516 Giunta rubricated title page (Polona BJ St. Dr. Cim. 1794)",
+			"description_en": "Rubricated Renaissance title page with woodcut printer's mark of Breviarium secundum usum insignis ecclesiae Cracoviensis (Kraków Breviary), printed in Venice by Lucantonio Giunta for Urban Kaym in 1516. Preserved at the Jagiellonian Library (BJ St. Dr. Cim. 1794), 20.5 MP full-resolution scan.",
+			"categories": [
+				"1516 books",
+				"Latin-language books",
+				"16th-century books from Venice",
+				"Title pages",
+				"Printer's marks",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1516",
+			"author_override": "Printed by Lucantonio Giunta (1457–1538)"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan Benedykt Solfa - Libellus novus de causis et curatione pestilentiae Kraków 1521 title page (Polona SD XVI.Qu.1642)",
+			"description_en": "Title page of Libellus novus de causis et curatione pestilentiae (New treatise on the causes and treatment of plague) by royal physician Jan Benedykt Solfa (1483–1564), printed in Kraków by Hieronim Wietor for Marek Szarfenberg in 1521. Preserved at the National Library of Poland (SD XVI.Qu.1642), 19.8 MP full-resolution scan.",
+			"categories": [
+				"1521 books",
+				"Latin-language books",
+				"Medicine in the 16th century",
+				"16th-century books from Poland",
+				"Title pages",
+				"Plague"
+			],
+			"date_override": "1521"
+		},
+		{
+			"seq": 6,
+			"stem": "Commune incliti Poloniae Regni privilegium (Statut Łaskiego) - Kraków 1506 hand-colored woodcut title page (Polona SD XVI.F.337)",
+			"description_en": "Hand-colored woodcut title page of Commune incliti Poloniae Regni privilegium (Łaski's Statute), edited by Chancellor Jan Łaski (1456–1531) and printed in Kraków by Jan Haller on 27 January 1506, showing King Alexander Jagiellon receiving the statute book from Jan Łaski. Preserved at the National Library of Poland (SD XVI.F.337), 28.7 MP full-resolution scan.",
+			"categories": [
+				"1506 books",
+				"Latin-language books",
+				"16th-century books from Poland",
+				"16th-century woodcuts",
+				"Title pages",
+				"Alexander of Poland",
+				"Jan Łaski"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1506-01-27",
+			"author_override": "Jan Łaski (1456–1531), printed by Jan Haller (ca. 1467–1525)"
+		},
+		{
+			"seq": 8,
+			"stem": "Karte des ehemaligen Königreiches Polen in seiner gegenwärtigen Eintheilung - Vienna Artaria 1863 railway map 190 MP (Polona ZZK 1 699)",
+			"description_en": "Karte des ehemaligen Königreiches Polen in seiner gegenwärtigen Eintheilung, mit Nachtragungen der Eisenbahnen (Map of the former Kingdom of Poland in its contemporary partition with railway lines), published in Vienna by Artaria & Co. in 1863. National Library of Poland (ZZK 1 699), 189.9 MP full-resolution scan.",
+			"categories": [
+				"1863 maps",
+				"Old maps of Poland",
+				"Maps by Artaria & Co."
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1863",
+			"author_override": "Artaria & Co. (Vienna)"
+		},
+		{
+			"seq": 9,
+			"stem": "Johann Baptist Homann - Regnum Borussiae hand-colored map Nuremberg ca 1710 187 MP (Polona ZZK 34 792)",
+			"description_en": "Hand-colored copperplate map Regnum Borussiae Gloriosis auspiciis Serenissimi et Potentissimi Principis Friderici III Primi Borussiae Regis (Kingdom of Prussia with allegorical royal cartouche), engraved and published in Nuremberg by Johann Baptist Homann (1664–1724) around 1710. National Library of Poland (ZZK 34 792), 187.3 MP full-resolution scan.",
+			"categories": [
+				"1710s maps",
+				"Old maps of Prussia",
+				"Maps by Johann Baptist Homann"
+			],
+			"date_override": "ca. 1710"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen Curonian Spit sheet Berlin 1819 158 MP (Polona ZZK 10 352)",
+			"description_en": "Topographical sheet covering the Curonian Spit, Memel (Klaipėda), and Baltic coast from Friedrich Bernhard Engelhardt's (1768–1854) Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte, engraved by J. C. Richter and published by Simon Schropp & Comp. in Berlin, 1819. National Library of Poland (ZZK 10 352), 157.9 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Old maps of East Prussia",
+				"Curonian Spit",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen sheet Berlin ante 1834 134 MP (Polona ZZK 10 362)",
+			"description_en": "Topographical map sheet from Friedrich Bernhard Engelhardt's (1768–1854) Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte, engraved by Heinrich Kliewer and published by Simon Schropp & Comp. in Berlin before 1834. National Library of Poland (ZZK 10 362), 133.9 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of East Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1834"
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Bernhard Engelhardt - Karte von Ost-Preussen Litthauen West-Preussen sheet Berlin 1848 164 MP (Polona ZZK 10 089)",
+			"description_en": "Topographical map sheet from Friedrich Bernhard Engelhardt's (1768–1854) Karte von Ost-Preussen, Litthauen, West-Preussen und dem Netz-Distrikte, engraved by Paulus Schmidt and Karl Wilhelm Kolbe and published by Simon Schropp & Comp. in Berlin, 1848. National Library of Poland (ZZK 10 089), 164.1 MP full-resolution scan.",
+			"categories": [
+				"1848 maps",
+				"Old maps of East Prussia",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 14,
+			"stem": "Topographische Karte des Landes zunächst um Berlin - Schropp sheet 1843 31 MP (Polona ZZK S-21 441)",
+			"description_en": "Hand-tinted metallographic sheet from Topographische Karte des Landes zunächst um Berlin (Topographical map of the countryside around Berlin, covering lake and forest terrain), published by Simon Schropp & Co. in Berlin, 1843. National Library of Poland (ZZK S-21 441), 30.6 MP full-resolution scan.",
+			"categories": [
+				"1843 maps",
+				"Old maps of Berlin",
+				"Old maps of Brandenburg"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1843",
+			"author_override": "Simon Schropp & Co. (Berlin)"
+		},
+		{
+			"seq": 15,
+			"stem": "Topographische Karte des Landes zunächst um Berlin - Schropp sheet 1842 30 MP (Polona ZZK S-21 431)",
+			"description_en": "Hand-tinted metallographic sheet from Topographische Karte des Landes zunächst um Berlin (Topographical map of the countryside around Berlin), published by Simon Schropp & Co. in Berlin, 1842. National Library of Poland (ZZK S-21 431), 30.1 MP full-resolution scan.",
+			"categories": [
+				"1842 maps",
+				"Old maps of Berlin",
+				"Old maps of Brandenburg"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1842",
+			"author_override": "Simon Schropp & Co. (Berlin)"
+		},
+		{
+			"seq": 16,
+			"stem": "Johann Elias Ridinger - Capra (Die Geiss, Ziege) hand-colored natural history engraving ante 1767 80 MP (Polona G.9232-II)",
+			"description_en": "Hand-colored copperplate engraving Capra = Die Geiss, Ziege (Domestic goat standing on a rocky hillside), engraved by Johann Elias Ridinger (1698–1767) in Augsburg before 1767. National Library of Poland (G.9232/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Goats in art",
+				"Hand-colored prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1767"
+		},
+		{
+			"seq": 18,
+			"stem": "Jeremias Falck after Adolf Boy - Portrait of Danzig Mayor Constantin Ferber copperplate engraving 1658-1663 (Polona G.1524)",
+			"description_en": "Baroque copperplate portrait engraving of Constantin Ferber (1520–1588), Mayor of Danzig (Gdańsk), engraved by Jeremias Falck (ca. 1610–1677) after Adolf Boy between 1658 and 1663, framed by ornate heraldic cartouches and putti. National Library of Poland (G.1524), 7.5 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Jeremias Falck in the National Library in Warsaw",
+				"17th-century engraved portraits",
+				"Mayors of Gdańsk"
+			],
+			"use_artwork_template": true,
+			"date_override": "1658–1663"
+		},
+		{
+			"seq": 19,
+			"stem": "Jeremias Falck - Portrait of Wacław Leszczyński Chancellor and Primate of Poland engraving ante 1654 15 MP (Polona G.1532)",
+			"description_en": "Baroque copperplate portrait engraving of Wacław Leszczyński (1605–1666), Bishop of Warmia, Great Crown Chancellor, and later Primate of Poland, engraved by Jeremias Falck (ca. 1610–1677) and published by Georg Förster before 1654. National Library of Poland (G.1532), 14.9 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Jeremias Falck in the National Library in Warsaw",
+				"17th-century engraved portraits",
+				"Wacław Leszczyński"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1654"
+		},
+		{
+			"seq": 20,
+			"stem": "Jeremias Falck after Hendrik Münnichhoven - Portrait of Hieronim Radziejowski copperplate engraving 1652 (Polona G.14496)",
+			"description_en": "Baroque copperplate portrait engraving of Polish Deputy Crown Chancellor Hieronim Radziejowski (1612–1667) inside an oval inscription border, engraved by Jeremias Falck (ca. 1610–1677) after Hendrik Münnichhoven in 1652. National Library of Poland (G.14496), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Jeremias Falck in the National Library in Warsaw",
+				"17th-century engraved portraits",
+				"Hieronim Radziejowski"
+			],
+			"use_artwork_template": true,
+			"date_override": "1652"
+		},
+		{
+			"seq": 21,
+			"stem": "Johann Elias Ridinger - Taurus Domesticus (Herd-Stier) hand-colored natural history engraving ante 1767 80 MP (Polona G.9278-II)",
+			"description_en": "Hand-colored copperplate engraving Taurus Domesticus = Herd-Stier, Hage, Haussboll (Domestic bull in a meadow), engraved by Johann Elias Ridinger (1698–1767) in Augsburg before 1767. National Library of Poland (G.9278/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Cattle in art",
+				"Hand-colored prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "ante 1767"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Feliks Piwarski after Marcello Bacciarelli - Self-portrait of Marcello Bacciarelli zincograph Warsaw 1850 21 MP (Polona G.50388-I)",
+			"description_en": "Zincograph portrait of court painter Marcello Bacciarelli (1731–1818) after his self-portrait, drawn on zinc by Jan Feliks Piwarski (1794–1859) and printed at the Bank of Poland Zincography Workshop in Warsaw, 1850. National Library of Poland (G.50388/I), 21.2 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Marcello Bacciarelli",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1850"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Kurpiński - IX Variations pour le piano-forte dedicated to Maria Szymanowska Warsaw 1821 title page (Polona BJ Muz. 6919 II)",
+			"description_en": "Engraved title page of Karol Kurpiński's (1785–1857) IX Variations pour le piano-forte on a song by Stanisław Polanowski, dedicated to pianist-composer Maria Szymanowska, published in Warsaw by Ludwik Letronne in 1821. Jagiellonian Library (BJ Muz. 6919 II), 12.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1821"
+		},
+		{
+			"seq": 25,
+			"stem": "Giuseppe Verdi - Il trovatore (Tacea la notte / Już zamilkł gwar) Polish-Italian vocal score Warsaw ca 1870 (Polona Mus.III.94.194)",
+			"description_en": "Opening music page of Giuseppe Verdi's (1813–1901) cavatina Tacea la notte (Polish: Już zamilkł gwar) from Il trovatore for mezzo-soprano and piano, published in Warsaw by Gustaw Sennewald around 1870. National Library of Poland (Mus.III.94.194), 23.5 MP full-resolution scan.",
+			"categories": [
+				"Sheet music of Giuseppe Verdi",
+				"Il trovatore",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Giuseppe Verdi - Reminiscences de l opera Un ballo in maschera piano score title page Warsaw ca 1860 (Polona Mus.III.95.175)",
+			"description_en": "Ornamental lithographed title page of Reminiscences de l'opéra Un ballo in maschera by Giuseppe Verdi (1813–1901), arranged for solo piano and published in Warsaw by Gustaw Sennewald around 1860. National Library of Poland (Mus.III.95.175), 19.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Un ballo in maschera",
+				"Sheet music of Giuseppe Verdi",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 27,
+			"stem": "Ignacy Feliks Dobrzyński and Stanisław Jachowicz - Pieśń Narodowa na pianoforte Warsaw 1830 title page (Polona Mus.II.28.834 Cim.)",
+			"description_en": "Calligraphic engraved title page of Pieśń Narodowa (National Song) for voice and piano, music by Ignacy Feliks Dobrzyński (1807–1867) to lyrics by Stanisław Jachowicz (1796–1857), published in Warsaw during the November Uprising in 1830. National Library of Poland (Mus.II.28.834 Cim.), 8.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"Stanisław Jachowicz",
+				"1830s music"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 28,
+			"stem": "Ignacy Feliks Dobrzyński - Szkoła na fortepian poświęcona Rodakom Warsaw ca 1850 title page (Polona BJ Muz. 13983 III)",
+			"description_en": "Title page of Ignacy Feliks Dobrzyński's (1807–1867) piano method Szkoła na fortepian poświęcona Rodakom, published in Warsaw by Gustaw Sennewald around 1850. Jagiellonian Library (BJ Muz. 13983 III), 13.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 29,
+			"stem": "Joseph Haydn - Die Schöpfung Oratorium Berlin ca 1840 engraved architectural title page 31 MP (Polona Mus.III.94.709)",
+			"description_en": "Architectural engraved title page of Joseph Haydn's (1732–1809) oratorio Die Schöpfung (The Creation) in complete vocal-piano score, published in Berlin by C. A. Challier & Co. around 1840. National Library of Poland (Mus.III.94.709), 30.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"The Creation (Haydn)",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 30,
+			"stem": "Ignacy Feliks Dobrzyński - 2e Quintetto op. 40 violoncello part Leipzig 1846 (Polona Mus.III.80.688 Cim.)",
+			"description_en": "First page of the Violoncello II part from Ignacy Feliks Dobrzyński's (1807–1867) String Quintet No. 2 in A minor, Op. 40, published in Leipzig by Friedrich Hofmeister in 1846. National Library of Poland (Mus.III.80.688 Cim.), 17.2 MP full-resolution scan.",
+			"categories": [
+				"Sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1840s music"
+			],
+			"date_override": "1846"
+		}
+	]
+}
