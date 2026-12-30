@@ -1,0 +1,194 @@
+{
+	"batch": 241,
+	"summary_title": "Add Polona Batch 241 manifest and receipts",
+	"summary_body": "Adds 16 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): four landmark 1477-1605 incunabula & Renaissance prints (46 MP 1477 Cologne Johann Guldenschaff Johannes von Hildesheim Historia beatissimorum trium regum — Wave 161 zero-image target for de:Johannes von Hildesheim; 22 MP 1496 Cologne Heinrich Quentell Johann Versor Magister-cum-discipulis woodcut title page; 1582 Poznan Jan Wolrab Laurence Arthur Faunt Jesuit theses at Czartoryski Library; 1605 Prague Jan Jesensky / Johann von Jessen De Anima et Corpore Universi), two Bartolomeo Carlo Rastrelli Baroque funerary monument drawings (1703-1715), three verso-stamped Walery Rzewuski Krakow aristocratic studio portraits (Maria z Szemiotow Lubecka, Princess Helena Sanguszko, Roza z Branickich Tarnowska), and seven 1850-1878 Donizetti, Ignaz Moscheles, and Johannes Brahms scores.",
+	"creator_death_years": {
+		"Versor, Johann ( -około 1485)": 1485,
+		"Augustyn (święty ; 354-430) ; Johannes Hildesheimensis (1310?-1375) ; Albert Wielki (święty ; 1193?-1280)": 1375,
+		"Jessen, Johann von (1566-1621)": 1621,
+		"Faunt, Laurence Arthur (1552-1591)": 1591,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Moscheles, Ignaz (1794-1870) Kompozytor": 1870,
+		"Moscheles, Ignaz (1794-1870). Kompozytor": 1870,
+		"Brahms, Johannes (1833-1897)": 1897
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Versor - Quaestiones iuxta textum De anima Aristotelis Magister-cum-discipulis woodcut incunabulum title page (Cologne Heinrich Quentell 1496, Polona BJ St.Dr.Inc.201)",
+			"description_en": "5 September 1496 Cologne 21.7-megapixel Gothic incunabulum title page with Accipies (Magister cum discipulis) classroom woodcut from French scholastic philosopher Johann Versor's (d. ca. 1485) \"Quaestiones iuxta textum De anima Aristotelis\", printed by Heinrich Quentell; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1496 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1496-09-05"
+		},
+		{
+			"seq": 2,
+			"stem": "Johannes von Hildesheim - Historia beatissimorum trium regum rubricated incunabulum 46 MP opening leaf (Cologne Johann Guldenschaff 1477, Polona BJ St.Dr.Inc.1073)",
+			"description_en": "1477 Cologne 46.3-megapixel rubricated incunabulum opening leaf of Carmelite prior Johannes von Hildesheim's (ca. 1310-1375) famous Three Magi legend \"Historia beatissimorum trium regum\" (bound with Epiphany sermons of St. Augustine and Albertus Magnus), printed in Cologne by Johann Guldenschaff; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1477 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1477"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan Jesensky Johann von Jessen - De Anima et Corpore Universi Prague title page (Prague Veleslavin heirs 1605, Polona BJ Cam.L.I.36)",
+			"description_en": "1605 Prague Renaissance title page of Bohemian physician, anatomist, and Charles University rector Jan Jesenský / Johann von Jessen's (1566-1621) philosophical treatise \"De Anima et Corpore Universi\", printed by the heirs of Daniel Adam z Veleslavína; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Ján Jesenský",
+				"1605 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1605"
+		},
+		{
+			"seq": 5,
+			"stem": "Laurence Arthur Faunt - Assertiones Theologicae de Christi in Terris Ecclesia Jesuit title page (Poznan Jan Wolrab 1582, Polona Czartoryski 1307 II Cim)",
+			"description_en": "1582 Poznań 18.1-megapixel Renaissance title page with IHS Jesuit emblem from English-born Jesuit theologian and Poznań college rector Laurence Arthur Faunt's (1552-1591) \"Assertiones Theologicae de Christi in Terris Ecclesia\", printed in Poznań by Jan Wolrab (d. ca. 1592); Princes Czartoryski Library, Kraków.",
+			"categories": [
+				"1582 books",
+				"Latin-language books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1582"
+		},
+		{
+			"seq": 6,
+			"stem": "Bartolomeo Carlo Rastrelli - Baroque nave pillar tomb design for Marshal Noel Bouton de Chamilly drawing (1715, Polona R.5511)",
+			"description_en": "1715 Baroque sculptural elevation drawing for the funerary monument of Marshal Noël Bouton de Chamilly placed against a nave pillar, by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1715"
+		},
+		{
+			"seq": 7,
+			"stem": "Bartolomeo Carlo Rastrelli - Baroque military funerary monument with bust and trophies drawing (1703-1715, Polona R.5509)",
+			"description_en": "1703-1715 Baroque sculptural elevation drawing for a military dignitary's tomb monument with portrait bust and standards by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1703-1715"
+		},
+		{
+			"seq": 16,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Maria z Szemiotow Lubecka (Krakow ca. 1875, Polona F.113787)",
+			"description_en": "Ca. 1875 Kraków verso-stamped carte-de-visite albumen studio portrait of Maria Lubecka née Szemiot in winter fur muff and hat by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 17,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Princess Helena Sanguszko (Krakow ca. 1875, Polona F.113824)",
+			"description_en": "Ca. 1875 Kraków verso-stamped carte-de-visite albumen studio portrait of Princess Helena Sanguszko (1836-1891) seated with a book, photographed by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 19,
+			"stem": "Walery Rzewuski - Carte-de-visite portrait of Countess Roza z Branickich Tarnowska (Krakow ca. 1875, Polona F.113778)",
+			"description_en": "Ca. 1875 Kraków verso-stamped carte-de-visite albumen studio portrait of Countess Róża Tarnowska née Branicka by Walery Rzewuski (1837-1888); National Library of Poland.",
+			"categories": [
+				"Walery Rzewuski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 23,
+			"stem": "Gaetano Donizetti - Maria di Rohan Cavatina Bella e di sol score page (Warsaw G. Sennewald ca. 1865, Polona Mus.III.84.533)",
+			"description_en": "Ca. 1865 Warsaw 13.1-megapixel vocal-score sheet music page of the cavatina \"Bella e di sol\" from Gaetano Donizetti's (1797-1848) opera \"Maria di Rohan\", published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Gaetano Donizetti arranged by Wilhelm Troschel - Lucrezia Borgia Zbior ulubionych spiewow title cover (Warsaw G. Sennewald 1860-1864, Polona Mus.III.79.333)",
+			"description_en": "1860-1864 Warsaw lithographed series title cover (\"Zbiór ulubionych śpiewów z towarzyszeniem fortepianu ułożonych przez Wilhelma Troschel\") for Gaetano Donizetti's (1797-1848) \"Lucrezia Borgia\", lithographed by M. Fajans and published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Lucrezia Borgia (opera)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1864"
+		},
+		{
+			"seq": 25,
+			"stem": "Gaetano Donizetti - Linda di Chamounix No. 4 Melodia 25 MP score page (Warsaw G. Sennewald ca. 1875, Polona Mus.III.113.588)",
+			"description_en": "Ca. 1875 Warsaw 25.2-megapixel vocal-score sheet music page of No. 4 Melodia from Gaetano Donizetti's (1797-1848) opera \"Linda di Chamounix\", published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Linda di Chamounix",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Gaetano Donizetti - Linda di Chamounix No. 2 Ballata score page (Warsaw G. Sennewald ca. 1875, Polona Mus.III.96.642)",
+			"description_en": "Ca. 1875 Warsaw 13.7-megapixel vocal-score sheet music page of No. 2 Ballata from Gaetano Donizetti's (1797-1848) opera \"Linda di Chamounix\", published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Linda di Chamounix",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Ignaz Moscheles - Studien fur das Pianoforte Op. 70 25 MP title page (Moscow P. Jurgenson 1878, Polona Mus.III.87.077)",
+			"description_en": "1878 Moscow 24.5-megapixel typographic title page of Bohemian-German pianist Ignaz Moscheles's (1794-1870) \"Studien für das Pianoforte : 24 charakteristische Tonstücke, Op. 70\" (dedicated to Friedrich Dionys Weber), published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"Ignaz Moscheles",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1878"
+		},
+		{
+			"seq": 28,
+			"stem": "Ignaz Moscheles - Fantaisie pour le Piano sur Falstaff opera de Balfe title page (Mainz B. Schott ca. 1850, Polona Mus.III.96.998)",
+			"description_en": "Ca. 1850 Mainz 12.9-megapixel engraved title page of Ignaz Moscheles's (1794-1870) \"Fantaisie pour le Piano sur les Motifs de Falstaff, Opéra de Balfe\", published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Ignaz Moscheles",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 29,
+			"stem": "Johannes Brahms - Lieder und Gesaenge Lied aus dem Gedicht Ivan 28 MP title cover (Leipzig Breitkopf and Hartel ca. 1865, Polona Mus.III.146.518)",
+			"description_en": "Ca. 1865 Leipzig 28.4-megapixel blue-framed series title cover of Johannes Brahms's (1833-1897) \"Lied aus dem Gedicht Ivan\" (text by Friedrich Bodenstedt, 1819-1892), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Johannes Brahms",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		}
+	]
+}
