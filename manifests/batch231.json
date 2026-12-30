@@ -1,0 +1,352 @@
+{
+	"batch": 231,
+	"summary_title": "Add Polona Batch 231 manifest and receipts",
+	"summary_body": "Adds 29 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six 1483-1636 incunabula & Renaissance prints (1483 Memmingen Albert Kunne St. Thomas Aquinas De arte praedicandi with hand-painted floral initial, ca. 1499 Erfurt Nikolaus Marschalk, 43 MP 1507 Strasbourg Giovanni Francesco Pico della Mirandola, 1529 Basel Andreas Cratander Epiphanius edited by Erasmus, two 1636 Rostock ethical disputations), six 37-194 MP maps (194 MP ca. 1670 Amsterdam Frederick de Wit Poland-Lithuania, 132 MP 1829 Warsaw Wojciech Jastrzebowski & Antoni Magier Karta meteorograficzna, 95 MP 1849 Handtke Moldavia/Wallachia/Transylvania, 67 MP 1850 Zurich Jura Waters Correction, 58 MP 1834-1846 Warsaw-Vienna Railway plan, 37 MP 1774 Plan de Bender), six Baroque drawings & prints (three Bartolomeo Carlo Rastrelli sculpture/tomb/tabernacle drawings & three 1843 Antoni Oleszczynski French theologian portraits), six archival photographs (four 26-110 MP Carlo Naya Venetian masterworks incl. Bissolo & Veronese Rape of Europa, verso-stamped Edward Trzemeski Aleksander Lewakowski & 20 MP Josef Lowy Wanda Urbanowiczowa), 1876 color Klosy No. 600 front page, and four Liszt/Schubert, Hunten/Rossini, Maurycy Dietrich/Moniuszko, and Chopin/Klindworth scores.",
+	"creator_death_years": {
+		"Gennadius ( -ca 492) Sophronius (św. ; ca 560-ca 638) Epifaniusz z Salaminy (św. ; ca 315-403) Grzegorz z Nazjanzu (św. ; ca 329-390) Hieronim (św. ; ca 340-ca 420)": 638,
+		"Marschalk, Nikolaus (około 1470-1525)": 1525,
+		"Pico della Mirandola, Giovanni Francesco (1470-1533)": 1533,
+		"Tomasz z Akwinu (święty ; 1225-1274) Autor": 1274,
+		"Jastrzębowski, Wojciech Bogumił (1799-1882)": 1882,
+		"Wit, Frederick de (1630-1706)": 1706,
+		"Handtke, Friedrich H. (1815-1879)": 1879,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Naya, Carlo (1816-1882). Fotografie": 1882,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Trzemeski, Edward (1843-1905). Fotografie": 1905,
+		"Löwy, Josef (1834-1902). Fotografie": 1902,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Hünten, Franz (1793-1878)": 1878,
+		"Dietrich, Maurycy (1816-1887)": 1887,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Reymers and Johann Reinboth - Exercitationum Ethicarum Undecima De Semivirtutibus title page (Rostock 1636, Polona BJ Bien.F.IV.2-11)",
+			"description_en": "1636 Rostock 19.9-megapixel academic disputation title page \"Exercitationum Ethicarum Undecima De Semivirtutibus & Virtutibus Homileticis\" presided over by Johann Reinboth (1609-1673) with respondent Johann Reymers, printed by heirs of Johann Richel; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1636 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1636",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Elias Brandt and Johann Reinboth - Exercitationum Ethicarum Prima De Natura Ethicae title page (Rostock 1636, Polona BJ Bien.F.IV.2-1)",
+			"description_en": "1636 Rostock 19.4-megapixel academic disputation title page \"Exercitationum Ethicarum Prima De Natura Ethicae\" presided over by Johann Reinboth (1609-1673) with respondent Elias Brandt, printed by heirs of Johann Richel; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1636 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1636",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Epiphanius of Salamis edited by Erasmus - De Prophetarum Vita et interitu woodcut title page (Basel Andreas Cratander 1529, Polona BJ St.Dr.Cim.6274)",
+			"description_en": "1529 Basel 23.3-megapixel Renaissance title page with allegorical Fortuna printer's mark of \"Epiphanii Episcopi Cypri De Prophetarum Vita & interitu commentarius graecus\", translated by Alban Thorer and edited by Erasmus of Rotterdam, printed by Andreas Cratander; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Andreas Cratander",
+				"1529 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1529"
+		},
+		{
+			"seq": 4,
+			"stem": "Nikolaus Marschalk - In Psellum De natura ciborum incunabulum leaf (Erfurt Wolfgang Schenck ca. 1499, Polona BJ St.Dr.Inc.90)",
+			"description_en": "Ca. 1499 Erfurt 19.9-megapixel incunabulum opening leaf of humanist Nikolaus Marschalk's (ca. 1470-1525) commentary \"In Psellum De natura ciborum\" (on Michael Psellos's dietary treatise), printed by Wolfgang Schenck; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1499 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1499"
+		},
+		{
+			"seq": 6,
+			"stem": "Giovanni Francesco Pico della Mirandola - De Rerum Praenotione Libri Novem 43 MP title page (Strasbourg Johann Knobloch 1507, Polona BJ St.Dr.Inc.2817-b)",
+			"description_en": "1506-1507 Strasbourg 42.9-megapixel Renaissance title page of Italian philosopher Giovanni Francesco Pico della Mirandola's (1470-1533) critique of divination and astrology \"De Rerum Praenotione Libri Novem\", printed by Johann Knobloch; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1507 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1507"
+		},
+		{
+			"seq": 7,
+			"stem": "Thomas Aquinas - De arte praedicandi illuminated initial incunabulum opening leaf (Memmingen Albert Kunne 1483, Polona SD Inc.Qu.229 adl)",
+			"description_en": "1483 Memmingen incunabulum opening leaf with hand-painted blue-and-red floral initial C of Saint Thomas Aquinas's (1225-1274) \"De arte praedicandi\", printed by Albert Kunne; National Library of Poland.",
+			"categories": [
+				"Thomas Aquinas",
+				"1483 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1483"
+		},
+		{
+			"seq": 8,
+			"stem": "Wojciech Bogumil Jastrzebowski and Antoni Magier - Karta meteorograficzna stolicy Krolestwa Polskiego 132 MP chart (Warsaw 1829, Polona ZZK 864)",
+			"description_en": "1829 Warsaw 131.9-megapixel hand-colored lithographed meteorological chart of Warsaw (\"Karta meteorograficzna stolicy Królestwa Polskiego\") summarizing meteorological observations from 1803 to 1828 by Polish naturalist Wojciech Bogumił Jastrzębowski (1799-1882) and physicist Antoni Magier (1762-1837); National Library of Poland.",
+			"categories": [
+				"Wojciech Jastrzębowski",
+				"1829 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 9,
+			"stem": "Johanna Dorothea Sysang - Plan de Bender sur le Dniepr 37 MP fortress map (Leipzig 1774, Polona ZZK 1 383)",
+			"description_en": "1774 Leipzig 36.6-megapixel engraved military fortress plan of Bender on the Dniester (titled \"Plan de Bender sur le Dniepre [!]\"), engraved by Johanna Dorothea Sysang (1729-1791) and published by G. G. Sommer; National Library of Poland.",
+			"categories": [
+				"Bender",
+				"1774 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1774",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Frederik de Wit - Regni Poloniae et Ducatus Lithuaniae Voliniae Podoliae Ucraniae 194 MP map (Amsterdam ca. 1670, Polona ZZK 1 595)",
+			"description_en": "Ca. 1670 Amsterdam 193.7-megapixel hand-colored engraved map of the Polish-Lithuanian Commonwealth (\"Regni Poloniae et Ducatus Lithuaniae, Voliniae, Podoliae, Ucraniae, Prussiae, Livoniae et Curlandiae descriptio\") by Frederik de Wit (1630-1706); National Library of Poland.",
+			"categories": [
+				"Maps by Frederick de Wit",
+				"1670s maps",
+				"Old maps of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1670"
+		},
+		{
+			"seq": 13,
+			"stem": "Plan kierunku Drogi Zelaznej Warszawsko-Wiedenskiej Warsaw-Vienna Railway 58 MP route map (1834-1846, Polona ZZK 295)",
+			"description_en": "1834-1846 58.2-megapixel lithographed route plan of the Warsaw-Vienna Railway (\"Plan kierunku Drogi Żelazney Warszawsko-Wiedeńskiey\"), the first railway line in Congress Poland; National Library of Poland.",
+			"categories": [
+				"Warsaw–Vienna railway",
+				"National Library of Poland"
+			],
+			"date_override": "1834-1846",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Uebersichts Plan der Jura-Gewasser-Correction Swiss hydrology 67 MP map (Zurich Schulthess 1850, Polona ZZK 0.455)",
+			"description_en": "1850 Zürich 67.4-megapixel lithographed hydrographic planning map of the First Jura Waters Correction around Lakes Biel, Murten, and Neuchâtel (\"Uebersichts Plan der Jura-Gewässer-Correction\"), published by Schulthess; National Library of Poland.",
+			"categories": [
+				"Old maps of Switzerland",
+				"1850 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1850",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich H. Handtke - Karte von der Moldau Walachei und Siebenburgen 95 MP map (Glogau C. Flemming 1849, Polona ZZK 8 145)",
+			"description_en": "1849 Glogau (Głogów) 94.7-megapixel hand-colored lithographed map of Moldavia, Wallachia, and Transylvania (\"Karte von der Moldau, Walachei u. Siebenbürgen\") by Friedrich H. Handtke (1815-1879), published by Carl Flemming; National Library of Poland.",
+			"categories": [
+				"Friedrich Handtke",
+				"Old maps of Romania",
+				"1849 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 16,
+			"stem": "Bartolomeo Carlo Rastrelli - Three caryatid and atlas sculptural figure studies drawing (1716-1744, Polona R.5496)",
+			"description_en": "1716-1744 Saint Petersburg pen-and-wash Baroque sculptural study drawing showing an atlas figure and two draped caryatids by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1716-1744"
+		},
+		{
+			"seq": 17,
+			"stem": "Bartolomeo Carlo Rastrelli - Tomb monument design for Marquis Simon Arnauld de Pomponne drawing (1703, Polona R.5507)",
+			"description_en": "1703 Baroque sculptural drawing proposing a monumental tomb for French Foreign Minister Marquis Simon Arnauld de Pomponne (1618-1699) by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"Simon Arnauld de Pomponne",
+				"National Library of Poland"
+			],
+			"date_override": "1703"
+		},
+		{
+			"seq": 18,
+			"stem": "Bartolomeo Carlo Rastrelli - Baroque altar tabernacle sculptural design drawing (1721-1744, Polona R.5492)",
+			"description_en": "1721-1744 Saint Petersburg pen-and-wash Baroque ecclesiastical sculptural design drawing for an ornate altar tabernacle (\"Tabernacle\") by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1721-1744"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczynski after Robert Nanteuil - Portrait of Pierre Lallemant engraving (Paris 1843, Polona G.1982)",
+			"description_en": "1843 portrait engraving with coat of arms of French Augustinian theologian and Chancellor of the University of Paris Pierre Lallemant (1622-1673), engraved by Antoni Oleszczyński (1794-1879) after Robert Nanteuil (1623-1678); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Robert Nanteuil",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 20,
+			"stem": "Antoni Oleszczynski - Portrait of Louis Thomassin 11 MP engraving (Paris 1843, Polona G.1989)",
+			"description_en": "1843 10.6-megapixel portrait engraving of French Oratorian theologian and ecclesiastical historian Louis Thomassin (1619-1695) by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Louis Thomassin",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 23,
+			"stem": "Antoni Oleszczynski after Jacques Lubin - Portrait of Cardinal Pierre de Berulle engraving (Paris 1843, Polona G.1981)",
+			"description_en": "1843 portrait engraving of French statesman and founder of the French Oratory Cardinal Pierre de Bérulle (1575-1629), engraved by Antoni Oleszczyński (1794-1879) after Jacques Lubin; National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Pierre de Bérulle",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 24,
+			"stem": "Carlo Naya - Giovanni Bellini San Giobbe Altarpiece Accademia Venice 26 MP albumen print (Venice ca. 1870, Polona F.17546-AFF.III-38)",
+			"description_en": "Ca. 1870 Venice 26.1-megapixel archival albumen photograph of Giovanni Bellini's San Giobbe Altarpiece (\"La Vergine e Santi, Accademia Venezia\") by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Pala di San Giobbe by Giovanni Bellini",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Carlo Naya - Giandomenico Tiepolo Via Crucis Station VIII San Polo Venice 28 MP albumen print (Venice ca. 1870, Polona F.17575-AFF.III-38)",
+			"description_en": "Ca. 1870 Venice 28.4-megapixel archival albumen photograph of Station VIII of Giandomenico Tiepolo's Via Crucis cycle in the Church of San Polo, Venice, by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Giovanni Domenico Tiepolo",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Carlo Naya - Francesco Bissolo Madonna and Child 110 MP albumen print (Venice ante 1882, Polona F.18042-AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 110.2-megapixel large-format archival albumen photograph of Venetian Renaissance painter Francesco Bissolo's \"Madonna and Child\" by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"Francesco Bissolo",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 27,
+			"stem": "Carlo Naya - Paolo Veronese The Rape of Europa Doges Palace 107 MP albumen print (Venice ante 1882, Polona F.18053-AFF.IV-4)",
+			"description_en": "Pre-1882 Venice 107.2-megapixel large-format archival albumen photograph of Paolo Veronese's \"The Rape of Europa\" in the Doge's Palace, Venice, by Carlo Naya (1816-1882); National Library of Poland.",
+			"categories": [
+				"Carlo Naya",
+				"The Rape of Europa - Paolo Veronese",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1882"
+		},
+		{
+			"seq": 28,
+			"stem": "Edward Trzemeski - Portrait of Aleksander Lewakowski in Polish lancer uniform cabinet photograph (Lviv 1877-1885, Polona F.91636-W)",
+			"description_en": "1877-1885 Lviv (Lwów) 11.2-megapixel full-length cabinet photograph of Aleksander Lewakowski in Polish cavalry uniform with shako, photographed by Edward Trzemeski (1843-1905), with Trzemeski studio imprint and autographed dedication on verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"National Library of Poland"
+			],
+			"date_override": "1877-1885"
+		},
+		{
+			"seq": 29,
+			"stem": "Josef Lowy - Portrait of Wanda Urbanowiczowa 20 MP cabinet photograph (Vienna ante 1877, Polona F.2396-W)",
+			"description_en": "Pre-1877 Vienna 19.6-megapixel cabinet vignette portrait photograph of Wanda Urbanowiczowa by Imperial Court Photographer Josef Löwy (1834-1902), imprinted J. Löwy Wien on recto and verso with handwritten Polish inscription; National Library of Poland.",
+			"categories": [
+				"Photographs by Josef Löwy",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1877"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy Vol. 23 No. 600 28 December 1876 winter scene front page (Warsaw Salomon Lewental 1876, Polona P.35004 A-1876-600)",
+			"description_en": "28 December 1876 Warsaw 13.2-megapixel front page of the illustrated weekly \"Kłosy\" (Vol. 23, No. 600), published by Salomon Lewental, featuring a winter wood engraving (\"Waruj!\"); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1876 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1876-12-28",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 32,
+			"stem": "Franz Liszt after Franz Schubert - 6 Melodien von Franz Schubert No. 2 Madchens Klage title page (Berlin Schlesinger 1846, Polona Mus.III.109.303-2)",
+			"description_en": "1846 Berlin 21.4-megapixel engraved sheet music title page of Franz Liszt's piano transcriptions \"6 Melodien von Franz Schubert\" (No. 2 Mädchens Klage, lyrics by Friedrich Schiller), published by Ad. Mt. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Sheet music of Franz Liszt",
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 33,
+			"stem": "Franz Hunten after Gioachino Rossini - Fantaisie sur La donna del lago Op. 24 title page (Leipzig F. Hofmeister 1820, Polona Mus.III.121.955)",
+			"description_en": "1820 Leipzig 22.5-megapixel engraved sheet music title page of \"Fantaisie pour le piano-forte sur les thèmes favoris de La donna del lago de Rossini\", Op. 24, by Franz Hünten (1793-1878), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Franz Hünten",
+				"La donna del lago",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 34,
+			"stem": "Maurycy Dietrich after Stanislaw Moniuszko - Le Carillon from Straszny dwor Op. 52 illustrated title page (Warsaw Gebethner 1868-1873, Polona Mus.III.75.196)",
+			"description_en": "1868-1873 Warsaw 11.4-megapixel illustrated lithographed sheet music title page of \"Le Carillon: Romance favorite de l'opéra Le Château Mystérieux (Straszny dwór) de St. Moniuszko\", Op. 52, transcribed for piano by Maurycy Dietrich (1816-1887), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Straszny dwór",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1868-1873"
+		},
+		{
+			"seq": 37,
+			"stem": "Frederic Chopin edited by Karl Klindworth - Oeuvres de Fr. Chopin Tome V Op. 46-58 title page (Moscow P. Jurgenson 1873-1876, Polona Mus.III.162.511-5)",
+			"description_en": "1873-1876 Moscow 24.2-megapixel portrait-medallion lithographed sheet music title page of \"Oeuvres de Fr. Chopin, Tome V (Op. 46-58)\" edited by Karl Klindworth (1830-1916), published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"Sheet music of Frédéric Chopin",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1873-1876"
+		}
+	]
+}
