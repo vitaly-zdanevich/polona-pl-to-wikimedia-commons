@@ -1,0 +1,359 @@
+{
+	"batch": 268,
+	"summary_title": "Add Polona Batch 268 manifest and receipts",
+	"summary_body": "Adds 27 curated full-resolution scans (COM:OVERCAT parent-pruned): six 1507-1571 Renaissance prints (1507 Krakow Jan Sacranus woodcut, 1515 Vienna Agricola/Wietor, 1517 Strasbourg Jan of Glogow, 1520 Pavia Duns Scotus, two 1566-1571 Antwerp Cardinal Hosius folios), eight 29-176 MP maps (176 MP 1838 Oder River, 154 MP 1784 Santini Russian Lithuania/Belarus, 147 MP 1820 Nordmann, 144 MP 1863 Kummersberg Galicia, 122 MP 1761 Battle of Liegnitz, 113 MP 1648 hand-colored Blaeu Novus Atlas frontispiece, 34 MP 1806 Perthees Rawa Voivodeship), seven master prints (166 MP Jadwiga, 74 MP Henry Valois, 52 MP Hugo Kollataj, 24 MP Abraham Stern, Stachowicz, 1831 Krakus by Piwarski; 1594 Raphael Sadeler St. Giles), and six Apolinary & Antoni Katski, Czerny, and 1796-1805 Mozart scores.",
+	"creator_death_years": {
+		"Honorius Augustodunensis (ca 1080-ca 1150)": 1150,
+		"Jan z Oświęcimia (1443-1527) Autor": 1527,
+		"Jan z Głogowa (1445-1507)": 1507,
+		"Hozjusz, Stanisław (1504-1579)": 1579,
+		"Jan Duns Szkot (bł. ; ca 1266-1308)": 1308,
+		"Blaeu, Willem Jansz (1571-1638). Autor": 1638,
+		"Nordmann, A. P. H": 1860,
+		"Stein, Christian Gottfried Daniel (1771-1830) Autor Redakcja": 1830,
+		"Perthées, Karol de (1740-1815)": 1815,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Sadeler, Raphael (ok. 1560-ok. 1632). Ryt": 1632,
+		"Kątski, Apolinary (1825-1879). Kompozytor": 1879,
+		"Kątski, Antoni (1817-1899). Kompozytor": 1899,
+		"Czerny, Carl (1791-1857). Kompozytor": 1857,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Honorius Augustodunensis ed. Rudolf Agricola the Younger - Elucidarius dialogicus Vienna 1515 title page (Polona SD XVI.Qu.77)",
+			"description_en": "Title page with woodcut initial and printer's device of Honorius Augustodunensis's (ca. 1080–ca. 1150) Elucidarius dialogicus theologiae, edited by Rudolf Agricola the Younger (ca. 1490–1521) and printed in Vienna by Hieronim Wietor for Leonhard and Lukas Alantsee in June 1515. National Library of Poland (SD XVI.Qu.77), 16.9 MP full-resolution scan.",
+			"categories": [
+				"1515 books",
+				"Latin-language books",
+				"16th-century books from Austria",
+				"Title pages",
+				"Initials"
+			],
+			"date_override": "1515-06"
+		},
+		{
+			"seq": 2,
+			"stem": "Jan Sacranus (Jan z Oświęcimia) - Elucidarius errorum ritus Ruthenici Kraków ca 1507 woodcut title page (Polona SD XVI.Qu.319)",
+			"description_en": "Full-page Renaissance woodcut title page of Elucidarius errorum ritus Ruthenici by Kraków theologian Jan Sacranus (Jan z Oświęcimia, 1443–1527), printed in Kraków by Jan Haller around 1507. National Library of Poland (SD XVI.Qu.319), 9.8 MP full-resolution scan.",
+			"categories": [
+				"1507 books",
+				"Latin-language books",
+				"16th-century books from Poland",
+				"16th-century woodcuts",
+				"Title pages"
+			],
+			"date_override": "ca. 1507"
+		},
+		{
+			"seq": 3,
+			"stem": "Jan of Głogów - Exercitium super omnes tractatus parvorum logicalium Petri Hispani Strasbourg 1517 title page (Polona 1789 II Cim)",
+			"description_en": "Title page of Kraków philosopher Jan of Głogów's (1445–1507) Exercitium super omnes tractatus parvorum logicalium Petri Hispani, printed in Strasbourg by Johann Knobloch on 20 March 1517. Czartoryski Library in Kraków (1789 II Cim), 19.2 MP full-resolution scan.",
+			"categories": [
+				"1517 books",
+				"Latin-language books",
+				"16th-century books from Germany",
+				"Title pages",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1517-03-20"
+		},
+		{
+			"seq": 5,
+			"stem": "Cardinal Stanisław Hozjusz - Opera Omnia Antwerp 1566 Steelsius title page (Polona SD XVI.F.434)",
+			"description_en": "Title page with emblematic printer's mark of Opera Omnia by Cardinal Stanisław Hozjusz (Stanislaus Hosius, 1504–1579), Bishop of Warmia and President of the Council of Trent, edited by Henricus Dunghen and printed in Antwerp by the widow and heirs of Joannes Steelsius in 1566. National Library of Poland (SD XVI.F.434), 8.6 MP full-resolution scan.",
+			"categories": [
+				"1566 books",
+				"Latin-language books",
+				"Antwerp in the 16th century",
+				"Title pages",
+				"Printer's marks",
+				"Stanisław Hozjusz"
+			],
+			"date_override": "1566"
+		},
+		{
+			"seq": 6,
+			"stem": "Cardinal Stanisław Hozjusz - Opera Omnia Antwerp 1571 Steelsius-Lyndanus title page 22 MP (Polona SD XVI.F.614)",
+			"description_en": "Title page of the expanded 1571 Antwerp folio edition of Cardinal Stanisław Hozjusz's (1504–1579) Opera Omnia, edited by Henricus Dunghen and printed by Theodorus Lyndanus for the widow and heirs of Joannes Steelsius. National Library of Poland (SD XVI.F.614), 21.7 MP full-resolution scan.",
+			"categories": [
+				"1571 books",
+				"Latin-language books",
+				"Antwerp in the 16th century",
+				"Title pages",
+				"Printer's marks",
+				"Stanisław Hozjusz"
+			],
+			"date_override": "1571"
+		},
+		{
+			"seq": 7,
+			"stem": "John Duns Scotus - Scoticae subtilitatis Epidicticon Pavia 1520 woodcut-bordered title page (Polona 7817 I)",
+			"description_en": "Rubricated Renaissance title page within an elaborate woodcut architectural border of John Duns Scotus's (ca. 1266–1308) Scoticae subtilitatis Epidicticon (commentary on Porphyry's Universals and Aristotle's Categories), printed in Pavia by Jacobus Paucidrapius de Burgofranco in 1520. Franciscan Order collection (7817 I), 12.2 MP full-resolution scan.",
+			"categories": [
+				"1520 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages",
+				"John Duns Scotus"
+			],
+			"date_override": "1520"
+		},
+		{
+			"seq": 8,
+			"stem": "Willem Jansz and Joan Blaeu - Novus Atlas das ist Welt-beschreibung hand-colored frontispiece Amsterdam 1648 113 MP (Polona ZZK 0.1 201)",
+			"description_en": "Hand-colored and gilt-heightened engraved allegorical title page of Willem Jansz Blaeu (1571–1638) and Joan Blaeu's (1596–1673) Novus Atlas, das ist Welt-Beschreibung (German edition of Theatrum Orbis Terrarum), published in Amsterdam in 1648. National Library of Poland (ZZK 0.1 201), 113.4 MP full-resolution scan.",
+			"categories": [
+				"1648 books",
+				"German-language books",
+				"Joan Blaeu",
+				"Hand-colored prints",
+				"Title pages"
+			],
+			"date_override": "1648"
+		},
+		{
+			"seq": 9,
+			"stem": "Carl von Kummersberg - Administrativ-Karte von den Königreichen Galizien und Lodomerien title sheet Vienna 1860-1863 144 MP (Polona ZZK 5 591)",
+			"description_en": "Engraved title sheet of Carl von Kummersberg's (1797–1877) Administrativ-Karte von den Königreichen Galizien und Lodomerien mit dem Grossherzogthume Krakau und den Herzogthümern Auschwitz, Zator und Bukowina, printed by F. Wernigk and published in Vienna by Artaria & Co. in 1860–1863. National Library of Poland (ZZK 5 591), 144.0 MP full-resolution scan.",
+			"categories": [
+				"1860s maps",
+				"Old maps of Galicia (Central Europe)",
+				"Maps by Artaria & Co."
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1860–1863",
+			"author_override": "Carl von Kummersberg (1797–1877); pub. Artaria & Co. (Vienna)"
+		},
+		{
+			"seq": 10,
+			"stem": "Plan von der den 15. August 1760 bey Liegnitz vorgefallenen Affaire (Battle of Liegnitz) Vienna 1761 122 MP (Polona ZZK 9 578)",
+			"description_en": "Hand-colored Seven Years' War battle plan Plan von der den 15. August 1760 bey Liegnitz vorgefallenen Affaire (Battle of Liegnitz between Prussian forces under Frederick II and Austrian forces under Ernst Gideon von Laudon), published in Vienna by Johann Thomas von Trattner in 1761. National Library of Poland (ZZK 9 578), 121.7 MP full-resolution scan.",
+			"categories": [
+				"1761 maps",
+				"Battle of Liegnitz (1760)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1761",
+			"author_override": "Published by Johann Thomas von Trattner (1717–1798, Vienna)"
+		},
+		{
+			"seq": 11,
+			"stem": "A. P. H. Nordmann - Carte du ci-dévant Royaume de Pologne bilingual title sheet Vienna Artaria 1820 147 MP (Polona M-1344)",
+			"description_en": "Bilingual French-German engraved title sheet of A. P. H. Nordmann's Carte du ci-dévant Royaume de Pologne dans son état actuel (Karte des ehemaligen Königreichs Pohlen), published in Vienna by Artaria & Comp. in 1820. Nicolaus Copernicus University Library in Toruń (M-1344), 147.3 MP full-resolution scan.",
+			"categories": [
+				"1820 maps",
+				"Old maps of the Polish-Lithuanian Commonwealth",
+				"Maps by Artaria & Co."
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1820",
+			"author_override": "A. P. H. Nordmann (active 1813–1830); pub. Artaria & Comp. (Vienna)"
+		},
+		{
+			"seq": 12,
+			"stem": "Christian Gottfried Daniel Stein - Neuer Atlas der ganzen Erde Leipzig Hinrichs 1847 title page 29 MP (Polona A.18)",
+			"description_en": "Title page of Christian Gottfried Daniel Stein's (1771–1830) Neuer Atlas der ganzen Erde für die gebildeten Stände und für Schulen (27 maps edited with Karl Theodor Wagner and Friedrich Wilhelm Streit), published in Leipzig by J. C. Hinrichs in 1847. Public Voivodeship Library in Lublin (A.18), 29.3 MP full-resolution scan.",
+			"categories": [
+				"1847 books",
+				"German-language books",
+				"Atlases",
+				"Title pages"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 13,
+			"stem": "Karol de Perthées - Mappa szczegulna woiewodztwa rawskiego (Rawa Voivodeship) Paris 1806 34 MP (Polona ZZK 3 831)",
+			"description_en": "Mappa szczegulna woiewodztwa rawskiego (Detailed copperplate map of Rawa Voivodeship in Mazovia), surveyed by Royal Cartographer Karol de Perthées (1740–1815) and engraved in Paris in 1806. National Library of Poland (ZZK 3 831), 33.9 MP full-resolution scan.",
+			"categories": [
+				"1806 maps",
+				"Old maps of Poland",
+				"Masovia",
+				"Karol de Perthées"
+			],
+			"date_override": "1806"
+		},
+		{
+			"seq": 14,
+			"stem": "Situations Plan von dem Oder Strom (Noroeker Überfähre to Schalkewitz) manuscript hydrographic map 1838 176 MP (Polona ZZK 9 288)",
+			"description_en": "Hand-drawn colored hydrographic engineering map Situations Plan von dem Oder Strom showing river bends, embankments, and floodplains along the Oder River in Silesia, dated 1838. National Library of Poland (ZZK 9 288), 176.1 MP full-resolution scan.",
+			"categories": [
+				"1838 maps",
+				"Oder River",
+				"Manuscript maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1838",
+			"author_override": "Anonymous Silesian hydraulic surveyor (1838)"
+		},
+		{
+			"seq": 15,
+			"stem": "Paolo Santini and Giuseppe Remondini - Carte de La Lithuanie Russienne (Vitebsk Mstsislaw Polotsk) Venice 1784 154 MP (Polona ZZK 14 625)",
+			"description_en": "Hand-outlined copperplate map Carte de la Lithuanie Russienne, depicting the First Partition territories of eastern Belarus and Latgale (Voivodeships of Inflanty, Vitebsk, Mstsislaw, and parts of Polotsk and Minsk), published in Venice by Paolo Santini (ca. 1729–1793) and Giuseppe Remondini (1745–1811) in 1784. National Library of Poland (ZZK 14 625), 154.2 MP full-resolution scan.",
+			"categories": [
+				"1784 maps",
+				"Old maps of Belarus",
+				"Old maps of Lithuania",
+				"Maps by Paolo Santini"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1784",
+			"author_override": "Paolo Santini (ca. 1729–1793) and Giuseppe Remondini (1745–1811)"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Feliks Piwarski after Marcello Bacciarelli - Queen Jadwiga of Poland lithograph Berlin 1857 166 MP (Polona G.64289-III)",
+			"description_en": "Large-format tonal lithograph portrait Jadwiga Królowa = Hedvigis Regina Poloniae (Queen Jadwiga of Poland, 1373/1374–1399), drawn by Jan Feliks Piwarski (1794–1859) after Marcello Bacciarelli (1731–1818) and printed in Berlin by A. Waldow in 1857. National Library of Poland (G.64289/III), 166.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Jadwiga of Poland",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1857"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Feliks Piwarski after Michał Stachowicz - Portrait of painter Michał Stachowicz zincograph Warsaw 1851 17 MP (Polona G.61377-I)",
+			"description_en": "Zincograph portrait of Kraków historical painter Michał Stachowicz (1768–1825) after his self-portrait, drawn by Jan Feliks Piwarski (1794–1859) and printed at the Bank of Poland Zincography Workshop in Warsaw, 1851. National Library of Poland (G.61377/I), 17.2 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Michał Stachowicz",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1851"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Feliks Piwarski after Marcello Bacciarelli - King Henry Valois (Henryk Walezy) lithograph Warsaw Fajans 1858 74 MP (Polona G.7276-III)",
+			"description_en": "Tonal lithograph portrait Henryk Walezyusz = Henricus Valesius (King Henry III of France / Henry Valois, King of Poland, 1551–1589), drawn by Jan Feliks Piwarski (1794–1859) after Marcello Bacciarelli (1731–1818) and printed in Warsaw by Maksymilian Fajans in 1858. National Library of Poland (G.7276/III), 74.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Henry III of Poland and France",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1858"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Feliks Piwarski after Jan Nepomucen Głowacki - Portrait of Hugo Kołłątaj zincograph Warsaw 1829-1859 52 MP (Polona G.9992-I)",
+			"description_en": "Zincograph portrait of Polish Enlightenment reformer and co-author of the 3 May Constitution Hugo Kołłątaj (1750–1812), drawn by Jan Feliks Piwarski (1794–1859) after Jan Nepomucen Głowacki (1802–1847) at the Bank of Poland Zincography Workshop in Warsaw. National Library of Poland (G.9992/I), 52.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Hugo Kołłątaj",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1829–1859"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Feliks Piwarski - Krakus cavalryman of General Dwernicki Corps hand-colored lithograph Warsaw ca 1831 (Polona G.2041)",
+			"description_en": "Hand-colored lithograph Krakus z Korpusu Generała Dwernickiego (Polish light cavalryman of General Józef Dwernicki's Corps during the November Uprising), drawn by Jan Feliks Piwarski (1794–1859) and printed at the School Lithographic Institute in Warsaw around 1831. National Library of Poland (G.2041), 5.7 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"November Uprising",
+				"Military uniforms of Poland",
+				"Hand-colored prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1831"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Feliks Piwarski after Antoni Blank - Portrait of inventor Abraham Stern lithograph Warsaw 1825 24 MP (Polona G.10540)",
+			"description_en": "Lithographed portrait of Polish-Jewish mathematician and mechanical calculator inventor Abraham Stern (1769–1842), drawn by Jan Feliks Piwarski (1794–1859) after Antoni Blank (1785–1844) in 1825. National Library of Poland (G.10540), 24.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Abraham Stern",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1825"
+		},
+		{
+			"seq": 23,
+			"stem": "Raphael Sadeler after Maarten de Vos - Saint Giles (Błogosławiony Idzi) hermit with hind engraving Munich 1594 21 MP (Polona BJ Graf. I. 17500)",
+			"description_en": "Copperplate engraving depicting Saint Giles (Aegidius) reading beside his cave with the wounded hind from the Solitudo sive Vitae Patrum Eremicolarum series, engraved by Raphael Sadeler (ca. 1560–ca. 1632) after Maarten de Vos (1532–1603) in Munich, 1594. Jagiellonian Library (BJ Graf. I. 17500), 20.9 MP full-resolution scan.",
+			"categories": [
+				"Raphael Sadeler",
+				"Saint Giles",
+				"16th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1594"
+		},
+		{
+			"seq": 24,
+			"stem": "Apolinary Kątski - Le Départ du Chevalier Op. 11 violin and piano score Mainz Schott 1858 title page 34 MP (Polona Mus.III.127.053 Cim.)",
+			"description_en": "Title page of Polish violin virtuoso Apolinary Kątski's (1825–1879) Le Départ du Chevalier, morceau caractéristique Op. 11 for violin and piano, dedicated to General Alexei Lvov and published in Mainz by B. Schott's Söhne in 1858. National Library of Poland (Mus.III.127.053 Cim.), 34.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Apolinary Kątski",
+				"1850s music"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 25,
+			"stem": "Antoni Kątski - Souvenir de Roscoff Op. 293 Romance sans paroles score ca 1870 (Polona Mus.III.112.099)",
+			"description_en": "Opening page of Antoni Kątski's (1817–1899) Souvenir de Roscoff, Romance sans paroles, Op. 293 for piano, dedicated to Nikolai Rubinstein, published around 1870. National Library of Poland (Mus.III.112.099), 10.4 MP full-resolution scan.",
+			"categories": [
+				"Sheet music",
+				"Antoni Kątski",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Carl Czerny - Die Schule des Virtuosen Op. 365 Book 4 Vienna Haslinger 1836 title page (Polona Mus.III.75.736-4)",
+			"description_en": "Calligraphic engraved title page of Carl Czerny's (1791–1857) Die Schule des Virtuosen, Op. 365, Book 4 (4te Lieferung), published in Vienna by Tobias Haslinger in 1836. National Library of Poland (Mus.III.75.736/4 Cim.), 13.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Czerny",
+				"1830s music"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 28,
+			"stem": "Wolfgang Amadeus Mozart - Piano Concerto No. 13 Leipzig Breitkopf & Härtel 1803 title page (Polona Mus.III.162.050 Cim.)",
+			"description_en": "Engraved title page with thematic incipit of Wolfgang Amadeus Mozart's (1756–1791) Concert pour le pianoforte No. 13, published in Leipzig by Breitkopf & Härtel in 1803. National Library of Poland (Mus.III.162.050 Cim.), 21.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1800s music"
+			],
+			"date_override": "1803"
+		},
+		{
+			"seq": 29,
+			"stem": "Wolfgang Amadeus Mozart - Ouverture dell Opera Don Giovanni piano score Leipzig Breitkopf & Härtel ca 1805 (Polona Mus.II.23.658 Cim.)",
+			"description_en": "Opening page of Wolfgang Amadeus Mozart's (1756–1791) Overture to Don Giovanni arranged for pianoforte, published in Leipzig by Breitkopf & Härtel around 1805. National Library of Poland (Mus.II.23.658 Cim.), 26.8 MP full-resolution scan.",
+			"categories": [
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"Don Giovanni",
+				"1800s music"
+			],
+			"date_override": "ca. 1805"
+		},
+		{
+			"seq": 30,
+			"stem": "Wolfgang Amadeus Mozart arr. Christian Gottlob Neefe - Le Nozze di Figaro Bonn Simrock 1796 title page (Polona Mus.III.609)",
+			"description_en": "Early engraved title page of Wolfgang Amadeus Mozart's (1756–1791) Le Nozze de Figaro = Die Hochzeit des Figaro, German libretto by Adolph Freiherr Knigge (1752–1796), piano reduction by Christian Gottlob Neefe (1748–1798), published in Bonn by Nikolaus Simrock in 1796. National Library of Poland (Mus.III.609), 13.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Le nozze di Figaro",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1790s music"
+			],
+			"date_override": "1796"
+		}
+	]
+}
