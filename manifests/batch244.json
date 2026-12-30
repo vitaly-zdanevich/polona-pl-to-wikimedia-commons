@@ -1,0 +1,269 @@
+{
+	"batch": 244,
+	"summary_title": "Add Polona Batch 244 manifest and receipts",
+	"summary_body": "Adds 22 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): two 1529-1584 Renaissance prints (1529 Cologne Gottfried Hittorp Erasmus Institutio Principis Christiani full-page allegorical woodcut title border; 31 MP 1584 Venice Damiano Zenaro St. Augustine De Civitate Dei), six 18th-19th c. master prints & drawings (146 MP 1769 Paris Johann Georg Wille after Godfried Schalcken Le concert de la famille — 27x upgrade over Commons; 105 MP 1837 Kajetan Wincenty Kielisinski after Jozef Wall ruins drawing & Balthasar Behem Codex etching; Antoni Oleszczynski Petrus Duninus & Relikwiarz; Bartolomeo Carlo Rastrelli caryatids & atlas), six verso-stamped 1860-1885 albumen studio portraits (Maksymilian Fajans Jozef Rychter; five Awit Szubert Krakow portraits: Felicja Stachowicz, Marian Gidlewski, Samuel Gross, Stanislaw Steiner, two children), full-color 1880 Klosy Vol. 31 No. 802 front page, and seven 1846-1870 Stanislaw Moniuszko, Apolinary Katski, and Antoni Katski scores.",
+	"creator_death_years": {
+		"Augustyn (święty ; 354-430)": 430,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Wille, Johan Georg (1715-1808)": 1808,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Fajans, Maksymilian (1827-1890). Fotografie": 1890,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Szubert, Awit (1837-1919) Fotografie": 1919,
+		"Kątski, Apolinary (1825-1879)": 1879,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Kątski, Antoni (1817-1899)": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Erasmus of Rotterdam - Institutio Principis Christiani full-page allegorical woodcut title page (Cologne Gottfried Hittorp 1529, Polona BJ Bien.J.I.20b)",
+			"description_en": "1529 Cologne 10.3-megapixel full-page Renaissance allegorical woodcut title border of Desiderius Erasmus of Rotterdam's (1467-1536) political treatise \"Institutio Principis Christiani\" (with Isocrates's Ad Nicoclem), printed in Cologne by Eucharius Cervicornus for Gottfried Hittorp; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Desiderius Erasmus",
+				"1529 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1529",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 2,
+			"stem": "Saint Augustine - Operum Tomus V De Civitate Dei 31 MP Venetian title page (Venice Damiano Zenaro 1584, Polona BJ Bien.L.II.8a)",
+			"description_en": "1584 Venice 30.7-megapixel Renaissance title page with salamander-in-flames printer's device from Vol. 5 (\"De Civitate Dei\") of St. Augustine of Hippo's (354-430) works, published in Venice by Damiano Zenaro (1520-1604); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Augustinus",
+				"1584 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1584"
+		},
+		{
+			"seq": 3,
+			"stem": "Kajetan Wincenty Kielisinski - Two peasant heads after the Balthasar Behem Codex etching (21 January 1838, Polona G.14860 I)",
+			"description_en": "21 January 1838 etching of two peasant heads in hats copied from an illumination in the early 16th-century Balthasar Behem Codex by Kajetan Wincenty Kielisiński (1808-1849); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1838 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1838-01-21"
+		},
+		{
+			"seq": 5,
+			"stem": "Kajetan Wincenty Kielisinski after Jozef Wall - Landscape with ruins and hillside church 105 MP drawing (1837, Polona R.134 I)",
+			"description_en": "1837 105.3-megapixel ink and wash landscape drawing of ruins and a hillside church by Kajetan Wincenty Kielisiński (1808-1849) after Józef Wall (ca. 1752-1798); National Library of Poland.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 6,
+			"stem": "Antoni Oleszczynski - Petrus Duninus Piotr Wlostowic historical portrait engraving (1801-1850, Polona G.33687)",
+			"description_en": "1801-1850 historical engraving depicting 12th-century Polish magnate Piotr Włostowic (\"Petrus Duninus\") holding a church model by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Piotr Włostowic",
+				"National Library of Poland"
+			],
+			"date_override": "1801-1850"
+		},
+		{
+			"seq": 7,
+			"stem": "Antoni Oleszczynski - Gothic double reliquary diptych engraving (1817-1850, Polona G.1960)",
+			"description_en": "1817-1850 11.5-megapixel antiquarian engraving of a medieval Gothic double reliquary diptych (\"Relikwiarz\") by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"National Library of Poland"
+			],
+			"date_override": "1817-1850"
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Georg Wille after Godfried Schalcken - Le concert de la famille 146 MP copper engraving (Paris 1769, Polona G.7824 III)",
+			"description_en": "1769 Paris 146.3-megapixel master copper engraving \"Le concert de la famille\" (A Family Concert by Candlelight) by Johann Georg Wille (1715-1808) after Dutch Golden Age painter Godfried Schalcken (1643-1706); National Library of Poland.",
+			"categories": [
+				"Johann Georg Wille",
+				"Godfried Schalcken",
+				"1769 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1769"
+		},
+		{
+			"seq": 9,
+			"stem": "Bartolomeo Carlo Rastrelli - Two classical caryatids and atlas sculptural design drawing (1716-1744, Polona R.5501)",
+			"description_en": "1716-1744 Baroque sculptural drawing depicting two draped caryatids and a half-nude atlas figure by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1716-1744"
+		},
+		{
+			"seq": 11,
+			"stem": "Maksymilian Fajans - Carte-de-visite portrait of Polish stage actor Jozef Rychter 14 MP albumen photograph (Warsaw ca. 1860, Polona F.2262 W)",
+			"description_en": "Ca. 1860 Warsaw 13.8-megapixel verso-stamped carte-de-visite albumen studio portrait of Polish dramatic actor and theatre director Józef Rychter (1820-1885) by Maksymilian Fajans (1827-1890); National Library of Poland.",
+			"categories": [
+				"Maksymilian Fajans",
+				"Józef Rychter",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 13,
+			"stem": "Awit Szubert - Cabinet portrait of Felicja Stachowicz 25 MP albumen photograph (Krakow ca. 1878, Polona F.3692 G)",
+			"description_en": "Ca. 1878 Kraków 24.5-megapixel verso-stamped cabinet-card albumen studio portrait of Felicja Stachowicz by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1878"
+		},
+		{
+			"seq": 14,
+			"stem": "Awit Szubert - Studio portrait of two young children 16 MP albumen photograph (Krakow ca. 1880, Polona F.76258 AFF.III-94)",
+			"description_en": "Ca. 1880 Kraków 16.1-megapixel verso-stamped studio albumen portrait of two young children by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 15,
+			"stem": "Awit Szubert - Carte-de-visite portrait of Marian Gidlewski 17 MP albumen photograph (Krakow 1885, Polona F.35976 W)",
+			"description_en": "1885 Kraków 16.8-megapixel verso-stamped carte-de-visite albumen studio portrait of Marian Gidlewski by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 16,
+			"stem": "Awit Szubert - Carte-de-visite portrait of Samuel Gross 17 MP albumen photograph (Krakow 1885, Polona F.35974 W)",
+			"description_en": "1885 Kraków 17.0-megapixel verso-stamped carte-de-visite albumen studio portrait of Samuel Gross by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 17,
+			"stem": "Awit Szubert - Carte-de-visite portrait of Stanislaw Steiner 29 MP albumen photograph (Krakow 1885, Polona F.35975 W)",
+			"description_en": "1885 Kraków 28.9-megapixel verso-stamped carte-de-visite albumen studio portrait of Stanisław Steiner by Polish photographer Awit Szubert (1837-1919); National Library of Poland.",
+			"categories": [
+				"Awit Szubert",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 18,
+			"stem": "Klosy Vol. 31 No. 802 illustrated weekly front page (Warsaw S. Lewental 11 November 1880, Polona P.35004 A)",
+			"description_en": "11 November 1880 Warsaw full-color 14.3-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 31, No. 802, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1880 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1880-11-11",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 19,
+			"stem": "Apolinary Katski - Marsz zalobny for Archbishop Antoni Melchior Fijalkowski portrait cover lithographed by Maksymilian Fajans (Warsaw J. Kaufmann 1861, Polona Mus.III.111.051 Cim)",
+			"description_en": "1861 Warsaw lithographed portrait sheet music cover of Apolinary Kątski's (1825-1879) funeral march honoring Warsaw Archbishop Antoni Melchior Fijałkowski (1778-1861), portrait lithographed by Maksymilian Fajans (1827-1890) and published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Apolinary Kątski",
+				"Antoni Melchior Fijałkowski",
+				"Maksymilian Fajans",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 20,
+			"stem": "Stanislaw Moniuszko - Lutnia Tygodnik Muzyczny Spiewka z operetki Loterja title cover (Warsaw F. Brykner 1846, Polona Mus.III.111.088-7 Cim)",
+			"description_en": "1846 Warsaw oblong lithographed title cover (\"Lutnia : Tygodnik Muzyczny\") for Stanisław Moniuszko's (1819-1872) song from the operetta \"Loteria\", published by F. Brykner; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 21,
+			"stem": "Antoni Katski arranged by Ernst David Wagner - Le reveil du lion Op. 115 Galop cover (Warsaw J. Kaufmann ca. 1865, Polona Mus.III.67.843)",
+			"description_en": "Ca. 1865 Warsaw 12.6-megapixel sheet music cover of Antoni Kątski's (1817-1899) \"Le réveil du lion, Op. 115\" arranged as a galop by Ernst David Wagner (1806-1883), published by J. Kaufmann; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 22,
+			"page_index": 1,
+			"stem": "Antoni Katski - Carnaval de Saint-Petersbourg Polka Op. 217 score page (Moscow P. Jurgenson ca. 1870, Polona Mus.III.67.763)",
+			"description_en": "Ca. 1870 Moscow engraved piano sheet music opening page of Polish composer Antoni Kątski's (1817-1899) \"Carnaval de St Pétersbourg : Polka, Op. 217\", published by Pyotr Jurgenson (1836-1904); National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 23,
+			"stem": "Apolinary Katski - Stefan Batory poemat-mazur Op. 12 title cover (Warsaw R. Friedlein 1852-1859, Polona Mus.III.72.686 Cim.)",
+			"description_en": "1852-1859 Warsaw 12.1-megapixel lithographed title cover of Apolinary Kątski's (1825-1879) patriotic piano piece \"Stefan Batory : poemat-mazur, Op. 12\", published by R. Friedlein; National Library of Poland.",
+			"categories": [
+				"Apolinary Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 24,
+			"stem": "Apolinary Katski - Souvenir de Leopol Jean Sobieski grand mazur Op. 7 21 MP title page (Mainz B. Schott 1858, Polona Mus.III.153.380)",
+			"description_en": "1858 Mainz 20.7-megapixel lithographed ornamental title page of Apolinary Kątski's (1825-1879) \"Souvenir de Léopol : Jean Sobieski, grand mazur pour violon avec accompagnement de piano, Op. 7\", published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Apolinary Kątski",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 25,
+			"stem": "Antoni Katski - Le reveil du lion caprice heroique 27 MP score page (Berlin and Posen Bote und Bock 1853-1855, Polona Mus.III.151.811)",
+			"description_en": "1853-1855 Berlin/Poznań 27.3-megapixel engraved piano score opening page of Antoni Kątski's (1817-1899) \"Le réveil du lion : caprice héroïque\", published by Ed. Bote & G. Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1853-1855"
+		}
+	]
+}
