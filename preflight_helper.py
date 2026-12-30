@@ -12,6 +12,8 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from typing import Any, Callable
@@ -40,12 +42,28 @@ def extract_category_redirect_target(wikitext: str) -> str | None:
 	return None
 
 
-def _commons_api(params: dict[str, str]) -> dict[str, Any]:
-	'''Send a read-only GET query to the Wikimedia Commons Action API.'''
+def _commons_api(params: dict[str, str], max_attempts: int = 4) -> dict[str, Any]:
+	'''Send a read-only GET query to the Wikimedia Commons Action API, retrying transient timeouts and 429/5xx responses.'''
 	qs = urllib.parse.urlencode({'format': 'json', **params})
 	req = urllib.request.Request(f'https://commons.wikimedia.org/w/api.php?{qs}', headers={'User-Agent': USER_AGENT})
-	with urllib.request.urlopen(req, timeout=30) as resp:
-		return json.loads(resp.read().decode('utf-8'))
+	for attempt in range(1, max_attempts + 1):
+		try:
+			with urllib.request.urlopen(req, timeout=30) as resp:
+				return json.loads(resp.read().decode('utf-8'))
+		except urllib.error.HTTPError as exc:
+			if exc.code not in (429, 500, 502, 503, 504) or attempt >= max_attempts:
+				raise
+			retry_after = exc.headers.get('Retry-After') if exc.headers else None
+			try:
+				delay = float(retry_after) if retry_after else float(2 * attempt)
+			except ValueError:
+				delay = float(2 * attempt)
+			time.sleep(min(max(delay, 1.0), 30.0))
+		except (urllib.error.URLError, TimeoutError, OSError):
+			if attempt >= max_attempts:
+				raise
+			time.sleep(2 * attempt)
+	raise RuntimeError('_commons_api exhausted retries unexpectedly')
 
 
 def suggest_categories(prefix: str, limit: int = 5) -> list[str]:

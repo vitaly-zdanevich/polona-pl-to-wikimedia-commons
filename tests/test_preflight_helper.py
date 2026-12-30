@@ -1,7 +1,11 @@
 '''Unit tests for `preflight_helper` category redirect extraction and manifest rewriting.'''
 
+import io
 import json
 from pathlib import Path
+import urllib.error
+
+import pytest
 
 import preflight_helper
 
@@ -106,3 +110,65 @@ def test_find_and_prune_redundant_parent_categories(tmp_path: Path) -> None:
 	assert updated['items'][0]['categories'] == ['1512 books', 'Latin-language books']
 	assert updated['items'][1]['categories'] == ['Title pages of sheet music']
 	assert updated['items'][2]['categories'] == ['Old maps of Kraków']
+
+
+def test_commons_api_retries_transient_timeout_and_http_429(monkeypatch: pytest.MonkeyPatch) -> None:
+	'''_commons_api retries transient URLError timeouts and HTTP 429 before returning JSON.'''
+	calls = {'n': 0}
+	sleeps: list[float] = []
+
+	class FakeResp:
+		def __enter__(self) -> 'FakeResp':
+			return self
+
+		def __exit__(self, *args: object) -> None:
+			return None
+
+		def read(self) -> bytes:
+			return b'{"query": {"ok": true}}'
+
+	def fake_urlopen(req: object, timeout: int = 30) -> FakeResp:
+		calls['n'] += 1
+		if calls['n'] == 1:
+			raise urllib.error.URLError(TimeoutError('timed out'))
+		if calls['n'] == 2:
+			raise urllib.error.HTTPError(
+				'https://commons.wikimedia.org/w/api.php',
+				429,
+				'Too Many Requests',
+				{'Retry-After': '3'},  # type: ignore[arg-type]
+				io.BytesIO(b''),
+			)
+		return FakeResp()
+
+	monkeypatch.setattr(preflight_helper.urllib.request, 'urlopen', fake_urlopen)
+	monkeypatch.setattr(preflight_helper.time, 'sleep', lambda s: sleeps.append(s))
+
+	res = preflight_helper._commons_api({'action': 'query'})
+	assert res == {'query': {'ok': True}}
+	assert calls['n'] == 3
+	assert sleeps == [2, 3.0]
+
+
+def test_commons_api_does_not_retry_http_400(monkeypatch: pytest.MonkeyPatch) -> None:
+	'''_commons_api re-raises non-retryable HTTP 4xx errors immediately without sleeping.'''
+	calls = {'n': 0}
+	sleeps: list[float] = []
+
+	def fake_urlopen(req: object, timeout: int = 30) -> object:
+		calls['n'] += 1
+		raise urllib.error.HTTPError(
+			'https://commons.wikimedia.org/w/api.php',
+			400,
+			'Bad Request',
+			{},  # type: ignore[arg-type]
+			io.BytesIO(b''),
+		)
+
+	monkeypatch.setattr(preflight_helper.urllib.request, 'urlopen', fake_urlopen)
+	monkeypatch.setattr(preflight_helper.time, 'sleep', lambda s: sleeps.append(s))
+
+	with pytest.raises(urllib.error.HTTPError):
+		preflight_helper._commons_api({'action': 'query'})
+	assert calls['n'] == 1
+	assert sleeps == []
