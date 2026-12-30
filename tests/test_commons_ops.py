@@ -1,5 +1,6 @@
 '''Unit tests for Wikimedia Commons upload retry behavior in `commons_ops`.'''
 
+import hashlib
 from pathlib import Path
 import sys
 from types import ModuleType, SimpleNamespace
@@ -18,7 +19,13 @@ class _FakeAPIError(Exception):
 		self.info = info
 
 
-def _install_fake_pywikibot(monkeypatch: pytest.MonkeyPatch, upload_outcomes: list[object]) -> dict[str, int]:
+def _install_fake_pywikibot(
+	monkeypatch: pytest.MonkeyPatch,
+	upload_outcomes: list[object],
+	*,
+	exists_after_upload: bool = False,
+	remote_sha1: str = 'a' * 40,
+) -> dict[str, int]:
 	'''Install an in-memory mock `pywikibot` module without network or external dependencies.'''
 	calls = {'upload': 0, 'sleep': 0}
 
@@ -26,14 +33,14 @@ def _install_fake_pywikibot(monkeypatch: pytest.MonkeyPatch, upload_outcomes: li
 		def __init__(self, _site: object, title: str) -> None:
 			self._title = title
 			self.latest_file_info = SimpleNamespace(
-				sha1='a' * 40,
+				sha1=remote_sha1,
 				size=12345,
 				width=1000,
 				height=800,
 			)
 
 		def exists(self) -> bool:
-			return False
+			return exists_after_upload and calls['upload'] > 0
 
 		def title(self) -> str:
 			return self._title
@@ -97,6 +104,51 @@ def test_upload_to_commons_does_not_retry_non_transient_api_error(
 
 	with pytest.raises(_FakeAPIError):
 		commons_ops.upload_to_commons(img, 'Bad.jpg', '== desc ==', 'summary', max_attempts=3)
+
+	assert calls['upload'] == 1
+	assert calls['sleep'] == 0
+
+
+def test_upload_to_commons_recovers_exists_error_when_live_sha1_matches(
+	tmp_path: Path,
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	'''Recover cleanly when a timed-out upload succeeded server-side and Pywikibot retry raises `exists`.'''
+	payload = b'jpeg-bytes-matching'
+	img = tmp_path / 'sample.jpg'
+	img.write_bytes(payload)
+	expected_sha1 = hashlib.sha1(payload).hexdigest()
+	calls = _install_fake_pywikibot(
+		monkeypatch,
+		[_FakeAPIError('exists', 'File Sample.jpg already exists.')],
+		exists_after_upload=True,
+		remote_sha1=expected_sha1,
+	)
+
+	res = commons_ops.upload_to_commons(img, 'Sample.jpg', '== desc ==', 'summary', max_attempts=3)
+
+	assert res['title'] == 'File:Sample.jpg'
+	assert res['sha1'] == expected_sha1
+	assert calls['upload'] == 1
+	assert calls['sleep'] == 0
+
+
+def test_upload_to_commons_raises_exists_error_when_live_sha1_differs(
+	tmp_path: Path,
+	monkeypatch: pytest.MonkeyPatch,
+) -> None:
+	'''Never silently accept an `exists` upload error if the remote file SHA-1 differs from local bytes.'''
+	img = tmp_path / 'sample.jpg'
+	img.write_bytes(b'local-jpeg-bytes')
+	calls = _install_fake_pywikibot(
+		monkeypatch,
+		[_FakeAPIError('exists', 'File Sample.jpg already exists.')],
+		exists_after_upload=True,
+		remote_sha1='b' * 40,
+	)
+
+	with pytest.raises(_FakeAPIError):
+		commons_ops.upload_to_commons(img, 'Sample.jpg', '== desc ==', 'summary', max_attempts=3)
 
 	assert calls['upload'] == 1
 	assert calls['sleep'] == 0

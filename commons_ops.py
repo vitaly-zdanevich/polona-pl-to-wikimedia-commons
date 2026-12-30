@@ -1,6 +1,7 @@
 '''Wikimedia Commons metadata generation, SHA-1 deduplication, and upload helpers for Polona.pl.'''
 
 from collections.abc import Iterable
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -249,6 +250,14 @@ def upload_to_commons(
 			break
 		except pywikibot.exceptions.APIError as exc:
 			code = str(getattr(exc, 'code', '') or '').lower()
+			if code == 'exists':
+				live_page = pywikibot.FilePage(site, f'File:{target_filename}')
+				if live_page.exists():
+					local_sha1 = hashlib.sha1(local_path.read_bytes()).hexdigest().lower()
+					remote_sha1 = str(getattr(live_page.latest_file_info, 'sha1', '') or '').lower()
+					if remote_sha1 == local_sha1:
+						ok = True
+						break
 			is_retryable = (
 				code in RETRYABLE_UPLOAD_ERROR_CODES
 				or code.startswith(RETRYABLE_UPLOAD_ERROR_PREFIXES)
