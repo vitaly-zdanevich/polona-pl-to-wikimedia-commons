@@ -1,0 +1,260 @@
+{
+	"batch": 240,
+	"summary_title": "Add Polona Batch 240 manifest and receipts",
+	"summary_body": "Adds 21 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning), crossing 6,500 live audited Commons files and 60 GiB: four 1512-1563 Renaissance woodcut prints (1512 & 1519 Krakow Aristotle De anima woodcut borders, 1522 Krakow Jan Haller Jacques Lefevre d'Etaples, 1563 Cologne Stanislaw Orzechowski Chimaera), four Baroque/19th-c. prints & drawings (Bartolomeo Carlo Rastrelli Tabernacle, 1819 Warsaw Jan Feliks Piwarski Prince Jozef Poniatowski early lithograph, two Antoni Oleszczynski engravings), six Jan Mieczkowski Warsaw carte-de-visite portraits (Emilia Rulikowska, Maria Piotruszewska, Jozefa Neuville, Bronislawa Dowiakowska as La Belle Helene, Daniel Filleborn, unidentified woman), full-color 25 MP 1869 Klosy Vol. 8 No. 188 front page, and six 1824-1880 Offenbach, Verdi Macbeth, Karol Kurpinski, and Donizetti scores.",
+	"creator_death_years": {
+		"Orzechowski, Stanisław Okszyc (1513-1566)": 1566,
+		"Lefèvre d'Étaples, Jacques (1450?-1536)": 1536,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Verdi, Giuseppe (1813-1901)": 1901,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Donizetti, Gaetano (1797-1848)": 1848
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanislaw Orzechowski - Chimaera sive De Stancari funesta Regno Poloniae secta title page (Cologne Maternus Cholinus 1563, Polona SD XVI.O.341)",
+			"description_en": "1563 Cologne 19.7-megapixel Renaissance title page of Polish political-religious writer Stanisław Orzechowski's (1513-1566) anti-Stancarian polemic \"Chimaera sive De Stancari funesta Regno Poloniae secta\", published by Maternus Cholinus and printed by Gottfried Cervicornus (bearing Count Joachim Chreptowicz's library ex-libris stamp); National Library of Poland.",
+			"categories": [
+				"Stanisław Orzechowski",
+				"1563 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1563"
+		},
+		{
+			"seq": 2,
+			"stem": "Aristotle edited by Rudolf Agricola Junior - Libri De anima woodcut border title page (Krakow Jan Haller 1519, Polona SD XVI.Qu.682)",
+			"description_en": "1519 Kraków 10.1-megapixel Renaissance full-page woodcut architectural title border of Aristotle's \"Libri De anima\" edited by Rudolf Agricola Junior (ca. 1490-1521) and printed in Kraków by Jan Haller (ca. 1467-1525); National Library of Poland.",
+			"categories": [
+				"Aristotle",
+				"1519 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1519",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Jacques Lefevre d Etaples - Utilissima introductio in libros De anima Aristotelis woodcut border title page (Krakow Jan Haller 1522, Polona BJ St.Dr.Cim.4161)",
+			"description_en": "1522 Kraków 21.3-megapixel Renaissance full-page woodcut border title page of French humanist Jacques Lefèvre d'Étaples's (ca. 1450-1536) \"Utilissima introductio in libros De anima Aristotelis\" with commentary by Josse Clichtove (ca. 1472-1543), printed in Kraków by Jan Haller; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jacques Lefèvre d'Étaples",
+				"1522 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1522"
+		},
+		{
+			"seq": 6,
+			"stem": "Aristotle edited by Rudolf Agricola Junior - Libri De anima black-ground Renaissance woodcut border title page (Krakow 1512, Polona BJ St.Dr.Cim.4009)",
+			"description_en": "1512 Kraków 23.7-megapixel early Renaissance title page with black-ground ornamental woodcut border of Aristotle's \"Libri De anima\" edited by Rudolf Agricola Junior; Jagiellonian Library, Kraków.",
+			"categories": [
+				"Aristotle",
+				"1512 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1512",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Bartolomeo Carlo Rastrelli - Baroque altar tabernacle design drawing (1721-1744, Polona R.5494)",
+			"description_en": "1721-1744 Baroque sculptural-architectural ink and wash design drawing for an altar tabernacle crowned with a sunburst glory by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1721-1744"
+		},
+		{
+			"seq": 10,
+			"stem": "Jan Feliks Piwarski - Portrait of Prince Jozef Poniatowski 23 MP early Warsaw lithograph (Warsaw Aleksander Chodkiewicz Press 1819, Polona G.3372 I)",
+			"description_en": "1819 Warsaw 22.6-megapixel early Polish portrait lithograph of Marshal Prince Józef Poniatowski (1763-1813) by Jan Feliks Piwarski (1794-1859), printed at Aleksander Chodkiewicz's pioneering Warsaw lithographic press; National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Józef Antoni Poniatowski",
+				"1819 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 11,
+			"stem": "Antoni Oleszczynski - Eight mythological and heraldic fantastic beasts engraving (1825-1879, Polona G.1967)",
+			"description_en": "1825-1879 13.2-megapixel copper/steel engraving plate depicting eight mythological and heraldic creatures (\"Wyobrażenia fantastycznych zwierząt\") by Polish printmaker Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"National Library of Poland"
+			],
+			"date_override": "1825-1879"
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Oleszczynski - Favorite residence of Hetman Stefan Czarniecki in Gardzienice engraving (ca. 1832, Polona G.1954)",
+			"description_en": "Ca. 1832 9.7-megapixel historical architectural landscape engraving depicting the favorite estate of Polish Hetman Stefan Czarniecki in Gardzienice by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Stefan Czarniecki",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1832"
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Mieczkowski - Carte-de-visite oval portrait of Emilia Rulikowska (Warsaw ca. 1880, Polona Pamiatki Kraszewskich 27)",
+			"description_en": "Ca. 1880 Warsaw recto-imprinted carte-de-visite albumen studio portrait of Emilia Rulikowska by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of unidentified seated woman (Warsaw ca. 1870, Polona F.76445 AFF.III-96)",
+			"description_en": "Ca. 1870 Warsaw verso-stamped carte-de-visite albumen studio portrait of an unidentified woman by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Maria Piotruszewska (Warsaw 1875-1880, Polona F.114950 G)",
+			"description_en": "1875-1880 Warsaw verso-stamped carte-de-visite albumen studio portrait of Maria Piotruszewska by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1875-1880"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Warsaw ballet dancer Jozefa Neuville (Warsaw ca. 1871, Polona F.572)",
+			"description_en": "Ca. 1871 Warsaw verso-stamped carte-de-visite albumen studio portrait of Warsaw ballet dancer Józefa Neuville by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1871"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Opera soprano Bronislawa Dowiakowska in title role of Offenbach La Belle Helene carte-de-visite (Warsaw ca. 1870, Polona F.505)",
+			"description_en": "Ca. 1870 Warsaw verso-stamped carte-de-visite albumen theatrical portrait of Polish opera soprano Bronisława Dowiakowska (1840-1910) in the title role of Jacques Offenbach's \"La Belle Hélène\" (\"Piękna Helena\"), photographed by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Bronisława Dowiakowska",
+				"La Belle Hélène",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of Polish opera tenor Daniel Filleborn (Warsaw ca. 1870, Polona F.509)",
+			"description_en": "Ca. 1870 Warsaw verso-stamped carte-de-visite albumen studio portrait of Polish opera tenor Daniel Filleborn (1841-1904) by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Daniel Filleborn",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 22,
+			"stem": "Klosy Vol. 8 No. 188 illustrated weekly 25 MP front page (Warsaw S. Lewental 4 February 1869, Polona P.35004 A)",
+			"description_en": "4 February 1869 Warsaw full-color 24.9-megapixel front page of the Polish illustrated weekly \"Kłosy : czasopismo illustrowane, tygodniowe\", Vol. 8, No. 188, published by Salomon Lewental (1839-1902); National Library of Poland.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1869-02-04",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 23,
+			"stem": "Jacques Offenbach - Kontredanse z opery Gaduly Les Bavards 28 MP title cover (Warsaw and Vilnius M. Orgelbrand 1860-1861, Polona Mus.III.152.539)",
+			"description_en": "1860-1861 Warsaw/Vilnius 27.6-megapixel sheet music title page of \"Kontredanse z tematów opery Gaduły\" after Jacques Offenbach (1819-1880), published by Maurycy Orgelbrand; National Library of Poland.",
+			"categories": [
+				"Jacques Offenbach",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1861"
+		},
+		{
+			"seq": 24,
+			"stem": "Giuseppe Verdi - Macbeth No. 4 Macduff Romanza Ah la paterna mano score page (1849, Polona Mus.III.111.039 Cim.)",
+			"description_en": "1849 12.5-megapixel early engraved vocal-score opening page of Macduff's romanza \"Ah, la paterna mano\" (No. 4) from Giuseppe Verdi's (1813-1901) opera \"Macbeth\"; National Library of Poland.",
+			"categories": [
+				"Macbeth (Verdi)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Kurpinski - Taniec polski polonaise of 25 January 1824 21 MP engraved title page (Warsaw 1824, Polona Mus.II.21.762 Cim.)",
+			"description_en": "1824 Warsaw 21.3-megapixel oblong engraved title page of Karol Kurpiński's (1785-1857) \"Taniec polski grany w dniu 25 stycznia r. 1824 na balu\"; National Library of Poland.",
+			"categories": [
+				"Karol Kurpiński",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 26,
+			"stem": "Gaetano Donizetti arranged by Wilhelm Troschel - Dom Sebastian romans Polish score page (Warsaw G. Sennewald ca. 1880, Polona Mus.III.71.138)",
+			"description_en": "Ca. 1880 Warsaw 12.9-megapixel vocal-score sheet music page of the romance from Gaetano Donizetti's (1797-1848) opera \"Dom Sébastien\" translated into Polish by Jan Chęciński (1826-1874) and arranged by Wilhelm Troschel (1823-1887), published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 27,
+			"page_index": 1,
+			"stem": "Gaetano Donizetti - Lucia di Lammermoor Cavatina engraved score page (Warsaw Ignacy Klukowski 1843, Polona Mus.II.22.526 Cim.)",
+			"description_en": "1843 Warsaw oblong engraved sheet music opening page of the Cavatina from Gaetano Donizetti's (1797-1848) opera \"Lucia di Lammermoor\", published by Ignacy Klukowski; National Library of Poland.",
+			"categories": [
+				"Lucia di Lammermoor",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 28,
+			"stem": "Gaetano Donizetti - Zbior ulubionych Aryj z rozmaitych oper Cavatina 22 MP ornamental title cover (Warsaw Gebethner and Wolff ca. 1880, Polona Mus.III.150.096)",
+			"description_en": "Ca. 1880 Warsaw 22.4-megapixel ornamental series title cover (\"Zbiór ulubionych Aryj z rozmaitych oper\") for a cavatina by Gaetano Donizetti (1797-1848), published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
