@@ -1,0 +1,351 @@
+{
+	"batch": 232,
+	"summary_title": "Add Polona Batch 232 manifest and receipts",
+	"summary_body": "Adds 29 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six landmark 1473-1603 incunabula & Renaissance prints (ca. 1473 Cologne illuminated Dialogus inter clericum et militem, 1490 Cologne Koelhoff Flores poetarum, Dec 1500 Venice Aldus Manutius Lucretius De rerum natura Aldine incunabulum, 32 MP 1502 Nuremberg Koberger Raimundus de Sebunda at Czartoryski Library, 1555 Basel Oporinus Marcin Kromer De origine et rebus gestis Polonorum first edition, 1603 Frankfurt Henning Rennemann), five 119-190 MP maps (190 MP 1806 Vienna Josef Karl Eduard Hoser Riesengebirge/Karkonosze, 178 MP 1865 Beyrich Lower Silesia geological legend Bl. 7, 163 MP 1855 Breslau Novorossiya & Black Sea, 143 MP ca. 1850 Bauerkeller Plan of Hamburg, 119 MP 1855 Graz Kaiser Poland), four drawings & engravings (51 MP 1825 Zygmunt Vogel Gothic Castle fantasy, Daniel Chodowiecki Gil Blas Vol. 1, Antoni Oleszczynski Ignacy Krasicki & Charles de la Porte), seven archival photographs (76 MP Edward Trzemeski Pidhirtsi Mosaic Cabinet, 34 MP 1860 Adolphe Braun Vue Suisse, 1877 Lviv National Exhibition hall, four verso-stamped Trzemeski portraits incl. Stanislaw Dobrzanski & Zofia Cichocka), and seven 1828-1880 Antoni Katski, Sigismund Thalberg, Bellini, Maurycy Dietrich/Moniuszko, and Verdi scores.",
+	"creator_death_years": {
+		"Rennemann, Henning (1567-1646)": 1646,
+		"Kromer, Marcin (1512-1589)": 1589,
+		"Raimundus de Sebunda ( -1436)": 1436,
+		"Beyrich, Ernst Heinrich (1815-1896). Autor": 1896,
+		"Kaiser, Josef Franz (1786-1859). Autor": 1859,
+		"Bauerkeller, Georg Michel (1805-1886)": 1886,
+		"Hoser, Josef Karl Eduard (1770-1848). Autor": 1848,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Vogel, Zygmunt (1764-1826) Rysunki": 1826,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Braun, Adolphe (1812-1877)": 1877,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Bellini, Vincenzo (1801-1835)": 1835,
+		"Dietrich, Maurycy (1816-1887)": 1887,
+		"Verdi, Giuseppe (1813-1901)": 1901
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Henning Rennemann - Ramus sive Enodatio perspicua totius philosophiae Rameae title page (Frankfurt am Main Johann Spies 1603, Polona BJ Bien.H.I.10-b)",
+			"description_en": "1603 Frankfurt am Main 15.4-megapixel title page of German jurist and Ramist philosopher Henning Rennemann's (1567-1646) \"Responsio apologetica / Ramus, sive Enodatio perspicua totius philosophiae Rameae\", printed by Johann Spies; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1603 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1603"
+		},
+		{
+			"seq": 2,
+			"stem": "Marcin Kromer - De origine et rebus gestis Polonorum libri XXX first edition title page (Basel Johannes Oporinus 1555, Polona SD XVI.F.122)",
+			"description_en": "August 1555 Basel 17.0-megapixel first-edition title page of Prince-Bishop Marcin Kromer's (1512-1589) monumental chronicle of Poland \"De origine et rebus gestis Polonorum libri XXX\" with Arion-on-a-dolphin printer's mark of Johannes Oporinus; National Library of Poland.",
+			"categories": [
+				"Martinus Cromerus",
+				"1555 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1555-08"
+		},
+		{
+			"seq": 3,
+			"stem": "Dialogus inter clericum et militem illuminated initial incunabulum leaf (Cologne Johann Schilling ca. 1473, Polona SD Inc.Qu.254 adl)",
+			"description_en": "Ca. 1473 Cologne incunabulum opening leaf with hand-illuminated red-and-blue initial D of \"Dialogus inter clericum et militem super dignitate papali et regia\", printed by Johann Schilling; National Library of Poland.",
+			"categories": [
+				"1473 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1473",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Flores poetarum de virtutibus et vitiis incunabulum opening leaf (Cologne Johann Koelhoff 1490, Polona SD Inc.Qu.251 adl)",
+			"description_en": "1490 Cologne incunabulum table-of-contents leaf of the medieval Latin verse anthology \"Flores poetarum de virtutibus et vitiis\", printed by Johann Koelhoff the Elder; National Library of Poland.",
+			"categories": [
+				"1490 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1490",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Raimundus de Sebunda - Theologia naturalis sive liber creaturarum 32 MP title page (Nuremberg Anton Koberger 1502, Polona Czartoryski 2341 III Cim)",
+			"description_en": "August 1502 Nuremberg 32.1-megapixel post-incunabulum title page of Catalan philosopher Raymond of Sabunda's (d. 1436) \"Theologia naturalis sive liber creaturarum\", printed by Anton Koberger (ca. 1440-1513); Princes Czartoryski Library, Kraków.",
+			"categories": [
+				"1502 books",
+				"Latin-language books",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1502-08"
+		},
+		{
+			"seq": 7,
+			"stem": "Lucretius - De rerum natura Aldine incunabulum opening leaf (Venice Aldus Manutius December 1500, Polona SD Inc.Qu.18)",
+			"description_en": "December 1500 Venice Aldine incunabulum prefatory leaf (Aldus Manutius's dedication to Alberto Pio) of Roman poet Lucretius's \"De rerum natura\", edited by Girolamo Avanzi and printed by Aldus Manutius (ca. 1450-1515); National Library of Poland.",
+			"categories": [
+				"Aldus Manutius",
+				"De rerum natura",
+				"1500 books",
+				"National Library of Poland"
+			],
+			"date_override": "1500-12",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Ernst Heinrich Beyrich - Geologische Karte von dem Niederschlesischen Gebirge Bl. 7 title and stratigraphic legend 178 MP sheet (Berlin 1865, Polona ZZK 26 841)",
+			"description_en": "1865 Berlin 177.6-megapixel chromolithographed Sheet 7 (Title and color stratigraphic legend — Farben-Erklärung) of \"Geologische Karte von dem Niederschlesischen Gebirge und den angrenzenden Gegenden\" by Ernst Heinrich Beyrich (1815-1896), Gustav Rose, Justus Roth, and Wilhelm Runge; National Library of Poland.",
+			"categories": [
+				"Geological maps of Poland",
+				"Old maps of Silesia",
+				"1865 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 9,
+			"stem": "Josef Franz Kaiser - Karte von Oesterreichisch-Preussisch und Russisch-Pohlen 119 MP map (Graz 1855, Polona ZZK 13 535)",
+			"description_en": "1855 Graz 118.7-megapixel lithographed map of partitioned Poland, Courland, and western Russia (\"Karte von Oesterreichisch-Preussisch und Russisch-Pohlen nebst Kurland und West-Russland\") by Josef Franz Kaiser (1786-1859); National Library of Poland.",
+			"categories": [
+				"Old maps of Poland",
+				"1855 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 10,
+			"stem": "Georg Michel Bauerkeller - Neuester Plan der freyen Stadt Hamburg 143 MP city map (Paris ca. 1850, Polona ZZK 10 129)",
+			"description_en": "Ca. 1850 Paris 143.0-megapixel color-printed city plan of the Free and Hanseatic City of Hamburg (\"Neuester Plan der freyen Stadt Hamburg\") by Georg Michel Bauerkeller (1805-1886), published by C. R. Brunnarius; National Library of Poland.",
+			"categories": [
+				"Old maps of Hamburg",
+				"1850 maps",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 12,
+			"stem": "Josef Karl Eduard Hoser - Karte des Riesen-Gebirgs Karkonosze Mountains 190 MP map (Vienna 1806, Polona ZZK 13 626)",
+			"description_en": "1806 Vienna 190.3-megapixel engraved topographical mountain map of the Giant Mountains / Karkonosze (\"Karte des Riesen-Gebirgs nach den besten Hülfsmitteln\") by Bohemian naturalist Josef Karl Eduard Hoser (1770-1848), engraved by Keresztély Junker (1757-1841); National Library of Poland.",
+			"categories": [
+				"Krkonoše",
+				"Old maps of Silesia",
+				"1806 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1806"
+		},
+		{
+			"seq": 15,
+			"stem": "R. Flender and Johann Urban Kern - Karte von Neu-Russland und den Kusten am Schwarzen Meere 163 MP map (Breslau 1855, Polona ZZK 843)",
+			"description_en": "1855 Breslau (Wrocław) 162.6-megapixel Crimean War map of Novorossiya and the Black Sea littoral (\"Karte von Neu-Russland den Nachbarstaaten und den Küsten am Schwarzen Meere\") drawn by R. Flender and published by Johann Urban Kern (1811-1868); National Library of Poland.",
+			"categories": [
+				"Old maps of the Black Sea",
+				"1855 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1855",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczynski after Claude Duflos - Portrait of Charles de la Porte Duc de La Meilleraye engraving (Paris 1843, Polona G.1983)",
+			"description_en": "1843 portrait engraving of Marshal of France Charles de La Porte, Duc de La Meilleraye (1602-1664), engraved by Antoni Oleszczyński (1794-1879) after Claude Duflos (1665-1727); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Charles de La Porte",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Gil Blas Vol. 1 title vignette etching (Berlin Christian Friedrich Himburg 1779, Polona G.1286-Sz)",
+			"description_en": "1779 Berlin equestrian title-page vignette etching for Volume 1 of Alain-René Lesage's picaresque novel \"Gil Blas\", etched by Daniel Chodowiecki (1726-1801) for publisher Christian Friedrich Himburg; National Library of Poland.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Gil Blas",
+				"National Library of Poland"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 22,
+			"stem": "Antoni Oleszczynski after Daniel Chodowiecki - Portrait of Bishop Ignacy Krasicki engraving (Paris 1830, Polona G.10054)",
+			"description_en": "1830 steel portrait engraving of Polish Enlightenment poet and Prince-Bishop of Warmia Ignacy Krasicki (1735-1801), engraved by Antoni Oleszczyński (1794-1879) after Daniel Chodowiecki (1726-1801); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Ignacy Krasicki",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 23,
+			"stem": "Zygmunt Vogel - Gothic castle architectural fantasy 51 MP sepia wash drawing (1825, Polona R.59-Sz)",
+			"description_en": "1825 50.5-megapixel Romantic sepia-wash architectural fantasy drawing of a hilltop Gothic castle in a wooded landscape by Polish watercolorist and architect Zygmunt Vogel (1764-1826); National Library of Poland.",
+			"categories": [
+				"Zygmunt Vogel",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 24,
+			"stem": "Edward Trzemeski - Wystawa Krajowa we Lwowie 1877 exhibition gallery interior photograph (Lviv 1877, Polona F.20287)",
+			"description_en": "1877 Lviv (Lwów) archival albumen photograph of an exhibition hall interior at the Galician National Exhibition in Lviv (\"Wystawa Krajowa we Lwowie r. 1877\") by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1877 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 25,
+			"stem": "Adolphe Braun - Vue Suisse alpine lakeside city panorama 34 MP albumen print (Zurich Cramer and Luthi 1860, Polona F.117239-IV)",
+			"description_en": "1860 Zürich 33.8-megapixel archival albumen photograph \"Vue Suisse\" depicting a Swiss cathedral city panorama by Adolphe Braun (1812-1877), published by Cramer & Lüthi; National Library of Poland.",
+			"categories": [
+				"Adolphe Braun",
+				"1860 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 26,
+			"stem": "Edward Trzemeski - Pidhirtsi Castle Mosaic Cabinet Gabinet Mozaikowy w Podhorcach 76 MP albumen print (ca. 1880, Polona F.20279-IV A)",
+			"description_en": "Ca. 1880 75.8-megapixel large-format albumen interior photograph of the Mosaic Cabinet at Pidhirtsi Castle (\"Gabinet Mozaikowy w Podhorcach\") by Edward Trzemeski (1843-1905); National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Edward Trzemeski - Portrait of a young woman from the Niewiadomski family circle photograph (Lviv 1882, Polona F.82410-AFF.IV-19)",
+			"description_en": "1882 Lviv (Lwów) studio carte-de-visite portrait photograph of a young woman from the Niewiadomski family circle by Edward Trzemeski (1843-1905), imprinted E. Trzemeski we Lwowie on recto and verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1882 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 28,
+			"stem": "Edward Trzemeski - Profile portrait of Zofia Cichocka cabinet photograph (Lviv 1883, Polona F.727)",
+			"description_en": "1883 Lviv (Lwów) studio profile cabinet portrait photograph of Zofia Cichocka by Edward Trzemeski (1843-1905), imprinted E. Trzemeski we Lwowie on recto and dark-card gold-stamped verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"1883 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1883"
+		},
+		{
+			"seq": 29,
+			"stem": "Edward Trzemeski - Seated theatrical portrait of Stanislaw Dobrzanski photograph (Lviv ca. 1875, Polona F.3380)",
+			"description_en": "Ca. 1875 Lviv (Lwów) studio full-length seated portrait photograph of Polish comic actor and playwright Stanisław Dobrzański (1847-1880) by Edward Trzemeski (1843-1905), stamped E. Trzemeski we Lwowie ul. Kopernika L. 9 on verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"Stanisław Dobrzański",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Edward Trzemeski - Portrait of an elderly woman from the Ramult family circle photograph (Lviv ante 1877, Polona F.119811-AFF.III-149)",
+			"description_en": "Pre-1877 Lviv (Lwów) studio vignette carte-de-visite portrait photograph of an elderly woman in lace headdress from the Ramułt family circle by Edward Trzemeski (1843-1905), imprinted E. Trzemeski we Lwowie on recto and verso; National Library of Poland.",
+			"categories": [
+				"Edward Trzemeski",
+				"National Library of Poland"
+			],
+			"date_override": "ante 1877"
+		},
+		{
+			"seq": 31,
+			"stem": "Antoni Katski - Souvenir de Cracovie krakowiak favori Op. 150 sheet music (Moscow P. Jurgenson ca. 1870, Polona Mus.III.151.815)",
+			"description_en": "Ca. 1870 Moscow 20.9-megapixel engraved first page of Polish pianist and composer Antoni Kątski's (1817-1899) \"Souvenir de Cracovie: krakowiak favori\", Op. 150, published by P. Jurgenson; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 32,
+			"stem": "Antoni Katski - Le reveil du lion Caprice heroique Op. 115 sheet music (Berlin Bote and Bock 1863-1865, Polona Mus.III.83.152)",
+			"description_en": "1863-1865 Berlin 29.9-megapixel engraved first page of Antoni Kątski's (1817-1899) famous virtuoso piano piece \"Le réveil du lion: Caprice héroïque\", Op. 115, published by Bote & Bock; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1863-1865"
+		},
+		{
+			"seq": 33,
+			"stem": "Antoni Katski - Souvenir de Wiesbade valse Op. 290 Echo Muzyczne sheet music (Warsaw 1878, Polona Mus.III.162.132 Cim)",
+			"description_en": "30 December 1878 Warsaw 11.8-megapixel engraved first page of Antoni Kątski's (1817-1899) \"Souvenir de Wiesbade: valse\", Op. 290, published as a musical supplement to Echo Muzyczne edited by Wincenty Kruziński; National Library of Poland.",
+			"categories": [
+				"Antoni Kątski",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1878-12-30"
+		},
+		{
+			"seq": 34,
+			"stem": "Sigismund Thalberg - Romanza per il pianoforte Op. 36 No. 8 title page (Berlin Schlesinger ca. 1845, Polona Mus.III.78.779 Cim)",
+			"description_en": "Ca. 1845 Berlin 24.5-megapixel wreath-bordered sheet music title page of \"Romanza per il pianoforte\", Op. 36 No. 8, by Sigismund Thalberg (1812-1871), published by A. M. Schlesinger; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 35,
+			"stem": "Vincenzo Bellini - Aria Si vincemmo from Il Pirata vocal score sheet music (Vienna A. Diabelli 1828, Polona Mus.II.23.707 Cim)",
+			"description_en": "1828 Vienna 11.9-megapixel oblong engraved first page of the bilingual Italian-German aria \"Sì vincemmo / Ja wir siegten!\" from Vincenzo Bellini's opera \"Il pirata\", published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 36,
+			"stem": "Maurycy Dietrich after Stanislaw Moniuszko - Przasniczka La fileuse Op. 68 sheet music (Warsaw Gebethner ca. 1880, Polona Mus.III.85.840)",
+			"description_en": "Ca. 1880 Warsaw 11.4-megapixel engraved first page of \"Prząśniczka (La fileuse)\" after Stanisław Moniuszko (1819-1872), transcribed for piano by Maurycy Dietrich (1816-1887), Op. 68, published by Gebethner & Wolff; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Giuseppe Verdi - Der Troubadour Il Trovatore No. 14 Duett vocal score sheet music (Vienna C. A. Spina ca. 1860, Polona Mus.III.124.225)",
+			"description_en": "Ca. 1860 Vienna 21.6-megapixel engraved first page of Duet No. 14 from Giuseppe Verdi's opera \"Il trovatore\" (\"Der Troubadour\"), published by C. A. Spina; National Library of Poland.",
+			"categories": [
+				"Il trovatore",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
