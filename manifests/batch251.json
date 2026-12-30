@@ -1,0 +1,254 @@
+{
+	"batch": 251,
+	"summary_title": "Add Polona Batch 251 manifest and receipts",
+	"summary_body": "Adds 21 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six 49-162 MP maps & plans (162 MP 1851 Paris Plan, elevations et coupes de la Bastille; 136 MP 1762 Russian engraving of Rumyantsev's 1761 Siege of Kolberg; 110 MP 1795 Philadelphia Mathew Carey American Atlas map of the Partitions of Poland; 77 MP 1859 Maly Obirek forest plan; 55 MP 1875 Vistula River Zaduszniki sandbars; 49 MP 1842 projected Galician railway longitudinal profile), four Baroque/19th-c. master drawings & prints (119 MP 1732-1736 Bartolomeo Francesco Rastrelli Winter Palace Grand Throne Hall & 68 MP 1757 Grand Marble Parade Staircase architectural watercolors; 1829 Warsaw Jan Feliks Piwarski Warsaw Arsenal lithographed title page; Antoni Oleszczynski St. Joseph after Szymon Czechowicz), six verso-stamped Jan Mieczkowski Warsaw photographs (1861-1865 Royal Castle in Warsaw, Dogs studio study, 24 MP Feliks Grabowski, Stefania Kwasiborska, Jan Nepomucen Zbikowski, young woman), and five 1823-1880 Franz Liszt, Carl Czerny, Stanislaw Moniuszko, and Giuseppe Verdi scores.",
+	"creator_death_years": {
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Verdi, Giuseppe (1813-1901)": 1901,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Czerny, Carl (1791-1857)": 1857
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Mathew Carey and William Barker - Poland Shewing the Claims of Russia Prussia and Austria 110 MP American Atlas map (Philadelphia 1795, Polona ZZK 54 283 A)",
+			"description_en": "1795 Philadelphia 110.3-megapixel early American copper-engraved map of the Partitions of Poland (\"Poland : Shewing the Claims of Russia, Prussia & Austria : until the late Depredations\"), engraved by William Barker and published by Mathew Carey (1760-1839); National Library of Poland.",
+			"categories": [
+				"Mathew Carey",
+				"Old maps of Poland",
+				"1795 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1795",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 3,
+			"stem": "Nicolas Ransonnette - Plan elevations et coupes de la Bastille 162 MP architectural fortress sheet (Paris Heuguet 1851, Polona ZZK 3 221)",
+			"description_en": "1851 Paris 161.5-megapixel architectural copper engraving showing the ground plan, elevations, and cross-sections of the Bastille fortress in Paris (\"Plan, élévations et coupes de la Bastille\"), engraved by Nicolas Ransonnette (1745-1810) and published by Heuguet (d. 1862); National Library of Poland.",
+			"categories": [
+				"Bastille",
+				"1851 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1851",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 4,
+			"stem": "Plan odsepisk na Rzece Wisle pod Zadusznikami Vistula River sandbars 55 MP watercolor plan (1875, Polona ZZK 2 158)",
+			"description_en": "1875 55.2-megapixel hand-drawn watercolor hydrographic survey plan of alluvial sandbars along the Vistula River near Zaduszniki (\"Plan odsepisk na Rzece Wiśle pod Zadusznikami\"); National Library of Poland.",
+			"categories": [
+				"Maps of Vistula",
+				"1875 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1875",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 5,
+			"stem": "Plan of the second section of Maly Obirek forest 77 MP Russian manuscript map (1859, Polona ZZK 1 994)",
+			"description_en": "1859 77.1-megapixel hand-drawn watercolor Russian forestry survey plan (\"План 2-й части леса Малого Обирка\"); National Library of Poland.",
+			"categories": [
+				"1859 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1859",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 6,
+			"stem": "Plan dlugosci projektowanej kolei zelaznej w Galicyi Galician railway 49 MP longitudinal profile (1842, Polona ZZK 13 665)",
+			"description_en": "1842 49.4-megapixel hand-drawn engineering longitudinal elevation profile of the projected railway line in Galicia (\"Plan długości projektowanej koleji żelazney w Galicyi\"); National Library of Poland.",
+			"categories": [
+				"Old maps of Galicia (Central Europe)",
+				"Rail transport in Austria-Hungary",
+				"1842 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1842",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Plan of Rumyantsev 1761 Siege of Kolberg 136 MP Russian Seven Years War battle map (1762, Polona ZZK 37 144)",
+			"description_en": "1762 135.5-megapixel Russian copper-engraved military plan of General Pyotr Rumyantsev's 1761 Siege of Kolberg (Kołobrzeg) during the Seven Years' War (\"План Румянцовской Осады Кольберга в 1761 г.\"); National Library of Poland.",
+			"categories": [
+				"Siege of Kolberg (1761)",
+				"1762 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1762",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 9,
+			"stem": "Jan Feliks Piwarski - Wnetrza zbrojowni warszawskiej Warsaw Arsenal 18 MP lithographed title page (Warsaw T. Vivier 1829, Polona A.5469)",
+			"description_en": "1829 Warsaw 18.1-megapixel bilingual Polish-French lithographed title page of \"Wnętrza zbrojowni warszawskiej / Intérieurs de l'Arsenal de Varsovie\" by Jan Feliks Piwarski (1794-1859) with Fryderyk Dietrich (1779-1847) and Kajetan Jaskierski, printed at T. Vivier's Warsaw lithographic press; National Library of Poland.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Arsenał in Warsaw",
+				"1829 lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 12,
+			"stem": "Bartolomeo Francesco Rastrelli - Profil de la decoration du Grand Escalier de Parade Jordan Staircase Winter Palace 68 MP watercolor (1757, Polona R.5274 WAF.84)",
+			"description_en": "1757 67.9-megapixel Baroque architectural watercolor cross-section of the Grand Marble Parade Staircase (Jordan Staircase) of the Fourth Winter Palace in Saint Petersburg by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "1757"
+		},
+		{
+			"seq": 15,
+			"stem": "Bartolomeo Francesco Rastrelli - Interior facade of the Grand Throne Hall of the Winter Palace 119 MP watercolor elevation (1732-1736, Polona R.5266 WAF.84)",
+			"description_en": "1732-1736 119.3-megapixel Baroque architectural elevation watercolor of the throne-wall interior facade of the Grand Hall of the Third Winter Palace in Saint Petersburg (\"Copie de la façade de l'intérieur décoration de la Grande Salle du Palais d'Hyver du côté du trône\") by Bartolomeo Francesco Rastrelli (ca. 1700-1771); National Library of Poland.",
+			"categories": [
+				"Winter Palace",
+				"National Library of Poland"
+			],
+			"date_override": "1732-1736"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczynski after Szymon Czechowicz - Saint Joseph in the Visitationist Church in Vilnius lace-bordered engraving (ca. 1850, Polona G.1900 Sz.)",
+			"description_en": "Ca. 1850 devotional copper/steel engraving within an embossed lace paper border depicting Saint Joseph after Szymon Czechowicz's (1689-1775) altarpiece in the Visitationist Church in Vilnius, engraved by Antoni Oleszczyński (1794-1879); National Library of Poland.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Saint Joseph in art",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of young girl Stefania Kwasiborska (Warsaw ca. 1860, Polona F.2968)",
+			"description_en": "Ca. 1860 Warsaw verso-stamped carte-de-visite albumen studio portrait of young Stefania Kwasiborska by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Mieczkowski - Studio photograph of two dogs in a wicker basket 12 MP albumen photograph (Warsaw ca. 1875, Polona F.80480 W)",
+			"description_en": "Ca. 1875 Warsaw 11.7-megapixel verso-stamped albumen studio photograph of two dogs curled in a basket by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Mieczkowski - Royal Castle in Warsaw Castle Square early 12 MP albumen photograph (Warsaw 1861-1865, Polona F.96112 W)",
+			"description_en": "1861-1865 Warsaw 11.6-megapixel verso-stamped early architectural albumen photograph of the Royal Castle in Warsaw and Sigismund's Column by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Royal Castle, Warsaw",
+				"National Library of Poland"
+			],
+			"date_override": "1861-1865"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Cabinet portrait of Feliks Grabowski 24 MP albumen photograph (Warsaw 1885, Polona F.110466 G)",
+			"description_en": "1885 Warsaw 23.7-megapixel verso-stamped cabinet-card albumen studio portrait of Feliks Grabowski by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cabinet cards",
+				"National Library of Poland"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Studio portrait of young woman in crimson-bordered mount 19 MP albumen photograph (Warsaw ca. 1873, Polona F.44796 AFF.III-69)",
+			"description_en": "Ca. 1873 Warsaw 19.1-megapixel verso-stamped albumen studio portrait of an unidentified young woman by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Carte-de-visite portrait of child Jan Nepomucen Zbikowski (Warsaw 1874-1889, Polona F.2541)",
+			"description_en": "1874-1889 Warsaw verso-stamped carte-de-visite albumen studio portrait of young Jan Nepomucen Żbikowski by Jan Mieczkowski (1830-1889); National Library of Poland.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Cartes de visite",
+				"National Library of Poland"
+			],
+			"date_override": "1874-1889"
+		},
+		{
+			"seq": 24,
+			"stem": "Stanislaw Moniuszko - Trzy krakowiaki words by Edmund Wasilewski 23 MP Vilnius title cover (Vilnius Jozef Zawadzki ca. 1880, Polona Mus.III.127.949)",
+			"description_en": "Ca. 1880 Vilnius 23.3-megapixel lithographed song-collection cover of Stanisław Moniuszko's (1819-1872) \"Trzy krakowiaki\" (poems by Edmund Wasilewski, 1814-1846), published by Józef Zawadzki; National Library of Poland.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Giuseppe Verdi edited by Jan Ludwik Quattrini - Don Carlo Romanza Fontainebleau 22 MP Polish vocal score page (Warsaw G. Sennewald ca. 1880, Polona Mus.III.154.087)",
+			"description_en": "Ca. 1880 Warsaw 22.1-megapixel vocal-score opening page of the Fontainebleau romanza from Giuseppe Verdi's (1813-1901) opera \"Don Carlos\" with Polish text by Leopold Matuszyński (1820-1893), edited by Jan Ludwik Quattrini (1822-1893) and published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Don Carlos (opera)",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Giuseppe Verdi arranged by Wilhelm Troschel - Rigoletto Quartet Bella figlia dell amore 20 MP Polish score page (Warsaw G. Sennewald ca. 1880, Polona Mus.III.105.215)",
+			"description_en": "Ca. 1880 Warsaw 19.9-megapixel vocal-score opening page of the Quartet \"Bella figlia dell'amore\" from Giuseppe Verdi's (1813-1901) opera \"Rigoletto\", arranged by Wilhelm Troschel (1823-1887) and published by G. Sennewald; National Library of Poland.",
+			"categories": [
+				"Rigoletto",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Franz Liszt - Divertissement pour piano sur la Cavatine de Pacini Op. 5 29 MP red ornamental title page (Leipzig Friedrich Hofmeister 1837, Polona Mus.III.153.660)",
+			"description_en": "1837 Leipzig 29.2-megapixel red-ink lithographed ornamental title page of Franz Liszt's (1811-1886) \"Divertissement pour piano sur la Cavatine de Pacini (I tuoi frequenti palpiti), Op. 5\" (S.419), published by Friedrich Hofmeister; National Library of Poland.",
+			"categories": [
+				"Franz Liszt",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 29,
+			"stem": "Carl Czerny - Impromptus ou Variations brillantes on Gallenberg Ballet Arsena 19 MP engraved title page (Vienna A. Diabelli 1823, Polona Mus.III.111.009 Cim.)",
+			"description_en": "1823 Vienna 18.6-megapixel oblong engraved title page of Carl Czerny's (1791-1857) \"Impromptus ou Variations brillantes sur le Cotillon favori du Ballet Arsena\" (music by Wenzel Robert von Gallenberg), published by A. Diabelli & Comp.; National Library of Poland.",
+			"categories": [
+				"Carl Czerny",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1823"
+		}
+	]
+}
