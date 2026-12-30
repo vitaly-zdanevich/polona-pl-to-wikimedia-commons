@@ -1,0 +1,284 @@
+{
+	"batch": 267,
+	"summary_title": "Add Polona Batch 267 manifest and receipts",
+	"summary_body": "Adds 22 curated full-resolution scans (COM:OVERCAT parent-pruned): 1505 Venice Aldine Augurelli & 1524 Krakow Grzegorz of Szamotuly, seven 24-177 MP maps (177 MP 1630 Visscher Poland & Silesia, 158 MP 1860 Ottoman Balkans & Black Sea, 93 MP 1732 Chatelain Atlas Historique, 50-51 MP Nordmann & Chodzko Poland maps, 24 MP 1861 Laszlo Magyar Southwest Africa), six Antoni & Seweryn Oleszczynski prints (two 72-73 MP Jan Nepomucen Wielhorski portraits, Stanislaw Brzozowski, Jozef Kimbar, Kaunas view, Adam Mickiewicz), and seven Czerny, Jozef Wieniawski, and Franz Liszt (1858 Sposalizio & Hungarian Rhapsody No. 2) scores.",
+	"creator_death_years": {
+		"Augurelli, Giovanni Aurelio (1454-1537) Autor": 1537,
+		"Grzegorz z Szamotuł (1485-1541)": 1541,
+		"Visscher, Claes Janszoon (1587-1652). Autor Druk": 1652,
+		"Magyar, László (1818-1864)": 1864,
+		"Châtelain, Henri Abraham (1684-1743). Autor": 1743,
+		"Nordmann, A. P. H. Autor": 1860,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Czerny, Carl (1791-1857). Kompozytor": 1857,
+		"Czerny, Carl (1791-1857) Kompozytor": 1857,
+		"Wieniawski, Józef (1837-1912). Kompozytor": 1912,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Liszt, Ferenc (1811-1886) Kompozytor": 1886
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Giovanni Aurelio Augurelli - I. Aurelius Augurellus Aldine edition Venice 1505 title page (Polona SD XVI.O.1256)",
+			"description_en": "Aldine italic title page of I. Aurelius Augurellus (Latin poems by Italian humanist Giovanni Aurelio Augurelli, ca. 1441–1524), printed in Venice by Aldus Manutius in 1505. National Library of Poland (SD XVI.O.1256), 4.3 MP full-resolution scan.",
+			"categories": [
+				"1505 books",
+				"Latin-language books",
+				"16th-century books from Venice",
+				"Aldine Press",
+				"Title pages"
+			],
+			"date_override": "1505",
+			"author_override": "Giovanni Aurelio Augurelli (ca. 1441–1524); printed by Aldus Manutius (1449–1515)"
+		},
+		{
+			"seq": 2,
+			"stem": "Grzegorz z Szamotuł - Processus iuris brevior Ioannis Andreae Kraków 1524 woodcut initial page (Polona SD XVI.O.6490)",
+			"description_en": "Opening page with Renaissance woodcut initial Q of Processus iuris brevior Ioannis Andreae by Polish canonist Grzegorz of Szamotuły (1485–1541), printed in Kraków by Florian Ungler around March 1524. National Library of Poland (SD XVI.O.6490), 2.3 MP full-resolution scan.",
+			"categories": [
+				"1524 books",
+				"Latin-language books",
+				"16th-century books from Poland",
+				"16th-century woodcuts",
+				"Initials"
+			],
+			"date_override": "1524"
+		},
+		{
+			"seq": 3,
+			"stem": "Claes Janszoon Visscher and Abraham Goos - Haec Tabula nova Poloniae et Silesiae Amsterdam 1630 177 MP (Polona ZZK 40 436)",
+			"description_en": "Hand-colored copperplate map Haec Tabula nova Poloniae et Silesiae dedicated to King Sigismund III Vasa, framed by decorative town views and costume borders, engraved by Abraham Goos (1589–1640) and published in Amsterdam by Claes Janszoon Visscher (1587–1652) in 1630. National Library of Poland (ZZK 40 436), 177.3 MP full-resolution scan.",
+			"categories": [
+				"1630 maps",
+				"Old maps of Silesia",
+				"Old maps of the Polish-Lithuanian Commonwealth",
+				"Claes Jansz. Visscher"
+			],
+			"date_override": "1630"
+		},
+		{
+			"seq": 4,
+			"stem": "László Magyar - Carte de l Afrique méridionale (Southwest Africa Angola 8°-15° S) Paris 1861 24 MP (Polona 25-IX)",
+			"description_en": "Carte de l'Afrique méridionale entre les 8e et 15e degrés de latitude Sud (Map of Southwest Africa / Angola surveyed during the expeditions of Hungarian explorer László Magyar, 1818–1864), engraved by Georges Erhard Schièble and printed in Paris by Becquet in 1861. Public Voivodeship Library in Lublin (25/IX), 24.3 MP full-resolution scan.",
+			"categories": [
+				"1861 maps",
+				"Old maps of Angola"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 5,
+			"stem": "Henri Abraham Châtelain and Bernard Picart - Atlas historique Amsterdam 1732 red-and-black title page 93 MP (Polona ZZK 0.304)",
+			"description_en": "Red-and-black printed title page with allegorical vignette designed by Bernard Picart (1673–1733) for Henri Abraham Châtelain's (1684–1743) Atlas historique, ou nouvelle introduction à l'histoire, published in Amsterdam by Zacharias Châtelain in 1732. National Library of Poland (ZZK 0.304), 93.2 MP full-resolution scan.",
+			"categories": [
+				"1732 books",
+				"French-language books",
+				"Atlas historique (1705-1739)",
+				"Title pages"
+			],
+			"date_override": "1732"
+		},
+		{
+			"seq": 6,
+			"stem": "Topographische Karte des Landes zunächst um Berlin - Schropp sheet 1839-1844 30 MP (Polona ZZK S-21 438)",
+			"description_en": "Hand-tinted metallographic sheet from Topographische Karte des Landes zunächst um Berlin (Topographical map of the countryside around Berlin), published by Simon Schropp & Co. in Berlin between 1839 and 1844. National Library of Poland (ZZK S-21 438), 30.0 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Berlin",
+				"Old maps of Brandenburg"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1839–1844",
+			"author_override": "Simon Schropp & Co. (Berlin)"
+		},
+		{
+			"seq": 7,
+			"stem": "A. P. H. Nordmann - Carte du ci-dévant Royaume de Pologne overview index sheet Vienna Artaria 1830 50 MP (Polona ZZK 25 250)",
+			"description_en": "Overview index sheet (Tableau général) of A. P. H. Nordmann's multi-sheet Carte du ci-dévant Royaume de Pologne dans son état actuel, compiled after Gilly, Liesganig, Mayer von Heldensfeld, Schrötter, Suchtelen, and Textor, published in Vienna by Artaria & Comp. in 1830. National Library of Poland (ZZK 25 250), 50.0 MP full-resolution scan.",
+			"categories": [
+				"1830 maps",
+				"Old maps of the Polish-Lithuanian Commonwealth",
+				"Maps by Artaria & Co."
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1830",
+			"author_override": "A. P. H. Nordmann (active 1813–1830); pub. Artaria & Comp. (Vienna)"
+		},
+		{
+			"seq": 9,
+			"stem": "Leonard Chodźko and Antoni Marcinkiewicz - Carte générale des états de la République Polonaise Paris ca 1850 51 MP (Polona ZZK 7 337)",
+			"description_en": "Hand-outlined map Carte générale des états de la République Polonaise pour servir à l'intelligence du commencement du XVIIIe siècle (Polish–Lithuanian Commonwealth at the start of the 18th century), compiled by Leonard Chodźko (1800–1871) and engraved by Antoni Marcinkiewicz (1797–1871) in Paris around 1850. National Library of Poland (ZZK 7 337), 50.9 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of the Polish-Lithuanian Commonwealth",
+				"Leonard Chodźko"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "Leonard Chodźko (1800–1871), engraved by Antoni Marcinkiewicz (1797–1871)"
+		},
+		{
+			"seq": 10,
+			"stem": "Karte der europäischen Türkei und des Gebiets des Schwarzen Meeres - Graz Kaiser ca 1860 158 MP (Polona ZZK 9 319)",
+			"description_en": "Karte der europäischen Türkei und des Gebiets des Schwarzen Meeres (Map of European Turkey, the Balkans, the Black Sea, and western Asia Minor), drawn by Theodor Schneider after Josef von Scheda (1815–1888) and published in Graz by Josef Franz Kaiser (1786–1859) around 1860. National Library of Poland (ZZK 9 319), 158.3 MP full-resolution scan.",
+			"categories": [
+				"1860s maps",
+				"Old maps of the Ottoman Empire",
+				"Old maps of the Black Sea"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1860",
+			"author_override": "Theodor Schneider after Josef von Scheda (1815–1888); pub. Josef Franz Kaiser (1786–1859)"
+		},
+		{
+			"seq": 11,
+			"stem": "Antoni Oleszczyński - Portrait of Stanisław Brzozowski steel engraving 1860 35 MP (Polona G.67586-I)",
+			"description_en": "Portrait engraving of Polish nobleman Stanisław Brzozowski (son of Zenon Brzozowski and Eliza née Zamoyska), engraved by Antoni Oleszczyński (1794–1879) in 1860. National Library of Poland (G.67586/I), 34.6 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1860"
+		},
+		{
+			"seq": 14,
+			"stem": "Seweryn Oleszczyński - Portrait of Major Jan Nepomucen Wielhorski in uniform lithograph 1832 72 MP (Polona G.10638-III)",
+			"description_en": "Lithographed half-length portrait of Polish Army Major Jan Nepomucen Count Wielhorski in uniform, drawn by Seweryn Oleszczyński (1801–1876) in 1832. National Library of Poland (G.10638/III), 72.2 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"19th-century portrait lithographs",
+				"Military uniforms of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832"
+		},
+		{
+			"seq": 15,
+			"stem": "Seweryn Oleszczyński - Portrait of Count Jan Nepomucen Wielhorski in cloak lithograph 1831 73 MP (Polona G.10637-III)",
+			"description_en": "Lithographed portrait of Polish officer Jan Nepomucen Count Wielhorski wearing a military cloak and decorations, drawn by Seweryn Oleszczyński (1801–1876) in 1831. National Library of Poland (G.10637/III), 73.4 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"19th-century portrait lithographs",
+				"November Uprising"
+			],
+			"use_artwork_template": true,
+			"date_override": "1831"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczyński - Portrait of Józef Kimbar deputy of Upytė engraving Paris 1825 11 MP (Polona G.14004)",
+			"description_en": "Engraved portrait of Józef Kimbar (ca. 1750–1800), deputy of Upytė County (Grand Duchy of Lithuania) at the Grodno Sejm of 1793, engraved by Antoni Oleszczyński (1794–1879) in Paris in 1825. National Library of Poland (G.14004/AFG.III-1), 11.0 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"19th-century portrait prints",
+				"Grand Duchy of Lithuania"
+			],
+			"use_artwork_template": true,
+			"date_override": "1825"
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczyński after Adolf Czapski - Kowno dzisiejsza stolica Żmudzi (View of Kaunas) engraving ca 1850 16 MP (Polona G.891)",
+			"description_en": "Scenic panoramic engraving Kowno dzisiejsza stolica Żmudzi (View of Kaunas at the confluence of the Nemunas and Neris rivers), engraved by Antoni Oleszczyński (1794–1879) after Adolf Czapski (d. 1883) around 1850. National Library of Poland (G.891), 15.5 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"19th-century prints",
+				"Kaunas"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczyński after David d Angers - Medallion profile of Adam Mickiewicz engraving Paris 1833-1834 20 MP (Polona G.6542-I)",
+			"description_en": "Engraved profile portrait of poet Adam Mickiewicz (1798–1855) after the bronze medallion by Pierre-Jean David d'Angers (1788–1856), engraved by Antoni Oleszczyński (1794–1879) and printed in Paris by Beillet in 1833–1834. National Library of Poland (G.6542/I), 20.1 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Portraits of Adam Mickiewicz",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833–1834"
+		},
+		{
+			"seq": 19,
+			"stem": "Carl Czerny - Exercices Journaliers Op. 337 Moscow Jurgenson ca 1880 title page (Polona Mus.III.96.725)",
+			"description_en": "Title page of Carl Czerny's (1791–1857) Exercices Journaliers pour le piano, Op. 337 (40 Daily Studies), published in Moscow by P. Jurgenson around 1880. National Library of Poland (Mus.III.96.725), 19.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Czerny",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 20,
+			"stem": "Carl Czerny - Die Schule des Virtuosen Op. 365 Book 2 Vienna Haslinger 1836 title page (Polona Mus.III.75.736-2)",
+			"description_en": "Calligraphic engraved title page of Carl Czerny's (1791–1857) Die Schule des Virtuosen, Op. 365, Book 2 (2te Lieferung), published in Vienna by Tobias Haslinger in 1836. National Library of Poland (Mus.III.75.736/2 Cim.), 13.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Czerny",
+				"1830s music"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 21,
+			"stem": "Carl Czerny - Trois Rondeaux Mignons Op. 231 No. 3 Dresden ca 1850 title page (Polona Mus.III.96.187)",
+			"description_en": "Engraved title page of Carl Czerny's (1791–1857) Trois Rondeaux Mignons faciles et brillants, Op. 231, No. 3, published in Dresden by G. Paul around 1850. National Library of Poland (Mus.III.96.187), 24.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Czerny",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 22,
+			"stem": "Józef Wieniawski - Souvenir de Lublin Op. 12 Offenbach André ca 1880 title page (Polona Mus.III.164.414)",
+			"description_en": "Title page of Józef Wieniawski's (1837–1912) Souvenir de Lublin, romance variée pour piano, Op. 12, published in Offenbach am Main by Johann André around 1880. National Library of Poland (Mus.III.164.414), 23.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Franz Liszt - Sposalizio (Années de pèlerinage Italie No. 1) Mainz Schott 1858 illustrated title page (Polona Mus.III.96.553)",
+			"description_en": "Illustrated title page reproducing Raphael's Marriage of the Virgin (Lo Sposalizio) for the first edition of Franz Liszt's (1811–1886) Sposalizio from Années de pèlerinage, Deuxième année: Italie (S. 161, No. 1), published in Mainz by B. Schott's Söhne in 1858. National Library of Poland (Mus.III.96.553), 14.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Franz Liszt",
+				"1850s music"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 24,
+			"stem": "Józef Wieniawski - Pieśń jesienna Op. 17 No. 2 Echo Muzyczne i Teatralne Warsaw 1884 decorative cover (Polona Mus.III.85.575)",
+			"description_en": "Decorative chromolithographed musical supplement cover of Echo Muzyczne i Teatralne featuring Józef Wieniawski's (1837–1912) Pieśń jesienna, Op. 17 No. 2 (and listing Ignacy Jan Paderewski's Album Tatrzańskie, Op. 12), printed in Warsaw in 1884. National Library of Poland (Mus.III.85.575), 34.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1880s music"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 25,
+			"stem": "Franz Liszt - Rhapsodie hongroise No. 2 dedicated to Count László Teleki Leipzig Senff ca 1880 title page (Polona Mus.III.93.558)",
+			"description_en": "Title page of Franz Liszt's (1811–1886) Hungarian Rhapsody No. 2 (Rhapsodie hongroise No. 2), dedicated to Count László Teleki (1811–1861) and edited by Franz Bendel (1833–1874), published in Leipzig by Bartholf Senff around 1880. National Library of Poland (Mus.III.93.558), 23.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Hungarian Rhapsody No. 2 (Liszt)",
+				"Sheet music of Franz Liszt",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
