@@ -1,0 +1,284 @@
+{
+	"batch": 230,
+	"summary_title": "Add Polona Batch 230 manifest and receipts",
+	"summary_body": "Adds 23 curated full-resolution public-domain scans from Polona.pl (with COM:OVERCAT parent-category pruning): six landmark 1492-1531 incunabula & Krakow Renaissance prints (ca. 1492 Leipzig Jakub z Paradyza De arte bene vivendi — zero-image embed target for pl:Jakub z Paradyża, 1493 Nuremberg Albertus Magnus De natura animae, 1504 Krakow Kasper Hochfeder Jan Vitreatoris z Trzemesni Opusculum de arte memorativa, 1518 Krakow Hieronim Wietor Ioannes de Nova Domo, 1522 Krakow Florian Ungler Jakob Locher Iudicium Paridis full-page woodcut, 1531 Krakow Jan Cervus z Tucholi Farrago), eight 8-170 MP maps (170 MP 1787 Vienna Schraembl Crimea, 156 MP 1800 Berlin Sotzmann Prussia, 165 MP 1855 Breslau Diocese of Breslau, 149 MP 1844 Berlin Kutscheit 15th-c. Slavic lands, 145 MP 1818 Dresden Johann Georg Lehmann Tharandt hachure map, 123 MP 1859 Velikie Obirki forest plan, 86 MP 1808 Frankfurt German postal map, 1844 Russian Battle of Friedland 1807 plan), two Baroque/Polish drawings & portraits (Bartolomeo Carlo Rastrelli tomb design & 16 MP ca. 1838 Seweryn Oleszczynski General Franciszek Kosecki), and seven 1828-1870 scores (Offenbach/Josef Strauss, Henri Herz, Sigismund Thalberg, Offenbach Polish Orfeusz w piekle, F. A. Kummer/Schubert, Mozart Titus).",
+	"creator_death_years": {
+		"Cervus, Jan (około 1500-około 1557)": 1557,
+		"Locher, Jakob (1471-1528)": 1528,
+		"Albert Wielki (św. ; 1193?-1280) Autor": 1280,
+		"Jakub z Paradyża (około 1380-1464)": 1464,
+		"Ioannes de Nova Domo (?-1418)": 1418,
+		"Jan Vitreatoris z Trzemeśni (ca 1450-1515)": 1515,
+		"Sotzmann, Daniel Friedrich (1754-1840) Autor": 1840,
+		"Kutscheit, Johann Valerius. Autor": 1850,
+		"Lehmann, Johann Georg (1765-1811)": 1811,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Herz, Henri (1803-1888)": 1888,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Kummer, Friedrich August (1797-1879)": 1879,
+		"Mozart, Wolfgang Amadeus (1756-1791). Kompozytor": 1791
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan Cervus z Tucholi - Farrago actionum civilium Iuris Magdeburgensis woodcut title page (Krakow 1531, Polona BJ St.Dr.Cim.18)",
+			"description_en": "1531 Kraków 12.4-megapixel Renaissance woodcut-bordered title page of \"Farrago actionum civilium Iuris Magdeburgensis\" (Magdeburg Law handbook for the Kingdom of Poland) by Polish jurist Jan Cervus z Tucholi (ca. 1500-ca. 1557); Jagiellonian Library, Kraków.",
+			"categories": [
+				"1531 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1531"
+		},
+		{
+			"seq": 2,
+			"stem": "Jakob Locher - Iudicium Paridis de pomo aureo full-page woodcut title page (Krakow Florian Ungler 1522, Polona BJ St.Dr.Cim.4831)",
+			"description_en": "1522 Kraków 18.9-megapixel Renaissance title page featuring a full-page woodcut of the Judgement of Paris from humanist dramatist Jakob Locher's (1471-1528) \"Iudicium Paridis de pomo aureo\", printed in Kraków by Florian Ungler (edited by Stanisław z Łowicza); Jagiellonian Library, Kraków.",
+			"categories": [
+				"Jakob Locher",
+				"Judgement of Paris",
+				"1522 books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1522"
+		},
+		{
+			"seq": 3,
+			"stem": "Albertus Magnus - De natura et immortalitate animae incunabulum title page (Nuremberg Caspar Hochfeder 1493, Polona SD Inc.Qu.63)",
+			"description_en": "27 June 1493 Nuremberg incunabulum title page of Saint Albertus Magnus's (ca. 1193-1280) \"De natura et immortalitate animae, cum commento\", printed by Caspar Hochfeder; National Library of Poland.",
+			"categories": [
+				"Albertus Magnus",
+				"1493 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1493-06-27"
+		},
+		{
+			"seq": 4,
+			"stem": "Jakub z Paradyza - De arte bene vivendi et bene moriendi rubricated incunabulum opening leaf (Leipzig Gregor Bottiger ca. 1492, Polona BJ St.Dr.Inc.34)",
+			"description_en": "Ca. 1492 Leipzig 23.7-megapixel rubricated gothic incunabulum opening leaf of Polish Carthusian theologian Jakub z Paradyża's (Jacobus de Paradiso, ca. 1380-1464) treatise \"De arte bene vivendi et bene moriendi\", printed by Gregor Böttiger; Jagiellonian Library, Kraków.",
+			"categories": [
+				"1492 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1492"
+		},
+		{
+			"seq": 5,
+			"stem": "Ioannes de Nova Domo - Libellus de constitutionibus humani corporis title page (Krakow Hieronim Wietor 1518, Polona SD XVI.Qu.6466)",
+			"description_en": "15 July 1518 Kraków 19.1-megapixel Renaissance title page of \"Libellus de constitutionibus humani corporis, quas complexiones dicunt\" by Ioannes de Nova Domo (d. 1418), edited by Rudolf Agricola Junior and printed by Hieronim Wietor; National Library of Poland.",
+			"categories": [
+				"1518 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1518-07-15"
+		},
+		{
+			"seq": 6,
+			"stem": "Jan Vitreatoris z Trzemesni - Opusculum de arte memorativa woodcut title page (Krakow Kasper Hochfeder 1504, Polona SD XVI.Qu.887)",
+			"description_en": "13 September 1504 Kraków 10.1-megapixel Renaissance title page of the art-of-memory treatise \"Opusculum de arte memorativa longe utilissimum\" by Polish scholar Jan Vitreatoris z Trzemeśni (ca. 1450-1515), printed by Kasper Hochfeder; National Library of Poland.",
+			"categories": [
+				"1504 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1504-09-13"
+		},
+		{
+			"seq": 7,
+			"stem": "Franz Anton Schraembl - Karte Tauriens oder der Halbinsel Krim 170 MP map (Vienna 1787, Polona ZZK 1 705)",
+			"description_en": "1787 Vienna 170.0-megapixel hand-colored engraved map of the Crimean Peninsula and Western Nogai Steppe (\"Karte Tauriens oder der Halbinsel Krim und der Westlichen Nogayischen Tatarei\") compiled by Johann F. Schmid and published by Franz Anton Schraembl (1751-1803); National Library of Poland.",
+			"categories": [
+				"Old maps of Crimea",
+				"1787 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1787",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 8,
+			"stem": "Daniel Friedrich Sotzmann - General Karte von Ost- West- Sud- und Neu-Ostpreussen 156 MP map (Berlin Simon Schropp 1800, Polona ZZK 13 487)",
+			"description_en": "1800 Berlin 156.1-megapixel hand-colored engraved map of East, West, South, and New East Prussia according to the 1797 border treaty (\"General Karte von Ost-, West-, Süd- und Neu-Ostpreussen\") by Daniel Friedrich Sotzmann (1754-1840), engraved by Carl Jäck, published by Simon Schropp; National Library of Poland.",
+			"categories": [
+				"Daniel Friedrich Sotzmann",
+				"Old maps of Prussia",
+				"1800 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1800"
+		},
+		{
+			"seq": 9,
+			"stem": "Johann Valerius Kutscheit - Karte der Slavischen Lander nach der Mitte des XV. Jahrhunderts 149 MP map (Berlin 1844, Polona ZZK 1 691 A)",
+			"description_en": "1844 Berlin 148.5-megapixel hand-colored historical map of the Slavic lands in the mid-15th century (\"Karte der Slavischen Länder nach der Mitte des XV-ten Jahrhunderts\") by Johann Valerius Kutscheit (d. 1850), lithographed by Hermann Delius and published by T. Trautwein; National Library of Poland.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Central Europe",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 10,
+			"stem": "R. Flender and Heinrich Forster - Karte der Stadt und des Bisthums Breslau 165 MP ecclesiastical map (Breslau 1855, Polona ZZK 18 251)",
+			"description_en": "1855 Breslau (Wrocław) 165.0-megapixel hand-colored ecclesiastical map of the City and Diocese of Breslau with inset city plan (\"Karte der Stadt und des Bisthums Breslau sowie des annektirten Delegaturbezirks\"), drawn by R. Flender for Prince-Bishop Heinrich Förster (1799-1881); National Library of Poland.",
+			"categories": [
+				"Old maps of Silesia",
+				"1855 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1855",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 11,
+			"stem": "Plan lesu v urochishche Velikie Obirki 123 MP manuscript forest map (1859, Polona ZZK 1 995)",
+			"description_en": "1859 122.6-megapixel hand-colored Russian-language manuscript forestry survey plan of the Velikie Obirki woodland tract (\"Plan lesu v urochishche Velikie Obirki\"); National Library of Poland.",
+			"categories": [
+				"1859 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1859",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 12,
+			"stem": "Johann Georg Lehmann - Plan von Tharand und der Umgegend 145 MP hachure relief map (Dresden 1818, Polona ZZK 3 202)",
+			"description_en": "1818 Dresden 145.2-megapixel classic slope-hachure relief map of Tharandt and surrounding valleys in Saxony (\"Plan von Tharand und der Umgegend\") by topographic pioneer Johann Georg Lehmann (1765-1811), engraved by Justus Bach; National Library of Poland.",
+			"categories": [
+				"Tharandt",
+				"Old maps of Saxony",
+				"1818 maps",
+				"National Library of Poland"
+			],
+			"date_override": "1818"
+		},
+		{
+			"seq": 13,
+			"stem": "Plan srazheniya pri Fridlande 14 iyulya 1807 Battle of Friedland military map (Saint Petersburg 1844, Polona WBP Lublin 84-II)",
+			"description_en": "1844 Saint Petersburg Russian military historical battle plan of the Battle of Friedland on 14 June 1807 (\"Plan srazheniya pri Fridlande\"); Hieronim Łopaciński Regional Public Library in Lublin.",
+			"categories": [
+				"Battle of Friedland",
+				"1844 maps"
+			],
+			"date_override": "1844",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 14,
+			"stem": "Friedrich Wilmans - Postcurs von Deutschland Carte des postes de l'Allemagne 86 MP map (Frankfurt am Main 1808, Polona ZZK 19 343)",
+			"description_en": "1808 Frankfurt am Main 85.6-megapixel bilingual German-French postal route map of Germany and neighboring countries (\"Postcurs von Deutschland und einigen angränzenden Ländern\"), published by Friedrich Wilmans; National Library of Poland.",
+			"categories": [
+				"1808 maps of Germany",
+				"National Library of Poland"
+			],
+			"date_override": "1808",
+			"allow_anonymous_override": true
+		},
+		{
+			"seq": 21,
+			"stem": "Bartolomeo Carlo Rastrelli - Baroque sarcophagus tomb design with portrait bust drawing (1703-1715, Polona R.5510)",
+			"description_en": "1703-1715 Baroque sculptural design drawing showing a nobleman's bust atop a sarcophagus flanked by mourning allegorical figures, by Bartolomeo Carlo Rastrelli (1675-1744); National Library of Poland.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"National Library of Poland"
+			],
+			"date_override": "1703-1715"
+		},
+		{
+			"seq": 22,
+			"stem": "Seweryn Oleszczynski - Portrait of General Franciszek Kosecki 16 MP lithograph (Warsaw ca. 1838, Polona G.33793)",
+			"description_en": "Ca. 1838 Warsaw 16.1-megapixel lithograph portrait of General Franciszek Ksawery Kossecki (1778-1857), Director of the Justice Commission of Congress Poland, by Seweryn Oleszczyński (1801-1876); National Library of Poland.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"1830s lithographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1838"
+		},
+		{
+			"seq": 27,
+			"stem": "Jacques Offenbach arranged by Josef Strauss - La Vie parisienne Quadrille sheet music (Warsaw J. Kaufmann 1870, Polona Mus.III.106.331)",
+			"description_en": "1870 Warsaw 12.7-megapixel engraved first page of Josef Strauss's (1827-1870) piano quadrille on themes from Jacques Offenbach's operetta \"La Vie parisienne\", published by Joseph Kaufmann; National Library of Poland.",
+			"categories": [
+				"Jacques Offenbach",
+				"Josef Strauss",
+				"Sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1870-03-12"
+		},
+		{
+			"seq": 28,
+			"stem": "Henri Herz after Francois-Adrien Boieldieu - Variations brillantes sur La Dame blanche title page (Vienna M. J. Leidesdorf 1828, Polona Mus.III.99.424)",
+			"description_en": "1828 Vienna 12.3-megapixel engraved sheet music title page of \"Variations brillantes pour le piano-forte sur l'air favori de La Dame blanche de Boieldieu: Viens gentille dame\" by Henri Herz (1803-1888), published by M. J. Leidesdorf; National Library of Poland.",
+			"categories": [
+				"La Dame blanche",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 29,
+			"stem": "Sigismund Thalberg - Les Capricieuses valses pour le piano Op. 64 title page (Leipzig Breitkopf and Hartel 1846, Polona Mus.III.80.139)",
+			"description_en": "1846 Leipzig 12.2-megapixel engraved sheet music title page of \"Les Capricieuses: valses pour le piano\", Op. 64, by Sigismund Thalberg (1812-1871), published by Breitkopf & Härtel; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 30,
+			"stem": "Sigismund Thalberg - Romance variee pour le piano title page (Mainz Schott ca. 1850, Polona Mus.III.106.723)",
+			"description_en": "Ca. 1850 Mainz 21.7-megapixel engraved sheet music title page of \"Romance variée pour le piano\" by Sigismund Thalberg (1812-1871), published by Les fils de B. Schott; National Library of Poland.",
+			"categories": [
+				"Sigismund Thalberg",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 31,
+			"stem": "Jacques Offenbach - Najpiekniejsze spiewy z opery Orfeusz w piekle illustrated title page (Warsaw J. Kaufmann 1861, Polona Mus.III.112.598-6 Cim)",
+			"description_en": "1861 Warsaw 21.8-megapixel illustrated lithographed Polish vocal-score title page of \"Najpiękniejsze śpiewy z opery J. Offenbacha Orfeusz w piekle\" (Orpheus in the Underworld), published by J. Kaufmann i Spółka; National Library of Poland.",
+			"categories": [
+				"Orphée aux Enfers",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 32,
+			"stem": "Friedrich August Kummer after Franz Schubert - Transcriptionen beliebter Lieder Op. 117b title page (Hamburg A. Cranz 1860-1867, Polona Mus.III.98.117)",
+			"description_en": "1860-1867 Hamburg 12.4-megapixel ornamental sheet music title page of \"Transcriptionen beliebter Lieder von Franz Schubert für Violoncello und Piano-Forte\", Op. 117b, by German cellist Friedrich August Kummer (1797-1879), published by Aug. Cranz; National Library of Poland.",
+			"categories": [
+				"Franz Schubert",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 33,
+			"stem": "Wolfgang Amadeus Mozart arranged by Franz Louis Schubert - Titus der Grossmuthige La clemenza di Tito title page (Leipzig ca. 1850, Polona Mus.II.21.704)",
+			"description_en": "Ca. 1850 Leipzig 17.0-megapixel oblong engraved title page of Wolfgang Amadeus Mozart's opera \"Titus der Grossmüthige (La clemenza di Tito)\" arranged for piano four hands by Franz Louis Schubert (1804-1868), published by Friedlein & Hirsch; National Library of Poland.",
+			"categories": [
+				"La clemenza di Tito (Mozart)",
+				"Title pages of sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		}
+	]
+}
