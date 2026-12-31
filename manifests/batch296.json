@@ -1,0 +1,243 @@
+{
+	"batch": 296,
+	"description": "Polona Batch 296 (151 MP Germanic Confederation, 131 MP Saganer Kreis, 77 MP Ost-Galizien, 66 MP Rastrelli Winter Palace parquet, Dietrich Gwagnin, Mieczkowski, Chopin)",
+	"creator_death_years": {
+		"Bodenehr, Gabriel (1664-1758) Autor Wydawca": 1758,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "John Hugh Johnson - States of the Germanic Confederation Edinburgh Fullarton 1854-1862 151 MP (Polona ZZK 22 975)",
+			"description_en": "Hand-colored steel-engraved map States of the Germanic Confederation by British cartographer John Hugh Johnson (active 1854–1862), published in Edinburgh and London by A. Fullarton & Co. in 1854–1862. National Library of Poland (ZZK 22 975), 151.3 MP full-resolution scan.",
+			"categories": [
+				"1850s maps",
+				"Old maps of German Confederation"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1854–1862",
+			"author_override": "John Hugh Johnson (fl. 1854–1862), published by A. Fullarton & Co."
+		},
+		{
+			"seq": 2,
+			"stem": "J. B. R. Wiesner - Saganer Kreis Żagań County map Breslau Leuckart 1825-1835 131 MP (Polona ZZK 15 150)",
+			"description_en": "Hand-outlined copperplate administrative map Saganer Kreis (Żagań County, Lower Silesia) drawn by J. B. R. Wiesner and published in Breslau (Wrocław) by F. E. C. Leuckart in 1825–1835. National Library of Poland (ZZK 15 150), 131.2 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of Silesia",
+				"Żagań"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1825–1835",
+			"author_override": "J. B. R. Wiesner, published by F. E. C. Leuckart (Breslau, 1825–1835)"
+		},
+		{
+			"seq": 3,
+			"stem": "Gabriel Bodenehr - Elbingen Elbląg fortress plan Augsburg 1720-1740 34 MP (Polona ZZK 53 899 A)",
+			"description_en": "Copperplate fortified town plan Elbingen (Elbląg) with legend and historical text by Gabriel Bodenehr (1664–1758), published in Augsburg in 1720–1740. National Library of Poland (ZZK 53 899 A), 34.1 MP full-resolution scan.",
+			"categories": [
+				"1730s maps",
+				"Old maps of Poland",
+				"Elbląg",
+				"Gabriel Bodenehr"
+			],
+			"date_override": "1720–1740"
+		},
+		{
+			"seq": 4,
+			"stem": "Conrad Malte-Brun - Grand Duché de Varsovie et Prusse Paris 1812 (Polona ZZK 14 673)",
+			"description_en": "Hand-outlined copperplate map G.d Duché de Varsovie : Prusse by Conrad Malte-Brun (1775–1826), engraved by Jean-Baptiste-Marie Chamouin and published in Paris by F. Buisson in 1812. National Library of Poland (ZZK 14 673), 18.6 MP full-resolution scan.",
+			"categories": [
+				"1812 maps",
+				"Old maps of the Duchy of Warsaw",
+				"Old maps of Prussia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1812",
+			"author_override": "Conrad Malte-Brun (1775–1826), engraved by Jean-Baptiste-Marie Chamouin (Paris, 1812)"
+		},
+		{
+			"seq": 6,
+			"stem": "Joseph Liesganig and Kindermann - Ost-Galizien Sheet 3 Lemberg Tarnopol Stryj Sambor Vienna 1803 77 MP (Polona 51-II-c)",
+			"description_en": "Copperplate regional map Ost-Galizien, Drittes Blatt covering the Lemberg (Lviv), Złoczów, Tarnopol, Brzeżany, Stryj, and Sambor districts, compiled after Joseph Liesganig (1719–1799) by Joseph Karl Kindermann (1744–1801) and Karl Joseph Kipferling, published in Vienna by the Kunst- und Industrie-Comptoir in 1803. Hieronim Łopaciński Public Library in Lublin (51/II-c), 76.5 MP full-resolution scan.",
+			"categories": [
+				"1803 maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1803",
+			"author_override": "Joseph Liesganig (1719–1799), Joseph Karl Kindermann (1744–1801), and Karl Joseph Kipferling (Vienna, 1803)"
+		},
+		{
+			"seq": 9,
+			"stem": "Fryderyk Krzysztof Dietrich - Portrait of chronicler Alessandro Guagnini Alexander Gwagnin engraving 1837 (Polona G.168-Sz.)",
+			"description_en": "Stipple and line portrait engraving of Italian-Polish chronicler Alessandro Guagnini (Alexander Gwagnin, 1534–1614), engraved by Fryderyk Krzysztof Dietrich (1779–1847) in 1837. National Library of Poland (G.168/Sz.), 16.6 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Alessandro Guagnini",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1837"
+		},
+		{
+			"seq": 15,
+			"stem": "Bartolomeo Francesco Rastrelli - Winter Palace Empress Elizabeth apartment inlaid parquet floor design pre-1762 66 MP (Polona R.5392)",
+			"description_en": "Original watercolor architectural interior design showing an ornate Baroque inlaid parquet floor pattern for the private apartments of Empress Elizabeth Petrovna in the Fourth Winter Palace in Saint Petersburg, drawn by Bartolomeo Francesco Rastrelli (ca. 1700–1771) before 1762. National Library of Poland (R.5392), 66.0 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"18th-century architectural drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1762"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Mieczkowski - Portrait of nun Teofila Kazimiera Mikułowska Paris Warsaw 1881 (Polona F.88366)",
+			"description_en": "Albumen carte-de-visite portrait of Polish nun Kazimiera Mikułowska (religious name Teofila, 1804–1881), photographed by Jan Mieczkowski (1830–1889) (J. Mieczkowski Paris / Varsovie studio imprint on recto and verso). National Library of Poland (F.88366), 1.2 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1881 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1881"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Mieczkowski - Portrait of Białobruska née Arnold Warsaw ca 1875 (Polona F.114057)",
+			"description_en": "Albumen carte-de-visite portrait of Madame Białobruska née Arnold, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1875 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.114057), 5.5 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Portrait of Count Andrzej Artur Zamoyski Warsaw ca 1861 (Polona F.13721)",
+			"description_en": "Albumen carte-de-visite portrait of Polish statesman and agrarian reformer Count Andrzej Artur Zamoyski (1800–1874), photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1861 (Zakład Fotograficzny Jana Mieczkowskiego w Warszawie studio imprint on recto and verso). National Library of Poland (F.13721), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Portrait of an unidentified woman from the Kutyłowski family circle Warsaw 1888 (Polona F.43704)",
+			"description_en": "Albumen carte-de-visite oval portrait of an unidentified woman from the Kutyłowski family circle, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1888 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.43704), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1888 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of Warsaw ballet dancer Urania Eifler Warsaw ca 1869 (Polona F.545)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Warsaw ballet dancer Urania Eifler, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1869 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.545), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1869"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Portrait of Wanda Czechowska-Miller Warsaw ca 1875 (Polona F.512)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Wanda Czechowska-Miller, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1875 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.512), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Frédéric Chopin - Piano Concerto No. 1 Op. 11 Leipzig Fr. Kistner 1841-1857 title page (Polona Mus.III.162.169 Cim.)",
+			"description_en": "Early engraved title page of Frédéric Chopin's (1810–1849) Piano Concerto No. 1 in E minor, Op. 11 (dedicated to Friedrich Kalkbrenner), published in Leipzig by Fr. Kistner in 1841–1857. National Library of Poland (Mus.III.162.169 Cim.), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music"
+			],
+			"date_override": "1841–1857"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin - Trois Mazourkas Op. 59 Berlin J. Friedländer ca 1860 title page (Polona Mus.III.69.279 Cim)",
+			"description_en": "Engraved title page of Frédéric Chopin's (1810–1849) Trois Mazourkas pour le piano, Op. 59, published in Berlin by J. Friedländer around 1860. National Library of Poland (Mus.III.69.279 Cim), 12.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin - Marche funèbre from Sonata Op. 35 Leipzig Breitkopf and Härtel ca 1880 title page (Polona Mus.III.146.168)",
+			"description_en": "Yellow Breitkopf & Härtel series title page for Frédéric Chopin's (1810–1849) Marche funèbre from Piano Sonata No. 2, Op. 35, published in Leipzig around 1880. National Library of Poland (Mus.III.146.168), 9.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Frédéric Chopin - Nocturnes Copenhagen Wilhelm Hansen 1876 title page (Polona Mus.II.26.010)",
+			"description_en": "Ornamental title page of Frédéric Chopin's (1810–1849) Nocturnes pour le Piano (Edition nouvelle), published in Copenhagen by Wilhelm Hansen in 1876. National Library of Poland (Mus.II.26.010), 7.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 28,
+			"stem": "Frédéric Chopin arr. Pauline Viardot - Aime-moi Kochaj mnie Warsaw Gebethner and Wolff ca 1870 title page (Polona Mus.III.106.799)",
+			"description_en": "Ornamental vocal-arrangement title page of 6 Mazourkes de Frédéric Chopin (Aime-moi / Kochaj mnie), arranged for voice by Pauline Viardot (1821–1910) with French lyrics by Louis Pomey (1835–1901) and Polish translation by Jan Chęciński (1826–1874), published in Warsaw by Gebethner & Wolff around 1870. National Library of Poland (Mus.III.106.799), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"Pauline Viardot",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Frédéric Chopin ed. Louis Köhler - Introduction et Polonaise brillante Op. 3 Braunschweig Litolff ca 1870 title page 27 MP (Polona Mus.III.118.980)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) Introduction et Polonaise brillante, Op. 3, edited by Louis Köhler (1820–1886) and published in Braunschweig by Henry Litolff's Verlag around 1870. National Library of Poland (Mus.III.118.980), 26.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Frédéric Chopin ed. Louis Köhler - Là ci darem la mano Op. 2 Braunschweig Litolff ca 1885 score (Polona BJ Muz. 10469 III 1)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Variations on \"Là ci darem la mano\", Op. 2, edited by Louis Köhler (1820–1886) and published by Henry Litolff's Verlag around 1885. Jagiellonian Library (BJ Muz. 10469 III 1), 11.3 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1885"
+		}
+	]
+}
