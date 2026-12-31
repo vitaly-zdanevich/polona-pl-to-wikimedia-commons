@@ -97,3 +97,14 @@ def test_rejects_disambiguation_pages() -> None:
 	ok, reason = guard.evaluate_page_zero_images(pg)
 	assert ok is False
 	assert reason == 'disambiguation'
+
+
+def test_accepts_ruwiki_interwiki_gear_icon_ui_chrome() -> None:
+	'''Ruwiki authority-control interwiki gear icon SVG is pure UI chrome, not an article image.'''
+	pg = _page(
+		'== Биография ==\nТекст статьи.\n{{ВС}}',
+		images=['Файл:Wikipedia interwiki section gear icon.svg'],
+	)
+	ok, reason = guard.evaluate_page_zero_images(pg)
+	assert ok is True
+	assert reason == 'zero_images'

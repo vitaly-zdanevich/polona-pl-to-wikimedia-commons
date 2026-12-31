@@ -30,7 +30,7 @@ INFOBOX_IMAGE_RE = re.compile(
 # Pure UI / maintenance / sister-project / portal / stub template icons that do not illustrate an article.
 NON_CONTENT_ICON_RE = re.compile(
 	r'(?:'
-	r'Commons-logo|Wikisource-logo|Wikidata-logo|Wikiquote-logo|Wiktionary|Wikibooks|Wikinews|Wikivoyage|Wikipedia-logo|'
+	r'Commons-logo|Wikisource-logo|Wikidata-logo|Wikiquote-logo|Wiktionary|Wikibooks|Wikinews|Wikivoyage|Wikipedia-logo|Wikipedia_interwiki|'
 	r'Question_book|Ambox|Edit-clear|Symbol_|Nuvola_|Crystal_|Gnome-|Fairytale_|Blue_pencil|Lock-|Padlock|'
 	r'Speaker_Icon|Sound-icon|Loudspeaker|Gtk-|OOjs_|Information_icon|Merge-|Disambig|P_vip|Qsicon|Folder_|Icon_|'
 	r'Red_pog|Cscr-featured|Searchtool|Increase|Decrease|Steady|Stub|Portal|Broom_icon|Wiki_letter_w|'
