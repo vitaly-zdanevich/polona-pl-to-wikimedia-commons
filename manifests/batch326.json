@@ -1,0 +1,297 @@
+{
+	"batch": 326,
+	"description": "Polona Batch 326 (1482 Basel Amerbach rubricated Latin Bible & 1487 Michael de Hungaria incunabula, 57 MP 1657 Cornelius a Lapide, 190 MP 1828 & 175 MP 1829 Warsaw maps of Poland, 192 MP 1761 Bartolozzi/Zocchi Novembre, 78 MP pre-1664 Stefano Della Bella Appennino Colossus, 145 MP Rastrelli Palais de Pierre le Grand, Ninci Colosseum / three 1860 Cuccioni Rome stereoviews / Alinari Cellini Perseus & Piazza San Marco photographs, 31 MP Oginski portrait Douze Polonaises & Hugo Bussmeyer/Prudent/Liszt/Beethoven/Parish Alvars scores)",
+	"creator_death_years": {
+		"Lapide, Cornelius Cornelii a (1567-1637)": 1637,
+		"Bartolozzi, Francesco (1727-1815)": 1815,
+		"Smokowski, Wincenty (1797-1876)": 1876,
+		"Della Bella, Stefano (1610-1664). Rytownik": 1664,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Dietrich, Adolf Fryderyk (1817-1860)": 1860,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Ninci, Giuseppe (1823-1890)": 1890,
+		"Cuccioni, Tommaso (1790-1864)": 1864,
+		"Prudent, Emile (1817-1863) Kompozytor": 1863,
+		"Bussmeyer, Hugo (1842-?)": 1912,
+		"Ogiński, Michał Kleofas (1765-1833). Kompozytor": 1833,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Liszt, Ferenc (1811-1886) Kompozytor": 1886,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Parish-Alvars, Elias (1808-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Michael de Hungaria - Sermones praedicabiles per totum annum incunabulum title page Strasbourg 1487 (Polona Inc.20.II adl.)",
+			"description_en": "Incunabulum title page with Franciscan library ex-libris bookplate of Michael de Hungaria's Sermones praedicabiles per totum annum, printed in Strasbourg by Georg Husner on 24 March 1487. Franciscan Library (Inc.20.II adl.), 29.7 MP scan.",
+			"categories": [
+				"1487 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1487-03-24",
+			"author_override": "Michael de Hungaria (15th-century Franciscan preacher)"
+		},
+		{
+			"seq": 2,
+			"stem": "Cornelius a Lapide - Commentarii in Ecclesiasten red-and-black title page Antwerp 1657 57 MP (Polona BJ Cam. B. XI. 5)",
+			"description_en": "Red-and-black Baroque folio title page of Flemish Jesuit exegete Cornelius a Lapide's (1567–1637) Commentarii in Ecclesiasten, printed in Antwerp by Jacobus Meursius in 1657. Jagiellonian Library (BJ Cam. B. XI. 5), 57.1 MP full-resolution scan.",
+			"categories": [
+				"1657 books",
+				"Latin-language books",
+				"Cornelius a Lapide",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1657"
+		},
+		{
+			"seq": 3,
+			"stem": "Biblia Latina Vulgate rubricated Prologus incunabulum leaf Basel Johann Amerbach 1482 (Polona SD Inc.F.1154)",
+			"description_en": "Rubricated incunabulum opening folio (Prologus in Bibliam) with hand-painted red initials from a Latin Vulgate Bible printed in Basel by Johann Amerbach (ca. 1441–1513) in 1482. National Library of Poland (SD Inc.F.1154), 16.4 MP scan.",
+			"categories": [
+				"1482 books",
+				"Latin Bibles",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1482",
+			"author_override": "Printed by Johann Amerbach (ca. 1441–1513), Basel 1482"
+		},
+		{
+			"seq": 5,
+			"stem": "Teodor G. Fielitz and Antoni Dal Trozzo - Mappa jeneralna Krolestwa Polskiego Warsaw 1829 175 MP (Polona ZZK 20 067)",
+			"description_en": "Monumental 1829 bilingual Polish-French general map of Congress Poland (Mappa jeneralna Królestwa Polskiego / Carte générale du Royaume de Pologne), compiled by Teodor G. Fielitz and published in Warsaw by Antoni Dal Trozzo (1790–1868). National Library of Poland (ZZK 20 067), 174.8 MP full-resolution scan.",
+			"categories": [
+				"1829 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1829",
+			"author_override": "Teodor G. Fielitz, published by Antoni Dal Trozzo (1790–1868), Warsaw 1829"
+		},
+		{
+			"seq": 9,
+			"stem": "Jozef Kosminski and Jozef Slawinski - Karta Polski obejmujaca wszystkie miasta i wsie Warsaw 1828 190 MP (Polona ZZK 4 982)",
+			"description_en": "Monumental 1828 lithographed map of Poland showing towns, parish villages, postal routes, and customs houses (Karta Polski obeymuiąca wszystkie miasta i wsie), prepared by Józef Kośmiński and engraved by Józef Sławiński in Warsaw. National Library of Poland (ZZK 4 982), 190.3 MP full-resolution scan.",
+			"categories": [
+				"1828 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1828",
+			"author_override": "Józef Kośmiński (ca. 1797–mid-19th c.) and Józef Sławiński (Warsaw, 1828)"
+		},
+		{
+			"seq": 12,
+			"stem": "Francesco Bartolozzi after Giuseppe Zocchi - Novembre pastoral etching Venice ca 1761 192 MP (Polona G.54028 WAF.1620)",
+			"description_en": "Monumental 18th-century Italian copperplate engraving Novembre from the Months of the Year series, engraved by Francesco Bartolozzi (1727–1815) after Giuseppe Zocchi (1711–1767) and published in Venice by Joseph Wagner around 1761. National Library of Poland (G.54028/WAF.1620), 191.7 MP full-resolution scan.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"Giuseppe Zocchi",
+				"1761 prints"
+			],
+			"date_override": "ca. 1761"
+		},
+		{
+			"seq": 13,
+			"stem": "Wincenty Smokowski - Pilgrim Patnik Romantic drawing Warsaw ca 1843 (Polona BJ Graf. I. 2759)",
+			"description_en": "Romantic pencil/ink illustration depicting a medieval pilgrim (Pątnik) by Polish painter and printmaker Wincenty Smokowski (1797–1876), Warsaw, ca. 1843. Jagiellonian Library (BJ Graf. I. 2759), 8.9 MP scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1843"
+		},
+		{
+			"seq": 15,
+			"stem": "Stefano Della Bella - Giambologna Appennino Colossus at Villa di Pratolino etching pre-1664 78 MP (Polona G.32186 WAF.359)",
+			"description_en": "17th-century etching by Florentine master Stefano Della Bella (1610–1664) depicting Giambologna's monumental sculpture of the Apennine Colossus (Kolos Apeniński) in the Medici garden of Villa di Pratolino, before 1664. National Library of Poland (G.32186/WAF.359), 77.7 MP full-resolution scan.",
+			"categories": [
+				"Stefano della Bella",
+				"Appennino by Giambologna",
+				"17th-century etchings"
+			],
+			"date_override": "pre-1664"
+		},
+		{
+			"seq": 16,
+			"stem": "Francesco Bartolomeo Rastrelli - Palais de Pierre le Grand 3 Cahier architectural drawing 1743-1761 145 MP (Polona WAF.85)",
+			"description_en": "Large-format Baroque architectural drawing (1743–1761) by Francesco Bartolomeo Rastrelli (ca. 1700–1771) from Palais de Pierre le Grand (3 Cahier), with contribution by Serafino Lodovico Barozzi (d. 1810). National Library of Poland (WAF.85), 145.3 MP full-resolution scan.",
+			"categories": [
+				"Grand Peterhof Palace",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1743-1761"
+		},
+		{
+			"seq": 17,
+			"stem": "Adolf Fryderyk Dietrich and Fryderyk Dietrich - Engraved commercial billhead for Franciszek Zygadlowicz Warsaw ca 1840 (Polona G.50912 I)",
+			"description_en": "Ca. 1840 Warsaw decorative engraved commercial invoice header (Rachunek z pracowni Fran. Żygadłowicza) by Adolf Fryderyk Dietrich (1817–1860) and Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.50912/I), 29.6 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"1840s prints"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Die Monate oder auch Jahreszeiten genannt plate 4 etching 1777 (Polona G.13.167)",
+			"description_en": "1777 genre etching (plate 4) by Daniel Chodowiecki (1726–1801) from the series Die Monate oder auch Jahreszeiten genannt. National Library of Poland (G.13.167).",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1777 prints"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 20,
+			"stem": "Giuseppe Ninci - Colosseum in Rome albumen photograph ca 1870 46 MP (Polona F.59460 VI)",
+			"description_en": "Architectural albumen photograph (ca. 1870) by Rome photographer Giuseppe Ninci (1823–1890) showing the exterior facade of the Colosseum in Rome. National Library of Poland (F.59460/VI), 45.8 MP full-resolution scan.",
+			"categories": [
+				"Colosseum",
+				"1870s photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 21,
+			"stem": "Tommaso Cuccioni - Colosseum detail in Rome stereoview albumen photograph ca 1860 (Polona F.80818 G)",
+			"description_en": "Early stereoscopic albumen photograph (ca. 1860) by Rome photographer Tommaso Cuccioni (1790–1864) showing a section of the Colosseum in Rome. National Library of Poland (F.80818/G), 8.8 MP scan.",
+			"categories": [
+				"Tommaso Cuccioni",
+				"Colosseum",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 22,
+			"stem": "Tommaso Cuccioni - Fountain of the Dioscuri on Quirinal Square in Rome stereoview albumen photograph ca 1860 (Polona F.80828 G)",
+			"description_en": "Early stereoscopic albumen photograph (ca. 1860) by Rome photographer Tommaso Cuccioni (1790–1864) showing the Fountain of the Dioscuri (Fontana dei Dioscuri) on Piazza del Quirinale in Rome. National Library of Poland (F.80828/G), 8.8 MP scan.",
+			"categories": [
+				"Tommaso Cuccioni",
+				"Fontana del Quirinale (Rome)",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Benvenuto Cellini Perseus rear view Loggia dei Lanzi Florence albumen photograph ca 1880 58 MP (Polona F.12482 IV)",
+			"description_en": "Albumen photograph (ca. 1880) by Fratelli Alinari depicting the rear view of Benvenuto Cellini's bronze statue Perseus with the Head of Medusa in the Loggia dei Lanzi, Florence. National Library of Poland (F.12482/IV), 57.6 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Perseus by Benvenuto Cellini",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo Alinari 1832–1865, Giuseppe Alinari 1836–1890, Romualdo Alinari 1830–1890)"
+		},
+		{
+			"seq": 24,
+			"stem": "Tommaso Cuccioni - Portico interior of Saint Peter Basilica in Rome stereoview albumen photograph ca 1860 (Polona F.80807 G)",
+			"description_en": "Early stereoscopic albumen photograph (ca. 1860) by Rome photographer Tommaso Cuccioni (1790–1864) showing the portico interior of St. Peter's Basilica in the Vatican. National Library of Poland (F.80807/G), 8.8 MP scan.",
+			"categories": [
+				"Tommaso Cuccioni",
+				"Portico of Saint Peter's Basilica",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Piazza San Marco and Basilica of Saint Mark in Venice albumen photograph ca 1880 56 MP (Polona F.12353 IV)",
+			"description_en": "Architectural albumen photograph (ca. 1880) by Fratelli Alinari (ed.ne Alinari) looking across Piazza San Marco toward St. Mark's Basilica and the Campanile in Venice. National Library of Poland (F.12353/IV), 56.3 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"St. Mark's Basilica (Venice)",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo Alinari 1832–1865, Giuseppe Alinari 1836–1890, Romualdo Alinari 1830–1890)"
+		},
+		{
+			"seq": 27,
+			"stem": "Emile Prudent - Fantaisie sur Lucie de Lammermoor de Donizetti Op. 8 Schott title page Mainz 1848 (Polona Mus.III.97.028)",
+			"description_en": "1848 Mainz title page of French pianist Émile Prudent's (1817–1863) Fantaisie sur Lucie de Lammermoor de Donizetti, Op. 8, published by Les fils de B. Schott. National Library of Poland (Mus.III.97.028), 24.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Émile Prudent",
+				"1840s music"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 28,
+			"stem": "Hugo Bussmeyer - Caprice sur opera Faust de Gounod Op. 14 Schott title page Mainz 1868 (Polona Mus.III.149.870)",
+			"description_en": "1868 Mainz title page of German pianist-composer Hugo Bußmeyer's (1842–1912) Caprice sur l'opéra Faust de Gounod pour piano, Op. 14, published by B. Schott. National Library of Poland (Mus.III.149.870), 26.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1860s music"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 29,
+			"stem": "Michal Kleofas Oginski - Douze polonaises No. 12 illustrated portrait cover Vilnius Maurycy Orgelbrand ca 1870 31 MP (Polona Mus.III.153.952)",
+			"description_en": "Lithographed title cover with portrait of Polish-Lithuanian composer Michał Kleofas Ogiński (1765–1833) for Douze polonaises pour le pianoforte (No. 12), published in Vilnius by Maurycy Orgelbrand around 1870. National Library of Poland (Mus.III.153.952), 31.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Michał Kleofas Ogiński",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Franz Liszt after Franz Schubert - Trockne Blumen P. Jurgenson title page Moscow 1880 (Polona Mus.III.63.862)",
+			"description_en": "1880 Moscow title page of Franz Liszt's (1811–1886) piano transcription of Franz Schubert's Trockne Blumen, published by P. Jurgenson. National Library of Poland (Mus.III.63.862), 11.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1880s music"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Franz Liszt after Franz Schubert - Eloge des larmes No. 8 P. Jurgenson title page Moscow 1871 (Polona Mus.III.97.606)",
+			"description_en": "1871 Moscow title page of Franz Liszt's (1811–1886) piano transcription of Franz Schubert's Éloge des larmes (Mélodies de F. Schubert No. 8), published by P. Jurgenson. National Library of Poland (Mus.III.97.606), 22.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1870s music"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 32,
+			"stem": "Ludwig van Beethoven ed. Franz Liszt - Piano Trio Op. 1 No. 2 Holle title page Wolfenbuttel ca 1860 (Polona Mus.III.146.202)",
+			"description_en": "Ornamental series title page (ca. 1860) of Ludwig van Beethoven's (1770–1827) Sämmtliche Trios edited by Franz Liszt (Heft 2, Opus 1 No. 2 G major), published in Wolfenbüttel by L. Holle. National Library of Poland (Mus.III.146.202), 22.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Elias Parish Alvars - Introduction et variations on Bellini I Capuleti e i Montecchi Op. 40 Ricordi title page Milan ca 1840 (Polona Mus.III.85.771)",
+			"description_en": "Ca. 1840 Milan title page of English harpist-composer Elias Parish Alvars's (1808–1849) Introduction et variations sur un thème de l'opéra I Capuleti et Montecchi de Bellini, Op. 40, published by Giovanni Ricordi. National Library of Poland (Mus.III.85.771), 12.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Elias Parish Alvars",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		}
+	]
+}
