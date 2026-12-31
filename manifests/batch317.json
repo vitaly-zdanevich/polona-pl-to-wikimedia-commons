@@ -1,0 +1,189 @@
+{
+	"batch": 317,
+	"description": "Polona Batch 317 (1783 Chodowiecki Siegfried von Lindenberg etchings, 80 MP hand-colored Ridinger domestic cat, 61 MP 1759 Rastrelli Winter Palace stove, 74 MP 1878 Awit Szubert Wawel ornaments plate, 1817 Weber Op. 48 & 1834 Chopin Op. 15 first editions)",
+	"creator_death_years": {
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Bach, Carl Philipp Emanuel (1714-1788). Kompozytor": 1788,
+		"Weber, Carl Maria von (1786-1826). Kompozytor": 1826,
+		"Chopin, Fryderyk (1810-1849). Kompozytor": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Daniel Chodowiecki - Der Arzt genre etching 1791 (Polona G.979 Sz.)",
+			"description_en": "1791 genre etching by Daniel Chodowiecki (1726–1801) depicting a physician attending a bedside patient (Der Arzt). National Library of Poland (G.979/Sz.), 24.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Physicians in art",
+				"1791 prints"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 2,
+			"stem": "Daniel Chodowiecki - Johann Bunkels Leben plate 7 etching 1778 (Polona G.13329 II)",
+			"description_en": "1778 literary etching (plate 7) by Daniel Chodowiecki (1726–1801) illustrating the German edition of Thomas Amory's novel The Life of John Buncle (Johann Bunkels Leben). National Library of Poland (G.13329/II), 20.0 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 3,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg plate 6 etching 1783 (Polona G.1334 Sz.)",
+			"description_en": "1783 literary etching (plate 6) by Daniel Chodowiecki (1726–1801) illustrating Johann Gottwerth Müller's satirical novel Siegfried von Lindenberg. National Library of Poland (G.1334/Sz.), 10.8 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1783 prints"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 4,
+			"stem": "Daniel Chodowiecki - Der Metzger Le Boucher butcher shop etching 1781 (Polona G.1310 Sz.)",
+			"description_en": "1781 genre etching (plate 5) by Daniel Chodowiecki (1726–1801) depicting a butcher's shop scene (Der Metzger / Le Boucher). National Library of Poland (G.1310/Sz.), 11.4 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Butchers in art",
+				"1781 prints"
+			],
+			"date_override": "1781"
+		},
+		{
+			"seq": 5,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg plate 7 equestrian drill etching 1783 (Polona G.1335 Sz.)",
+			"description_en": "1783 literary etching (plate 7) by Daniel Chodowiecki (1726–1801) illustrating Johann Gottwerth Müller's satirical novel Siegfried von Lindenberg, showing horsemen conducting military drill. National Library of Poland (G.1335/Sz.), 10.9 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1783 prints"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 6,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg plate 8 etching 1783 (Polona G.1336 Sz.)",
+			"description_en": "1783 literary etching (plate 8) by Daniel Chodowiecki (1726–1801) illustrating Johann Gottwerth Müller's satirical novel Siegfried von Lindenberg. National Library of Poland (G.1336/Sz.), 9.4 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1783 prints"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Elias Ridinger - Felis Hauss Katze hand-colored domestic cat engraving pre-1767 80 MP (Polona G.9227 II)",
+			"description_en": "Hand-colored copperplate engraving (pre-1767) by Johann Elias Ridinger (1698–1767) depicting a domestic cat with kittens (Felis / Hauss Katze). National Library of Poland (G.9227/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Domestic cats in art"
+			],
+			"date_override": "pre-1767"
+		},
+		{
+			"seq": 8,
+			"stem": "Francesco Bartolomeo Rastrelli - Rococo corner stove design for the Winter Palace gallery 1759 61 MP (Polona R.5271 WAF.84)",
+			"description_en": "1759 architectural drawing by Francesco Bartolomeo Rastrelli (ca. 1700–1771) depicting an ornate Rococo corner tile stove for the New Gallery of the Winter Palace in Saint Petersburg (Fourneaux qui sont dans les Angles de la Gallerie du Nouveau Palais d'Hiver). National Library of Poland (R.5271/WAF.84), 60.8 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"Stoves in art",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1759"
+		},
+		{
+			"seq": 11,
+			"stem": "Awit Szubert - Album ozdob z Katedry Krakowskiej Plate I Renaissance ornaments albumen photograph Krakow 1878 74 MP (Polona A.4993 F.XIX V-3)",
+			"description_en": "1878 albumen photographic plate (Plate I) by Polish photographer Awit Szubert (1837–1919) from Album ozdób z kaplicy Zygmuntowskiej (Kraków, Muzeum Techniczno-Przemysłowe), documenting 16th-century Renaissance sculptural reliefs from the tomb of Canon Stanisław Borek (d. 1556) and Sigismund's Chapel in Wawel Cathedral. National Library of Poland (A.4993/F.XIX/V-3), 74.4 MP full-resolution scan.",
+			"categories": [
+				"Awit Szubert",
+				"Sigismund Chapel",
+				"1878 photographs"
+			],
+			"page_index": 10,
+			"allow_anonymous_override": true,
+			"date_override": "1878",
+			"author_override": "Awit Szubert (1837–1919)"
+		},
+		{
+			"seq": 16,
+			"stem": "Carl Philipp Emanuel Bach - Sonata for Keyboard and Violin No. 2 in C minor Wq 78 title page Leipzig 1860-1867 (Polona Mus.III.81.702)",
+			"description_en": "Title page (1860–1867) of Carl Philipp Emanuel Bach's (1714–1788) Sonata No. 2 in C minor for keyboard and violin (Wq 78), published in Leipzig by J. Rieter-Biedermann. National Library of Poland (Mus.III.81.702), 13.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Philipp Emanuel Bach",
+				"1860s music"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 17,
+			"stem": "Carl Maria von Weber - Ouverturen fuer Orchester C. F. Peters ornamental title page Leipzig 1874 (Polona Mus.III.125.883)",
+			"description_en": "Red-ink ornamental floral title page (1874) of Carl Maria von Weber's (1786–1826) Ouverturen für Orchester (full score), published in Leipzig by C. F. Peters. National Library of Poland (Mus.III.125.883), 19.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Maria von Weber",
+				"1870s music"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 18,
+			"stem": "Carl Maria von Weber - Grand duo concertant Op. 48 lifetime first edition Schlesinger Berlin 1817 (Polona Mus.II.23.651 Cim.)",
+			"description_en": "Lifetime 1817 first edition title page of Carl Maria von Weber's (1786–1826) Grand duo concertant for piano and clarinet, Op. 48 (printed as Op. 47), published in Berlin by A. M. Schlesinger. National Library of Poland (Mus.II.23.651 Cim.), 23.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Maria von Weber",
+				"1810s music"
+			],
+			"date_override": "1817"
+		},
+		{
+			"seq": 19,
+			"stem": "Fryderyk Chopin - Oeuvres completes Vol. 1 Karl Klindworth edition Bote and Bock Berlin 1880 (Polona Mus.III.75.748 1)",
+			"description_en": "Title page (1880) of Frédéric Chopin's (1810–1849) Œuvres complètes, Vol. 1 (Ballades, Études, Impromptus, Mazurkas), edited by Karl Klindworth (1830–1916) and published in Berlin by Ed. Bote & G. Bock. National Library of Poland (Mus.III.75.748/1), 19.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 20,
+			"stem": "Fryderyk Chopin - Trois Nocturnes Op. 15 lifetime first edition Breitkopf und Haertel Leipzig 1834 (Polona Mus.III.72.726 Cim.)",
+			"description_en": "Lifetime 1834 first edition title page of Frédéric Chopin's (1810–1849) Trois Nocturnes pour le pianoforte, Op. 15 (dedicated to Ferdinand Hiller), published in Leipzig by Breitkopf & Härtel. National Library of Poland (Mus.III.72.726 Cim.), 26.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Chopin - Oeuvres de Piano Vol. V Mazurkas Jan Kleczynski edition Warsaw 1882 (Polona Mus.III.81.708 5)",
+			"description_en": "Bilingual French-Polish title page (1882) of Frédéric Chopin's (1810–1849) Œuvres de piano / Dzieła fortepianowe, Vol. V (Mazurkas), edited by Jan Kleczyński (1837–1895) and published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.81.708/5), 21.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 22,
+			"stem": "Fryderyk Chopin - Oeuvres de Piano Vol. VIII Sonates et Concerts Jan Kleczynski edition Warsaw 1882 (Polona Mus.III.81.708 8)",
+			"description_en": "Bilingual French-Polish title page (1882) of Frédéric Chopin's (1810–1849) Œuvres de piano / Dzieła fortepianowe, Vol. VIII (Sonates et Concerts), edited by Jan Kleczyński (1837–1895) and published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.81.708/8), 25.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1882"
+		}
+	]
+}
