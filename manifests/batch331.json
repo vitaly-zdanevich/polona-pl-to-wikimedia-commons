@@ -1,0 +1,302 @@
+{
+	"batch": 331,
+	"description": "Polona Batch 331 (eight 10-186 MP maps incl. 186 MP 1861 Liebenow Silesia, 108 MP 1856 Handtke Western Russia & Poland, 101-106 MP Prussian General Staff Lengwethen & Crottingen, 98 MP 1774 Courtalon, 85 MP 1845 Pomerania & 1868 Edmund Callier January Uprising Mazovia, 140 MP 1747 Bernardo Bellotto Dresden Neustadt panorama, 82 MP 1604 Saenredam/Bloemaert, 45 MP 1597 Goltzius Crowning with Thorns, 1646 & 1649 Hollar after Holbein, 64 MP 1713 Audran Archbishop Laud, 1737 Vogel Queen Christiane Eberhardine, two Jozef Czechowicz Vilnius views & Cuccioni Tomb of Julius II stereoview, Pohlens/Beyer/Hunten/Goria scores)",
+	"creator_death_years": {
+		"Courtalon, Jean-Baptiste (1740-1797). Autor": 1797,
+		"Liebenow, Wilhelm (1822-1897) Autor": 1897,
+		"Handtke, Friedrich H. (1815-1879) Autor": 1879,
+		"Hollar, Václav (1607-1677). Rytownik": 1677,
+		"Saenredam, Jan Pieteresz (1565-1607)": 1607,
+		"Audran, Benoît (1661-1721). Rytownik": 1721,
+		"Goltzius, Hendrick (1558-1616). Rytownik": 1616,
+		"Bellotto, Bernardo (1721-1780) Rytownik": 1780,
+		"Smokowski, Wincenty (1797-1876) Rytownik": 1876,
+		"Vogel, Bernhard (1683-1737)": 1737,
+		"Czechowicz, Józef (1819-1888)": 1888,
+		"Cuccioni, Tommaso (1790-1864)": 1864,
+		"Pohlens, Aleksander (ca 1793-1859)": 1859,
+		"Beyer, Ferdinand (1803-1863). Kompozytor": 1863,
+		"Hünten, Franz (1793-1878)": 1878,
+		"Goria, Alexandre Édouard (1823-1860)": 1860
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jean-Baptiste Courtalon - Atlas elementaire de Empire Allemagne engraved title page Paris Julien 1774 98 MP (Polona ZZK 0.1 617)",
+			"description_en": "1774 Parisian engraved allegorical atlas title page of Jean-Baptiste Courtalon's (1740–1797) Atlas élémentaire de l'Empire d'Allemagne, engraved by J. Arrivet and Desbruslins and published by Roch Joseph Julien. National Library of Poland (ZZK 0.1 617), 97.8 MP full-resolution scan.",
+			"categories": [
+				"1774 maps",
+				"Title pages",
+				"Holy Roman Empire"
+			],
+			"date_override": "1774"
+		},
+		{
+			"seq": 2,
+			"stem": "Royal Prussian General Staff - Lengwethen 18 East Prussia topographic map 1867 101 MP (Polona M-6057)",
+			"description_en": "1867 Royal Prussian General Staff (Königlich-Preußischer Generalstab) topographic map sheet Lengwethen 18 (East Prussia / Kaliningrad Oblast). Nicolaus Copernicus University Library in Toruń (M-6057), 100.6 MP full-resolution scan.",
+			"categories": [
+				"1867 maps",
+				"Old maps of East Prussia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867",
+			"author_override": "Königlich-Preußischer Generalstab (1867)"
+		},
+		{
+			"seq": 3,
+			"stem": "Carl Christian Franz Radefeld and Joseph Meyer - Provinz Pommern steel-engraved map Hildburghausen 1845 85 MP (Polona ZZK 7 918)",
+			"description_en": "1845 hand-colored steel-engraved map of the Prussian Province of Pomerania (Provinz Pommern), compiled by Carl Christian Franz Radefeld (1788–1874) for Joseph Meyer's Bibliographisches Institut in Hildburghausen. National Library of Poland (ZZK 7 918), 85.2 MP full-resolution scan.",
+			"categories": [
+				"1845 maps",
+				"Old maps of Pomerania",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1845",
+			"author_override": "Carl Christian Franz Radefeld (1788–1874), Bibliographisches Institut (Hildburghausen, 1845)"
+		},
+		{
+			"seq": 4,
+			"stem": "Royal Prussian General Staff - Crottingen 1 Kretinga and Palanga borderland topographic map 1860 106 MP (Polona M-6057)",
+			"description_en": "1860 Royal Prussian General Staff topographic map sheet Crottingen 1 (engraved by Selmar Siebert, 1808–1885), covering the East Prussian–Lithuanian Baltic coast around Kretinga and Palanga. Nicolaus Copernicus University Library in Toruń (M-6057), 105.6 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Old maps of East Prussia",
+				"Old maps of Lithuania",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1860",
+			"author_override": "Königlich-Preußischer Generalstab, engraved by Selmar Siebert (1808–1885), 1860"
+		},
+		{
+			"seq": 5,
+			"stem": "Wilhelm Liebenow - General-Karte von der Provinz Schlesien large wall map Breslau 1861 186 MP (Polona ZZK A.172)",
+			"description_en": "Monumental 1861 lithographed wall map of the Royal Prussian Province of Silesia and bordering territories (General-Karte von der Königlich Preussischen Provinz Schlesien), drawn by Wilhelm Liebenow (1822–1897) and published in Breslau by Eduard Trewendt. National Library of Poland (ZZK A.172), 186.2 MP full-resolution scan.",
+			"categories": [
+				"1861 maps",
+				"Old maps of Silesia",
+				"Wilhelm Liebenow"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 6,
+			"stem": "Robert Wilkinson - Upper Saxony Pomerania and Brandenburg hand-colored map London 1809 52 MP (Polona ZZK 23 060)",
+			"description_en": "1809 London hand-colored engraved map of Upper Saxony, Brandenburg, and Pomerania (Upper Saxony), engraved by John Froggett and published by Robert Wilkinson (d. ca. 1825). National Library of Poland (ZZK 23 060), 52.1 MP full-resolution scan.",
+			"categories": [
+				"1809 maps",
+				"Old maps of Saxony",
+				"Old maps of Pomerania"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1809",
+			"author_override": "Published by Robert Wilkinson (d. ca. 1825), engraved by John Froggett (London, 1809)"
+		},
+		{
+			"seq": 7,
+			"stem": "Edmund Callier - Map of Masovian Voivodeship 1863 January Uprising campaign Poznan 1868 (Polona ZZK 1 394)",
+			"description_en": "1868 historical military map illustrating the 1863 January Uprising operations in Masovian Voivodeship (Mapa województwa mazowieckiego z poglądem na działania moje w powstaniu 1863), compiled by insurgent commander and historian Edmund Callier (1833–1893) and published in Poznań by Ludwik Merzbach. National Library of Poland (ZZK 1 394), 10.0 MP scan.",
+			"categories": [
+				"1868 maps",
+				"Old maps of Poland",
+				"January Uprising",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868",
+			"author_override": "Edmund Callier (1833–1893), published by Ludwik Merzbach (Poznań, 1868)"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Handtke - General-Karte vom Westlichen Russland nebst Preussen Posen und Galizien Glogau 1852-1856 108 MP (Polona ZZK 1 663)",
+			"description_en": "1852–1856 hand-colored lithographed regional map of Western Russia, Congress Poland, Prussia, Posen, and Galicia (General-Karte vom Westlichen Russland nebst Preussen, Posen und Galizien), drawn by Friedrich Handtke (1815–1879) and published in Glogau by Carl Flemming. National Library of Poland (ZZK 1 663), 108.2 MP full-resolution scan.",
+			"categories": [
+				"1856 maps",
+				"Old maps of Poland",
+				"Old maps of Russia",
+				"German-language maps"
+			],
+			"date_override": "1852-1856"
+		},
+		{
+			"seq": 9,
+			"stem": "Wenceslaus Hollar after Hans Holbein - Portrait of Sir William Butts etching 1649 (Polona G.67679 I)",
+			"description_en": "1649 etched portrait of royal physician Sir William Butts (ca. 1486–1545) by Wenceslaus Hollar (1607–1677) after Hans Holbein the Younger (ca. 1497–1543). National Library of Poland (G.67679/I), 9.8 MP scan.",
+			"categories": [
+				"Wenzel Hollar",
+				"William Butts",
+				"1649 prints"
+			],
+			"date_override": "1649"
+		},
+		{
+			"seq": 10,
+			"stem": "Jan Pietersz Saenredam after Abraham Bloemaert - Prophet Ahijah foretelling the doom of Jeroboam engraving 1604 82 MP (Polona G.9334 I)",
+			"description_en": "Monumental 1604 Dutch Mannerist engraving depicting the Prophet Ahijah prophesying to Jeroboam's wife, engraved by Jan Pietersz Saenredam (1565–1607) after Abraham Bloemaert (1566–1651). National Library of Poland (G.9334/I), 82.4 MP full-resolution scan.",
+			"categories": [
+				"Jan Saenredam",
+				"Abraham Bloemaert",
+				"1604 prints"
+			],
+			"date_override": "1604"
+		},
+		{
+			"seq": 11,
+			"stem": "Benoit Audran after Adriaen van der Werff - Portrait of Archbishop William Laud engraving 1713 64 MP (Polona G.3210 II)",
+			"description_en": "1713 Baroque engraved oval portrait of Archbishop of Canterbury William Laud (1573–1645), engraved by Benoît Audran the Elder (1661–1721) after Adriaen van der Werff (1659–1722). National Library of Poland (G.3210/II), 64.4 MP full-resolution scan.",
+			"categories": [
+				"Benoît Audran the Elder",
+				"William Laud",
+				"1713 prints"
+			],
+			"date_override": "1713"
+		},
+		{
+			"seq": 12,
+			"stem": "Hendrick Goltzius - The Crowning with Thorns Passion series engraving 1597 45 MP (Polona G.31543 WAF.290)",
+			"description_en": "1597 Dutch Mannerist copperplate engraving The Crowning with Thorns (Cierniem koronowanie) from the Passion of Christ series by Hendrick Goltzius (1558–1616). National Library of Poland (G.31543/WAF.290), 45.4 MP full-resolution scan.",
+			"categories": [
+				"Hendrick Goltzius",
+				"Jesus Christ being crowned with thorns",
+				"1597 prints"
+			],
+			"date_override": "1597"
+		},
+		{
+			"seq": 13,
+			"stem": "Wenceslaus Hollar after Hans Holbein - Portrait of a Youth etching 1646 (Polona G.67680 I)",
+			"description_en": "1646 etched bust portrait of a young man in a beret by Wenceslaus Hollar (1607–1677) after Hans Holbein the Younger (ca. 1497–1543). National Library of Poland (G.67680/I), 9.2 MP scan.",
+			"categories": [
+				"Wenzel Hollar",
+				"Hans Holbein d. J.",
+				"1646 prints"
+			],
+			"date_override": "1646"
+		},
+		{
+			"seq": 14,
+			"stem": "Bernardo Bellotto - Panorama of Dresden Neustadt architectural etching 1747 140 MP (Polona G.29223 Sz.)",
+			"description_en": "Monumental 1747 architectural veduta etching of the Neustadt district of Dresden seen across the Elbe River, by Venetian-Saxon master Bernardo Bellotto (1721–1780). National Library of Poland (G.29223/Sz.), 140.4 MP full-resolution scan.",
+			"categories": [
+				"Bernardo Bellotto",
+				"Dresden in the 18th century",
+				"1747 prints"
+			],
+			"date_override": "1747"
+		},
+		{
+			"seq": 15,
+			"stem": "Wincenty Smokowski after Maciej Schilling - Portrait of Grzegorz Przybylo print 1844 (Polona G.13041 I)",
+			"description_en": "1844 historical portrait engraving of 16th-century burgher Grzegorz Przybyło (dated 1534 in plate), engraved by Wincenty Smokowski (1797–1876) after Maciej Schilling. National Library of Poland (G.13041/I), 10.4 MP scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"1844 prints"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 16,
+			"stem": "Bernhard Vogel after Johann Kupezky - Mezzotint portrait of Queen Christiane Eberhardine of Poland Nuremberg 1737 (Polona G.6550)",
+			"description_en": "1737 Nuremberg Baroque mezzotint portrait of Queen Christiane Eberhardine of Brandenburg-Bayreuth (1671–1727), Queen Consort of Poland and Electress of Saxony, engraved by Bernhard Vogel (1683–1737) after Johann Kupezky (1666–1740). National Library of Poland (G.6550), 27.4 MP scan.",
+			"categories": [
+				"Christiane Eberhardine of Brandenburg-Bayreuth",
+				"Jan Kupecký",
+				"1737 prints"
+			],
+			"date_override": "1737"
+		},
+		{
+			"seq": 18,
+			"stem": "Jozef Czechowicz - General view of Vilnius from Uzupis Zarzecze albumen photograph 1879-1882 (Polona F.27376 W)",
+			"description_en": "Historic 1879–1882 albumen photograph of Vilnius seen from Užupis (Ogólny widok miasta z Zarzecza) by pioneer Lithuanian-Polish photographer Józef Czechowicz (1819–1888), published by Wydawnictwo Elizy Orzeszkowej i S-ki in Vilnius. National Library of Poland (F.27376/W), 4.1 MP scan.",
+			"categories": [
+				"Józef Czechowicz",
+				"Vilnius in the 1880s",
+				"1880s photographs"
+			],
+			"date_override": "1879-1882"
+		},
+		{
+			"seq": 22,
+			"stem": "Tommaso Cuccioni - Tomb of Pope Julius II by Michelangelo in San Pietro in Vincoli Rome stereoview ca 1860 (Polona F.80837 G)",
+			"description_en": "Early stereoscopic albumen photograph (ca. 1860) by Rome photographer Tommaso Cuccioni (1790–1864) depicting Michelangelo's Tomb of Pope Julius II in the Basilica of San Pietro in Vincoli, Rome. National Library of Poland (F.80837/G), 8.8 MP scan.",
+			"categories": [
+				"Tommaso Cuccioni",
+				"Grave for Julius II by Michelangelo Buonarroti",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 23,
+			"stem": "Jozef Czechowicz - Zverynas Zwierzyniec riverside view in Vilnius albumen photograph 1879-1882 (Polona F.27378 W)",
+			"description_en": "Historic 1879–1882 albumen photograph of the Žvėrynas (Zwierzyniec) riverside in Vilnius by Józef Czechowicz (1819–1888), published by Wydawnictwo Elizy Orzeszkowej i S-ki in Vilnius. National Library of Poland (F.27378/W), 4.3 MP scan.",
+			"categories": [
+				"Józef Czechowicz",
+				"Vilnius in the 1880s",
+				"1880s photographs"
+			],
+			"date_override": "1879-1882"
+		},
+		{
+			"seq": 24,
+			"stem": "G. W. Marks - Potpourri on Donizetti Belisario Cranz title page Hamburg ca 1850 (Polona Mus.III.94.777)",
+			"description_en": "Ca. 1850 Hamburg title page of Potpourri pour le pianoforte à quatre mains on themes from Gaetano Donizetti's opera Belisario, issued under the collective publisher pseudonym G. W. Marks by A. Cranz. National Library of Poland (Mus.III.94.777), 12.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1850s music"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "G. W. Marks (publisher pseudonym), after Gaetano Donizetti (1797–1848)"
+		},
+		{
+			"seq": 25,
+			"stem": "Aleksander Pohlens - Cinq contredanses francaises on Donizetti La Fille du Regiment Spiess title page Warsaw ca 1846 (Polona Mus.II.21.807 Cim.)",
+			"description_en": "Blue-bordered lithographed title page (ca. 1846) of Polish composer Aleksander Pohlens's (ca. 1793–1859) Cinq contredanses françaises on Gaetano Donizetti's La Fille du Régiment, published in Warsaw by F. Spiess & Co. National Library of Poland (Mus.II.21.807 Cim.), 18.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1840s music"
+			],
+			"date_override": "ca. 1846"
+		},
+		{
+			"seq": 26,
+			"stem": "Ferdinand Beyer - 2 Divertissements militaires on Donizetti La Fille du Regiment Op. 69 Schott title page Mainz 1843 (Polona Mus.III.97.248)",
+			"description_en": "1843 Mainz title page of Ferdinand Beyer's (1803–1863) 2 Divertissements militaires à 4 mains on Donizetti's La Fille du Régiment, Op. 69, published by Les fils de B. Schott. National Library of Poland (Mus.III.97.248), 24.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1840s music"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 27,
+			"stem": "Franz Hunten - Variations on Rossini Mose in Egitto Op. 25 Probst title page Leipzig ca 1830 (Polona Mus.III.117.348)",
+			"description_en": "Ca. 1830 Leipzig engraved title page of Franz Hünten's (1793–1878) Variations pour le pianoforte à quatre mains on Gioachino Rossini's Mosè in Egitto, Op. 25, published by H. A. Probst. National Library of Poland (Mus.III.117.348), 25.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Hünten",
+				"1830s music"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 28,
+			"stem": "Alexandre Goria - Grand duo de concert on Donizetti Belisario Op. 27bis Schott title page Mainz 1851 (Polona Mus.III.144.536)",
+			"description_en": "1851 Mainz title page of French pianist-composer Alexandre Édouard Goria's (1823–1860) Grand duo de concert sur Belisario de Donizetti pour deux pianos, Op. 27bis, published by Les fils de B. Schott. National Library of Poland (Mus.III.144.536), 26.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1850s music"
+			],
+			"date_override": "1851"
+		}
+	]
+}
