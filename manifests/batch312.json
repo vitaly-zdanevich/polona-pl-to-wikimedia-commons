@@ -1,0 +1,193 @@
+{
+	"batch": 312,
+	"description": "Polona Batch 312 (1586 Sadeler/de Vos David mourning Saul, Adriaen Collaert Minerva, 80 MP hand-colored Ridinger ox, 1769 Wille/Schalcken concert, Chodowiecki sanguine drawing, Mieczkowski autographed Noskowski & Sarnecki portraits, lifetime pre-1846 Kistner Chopin Op. 7)",
+	"creator_death_years": {
+		"Sadeler, Egidius (1570-1629). Ryt": 1629,
+		"Collaert, Adriaen (ca 1560-1618). Ryt": 1618,
+		"Ridinger, Martin Elias (ca 1730-1780)": 1780,
+		"Wille, Johan Georg (1715-1808)": 1808,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Mieczkowski, Jan (1830-1889) Fotografie": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Egidius Sadeler after Marten de Vos - David mourning the death of Saul engraving Antwerp 1586 (Polona BJ Graf. I. 17483)",
+			"description_en": "1586 Antwerp copperplate engraving by Egidius Sadeler (1570–1629) after Marten de Vos (1532–1603), published by Jan Sadeler, depicting King David mourning the death of Saul. Jagiellonian Library (BJ Graf. I. 17483), 33.5 MP full-resolution scan.",
+			"categories": [
+				"Aegidius Sadeler",
+				"Prints after Maerten de Vos",
+				"1586 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1586"
+		},
+		{
+			"seq": 2,
+			"stem": "Adriaen Collaert - Minerva in ornate Renaissance border engraving Flanders 1575-1618 (Polona BJ Graf. I. 9004)",
+			"description_en": "Copperplate engraving (1575–1618) by Flemish engraver Adriaen Collaert (ca. 1560–1618) depicting the goddess Minerva standing within an ornate grotesque cartouche. Jagiellonian Library (BJ Graf. I. 9004), 10.5 MP full-resolution scan.",
+			"categories": [
+				"Adriaen Collaert",
+				"Minerva in art",
+				"16th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1575-1618"
+		},
+		{
+			"seq": 3,
+			"stem": "Martin Elias Ridinger after Johann Elias Ridinger - Bos Ochs hand-colored engraving ca 1767 80 MP (Polona G.9234 II)",
+			"description_en": "Hand-colored copperplate engraving (ca. 1767) by Martin Elias Ridinger (ca. 1730–1780) after Johann Elias Ridinger (1698–1767) depicting a resting ox (Bos / Ochs). National Library of Poland (G.9234/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Cattle in art",
+				"1760s prints"
+			],
+			"date_override": "ca. 1767"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Georg Wille after Godfried Schalcken - Le concert de la famille engraving Paris 1769 (Polona G.7824)",
+			"description_en": "1769 Paris copperplate engraving by Johann Georg Wille (1715–1808) after Dutch painter Godfried Schalcken (1643–1706) depicting a candlelit family musical concert. National Library of Poland (G.7824), 37.0 MP full-resolution scan.",
+			"categories": [
+				"Johann Georg Wille",
+				"Godfried Schalcken",
+				"1769 prints"
+			],
+			"date_override": "1769"
+		},
+		{
+			"seq": 6,
+			"stem": "Daniel Chodowiecki - Standing man holding a hat red chalk drawing ca 1780 (Polona R.10739 I)",
+			"description_en": "Original sanguine red-chalk drawing (ca. 1780) by Daniel Chodowiecki (1726–1801) depicting a standing man raising his hat. National Library of Poland (R.10739/I), 18.7 MP full-resolution scan.",
+			"categories": [
+				"Drawings by Daniel Chodowiecki",
+				"1780s drawings"
+			],
+			"date_override": "ca. 1780"
+		},
+		{
+			"seq": 9,
+			"stem": "Jan Mieczkowski - Portrait of Konstanty Sletynski carte de visite Warsaw ca 1875 (Polona F.49200)",
+			"description_en": "Carte-de-visite albumen photograph (ca. 1875) taken in Warsaw by Jan Mieczkowski (1830–1889), portraying Konstanty Śletyński. National Library of Poland (F.49200).",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"1870s portrait photographs of men"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 10,
+			"stem": "Jan Mieczkowski - Portrait of Antoni Turkietty inscribed Chrzanowski carte de visite Warsaw ca 1860 (Polona F.96063 W)",
+			"description_en": "Carte-de-visite albumen photograph (ca. 1860) taken in Warsaw by Jan Mieczkowski (1830–1889); catalogued by the National Library of Poland as Antoni Turkietty (with an older handwritten mount inscription reading Wojciech Chrzanowski). National Library of Poland (F.96063/W), 11.1 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"1860s portrait photographs of men"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 13,
+			"stem": "Jan Mieczkowski - Autographed portrait of composer Zygmunt Noskowski carte de visite Warsaw 1882 (Polona F.13794)",
+			"description_en": "Carte-de-visite albumen portrait (1882) taken in Warsaw by Jan Mieczkowski (1830–1889), portraying Polish composer Zygmunt Noskowski (1846–1909) with his handwritten dedication dated 1 May 1882. National Library of Poland (F.13794).",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"Zygmunt Noskowski",
+				"1882 portrait photographs"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 14,
+			"stem": "Jan Mieczkowski - Portrait of writer Zygmunt Sarnecki carte de visite Warsaw ca 1880 (Polona F.2042)",
+			"description_en": "Carte-de-visite albumen portrait (ca. 1880) taken in Warsaw by Jan Mieczkowski (1830–1889), portraying Polish playwright and journalist Zygmunt Sarnecki (1837–1922). National Library of Poland (F.2042).",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"Zygmunt Sarnecki",
+				"1880s portrait photographs"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 15,
+			"stem": "Fryderyk Chopin and Pauline Viardot - La coquette Zalotna vocal mazurka title page Warsaw ca 1870 (Polona Mus.III.66.405 4)",
+			"description_en": "Title page of Six Mazourkes de Frédéric Chopin arranged for voice by Pauline Viardot (1821–1910; No. 4, La coquette / Zalotna; French lyrics by Louis Pomey, 1835–1901; Polish translation by Jan Chęciński, 1826–1874), published in Warsaw by Gebethner & Wolff ca. 1870. National Library of Poland (Mus.III.66.405/4), 13.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"Pauline Viardot",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 16,
+			"stem": "Fryderyk Chopin - Cinq mazurkas Op. 7 lifetime edition Fr. Kistner title page Leipzig pre-1846 (Polona Mus.III.69.271 Cim)",
+			"description_en": "Lifetime German edition title page (pre-1846) of Frédéric Chopin's (1810–1849) Cinq Mazurkas pour le pianoforte, Op. 7 (Liv. II), published in Leipzig by Fr. Kistner. National Library of Poland (Mus.III.69.271 Cim), 11.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1840s music"
+			],
+			"date_override": "pre-1846"
+		},
+		{
+			"seq": 17,
+			"stem": "Fryderyk Chopin - Etudes Op. 10 and Trois nouvelles etudes Litolff edition title page Braunschweig ca 1880 (Polona Mus.III.118.078 1)",
+			"description_en": "Ornamental title page of Frédéric Chopin's (1810–1849) Études pour piano, Vol. 1 (Op. 10 and Trois nouvelles études), edited by Louis Köhler (1820–1886), published in Braunschweig by Henry Litolff's Verlag ca. 1880. National Library of Poland (Mus.III.118.078/1), 21.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 18,
+			"stem": "Fryderyk Chopin - Nocturnes pour piano Litolff edition title page Braunschweig ca 1880 (Polona Mus.III.118.020)",
+			"description_en": "Ornamental title page of Frédéric Chopin's (1810–1849) Nocturnes pour piano, edited by Louis Köhler (1820–1886), published in Braunschweig by Henry Litolff's Verlag ca. 1880. National Library of Poland (Mus.III.118.020), 20.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 19,
+			"stem": "Fryderyk Chopin - Trois valses Op. 70 Gebethner and Wolff illustrated cover Warsaw ca 1880 (Polona Mus.III.97.108)",
+			"description_en": "Illustrated title cover of Frédéric Chopin's (1810–1849) Trois Valses Op. 70 (Nos. 3, 4, 5), published in Warsaw by Gebethner & Wolff ca. 1880. National Library of Poland (Mus.III.97.108), 12.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 20,
+			"stem": "Fryderyk Chopin - Mazurkas Op. 63 No. 3 Breitkopf und Haertel title page Leipzig ca 1870 55 MP (Polona Mus.III.87.473)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) Mazurkas für das Pianoforte, No. 26 (Op. 63 No. 3 in C-sharp minor), published in Leipzig by Breitkopf & Härtel ca. 1870. National Library of Poland (Mus.III.87.473), 54.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Chopin - Grande Valse Brillante Op. 18 Moscow Orphee edition first page ca 1880 (Polona BJ Muz. 6142 IV)",
+			"description_en": "First score page of Frédéric Chopin's (1810–1849) Grande Valse Brillante Op. 18 for piano, published in Moscow by Magasin de Musique Orphée ca. 1880. Jagiellonian Library (BJ Muz. 6142 IV), 14.8 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1880s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
