@@ -1,0 +1,212 @@
+{
+	"batch": 309,
+	"description": "Polona Batch 309 (190 MP Homann/Doppelmayr Systema Mundi Tychonicum, 188 MP 1648 Blaeu Prussia, 187 MP 1711 Schenk Poland, 180 MP 1642 Blaeu Greece, 173 MP 1640 Blaeu Glatz, 156 MP Verona, 1752 Werner Cistercian Silesia, Norblin, Mieczkowski, Chopin)",
+	"creator_death_years": {
+		"Werner, Friedrich Bernhard (1690-1776). Autor Wydawca": 1776,
+		"Schenk, Petrus (1660-1711)": 1711,
+		"Scultetus, Jonas (1603-1664). Autor": 1664,
+		"Homann, Johann Baptist (1664-1724)": 1724,
+		"Hennenberger, Kaspar (1529-1600). Autor": 1600,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Joan and Cornelis Blaeu - Macedonia Epirus et Achaia Greece Amsterdam 1642 180 MP (Polona ZZK 27 647)",
+			"description_en": "Hand-outlined Baroque Dutch copperplate map Macedonia, Epirus et Achaia (northern and central Greece, Aegean islands, and southern Balkans) with baroque title cartouche, published in Amsterdam by Joan Blaeu (1596–1673) and Cornelis Blaeu (1610–1648) in 1642. National Library of Poland (ZZK 27 647), 180.1 MP full-resolution scan.",
+			"categories": [
+				"1642 maps",
+				"Old maps of Greece",
+				"Maps by Willem and Johannes Blaeu"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1642",
+			"author_override": "Joan Blaeu (1596–1673) and Cornelis Blaeu (1610–1648)"
+		},
+		{
+			"seq": 3,
+			"stem": "Friedrich Bernhard Werner - Plantaria St. Bernardi Cistercian monasteries in Bohemia Moravia and Silesia Breslau ca 1752 26 MP (Polona ZZK 0.760)",
+			"description_en": "Hand-colored Baroque pictorial map Plantaria S.t Bernardi oder Abbildung derer in Böhmen, Mähren, Schlesien gelegenen Clöster depicting Cistercian abbeys across Bohemia, Moravia, and Silesia, drawn and published in Breslau by Friedrich Bernhard Werner (1690–1776) around 1752. National Library of Poland (ZZK 0.760), 26.2 MP full-resolution scan.",
+			"categories": [
+				"1750s maps",
+				"Old maps of Silesia",
+				"Friedrich Bernhard Werner"
+			],
+			"date_override": "ca. 1752"
+		},
+		{
+			"seq": 4,
+			"stem": "Petrus Schenk - Hand-colored map of Poland and Lithuania dedicated to Augustus II Amsterdam 1711 187 MP (Polona ZZK 7 862)",
+			"description_en": "Vividly hand-colored Baroque Dutch copperplate map of the Polish-Lithuanian Commonwealth (Friderico Augusto vere Augusto Polon., Lithuan., Borus., Pomer., Regi...) with allegorical portrait cartouche of King Augustus II the Strong, engraved and published in Amsterdam by Petrus Schenk (1660–1711) in 1711. National Library of Poland (ZZK 7 862), 186.5 MP full-resolution scan.",
+			"categories": [
+				"1711 maps",
+				"Old maps of Poland",
+				"Pieter Schenk (I)"
+			],
+			"date_override": "1711"
+		},
+		{
+			"seq": 5,
+			"stem": "Jonas Scultetus and Joan Blaeu - Comitatus Glatz hand-colored County of Kłodzko Amsterdam 1640 173 MP (Polona ZZK 18 645)",
+			"description_en": "Hand-colored Baroque Dutch copperplate map Comitatus Glatz (County of Kłodzko, Silesia) with figured cartouches by Silesian cartographer Jonas Scultetus (1603–1664), published in Amsterdam by Joan Blaeu (1596–1673) and Cornelis Blaeu (1610–1648) in 1640. National Library of Poland (ZZK 18 645), 173.2 MP full-resolution scan.",
+			"categories": [
+				"1640 maps",
+				"Old maps of Silesia",
+				"Kłodzko",
+				"Jonas Scultetus",
+				"Maps by Willem and Johannes Blaeu"
+			],
+			"date_override": "1640"
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Baptist Homann and Doppelmayr - Systema Mundi Tychonicum Tychonic planetary model Nuremberg pre-1715 190 MP (Polona ZZK 3 369)",
+			"description_en": "Hand-colored Baroque astronomical copperplate chart Systema Mundi Tychonicum illustrating the geo-heliocentric planetary system of Tycho Brahe (1543–1601) and Giovanni Battista Riccioli (1598–1671) surrounded by putti and zodiacal rings, designed by Johann Gabriel Doppelmayr (1671–1750) and published in Nuremberg by Johann Baptist Homann (1664–1724) before 1715. National Library of Poland (ZZK 3 369), 190.4 MP full-resolution scan.",
+			"categories": [
+				"1710s maps",
+				"Johann Baptist Homann",
+				"Tycho Brahe",
+				"Solar System charts"
+			],
+			"date_override": "before 1715"
+		},
+		{
+			"seq": 7,
+			"stem": "Kaspar Hennenberger and Willem Blaeu - Prussia accurate descripta Amsterdam 1648 188 MP (Polona ZZK 9 369)",
+			"description_en": "Baroque Dutch copperplate map Prussia accurate descripta with heraldic cartouche and sailing ships, compiled after Kaspar Hennenberger (1529–1600), engraved by Willem Jansz Blaeu (1571–1638), and published in Amsterdam by Joan Blaeu (1596–1673) in 1648. National Library of Poland (ZZK 9 369), 187.5 MP full-resolution scan.",
+			"categories": [
+				"1648 maps",
+				"Old maps of Prussia",
+				"Caspar Hennenberger",
+				"Maps by Willem and Johannes Blaeu"
+			],
+			"date_override": "1648"
+		},
+		{
+			"seq": 8,
+			"stem": "Johannes Janssonius and Hondius - Territorio di Verona Lake Garda and Veneto Amsterdam 1639 156 MP (Polona ZZK 9 149)",
+			"description_en": "Baroque Dutch copperplate regional map Territorio di Verona depicting Verona, Lake Garda, and the Adige River valley, published in Amsterdam by Johannes Janssonius (1588–1664) and Henricus Hondius (1597–1651) in 1639. National Library of Poland (ZZK 9 149), 156.0 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Old maps of Veneto",
+				"Maps by Jan Janssonius"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1639",
+			"author_override": "Johannes Janssonius (1588–1664) and Henricus Hondius (1597–1651)"
+		},
+		{
+			"seq": 10,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Kneeling priest with crucifix etching 1774-1800 (Polona G.67054)",
+			"description_en": "Miniature etching depicting a kneeling clergyman holding a crucifix (Kapłan z krzyżem), etched by Jean-Pierre Norblin de La Gourdaine (1745–1830) in 1774–1800. National Library of Poland (G.67054), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1774–1800"
+		},
+		{
+			"seq": 12,
+			"stem": "Jan Mieczkowski - Seated portrait of an unidentified gentleman Warsaw 1860-1869 (Polona F.2650)",
+			"description_en": "Albumen carte-de-visite full-length seated portrait of an unidentified gentleman beside a carved studio table, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1860–1869 (Zakład Fotograficzny Jana Mieczkowskiego w Warszawie studio imprint on verso). National Library of Poland (F.2650), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1860–1869"
+		},
+		{
+			"seq": 13,
+			"stem": "Jan Mieczkowski - Seated portrait of an unidentified elderly woman Warsaw 1860-1865 (Polona F.2793)",
+			"description_en": "Albumen carte-de-visite seated portrait of an unidentified elderly woman wearing a white bonnet and patterned shawl, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1860–1865 (Jan Mieczkowski Fotograf w Warszawie studio imprint on recto and verso). National Library of Poland (F.2793), 4.2 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1860–1865"
+		},
+		{
+			"seq": 14,
+			"stem": "Jan Mieczkowski - Standing portrait of an unidentified young woman Warsaw 1860-1865 (Polona F.2791)",
+			"description_en": "Albumen carte-de-visite full-length portrait of an unidentified young woman standing beside a studio chair, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1860–1865 (Zakład Fotograficzny Jana Mieczkowskiego w Warszawie studio imprint on recto and verso). National Library of Poland (F.2791), 3.8 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1860–1865"
+		},
+		{
+			"seq": 18,
+			"stem": "Frédéric Chopin ed. Louis Köhler - Douze Études Op. 25 Braunschweig Henry Litolff ca 1880 ornamental title page (Polona Mus.III.118.078-2)",
+			"description_en": "Ornamental Collection Litolff title page of Études pour piano par Fr. Chopin, Vol. 2 (Douze Études, Op. 25), edited by Louis Köhler (1820–1886) and published in Braunschweig by Henry Litolff's Verlag around 1880. National Library of Poland (Mus.III.118.078/2), 11.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 19,
+			"stem": "Frédéric Chopin - Nocturne Op. 37 No. 1 Leipzig Breitkopf and Härtel pre-1871 score (Polona Mus.III.118.942)",
+			"description_en": "Engraved score spread of Frédéric Chopin's (1810–1849) Nocturne in G minor, Op. 37 No. 1, published in Leipzig by Breitkopf & Härtel before 1871. National Library of Poland (Mus.III.118.942), 11.3 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1860s music",
+				"Sheet music"
+			],
+			"page_index": 1,
+			"date_override": "before 1871"
+		},
+		{
+			"seq": 20,
+			"stem": "Frédéric Chopin - Deux Nocturnes Op. 62 Leipzig Breitkopf and Härtel ca 1862 title page (Polona Mus.III.63.673)",
+			"description_en": "Engraved title page of Frédéric Chopin's (1810–1849) Deux Nocturnes pour le piano, Op. 62 (dedicated to Mademoiselle R. de Könneritz), published in Leipzig by Breitkopf & Härtel around 1862. National Library of Poland (Mus.III.63.673), 13.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1862"
+		},
+		{
+			"seq": 21,
+			"stem": "Frédéric Chopin trans. Ferdinand Gumbert - Polnische Lieder Op. 74 Berlin Schlesinger ca 1885 title page (Polona Mus.III.63.684-5)",
+			"description_en": "Title page of Polnische Lieder, Op. 74 by Frédéric Chopin (1810–1849) with German translations by Ferdinand Gumbert (1818–1896), published in Berlin by Schlesinger around 1885. National Library of Poland (Mus.III.63.684/5), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 22,
+			"stem": "Frédéric Chopin - Walzer Op. 34 No. 1 Leipzig Breitkopf and Härtel ca 1860 blue cover (Polona Mus.III.113.113)",
+			"description_en": "Blue bordered series cover (Walzer für das Pianoforte) for Frédéric Chopin's (1810–1849) Trois Valses brillantes, Op. 34 No. 1, published in Leipzig by Breitkopf & Härtel around 1860. National Library of Poland (Mus.III.113.113), 12.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 24,
+			"stem": "Frédéric Chopin - Compositions pour le piano Mazourkas Warsaw Gebethner and Wolff ca 1870 title spread 26 MP (Polona Mus.III.80.654)",
+			"description_en": "Bordered title page spread of Compositions pour le piano par Frédéric Chopin: Mazourkas, published in Warsaw by Gebethner & Wolff around 1870. National Library of Poland (Mus.III.80.654), 25.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
