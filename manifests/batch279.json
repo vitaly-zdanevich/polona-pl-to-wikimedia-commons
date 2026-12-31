@@ -1,0 +1,342 @@
+{
+	"batch": 279,
+	"summary_title": "Add Polona Batch 279 (27 verified full-res scans)",
+	"summary_body": "27 curated full-resolution scans (COM:OVERCAT parent-pruned): ca. 1480 Urach Conrad Fyner Jean Gerson incunabulum, 1538 Krakow Helena Unglerowa woodcut title, 33 MP 1597 Poznan Primate Stanislaw Karnkowski Messiasz, 1637 Lublin Lew Sapieha funeral sermon, 1647 Krakow Franciszek Cezary sermon on Josaphat Kuntsevych, seven 50-188 MP maps (188 MP 1548 Rome Antonio Salamanca Poland/Lithuania, 175 MP 1860 Flemming Sicily, 161 MP 1690 Scultetus Grodkow & Nysa, 115 MP 1593 de Jode/Porebski Oswiecim & Zator, 104 MP 1791 Hebdow Vistula, 96 MP 1835 Delamarche Europe, 50 MP 1850 Maciejowski Poland), 68 MP Orlowski lithograph frontispiece, six verified Brandel/Szajnok/Trzemeski photographs (incl. Prince Leon Sapieha & 5.8x upgraded Pidhirtsi Castle eastern antechamber), 1861 Tygodnik Illustrowany No. 72, and seven Moniuszko scores.",
+	"creator_death_years": {
+		"Łayszczewski, Sebastian Autor": 1660,
+		"Gerson, Jean (1363-1429) Autor": 1429,
+		"Karnkowski, Stanisław (1520-1603)": 1603,
+		"Woysznarowicz, Kazimierz Jan ( -1680). Autor Autor dedykacji": 1680,
+		"Samuel Rabi Marokański": 1100,
+		"Jode, Gérard de (1509-1591)": 1591,
+		"Maciejowski, Wacław Aleksander (1792-1883). Autor": 1883,
+		"Delamarche, Félix $d (1780-1835) Autor Wydawca": 1835,
+		"Scultetus, Jonas (1603-1664). Autor": 1664,
+		"Orłowski, Aleksander (1777-1832). Rytownik": 1832,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Szajnok, Teodor (1833-1894)": 1894,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Sebastian Łayszczewski - Dwa Lwi Kleynot Sapiezanski Lew Sapieha funeral sermon Lublin 1637 title page (Polona SD XVII.3.15073)",
+			"description_en": "Title page of Dwa Lwi Kleynot Sapiezanski, funeral sermon for Grand Chancellor of Lithuania Lew Sapieha (1557–1633) by Sebastian Łayszczewski (dedicated to Kazimierz Leon Sapieha), printed in Lublin by Anna Konradowa in 1637. National Library of Poland (SD XVII.3.15073), 7.3 MP full-resolution scan.",
+			"categories": [
+				"1637 books",
+				"Polish-language books",
+				"Lew Sapieha",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1637"
+		},
+		{
+			"seq": 2,
+			"stem": "Jean Gerson - Opusculum tripartitum Urach ca 1480 Conrad Fyner rubricated incunabulum page (Polona SD Inc.F.1412)",
+			"description_en": "Hand-rubricated incunabulum page from French theologian Jean Gerson's (1363–1429) Opusculum tripartitum de decem praeceptis Decalogi, de confessione et de arte moriendi, printed in Urach by Conrad Fyner around 1480. National Library of Poland (SD Inc.F.1412), 15.6 MP full-resolution scan.",
+			"categories": [
+				"1480s books",
+				"Latin-language books",
+				"Jean Gerson",
+				"Incunabula",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1480"
+		},
+		{
+			"seq": 3,
+			"stem": "Stanisław Karnkowski - Messiasz albo Kazania Poznań 1597 woodcut title page 33 MP (Polona Czartoryski 805 III Cim)",
+			"description_en": "Woodcut-bordered title page of Messiasz albo Kazania by Primate of Poland and Archbishop of Gniezno Stanisław Karnkowski (1520–1603), dedicated to King Sigismund III Vasa and printed in Poznań by Barbara Wolrabowa and the heirs of Jan Wolrab in 1597. Princes Czartoryski Library in Kraków (805 III Cim), 33.4 MP full-resolution scan.",
+			"categories": [
+				"1597 books",
+				"Polish-language books",
+				"16th-century books from Poland",
+				"Stanisław Karnkowski",
+				"Title pages"
+			],
+			"date_override": "1597"
+		},
+		{
+			"seq": 4,
+			"stem": "Kazimierz Jan Woysznarowicz - Kazanie o bł. Jozafacie Kuncewiczu Kraków Franciszek Cezary 1647 title page (Polona P-17-q-46-11)",
+			"description_en": "Title page of Krwawa Chrystusowa Winnica albo Kazanie o błogosławionym Jozafacie Kuncewiczu, archiepiskopie połockim (sermon on Archbishop of Polotsk Josaphat Kuntsevych) by Kazimierz Jan Woysznarowicz (d. 1680), printed in Kraków by Franciszek Cezary (1583–1651) in 1647. Hieronim Łopaciński Voivodeship Public Library in Lublin (P-17-q-46(11)), 8.5 MP full-resolution scan.",
+			"categories": [
+				"1647 books",
+				"Polish-language books",
+				"Josaphat Kuntsevych",
+				"Title pages"
+			],
+			"date_override": "1647"
+		},
+		{
+			"seq": 5,
+			"stem": "Samuel of Morocco - Epistola albo List Rabi Samuela Kraków 1538 Helena Unglerowa woodcut title page (Polona BJ St. Dr. Cim. 52)",
+			"description_en": "Renaissance woodcut-bordered title page of Epistola albo List Rabi Samuela (11th-century treatise attributed to Samuel of Morocco, translated into Polish), printed in Kraków at the press of Helena Unglerowa (d. 1551) in 1538. Jagiellonian Library (BJ St. Dr. Cim. 52), 12.2 MP full-resolution scan.",
+			"categories": [
+				"1538 books",
+				"Polish-language books",
+				"16th-century books from Poland",
+				"16th-century woodcuts",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1538"
+		},
+		{
+			"seq": 6,
+			"stem": "Gérard de Jode after Stanisław Porębski - Ducatus Oswieczime et Zatoriensis descriptio Antwerp 1593 115 MP (Polona ZZK 35 992)",
+			"description_en": "Copperplate map Ducatus Oswieczime et Zatoriensis descriptio (Duchies of Oświęcim and Zator, southern Poland), compiled by Stanisław Porębski (ca. 1539–1581) and published in Antwerp by the widow and heirs of Gérard de Jode (1509–1591) in 1593. National Library of Poland (ZZK 35 992), 114.8 MP full-resolution scan.",
+			"categories": [
+				"1593 maps",
+				"Maps by Gerard de Jode",
+				"Old maps of Poland",
+				"Oświęcim"
+			],
+			"date_override": "1593"
+		},
+		{
+			"seq": 7,
+			"stem": "Carl Flemming - Sicilien Glogau 1860 hand-outlined map 175 MP (Polona ZZK 18 529)",
+			"description_en": "Detailed hand-outlined map Sicilien (Sicily with insets of Palermo and Messina), published in Glogau by Carl Flemming in 1860. National Library of Poland (ZZK 18 529), 174.8 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Old maps of Sicily"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1860",
+			"author_override": "Verlag von C. Flemming (Glogau, 1860)"
+		},
+		{
+			"seq": 8,
+			"stem": "Wacław Aleksander Maciejowski - Polskie ziemie w II-VI wieku Warsaw Orgelbrand 1850 50 MP (Polona ZZK 1 679)",
+			"description_en": "Historical map Polskie ziemie w II–VI wieku po Chr. pod władzą różnych ludów zostające by Polish historian Wacław Aleksander Maciejowski (1792–1883), engraved by Henryk Hirszel (1809–1877) and published in Warsaw by Samuel Orgelbrand in 1850. National Library of Poland (ZZK 1 679), 49.9 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 9,
+			"stem": "Félix Delamarche - L Europe divisée en ses différens États Paris 1835 96 MP (Polona Lublin 8-VII)",
+			"description_en": "Hand-colored copperplate map L'Europe divisée en ses différens États by Félix Delamarche (1780–1835), published in Paris in 1835. Hieronim Łopaciński Voivodeship Public Library in Lublin (8/VII), 95.5 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Europe",
+				"Félix Delamarche"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 10,
+			"stem": "Antonio Salamanca - Tabula moderna Poloniae Ungariae Boemiae Germaniae Russiae Lithuae Rome 1548 188 MP (Polona ZZK 14 601)",
+			"description_en": "Renaissance copperplate map Tabula moderna Poloniae, Ungariae, Boemiae, Germaniae, Russiae, Lithuae, engraved and published in Rome by Antonio Salamanca (1478–1562) in 1548. National Library of Poland (ZZK 14 601), 187.7 MP full-resolution scan.",
+			"categories": [
+				"1548 maps",
+				"Antonio Salamanca",
+				"Old maps of Poland",
+				"Old maps of Central Europe"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1548",
+			"author_override": "Antonio Salamanca (1478–1562)"
+		},
+		{
+			"seq": 11,
+			"stem": "Hebdów Vistula peninsula in West Galicia - hand-colored hydrographic profile map 1791 104 MP (Polona ZZK 46 885 A)",
+			"description_en": "Hand-drawn colored hydrographic survey Durchschnitt A: Der nach Hebdow gehörigen Landzunge in Westgalizien (Vistula river peninsula at Hebdów, West Galicia, 1791/1798). National Library of Poland (ZZK 46 885 A), 103.6 MP full-resolution scan.",
+			"categories": [
+				"1791 maps",
+				"Manuscript maps",
+				"Old maps of Galicia (Central Europe)",
+				"Vistula"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1791",
+			"author_override": "Anonymous Galician hydrographic surveyor (1791–1798)"
+		},
+		{
+			"seq": 12,
+			"stem": "Jonas Scultetus Schenk and Valk - Ducatus Silesiae Grotganus Grodków and Nysa Amsterdam ca 1690 161 MP (Polona ZZK 5 634)",
+			"description_en": "Hand-colored copperplate map Ducatus Silesiae Grotganus cum Districtu Episcopali Nissensi (Duchy of Grodków and Episcopal District of Nysa, Silesia) by Jonas Scultetus (1603–1664), published in Amsterdam by Petrus Schenk and Gerard Valk around 1690. National Library of Poland (ZZK 5 634), 160.7 MP full-resolution scan.",
+			"categories": [
+				"1690s maps",
+				"Jonas Scultetus",
+				"Old maps of Silesia",
+				"Nysa"
+			],
+			"date_override": "ca. 1690"
+		},
+		{
+			"seq": 16,
+			"stem": "Aleksander Orłowski - Fantaisies dessinées Lithographiquement frontispiece 1819 68 MP (Polona G.53890-II)",
+			"description_en": "Lithographed illustrated frontispiece for the album Fantaisies dessinées Lithographiquement par Alexandre Orlowskj, drawn on stone by Aleksander Orłowski (1777–1832) in 1819. National Library of Poland (G.53890/II), 68.0 MP full-resolution scan.",
+			"categories": [
+				"Aleksander Orłowski",
+				"1819 prints",
+				"Frontispieces"
+			],
+			"use_artwork_template": true,
+			"date_override": "1819"
+		},
+		{
+			"seq": 22,
+			"stem": "Konrad Brandel - Portrait of siblings Aniela and Bogusław Kraszewski Warsaw 1872 (Polona Kraszewscy 6)",
+			"description_en": "Albumen carte-de-visite double portrait of siblings Aniela and Bogusław Kraszewski, photographed in Warsaw by Konrad Brandel (1838–1920) in 1872 (Konrad Brandel Warszawa studio imprint on verso). National Library of Poland (Pamiątki rodziny Kraszewskich 6), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1872 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 23,
+			"stem": "Teodor Szajnok - Portrait of daughter of Stefania Gnoińska Lviv 1863 20 MP (Polona F.87713-AFF.I-77)",
+			"description_en": "Albumen studio portrait of the daughter of Stefania Gnoińska, photographed in Lviv by Teodor Szajnok (1833–1894) in 1863 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.87713/AFF.I-77), 19.5 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"1863 portrait photographs"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 24,
+			"stem": "Teodor Szajnok - Portrait of Prince Leon Sapieha Lviv ante 1868 21 MP (Polona F.87731-AFF.I-77)",
+			"description_en": "Albumen studio portrait of Prince Leon Sapieha (1803–1878), Marshal of the Diet of Galicia and Lodomeria, photographed in Lviv by Teodor Szajnok (1833–1894) before 1868 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.87731/AFF.I-77), 20.6 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"Leon Sapieha",
+				"1860s portrait photographs"
+			],
+			"date_override": "before 1868"
+		},
+		{
+			"seq": 25,
+			"stem": "Teodor Szajnok - Portrait of a gentleman of the Hewritz family Lviv ante 1867 (Polona F.120929-AFF.III-151)",
+			"description_en": "Albumen carte-de-visite portrait of a gentleman of the Hewritz family, photographed in Lviv by Teodor Szajnok (1833–1894) before 1867 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.120929/AFF.III-151), 3.6 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1867"
+		},
+		{
+			"seq": 26,
+			"stem": "Teodor Szajnok - Portrait of Klementyna Tyszkiewiczowa née Potocka Lviv ca 1870 (Polona F.13882)",
+			"description_en": "Albumen carte-de-visite portrait of Countess Klementyna Tyszkiewiczowa née Potocka, photographed in Lviv by Teodor Szajnok (1833–1894) around 1870 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.13882), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Edward Trzemeski - Pidhirtsi Castle Podhorce eastern antechamber interior photograph ca 1880 (Polona F.20282)",
+			"description_en": "Albumen interior photograph of the eastern antechamber with glassware display at Pidhirtsi (Podhorce) Castle, photographed by Edward Trzemeski (1843–1905) around 1880. National Library of Poland (F.20282), 4.6 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"1880s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 72 (9 February 1861) illustrated front page (Polona 1861)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Tygodnik Illustrowany, Vol. 3, No. 72 (9 February 1861), published in Warsaw by Józef Unger (1817–1874). National Library of Poland, 17.5 MP full-resolution scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-02-09",
+			"author_override": "Published by Józef Unger (1817–1874)"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - Powrót wiosny Warsaw Gebethner and Wolff ca 1870 title page 31 MP (Polona Mus.III.127.900)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Powrót wiosny (lyrics by Gustaw Zieliński), published in Warsaw by Gebethner & Wolff around 1870. National Library of Poland (Mus.III.127.900), 30.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanisław Moniuszko - Czwarty śpiewnik domowy Znasz-li ten kraj Vilnius Zawadzki ca 1857 title page (Polona BJ Muz. 11292 III 15)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Czwarty śpiewnik domowy: Znasz-li ten kraj (after Johann Wolfgang von Goethe), published in Vilnius by Józef Zawadzki around 1857. Jagiellonian Library (BJ Muz. 11292 III 15), 14.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1857"
+		},
+		{
+			"seq": 31,
+			"stem": "Stanisław Moniuszko - Do Boga Rodzicy modlitwa Warsaw Hösick ca 1880 title page (Polona Mus.III.127.892)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) sacred song Do Boga Rodzicy: modlitwa, published in Warsaw by Ferdynand Hösick around 1880. National Library of Poland (Mus.III.127.892), 21.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanisław Moniuszko - Pieśń do Wilii Vilnius Zawadzki 1859 title page (Polona Mus.III.127.812)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Pieśń do Wilii (\"Wilija naszych strumieni rodzica\", lyrics by Adam Mickiewicz), published in Vilnius by Józef Zawadzki (engraved in Leipzig by C. G. Röder) in 1859. National Library of Poland (Mus.III.127.812), 12.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"Adam Mickiewicz",
+				"1850s music"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanisław Moniuszko - Straszny dwór Act 2 No. 8 Duettino Warsaw Gebethner and Wolff 1865 title page (Polona BJ Muz. 10181 III 8)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) opera Straszny dwór (libretto by Jan Chęciński), Act 2 No. 8 Duettino przy laniu wosku, published in Warsaw by Gebethner & Wolff in 1865. Jagiellonian Library (BJ Muz. 10181 III 8), 14.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Straszny dwór",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 34,
+			"stem": "Stanisław Moniuszko arr. Adolf Sonnenfeld - Znasz-li ten kraj Op. 73 No. 2 Warsaw Hösick ca 1884 title page (Polona Mus.III.94.842)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Znasz-li ten kraj, Op. 73 No. 2, arranged by Adolf Gustaw Sonnenfeld (1837–1914) and published in Warsaw by Ferdynand Hösick around 1884. National Library of Poland (Mus.III.94.842), 13.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1884"
+		},
+		{
+			"seq": 35,
+			"stem": "Stanisław Moniuszko - Verbum nobile No. 5 Duettino Warsaw Sennewald ante 1865 title page (Polona Mus.III.63.169-5)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) one-act comic opera Verbum nobile (libretto by Jan Chęciński), No. 5 Duettino, published in Warsaw by Gustaw Sennewald before 1865. National Library of Poland (Mus.III.63.169/5), 12.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "before 1865"
+		}
+	]
+}
