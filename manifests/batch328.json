@@ -1,0 +1,256 @@
+{
+	"batch": 328,
+	"description": "Polona Batch 328 (1485 Servasanctus / 1489 Herolt red title / 1495 Pope John XXI / 1498 Pelbartus of Temesvar editio princeps incunabula, 1673 Konigsberg De Arthritide, six 39-191 MP maps incl. 191 MP 1883 Wunschelburg, 116 MP 1765 Bourgoin Poland, 114 MP 1808 Plan Wilna, 104-112 MP 1860 Cranz & 1880 Friedland, 138 MP 1807 Vogel/Smuglewicz St. Anne Church in Vilnius, Smokowski Casimir IV & four 1788 Chodowiecki Frederick II etchings, Ninci Dying Gaul & Alinari Porta Pia photographs, 1861 Tygodnik Illustrowany nr 81)",
+	"creator_death_years": {
+		"Jan XXI (papież ; około 1220-1277)": 1277,
+		"Servasanctus de Faenza": 1300,
+		"Pelbartus de Themeswar": 1504,
+		"Herolt, Johann (1380?-1468) Autor": 1468,
+		"Smokowski, Wincenty (1797-1876)": 1876,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Ninci, Giuseppe (1823-1890)": 1890
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pope John XXI Peter of Spain - Summulae logicales incunabulum title page Hagenau Heinrich Gran 1495 (Polona BJ St. Dr. Inc. 262)",
+			"description_en": "1495 Hagenau incunabulum title page of Pope John XXI's (Peter of Spain, ca. 1220–1277) Summulae logicales with commentary on Marsilius of Inghen, printed by Heinrich Gran with Jagiellonian Collegium Maius provenance inscription. Jagiellonian Library (BJ St. Dr. Inc. 262), 21.4 MP scan.",
+			"categories": [
+				"1495 books",
+				"Latin-language books",
+				"Ioannes XXI",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1495"
+		},
+		{
+			"seq": 4,
+			"stem": "Friedrich Lepner and Matthaus Neumann - Disputatio medica de arthritide title page Konigsberg 1673 (Polona BJ Cam. M. X. 14 3)",
+			"description_en": "1673 Königsberg academic medical disputation title page (Disputatio medica de arthritide) presided over by Friedrich Lepner (d. 1701) with respondent Matthäus Neumann, printed by Pascha Mense. Jagiellonian Library (BJ Cam. M. X. 14 (3)), 19.0 MP scan.",
+			"categories": [
+				"1673 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1673",
+			"author_override": "Praeses Friedrich Lepner (d. 1701), respondent Matthäus Neumann (Königsberg, 1673)"
+		},
+		{
+			"seq": 5,
+			"stem": "Servasanctus of Faenza - Sermones de tempore et de sanctis incunabulum opening leaf Reutlingen 1485 (Polona Inc.291.III)",
+			"description_en": "Two-column Gothic incunabulum opening folio of Franciscan preacher Servasanctus of Faenza's (ca. 1220–ca. 1300) Sermones de tempore et de sanctis, printed in Reutlingen by Johann Otmar in autumn 1485. Franciscan Library (Inc.291.III), 26.1 MP scan.",
+			"categories": [
+				"1485 books",
+				"Latin-language books"
+			],
+			"date_override": "1485"
+		},
+		{
+			"seq": 6,
+			"stem": "Pelbartus of Temesvar - Sermones Pomerii de tempore P. I-II incunabulum title page Hagenau 1498 (Polona Inc.261.II)",
+			"description_en": "1498 Hagenau first-edition incunabulum title page of Hungarian Franciscan preacher Pelbartus of Temesvár's (ca. 1435–1504) Sermones Pomerii de tempore (Parts I–II), printed by Heinrich Gran for Johann Rynman on 27 July 1498. Franciscan Library (Inc.261.II), 34.1 MP scan.",
+			"categories": [
+				"1498 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1498-07-27"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Herolt - Sermones Discipuli super epistolas de tempore red rubricated incunabulum title page Strasbourg 1489 (Polona SD Inc.F.1371 adl.)",
+			"description_en": "Red-printed incunabulum title page of Dominican preacher Johann Herolt's (ca. 1380–1468) Sermones Discipuli super epistolas de tempore, printed in Strasbourg by Johann Grüninger on 31 March 1489. National Library of Poland (SD Inc.F.1371 adl.), 17.3 MP scan.",
+			"categories": [
+				"1489 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1489-03-31"
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Christoph Schreiber - Gross- und Klein-Polen hand-colored map Leipzig pre-1730 39 MP (Polona ZZK 46 256 A)",
+			"description_en": "Early 18th-century hand-colored copperplate map of Greater and Lesser Poland divided into voivodeships (Gros- und Klein-Polen in seine Woiwodschaften eingetheilet), published in Leipzig by Johann Christoph Schreiber before 1730. National Library of Poland (ZZK 46 256 A), 39.2 MP full-resolution scan.",
+			"categories": [
+				"1730 maps",
+				"Old maps of Poland",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1730",
+			"author_override": "Published by Johann Christoph Schreiber (Leipzig, before 1730)"
+		},
+		{
+			"seq": 10,
+			"stem": "Pierre Bourgoin - Royaume de Pologne Grand Duche de Lithuanie et Royaume de Prusse Paris 1765 116 MP (Polona ZZK 14 834)",
+			"description_en": "1765 French copperplate map of the Polish-Lithuanian Commonwealth and the Kingdom of Prussia (Royaume de Pologne, Grand Duché de Lithuanie et Royaume de Prusse), engraved and published in Paris by Pierre Bourgoin. National Library of Poland (ZZK 14 834), 116.2 MP full-resolution scan.",
+			"categories": [
+				"1765 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1765",
+			"author_override": "Pierre Bourgoin (Paris, 1765)"
+		},
+		{
+			"seq": 11,
+			"stem": "Royal Prussian General Staff - Cranz 15 East Prussia topographic map 1860 104 MP (Polona M-6057)",
+			"description_en": "1860 Royal Prussian General Staff (Königlich-Preußischer Generalstab) topographic map sheet Cranz 15 covering Zelenogradsk and the base of the Curonian Spit in East Prussia. Nicolaus Copernicus University Library in Toruń (M-6057), 103.5 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Old maps of East Prussia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1860",
+			"author_override": "Königlich-Preußischer Generalstab (1860)"
+		},
+		{
+			"seq": 12,
+			"stem": "Royal Prussian General Staff - Friedland in Ostpreussen topographic map 1880 112 MP (Polona M-4971)",
+			"description_en": "1880 Royal Prussian General Staff topographic map sheet Friedland i. Ostpr. (Pravdinsk, East Prussia). Nicolaus Copernicus University Library in Toruń (M-4971), 111.8 MP full-resolution scan.",
+			"categories": [
+				"1880 maps",
+				"Old maps of East Prussia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1880",
+			"author_override": "Königlich-Preußischer Generalstab (1880)"
+		},
+		{
+			"seq": 14,
+			"stem": "Plan of Vilnius Plan Wilna historical city map 1808 114 MP (Polona ZZK 8 162 1-17)",
+			"description_en": "1808 historical city plan of Vilnius (Plan Wilna) showing the Neris River, Old Town street grid, and surrounding suburbs. National Library of Poland (ZZK 8 162/1-17), 114.3 MP full-resolution scan.",
+			"categories": [
+				"1808 maps",
+				"Old maps of Vilnius"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1808",
+			"author_override": "Anonymous cartographer (1808)"
+		},
+		{
+			"seq": 15,
+			"stem": "Royal Prussian Land Survey - Wunschelburg 3188 Lower Silesia Messtischblatt map 1883 191 MP (Polona M-1328 2)",
+			"description_en": "1883 Royal Prussian Land Survey (Königliche Preußische Landesaufnahme) 1:25,000 topographic Messtischblatt map sheet Wünschelburg 3188 (Radków and the Table Mountains, Lower Silesia). Nicolaus Copernicus University Library in Toruń (M-1328(2)), 191.2 MP full-resolution scan.",
+			"categories": [
+				"1883 maps",
+				"Old maps of Silesia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1883",
+			"author_override": "Königliche Preußische Landesaufnahme (1883)"
+		},
+		{
+			"seq": 16,
+			"stem": "Wincenty Smokowski - King Casimir IV Jagiellon historical illustration Warsaw 1843-1846 49 MP (Polona BJ Graf. I. 7366)",
+			"description_en": "1843–1846 Warsaw historical illustration depicting King Casimir IV Jagiellon (Kazimierz Jagiellończyk, 1427–1492) by Wincenty Smokowski (1797–1876). Jagiellonian Library (BJ Graf. I. 7366), 48.6 MP full-resolution scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"Casimir IV Jagiellon",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1843-1846"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Anecdoten aus dem Leben Friedrichs II Anecd. IX etching 1788 (Polona G.1077 Sz.)",
+			"description_en": "1788 historical etching by Daniel Chodowiecki (1726–1801) from Anecdoten aus dem Leben Friedrichs II (Anecd. IX). National Library of Poland (G.1077/Sz.), 26.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Frederick II of Prussia",
+				"1788 prints"
+			],
+			"date_override": "1788"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Anecdoten aus dem Leben Friedrichs II Anecd. XII Wenn es so ist etching 1788 (Polona G.1081 Sz.)",
+			"description_en": "1788 historical etching by Daniel Chodowiecki (1726–1801) from Anecdoten aus dem Leben Friedrichs II (Anecd. XII: \"Wenn es so ist denn werd ich wohl bezahlen müssen\"). National Library of Poland (G.1081/Sz.), 28.9 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Frederick II of Prussia",
+				"1788 prints"
+			],
+			"date_override": "1788"
+		},
+		{
+			"seq": 21,
+			"stem": "Zygmunt Vogel after Franciszek Smuglewicz - View of Church of Saint Anne in Vilnius 1807 138 MP (Polona G.10973 III)",
+			"description_en": "Monumental 1807 architectural view of the Gothic Church of St. Anne in Vilnius (Widok kościoła Ś. Anny w Wilnie / Vue de l'Église de S. Anne à Vilna), executed by Zygmunt Vogel (1764–1826) after Franciszek Smuglewicz (1745–1807). National Library of Poland (G.10973/III), 137.5 MP full-resolution scan.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Franciszek Smuglewicz",
+				"Church of St. Anne, Vilnius in art",
+				"1807 prints"
+			],
+			"date_override": "1807"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Anecdoten aus dem Leben Friedrichs II Anecd. IV etching 1788 (Polona G.1071 Sz.)",
+			"description_en": "1788 historical etching by Daniel Chodowiecki (1726–1801) from Anecdoten aus dem Leben Friedrichs II (Anecd. IV). National Library of Poland (G.1071/Sz.), 27.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Frederick II of Prussia",
+				"1788 prints"
+			],
+			"date_override": "1788"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Anecdoten aus dem Leben Friedrichs II Anecd. XI Hier bin ich etching 1788 (Polona G.1079 Sz.)",
+			"description_en": "1788 historical etching by Daniel Chodowiecki (1726–1801) from Anecdoten aus dem Leben Friedrichs II (Anecd. XI: \"Hier bin ich\"). National Library of Poland (G.1079/Sz.), 27.4 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Frederick II of Prussia",
+				"1788 prints"
+			],
+			"date_override": "1788"
+		},
+		{
+			"seq": 25,
+			"stem": "Giuseppe Ninci - Dying Gaul sculpture in the Capitoline Museums Rome albumen photograph ca 1870 46 MP (Polona F.59466 VI)",
+			"description_en": "Albumen photograph (ca. 1870) by Rome photographer Giuseppe Ninci (1823–1890) depicting the ancient Roman marble statue Dying Gaul (Gladiatore) in the Capitoline Museums, Rome. National Library of Poland (F.59466/VI), 46.0 MP full-resolution scan.",
+			"categories": [
+				"Dying Gaul",
+				"1870s photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "Fratelli Alinari - Porta Pia designed by Michelangelo in Rome albumen photograph ca 1880 55 MP (Polona F.12452 IV)",
+			"description_en": "Architectural albumen photograph (ca. 1880) by Fratelli Alinari (ed.ne Alinari) showing Porta Pia in Rome, designed by Michelangelo (veduta animata). National Library of Poland (F.12452/IV), 55.3 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Porta Pia",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo Alinari 1832–1865, Giuseppe Alinari 1836–1890, Romualdo Alinari 1830–1890)"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 81 13 April 1861 front page Warsaw (Polona)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Tygodnik Illustrowany (Vol. 3, No. 81, 13 April 1861), published by Józef Unger (1817–1874). National Library of Poland, 17.3 MP scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-04-13",
+			"author_override": "Published by Józef Unger (1817–1874), Warsaw 1861"
+		}
+	]
+}
