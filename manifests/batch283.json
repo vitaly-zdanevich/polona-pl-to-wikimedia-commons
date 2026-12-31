@@ -1,0 +1,303 @@
+{
+	"batch": 283,
+	"summary_title": "Add Polona Batch 283 (24 verified full-res scans)",
+	"summary_body": "24 curated full-resolution scans (COM:OVERCAT parent-pruned): 1650 Krakow Franciszek Cezary Niewiarowski funeral sermon, seven 22-169 MP historical maps (169 MP 1757 Muller/Covens & Mortier Bohemia, 108 MP 1862 Maurice Block/August Petermann European power balance, 64 MP ca. 1628 Munster Poland & Hungary, 46 MP 1719 London Pomponius Mela Caspian, 36 MP 1572 Munster Poland, 26 MP ca. 1850 Moscow Crusades Europe, 22 MP 1714 Paris Giffart Poland), eight master prints (95 MP J. Orlowski, 32 MP Ridinger angry bear, 1835 Kielisinski after Chodowiecki offering snuff to Death, three 1784-1800 Norblin etchings, 1843 Oleszczynski, 1837 Adolf Piwarski), 24 MP Teodor Szajnok studio double portrait, and seven Moniuszko scores.",
+	"creator_death_years": {
+		"Niewiarowski, Aleksander Andrzej Autor": 1680,
+		"Müller, Johann Christoph (1673-1721)": 1721,
+		"Block, Maurice (1816-1901). Autor": 1901,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Piwarski, Adolf (1817-1870)": 1870,
+		"Szajnok, Teodor (1833-1894). Fotografie": 1894,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Aleksander Andrzej Niewiarowski - Pozew śmierci dany Kraków Franciszek Cezary 1650 title page (Polona SD XVII.3.16070)",
+			"description_en": "Title page of Pozew śmierci dany i godne responsa jej, funeral sermon for Maciej Rybieński by Dominican prior Aleksander Andrzej Niewiarowski, printed in Kraków by Franciszek Cezary (1583–1651) in 1650. National Library of Poland (SD XVII.3.16070), 7.8 MP full-resolution scan.",
+			"categories": [
+				"1650 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Christoph Müller - Le Royaume de Bohême Covens and Mortier Amsterdam 1757 169 MP (Polona ZZK 12 628)",
+			"description_en": "Copperplate map Le Royaume de Bohême divisée en ses douze cercles (Kingdom of Bohemia in twelve districts) by Johann Christoph Müller (1673–1721), published in Amsterdam by Covens & Mortier in 1757. National Library of Poland (ZZK 12 628), 169.1 MP full-resolution scan.",
+			"categories": [
+				"1757 maps",
+				"Johann Christoph Müller",
+				"Old maps of Bohemia"
+			],
+			"date_override": "1757"
+		},
+		{
+			"seq": 4,
+			"stem": "Pierre-François Giffart - La Pologne Paris 1714 hand-colored map 22 MP (Polona ZZK 54 287 A)",
+			"description_en": "Hand-colored copperplate map La Pologne suivant les degrés de l'Académie des Sciences de Paris, published in Paris by Pierre-François Giffart (1677–1758) in 1714. National Library of Poland (ZZK 54 287 A), 21.7 MP full-resolution scan.",
+			"categories": [
+				"1714 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1714",
+			"author_override": "Pierre-François Giffart (1677–1758)"
+		},
+		{
+			"seq": 5,
+			"stem": "Sebastian Münster - De regno et tota regione Poloniae Cosmographia woodcut map Basel 1572 36 MP (Polona ZZK 54 309 A)",
+			"description_en": "Renaissance woodcut map of Poland and Sarmatia (De regno & tota regione Poloniae, Liber IIII) from the 1572 Basel edition of Sebastian Münster's (1488–1552) Cosmographia printed by Heinrich Petri. National Library of Poland (ZZK 54 309 A), 36.1 MP full-resolution scan.",
+			"categories": [
+				"1572 maps",
+				"Maps by Sebastian Münster",
+				"Old maps of Poland",
+				"16th-century woodcuts"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1572",
+			"author_override": "Sebastian Münster (1488–1552), printed by Heinrich Petri (1508–1579)"
+		},
+		{
+			"seq": 7,
+			"stem": "Sebastian Münster - Landtafel des Ungerlands Polands Reussen Littaw Walachen und Bulgaren Basel ca 1628 64 MP (Polona ZZK 14 643)",
+			"description_en": "Woodcut map Landtafel des Ungerlands, Polands, Reussen, Littaw, Walachen und Bulgaren from Sebastian Münster's (1488–1552) Cosmographia, printed in Basel by the Henricpetri press around 1628. National Library of Poland (ZZK 14 643), 63.8 MP full-resolution scan.",
+			"categories": [
+				"1620s maps",
+				"Maps by Sebastian Münster",
+				"Old maps of Poland",
+				"Old maps of Hungary"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1628",
+			"author_override": "Sebastian Münster (1488–1552), printed by Henricpetri press"
+		},
+		{
+			"seq": 8,
+			"stem": "Pomponius Mela - Ancient map of Caspian and Sarmatian peoples London William Taylor 1719 46 MP (Polona ZZK 23 590)",
+			"description_en": "Hand-colored copperplate classical geography map dedicated to John Newcombe (Caspianorum Gentiumque iis confinium Tabella from Pomponius Mela's De situ orbis), published in London by William Taylor in 1719. National Library of Poland (ZZK 23 590), 46.0 MP full-resolution scan.",
+			"categories": [
+				"1719 maps",
+				"Old maps of the Caspian Sea",
+				"Pomponius Mela"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1719",
+			"author_override": "After Pomponius Mela, published by William Taylor (London, 1719)"
+		},
+		{
+			"seq": 9,
+			"stem": "Maurice Block and August Petermann - Die Machtverhältnisse der europäischen Staaten Gotha Perthes 1862 108 MP (Polona ZZK 0.1 099)",
+			"description_en": "Color lithographed thematic statistical map Die Machtverhältnisse der europäischen Staaten (Balance of power of European states) by economist Maurice Block (1816–1901), drawn by Armin Welcker and edited by August Petermann (1822–1878), published in Gotha by Justus Perthes in 1862. National Library of Poland (ZZK 0.1 099), 107.8 MP full-resolution scan.",
+			"categories": [
+				"1862 maps",
+				"Old maps of Europe",
+				"August Heinrich Petermann"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 10,
+			"stem": "Evropa v nachale krestovykh pokhodov - Russian map of Europe at the First Crusade Moscow ca 1850 26 MP (Polona ZZK 9 333 A)",
+			"description_en": "Russian-language historical map Европа в начале крестовых походов (Europe at the beginning of the Crusades), lithographed in Moscow by Johann Wilhelm Bachmann (1819–1906) around 1850. National Library of Poland (ZZK 9 333 A), 25.7 MP full-resolution scan.",
+			"categories": [
+				"1850s maps",
+				"Old maps of Europe",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "Lithographed by Johann Wilhelm Bachmann (1819–1906)"
+		},
+		{
+			"seq": 11,
+			"stem": "Portrait of J. Orłowski - 19th-century Polish lithograph 1801-1850 95 MP (Polona G.3727-II)",
+			"description_en": "Large-format 19th-century lithographed bust portrait inscribed J. Orłowski, printed between 1801 and 1850. National Library of Poland (G.3727/II), 95.3 MP full-resolution scan.",
+			"categories": [
+				"19th-century portrait lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"allow_anonymous_override": true,
+			"date_override": "1801–1850",
+			"author_override": "Anonymous Polish lithographer (1801–1850)"
+		},
+		{
+			"seq": 12,
+			"stem": "Johann Elias Ridinger - Ein erzürnter Bahr N. 68 copperplate engraving pre-1767 32 MP (Polona G.9281)",
+			"description_en": "Baroque wildlife copperplate engraving Ein erzürnter Bahr. N. 68 (An angry bear standing in a woodland), engraved by Johann Elias Ridinger (1698–1767) before 1767. National Library of Poland (G.9281), 32.4 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Bears in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 13,
+			"stem": "Antoni Oleszczyński - Bohemian envoys offering the crown to Vladislaus son of Casimir IV Jagiellon 1843 (Polona G.1803)",
+			"description_en": "Historical engraving Posłowie czescy ofiarowują koronę Władysławowi synowi Kazimierza Jagiellończyka (Bohemian envoys offering the crown of Bohemia to Vladislaus II in 1471), engraved by Antoni Oleszczyński (1794–1879) after Władysław Oleszczyński in 1843. National Library of Poland (G.1803), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Vladislaus II of Bohemia and Hungary",
+				"19th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1843"
+		},
+		{
+			"seq": 14,
+			"stem": "Kajetan Kielisiński after Daniel Chodowiecki - Daniel Chodowiecki offering snuff to Death etching Medyka 1835 (Polona BJ Graf. I. 8775)",
+			"description_en": "Satirical etching Daniel Chodowiecki częstujący Śmierć tabaką (Daniel Chodowiecki offering a pinch of snuff to Death), etched by Kajetan Wincenty Kielisiński (1808–1849) in Medyka in 1835 after a drawing by Daniel Chodowiecki (1726–1801). Jagiellonian Library (BJ Graf. I. 8775), 7.1 MP full-resolution scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Daniel Chodowiecki",
+				"Death in art",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1835"
+		},
+		{
+			"seq": 15,
+			"stem": "Jean-Pierre Norblin de la Gourdaine - Head of a man in a turban etching 1784 (Polona G.67039)",
+			"description_en": "Rembrandt-inspired tronie etching depicting the head of a bearded man wearing an Oriental turban (Głowa męska w zawoju z fontaziem), etched by Jean-Pierre Norblin de la Gourdaine (1745–1830) in 1784. National Library of Poland (G.67039), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1784"
+		},
+		{
+			"seq": 16,
+			"stem": "Jean-Pierre Norblin de la Gourdaine - Bust of a young man etching 1784 26 MP (Polona G.66822)",
+			"description_en": "Expressive portrait etching depicting the bust of a young man (Popiersie młodego mężczyzny), etched by Jean-Pierre Norblin de la Gourdaine (1745–1830) in 1784. National Library of Poland (G.66822), 26.3 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1784"
+		},
+		{
+			"seq": 17,
+			"stem": "Jean-Pierre Norblin de la Gourdaine - Pensive bearded man Zamyślony etching 1774-1800 (Polona G.67048)",
+			"description_en": "Rembrandt-inspired etching depicting a pensive bearded man in fur cap resting his chin on his hand (Zamyślony), etched by Jean-Pierre Norblin de la Gourdaine (1745–1830) between 1774 and 1800. National Library of Poland (G.67048), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1774–1800"
+		},
+		{
+			"seq": 18,
+			"stem": "Adolf Piwarski - Portrait of Emma Sturm de Hirschfeld Bayer lithograph Warsaw 1837 26 MP (Polona G.3656)",
+			"description_en": "Lithographed portrait of Emma Sturm de Hirschfeld, wife of Kingdom of Poland civil engineer Maciej Bayer, drawn by Adolf Piwarski (1817–1870) and printed in Warsaw by Walenty Bułakowski in 1837. National Library of Poland (G.3656), 25.5 MP full-resolution scan.",
+			"categories": [
+				"19th-century portrait lithographs",
+				"National Library of Poland"
+			],
+			"use_artwork_template": true,
+			"date_override": "1837"
+		},
+		{
+			"seq": 19,
+			"stem": "Teodor Szajnok - Studio double portrait of a woman and a man Lviv pre-1867 24 MP (Polona F.89869-III)",
+			"description_en": "Albumen studio double portrait of a woman in crinoline dress and a gentleman, photographed in Lviv by Teodor Szajnok (1833–1894) before 1867 (Teodor Szajnok Lwów studio stamp on verso). National Library of Poland (F.89869/III), 24.2 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"1860s portrait photographs"
+			],
+			"date_override": "before 1867"
+		},
+		{
+			"seq": 24,
+			"stem": "Stanisław Moniuszko - Tańce góralskie from Halka for piano four hands ca 1870 title page (Polona BJ Muz. 10167 III)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Tańce góralskie (Highlander Dances) from the opera Halka arranged for piano four hands, published in Warsaw and Kraków by Gebethner & Wolff around 1870. Jagiellonian Library (BJ Muz. 10167 III), 14.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Halka",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Stanisław Moniuszko - Powrót taty ballad by Adam Mickiewicz Vilnius Zawadzki ca 1860 title page 26 MP (Polona Mus.III.63.043)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) ballad Powrót taty (text by Adam Mickiewicz), published in Vilnius by Józef Zawadzki (printed in Leipzig by C. G. Röder) around 1860. National Library of Poland (Mus.III.63.043), 25.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"Adam Mickiewicz",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 26,
+			"stem": "Stanisław Moniuszko - Śpiew masek after Antoni Malczewski Maria Warsaw Friedlein 1853 score (Polona Mus.III.96.552)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) Śpiew masek (\"Ach, na tym świecie\", text from Antoni Malczewski's poem Maria), published in Warsaw by Rudolf Friedlein in 1853. National Library of Poland (Mus.III.96.552), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Sheet music"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanisław Moniuszko arr. Zygmunt Noskowski - Soldatenlied Breslau Hainauer ca 1885 score (Polona Mus.II.25.456)",
+			"description_en": "German-edition score page of Stanisław Moniuszko's (1819–1872) Soldatenlied arranged by Polish composer Zygmunt Noskowski (1846–1909), published in Breslau by Julius Hainauer around 1885. National Library of Poland (Mus.II.25.456), 13.7 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Zygmunt Noskowski",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Piąty śpiewnik domowy Piosnki sielskie Wiosna Vilnius Zawadzki ca 1880 title page (Polona Mus.III.106.343)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Piąty śpiewnik domowy: Piosnki sielskie (including Wiosna, lyrics by Stefan Witwicki), published in Vilnius by Józef Zawadzki around 1880. National Library of Poland (Mus.III.106.343), 13.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - Halka No. 7 Recit. i Aria O jakżebym klęczeć już chciała Warsaw ca 1880 title page (Polona Mus.III.87.663-7)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) opera Halka (libretto by Włodzimierz Wolski), No. 7 Recitativo and Aria \"O jakżebym klęczeć już chciała\", published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.87.663/7), 11.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Halka",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanisław Moniuszko - Starość Vilnius Maurycy Orgelbrand 1857 score (Polona BJ Muz. 32434 III-12)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) song Starość (Polish translation by Władysław Syrokomla), published in Vilnius by Maurycy Orgelbrand in 1857. Jagiellonian Library (BJ Muz. 32434 III /12), 11.7 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1857"
+		}
+	]
+}
