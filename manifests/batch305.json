@@ -1,0 +1,271 @@
+{
+	"batch": 305,
+	"description": "Polona Batch 305 (unique 1535 Wietor Szymon Zacjusz, 161 MP 1639 Hondius Gastinois, 100 MP 1783 Stackhouse Poland, 60 MP 1608 Grodecki/Quad Poland, twin Lelewel 1810/1815 maps, Beyer & Mieczkowski portraits incl. 11x upgraded Deotyma, Kania & autographed Kątski, Chopin)",
+	"creator_death_years": {
+		"Zacius, Szymon z Proszowic": 1591,
+		"Lelewel, Joachim (1786-1861). Autor": 1861,
+		"Lelewel, Joachim (1786-1861)": 1861,
+		"Morden, Robert (?-1703)": 1703,
+		"Grodecki, Wacław (ca 1535-1591)": 1591,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Szymon Zacjusz - Ad Illustrem Andream de Theczyn Kraków Hieronim Wietor 1535 woodcut title page (Polona BJ St. Dr. Cim. 107)",
+			"description_en": "Unique surviving copy (unikat) Renaissance woodcut-bordered title page of Polish humanist and future Protestant reformer Szymon Zacjusz z Proszowic's (ca. 1507–ca. 1591) Latin poem Ad Illustrem ac Magnificum Dominum Andream de Theczyn, printed in Kraków by Hieronim Wietor in 1535. Jagiellonian Library (BJ St. Dr. Cim. 107), 10.2 MP full-resolution scan.",
+			"categories": [
+				"1535 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1535"
+		},
+		{
+			"seq": 2,
+			"stem": "Joachim Lelewel - Pologne Duché de Varsovie en 1810 Paris Lille 1844 56 MP (Polona ZZK 5 904)",
+			"description_en": "Copperplate historical map Pologne: Duché de Varsovie en 1810 by Polish historian Joachim Lelewel (1786–1861), engraved by David Monnier and published in Paris (Librairie Polonaise) and Lille (Vanackère) in 1844. National Library of Poland (ZZK 5 904), 55.6 MP full-resolution scan.",
+			"categories": [
+				"1844 maps",
+				"Old maps of the Duchy of Warsaw",
+				"Joachim Lelewel"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 3,
+			"stem": "Firmin-Didot - La France à la mort de Charles V 1380 Paris 1840 (Polona 31-VIII)",
+			"description_en": "Hand-outlined historical map La France à la mort de Charles V (1380, Hundred Years' War), published in Paris by Firmin-Didot frères in 1840. Hieronim Łopaciński Public Library in Lublin (31/VIII), 3.0 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of France"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840",
+			"author_override": "Firmin-Didot frères (Paris, 1840)"
+		},
+		{
+			"seq": 4,
+			"stem": "Henricus Hondius - Gastinois et Senonois French regional map Amsterdam 1639 161 MP (Polona ZZK 9 240)",
+			"description_en": "Baroque Dutch copperplate regional map Gastinois et Senonois (Gâtinais and Sénonais, south of Paris) with ornate cartouche, published in Amsterdam by Henricus Hondius (1597–1651) in 1639. National Library of Poland (ZZK 9 240), 160.5 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Old maps of France",
+				"Maps by Hendrik Hondius the Younger"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1639",
+			"author_override": "Henricus Hondius (1597–1651)"
+		},
+		{
+			"seq": 5,
+			"stem": "Joachim Lelewel - Pologne Royaume de Pologne en 1815 Paris Lille 1844 55 MP (Polona ZZK 5 903)",
+			"description_en": "Copperplate historical map Pologne: Royaume de Pologne en 1815 (Congress Poland, Free City of Kraków, and partitioned lands) by Joachim Lelewel (1786–1861), published in Paris and Lille in 1844. National Library of Poland (ZZK 5 903), 55.0 MP full-resolution scan.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Poland",
+				"Joachim Lelewel"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 6,
+			"stem": "Robert Morden - Of Poland London Morden and Cockerill 1693 38 MP (Polona ZZK 22 667)",
+			"description_en": "Hand-colored English miniature copperplate map Of Poland with descriptive letterpress text from Geography Rectified by Robert Morden (d. 1703), published in London by Morden and Thomas Cockerill in 1693. National Library of Poland (ZZK 22 667), 37.7 MP full-resolution scan.",
+			"categories": [
+				"1693 maps",
+				"Old maps of Poland",
+				"Maps by Robert Morden"
+			],
+			"date_override": "1693"
+		},
+		{
+			"seq": 7,
+			"stem": "Eustache Hérisson - La Pologne Paris Desray 1816 30 MP (Polona ZZK 25 057)",
+			"description_en": "Hand-outlined French copperplate map La Pologne drawn by Eustache Hérisson (1759–1816), engraved by C. B. Glot, and published in Paris by Desray in 1816. National Library of Poland (ZZK 25 057), 29.5 MP full-resolution scan.",
+			"categories": [
+				"1816 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1816",
+			"author_override": "Eustache Hérisson (1759–1816), engraved by C. B. Glot (Paris, 1816)"
+		},
+		{
+			"seq": 8,
+			"stem": "Wacław Grodecki and Matthias Quad - Poloniae finitimarumque locorum descriptio Cologne Bussemacher 1608 60 MP (Polona ZZK 14 653)",
+			"description_en": "Hand-colored Renaissance copperplate map Poloniae finitimarumque locorum descriptio by Matthias Quad (1557–1613) after Wacław Grodecki (ca. 1535–1591), published in Cologne by Johann Bussemacher in 1608. National Library of Poland (ZZK 14 653), 59.9 MP full-resolution scan.",
+			"categories": [
+				"1608 maps",
+				"Old maps of Poland",
+				"Maps by Matthias Quad"
+			],
+			"date_override": "1608"
+		},
+		{
+			"seq": 9,
+			"stem": "Thomas Stackhouse and Samuel John Neele - Present Poland Prussia etc. London 1783 100 MP (Polona ZZK 14 884)",
+			"description_en": "Hand-colored copperplate map Present Poland, Prussia, &c. depicting the Polish-Lithuanian Commonwealth after the First Partition (1772), published in London by Thomas Stackhouse (1756–1836) and engraved by Samuel John Neele (1758–1824) in 1783. National Library of Poland (ZZK 14 884), 100.1 MP full-resolution scan.",
+			"categories": [
+				"1783 maps",
+				"Old maps of Poland",
+				"Old maps of Prussia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1783",
+			"author_override": "Thomas Stackhouse (1756–1836), engraved by Samuel John Neele (1758–1824)"
+		},
+		{
+			"seq": 19,
+			"stem": "Karol Beyer - Portrait of Kajetan Witkowski Warsaw 1861 (Polona F.119179-W)",
+			"description_en": "Albumen carte-de-visite full-length portrait of Kajetan Witkowski wearing a top hat and overcoat, photographed in Warsaw by Karol Beyer (1818–1877) in 1861 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.119179/W), 3.8 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 20,
+			"stem": "Karol Beyer - Portrait of Canon Józef Wyszyński Warsaw 1861 (Polona F.119178-W)",
+			"description_en": "Albumen carte-de-visite seated portrait of Catholic Canon Father Józef Wyszyński (member of the 1861 Warsaw City Delegation), photographed in Warsaw by Karol Beyer (1818–1877) in 1861 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.119178/W), 3.8 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Portrait of Italian opera singer Madame Ferucci Warsaw ca 1869 (Polona F.624)",
+			"description_en": "Albumen carte-de-visite portrait of Italian opera singer Madame Ferucci (inscribed on verso \"Ferucci, Sångerska vid Italienska operan i Warschau 69\"), photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1869 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.624), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1869"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of composer and pianist Emanuel Kania Warsaw ca 1870 (Polona F.536)",
+			"description_en": "Albumen carte-de-visite portrait of Polish composer, pianist, and music critic Emanuel Kania (1827–1887), photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1870 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.536), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Emanuel Kania",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Autographed portrait of violin virtuoso Apolinary Kątski Warsaw ca 1875 (Polona F.538)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Polish violin virtuoso and Warsaw Music Institute founder Apolinary Kątski (1825–1879), bearing his signed dedication to Wincenty Majewski on verso, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1875 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.538), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Apolinary Kątski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Portrait of poet Jadwiga Łuszczewska Deotyma Warsaw ca 1870 10 MP (Polona F.6718-AFF.I-2)",
+			"description_en": "Albumen studio full-length portrait of renowned Polish poet and salonnière Jadwiga Łuszczewska (pen name Deotyma, 1834–1908), photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1870 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.6718/AFF.I-2), 10.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Jadwiga Łuszczewska",
+				"1870s portrait photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin - Piano Concerto No. 1 Op. 11 Leipzig Fr. Kistner 1858 title page 29 MP (Polona Mus.III.109.314)",
+			"description_en": "Engraved title page of Frédéric Chopin's (1810–1849) Grand Concerto pour le pianoforte, Op. 11 (dedicated to Friedrich Kalkbrenner), published in Leipzig by Fr. Kistner in 1858. National Library of Poland (Mus.III.109.314), 28.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - 25 Préludes Op. 45 Warsaw Gebethner St. Petersburg Wessel ca 1885 illustrated cover (Polona BJ Muz. 10768 III)",
+			"description_en": "Architectural-framed portrait cover of Edition W. Bessel / Gebethner & Wolff Compositions pour le piano par Fr. Chopin edited by Karol Mikuli (1819–1897) for 25 Préludes (Op. 45), published in Warsaw and Saint Petersburg around 1885. Jagiellonian Library (BJ Muz. 10768 III), 12.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 27,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - Brillanter Walzer Op. 34 No. 1 London Lengnick Leipzig Kistner ca 1880 score (Polona BJ Muz. 10493 III 8-2)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Grande Valse brillante in A-flat major, Op. 34 No. 1, edited by Karol Mikuli (1819–1897) and published by Alfred Lengnick & Fr. Kistner around 1880. Jagiellonian Library (BJ Muz. 10493 III 8/2), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Frédéric Chopin - Deux Polonaises Op. 40 Paris Richault ca 1850 title page (Polona BJ Muz. 6125 IV)",
+			"description_en": "Engraved title page of Frédéric Chopin's (1810–1849) 2 Polonaises pour le piano, Op. 40 (Military Polonaise, dedicated to Julian Fontana), published in Paris by Richault around 1850. Jagiellonian Library (BJ Muz. 6125 IV), 14.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 29,
+			"stem": "Frédéric Chopin ed. Karl Klindworth - Valses Complètes Warsaw Kyiv Leon Idzikowski ca 1870 silhouette cover (Polona Mus.II.24.861)",
+			"description_en": "Cover featuring a silhouette medallion portrait of Frédéric Chopin (1810–1849) for Valses Complètes, published in Warsaw and Kyiv by Leon Idzikowski (Klindworth edition) around 1870. National Library of Poland (Mus.II.24.861), 7.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Frédéric Chopin - Grande Valse brillante Op. 18 No. 1 Warsaw Gebethner and Wolff ca 1880 illustrated title page (Polona Mus.III.118.975)",
+			"description_en": "Illustrated series title page (Oeuvres de Fr. Chopin — Valses) for Frédéric Chopin's (1810–1849) Grande Valse brillante, Op. 18 No. 1, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.118.975), 12.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Frédéric Chopin ed. Karl Klindworth - 4 Scherzos Moscow P. Jurgenson ca 1880 red-framed title page 27 MP (Polona Mus.III.120.637)",
+			"description_en": "Red-bordered title page spread of Frédéric Chopin's (1810–1849) 4 Scherzos, edited by Karl Klindworth (1830–1916) and published in Moscow by P. Jurgenson around 1880. National Library of Poland (Mus.III.120.637), 27.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
