@@ -1,0 +1,316 @@
+{
+	"batch": 289,
+	"summary_title": "Add Polona Batch 289 (25 verified full-res scans)",
+	"summary_body": "25 curated full-resolution scans (COM:OVERCAT parent-pruned): 1522 woodcut Ecclesiastes, 1675 Krakow Saint Stanislaw Papczynski Templum Dei Mysticum, 30 MP 1671 Lviv Fredro sermon, 1660 Krakow Stawicki, seven 27-110 MP maps (110 MP 1800 Dwory Vistula hydrographic manuscript, 105 MP 1875 Osterode, 97 MP 1857 Stieler NW Germany/Low Countries, 76 MP 1856 Kajew, 70 MP 1844 Slowaczynski Ukraine/Poland, 68 MP 1652 Merian Driesen star fortress, Lelewel 1333 Poland), 1787 Chodowiecki engraving, five Karol Beyer photographs (incl. 82 MP 1856 Warsaw Exhibition of Antiquities Plate 8), four 1868 Klosy illustrated front pages (Nos. 134, 170, 173, 175), and four Moniuszko scores.",
+	"creator_death_years": {
+		"Stawicki, Sebastian (1622-1670). Autor": 1670,
+		"Bonawentura od św. Stanisława": 1700,
+		"Stanisław Papczyński (święty ; 1631-1701)": 1701,
+		"Lelewel, Joachim (1786-1861). Autor": 1861,
+		"Słowaczyński, Jędrzej (1807-1847). Autor": 1847,
+		"Chodowiecki, Daniel (1726-1801) Rytownik": 1801,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Sebastian Stawicki - Jastrzębiec Władysław Gonzaga Myszkowski funeral sermon Kraków 1660 title page (Polona SD XVII.3.16261)",
+			"description_en": "Title page of Jastrzębiec w piąci swoich własnościach, funeral sermon for Voivode of Kraków Władysław Gonzaga Myszkowski by Pauline preacher Sebastian Stawicki (1622–1670), printed in Kraków by the widow and heirs of Franciszek Cezary in 1660. National Library of Poland (SD XVII.3.16261), 16.5 MP full-resolution scan.",
+			"categories": [
+				"1660 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1660"
+		},
+		{
+			"seq": 2,
+			"stem": "Bonawentura od św. Stanisława - Połów do wieczności Karol Fredro funeral sermon Lviv 1671 title page 30 MP (Polona SD XVII.4.15819)",
+			"description_en": "Title page of Połów do wieczności dwóch jednorożców, funeral sermon for Karol Fredro and Joanna Snopkowska by Bonawentura od św. Stanisława, printed in Lviv by Jakub Mościcki on 19 January 1671. National Library of Poland (SD XVII.4.15819), 30.3 MP full-resolution scan.",
+			"categories": [
+				"1671 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1671-01-19"
+		},
+		{
+			"seq": 3,
+			"stem": "Ecclesiastes qui apud Hebraeos Coeleth dicitur - 1522 Renaissance woodcut title page (Polona 1522)",
+			"description_en": "Renaissance woodcut-bordered title page of Ecclesiastes qui apud Hebraeos Coeleth dicitur libellus sane utilissimus, printed in 1522. National Library of Poland, 5.0 MP full-resolution scan.",
+			"categories": [
+				"1522 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1522",
+			"author_override": "Anonymous 16th-century biblical edition (1522)"
+		},
+		{
+			"seq": 4,
+			"stem": "Saint Stanisław Papczyński - Templum Dei Mysticum Kraków Schedel 1675 opening page (Polona BJ Bien. A. IX. 16)",
+			"description_en": "Opening page of Templum Dei Mysticum by Polish Catholic priest and founder of the Congregation of Marian Fathers Saint Stanisław Papczyński (1631–1701), printed in Kraków by the heirs of Krzysztof Schedel in 1675. Jagiellonian Library (BJ Bien. A. IX. 16), 9.3 MP full-resolution scan.",
+			"categories": [
+				"1675 books",
+				"Latin-language books",
+				"Stanisław Papczyński",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 6,
+			"stem": "Prussian General Staff - Osterode Ostróda topographic survey map Berlin 1875 105 MP (Polona ZZK S-31 277 A)",
+			"description_en": "Detailed Prussian General Staff topographic survey sheet Osterode (Ostróda, East Prussia), engraved by A. Schröder and H. Alt and published in Berlin in 1875. National Library of Poland (ZZK S-31 277 A), 104.8 MP full-resolution scan.",
+			"categories": [
+				"1875 maps",
+				"Old maps of East Prussia",
+				"Ostróda"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1875",
+			"author_override": "Kartographische Abtheilung der Königlich Preussischen Landesaufnahme (Berlin, 1875)"
+		},
+		{
+			"seq": 7,
+			"stem": "Prussian General Staff - Kajew Greater Poland topographic survey map Berlin 1856 76 MP (Polona ZZK S-4 609)",
+			"description_en": "Detailed Prussian General Staff topographic survey sheet Kajew (Greater Poland / Province of Posen), engraved by Hosse and A. Schwartzkopff and published in Berlin in 1856. National Library of Poland (ZZK S-4 609), 76.3 MP full-resolution scan.",
+			"categories": [
+				"1856 maps",
+				"Old maps of Greater Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1856",
+			"author_override": "Topographisches Bureau des Königlich Preussischen Generalstabes (Berlin, 1856)"
+		},
+		{
+			"seq": 8,
+			"stem": "Joachim Lelewel and Leonard Chodźko - Pologne en 1333 au temps de Władysław le Bref map ca 1850 27 MP (Polona ZZK 2 218)",
+			"description_en": "Historical map Pologne en 1333 au temps de Wladislas le Bref (Kingdom of Poland in 1333 under King Władysław I the Elbow-high) after Joachim Lelewel (1786–1861), edited by Leonard Chodźko and engraved by Auguste François Alès around 1850. National Library of Poland (ZZK 2 218), 26.7 MP full-resolution scan.",
+			"categories": [
+				"1850s maps",
+				"Old maps of Poland",
+				"Joachim Lelewel"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 9,
+			"stem": "Strohmkarte des Weichsel Flusses bei Dwory - hand-drawn Vistula river map 1800 110 MP (Polona ZZK 46 883 A)",
+			"description_en": "Hand-drawn colored hydrographic map Strohmkarte des Weichsel Flusses bei der K.K. Salzniederlage zu Dwory (Vistula river channel near the Imperial salt depot at Dwory near Oświęcim), drawn by J. Henny and P. von Breuning in 1800. National Library of Poland (ZZK 46 883 A), 109.6 MP full-resolution scan.",
+			"categories": [
+				"1800 maps",
+				"Manuscript maps",
+				"Old maps of Galicia (Central Europe)",
+				"Vistula"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1800",
+			"author_override": "P. von Breuning and J. Henny (1800)"
+		},
+		{
+			"seq": 10,
+			"stem": "Jędrzej Słowaczyński - Karta części południowej i krajów polskich w cesarstwie rosyjskiem Paris 1844 70 MP (Polona ZZK 4 976)",
+			"description_en": "Polish-language hand-outlined map Karta części południowej i krajów polskich w cesarstwie rosyjskiem (southern Poland, Ukraine, and Ruthenian lands in the Russian Empire) by Jędrzej Słowaczyński (1807–1847), published in Paris in 1844. National Library of Poland (ZZK 4 976), 69.8 MP full-resolution scan.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Poland",
+				"Old maps of Ukraine",
+				"Polish-language maps"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 11,
+			"stem": "Adolf Stieler - Nordwestliches Deutschland Niederlande Belgien Gotha Perthes 1857 97 MP (Polona ZZK 23 049)",
+			"description_en": "Hand-outlined copperplate map Nordwestliches Deutschland, Königreich der Niederlande, Königreich Belgien from Adolf Stieler's (1775–1836) Hand-Atlas, engraved by Wilhelm Alt (d. 1865) and published in Gotha by Justus Perthes in 1857. National Library of Poland (ZZK 23 049), 97.2 MP full-resolution scan.",
+			"categories": [
+				"1857 maps",
+				"Stielers Handatlas",
+				"Old maps of Germany",
+				"Old maps of the Netherlands"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1857",
+			"author_override": "Adolf Stieler (1775–1836), engraved by Wilhelm Alt (d. 1865)"
+		},
+		{
+			"seq": 12,
+			"stem": "Matthäus Merian Heirs - Vestung Driesen Drezdenko star fortress plan Frankfurt 1652 68 MP (Polona ZZK 8 938)",
+			"description_en": "Copperplate bastion-fortress plan Vestung Driesen (Drezdenko star fortress on the Noteć River) from Martin Zeiller's (1589–1661) Topographia, published in Frankfurt am Main by the heirs of Matthäus Merian in 1652. National Library of Poland (ZZK 8 938), 68.0 MP full-resolution scan.",
+			"categories": [
+				"1652 maps",
+				"Matthäus Merian",
+				"Drezdenko"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1652",
+			"author_override": "Heirs of Matthäus Merian and Martin Zeiller (1589–1661)"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Oho Oho Ich wolt es wäre geschehen literary engraving Göttingen 1787 (Polona G.1210)",
+			"description_en": "Satirical literary copperplate engraving captioned \"Oho! Oho! Ich wolt', es wäre geschehen!\", engraved by Daniel Nikolaus Chodowiecki (1726–1801) and published in Göttingen by Johann Christian Dieterich in 1787. National Library of Poland (G.1210), 5.0 MP full-resolution scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki"
+			],
+			"use_artwork_template": true,
+			"date_override": "1787"
+		},
+		{
+			"seq": 17,
+			"stem": "Karol Beyer - Portrait of teacher Puchalska Warsaw ca 1863 (Polona F.13935)",
+			"description_en": "Albumen carte-de-visite portrait of Warsaw teacher Puchalska, photographed in Warsaw by Karol Beyer (1818–1877) around 1863 (Photographie de Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.13935), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 18,
+			"stem": "Karol Beyer - Portrait of Karol Walewski Warsaw 1860-1861 (Polona F.119165-W)",
+			"description_en": "Albumen carte-de-visite portrait of Karol Walewski, photographed in Warsaw by Karol Beyer (1818–1877) in 1860–1861 (distributed by J. Kaufmann i Spółka w Warszawie, stamped on verso). National Library of Poland (F.119165/W), 3.8 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1860–1861"
+		},
+		{
+			"seq": 19,
+			"stem": "Karol Beyer - Portrait of Teofil Piotrowski Warsaw 1861 (Polona F.2603)",
+			"description_en": "Albumen carte-de-visite portrait of Teofil Piotrowski seated at a table, photographed in Warsaw by Karol Beyer (1818–1877) in 1861 (Photographie de Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.2603), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Beyer - Portrait of Maria Jabłonowska née Wielopolska Warsaw ca 1860 (Polona F.15112)",
+			"description_en": "Albumen carte-de-visite seated portrait of Maria Jabłonowska née Wielopolska, photographed in Warsaw by Karol Beyer (1818–1877) around 1860 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.15112), 3.9 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Warsaw Exhibition of Antiquities and Art Objects 1856 Plate 8 historic armor 82 MP (Polona F.120108-IV A)",
+			"description_en": "Large-format early photographic plate (Plate 8) documenting historic armor and decorative antiquities displayed at the 1856 Warsaw Exhibition of Antiquities and Art Objects (Wystawa starożytności i przedmiotów sztuki w Warszawie), photographed by pioneering Polish photographer Karol Beyer (1818–1877) in 1856. National Library of Poland (F.120108/IV A), 82.4 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1856 photographs",
+				"Warsaw in the 1850s"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 23,
+			"stem": "Kłosy Vol. 7 No. 173 (22 October 1868) illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Kłosy, Vol. 7, No. 173 (22 October 1868), published in Warsaw by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.6 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-10-22",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 24,
+			"stem": "Kłosy Vol. 7 No. 175 (5 November 1868) illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Kłosy, Vol. 7, No. 175 (5 November 1868), published in Warsaw by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.6 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-11-05",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 25,
+			"stem": "Kłosy Vol. 6 No. 134 (23 January 1868) Teatr Rozmaitości Warsaw illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Kłosy, Vol. 6, No. 134 (23 January 1868), featuring theatrical scenes from Teatr Rozmaitości in Warsaw, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.4 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-01-23",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 26,
+			"stem": "Kłosy Vol. 7 No. 170 (1 October 1868) illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Kłosy, Vol. 7, No. 170 (1 October 1868), published in Warsaw by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.4 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-10-01",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanisław Moniuszko - Jaskółeczka dedicated to Helena Modrzejewska Warsaw ca 1880 title page (Polona Mus.III.84.530)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Jaskółeczka (lyrics by Wincenty Pol, dedicated to actress Helena Modrzejewska), published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.84.530), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Sołtys lyrics by Włodzimierz Wolski Warsaw 1859 title page (Polona BJ Muz. 32434 III-25)",
+			"description_en": "Ornamental lithographed title page of Stanisław Moniuszko's (1819–1872) song Sołtys (lyrics by Włodzimierz Wolski, 1824–1882), published in Warsaw by Gebethner & Wolff in 1859. Jagiellonian Library (BJ Muz. 32434 III /25), 11.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - Kozak lyrics by Jan Czeczot Warsaw Friedlein 1852 title page (Polona BJ Muz. 32434 III-24)",
+			"description_en": "Ornamental lithographed title page of Stanisław Moniuszko's (1819–1872) song Kozak (lyrics by Belarusian-Polish poet Jan Czeczot, 1796–1847), published in Warsaw by Rudolf Friedlein in 1852. Jagiellonian Library (BJ Muz. 32434 III /24), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanisław Moniuszko - Ouverture de l opéra Paria for piano four hands Warsaw 1869 title page (Polona Mus.III.72.666 Cim.)",
+			"description_en": "Decorative title page of the piano four-hands arrangement of the Overture to Stanisław Moniuszko's (1819–1872) opera Paria, published in Warsaw by Gebethner & Wolff in 1869. National Library of Poland (Mus.III.72.666 Cim.), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "1869"
+		}
+	]
+}
