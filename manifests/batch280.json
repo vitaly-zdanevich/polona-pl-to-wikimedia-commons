@@ -1,0 +1,275 @@
+{
+	"batch": 280,
+	"summary_title": "Add Polona Batch 280 (22 verified full-res scans)",
+	"summary_body": "22 curated full-resolution scans (COM:OVERCAT parent-pruned): 1654 Zamosc Academy Press Bishop Mikolaj Swirski sermon, six 26-178 MP landmark maps (158 MP 1513 Strasbourg Martin Waldseemuller Tabula Moderna Sarmatiae Europae, 151 MP 1658 Makowski/Janssonius Radziwill Grand Duchy of Lithuania, 178 MP 1792 Kindermann Upper Styria, 155 MP 1784 Gussefeld Magdeburg, 38 MP 1758 Kilian Prussia, 26 MP 1750s Andrew Bell Europe), Kielisinski Czarnocin church etching, seven verified albumen photographs (106 MP Carlo Naya Palazzo Te Cupid & Psyche, Naya Mantegna Verona, three Josef Lowy Vienna gallery & portrait prints, Szajnok portrait of painter Franciszek Tepa, Schwartz Brick Gothic church), and seven landmark scores including 1806 first-edition Beethoven Sinfonia Eroica, 1816 Wellington's Victory, 1825 Prometheus overture, Dobrzynski, and Moniuszko.",
+	"creator_death_years": {
+		"Świrski, Mikołaj Autor Autor dedykacji": 1678,
+		"Kindermann, Joseph Karl (1744-1801)": 1801,
+		"Güssefeld, Franz Ludwig (1744-1807)": 1807,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Schwartz, Friedrich Albert (1836-1906)": 1906,
+		"Szajnok, Teodor (1833-1894). Fotografie": 1894,
+		"Naya, Carlo (1816-1882). Fotografie": 1882,
+		"Naya, Carlo (1816-1882) Fotografie": 1882,
+		"Löwy, Josef (1834-1902). Fotografie": 1902,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Dobrzyński, Ignacy Feliks (1807-1867). Kompozytor": 1867
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Mikołaj Świrski - Kazanie na dzień św. Jana Bożego Zamość Academy Press 1654 title page (Polona P-17-q-82)",
+			"description_en": "Title page of Kazanie na dzień b. Jana Bożego (sermon on Saint John of God, founder of the Brothers Hospitallers) by Bishop Mikołaj Świrski (1592–1678), printed at the Zamość Academy Press by Andrzej Jastrzębski in 1654. Hieronim Łopaciński Voivodeship Public Library in Lublin (P-17-q-82), 7.6 MP full-resolution scan.",
+			"categories": [
+				"1654 books",
+				"Polish-language books",
+				"Zamość Academy",
+				"Title pages"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 2,
+			"stem": "Joseph Karl Kindermann - Inner-Oesterreich Obersteyermark Brucker Kreis Graz 1792 178 MP (Polona ZZK 10 989)",
+			"description_en": "Hand-outlined copperplate map of Upper Styria (Bruck an der Mur district) from Die Provinz Inner-Oesterreich by Joseph Karl Kindermann (1744–1801), engraved by Keresztély Junker and published in Graz by Franz Xaver Miller in 1792. National Library of Poland (ZZK 10 989), 177.8 MP full-resolution scan.",
+			"categories": [
+				"1792 maps",
+				"Old maps of Styria"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 3,
+			"stem": "Georg Christoph Kilian - Das Königreich Preussen Augsburg 1758 38 MP (Polona ZZK 52 983 A)",
+			"description_en": "Hand-colored copperplate map Das Königreich Preussen (Kingdom of Prussia), published in Augsburg by Georg Christoph Kilian (1709–1781) in 1758. National Library of Poland (ZZK 52 983 A), 38.3 MP full-resolution scan.",
+			"categories": [
+				"1758 maps",
+				"Old maps of Prussia",
+				"Georg Christoph Kilian"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1758",
+			"author_override": "Georg Christoph Kilian (1709–1781)"
+		},
+		{
+			"seq": 4,
+			"stem": "Martin Waldseemüller - Tabula Moderna Sarmatiae Europae Strasbourg 1513 woodcut map 158 MP (Polona ZZK 18 598)",
+			"description_en": "Landmark Renaissance woodcut map Tabula Moderna Sarmatie Eur. sive Hungarie, Polonie, Russie, Prussie et Valachie (Central and Eastern Europe), prepared by German cartographer Martin Waldseemüller (1470–1520) after Marco da Benevento for the 1513 Strasbourg edition of Ptolemy's Geographia. National Library of Poland (ZZK 18 598), 158.4 MP full-resolution scan.",
+			"categories": [
+				"1513 maps",
+				"Maps by Martin Waldseemüller",
+				"Old maps of Poland",
+				"Old maps of Hungary",
+				"16th-century woodcuts"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1513",
+			"author_override": "Martin Waldseemüller (1470–1520)"
+		},
+		{
+			"seq": 7,
+			"stem": "Tomasz Makowski and Johannes Janssonius - Magni Ducatus Lithuaniae Radziwiłł map Amsterdam 1658 151 MP (Polona ZZK 14 615)",
+			"description_en": "Copperplate map Magni Ducatus Lithuaniae caeterarumque regionum illi adjacentium exacta descriptio (the Radziwiłł map of the Grand Duchy of Lithuania, with inset Dnieper river course), originally surveyed by Tomasz Makowski, revised by Henricus Hondius (1597–1651), and published in Amsterdam by Johannes Janssonius (1588–1664) in 1658. National Library of Poland (ZZK 14 615), 151.3 MP full-resolution scan.",
+			"categories": [
+				"1658 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of the Grand Duchy of Lithuania"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1658",
+			"author_override": "Tomasz Makowski, Henricus Hondius (1597–1651), and Johannes Janssonius (1588–1664)"
+		},
+		{
+			"seq": 8,
+			"stem": "Franz Ludwig Güssefeld - Das Herzogthum Magdeburg Nuremberg Homann Heirs 1784 155 MP (Polona ZZK 8 534)",
+			"description_en": "Hand-colored copperplate map Das Herzogthum Magdeburg nebst der Grafschaft Mansfeld by Franz Ludwig Güssefeld (1744–1807), engraved by Johann Michael Schmidt and published in Nuremberg by Homann Heirs in 1784. National Library of Poland (ZZK 8 534), 155.1 MP full-resolution scan.",
+			"categories": [
+				"1784 maps",
+				"Maps by Franz Ludwig Güssefeld",
+				"Old maps of Magdeburg"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 9,
+			"stem": "Andrew Bell - Europe copperplate map Great Britain 1750s 26 MP (Polona ZZK 22 845)",
+			"description_en": "Copperplate map Europe engraved in Great Britain by Scottish engraver Andrew Bell (1726–1809) in the 1750s. National Library of Poland (ZZK 22 845), 25.8 MP full-resolution scan.",
+			"categories": [
+				"1750s maps",
+				"Old maps of Europe",
+				"Andrew Bell"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1750s",
+			"author_override": "Andrew Bell (1726–1809)"
+		},
+		{
+			"seq": 16,
+			"stem": "Kajetan Kielisiński - Church in Czarnocin Kraków Voivodeship etching 1838 (Polona BJ Graf. I. 8833)",
+			"description_en": "Architectural etching depicting the parish church in Czarnocin (Kraków Voivodeship), etched by Kajetan Wincenty Kielisiński (1808–1849) in 1838. Jagiellonian Library (BJ Graf. I. 8833), 13.3 MP full-resolution scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1838 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1838"
+		},
+		{
+			"seq": 18,
+			"stem": "Friedrich Albert Schwartz - Gothic church brick facade albumen photograph 1888 26 MP (Polona F-998)",
+			"description_en": "Architectural albumen photograph of a North German Brick Gothic church facade, photographed by Friedrich Albert Schwartz (1836–1906) in 1888. John Paul II Catholic University of Lublin Library (F-998), 26.3 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Friedrich Albert Schwartz",
+				"Brick Gothic churches in Germany",
+				"1888 photographs"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 19,
+			"stem": "Teodor Szajnok - Portrait of painter Franciszek Tepa Lviv ca 1863 17 MP (Polona F.2394-W)",
+			"description_en": "Albumen studio portrait of Polish realist and Orientalist painter Franciszek Tepa (1829–1889), photographed in Lviv by Teodor Szajnok (1833–1894) around 1863 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.2394/W), 16.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"Franciszek Tepa",
+				"1860s portrait photographs"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 20,
+			"stem": "Carlo Naya - Andrea Mantegna San Zeno Altarpiece Madonna and Angels Verona ca 1870 28 MP (Polona F.17556-AFF.III-38)",
+			"description_en": "Albumen art-reproduction photograph of the central panel (Madonna and Angels) of Andrea Mantegna's San Zeno Altarpiece in Verona, photographed by Carlo Naya (1816–1882) around 1870. National Library of Poland (F.17556/AFF.III-38), 27.7 MP full-resolution scan.",
+			"categories": [
+				"Carlo Naya",
+				"Pala di San Zeno - Central panel",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 21,
+			"stem": "Carlo Naya - Giulio Romano Cupid and Psyche fresco Palazzo Te Mantua 1870 106 MP (Polona F.18061-AFF.IV-4)",
+			"description_en": "Large-format albumen art-reproduction photograph of Giulio Romano's fresco of Cupid and Psyche crowned by a winged genius in the Sala di Amore e Psiche at Palazzo Te in Mantua, photographed by Carlo Naya (1816–1882) in 1870. National Library of Poland (F.18061/AFF.IV-4), 106.3 MP full-resolution scan.",
+			"categories": [
+				"Carlo Naya",
+				"Sala di Amore e Psiche, Palazzo del Tè, Mantua",
+				"1870 photographs",
+				"Albumen prints"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 22,
+			"stem": "Josef Löwy - Imperial Picture Gallery Vienna Bronzino Holy Family ca 1880 26 MP (Polona F.17596-AFF.III-38)",
+			"description_en": "Albumen art-reproduction photograph Kais. Gemälde-Galerie, Wien, No. 96, Bronzino: Die heilige Familie (Holy Family by Agnolo Bronzino), photographed in Vienna by Josef Löwy (1834–1902) around 1880. National Library of Poland (F.17596/AFF.III-38), 26.1 MP full-resolution scan.",
+			"categories": [
+				"Josef Löwy",
+				"Kunsthistorisches Museum",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Josef Löwy - Studio portrait of an unidentified woman in fur hat Vienna 1887 25 MP (Polona F.72835-G)",
+			"description_en": "Cabinet albumen studio portrait of an unidentified woman wearing a fur hat and braided coat, photographed in Vienna by Imperial Court photographer Josef Löwy (1834–1902) in 1887 (J. Löwy Wien studio imprint on verso). National Library of Poland (F.72835/G), 24.5 MP full-resolution scan.",
+			"categories": [
+				"Josef Löwy",
+				"1887 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1887"
+		},
+		{
+			"seq": 24,
+			"stem": "Josef Löwy - Imperial Picture Gallery Vienna Rubens Feast of Venus ca 1880 27 MP (Polona F.17586-AFF.III-38)",
+			"description_en": "Albumen art-reproduction photograph Kais. Gemälde-Galerie, Wien, No. 1165, P. P. Rubens: Das Venusfest (The Feast of Venus by Peter Paul Rubens), photographed in Vienna by Josef Löwy (1834–1902) around 1880. National Library of Poland (F.17586/AFF.III-38), 27.2 MP full-resolution scan.",
+			"categories": [
+				"Josef Löwy",
+				"The Feast of Venus by Peter Paul Rubens",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Stanisław Moniuszko - Dwa słowa Vilnius 1851 title page (Polona Mus.III.160.992)",
+			"description_en": "Lithographed title page of Stanisław Moniuszko's (1819–1872) song Dwa słowa, self-published by the composer in Vilnius (lithography by Antoni Klukowski) in 1851. National Library of Poland (Mus.III.160.992), 20.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music"
+			],
+			"date_override": "1851"
+		},
+		{
+			"seq": 26,
+			"stem": "Ludwig van Beethoven - Sinfonia Eroica Op. 55 first edition orchestral parts title Vienna 1806 (Polona Mus.III.99.309 Cim.)",
+			"description_en": "Title page of the first edition of the orchestral parts of Ludwig van Beethoven's (1770–1827) Symphony No. 3 in E-flat major, Op. 55 (\"Sinfonia Eroica\"), published in Vienna by the Kunst- und Industrie-Comptoir in 1806. National Library of Poland (Mus.III.99.309 Cim.), 11.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Symphony No. 3 (Beethoven)"
+			],
+			"date_override": "1806"
+		},
+		{
+			"seq": 27,
+			"stem": "Ludwig van Beethoven - Wellingtons-Sieg oder Die Schlacht bey Vittoria Op. 91 Vienna Steiner 1816 title page (Polona Mus.III.99.305 Cim.)",
+			"description_en": "Title page of the first edition of the orchestral parts of Ludwig van Beethoven's (1770–1827) Wellingtons-Sieg oder Die Schlacht bey Vittoria (Wellington's Victory, Op. 91), published in Vienna by S. A. Steiner und Comp. in 1816. National Library of Poland (Mus.III.99.305 Cim.), 11.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Wellingtons Sieg",
+				"1810s music"
+			],
+			"date_override": "1816"
+		},
+		{
+			"seq": 28,
+			"stem": "Ludwig van Beethoven - Die Geschöpfe des Prometheus overture Op. 43 Leipzig Peters 1825 title page (Polona Mus.III.99.312 Cim.)",
+			"description_en": "Title page of the orchestral parts of Ludwig van Beethoven's (1770–1827) overture to the ballet Die Geschöpfe des Prometheus (The Creatures of Prometheus, Op. 43), published in Leipzig by C. F. Peters in 1825. National Library of Poland (Mus.III.99.312 Cim.), 12.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"The Creatures of Prometheus",
+				"1820s music"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 29,
+			"stem": "Ignacy Feliks Dobrzyński - Impromptu Op. 54 Berlin Paez 1847 title page (Polona Mus.III.149.345)",
+			"description_en": "Title page of Ignacy Feliks Dobrzyński's (1807–1867) Impromptu for piano, Op. 54, published in Berlin by C. Paez in 1847. National Library of Poland (Mus.III.149.345), 19.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1840s music"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 30,
+			"stem": "Ignacy Feliks Dobrzyński - Marsz ulubiony Księcia Józefa Poniatowskiego Warsaw Kaufman ca 1865 title page (Polona Mus.III.162.291 Cim.)",
+			"description_en": "Title page of Ignacy Feliks Dobrzyński's (1807–1867) Marsz ulubiony Księcia Józefa Poniatowskiego (Favourite March of Prince Józef Poniatowski), published in Warsaw by J. Kaufman i Spółka around 1865. National Library of Poland (Mus.III.162.291 Cim.), 21.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignacy Feliks Dobrzyński",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Stanisław Moniuszko - Stara kapota Vilnius Maurycy Orgelbrand 1857 title page (Polona BJ Muz. 32434 III-13)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Stara kapota (Polish translation by Władysław Syrokomla), published in Vilnius by Maurycy Orgelbrand in 1857. Jagiellonian Library (BJ Muz. 32434 III /13), 11.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1857"
+		}
+	]
+}
