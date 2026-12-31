@@ -1,0 +1,313 @@
+{
+	"batch": 304,
+	"description": "Polona Batch 304 (1499 Lyon Voragine, 1501 Peregrine of Opole, 1524 Rome Krzycki/Sigismund I anti-Lutheran edict, 164 MP Janssonius Lorraine, 96 MP 1857 Solar System chart, 87 MP Caucasus, 62 MP 1705 Schenk Poland, 34 MP Norblin Bielany, Beyer, 1834 Paris first-edition Chopin Krakowiak Op. 14)",
+	"creator_death_years": {
+		"Dionysius Carthusianus (1402?-1471). Autor": 1471,
+		"Coppenstein, Johann Andreas (?-1638)": 1638,
+		"Jakub z Voragine (błogosławiony ; ok. 1229-1298)": 1298,
+		"Peregryn z Opola (ok. 1260-po 1333)": 1333,
+		"Krzycki, Andrzej (1482-1537) ; Zygmunt I Stary (król Polski ; 1467-1548)": 1548,
+		"Fer, Nicolas de (1646-1720)": 1720,
+		"Delamarche, Félix Autor Wydawca": 1835,
+		"Schenk, Petrus (1660-1711)": 1711,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Dionysius Carthusianus - In Omnes Beati Pauli Epistolas Commentaria Cologne Peter Quentell 1533 woodcut title page (Polona 1608-2)",
+			"description_en": "Renaissance figurative woodcut-bordered title page of Carthusian theologian Denis the Carthusian's (Dionysius Carthusianus, ca. 1402–1471) In Omnes Beati Pauli Epistolas Commentaria, printed in Cologne by Peter Quentell in August–September 1533. Diocesan Library in Sandomierz (1608/2), 9.7 MP full-resolution scan.",
+			"categories": [
+				"1533 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages"
+			],
+			"date_override": "1533-09"
+		},
+		{
+			"seq": 2,
+			"stem": "Johann Andreas Coppenstein - Nucleus Coppensteinius Cologne Peter Henning 1634 title page 29 MP (Polona BJ Bien. K. IV. 14)",
+			"description_en": "Baroque title page of Dominican theologian Johann Andreas Coppenstein's (d. 1638) Nucleus Coppensteinius Conceptuum Praedicabilium, printed in Cologne by Peter Henning in 1634. Jagiellonian Library (BJ Bien. K. IV. 14), 29.2 MP full-resolution scan.",
+			"categories": [
+				"1634 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1634"
+		},
+		{
+			"seq": 3,
+			"stem": "Jacobus de Voragine - Sermones de tempore de sanctis et quadragesimales Lyon 1499 rubricated incunable leaf (Polona BJ St. Dr. Inc. 329a)",
+			"description_en": "Rubricated 15th-century incunable opening leaf of Jacobus de Voragine's (ca. 1229–1298) Sermones de tempore, de sanctis et quadragesimales (Pars 1), printed in Lyon by Jean Bachelier and Pierre Bartelot in 1499. Jagiellonian Library (BJ St. Dr. Inc. 329 (a)), 20.9 MP full-resolution scan.",
+			"categories": [
+				"1499 books",
+				"Latin-language books",
+				"Jacopo da Varazze",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1499"
+		},
+		{
+			"seq": 6,
+			"stem": "Peregrine of Opole - Sermones de tempore et de sanctis Cologne Heinrich Quentell 1501 title page (Polona BJ St. Dr. Cim. 5265)",
+			"description_en": "Gothic blackletter title page of medieval Silesian Dominican preacher Peregrine of Opole's (Peregryn z Opola, ca. 1260–after 1333) Sermones de tempore et de sanctis, printed in Cologne by Heinrich Quentell in 1501. Jagiellonian Library (BJ St. Dr. Cim. 5265), 18.1 MP full-resolution scan.",
+			"categories": [
+				"1501 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1501"
+		},
+		{
+			"seq": 7,
+			"stem": "Andrzej Krzycki and Sigismund I - Epistola Andree Cricii et Edictum Regis Polonie in Martinum Luterum Rome 1524 woodcut title page (Polona BJ St. Dr. Cim. 5613)",
+			"description_en": "Renaissance woodcut-bordered title page of Polish humanist Bishop Andrzej Krzycki's (1482–1537) polemic and King Sigismund I the Old's (1467–1548) royal anti-Lutheran edict Epistola Andree Cricii & Edictum Regis Polonie in Martinum Luterum, printed in Rome by Ferenc Bácsi in 1524. Jagiellonian Library (BJ St. Dr. Cim. 5613), 15.3 MP full-resolution scan.",
+			"categories": [
+				"1524 books",
+				"Latin-language books",
+				"Sigismund I of Poland",
+				"Martin Luther",
+				"16th-century woodcuts",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1524"
+		},
+		{
+			"seq": 8,
+			"stem": "SDUK - Russia in Europe and Georgia Part IX Caucasus London Charles Knight 1845 87 MP (Polona ZZK 22 950)",
+			"description_en": "Hand-outlined steel-engraved map Russia in Europe and Georgia, Part IX (North Caucasus, Georgia, Crimea, Black Sea, and Caspian coast) based on William Monteith, published in London by Charles Knight & Co. in 1845. National Library of Poland (ZZK 22 950), 87.2 MP full-resolution scan.",
+			"categories": [
+				"1845 maps",
+				"Old maps of the Caucasus",
+				"Old maps of Georgia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1845",
+			"author_override": "Society for the Diffusion of Useful Knowledge after William Monteith (London, 1845)"
+		},
+		{
+			"seq": 9,
+			"stem": "Nicolas de Fer - Les États de la Couronne de Pologne Paris 1697 (Polona ZZK 9 008)",
+			"description_en": "Copperplate map Les États de la Couronne de Pologne by French royal geographer Nicolas de Fer (1646–1720), engraved by Charles Inselin (fl. 1680–1715) and published in Paris in 1697. National Library of Poland (ZZK 9 008), 20.2 MP full-resolution scan.",
+			"categories": [
+				"1697 maps",
+				"Old maps of Poland",
+				"Maps by Nicolas de Fer"
+			],
+			"date_override": "1697"
+		},
+		{
+			"seq": 10,
+			"stem": "SDUK - Russia in Europe Part IV London Baldwin and Cradock 1834 86 MP (Polona ZZK 22 939)",
+			"description_en": "Hand-outlined copperplate map Russia in Europe, Part IV (Western Russia, Belarus, Baltic provinces, and Saint Petersburg region), engraved by J. & C. Walker and published in London by Baldwin & Cradock for the Society for the Diffusion of Useful Knowledge in 1834. National Library of Poland (ZZK 22 939), 85.7 MP full-resolution scan.",
+			"categories": [
+				"1834 maps",
+				"Old maps of Russia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1834",
+			"author_override": "J. & C. Walker for the Society for the Diffusion of Useful Knowledge (London, 1834)"
+		},
+		{
+			"seq": 11,
+			"stem": "Leonhard Michael Steinberger - Double-hemisphere world map and cosmological diagrams for Johann Hübner Lexikon Leipzig 1753-1795 43 MP (Polona ZZK W-982)",
+			"description_en": "Copperplate astronomical and cartographic folding plate depicting a double-hemisphere world map flanked by Ptolemaic, Copernican, and Tychonic planetary systems, armillary sphere, and celestial diagrams for Johann Hübner's Reales Staats-Zeitungs- und Conversations-Lexikon, engraved by Leonhard Michael Steinberger (1713–1766) and published in Leipzig by Gleditsch in 1753–1795. National Library of Poland (ZZK W-982), 42.7 MP full-resolution scan.",
+			"categories": [
+				"Old maps of the world",
+				"Astronomy in the 18th century"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1753–1795",
+			"author_override": "Engraved by Leonhard Michael Steinberger (1713–1766) for Johann Hübner (Leipzig)"
+		},
+		{
+			"seq": 12,
+			"stem": "Félix Delamarche - Duodecim Tribus Israelis Holy Land Twelve Tribes Paris 1832 44 MP (Polona ZZK 2 442)",
+			"description_en": "Hand-outlined copperplate biblical historical map Duodecim Tribus Israelis (Twelve Tribes of Israel / Ancient Palestine) by French geographer Félix Delamarche (1779–1835), published in Paris in 1832. National Library of Poland (ZZK 2 442), 43.6 MP full-resolution scan.",
+			"categories": [
+				"1832 maps",
+				"Old maps of Palestine",
+				"Maps by Felix Delamarche"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 13,
+			"stem": "Heinrich Berghaus and Adolf Stieler - Planeten-System der Sonne Solar System chart Gotha Justus Perthes 1857 96 MP (Polona ZZK 23 081)",
+			"description_en": "Detailed 19th-century German astronomical chart Planeten-System der Sonne showing planetary orbits, Halley's and Biela's comets, asteroid belt, Saturn's rings, and comparative planetary diameters, compiled by Heinrich Berghaus (1797–1884) after Adolf Stieler (1775–1836) and published in Gotha by Justus Perthes in 1857. National Library of Poland (ZZK 23 081), 95.7 MP full-resolution scan.",
+			"categories": [
+				"1857 maps",
+				"Solar System charts",
+				"Heinrich Berghaus"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1857",
+			"author_override": "Heinrich Karl Wilhelm Berghaus (1797–1884) after Adolf Stieler (1775–1836)"
+		},
+		{
+			"seq": 14,
+			"stem": "Petrus Schenk - Map of Poland and Lithuania dedicated to Augustus II the Strong Amsterdam 1705 62 MP (Polona ZZK 14 844)",
+			"description_en": "Hand-colored Dutch copperplate map of the Polish-Lithuanian Commonwealth (Friderico Augusto vere Augusto Polon., Lithuan., Borus., Pomer., Regi...) featuring an allegorical portrait cartouche of King Augustus II the Strong, engraved and published in Amsterdam by Petrus Schenk (1660–1711) in 1705. National Library of Poland (ZZK 14 844), 62.3 MP full-resolution scan.",
+			"categories": [
+				"1705 maps",
+				"Old maps of Poland",
+				"Pieter Schenk (I)"
+			],
+			"date_override": "1705"
+		},
+		{
+			"seq": 15,
+			"stem": "Johannes Janssonius - Lorraine vers le midy Amsterdam 1647 164 MP (Polona ZZK 9 148)",
+			"description_en": "Baroque Dutch copperplate regional map Lorraine, vers le midy (Southern Lorraine and Vosges), published in Amsterdam by Johannes Janssonius (1588–1664) in 1647. National Library of Poland (ZZK 9 148), 164.3 MP full-resolution scan.",
+			"categories": [
+				"1647 maps",
+				"Old maps of Lorraine",
+				"Maps by Jan Janssonius"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1647",
+			"author_override": "Johannes Janssonius (1588–1664)"
+		},
+		{
+			"seq": 22,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Odpust na Bielanach Whitsun fair at Bielany wash drawing ca 1803 34 MP (Polona R.272-Sz.9)",
+			"description_en": "Original sepia wash genre drawing Odpust na Bielanach depicting crowds celebrating the Whitsun church fair among the wooded hills of Bielany near Warsaw, drawn by Jean-Pierre Norblin de La Gourdaine (1745–1830) around 1803. National Library of Poland (R.272/Sz.9), 34.4 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Warsaw in art",
+				"19th-century drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1803"
+		},
+		{
+			"seq": 23,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Holy Family oval etching 1774-1800 (Polona G.67044)",
+			"description_en": "Oval chiaroscuro etching depicting the Holy Family (Święta Rodzina), etched by Jean-Pierre Norblin de La Gourdaine (1745–1830) in 1774–1800. National Library of Poland (G.67044), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Holy Family in art",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1774–1800"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Standing portrait of an unidentified gentleman Warsaw pre-1864 (Polona F.72917-W)",
+			"description_en": "Albumen carte-de-visite full-length portrait of an unidentified gentleman standing beside a studio pedestal (inscribed on verso \"Zmarł d. 21 kwietnia 1864 r. w 34 roku życia\"), photographed in Warsaw by Karol Beyer (1818–1877) before 1864 (Photographie Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.72917/W), 4.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1864"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Neoclassical palace facade in Warsaw albumen photograph 1860-1865 (Polona F.67448-W)",
+			"description_en": "Early albumen architectural photograph depicting the neoclassical facade and courtyard greenery of an unidentified Warsaw palace, photographed by Karol Beyer (1818–1877) in 1860–1865 (Zakład Fotograficzny Karola Beyera Krakowskie Przedmieście N° 389 w Warszawie studio imprint on verso). National Library of Poland (F.67448/W), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s photographs",
+				"Architecture of Warsaw"
+			],
+			"date_override": "1860–1865"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Portrait of an unidentified woman in crinoline dress Warsaw 1861-1863 (Polona F.72916-W)",
+			"description_en": "Albumen carte-de-visite full-length portrait of an unidentified woman in a dark crinoline dress and bonnet, photographed in Warsaw by Karol Beyer (1818–1877) in 1861–1863 (Photographie Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.72916/W), 4.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861–1863"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Portrait of industrialist Stanisław Lilpop Warsaw pre-1867 (Polona F.2253-W)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Warsaw industrialist and engineer Stanisław Lilpop (1817–1866), photographed in Warsaw by Karol Beyer (1818–1877) before 1867 (Karol Beyer Krakowskie Przedmieście N° 389 w Warszawie blue oval stamp on verso). National Library of Poland (F.2253/W), 4.4 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1867"
+		},
+		{
+			"seq": 31,
+			"stem": "Frédéric Chopin - Fantaisie-Impromptu Op. 66 Warsaw Gebethner and Wolff ca 1880 illustrated title page (Polona Mus.III.146.193)",
+			"description_en": "Illustrated series title page (Oeuvres de Fr. Chopin) for Frédéric Chopin's (1810–1849) Fantaisie-Impromptu, Op. 66, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.146.193), 7.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Frédéric Chopin ed. Julian Fontana - Marche funèbre oeuvre posthume 1829 Moscow Jurgenson 1875 title page (Polona Mus.III.149.308)",
+			"description_en": "Title page of Oeuvres de Fr. Chopin (Edition Jurgenson) for Marche funèbre in C minor, Op. 72 No. 2 (1829, edited by Julian Fontana), published in Moscow by P. Jurgenson in 1875. National Library of Poland (Mus.III.149.308), 14.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 33,
+			"stem": "Frédéric Chopin - Krakowiak Grand Rondo de Concert Op. 14 Paris Maurice Schlesinger 1834 first-edition title page (Polona Mus.III.128.902cim)",
+			"description_en": "First French edition (1834) engraved title page of Frédéric Chopin's (1810–1849) Krakowiak: Grand Rondo de Concert pour le piano avec accompagnement d'orchestre, Op. 14 (dedicated to Princess Anna Czartoryska), published in Paris by Maurice Schlesinger in 1834. National Library of Poland (Mus.III.128.902cim), 14.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 34,
+			"stem": "Frédéric Chopin ed. Julian Fontana - Zbiór śpiewów polskich Op. 74 No. 8 Śliczny chłopiec Warsaw Gebethner 1859 first-edition title page (Polona Mus.III.118.969-8)",
+			"description_en": "First Polish edition (1859) title page of Frédéric Chopin's (1810–1849) Zbiór śpiewów polskich, Op. 74 No. 8 \"Śliczny chłopiec\" (lyrics by Józef Bohdan Zaleski, 1802–1886; edited by Julian Fontana, 1810–1869), published in Warsaw by G. Gebethner i Spółka in 1859. National Library of Poland (Mus.III.118.969/8), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 36,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - Étude Op. 25 No. 2 in F minor Leipzig Fr. Kistner ca 1880 score (Polona BJ Muz. 10474 III 3-14)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Étude in F minor, Op. 25 No. 2, edited by Karol Mikuli (1819–1897) and published in Leipzig by Fr. Kistner & C. F. W. Siegel around 1880. Jagiellonian Library (BJ Muz. 10474 III 3/14), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Frédéric Chopin ed. Antoine Marmontel - 24 Préludes 1er livre Paris Heugel ca 1863 title page 26 MP (Polona Mus.III.162.042 Cim.)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) 24 Préludes, Op. 28 (1er livre), edited by Paris Conservatoire professor Antoine Marmontel (1816–1898) and published in Paris by Heugel et Cie (Au Ménestrel) around 1863. National Library of Poland (Mus.III.162.042 Cim.), 25.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1863"
+		}
+	]
+}
