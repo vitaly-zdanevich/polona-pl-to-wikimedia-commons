@@ -1,0 +1,321 @@
+{
+	"batch": 277,
+	"summary_title": "Add Polona Batch 277 (26 verified full-res scans)",
+	"summary_body": "26 curated full-resolution scans (COM:OVERCAT parent-pruned): 57 MP 1584 Krakow Jakub Wujek Postilla Catholica with Jost Amman woodcut border, 1669 Vilnius Academic Press Janowicz, seven 42-185 MP maps (185 MP 1744 Hase/Homann Hungary, 119 MP 1598 Gastaldi/Rosaccio Germania, 114 MP 1837 St. Petersburg Descriptio Ducatus Polocensis after Stanislaw Pacholowiecki, 101 MP Naruszewicz Slavic nations, 85 MP Euler Europe, 71 MP 1552 Munster Ptolemy, 42 MP 1561 Ruscelli), two 101-116 MP Kielisinski etchings, seven verified albumen photographs (83 MP Bonfils Baalbek, 71 MP Bonfils Dome of the Rock interior, 28 MP Victor Angerer autographed Kraszewski, two Szajnok portraits, two Friedrich Albert Schwartz Stendal & Brandenburg churches), 1878 Klosy No. 696, and seven Moniuszko scores.",
+	"creator_death_years": {
+		"Janowicz, Wawrzyniec (16..-post 1668)": 1690,
+		"Wujek, Jakub (1541-1597)": 1597,
+		"Klaudiusz Ptolemeusz (ok. 100-ok. 168)": 168,
+		"Gastaldi, Giacomo (1500-1566)": 1566,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Angerer, Victor (1839-1894)": 1894,
+		"Szajnok, Teodor (1833-1894). Fotografie": 1894,
+		"Schwartz, Friedrich Albert (1836-1906)": 1906,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Wawrzyniec Janowicz - Reszta Pociech funeral sermon Vilnius Academic Press 1669 title page (Polona BJ St. Dr. Aug. 3193)",
+			"description_en": "Title page of Reszta Pociech w Umbrach i Cieniach Śmiertelności, funeral sermon for Helena Szemiotówna Stachowska by Jesuit preacher Wawrzyniec Janowicz, printed in Vilnius by the Academic Press in 1669. Jagiellonian Library (BJ St. Dr. Aug. 3193), 20.4 MP full-resolution scan.",
+			"categories": [
+				"1669 books",
+				"Polish-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1669"
+		},
+		{
+			"seq": 2,
+			"stem": "Jakub Wujek - Postilla Catholica Kraków 1584 Jost Amman woodcut title page 57 MP (Polona BJ St. Dr. Cim. 8303-1)",
+			"description_en": "Renaissance woodcut-bordered title page (designed by Jost Amman, 1539–1591) of Postilla Catholica by Polish Jesuit theologian and Bible translator Jakub Wujek (1541–1597), printed in Kraków by Jakub Siebeneicher in 1584. Jagiellonian Library (BJ St. Dr. Cim. 8303/1), 56.9 MP full-resolution scan.",
+			"categories": [
+				"1584 books",
+				"Polish-language books",
+				"16th-century books from Poland",
+				"Jakub Wujek",
+				"Jost Amman",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1584"
+		},
+		{
+			"seq": 5,
+			"stem": "Girolamo Ruscelli Ptolemy - Europae Tabula VIII Venice 1561 copperplate map 42 MP (Polona ZZK 14 723)",
+			"description_en": "Copperplate Ptolemaic map Europae Tabula VIII (European Sarmatia) from Girolamo Ruscelli's (ca. 1500–1566) edition of Ptolemy's Geographia, published in Venice in 1561. National Library of Poland (ZZK 14 723), 42.3 MP full-resolution scan.",
+			"categories": [
+				"1561 maps",
+				"Maps by Girolamo Ruscelli",
+				"Old maps of Europe"
+			],
+			"date_override": "1561"
+		},
+		{
+			"seq": 6,
+			"stem": "Adam Naruszewicz - Panowanie narodów słowiańskich od Wołgi aż do Elby Warsaw 1824-1860 101 MP (Polona ZZK 1 680 A)",
+			"description_en": "Historical map Panowanie narodów słowiańskich od Wołgi aż do Elby od wieku VI do IX po Chrystusie (Dominion of the Slavic nations from the Volga to the Elbe, 6th–9th centuries) illustrating Adam Naruszewicz's (1733–1796) History of the Polish Nation, published in Warsaw between 1824 and 1860. National Library of Poland (ZZK 1 680 A), 101.2 MP full-resolution scan.",
+			"categories": [
+				"19th-century maps of Europe",
+				"Slavs",
+				"Adam Naruszewicz"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1824–1860",
+			"author_override": "After Adam Naruszewicz (1733–1796)"
+		},
+		{
+			"seq": 7,
+			"stem": "Stanisław Pachołowiecki and Mikhail Korkunov - Descriptio Ducatus Polocensis St Petersburg 1837 114 MP (Polona ZZK 5 082)",
+			"description_en": "Lithographed historical map Descriptio Ducatus Polocensis (Duchy of Polotsk during King Stephen Báthory's 1579 campaign, originally drawn by Stanisław Pachołowiecki and engraved by Giovanni Battista de Cavalieri), reproduced in St. Petersburg by Jean François Davignon for Mikhail Korkunov (1806–1858) in 1837. National Library of Poland (ZZK 5 082), 113.9 MP full-resolution scan.",
+			"categories": [
+				"1837 maps",
+				"Stanisław Pachołowiecki",
+				"Old maps of Belarus",
+				"Siege of Polotsk (1579)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1837",
+			"author_override": "Stanisław Pachołowiecki (fl. 1579), engraved by Jean François Davignon for Mikhail Korkunov (1806–1858)"
+		},
+		{
+			"seq": 8,
+			"stem": "Sebastian Münster Ptolemy - Tabula Europae VIII Basel 1552 woodcut map 71 MP (Polona ZZK 14 633)",
+			"description_en": "Woodcut Ptolemaic map Tabula Europae VIII (Sarmatia, Poland, and the Baltic) from Sebastian Münster's (1488–1552) edition of Ptolemy's Geographia, printed in Basel by Heinrich Petri in 1552. National Library of Poland (ZZK 14 633), 71.0 MP full-resolution scan.",
+			"categories": [
+				"1552 maps",
+				"Maps by Sebastian Münster",
+				"Old maps of Europe",
+				"16th-century woodcuts"
+			],
+			"date_override": "1552"
+		},
+		{
+			"seq": 9,
+			"stem": "Giacomo Gastaldi and Giuseppe Rosaccio Ptolemy - Tabula Europae IIII Venice 1598 119 MP (Polona ZZK 22 656)",
+			"description_en": "Copperplate Ptolemaic map Tabula Europae IIII (Germania Magna) by Giacomo Gastaldi (1500–1566), updated by Giuseppe Rosaccio (ca. 1530–1629) and published in Venice by the heirs of Melchior Sessa in 1598. National Library of Poland (ZZK 22 656), 118.9 MP full-resolution scan.",
+			"categories": [
+				"1598 maps",
+				"Maps by Giacomo Gastaldi",
+				"Old maps of Germany"
+			],
+			"date_override": "1598"
+		},
+		{
+			"seq": 10,
+			"stem": "Leonhard Euler - Tabula Geographica Europae Berlin 1753-1784 85 MP (Polona ZZK 665 A)",
+			"description_en": "Hand-colored copperplate map Tab. Geogr. Europae from the Berlin Academy Geographical Atlas prefaced by mathematician Leonhard Euler (1707–1783), published in Berlin between 1753 and 1784. National Library of Poland (ZZK 665 A), 85.0 MP full-resolution scan.",
+			"categories": [
+				"18th-century maps of Europe",
+				"Leonhard Euler"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1753–1784",
+			"author_override": "Prussian Academy of Sciences, prefaced by Leonhard Euler (1707–1783)"
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Matthias Hase - Hungariae ampliori significatu Nuremberg Homann Heirs 1744 185 MP (Polona ZZK 88)",
+			"description_en": "Hand-colored copperplate map Hungariae ampliori significatu (Kingdom of Hungary, Croatia, Dalmatia, Slavonia, Bosnia, Serbia, Transylvania, Wallachia, and Moldavia) by Johann Matthias Hase (1684–1742), engraved by Sebastian Dorn and published in Nuremberg by Homann Heirs in 1744. National Library of Poland (ZZK 88), 184.6 MP full-resolution scan.",
+			"categories": [
+				"1744 maps",
+				"Maps by Johann Matthias Hase",
+				"Old maps of Hungary"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1744",
+			"author_override": "Johann Matthias Hase (1684–1742), engraved by Sebastian Dorn (1705–1778)"
+		},
+		{
+			"seq": 12,
+			"stem": "Kajetan Kielisiński - Seals of Jagiellonian princes Casimir, Vladislaus and Frederick etching 1841 101 MP (Polona BJ Graf. I. 8816)",
+			"description_en": "Historical etching depicting medieval seals of Jagiellonian princes Casimir, Vladislaus, and Frederick (sons of King Casimir IV Jagiellon), etched by Kajetan Wincenty Kielisiński (1808–1849) in 1841. Jagiellonian Library (BJ Graf. I. 8816), 101.1 MP full-resolution scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1841 prints",
+				"Seals of Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841"
+		},
+		{
+			"seq": 15,
+			"stem": "Kajetan Kielisiński - Village landscape and three peasant women etching 1841 116 MP (Polona BJ Graf. I. 8907)",
+			"description_en": "Composite etching plate depicting a Galician village landscape and three peasant women in folk dress, etched by Kajetan Wincenty Kielisiński (1808–1849) in 1841. Jagiellonian Library (BJ Graf. I. 8907), 116.0 MP full-resolution scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1841 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841"
+		},
+		{
+			"seq": 20,
+			"stem": "Félix Bonfils - Vue générale de Balbek Syrie albumen photograph ca 1875 83 MP (Polona F.73062-F.T.IV)",
+			"description_en": "Large-format albumen photograph Vue générale de Balbek, Syrie (general panoramic view of the Roman temples and ruins of Baalbek), photographed by Félix Bonfils (1831–1885) around 1875. National Library of Poland (F.73062/F.T.IV), 82.9 MP full-resolution scan.",
+			"categories": [
+				"Félix Bonfils",
+				"Baalbek",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 21,
+			"stem": "Félix Bonfils - Jérusalem mosquée d Omar Dome of the Rock interior albumen print ca 1870 71 MP (Polona F.20324-AFF.III-54)",
+			"description_en": "Large-format albumen photograph Jérusalem, mosquée d'Omar, intérieur (interior colonnade and wrought-iron screen of the Dome of the Rock, Jerusalem), photographed by Félix Bonfils (1831–1885) around 1870. National Library of Poland (F.20324/AFF.III-54), 70.8 MP full-resolution scan.",
+			"categories": [
+				"Félix Bonfils",
+				"Interior of the Dome of the Rock",
+				"Jerusalem in the 1870s",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 22,
+			"stem": "Victor Angerer - Portrait of Józef Ignacy Kraszewski autographed cabinet photograph Vienna 1880 28 MP (Polona F.2430-W)",
+			"description_en": "Cabinet photograph portrait of Polish novelist and historian Józef Ignacy Kraszewski (1812–1887), photographed in Vienna by Victor Angerer (1839–1894) in 1880 (bearing Kraszewski's autograph inscription on verso). National Library of Poland (F.2430/W), 28.0 MP full-resolution scan.",
+			"categories": [
+				"Viktor Angerer",
+				"Józef Ignacy Kraszewski",
+				"1880 portrait photographs"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Teodor Szajnok - Portrait of Galician Sejm deputy Raczkowski Lviv 1868 (Polona F.2420-W)",
+			"description_en": "Albumen studio portrait of Galician Sejm deputy Raczkowski, photographed in Lviv by Teodor Szajnok (1833–1894) in 1868 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.2420/W), 16.8 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"1868 portrait photographs"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 24,
+			"stem": "Teodor Szajnok - Portrait of Maria Stadnikiewicz Lviv 1863-1868 (Polona F.85685-W)",
+			"description_en": "Albumen studio portrait of Maria Stadnikiewicz, photographed in Lviv by Teodor Szajnok (1833–1894) between 1863 and 1868 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.85685/W), 11.9 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"1860s portrait photographs"
+			],
+			"date_override": "1863–1868"
+		},
+		{
+			"seq": 25,
+			"stem": "Friedrich Albert Schwartz - Stendal St. Nicholas Cathedral albumen photograph 1888 26 MP (Polona F-985)",
+			"description_en": "Architectural albumen photograph of St. Nicholas Cathedral in Stendal (Dom St. Nikolaus), photographed by Friedrich Albert Schwartz (1836–1906) in 1888. John Paul II Catholic University of Lublin Library (F-985), 25.6 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Friedrich Albert Schwartz",
+				"Dom St. Nikolaus (Stendal)",
+				"1888 photographs"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 26,
+			"stem": "Friedrich Albert Schwartz - Brandenburg St. Catherine Church north chapel tracery gable 1888 26 MP (Polona F-978)",
+			"description_en": "Architectural albumen photograph of the Brick Gothic tracery gable of the north chapel at St. Catherine's Church in Brandenburg an der Havel (St. Katharinen), photographed by Friedrich Albert Schwartz (1836–1906) in 1888. John Paul II Catholic University of Lublin Library (F-978), 26.3 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Friedrich Albert Schwartz",
+				"St. Katharinen (Brandenburg an der Havel)",
+				"1888 photographs"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 27,
+			"stem": "Kłosy Vol. 27 No. 696 (31 October 1878) illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Kłosy, Vol. 27, No. 696 (31 October 1878), published in Warsaw by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 25.0 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1878 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1878-10-31",
+			"author_override": "Published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Wspomnienie opery Halka Warsaw Gebethner 1859 title page (Polona Mus.III.83.746 Cim.)",
+			"description_en": "Title page of Wspomnienie opery Halka (piano excerpts from the opera Halka) by Stanisław Moniuszko (1819–1872), published in Warsaw by Gustaw Gebethner i Spółka in 1859. National Library of Poland (Mus.III.83.746 Cim.), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Halka"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - Trzeci śpiewnik domowy Vilnius ca 1851 title page (Polona BJ Muz. 15629 III)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Trzeci śpiewnik domowy (Third Home Songbook), self-published by the composer in Vilnius around 1851. Jagiellonian Library (BJ Muz. 15629 III), 10.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1851"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanisław Moniuszko - Widma after Adam Mickiewicz Dziady Warsaw Gebethner and Wolff 1866 title page (Polona Mus.III.102.038 Cim.)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) lyrical scenes Widma (Phantoms, text from Adam Mickiewicz's Dziady), published in Warsaw by Gebethner & Wolff in 1866. National Library of Poland (Mus.III.102.038 Cim.), 13.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"Adam Mickiewicz",
+				"1860s music"
+			],
+			"date_override": "1866"
+		},
+		{
+			"seq": 31,
+			"stem": "Stanisław Moniuszko - Hrabina Act 3 No. 18 Aria Kaźmierza Warsaw Gebethner 1860 title page (Polona Mus.III.63.183-18)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) opera Hrabina (The Countess, libretto by Włodzimierz Wolski), Act 3 No. 18 Aria of Kazimierz, published in Warsaw by G. Gebethner i Spółka in 1860. National Library of Poland (Mus.III.63.183/18), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanisław Moniuszko - Pan Chorąży polonez from Hrabina Vilnius Zawadzki ca 1880 title page (Polona Mus.III.63.856)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Pan Chorąży (polonaise before Act 3 of the opera Hrabina arranged for piano), published in Vilnius by Józef Zawadzki around 1880. National Library of Poland (Mus.III.63.856), 11.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanisław Moniuszko - Gdyby mnie kochał szczerze Vilnius Zawadzki 1870 score (Polona Mus.III.75.515-17)",
+			"description_en": "Sheet music score of Stanisław Moniuszko's (1819–1872) song Gdyby mnie kochał szczerze (lyrics by Ignacy Chodźko), published in Vilnius by Józef Zawadzki in 1870. National Library of Poland (Mus.III.75.515/17), 13.5 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1870s music",
+				"Sheet music"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Stanisław Moniuszko - Straszny dwór Act 3 No. 11 Recitativo i pieśń Stefana Warsaw 1865 title page (Polona Mus.III.63.221-11)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) opera Straszny dwór (The Haunted Manor, libretto by Jan Chęciński), Act 3 No. 11 Recitativo and Aria of Stefan, published in Warsaw by Gebethner & Wolff in 1865. National Library of Poland (Mus.III.63.221/11), 13.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Straszny dwór"
+			],
+			"date_override": "1865"
+		}
+	]
+}
