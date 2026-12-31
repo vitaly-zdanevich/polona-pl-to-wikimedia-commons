@@ -1,0 +1,206 @@
+{
+	"batch": 315,
+	"description": "Polona Batch 315 (ca. 1791 Zygmunt Vogel National Theatre watercolor, 145 MP 1759 Rastrelli Winter Palace New Gallery elevation & 53 MP church baldachin, 1792 Chodowiecki Haitian Revolution, Rzewuski portraits, 1825 Warsaw A. Brzezina first edition of Chopin Op. 1 Rondeau)",
+	"creator_death_years": {
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Zygmunt Vogel - National Theatre on Krasinski Square in Warsaw watercolor ca 1791 (Polona R.308)",
+			"description_en": "Watercolor view (ca. 1791) by Zygmunt Vogel (1764–1826) depicting the National Theatre building on Krasiński Square (Plac Krasińskich) in Warsaw. National Library of Poland (R.308), 6.0 MP scan.",
+			"categories": [
+				"Watercolor paintings by Zygmunt Vogel",
+				"Krasiński Square in Warsaw",
+				"1790s watercolor paintings"
+			],
+			"date_override": "ca. 1791"
+		},
+		{
+			"seq": 3,
+			"stem": "Daniel Chodowiecki - Haitian Revolution Die Empoerung der Neger etching Goettingen 1792 (Polona G.1378 Sz.7)",
+			"description_en": "1792 etching by Daniel Chodowiecki (1726–1801) from Begebenheiten aus der neueren Zeitgeschichte (No. 5, Göttingen: J. C. Dieterich), depicting the 1791 Haitian slave uprising (Die Empörung der Neger / La révolte des Nègres). National Library of Poland (G.1378/Sz.7).",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Haitian Revolution",
+				"1792 prints"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Elias Ridinger - Den Kopf mit der Lantse nehmend riding school engraving 1734-1767 (Polona G.32523)",
+			"description_en": "Equestrian copperplate engraving (1734–1767) by Johann Elias Ridinger (1698–1767) depicting a cavalryman charging with a lance at full gallop (Den Kopf mit der Lantse nehmend in dem Carier). National Library of Poland (G.32523), 4.9 MP scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Men riding horses in art"
+			],
+			"date_override": "1734-1767"
+		},
+		{
+			"seq": 5,
+			"stem": "Francesco Bartolomeo Rastrelli - Altar baldachin for the Winter Palace church architectural drawing 1755-1756 53 MP (Polona R.5281 WAF.85)",
+			"description_en": "Architectural drawing (1755–1756) by Francesco Bartolomeo Rastrelli (ca. 1700–1771) depicting the Baroque altar baldachin for the Imperial Chapel of the Winter Palace in Saint Petersburg. National Library of Poland (R.5281/WAF.85), 52.6 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"Baldachins",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1755-1756"
+		},
+		{
+			"seq": 6,
+			"stem": "Daniel Chodowiecki - Illustration to Huon de Bordeaux by Tressan etching 1782 (Polona G.1353 Sz.)",
+			"description_en": "1782 literary etching by Daniel Chodowiecki (1726–1801) illustrating Louis-Élisabeth de La Vergne de Tressan's adaptation of the medieval romance Huon de Bordeaux. National Library of Poland (G.1353/Sz.), 9.5 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Huon de Bordeaux",
+				"1782 prints"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 7,
+			"stem": "Daniel Chodowiecki - Natuerliche und affectirte Handlungen des Lebens Natur 1 etching 1779 (Polona G.1452 Sz.)",
+			"description_en": "1779 satirical etching by Daniel Chodowiecki (1726–1801) from the celebrated series Natürliche und affectirte Handlungen des Lebens (Plate Natur. 1, depicting Adam and Eve in natural simplicity). National Library of Poland (G.1452/Sz.), 14.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 8,
+			"stem": "Francesco Bartolomeo Rastrelli - Interior elevation of the New Gallery of the Winter Palace 1759 145 MP (Polona R.5276 WAF.85)",
+			"description_en": "Monumental 1759 architectural elevation drawing by Francesco Bartolomeo Rastrelli (ca. 1700–1771) depicting the interior Baroque wall decoration of the New Gallery of the Winter Palace in Saint Petersburg (Décoration intérieur de la Nouvelle Gallerie du nouveau Palais d'Hiver). National Library of Poland (R.5276/WAF.85), 145.3 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1759"
+		},
+		{
+			"seq": 9,
+			"stem": "Walery Rzewuski - Portrait of J. Kicinska carte de visite Krakow ca 1874 (Polona F.43080 W)",
+			"description_en": "Carte-de-visite albumen studio portrait (ca. 1874) taken in Kraków by Walery Rzewuski (1837–1888), portraying J. Kicińska. National Library of Poland (F.43080/W), 9.7 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of women"
+			],
+			"date_override": "ca. 1874"
+		},
+		{
+			"seq": 11,
+			"stem": "Walery Rzewuski - Portrait of Mumuchowa carte de visite Krakow 1874-1878 (Polona F.85683 W)",
+			"description_en": "Carte-de-visite albumen studio portrait (1874–1878) taken in Kraków by Walery Rzewuski (1837–1888), portraying Mumuchowa. National Library of Poland (F.85683/W), 11.9 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of women"
+			],
+			"date_override": "1874-1878"
+		},
+		{
+			"seq": 13,
+			"stem": "Walery Rzewuski - Portrait of Maria Sokolowska nee Skrzynska in historical costume Krakow pre-1879 (Polona F.108200 III)",
+			"description_en": "Full-length studio albumen photograph (pre-1879) taken in Kraków by Walery Rzewuski (1837–1888), portraying Maria Sokołowska née Skrzyńska in historical Polish court dress. National Library of Poland (F.108200/III), 14.1 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of women"
+			],
+			"date_override": "pre-1879"
+		},
+		{
+			"seq": 14,
+			"stem": "Walery Rzewuski - Portrait of Piotr Krokiewicz carte de visite Krakow ca 1885 (Polona F.41409 W)",
+			"description_en": "Carte-de-visite albumen studio portrait (ca. 1885) taken in Kraków by Walery Rzewuski (1837–1888), portraying Piotr Krokiewicz. National Library of Poland (F.41409/W), 10.9 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs of men"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 16,
+			"stem": "Fryderyk Chopin - Polonaises Karl Klindworth edition P. Jurgenson title page Moscow ca 1880 (Polona Mus.II.18.555)",
+			"description_en": "Title page (ca. 1880) of Frédéric Chopin's (1810–1849) Polonaises edited by Karl Klindworth (1830–1916), published in Moscow by P. Jurgenson. National Library of Poland (Mus.II.18.555), 8.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 17,
+			"stem": "Fryderyk Chopin - Polonaise Op. 53 Karl Klindworth edition P. Jurgenson title page Moscow ca 1875 (Polona Mus.III.113.062)",
+			"description_en": "Title page (ca. 1875) of Frédéric Chopin's (1810–1849) Heroic Polonaise in A-flat major, Op. 53, edited by Karl Klindworth (1830–1916) and published in Moscow and Saint Petersburg by P. Jurgenson. National Library of Poland (Mus.III.113.062), 24.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 18,
+			"stem": "Fryderyk Chopin - Mazurkas Op. 41 No. 1 Breitkopf und Haertel title page Leipzig ca 1870 55 MP (Polona Mus.III.87.482)",
+			"description_en": "Title page (ca. 1870) of Frédéric Chopin's (1810–1849) Mazurkas für das Pianoforte, No. 17 (Op. 41 No. 1 in C-sharp minor), published in Leipzig by Breitkopf & Härtel. National Library of Poland (Mus.III.87.482), 54.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 19,
+			"stem": "Fryderyk Chopin - Deux nocturnes Op. 37 Gebethner and Wolff illustrated cover Warsaw ca 1880 (Polona Mus.III.85.951)",
+			"description_en": "Illustrated title cover (ca. 1880) of Frédéric Chopin's (1810–1849) Deux Nocturnes Op. 37, published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.85.951), 12.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 20,
+			"stem": "Fryderyk Chopin - Fantaisie-impromptu Op. 66 Gebethner and Wolff illustrated cover Warsaw ca 1880 (Polona Mus.III.151.467)",
+			"description_en": "Illustrated title cover (ca. 1880) of Frédéric Chopin's (1810–1849) Fantaisie-Impromptu Op. 66 (posthumous), published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.151.467), 22.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Chopin - Zbior spiewow polskich Op. 74 No. 5 first edition Gebethner Warsaw 1859 (Polona Mus.III.118.969 5)",
+			"description_en": "First edition title page (1859) of Frédéric Chopin's (1810–1849) Polish Songs Op. 74, No. 5 (Gdzie lubi, lyrics by Stefan Witwicki, 1801–1847), edited posthumously by Julian Fontana (1810–1869) and published in Warsaw by G. Gebethner i Spółka. National Library of Poland (Mus.III.118.969/5), 13.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 22,
+			"stem": "Fryderyk Chopin - Rondeau Op. 1 first edition A. Brzezina title page Warsaw 1825 (Polona Mus.III.127.988 Cim.)",
+			"description_en": "Rare 1825 first edition title page of Frédéric Chopin's (1810–1849) earliest published composition, Rondeau pour le piano-forte, Op. 1 (dedicated to Madame de Linde), published in Warsaw by A. Brzezina when Chopin was fifteen years old. National Library of Poland (Mus.III.127.988 Cim.), 13.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1820s music"
+			],
+			"date_override": "1825"
+		}
+	]
+}
