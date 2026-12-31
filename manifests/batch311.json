@@ -1,0 +1,274 @@
+{
+	"batch": 311,
+	"description": "Polona Batch 311 (194 MP ca. 1816 Hartl Poland, 182 MP 1873 Szeged, 164 MP 1870 Lviv topographic survey, four 77-100 MP 1789 Reilly Poland maps, 80 MP hand-colored Ridinger Cervus Asiaticus, Carlo Bartolomeo Rastrelli St. Giovanni, Mieczkowski Faleński/Wójcicki/Ładnowska, 1846 Paris first-edition Chopin Op. 59)",
+	"creator_death_years": {
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Franz Johann Joseph von Reilly - Voivodeships of Chełm and Volhynia Vienna 1789 100 MP (Polona ZZK 14 715)",
+			"description_en": "Hand-outlined copperplate map Der königlichen Republik Polen Woiwodschaften Chelm u. Wolhynien (Chełm Land and Volhynia) by Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801) and published in Vienna in 1789. National Library of Poland (ZZK 14 715), 100.4 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Poland",
+				"Volhynia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801)"
+		},
+		{
+			"seq": 2,
+			"stem": "K.K. Militär-Geographisches Institut - Umgebung von Lemberg Lviv topographic map Vienna 1870 164 MP (Polona ZZK 1 530)",
+			"description_en": "Detailed Austrian military topographic survey sheet Umgebung von Lemberg (Lviv and surrounding Roztocze hills), published in Vienna by the Kaiserlich-Königliches Militär-Geographisches Institut in 1870. National Library of Poland (ZZK 1 530), 163.5 MP full-resolution scan.",
+			"categories": [
+				"1870 maps",
+				"Old maps of Lviv"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1870",
+			"author_override": "Kaiserlich-Königliches Militär-Geographisches Institut (Vienna, 1870)"
+		},
+		{
+			"seq": 3,
+			"stem": "Franz Johann Joseph von Reilly - Voivodeship of Podolia and Lower Polish Ukraine Vienna 1789 77 MP (Polona ZZK 2 841)",
+			"description_en": "Hand-outlined copperplate map Der königlichen Republik Polen Woiwodschaft Podolien und die untere Polnische Ukraine (Podolia, Bratslav, and Kyiv Voivodeships) by Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801) and published in Vienna in 1789. National Library of Poland (ZZK 2 841), 76.9 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Ukraine",
+				"Podolia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801)"
+		},
+		{
+			"seq": 4,
+			"stem": "Franz Johann Joseph von Reilly - Voivodeship of Podlachia and Northern Lublin Vienna 1789 97 MP (Polona ZZK 14 714)",
+			"description_en": "Hand-outlined copperplate map Der königlichen Republik Polen Woiwodschaft Podlachien mit dem obern Theile der Woiwodschaft Lublin by Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801) and published in Vienna in 1789. National Library of Poland (ZZK 14 714), 96.9 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Poland",
+				"Podlachia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801)"
+		},
+		{
+			"seq": 5,
+			"stem": "Franz Johann Joseph von Reilly - Voivodeships of Kraków Sandomierz and Southern Lublin Vienna 1789 77 MP (Polona ZZK 3 385)",
+			"description_en": "Hand-outlined copperplate map Der Königlichen Republik Polen Woiwodschaften Krakow u. Sandomir mit dem untern Theile der Woiwodschaft Lublin (Lesser Poland) by Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801) and published in Vienna in 1789. National Library of Poland (ZZK 3 385), 77.2 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Poland",
+				"Lesser Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801)"
+		},
+		{
+			"seq": 6,
+			"stem": "Martin Hartl - Generalcharte des Königreiches Polen Congress Poland and Grand Duchy of Posen Vienna ca 1816 194 MP (Polona ZZK 1 669)",
+			"description_en": "Monumental hand-outlined copperplate map Generalcharte des Königreiches Polen, dann des Grossherzogthumes Posen nebst dem Königreiche Preussen (Congress Poland, Free City of Kraków, Grand Duchy of Posen, and Prussia) by Martin Hartl, published in Vienna by Johann Schönberg (1780–1863) around 1816. National Library of Poland (ZZK 1 669), 194.3 MP full-resolution scan.",
+			"categories": [
+				"1816 maps",
+				"Old maps of Poland",
+				"Old maps of Prussia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1816",
+			"author_override": "Martin Hartl, published by Johann Schönberg (Vienna, ca. 1816)"
+		},
+		{
+			"seq": 7,
+			"stem": "Heinrich Friedrich Müller - Der Sandecer Kreis Nowy Sącz district Galicia Vienna ca 1800 39 MP (Polona ZZK 31 454)",
+			"description_en": "Hand-outlined copperplate district map Der Sandecer Kreis (Nowy Sącz and Carpathian foothills in Austrian Galicia), engraved by Geiger and published in Vienna by Heinrich Friedrich Müller (1779–1848) around 1800. National Library of Poland (ZZK 31 454), 38.9 MP full-resolution scan.",
+			"categories": [
+				"1800 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Nowy Sącz"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1800",
+			"author_override": "Engraved by Geiger, published by Heinrich Friedrich Müller (Vienna, ca. 1800)"
+		},
+		{
+			"seq": 8,
+			"stem": "K.u.K. Militär-Geographisches Institut - L.9. Szegedin Szeged topographic map Vienna 1873 182 MP (Polona ZZK.A.279-SZ)",
+			"description_en": "Detailed Austro-Hungarian military topographic survey sheet L.9. Szegedin (Szeged, Tisza River, and southern Great Hungarian Plain), published in Vienna by the K.u.K. Militär-Geographisches Institut in 1873. National Library of Poland (ZZK.A.279/SZ), 182.1 MP full-resolution scan.",
+			"categories": [
+				"1873 maps",
+				"Old maps of Hungary",
+				"Szeged"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1873",
+			"author_override": "K.u.K. Militär-Geographisches Institut (Vienna, 1873)"
+		},
+		{
+			"seq": 9,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Raising of Lazarus large etching 1774-1800 (Polona G.67045)",
+			"description_en": "Dramatic Rembrandt-inspired chiaroscuro etching depicting the Raising of Lazarus (Wskrzeszenie Łazarza większe), etched by Jean-Pierre Norblin de La Gourdaine (1745–1830) in 1774–1800. National Library of Poland (G.67045), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Resurrection of Lazarus",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1774–1800"
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Elias Ridinger - Cervus Asiaticus Oves Alienigenae Asian stag and foreign sheep hand-colored engraving pre-1767 80 MP (Polona G.9222-II)",
+			"description_en": "Hand-colored Baroque zoological copperplate engraving Cervus Asiaticus, Oves Alienigenae (Asian stag and exotic sheep breeds in a rocky landscape), engraved by Johann Elias Ridinger (1698–1767) before 1767. National Library of Poland (G.9222/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Deer in art",
+				"Sheep in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 12,
+			"stem": "Carlo Bartolomeo Rastrelli - St. Giovanni Baroque sculpture study drawing ca 1736 (Polona R.5497)",
+			"description_en": "Original pen-and-wash Baroque sculpture study drawing captioned \"St. Govanni\" depicting Saint John the Evangelist in flowing drapery, drawn by Italian-Russian court sculptor Carlo Bartolomeo Rastrelli (1675–1744) around 1736. National Library of Poland (R.5497), 4.6 MP full-resolution scan.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"18th-century drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1736"
+		},
+		{
+			"seq": 13,
+			"stem": "Jan Mieczkowski - Portrait of actress Henryka Ładnowska Warsaw 1872 22 MP (Polona F.9910-G)",
+			"description_en": "Albumen cabinet-card vignette portrait of Polish dramatic actress Henryka Ładnowska (née Benda, 1852–1920), bearing her signed handwritten dedication on verso, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1872 (Jan Mieczkowski Fotograf w Warszawie studio imprint on recto and verso). National Library of Poland (F.9910/G), 22.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1872 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 14,
+			"stem": "Jan Mieczkowski - Portrait of twelve-year-old Karol Świacki Warsaw June 1879 28 MP (Polona F.44420-W)",
+			"description_en": "Albumen cabinet-card portrait of Karol Świacki at age twelve in school uniform, photographed in Warsaw by Jan Mieczkowski (1830–1889) in June 1879 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.44420/W), 27.9 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1879 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1879-06"
+		},
+		{
+			"seq": 15,
+			"stem": "Jan Mieczkowski - Portrait of an unidentified young woman standing Warsaw ca 1880 (Polona F.29938)",
+			"description_en": "Albumen carte-de-visite portrait of an unidentified young woman with clasped hands, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1880 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.29938), 1.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Mieczkowski - Oval portrait of poet Felicjan Faleński Warsaw ca 1880 (Polona F.2177)",
+			"description_en": "Albumen carte-de-visite oval portrait of Polish poet, playwright, and translator Felicjan Medard Faleński (1825–1910), photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1880 (Jan Mieczkowski w Warszawie studio imprint printed on recto). National Library of Poland (F.2177), 1.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Felicjan Faleński",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Mieczkowski - Seated portrait of writer Kazimierz Władysław Wójcicki Warsaw pre-1879 (Polona F.3707)",
+			"description_en": "Albumen studio portrait of Polish writer, historian, and ethnographer Kazimierz Władysław Wójcicki (1807–1879), photographed in Warsaw by Jan Mieczkowski (1830–1889) before 1879 (Fot. Jan Mieczkowski w Warszawie imprint printed on recto mount). National Library of Poland (F.3707), 4.4 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Kazimierz Władysław Wóycicki",
+				"1870s portrait photographs"
+			],
+			"date_override": "before 1879"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Mieczkowski - Family portrait of Leonia Rybczyńska with child and gentleman Warsaw ca 1860 (Polona F.2897)",
+			"description_en": "Albumen carte-de-visite family group portrait of Leonia Rybczyńska (sister of Bogumił) with a young girl and standing gentleman, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1860 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.2897), 1.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 20,
+			"stem": "Frédéric Chopin - Trois Nocturnes Op. 9 Warsaw Gebethner and Wolff ca 1880 score (Polona Mus.III.103.272)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Trois Nocturnes, Op. 9 (No. 1 in B-flat minor), published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.103.272), 21.9 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Frédéric Chopin ed. Louis Köhler - Polonaise Op. 26 No. 2 Braunschweig Henry Litolff ca 1885 score (Polona BJ Muz. 10463 III 3)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Polonaise in E-flat minor, Op. 26 No. 2, edited by Louis Köhler (1820–1886) and published in Braunschweig by Henry Litolff's Verlag around 1885. Jagiellonian Library (BJ Muz. 10463 III 3), 11.0 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 22,
+			"stem": "Frédéric Chopin ed. Julian Fontana - Polonaise Op. 71 No. 2 Berlin Schlesinger ca 1870 title page 26 MP (Polona Mus.III.63.681)",
+			"description_en": "Title page of Oeuvres posthumes pour le piano par Fréd. Chopin (IIe Polonaise, Op. 71 No. 2), edited by Julian Fontana (1810–1869) and published in Berlin by A. M. Schlesinger around 1870. National Library of Poland (Mus.III.63.681), 26.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin - Trois Mazurkas Op. 59 Paris Maurice Schlesinger Brandus 1846 first-edition title page (Polona Mus.III.127.339cim)",
+			"description_en": "First French edition (1846) engraved title page of Frédéric Chopin's (1810–1849) 3 Mazurkas pour piano, Op. 59, published in Paris by Maurice Schlesinger / Brandus et Cie in 1846. National Library of Poland (Mus.III.127.339cim), 15.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1840s music"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin - Marche funèbre from Sonata Op. 35 Leipzig Breitkopf and Härtel 1854 title page (Polona Mus.III.113.084)",
+			"description_en": "Engraved title page of Frédéric Chopin's (1810–1849) Marche funèbre pour le piano tirée de la Sonate Op. 35, published in Leipzig by Breitkopf & Härtel in 1854. National Library of Poland (Mus.III.113.084), 14.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music"
+			],
+			"date_override": "1854"
+		}
+	]
+}
