@@ -1,0 +1,296 @@
+{
+	"batch": 303,
+	"description": "Polona Batch 303 (1480 Rome & 1487 Venice incunables, 1643 Gdańsk Dasypodius, twin 163-167 MP 1639 Hondius French maps, 1638 Hennenberger Prussia, Piwarski Gołębiowski, Flottwell/Szubert/Krieger, Dec 1838 Chopin Op. 33)",
+	"creator_death_years": {
+		"Damirski, Cyprian Autor": 1676,
+		"Carcano, Michael de (1427-1494)": 1494,
+		"Samuel Rabi Marokański": 1100,
+		"Dasypodius, Petrus (1490-1559)": 1559,
+		"Hennenberger, Kaspar (1529-1600)": 1600,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Trzemeski, Edward (1843-1905). Fotografie": 1905,
+		"Krieger, Ignacy (1820-1889). Fotografie": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Cyprian Damirski - Thaumaturgus Russiae Beatus Ioannes de Dukla Lviv 1672 title page (Polona P-17-q-2)",
+			"description_en": "Baroque opening biographical page of Vita Beati Servi Dei Ioannis de Ducla (Thaumaturgus Russiae on Saint John of Dukla) by Bernardine friar Cyprian Damirski (1616–1676), printed in Lviv by Jakub Mościcki in 1672. Hieronim Łopaciński Public Library in Lublin (P-17-q-2), 6.8 MP full-resolution scan.",
+			"categories": [
+				"1672 books",
+				"Latin-language books",
+				"Lviv"
+			],
+			"date_override": "1672"
+		},
+		{
+			"seq": 2,
+			"stem": "Michael de Carcano - Sermonarium de poenitentia Venice Nicolaus von Frankfurt 11 December 1487 incunable leaf (Polona 000274)",
+			"description_en": "Fifteenth-century incunable leaf with contemporary manuscript annotations from Franciscan preacher Michael de Carcano's (1427–1494) Sermonarium de poenitentia per adventum et quadragesimam, printed in Venice by Nicolaus von Frankfurt on 11 December 1487. Diocesan Library in Sandomierz (000274), 10.4 MP full-resolution scan.",
+			"categories": [
+				"1487 books",
+				"Latin-language books"
+			],
+			"date_override": "1487-12-11"
+		},
+		{
+			"seq": 3,
+			"stem": "Samuel of Morocco - Epistola contra Iudeorum errores Rome ca 1480 incunable leaf 24 MP (Polona BJ St. Dr. Inc. 317)",
+			"description_en": "Fifteenth-century incunable opening leaf of Epistola contra Iudeorum errores attributed to Samuel of Morocco (translated into Latin by Alphonsus Bonihominis, d. 1353), printed in Rome around 1480. Jagiellonian Library (BJ St. Dr. Inc. 317), 24.2 MP full-resolution scan.",
+			"categories": [
+				"1480 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1480"
+		},
+		{
+			"seq": 4,
+			"stem": "Petrus Dasypodius - Dasypodius Catholicus Latin-German-Polish dictionary Gdańsk Andrzej Hünefeld 1643 leaf (Polona BJ Bien. J. V. 12)",
+			"description_en": "Opening dictionary leaf of the landmark trilingual Latin-German-Polish lexicon Dasypodius Catholicus based on Petrus Dasypodius (1490–1559), printed in Gdańsk by Andrzej Hünefeld in 1643. Jagiellonian Library (BJ Bien. J. V. 12), 21.5 MP full-resolution scan.",
+			"categories": [
+				"1643 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1643"
+		},
+		{
+			"seq": 5,
+			"stem": "Firmin-Didot - La France à la mort de Charles VI 1422 Paris 1840 (Polona 32-VIII)",
+			"description_en": "Hand-outlined historical map La France à la mort de Charles VI (1422, Hundred Years' War), published in Paris by Firmin-Didot frères in 1840. Hieronim Łopaciński Public Library in Lublin (32/VIII), 2.9 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of France"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840",
+			"author_override": "Firmin-Didot frères (Paris, 1840)"
+		},
+		{
+			"seq": 6,
+			"stem": "SDUK - Russia in Europe Part II London Charles Knight 1845 90 MP (Polona ZZK 22 944)",
+			"description_en": "Hand-outlined steel-engraved map Russia in Europe, Part II (Northern Russia, White Sea, Arkhangelsk, and Karelia) compiled from Vasily Pyadyshev (1768–1835) and Fyodor Litke (1797–1882), published in London by Charles Knight & Co. in 1845. National Library of Poland (ZZK 22 944), 89.6 MP full-resolution scan.",
+			"categories": [
+				"1845 maps",
+				"Old maps of Russia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1845",
+			"author_override": "Society for the Diffusion of Useful Knowledge after Vasily Pyadyshev and Fyodor Litke (London, 1845)"
+		},
+		{
+			"seq": 8,
+			"stem": "Kaspar Hennenberger - Prussiae Das ist des Landes zu Preussen Königsberg 1638 33 MP (Polona ZZK 9 883)",
+			"description_en": "Landmark Renaissance woodcut regional map of Prussia (Prussiae: Das ist des Landes zu Preussen) with inset cartouches by cartographer Kaspar Hennenberger (1529–1600), printed in Königsberg by the heirs of Lorenz Segebade in 1638. National Library of Poland (ZZK 9 883), 32.8 MP full-resolution scan.",
+			"categories": [
+				"1638 maps",
+				"Old maps of Prussia",
+				"Caspar Hennenberger"
+			],
+			"date_override": "1638"
+		},
+		{
+			"seq": 9,
+			"stem": "Franz Johann Joseph von Reilly - Die Königliche Republik Polen mit dem Großherzogthum Lithauen Vienna 1789 76 MP (Polona ZZK 2 787)",
+			"description_en": "Hand-outlined copperplate map Die Königliche Republik Polen mit dem Großherzogthum Lithauen by Austrian cartographer Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793), published in Vienna in 1789. National Library of Poland (ZZK 2 787), 76.4 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793)"
+		},
+		{
+			"seq": 10,
+			"stem": "Henricus Hondius - Description du Gouvernement de la Cappelle Amsterdam 1639 163 MP (Polona ZZK 9 142)",
+			"description_en": "Baroque Dutch copperplate regional map Description du Gouvernement de la Cappelle (Thiérache and Picardy borderlands in northern France) by Pierre Petit-Bourbon (1588–1677), published in Amsterdam by Henricus Hondius (1597–1651) in 1639. National Library of Poland (ZZK 9 142), 162.7 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Old maps of France",
+				"Maps by Hendrik Hondius the Younger"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1639",
+			"author_override": "Henricus Hondius (1597–1651) after Pierre Petit-Bourbon (1588–1677)"
+		},
+		{
+			"seq": 11,
+			"stem": "Jacques Peeters and Jacobus Harrewijn - Estats de la Couronne de Pologne Antwerp 1696 24 MP (Polona ZZK 51 110 A)",
+			"description_en": "Hand-colored miniature copperplate map Estats de la Couronne de Pologne designed by Jacques Peeters (1637–1695), engraved by Jacobus Harrewijn (1660–1727), and published in Antwerp in 1696. National Library of Poland (ZZK 51 110 A), 24.4 MP full-resolution scan.",
+			"categories": [
+				"1696 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1696",
+			"author_override": "Jacques Peeters (1637–1695), engraved by Jacobus Harrewijn (1660–1727)"
+		},
+		{
+			"seq": 12,
+			"stem": "Henricus Hondius - Bresse French regional map Amsterdam 1639 167 MP (Polona ZZK 9 160)",
+			"description_en": "Baroque Dutch copperplate map Bresse (eastern France, Burgundy-Savoy borderlands) with ornate cartouche, published in Amsterdam by Henricus Hondius (1597–1651) in 1639. National Library of Poland (ZZK 9 160), 167.0 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Old maps of France",
+				"Maps by Hendrik Hondius the Younger"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1639",
+			"author_override": "Henricus Hondius (1597–1651)"
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Feliks Piwarski - Portrait of historian Łukasz Gołębiowski at age 74 Warsaw 1849 22 MP (Polona G.6179-II)",
+			"description_en": "Zincograph portrait Łukasz Gołębiowski w 74 roku życia depicting Polish historian and ethnographer Łukasz Gołębiowski (1773–1849), drawn by Jan Feliks Piwarski (1794–1859) and printed at the Bank of Poland Zincography Works in Warsaw in 1849. National Library of Poland (G.6179/II), 22.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Łukasz Gołębiowski",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1849"
+		},
+		{
+			"seq": 19,
+			"stem": "Eduard von Flottwell - Portrait of Helena Śląska Danzig Gdańsk ca 1865 (Polona F.113791)",
+			"description_en": "Albumen carte-de-visite portrait inscribed Helena Śląska on verso, photographed in Danzig (Gdańsk) by E. Flottwell & Comp. (studio founded by Eduard von Flottwell, 1811–1862; Photographie von E. Flottwell u. Comp. Danzig Reitbahn N°7 imprint on recto and verso), ca. 1865. National Library of Poland (F.113791), 6.0 MP full-resolution scan.",
+			"categories": [
+				"1860s portrait photographs",
+				"Cartes de visite",
+				"Gdańsk"
+			],
+			"date_override": "ca. 1865",
+			"author_override": "E. Flottwell & Comp. (Eduard von Flottwell, 1811–1862, Danzig)"
+		},
+		{
+			"seq": 20,
+			"stem": "Awit Szubert - Portrait of a woman from the Stanisław Gabriel Żeleński circle Kraków 1870-1880 23 MP (Polona F.43386-W)",
+			"description_en": "Albumen carte-de-visite vignette portrait of a woman from the circle of Stanisław Gabriel Żeleński, photographed in Kraków by Awit Szubert (1837–1919) in 1870–1880 (A. Szubert Ulica Krupnicza N° 17 w Krakowie studio imprint on verso). National Library of Poland (F.43386/W), 23.1 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1870–1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Awit Szubert - Portrait of Konstanty Urbański Kraków 1882 29 MP (Polona F.33919-W)",
+			"description_en": "Albumen cabinet-card portrait of Konstanty Urbański, photographed in Kraków by Awit Szubert (1837–1919) in 1882 (A. Szubert w Krakowie Ulica Krupnicza L. 17 studio imprint on recto and verso). National Library of Poland (F.33919/W), 29.0 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1882 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 23,
+			"stem": "Edward Trzemeski - Portrait of a young man Lviv ca 1870 (Polona F.44723-AFF.III-68)",
+			"description_en": "Albumen carte-de-visite vignette portrait of an unidentified young man, photographed in Lviv by Edward Trzemeski (1843–1905) around 1870 (E. Trzemeski we Lwowie ulica Szeroka L. 13 1/4 studio imprint on recto and verso). National Library of Poland (F.44723/AFF.III-68), 10.6 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Ignacy Krieger - Portrait of an unidentified bearded man Kraków 1860-1869 28 MP (Polona F.29967-W)",
+			"description_en": "Albumen carte-de-visite vignette portrait of an unidentified bearded gentleman, photographed in Kraków by Ignacy Krieger (1820–1889) in 1860–1869 (I. Krieger Fotograf w Krakowie studio imprint on recto and verso). National Library of Poland (F.29967/W), 27.9 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1860–1869"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin - Première Polonaise brillante Op. 3 Paris Brandus 1875 title page (Polona BJ Muz. 6103 IV 3)",
+			"description_en": "Title page of Oeuvres complètes pour le piano par Frédéric Chopin (Édition originale — Première Polonaise brillante en ut majeur, Op. 3), published in Paris by Brandus et Cie in 1875. Jagiellonian Library (BJ Muz. 6103 IV 3), 14.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin - Ballade No. 3 Op. 47 Leipzig Breitkopf and Härtel 1872-1873 title page (Polona Mus.III.64.586)",
+			"description_en": "Engraved title page of Frédéric Chopin's (1810–1849) Ballade pour le piano, Op. 47 (dedicated to Pauline de Noailles), published in Leipzig by Breitkopf & Härtel in 1872–1873. National Library of Poland (Mus.III.64.586), 11.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1872–1873"
+		},
+		{
+			"seq": 27,
+			"stem": "Frédéric Chopin ed. Louis Köhler - Valse Op. 70 No. 1 Braunschweig Henry Litolff 1880-1885 score (Polona Mus.III.112.078)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) posthumous Waltz in G-flat major, Op. 70 No. 1, edited by Louis Köhler (1820–1886) and published in Braunschweig by Henry Litolff's Verlag in 1880–1885. National Library of Poland (Mus.III.112.078), 10.9 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music"
+			],
+			"page_index": 1,
+			"date_override": "1880–1885"
+		},
+		{
+			"seq": 28,
+			"stem": "Frédéric Chopin - Quatre Mazurkas Op. 33 Leipzig Breitkopf and Härtel December 1838 first-edition title page (Polona Mus.III.102.226)",
+			"description_en": "First German edition (December 1838) bordered title page of Frédéric Chopin's (1810–1849) Quatre Mazurkas pour le piano, Op. 33 (dedicated to Countess Róża Mostowska), published in Leipzig by Breitkopf & Härtel in December 1838. National Library of Poland (Mus.III.102.226), 12.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1838-12"
+		},
+		{
+			"seq": 29,
+			"stem": "Frédéric Chopin - Deux Nocturnes Op. 37 Warsaw Gebethner and Wolff ca 1880 illustrated title page (Polona Mus.III.113.148)",
+			"description_en": "Illustrated series title page (Oeuvres de Fr. Chopin — Nocturnes) for Frédéric Chopin's (1810–1849) Deux Nocturnes, Op. 37, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.113.148), 14.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Frédéric Chopin - Piano Concerto No. 1 Op. 11 Warsaw Gebethner and Wolff ca 1880 score (Polona Mus.III.113.154)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Grand Concert (Piano Concerto No. 1 in E minor), Op. 11, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.113.154), 13.8 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Frédéric Chopin - Mazurkas für das Pianoforte Neue Ausgabe Leipzig Breitkopf and Härtel ca 1880 title page (Polona Mus.II.19.594)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) Mazurkas für das Pianoforte (Neue Ausgabe), published in Leipzig by Breitkopf & Härtel around 1880. National Library of Poland (Mus.II.19.594), 6.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
