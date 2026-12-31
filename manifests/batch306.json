@@ -1,0 +1,274 @@
+{
+	"batch": 306,
+	"description": "Polona Batch 306 (1517 Strasbourg Jan z Głogowa, 1603 Legnica Melchior Eckhart, 169 MP 1819 Russian campaign plan, 85 MP Bonne Poland, 1732 La Feuille heraldic Poland, Walery Rzewuski Pan Tadeusz Podkomorzy, Chopin)",
+	"creator_death_years": {
+		"Jan z Głogowa (1445-1507)": 1507,
+		"Eckhart, Melchior (1555-1616)": 1616,
+		"Bonne, Rigobert (1727-1795). Autor": 1795,
+		"Serz, Johann Georg (1808-1878). Autor Rysunki": 1878,
+		"Miklaszewski, Józef (?-1833). Autor": 1833,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 3,
+			"stem": "Jan z Głogowa - Exercitium super omnes tractatus parvorum logicalium Petri Hispani Strasbourg 1517 title page (Polona SD XVI.Qu.758)",
+			"description_en": "Red-and-black Renaissance title page of Polish philosopher and Kraków University professor Jan z Głogowa's (John of Głogów, 1445–1507) logic commentary Exercitium super omnes tractatus parvorum logicalium Petri Hispani, printed in Strasbourg by Johann Knobloch (d. 1528) on 20 March 1517. National Library of Poland (SD XVI.Qu.758), 18.5 MP full-resolution scan.",
+			"categories": [
+				"1517 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1517-03-20"
+		},
+		{
+			"seq": 4,
+			"stem": "Nicolaus Reusner - Selectissimarum orationum et consultationum de bello Turcico Vol. 2 Leipzig 1596 title page (Polona SD XVI.Qu.613a adl.)",
+			"description_en": "Renaissance title page with printer's woodcut emblem of Selectissimarum orationum et consultationum de bello Turcico, Volumen secundum (anti-Ottoman orations compiled by humanist Nicolaus Reusner, 1545–1602), printed in Leipzig by Abraham Lamberg for Henning Grosse in 1596. National Library of Poland (SD XVI.Qu.613a adl.), 8.3 MP full-resolution scan.",
+			"categories": [
+				"1596 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1596",
+			"author_override": "Edited by Nicolaus Reusner (1545–1602), printed by Abraham Lamberg (Leipzig, 1596)"
+		},
+		{
+			"seq": 5,
+			"stem": "Melchior Eckhart - Christliche Leich- und Ehrenpredigt Paul Hess Liegnitz Legnica 1603 title page (Polona SD XVI.Qu.6378 adl.)",
+			"description_en": "Woodcut-bordered German baroque title page of Christliche Leich- und Ehrenpredigt bey dem Begräbniss... Paul Hessen (funeral sermon for Oels physician Paul Hess by Silesian Lutheran theologian and superintendent Melchior Eckhart, 1555–1616), printed in Liegnitz (Legnica) by Nikolaus Schneider (Sartorius) in 1603. National Library of Poland (SD XVI.Qu.6378 adl.), 4.9 MP full-resolution scan.",
+			"categories": [
+				"1603 books",
+				"German-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1603"
+		},
+		{
+			"seq": 6,
+			"stem": "Aleksandr Khatov - Military history of Russian campaigns in the 18th century battle plan St. Petersburg 1819 169 MP (Polona ZZK 1 840)",
+			"description_en": "Engraved Russian military campaign plan from Voennaya istoriya pokhodov Rossiyan v XVIII stoletii, Part 1, compiled by Russian military cartographer General Aleksandr Ilyich Khatov (1781–1846), engraved by Bogatyrev, and printed at the Military Typography of the General Staff in Saint Petersburg in 1819. National Library of Poland (ZZK 1 840), 169.2 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Russian-language maps",
+				"Military maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "Aleksandr Ilyich Khatov (1781–1846), engraved by Bogatyrev (Saint Petersburg, 1819)"
+		},
+		{
+			"seq": 8,
+			"stem": "Rigobert Bonne - Royaume de Pologne et Duché de Lithuanie Paris 1787 85 MP (Polona ZZK 14 729)",
+			"description_en": "Copperplate map Royaume de Pologne, et Duché de Lithuanie by French royal hydrographer Rigobert Bonne (1727–1795), engraved by Gaspard André and published in Paris at the Hôtel de Thou in 1787. National Library of Poland (ZZK 14 729), 85.1 MP full-resolution scan.",
+			"categories": [
+				"1787 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"Maps by Rigobert Bonne"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 9,
+			"stem": "Józef Miklaszewski and Joachim Lelewel - Lechia między synów Krzywoustego podzielona 1139 Warsaw 1821 (Polona ZZK 3 509)",
+			"description_en": "Hand-colored Polish historical lithograph map Lechia między synów Krzywoustego podzielona r. 1139 (Testament of Bolesław III Wrymouth, 1139) after Joachim Lelewel (1786–1861), Józef Miklaszewski (d. 1833), and Teodor Waga (1739–1801), published in Warsaw by Jan Glücksberg in 1821. National Library of Poland (ZZK 3 509), 17.7 MP full-resolution scan.",
+			"categories": [
+				"1821 maps",
+				"Old maps of Poland",
+				"Polish-language maps",
+				"Joachim Lelewel"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1821",
+			"author_override": "Józef Miklaszewski (d. 1833) after Joachim Lelewel (1786–1861), published by Jan Glücksberg (Warsaw, 1821)"
+		},
+		{
+			"seq": 10,
+			"stem": "Johann Georg Serz - Provinz Posen Grand Duchy of Posen Hildburghausen 1849 46 MP (Polona ZZK 14 732)",
+			"description_en": "Hand-outlined steel-engraved map Provinz Posen 1849 (Grand Duchy of Posen / Greater Poland with city plan inset of Poznań) by Johann Georg Serz (1808–1878), published by Bibliographisches Institut in Hildburghausen, Amsterdam, and New York in 1849. National Library of Poland (ZZK 14 732), 45.8 MP full-resolution scan.",
+			"categories": [
+				"1849 maps",
+				"Old maps of Greater Poland"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel de La Feuille - Le Royaume de Pologne avec ses confins heraldic map Amsterdam 1732 29 MP (Polona ZZK 14 677)",
+			"description_en": "Hand-colored Dutch copperplate map Le Royaume de Pologne avec ses confins flanked by twelve coats of arms of Polish-Lithuanian voivodeships, engraved by Daniel de La Feuille (1640–1709) and published in Amsterdam by the heirs of Johannes Ratelband in 1732. National Library of Poland (ZZK 14 677), 29.2 MP full-resolution scan.",
+			"categories": [
+				"1732 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1732",
+			"author_override": "Engraved by Daniel de La Feuille (1640–1709), published by Erven J. Ratelband (Amsterdam, 1732)"
+		},
+		{
+			"seq": 13,
+			"stem": "Józef Miklaszewski and Joachim Lelewel - Polska za Bolesława Wielkiego 1025 Warsaw 1821 (Polona ZZK 3 506)",
+			"description_en": "Hand-outlined Polish historical lithograph map Polska za Bolesława Wielkiego r. 1025 (Kingdom of Poland under Bolesław I the Brave in 1025) by Józef Miklaszewski (d. 1833) after Joachim Lelewel (1786–1861), published in Warsaw by Jan Glücksberg in 1821. National Library of Poland (ZZK 3 506), 20.4 MP full-resolution scan.",
+			"categories": [
+				"1821 maps",
+				"Old maps of Poland",
+				"Polish-language maps",
+				"Joachim Lelewel"
+			],
+			"date_override": "1821"
+		},
+		{
+			"seq": 14,
+			"stem": "Walery Rzewuski - Full-length portrait of an unidentified gentleman Kraków pre-1867 (Polona F.120946-AFF.III-151)",
+			"description_en": "Albumen carte-de-visite full-length portrait of an unidentified gentleman, photographed in Kraków by Walery Rzewuski (1837–1888) before 1867 (Walery Rzewuski Fotografował w Krakowie Ulica Kopernika Nr 29 studio imprint on verso). National Library of Poland (F.120946/AFF.III-151), 3.8 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1867"
+		},
+		{
+			"seq": 15,
+			"stem": "Walery Rzewuski - Oval portrait of an unidentified woman Kraków pre-1888 (Polona F.120939-AFF.III-151)",
+			"description_en": "Albumen carte-de-visite oval portrait of an unidentified woman, photographed in Kraków by Walery Rzewuski (1837–1888) before 1888 (W. Rzewuski w Krakowie studio imprint on recto and illustrated studio verso). National Library of Poland (F.120939/AFF.III-151), 3.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1888"
+		},
+		{
+			"seq": 16,
+			"stem": "Walery Rzewuski - Profile portrait of Helena Męcińska née Dobrzyńska Kraków pre-1888 (Polona F.120907-AFF.III-151)",
+			"description_en": "Albumen carte-de-visite profile portrait of Helena Męcińska née Dobrzyńska, photographed in Kraków by Walery Rzewuski (1837–1888) before 1888 (illustrated Zakład Fotograficzny Walerego Rzewuskiego w Krakowie studio imprint on verso). National Library of Poland (F.120907/AFF.III-151), 3.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1888"
+		},
+		{
+			"seq": 17,
+			"stem": "Walery Rzewuski - Portrait of Prince Karol Lubomirski Kraków ca 1875 (Polona F.113795)",
+			"description_en": "Albumen carte-de-visite portrait of Prince Karol Lubomirski, photographed in Kraków by Walery Rzewuski (1837–1888) around 1875 (W. Rzewuski w Krakowie studio imprint on recto and illustrated studio verso). National Library of Poland (F.113795), 5.2 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 19,
+			"stem": "Walery Rzewuski - Adam Krasiński as Podkomorzy from Mickiewicz Pan Tadeusz Kraków ca 1873 25 MP (Polona F.72770-G)",
+			"description_en": "Albumen cabinet-card theatrical tableau portrait of Adam Krasiński dressed in traditional Polish kontusz as the Chamberlain (Podkomorzy) from Adam Mickiewicz's epic Pan Tadeusz, photographed in Kraków by Walery Rzewuski (1837–1888) around 1873 (Fotografował z natury Walery Rzewuski w Krakowie imprint printed on recto). National Library of Poland (F.72770/G), 24.8 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Pan Tadeusz",
+				"1870s portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 20,
+			"stem": "Walery Rzewuski - Portrait of Zofia Madejska née Dobrzyńska Kraków pre-1888 (Polona F.120905-AFF.III-151)",
+			"description_en": "Albumen carte-de-visite portrait of Zofia Madejska née Dobrzyńska, photographed in Kraków by Walery Rzewuski (1837–1888) before 1888 (illustrated Zakład Fotograficzny Walerego Rzewuskiego w Krakowie studio imprint on verso). National Library of Poland (F.120905/AFF.III-151), 3.6 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1888"
+		},
+		{
+			"seq": 21,
+			"stem": "Frédéric Chopin - Valse Op. 42 Warsaw Gebethner and Wolff ca 1870 illustrated title page (Polona Mus.III.146.677)",
+			"description_en": "Polish illustrated series title page (Utwory Fr. Chopina — Walce) for Frédéric Chopin's (1810–1849) Grande Valse in A-flat major, Op. 42, published in Warsaw by Gebethner & Wolff around 1870. National Library of Poland (Mus.III.146.677), 12.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 22,
+			"stem": "Frédéric Chopin - Trois Valses Op. 64 No. 2 Paris Brandus Leipzig Breitkopf ca 1850 title page (Polona BJ Muz. 10305 III 2)",
+			"description_en": "Early engraved title page of Frédéric Chopin's (1810–1849) Trois Valses pour le piano, Op. 64 No. 2, published by Breitkopf & Härtel and Brandus et Cie around 1850. Jagiellonian Library (BJ Muz. 10305 III 2), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 23,
+			"stem": "Frédéric Chopin - Marche funèbre performed at Church of La Madeleine Paris obsequies London Brewer ca 1880 title page (Polona Mus.III.98.276)",
+			"description_en": "English commemorative title page of Frédéric Chopin's (1810–1849) Marche funèbre (\"performed in the Church of La Madeleine, Paris, at the Obsequies of the Composer\"), published in London by Brewer & Co. around 1880. National Library of Poland (Mus.III.98.276), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 24,
+			"stem": "Frédéric Chopin - Polonaise Op. 40 No. 1 Military Polonaise ca 1870 score (Polona Mus.III.98.272)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Polonaise in A major, Op. 40 No. 1 (Military Polonaise), published around 1870. National Library of Poland (Mus.III.98.272), 12.3 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1870s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - Mazurka Op. 24 No. 1 Leipzig Fr. Kistner 1870-1890 score (Polona BJ Muz. 10474 III 1-14)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Mazurka in G minor, Op. 24 No. 1, edited by Karol Mikuli (1819–1897) and published in Leipzig by Fr. Kistner in 1870–1890. Jagiellonian Library (BJ Muz. 10474 III 1/14), 14.4 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"page_index": 1,
+			"date_override": "1870–1890"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin arr. Ernst David Wagner - 3 Chants polonais No. 3 Chant du tombeau Berlin Schlesinger 1870-1890 title page (Polona BJ Muz. 10316 III 3)",
+			"description_en": "Title page of 3 Chants polonais (No. 3: Chant du tombeau) by Frédéric Chopin (1810–1849), arranged for piano by Ernst David Wagner (1806–1883) and published in Berlin by Schlesinger in 1870–1890. Jagiellonian Library (BJ Muz. 10316 III 3), 14.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1870–1890"
+		},
+		{
+			"seq": 27,
+			"stem": "Frédéric Chopin ed. Jan Kleczyński - Marche funèbre Op. 35 Warsaw Gebethner and Wolff ca 1880 score (Polona Mus.III.154.993)",
+			"description_en": "Engraved score page of Frédéric Chopin's (1810–1849) Marche funèbre from Piano Sonata No. 2, Op. 35, edited by Polish musicologist Jan Kleczyński (1837–1895) and published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.154.993), 21.3 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
