@@ -1,0 +1,325 @@
+{
+	"batch": 295,
+	"description": "Polona Batch 295 (192 MP 1758 Vaugondy Poland, 74 MP Herkner USA, 71 MP Dahlbergh, Sadeler/Collaert/Merian, 1861 Beyer Rutkowski, Kłosy, Mozart/Beethoven)",
+	"creator_death_years": {
+		"Coppenstein, Johann Andreas (15?-1638)": 1638,
+		"Eck, Johann (1486-1543)": 1543,
+		"Hoffmeister, Johann (ca 1510-1547)": 1547,
+		"Herkner, Józef (1802-1864)": 1864,
+		"Dahlbergh, Erik (1625-1703)": 1703,
+		"Sadeler, Jan (1550-1600). Ryt": 1600,
+		"Collaert, Adriaen (ca 1560-1618). Ryt": 1618,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Beethoven, Ludwig van (1770-1827). Kompozytor": 1827,
+		"Mozart, Wolfgang Amadeus (1756-1791). Kompozytor": 1791
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Andreas Coppenstein - Eucharisticum Coppensteinium Mainz 1615 title page (Polona S7590 I-2)",
+			"description_en": "Baroque title page of Eucharisticum Coppensteinium ex Conceptibus Besseanis by Dominican theologian Johann Andreas Coppenstein (d. 1638), printed in Mainz for Cologne bookseller Peter Henning in 1615. Franciscan Order Library in Kraków (S7590 I/2), 14.7 MP full-resolution scan.",
+			"categories": [
+				"1615 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1615"
+		},
+		{
+			"seq": 2,
+			"stem": "Johann Eck - Homiliarum Tomus Primus Paris Pierre Gaultier 1549 title page (Polona S7591 I)",
+			"description_en": "Renaissance title page of Catholic theologian Johann Eck's (1486–1543) Homiliarum adversus quoscunque nostri temporis haereticos, Tomus Primus, printed in Paris by Pierre Gaultier in 1549. Franciscan Order Library in Kraków (S7591 I), 16.1 MP full-resolution scan.",
+			"categories": [
+				"1549 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1549"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Andreas Coppenstein - Nucleus Coppensteinius Mainz 1615 title page (Polona S7590 I-3)",
+			"description_en": "Baroque title page of Nucleus Coppensteinius ex Conceptibus Praedicabilibus Petri Bessei by Johann Andreas Coppenstein (d. 1638), printed in Mainz for Peter Henning in 1615. Franciscan Order Library in Kraków (S7590 I/3), 14.5 MP full-resolution scan.",
+			"categories": [
+				"1615 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1615"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Hoffmeister - Homiliae in Evangelia Ingolstadt Weissenhorn 1555 title page (Polona 7813 I)",
+			"description_en": "Renaissance title page of Augustinian preacher Johann Hoffmeister's (ca. 1510–1547) Homiliae in Evangelia quae in Dominicis et aliis Festis diebus leguntur, printed in Ingolstadt by Alexander and Samuel Weissenhorn in 1555. Franciscan Order Library in Kraków (7813 I), 13.5 MP full-resolution scan.",
+			"categories": [
+				"1555 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1555"
+		},
+		{
+			"seq": 5,
+			"stem": "Józef Herkner - Stany Zjednoczone Północnej Ameryki Polish map of the United States Warsaw 1860 74 MP (Polona ZZK 21 284)",
+			"description_en": "Polish-language hand-outlined lithographed map Stany Zjednoczone Północnej Ameryki (United States of America on the eve of the American Civil War) by Józef Herkner (1802–1864), engraved by Robert Baumann (active 1860) and published in Warsaw in 1860. National Library of Poland (ZZK 21 284), 74.3 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Old maps of the United States",
+				"Polish-language maps"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 6,
+			"stem": "Georg Christoph Kilian - Zamoscium oder Zamosc fortress plan Augsburg ca 1757 39 MP (Polona ZZK 46 879)",
+			"description_en": "Baroque copperplate fortress plan Zamoscium oder Zamosc depicting the Renaissance star fortifications of Zamość, published in Augsburg by Georg Christoph Kilian (1709–1781) around 1757. National Library of Poland (ZZK 46 879), 38.7 MP full-resolution scan.",
+			"categories": [
+				"1750s maps",
+				"Old maps of Poland",
+				"Zamość"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1757",
+			"author_override": "Georg Christoph Kilian (1709–1781)"
+		},
+		{
+			"seq": 7,
+			"stem": "Robert Wilkinson - Poland hand-colored map London 1808 82 MP (Polona ZZK 22 779)",
+			"description_en": "Hand-colored copperplate map Poland published in London by Robert Wilkinson (d. ca. 1825) and engraved by B. Smith in 1808. National Library of Poland (ZZK 22 779), 82.2 MP full-resolution scan.",
+			"categories": [
+				"1808 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1808",
+			"author_override": "Robert Wilkinson (d. ca. 1825), engraved by B. Smith (London, 1808)"
+		},
+		{
+			"seq": 9,
+			"stem": "Gottlob Daniel Reymann and Fils - Wohlau Wołów topographic sheet Glogau 1856-1874 71 MP (Polona ZZK S-5 112 A)",
+			"description_en": "Detailed Reymann topographic map sheet Wohlau (Wołów, Lower Silesia) by Gottlob Daniel Reymann (1759–1837), August Wilhelm von Fils (1799–1878), and Eduard Vogel von Falckenstein (1797–1885), engraved by Wilhelm Jättnig (1806–1842) and published in Glogau by Carl Flemming in 1856–1874. National Library of Poland (ZZK S-5 112 A), 70.8 MP full-resolution scan.",
+			"categories": [
+				"1870s maps",
+				"Old maps of Silesia",
+				"Wołów"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1856–1874",
+			"author_override": "Gottlob Daniel Reymann (1759–1837), August Wilhelm von Fils (1799–1878), and Eduard Vogel von Falckenstein (1797–1885)"
+		},
+		{
+			"seq": 10,
+			"stem": "Gilles and Didier Robert de Vaugondy - Le Royaume de Pologne Paris 1758 192 MP (Polona ZZK 10 949)",
+			"description_en": "Hand-colored copperplate map Le Royaume de Pologne divisé en ses Duchés et Provinces, et subdivisé en Palatinats (Polish-Lithuanian Commonwealth) with baroque cartouche by Gilles Robert de Vaugondy (1688–1766) and Didier Robert de Vaugondy (1723–1786), published in Paris in 1758. National Library of Poland (ZZK 10 949), 191.5 MP full-resolution scan.",
+			"categories": [
+				"1758 maps",
+				"Old maps of Poland",
+				"Robert de Vaugondy"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1758",
+			"author_override": "Gilles Robert de Vaugondy (1688–1766) and Didier Robert de Vaugondy (1723–1786)"
+		},
+		{
+			"seq": 12,
+			"stem": "Erik Dahlbergh - Swedish Vistula River crossing near Mątowy 1656 Nuremberg 1696 71 MP (Polona ZZK 18 684)",
+			"description_en": "Baroque military copperplate engraving Situs loci in quo Sereniss. Princ. Sueciae Generalissimus subito hosteque inscio lintribus Vistulam inter Montower Spiz et Neuenburg trajecit (Swedish army crossing of the Vistula River during the Deluge), drawn by Erik Dahlbergh (1625–1703) for Samuel Pufendorf's (1632–1694) history, engraved by François de la Pointe and published in Nuremberg by Christoph Riegel in 1696. National Library of Poland (ZZK 18 684), 71.3 MP full-resolution scan.",
+			"categories": [
+				"1696 maps",
+				"Erik Dahlbergh",
+				"Polish–Swedish War (1655–1660)",
+				"Vistula"
+			],
+			"date_override": "1696"
+		},
+		{
+			"seq": 14,
+			"stem": "Jan Sadeler after Marten de Vos - Christ with the Cross as Bridegroom Antwerp 1590 38 MP (Polona BJ Graf. I. 17570)",
+			"description_en": "Flemish Mannerist copperplate engraving depicting Christ bearing the Cross as Bridegroom addressing the enthroned Bride-Church inside the temple, engraved by Jan Sadeler (1550–1600) after Marten de Vos (1532–1603) in Antwerp in 1590. Jagiellonian Library (BJ Graf. I. 17570), 37.6 MP full-resolution scan.",
+			"categories": [
+				"Jan Sadeler (I)",
+				"Maerten de Vos",
+				"16th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1590"
+		},
+		{
+			"seq": 15,
+			"stem": "Adriaen Collaert - Paris within grotesque Mannerist border engraving 1575-1618 (Polona BJ Graf. I. 9006)",
+			"description_en": "Flemish Mannerist copperplate engraving depicting mythological Trojan prince Paris inside an oval frame surrounded by grotesque strapwork ornament, engraved by Adriaen Collaert (ca. 1560–1618) in Flanders in 1575–1618. Jagiellonian Library (BJ Graf. I. 9006), 11.0 MP full-resolution scan.",
+			"categories": [
+				"Adriaen Collaert",
+				"Paris (mythology)",
+				"16th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1575–1618"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Sadeler after Paul Bril - Landscape with rabbit hunt Venice 1600-1620 36 MP (Polona BJ Graf. I. 17532)",
+			"description_en": "Flemish copperplate landscape engraving depicting a wooded valley with a rabbit-hunting scene, engraved by Jan Sadeler (1550–1600) after Paul Bril (1554–1626) and published in Venice by Justus Sadeler in 1600–1620. Jagiellonian Library (BJ Graf. I. 17532), 35.6 MP full-resolution scan.",
+			"categories": [
+				"Jan Sadeler (I)",
+				"Paul Bril",
+				"17th-century engravings",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1600–1620"
+		},
+		{
+			"seq": 19,
+			"stem": "Matthäus Merian after Antonio Tempesta - Elector John Frederick I surrendering to Charles V after Battle of Mühlberg 1616 55 MP (Polona G.30912-WAF.224)",
+			"description_en": "Baroque historical copperplate engraving depicting Elector John Frederick I of Saxony surrendering to Emperor Charles V after the Battle of Mühlberg (1547), engraved by Matthäus Merian the Elder (1593–1650) after Antonio Tempesta (1555–1630) in 1615–1616. National Library of Poland (G.30912/WAF.224), 54.7 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Antonio Tempesta",
+				"Battle of Mühlberg",
+				"17th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1615–1616"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of Stojowska Warsaw 1880-1883 (Polona F.76441-AFF.III-96)",
+			"description_en": "Albumen carte-de-visite portrait of Madame Stojowska, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1880–1883 (Jan Mieczkowski w Warszawie studio imprint on recto and Paris 1878 gold-medal imprint on verso). National Library of Poland (F.76441/AFF.III-96), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1880–1883"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Portrait of Kunegunda Wilkońska née Chodubska Warsaw 1860-1869 (Polona F.48044-AFF.III-74)",
+			"description_en": "Albumen carte-de-visite portrait of Kunegunda Wilkońska née Chodubska (d. 1887, wife of Tadeusz Wilkoński), photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1860–1869 (Zakład Fotograficzny Jana Mieczkowskiego w Warszawie studio imprint on recto and verso). National Library of Poland (F.48044/AFF.III-74), 3.7 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1860–1869"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Post-mortem photograph of Zdzisław Rutkowski of the Five Fallen Warsaw 28 February 1861 (Polona F.3091)",
+			"description_en": "Historic post-mortem albumen carte-de-visite photograph of landowner Zdzisław Rutkowski (1838–1861), one of the Five Fallen (Pięciu poległych) shot by Russian troops during the Warsaw patriotic manifestation on 27 February 1861, photographed on 28 February 1861 by Karol Beyer (1818–1877) (Photographie Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.3091), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw Riots 1861",
+				"1861 photographs"
+			],
+			"date_override": "1861-02-28"
+		},
+		{
+			"seq": 27,
+			"stem": "Kłosy Vol. 3 No. 78 26 December 1866 illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated front page of the Warsaw weekly periodical Kłosy: czasopismo illustrowane, tygodniowe, Vol. 3, No. 78 (26 December 1866), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 14.0 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1866 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1866-12-26",
+			"author_override": "Kłosy, published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 28,
+			"stem": "Kłosy Vol. 6 No. 131 2 January 1868 illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated front page of the Warsaw weekly periodical Kłosy: czasopismo illustrowane, tygodniowe, Vol. 6, No. 131 (2 January 1868), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.3 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-01-02",
+			"author_override": "Kłosy, published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 29,
+			"stem": "Kłosy Vol. 8 No. 199 22 April 1869 illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated front page of the Warsaw weekly periodical Kłosy: czasopismo illustrowane, tygodniowe, Vol. 8, No. 199 (22 April 1869), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.8 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1869-04-22",
+			"author_override": "Kłosy, published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 30,
+			"stem": "Ludwig van Beethoven ed. Rudolf Strobl - Sonatine in F major Warsaw L. Polak 1882 score (Polona Mus.III.93.325)",
+			"description_en": "Engraved piano score page of Ludwig van Beethoven's (1770–1827) Sonatina in F major, edited by Warsaw Conservatory professor Rudolf Strobl (1831–1915) and published in Warsaw by L. Polak in 1882. National Library of Poland (Mus.III.93.325), 18.1 MP full-resolution scan.",
+			"categories": [
+				"Ludwig van Beethoven",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 31,
+			"stem": "Ludwig van Beethoven - Werke Serie 16 Sonaten Vol. 3 Leipzig Breitkopf and Härtel 1862-1865 title page 29 MP (Polona Mus.III.104.234-16-3)",
+			"description_en": "Critical-edition title page of Ludwig van Beethoven's Werke, Serie 16: Sonaten für das Pianoforte, Dritter Band, published in Leipzig by Breitkopf & Härtel in 1862–1865. National Library of Poland (Mus.III.104.234/16/3), 28.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1860s music"
+			],
+			"date_override": "1862–1865"
+		},
+		{
+			"seq": 32,
+			"stem": "Ludwig van Beethoven arr. Carl Reinecke - Triple Concerto Op. 56 for Piano Trio Breitkopf and Härtel ca 1860 title page (Polona Mus.III.122.061)",
+			"description_en": "Title page of Ludwig van Beethoven's (1770–1827) Triple Concerto in C major, Op. 56, arranged as a Piano Trio by Carl Reinecke (1824–1910), published by Breitkopf & Härtel around 1860. National Library of Poland (Mus.III.122.061), 21.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Wolfgang Amadeus Mozart - Idomeneo KV 366 Leipzig C. F. Peters ca 1870 ornamental title page (Polona Mus.II.21.705)",
+			"description_en": "Classical ornamental vocal-score title page of Wolfgang Amadeus Mozart's (1756–1791) opera seria Idomeneo, KV 366, published in Leipzig by C. F. Peters around 1870. National Library of Poland (Mus.II.21.705), 13.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Idomeneo, Rè di Creta",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Wolfgang Amadeus Mozart - Die Entführung aus dem Serail quartet arrangement Bonn Nikolaus Simrock 1799 title page (Polona Mus.III.694)",
+			"description_en": "Early 18th-century engraved title page of Wolfgang Amadeus Mozart's (1756–1791) L'enlèvement du sérail (Die Entführung aus dem Serail) arranged for string quartet, published in Bonn by Nikolaus Simrock (1752–1833) in 1799. National Library of Poland (Mus.III.694), 20.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Die Entführung aus dem Serail",
+				"1790s music"
+			],
+			"date_override": "1799"
+		},
+		{
+			"seq": 36,
+			"stem": "Wolfgang Amadeus Mozart - Violin Sonata No. 15 Berlin Bote and Bock 1854 illustrated title page 29 MP (Polona Mus.III.94.393)",
+			"description_en": "Ornate lithographed title page (Collection d'Oeuvres Classiques) featuring a winged muse for Wolfgang Amadeus Mozart's (1756–1791) Sonates pour Pianoforte et Violon, No. 15, published in Berlin by Ed. Bote & G. Bock in 1854. National Library of Poland (Mus.III.94.393), 28.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Wolfgang Amadeus Mozart",
+				"1850s music"
+			],
+			"date_override": "1854"
+		}
+	]
+}
