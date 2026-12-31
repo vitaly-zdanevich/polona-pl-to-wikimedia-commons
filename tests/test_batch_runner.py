@@ -114,7 +114,7 @@ def test_upload_writes_deterministic_receipts_and_skips_sha1_dup(tmp_path: Path,
 	monkeypatch.setattr(batch_runner.commons_ops, 'check_commons_sha1', lambda sha1: ['File:Existing.jpg'])
 	receipts = batch_runner.run_batch(manifest, dry_run=False, quiet=True, client=FakeClient())
 	assert len(receipts) == 1
-	assert receipts[0]['status'] == 'skipped_sha1'
+	assert receipts[0]['status'] == 'duplicate_sha1'
 	assert receipts[0]['existing_titles'] == ['File:Existing.jpg']
 	assert manifest.receipts_path.exists()
 
@@ -143,7 +143,7 @@ def test_retries_empty_or_corrupt_iiif_download(tmp_path: Path, monkeypatch: pyt
 	receipts = batch_runner.run_batch(manifest, dry_run=False, quiet=True, client=FlakyClient())
 	assert attempts['count'] == 2
 	assert len(receipts) == 1
-	assert receipts[0]['status'] == 'skipped_sha1'
+	assert receipts[0]['status'] == 'duplicate_sha1'
 
 
 def test_discards_corrupt_cached_file_and_redownloads(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
@@ -168,4 +168,28 @@ def test_discards_corrupt_cached_file_and_redownloads(tmp_path: Path, monkeypatc
 	receipts = batch_runner.run_batch(manifest, dry_run=False, quiet=True, client=GoodClient())
 	assert downloaded['count'] == 1
 	assert len(receipts) == 1
-	assert receipts[0]['status'] == 'skipped_sha1'
+	assert receipts[0]['status'] == 'duplicate_sha1'
+
+
+def test_resumes_past_existing_duplicate_sha1_receipt(tmp_path: Path) -> None:
+	'''Runner treats pre-recorded `duplicate_sha1` receipts as already completed on resume.'''
+	meta_path = tmp_path / 'meta.json'
+	_write_sample_meta(meta_path)
+	mp = _write_manifest(tmp_path, meta_path)
+	manifest = batch_runner.load_manifest(mp)
+	existing = [{
+		'batch': 999,
+		'seq': 1,
+		'object_id': '11111111-2222-3333-4444-555555555555',
+		'status': 'duplicate_sha1',
+		'existing_titles': ['File:Existing.jpg'],
+		'sha1': 'a' * 40,
+	}]
+	batch_runner.save_receipts(manifest.receipts_path, existing)
+
+	class NeverDownloadClient:
+		def download_image(self, url: str, dest: Path, timeout: int = 600) -> tuple[bytes, str, str]:
+			raise AssertionError('Should not re-download an object already recorded as duplicate_sha1')
+
+	receipts = batch_runner.run_batch(manifest, dry_run=False, quiet=True, client=NeverDownloadClient())
+	assert receipts == existing

@@ -180,7 +180,7 @@ def run_batch(
 	'''Execute dry-run validation or full download-and-upload for a JSON batch manifest.'''
 	meta = {int(r['seq']): r for r in json.loads(manifest.meta_path.read_text(encoding='utf-8'))}
 	receipts = load_receipts(manifest.receipts_path)
-	done_ids = {r['object_id'] for r in receipts if r.get('status') in {'uploaded', 'skipped_sha1'}}
+	done_ids = {r['object_id'] for r in receipts if r.get('status') in {'uploaded', 'duplicate_sha1', 'skipped_sha1'}}
 	polona = client if client is not None else PolonaClient(timeout=180)
 	if not dry_run:
 		manifest.full_dir.mkdir(parents=True, exist_ok=True)
@@ -235,7 +235,7 @@ def run_batch(
 				'seq': item.seq,
 				'object_id': oid,
 				'old_id': rec.old_id,
-				'status': 'skipped_sha1',
+				'status': 'duplicate_sha1',
 				'existing_titles': dup_sha1,
 				'sha1': sha1,
 			})
