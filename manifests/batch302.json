@@ -1,0 +1,304 @@
+{
+	"batch": 302,
+	"description": "Polona Batch 302 (1486 Koberger anti-Ottoman indulgence broadside, 1513 Ungler woodcut, 141 MP Russia in Europe, 119 MP Jawor, 102 MP Racibórz, Norblin, Mieczkowski Dobrski, 1875 Poznań Chopin chromolithograph)",
+	"creator_death_years": {
+		"Sommerfeld, Jan (?-1501)": 1501,
+		"Liberiusz, Jacek (1599-1673). Autor": 1673,
+		"Latoszyński, Jan (?-1494)": 1494,
+		"Johannes de Werdena (?-1437)": 1437,
+		"Fils, August Wilhelm von (1799-1878). Autor Opracowanie": 1878,
+		"Piwarski, Adolf (1817-1870)": 1870,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan Sommerfeld - Modus Epistolandi Kraków Florian Ungler and Wolfgang Lern 1513 woodcut initial page (Polona BJ St. Dr. Cim. 4026)",
+			"description_en": "Early Polish Renaissance printed leaf with large woodcut S initial from Jan Sommerfeld's (Johannes Aesticampianus, d. 1501) Modus Epistolandi, printed in Kraków by Florian Ungler and Wolfgang Lern in 1513. Jagiellonian Library (BJ St. Dr. Cim. 4026), 20.3 MP full-resolution scan.",
+			"categories": [
+				"1513 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1513"
+		},
+		{
+			"seq": 2,
+			"stem": "Jacek Liberiusz - Kolęda gospodarska Kraków Baltazar Śmieszkowic 1669 title page (Polona SD XVII.3.936a adl.)",
+			"description_en": "Baroque title page of Kolęda gospodarska różnym stanom na kazaniu w dzień Nowego Lata y Trzech Królów ofiarowana by Kraków preacher Jacek Liberiusz (1599–1673), printed in Kraków by Baltazar Śmieszkowic in 1669. National Library of Poland (SD XVII.3.936a adl.), 8.5 MP full-resolution scan.",
+			"categories": [
+				"1669 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1669"
+		},
+		{
+			"seq": 3,
+			"stem": "Jan Latoszyński - Litterae indulgentiarum contra Turcas Nuremberg Anton Koberger 1486 incunable broadside 39 MP (Polona BJ St. Dr. Inc. 1995)",
+			"description_en": "Fifteenth-century printed indulgence broadside Litterae indulgentiarum pro defensione catholicae fidei contra Turcas concessarum issued by Polish canon Jan Latoszyński (d. 1494) to fund anti-Ottoman defense, printed in Nuremberg by Anton Koberger in 1486. Jagiellonian Library (BJ St. Dr. Inc. 1995), 38.8 MP full-resolution scan.",
+			"categories": [
+				"1486 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1486"
+		},
+		{
+			"seq": 4,
+			"stem": "Johannes de Werdena - Sermones Dormi secure Basel Johann Amerbach 1490 rubricated incunable page (Polona BJ St. Dr. Inc. 328)",
+			"description_en": "Rubricated 15th-century incunable leaf from Franciscan preacher Johannes de Werdena's (d. 1437) Sermones Dormi secure de tempore et de sanctis, printed in Basel by Johann Amerbach around 1490. Jagiellonian Library (BJ St. Dr. Inc. 328), 14.2 MP full-resolution scan.",
+			"categories": [
+				"1490 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1490"
+		},
+		{
+			"seq": 6,
+			"stem": "J. B. R. Wiesner - Jauerscher-Kreis Jawor County map Breslau Leuckart 1825-1835 119 MP (Polona ZZK 5 700)",
+			"description_en": "Hand-outlined copperplate administrative map Jauerscher-Kreis (Jawor County, Lower Silesia) drawn by J. B. R. Wiesner and published in Breslau by F. E. C. Leuckart in 1825–1835. National Library of Poland (ZZK 5 700), 118.5 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of Silesia",
+				"Jawor"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1825–1835",
+			"author_override": "J. B. R. Wiesner, published by F. E. C. Leuckart (Breslau, 1825–1835)"
+		},
+		{
+			"seq": 7,
+			"stem": "SDUK - Russia in Europe Part VI London Baldwin and Cradock 1835 86 MP (Polona ZZK 22 940)",
+			"description_en": "Hand-outlined copperplate map Russia in Europe, Part VI (Central Russia, Volga, and Oka basin) based on Vasily Pyadyshev (1768–1835), published in London by Baldwin & Cradock for the Society for the Diffusion of Useful Knowledge in 1835. National Library of Poland (ZZK 22 940), 86.3 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Russia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Society for the Diffusion of Useful Knowledge after Vasily Pyadyshev (London, 1835)"
+		},
+		{
+			"seq": 8,
+			"stem": "August Wilhelm von Fils and Reymann - Warta topographic sheet pre-1843 71 MP (Polona ZZK S-5 091 A)",
+			"description_en": "Detailed Reymann topographic map sheet Warta (Warta River region in central Poland) by August Wilhelm von Fils (1799–1878), Ernst Haupt, and Gottlob Daniel Reymann (1759–1837), engraved by Wilhelm Voss before 1843. National Library of Poland (ZZK S-5 091 A), 70.6 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Poland",
+				"Warta"
+			],
+			"date_override": "before 1843"
+		},
+		{
+			"seq": 10,
+			"stem": "J. B. R. Wiesner - Ratiborer Kreis Racibórz County hand-colored map Breslau Leuckart 1825-1835 102 MP (Polona ZZK 15 172)",
+			"description_en": "Hand-colored copperplate administrative map Ratiborer Kreis (Racibórz County, Upper Silesia) drawn by J. B. R. Wiesner and published in Breslau by F. E. C. Leuckart in 1825–1835. National Library of Poland (ZZK 15 172), 101.9 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of Silesia",
+				"Racibórz"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1825–1835",
+			"author_override": "J. B. R. Wiesner, published by F. E. C. Leuckart (Breslau, 1825–1835)"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Handtke - West-Preussen West Prussia Glogau Carl Flemming 1858 82 MP (Polona ZZK 7 913)",
+			"description_en": "Hand-outlined lithographed map West-Preussen (Province of West Prussia, Gdańsk, Toruń, and Lower Vistula) by Friedrich H. Handtke (1815–1879), published in Glogau by Carl Flemming in 1858. National Library of Poland (ZZK 7 913), 82.0 MP full-resolution scan.",
+			"categories": [
+				"1858 maps",
+				"Old maps of West Prussia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1858",
+			"author_override": "Friedrich H. Handtke (1815–1879), published by Carl Flemming (Glogau, 1858)"
+		},
+		{
+			"seq": 12,
+			"stem": "Sidney Hall - Russia in Europe Edinburgh A. and C. Black 1854 141 MP (Polona ZZK 23 003)",
+			"description_en": "Hand-outlined steel-engraved map Russia in Europe engraved by Sidney Hall (1788–1831) and published in Edinburgh by Adam & Charles Black in 1854. National Library of Poland (ZZK 23 003), 140.6 MP full-resolution scan.",
+			"categories": [
+				"1854 maps",
+				"Old maps of Russia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1854",
+			"author_override": "Engraved by Sidney Hall (1788–1831), published by A. & C. Black (Edinburgh, 1854)"
+		},
+		{
+			"seq": 15,
+			"stem": "Adolf Piwarski - Portrait of painter Szymon Czechowicz Vilnius Oziębłowski lithograph 1833-1863 (Polona G.110)",
+			"description_en": "Lithographed portrait of Polish Baroque painter Szymon Czechowicz (1689–1775, captioned \"Szymon z Lipnicy Czechowicz\"), drawn by Adolf Piwarski (1817–1870) and printed in Vilnius at Józef Oziębłowski's lithography workshop in 1833–1863. National Library of Poland (G.110), 7.8 MP full-resolution scan.",
+			"categories": [
+				"Szymon Czechowicz",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833–1863"
+		},
+		{
+			"seq": 16,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Grain field landscape etching 1774-1800 (Polona G.67050)",
+			"description_en": "Miniature panoramic landscape etching depicting a Polish grain field (Łan zboża) with distant village spires, etched by Jean-Pierre Norblin de La Gourdaine (1745–1830) in 1774–1800. National Library of Poland (G.67050), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1774–1800"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Mieczkowski - Portrait of Edward Wolski Warsaw ca 1880 (Polona F.465)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Edward Wolski, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1880 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.465), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Mieczkowski - Vignette portrait of opera tenor Julian Dobrski Warsaw ca 1886 (Polona F.487)",
+			"description_en": "Albumen carte-de-visite vignette bust portrait of Polish operatic tenor Julian Dobrski (1811–1886, creator of Jontek in Moniuszko's Halka), photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1886 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.487), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Julian Dobrski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1886"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Portrait of Jan Kanty Lubieniecki Warsaw 1873 (Polona F.15105)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Jan Kanty Lubieniecki, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1873 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.15105), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1873 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of Father Józef Bąkowski Warsaw ca 1863 (Polona F.2238-III)",
+			"description_en": "Albumen studio portrait of Roman Catholic priest Father Józef Bąkowski (parish priest of Białobrzegi), photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1863 (Fot. Jan Mieczkowski N° 496 w Warsz. printed on recto mount). National Library of Poland (F.2238/III), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Portrait of Warsaw ballerina Lewita Rubenstein Warsaw 1870 (Polona F.558)",
+			"description_en": "Albumen carte-de-visite portrait of Warsaw ballet dancer Lewita Rubenstein reading a book, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1870 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.558), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Portrait of ballet soloist Ludwik Rządca in stage costume Warsaw ca 1865 (Polona F.598)",
+			"description_en": "Albumen carte-de-visite theatrical portrait of Warsaw classical ballet soloist and teacher Ludwik Rządca (1839–1873) in stage costume, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1865 (Fot. Jan Mieczkowski w Warszawie printed on recto mount). National Library of Poland (F.598), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin - Trois Valses brillantes Op. 34 No. 2 Leipzig Breitkopf and Härtel ca 1842 title page (Polona Mus.III.162.069 Cim.)",
+			"description_en": "Early engraved title page of Frédéric Chopin's (1810–1849) Trois Valses brillantes pour le piano, Op. 34 No. 2, published in Leipzig by Breitkopf & Härtel around 1842. National Library of Poland (Mus.III.162.069 Cim.), 9.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1840s music"
+			],
+			"date_override": "ca. 1842"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin - Deux Nocturnes Op. 37 Paris Brandus 1877 title page (Polona BJ Muz. 6103 IV 37)",
+			"description_en": "Title page of Oeuvres complètes pour le piano par Frédéric Chopin (Édition originale — Deux Nocturnes, Op. 37), published in Paris by Brandus et Cie in 1877. Jagiellonian Library (BJ Muz. 6103 IV 37), 14.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 27,
+			"stem": "Frédéric Chopin - Deux Nocturnes Op. 32 No. 2 Berlin Schlesinger ca 1850 title page (Polona BJ Muz. 10336 III)",
+			"description_en": "Early engraved title page of Frédéric Chopin's (1810–1849) Deux Nocturnes pour piano, Op. 32 (dedicated to Baroness de Billing née de Courbonne), published in Berlin by Schlesinger around 1850. Jagiellonian Library (BJ Muz. 10336 III), 13.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 28,
+			"stem": "Frédéric Chopin - Trzy mazury i adagio Poznań Mieczysław Leitgeber 1875 chromolithograph title page (Polona BJ Muz. 3144 III)",
+			"description_en": "Color chromolithographed ornamental title page of Trzy mazury i adagio: utwory młodości Fryderyka Chopina, edited by Marceli Antoni Szulc (1818–1898) and published in Poznań by Mieczysław Leitgeber in 1875. Jagiellonian Library (BJ Muz. 3144 III), 14.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Frédéric Chopin ed. Julian Fontana - Polonaise Op. 71 No. 3 Berlin Schlesinger 1855 first-edition score (Polona Mus.III.117.803)",
+			"description_en": "First posthumous edition (1855) engraved score page of Frédéric Chopin's (1810–1849) Polonaise in F minor, Op. 71 No. 3 (Oeuvres posthumes, 6e livraison), edited by Julian Fontana (1810–1869) and published in Berlin by A. M. Schlesinger in 1855. National Library of Poland (Mus.III.117.803), 21.6 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1850s music",
+				"Sheet music"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 30,
+			"stem": "Frédéric Chopin - Deux Nocturnes Op. 27 Warsaw Gebethner and Wolff ca 1880 illustrated title page (Polona Mus.III.85.948)",
+			"description_en": "Illustrated series title page (Oeuvres de Fr. Chopin — Nocturnes) for Frédéric Chopin's (1810–1849) Deux Nocturnes, Op. 27, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.85.948), 12.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Frédéric Chopin - Quatre Mazurkas Op. 24 Leipzig Breitkopf and Härtel 1836-1840 title page (Polona Mus.III.106.309)",
+			"description_en": "Early engraved title page of Frédéric Chopin's (1810–1849) 4 Mazurkas pour le pianoforte, Op. 24 (dedicated to Count de Perthuis), published in Leipzig by Breitkopf & Härtel in 1836–1840. National Library of Poland (Mus.III.106.309), 15.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1836–1840"
+		}
+	]
+}
