@@ -1,0 +1,309 @@
+{
+	"batch": 321,
+	"description": "Polona Batch 321 (1493 Seneca, 1495 Niavis & Bevilaqua incunabula, 1651 London Photius Epistolae, 176 MP 1883 Sobieski heraldic Poland map, 170 MP 1852 Horoszkiewicz Krajorys Polski, 117 MP 1807 Krakow environs, 1821-1882 Warsaw plans, 80 MP Ridinger ram, 57 MP Rastrelli cascade, 49 MP Krieger Wawel Kurza Stopka, 1825 Warsaw Rossini Semiramis)",
+	"creator_death_years": {
+		"Seneca, Lucius Annaeus (ca 4 p.n.e.-65)": 65,
+		"Focjusz (święty ; ok. 820-ok. 891). Autor": 891,
+		"Niavis, Paulus (1460-ca 1515)": 1515,
+		"Herkner, Józef (1802-1864) Autor Wydawca": 1864,
+		"Horoszkiewicz, Julian (1816-1900) Rysunki Tekst": 1900,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Ridinger, Martin Elias (ca 1730-1780)": 1780,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Jaëll, Alfred (1832-1882). Kompozytor": 1882,
+		"Cramer, Henri (1818-1877). Kompozytor": 1877
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Seneca the Younger - Epistolae ad Lucilium incunabulum title page Leipzig Arnold von Koeln 1493 45 MP (Polona BJ St. Dr. Inc. 3630)",
+			"description_en": "Incunabulum title leaf of Lucius Annaeus Seneca's Epistolae ad Lucilium, printed in Leipzig by Arnold von Köln on 26 June 1493. Jagiellonian Library (BJ St. Dr. Inc. 3630), 45.0 MP full-resolution scan.",
+			"categories": [
+				"1493 books",
+				"Latin-language books",
+				"Seneca",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1493-06-26"
+		},
+		{
+			"seq": 2,
+			"stem": "Photius I of Constantinople - Epistolae bilingual Greek-Latin title page London Roger Daniel 1651 (Polona SD W.3.454)",
+			"description_en": "Bilingual Greek and Latin title page of Patriarch Photius I of Constantinople's Epistolae, translated and edited by Bishop Richard Montagu (1577–1641) and printed in London by Roger Daniel in 1651. National Library of Poland (SD W.3.454), 18.5 MP scan.",
+			"categories": [
+				"1651 books",
+				"Photios I of Constantinople",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 5,
+			"stem": "Paulus Niavis - Epistolae mediocres incunabulum title page Leipzig Martin Landsberg ca 1495 (Polona BJ St. Dr. Inc. 230)",
+			"description_en": "Gothic-type incunabulum title leaf of German humanist Paulus Niavis's (Paul Schneevogel, 1460–ca. 1515) Epistolae mediocres, printed in Leipzig by Martin Landsberg around 1495. Jagiellonian Library (BJ St. Dr. Inc. 230), 24.1 MP scan.",
+			"categories": [
+				"1495 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1495"
+		},
+		{
+			"seq": 6,
+			"stem": "Paulus Niavis - Epistolae longiores incunabulum title page Leipzig Martin Landsberg ca 1495 (Polona BJ St. Dr. Inc. 231)",
+			"description_en": "Gothic-type incunabulum title leaf of German humanist Paulus Niavis's (Paul Schneevogel, 1460–ca. 1515) Epistolae longiores, printed in Leipzig by Martin Landsberg around 1495. Jagiellonian Library (BJ St. Dr. Inc. 231), 23.3 MP scan.",
+			"categories": [
+				"1495 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1495"
+		},
+		{
+			"seq": 7,
+			"stem": "Pseudo-Augustinus - Sermones ad heremitas red-and-black incunabulum leaf Venice Simon Bevilaqua 1495 (Polona SD Inc.Qu.281 adl.)",
+			"description_en": "Red-and-black double-column gothic incunabulum opening leaf of Pseudo-Augustinus's Sermones ad heremitas, printed in Venice by Simon Bevilaqua on 4 November 1495. National Library of Poland (SD Inc.Qu.281 adl.).",
+			"categories": [
+				"1495 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1495-11-04",
+			"author_override": "Pseudo-Augustinus, printed by Simon Bevilaqua (Venice, 1495)"
+		},
+		{
+			"seq": 8,
+			"stem": "General plan of Warsaw and Praga Plan ogolny miasta Warszawy i Przedmiescia Pragi ca 1862 (Polona ZZK 7 916)",
+			"description_en": "Lithographed general plan of Warsaw and Praga showing streets, administrative districts, and principal buildings (Plan ogólny miasta Warszawy i Przedmieścia Pragi, ca. 1862). National Library of Poland (ZZK 7 916), 38.2 MP scan.",
+			"categories": [
+				"1860s maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1862",
+			"author_override": "Anonymous cartographer (Warsaw, ca. 1862)"
+		},
+		{
+			"seq": 9,
+			"stem": "Quartermaster General Staff - Plan of the Capital City of Warsaw military and government buildings 1821 44 MP (Polona ZZK 1 062)",
+			"description_en": "1821 hand-colored lithographed official plan of Warsaw marking military barracks and government buildings (Plan Miasta Stołecznego Warszawy obejmujący domy Wojskowe i Rządowe), printed by the Quartermaster General Staff lithography press in Warsaw. National Library of Poland (ZZK 1 062), 43.6 MP scan.",
+			"categories": [
+				"1821 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1821",
+			"author_override": "Quartermaster General Staff Lithography Press (Warsaw, 1821)"
+		},
+		{
+			"seq": 10,
+			"stem": "J. Klos - Plan of the incorporation of Wola Czyste and Kolo into Warsaw 1882 68 MP (Polona ZZK 6 597)",
+			"description_en": "1882 urban planning map showing the proposed incorporation of western suburbs Wola, Czyste, Koło, and Wielka Wola into Warsaw, drawn by J. Kłos and printed by J. Noskowski. National Library of Poland (ZZK 6 597), 67.8 MP full-resolution scan.",
+			"categories": [
+				"1882 maps",
+				"Old maps of Warsaw"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1882",
+			"author_override": "Drawn by J. Kłos, printed by J. Noskowski (Warsaw, 1882)"
+		},
+		{
+			"seq": 12,
+			"stem": "Jozef Herkner - Map of the Kingdom of Poland Mappa Krolestwa Polskiego with statistics Warsaw 1856 58 MP (Polona 25 II)",
+			"description_en": "1856 engraved map of Congress Poland with town and industrial statistics (Mappa Królestwa Polskiego), published in Warsaw by Józef Herkner (1802–1864) and engraved by Robert Baumann. Hieronim Łopaciński Public Library in Lublin (25/II), 57.5 MP full-resolution scan.",
+			"categories": [
+				"1856 maps",
+				"Old maps of Congress Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 13,
+			"stem": "Environs of Krakow after the Third Partition of Poland German-language map 1795-1807 117 MP (Polona ZZK 2 019)",
+			"description_en": "Hand-colored German-language regional border map of Kraków and its environs between West Galicia, East Galicia, Prussia, and Austrian Silesia after the Third Partition of Poland (1795–1807). National Library of Poland (ZZK 2 019), 116.5 MP full-resolution scan.",
+			"categories": [
+				"1800s maps",
+				"Old maps of Kraków"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1795-1807",
+			"author_override": "Anonymous cartographer (1795–1807)"
+		},
+		{
+			"seq": 14,
+			"stem": "Julian Horoszkiewicz - Krajorys Polski illustrated historical broadsheet map of Poland Lviv 1852 170 MP (Polona ZZK 26 760)",
+			"description_en": "Monumental 1852 illustrated Polish historical broadsheet map (Krajorys Polski) flanked by chronological tables and rows of Polish monarchs, designed by Julian Horoszkiewicz (1816–1900) and published in Lviv by Kajetan Jabłoński. National Library of Poland (ZZK 26 760), 169.8 MP full-resolution scan.",
+			"categories": [
+				"1852 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 15,
+			"stem": "J. Szpetkowski - Heraldic map of Poland under King John III Sobieski 200th anniversary of Vienna Poznan 1883 176 MP (Polona ZZK 8 479)",
+			"description_en": "Monumental 1883 chromolithographed historical map of the Polish-Lithuanian Commonwealth during the reign of King John III Sobieski, framed by voivodeship coats of arms and royal emblems, published in Poznań by J. Szpetkowski (L. Neumeyer Lithography) for the bicentenary of the 1683 Battle of Vienna. National Library of Poland (ZZK 8 479), 175.7 MP full-resolution scan.",
+			"categories": [
+				"1883 maps",
+				"Old maps of Poland",
+				"John III of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1883",
+			"author_override": "Published by J. Szpetkowski, L. Neumeyer Lithography (Poznań, 1883)"
+		},
+		{
+			"seq": 16,
+			"stem": "Fryderyk Dietrich after Jeremias Falck - Portrait of King Sigismund III Vasa engraving 1830 (Polona G.9920 I)",
+			"description_en": "1830 engraved medallion portrait by Fryderyk Krzysztof Dietrich (1779–1847) after 17th-century Gdańsk engraver Jeremias Falck, depicting Polish King Sigismund III Vasa (1566–1632). National Library of Poland (G.9920/I), 8.7 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Sigismund III of Poland",
+				"1830 prints"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Centi Folium Stultorum Baad-Narr plate 5 etching 1782 (Polona G.1345 Sz.)",
+			"description_en": "1782 satirical etching by Daniel Chodowiecki (1726–1801) from Centi-Folium Stultorum after Abraham a Sancta Clara (Plate 5, Baad-Narr / Manie des Bains). National Library of Poland (G.1345/Sz.), 9.3 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1782 prints"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 18,
+			"stem": "Martin Elias Ridinger after Johann Elias Ridinger - Aries Der Widder hand-colored ram engraving ca 1767 80 MP (Polona G.9244 II)",
+			"description_en": "Hand-colored copperplate natural-history engraving (ca. 1767) by Martin Elias Ridinger (ca. 1730–1780) after Johann Elias Ridinger (1698–1767) depicting a resting ram (Aries / Der Widder). National Library of Poland (G.9244/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Sheep in art"
+			],
+			"date_override": "ca. 1767"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration to Tobias Smollett Peregrine Pickle plate 9 etching 1785 (Polona G.1096 Sz.)",
+			"description_en": "1785 literary etching (plate 9) by Daniel Chodowiecki (1726–1801) illustrating the German edition of Tobias Smollett's novel The Adventures of Peregrine Pickle. National Library of Poland (G.1096/Sz.).",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1785 prints"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Isabelle de Montolieu Caroline de Lichtfield etching 1786 (Polona G.1179 Sz.)",
+			"description_en": "1786 literary etching by Daniel Chodowiecki (1726–1801) illustrating Isabelle de Montolieu's novel Caroline de Lichtfield. National Library of Poland (G.1179/Sz.), 10.2 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1786 prints"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Centi Folium Stultorum Bau-Narr plate 7 etching 1782 (Polona G.1347 Sz.)",
+			"description_en": "1782 satirical etching by Daniel Chodowiecki (1726–1801) from Centi-Folium Stultorum after Abraham a Sancta Clara (Plate 7, Bau-Narr / Manie de bâtir). National Library of Poland (G.1347/Sz.), 8.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1782 prints"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 22,
+			"stem": "Francesco Bartolomeo Rastrelli - Amphitheatral cascade design for the First Summer Garden in Saint Petersburg 1734-1736 57 MP (Polona R.5361 WAF.97)",
+			"description_en": "Polychrome Baroque landscape-architecture drawing (1734–1736) by Francesco Bartolomeo Rastrelli (ca. 1700–1771) depicting an amphitheatral fountain cascade for the First Summer Garden in Saint Petersburg. National Library of Poland (R.5361/WAF.97), 57.3 MP full-resolution scan.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Summer Garden",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1734-1736"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Anecdotes of Peter the Great Anecdote XCIX etching 1789 (Polona G.1051 Sz.)",
+			"description_en": "1789 historical etching by Daniel Chodowiecki (1726–1801) illustrating Jacob von Stählin's Anecdotes of Peter the Great (Anecdote XCIX, Peter des Grossen Favoriten). National Library of Poland (G.1051/Sz.), 24.3 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Peter I of Russia in art",
+				"1789 prints"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 29,
+			"stem": "Ignacy Krieger - Wawel Castle Kurza Stopka pavilion albumen photograph Krakow ca 1870 49 MP (Polona F.17825 AFF.III-42)",
+			"description_en": "Albumen architectural photograph (ca. 1870, plate 7) taken in Kraków by Ignacy Krieger (1820–1889), showing the medieval Kurza Stopka (Hen's Foot) wing and fortifications of Wawel Royal Castle. National Library of Poland (F.17825/AFF.III-42), 48.9 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel Kurza Stopa Tower",
+				"1870s photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Gaetano Donizetti - La fille du regiment Maly Wirtuoz blue ornamental title page Warsaw ca 1875 (Polona Mus.III.154.509)",
+			"description_en": "Blue-ink ornamental title page (ca. 1875) of Mały Wirtuoz (excerpts from Gaetano Donizetti's La fille du régiment and Belisario arranged for piano by Ludwik Dietz d'Arma, 1850–1936), published in Warsaw by J. Müller. National Library of Poland (Mus.III.154.509), 23.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1870s music"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 32,
+			"stem": "Gioachino Rossini - Semiramide Overture for piano A. Brzezina early edition Warsaw 1822-1825 (Polona Mus.III.111.005 Cim.)",
+			"description_en": "Early Warsaw edition score page (1822–1825) of the Overture to Gioachino Rossini's (1792–1868) opera Semiramide arranged for pianoforte, published by A. Brzezina. National Library of Poland (Mus.III.111.005 Cim.), 25.9 MP scan.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"1820s music"
+			],
+			"date_override": "1822-1825"
+		},
+		{
+			"seq": 33,
+			"stem": "Alfred Jaell - Rigoletto Illustrations Op. 18 after Giuseppe Verdi Senff title page Leipzig ca 1870 (Polona Mus.III.91.877)",
+			"description_en": "Ornamental title page (ca. 1870) of Austrian pianist Alfred Jaëll's (1832–1882) Rigoletto Illustrations Op. 18 on themes from Giuseppe Verdi's opera, published in Leipzig by Bartholf Senff. National Library of Poland (Mus.III.91.877), 12.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giuseppe Verdi",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Henri Cramer - Potpourri on Giacomo Meyerbeer Robert le Diable Schott chromolitho title page London ca 1845 (Polona Mus.III.97.310)",
+			"description_en": "Blue-and-gold ornamental title cover (ca. 1845) of Henri Cramer's (1818–1877) Potpourris on themes from Giacomo Meyerbeer's opera Robert le Diable, published in London by Schott & Co. National Library of Poland (Mus.III.97.310), 17.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giacomo Meyerbeer",
+				"1840s music"
+			],
+			"date_override": "ca. 1845"
+		}
+	]
+}
