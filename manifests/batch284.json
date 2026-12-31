@@ -1,0 +1,241 @@
+{
+	"batch": 284,
+	"summary_title": "Add Polona Batch 284 (19 verified full-res scans)",
+	"summary_body": "19 curated full-resolution scans (COM:OVERCAT parent-pruned): 1625 Krakow Radawiecki funeral sermon, six 46-193 MP historical maps & cartographic imprints (193 MP pre-1724 Nell/Homann Central European postal map, 125 MP 1833 Brockhaus November Uprising map, 106 MP Poland under Mieszko I, 85 MP 1810 Sotzmann Duchy of Warsaw & Free City of Danzig, 65 MP 1769 Berndt Russo-Turkish War, 46 MP 1739 Hase), five master works on paper (80 MP hand-colored Johann Elias Ridinger horned hare, Bartolomeo Carlo Rastrelli ca. 1736 Jelgava Palace altar sculpture drawing, two Seweryn Oleszczynski lithographs, Norblin etching), 5.8x upgraded Edward Trzemeski Pidhirtsi Castle Golden Hall photograph, and six Moniuszko scores (incl. 30 MP 1861 Halka full orchestral score).",
+	"creator_death_years": {
+		"Radawiecki, Andrzej (?-1634)": 1634,
+		"Sotzmann, Daniel Friedrich (1754-1840) Autor": 1840,
+		"Nell, Johann Peter (1672-1743)": 1743,
+		"Hase, Johann Matthias (1684-1742). Autor": 1742,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Andrzej Radawiecki - Prawy szlachcic Andrzej Stadnicki funeral sermon Kraków 1625 title page (Polona SD XVII.3.4874)",
+			"description_en": "Title page of Prawy szlachcic w kazaniu na pogrzebie Andrzeja ze Żmigroda Stadnickiego by Dominican provincial Andrzej Radawiecki (d. 1634), printed in Kraków by Andrzej Piotrkowczyk in 1625. National Library of Poland (SD XVII.3.4874), 7.3 MP full-resolution scan.",
+			"categories": [
+				"1625 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1625"
+		},
+		{
+			"seq": 3,
+			"stem": "Daniel Friedrich Sotzmann - Charte vom Königreiche Preussen dem Herzogthume Warschau und dem neuen Danziger Gebiete Weimar 1810 85 MP (Polona Lublin 3-II)",
+			"description_en": "Hand-colored copperplate map Charte vom Königreiche Preussen, dem Herzogthume Warschau und dem neuen Danziger Gebiete nach dem zu Tilsit abgeschlossenen Frieden (Kingdom of Prussia, Duchy of Warsaw, and Free City of Danzig after the 1807 Treaties of Tilsit) by Daniel Friedrich Sotzmann (1754–1840), published in Weimar by the Geographisches Institut in 1810. Hieronim Łopaciński Voivodeship Public Library in Lublin (3/II), 84.8 MP full-resolution scan.",
+			"categories": [
+				"1810 maps",
+				"Maps by Daniel Friedrich Sotzmann",
+				"Old maps of Prussia",
+				"Old maps of the Duchy of Warsaw"
+			],
+			"date_override": "1810"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Peter Nell and Johann Baptist Homann - Neu vermehrte Post-Charte durch gantz Teutschland Polen und Ungarn Nuremberg pre-1724 193 MP (Polona ZZK 27 964)",
+			"description_en": "Hand-colored copperplate postal road map Neu vermehrte Post-Charte durch gantz Teutschland nach Italien, Franckreich, Niederland, Preußen, Polen und Ungarn by Johann Peter Nell (1672–1743), published in Nuremberg by Johann Baptist Homann (1664–1724) before 1724. National Library of Poland (ZZK 27 964), 193.1 MP full-resolution scan.",
+			"categories": [
+				"1720s maps",
+				"Johann Baptist Homann",
+				"Old maps of Central Europe"
+			],
+			"date_override": "before 1724"
+		},
+		{
+			"seq": 5,
+			"stem": "Polska za Mieczysława I - historical map of Poland under Mieszko I ca 1800 106 MP (Polona ZZK 320 A)",
+			"description_en": "Hand-outlined historical map Polska za Mieczysława I (Poland under Duke Mieszko I in the 10th century), published around 1800. National Library of Poland (ZZK 320 A), 106.4 MP full-resolution scan.",
+			"categories": [
+				"1800s maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1800",
+			"author_override": "Anonymous Polish cartographer (ca. 1800)"
+		},
+		{
+			"seq": 6,
+			"stem": "Heinrich Leutemann and Brockhaus - Der Kriegsschauplatz in Polen Leipzig 1833 125 MP (Polona ZZK 1 857)",
+			"description_en": "Hand-outlined military map Der Kriegsschauplatz in Polen (Theater of war in Poland during the 1830–1831 November Uprising), engraved by Heinrich Leutemann and published in Leipzig by F. A. Brockhaus in 1833. National Library of Poland (ZZK 1 857), 124.5 MP full-resolution scan.",
+			"categories": [
+				"1833 maps",
+				"Old maps of Poland",
+				"November Uprising"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1833",
+			"author_override": "F. A. Brockhaus (Leipzig, 1833)"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Christian Berndt - Jetziger Kriegsschauplatz von der Türckey Russland und Pollen Nuremberg 1769 65 MP (Polona ZZK 9 745)",
+			"description_en": "Hand-colored copperplate war map Jetziger Kriegsschauplatz von der Türckey wie auch Russland und Pollen mit Siebenbürgen (Russo-Turkish War of 1768–1774 theater), published in Nuremberg by Johann Christian Berndt (1748–1812) in 1769. National Library of Poland (ZZK 9 745), 65.2 MP full-resolution scan.",
+			"categories": [
+				"1769 maps",
+				"Old maps of the Black Sea",
+				"Russo-Turkish War (1768–1774)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1769",
+			"author_override": "Johann Christian Berndt (1748–1812)"
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Matthias Hase - De magnitudine comparata et determinata urbium Nuremberg Homann 1739 title page 46 MP (Polona ZZK 0.5 000)",
+			"description_en": "Red-and-black printed title page of De magnitudine comparata et determinata urbium (treatise on comparative urban cartography) by mathematician and cartographer Johann Matthias Hase (1684–1742), published in Nuremberg by Officina Homanniana in 1739. National Library of Poland (ZZK 0.5 000), 46.0 MP full-resolution scan.",
+			"categories": [
+				"1739 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1739"
+		},
+		{
+			"seq": 10,
+			"stem": "Bartolomeo Carlo Rastrelli - Sculpture designs for main altar of Jelgava Mitau Palace Chapel drawing ca 1736 (Polona R.5498)",
+			"description_en": "Baroque wash drawing of allegorical figures and cherub-surrounded glory for the main altar of the Jelgava (Mitau) Palace Chapel in Courland, drawn by Italian-Russian sculptor Bartolomeo Carlo Rastrelli (1666–1744) around 1736. National Library of Poland (R.5498), 5.2 MP full-resolution scan.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"Jelgava Palace",
+				"18th-century drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1736"
+		},
+		{
+			"seq": 12,
+			"stem": "Seweryn Oleszczyński - Portrait of Paweł Sławecki lithograph 1840 60 MP (Polona G.6150-II)",
+			"description_en": "Large-format lithographed portrait of Paweł Sławecki, drawn by Seweryn Oleszczyński (1801–1876) in 1840. National Library of Poland (G.6150/II), 60.2 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1840"
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Elias Ridinger - Schwarz gefleckter Hase mit Hörnern horned hare hand-colored engraving pre-1767 80 MP (Polona G.9236-II)",
+			"description_en": "Hand-colored copperplate engraving Lepus cum Maculis nigris, Cornutus = Schwarz gefleckter Hase, mit Hoerner (spotted horned hare / Wolpertinger curiosity), engraved by Johann Elias Ridinger (1698–1767) before 1767. National Library of Poland (G.9236/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Jackalopes"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 14,
+			"stem": "Seweryn Oleszczyński - Woman sitting beside a child bed lithograph ca 1840 (Polona G.2013)",
+			"description_en": "Genre lithograph depicting a woman seated beside a child's bed, drawn by Seweryn Oleszczyński (1801–1876) around 1840. National Library of Poland (G.2013), 3.9 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"19th-century lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 16,
+			"stem": "Jean-Pierre Norblin de la Gourdaine - Head of Polish nobleman in fur cap etching 1774-1800 (Polona G.67052)",
+			"description_en": "Circular portrait etching depicting the head of a Polish nobleman wearing a fur kołpak cap (Głowa szlachcica w kołpaku), etched by Jean-Pierre Norblin de la Gourdaine (1745–1830) between 1774 and 1800. National Library of Poland (G.67052), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1774–1800"
+		},
+		{
+			"seq": 18,
+			"stem": "Edward Trzemeski - Pidhirtsi Castle Podhorce Golden Hall interior photograph ca 1880 (Polona F.20278)",
+			"description_en": "Albumen interior photograph of the Golden Hall (Sala Złota) at Pidhirtsi (Podhorce) Castle, photographed by Edward Trzemeski (1843–1905) around 1880. National Library of Poland (F.20278), 4.7 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"1880s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 23,
+			"stem": "Stanisław Moniuszko - Paria No. 2 Canzonetta Warsaw Gebethner and Wolff ca 1880 title page (Polona Mus.III.96.633)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) three-act opera Paria (libretto by Jan Chęciński), No. 2 Canzonetta, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.96.633), 12.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 24,
+			"stem": "Stanisław Moniuszko - Halka opéra en 4 actes partition d orchestre Act 1 Warsaw 1861 title page 30 MP (Polona Mus.III.72.060-1 Cim.)",
+			"description_en": "Title page of the full orchestral score (Partition d'orchestre, Act 1) of Stanisław Moniuszko's (1819–1872) four-act opera Halka, published in Warsaw by Gebethner & Wolff in 1861. National Library of Poland (Mus.III.72.060/1 Cim.), 29.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Halka",
+				"1860s music"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 25,
+			"stem": "Stanisław Moniuszko - Piosnka lyrics by Ksawery Godebski Warsaw ca 1861 title page (Polona BJ Muz. 32434 III-31)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Piosnka (lyrics by Ksawery Godebski, 1801–1869), published in Warsaw by Gebethner & Wolff around 1861. Jagiellonian Library (BJ Muz. 32434 III /31), 11.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 26,
+			"stem": "Stanisław Moniuszko - Drugi śpiewnik domowy Vilnius Zawadzki ca 1858 cover (Polona BJ Muz. 760 III)",
+			"description_en": "Printed blue wrapper cover of Stanisław Moniuszko's (1819–1872) Drugi śpiewnik domowy (Second Home Songbook, second revised edition), published in Vilnius by Józef Zawadzki around 1858. Jagiellonian Library (BJ Muz. 760 III), 15.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1858"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanisław Moniuszko - Verbum nobile No. 4 Pieśń Stanisława Warsaw Sennewald ca 1880 illustrated title page (Polona Mus.III.127.437)",
+			"description_en": "Illustrated lithographed title page of Stanisław Moniuszko's (1819–1872) one-act comic opera Verbum nobile (libretto by Jan Chęciński), No. 4 Pieśń Stanisława, published in Warsaw by Gustaw Sennewald around 1880. National Library of Poland (Mus.III.127.437), 23.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Entuzjasta lyrics by Jan Prusinowski Vilnius Zawadzki 1855 score 29 MP (Polona Mus.III.127.832)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) song Entuzjasta (lyrics by Jan Prusinowski, 1818–1892), published in Vilnius by Józef Zawadzki (lithographed in Leipzig by C. G. Röder) in 1855. National Library of Poland (Mus.III.127.832), 29.4 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Sheet music"
+			],
+			"date_override": "1855"
+		}
+	]
+}
