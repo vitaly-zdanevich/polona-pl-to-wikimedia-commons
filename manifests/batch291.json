@@ -1,0 +1,361 @@
+{
+	"batch": 291,
+	"summary_title": "Add Polona Batch 291 (29 verified full-res scans)",
+	"summary_body": "29 curated full-resolution scans (COM:OVERCAT parent-pruned): 1569 Krakow Jakub Niemojewski Reformation polemic, 1616 Krakow Trigault China letters, 21 MP 1624 Stanislaw Koniecpolski Battle of Martynow diary, 1660 Krakow Stawicki, eight 25-156 MP maps (twin 153 MP & 156 MP 1782 Paris Tardieu Northern & Southern India maps, 101 MP Gross Glogau, 95 MP 1864 Spruner Saxony, 80 MP 1844 Slowaczynski Silesia, 65 MP 1627 Swedish fort on the Vistula, 60 MP Mainz, 1843 Polish Mercator world map), five master drawings & prints (20 MP Chodowiecki sanguine drawing, 1715 Carlo Bartolomeo Rastrelli Marshal Chamilly tomb drawing, Ridinger, Callot), five verified photographs (67 MP Edward Trzemeski Pidhirtsi Castle Khotyn Ottoman tent, 1886 Piotr Mieczkowski Edward Webersfeld, Brandel, Jan Mieczkowski), and seven Mozart & Mendelssohn scores.",
+	"creator_death_years": {
+		"Koniecpolski, Stanisław (ca 1592-1646)": 1646,
+		"Niemojewski, Jakub (?- ca 1586)": 1586,
+		"Trigault, Nicolas (1577-1628) Autor": 1628,
+		"Stawicki, Sebastian (1622-1670) Autor": 1670,
+		"Fils, August Wilhelm von (1799-1878) Autor Rysunki": 1878,
+		"Löwenberg, Julius (1800-1893). Autor": 1893,
+		"Chodowiecki, Daniel (1726-1801) Rytownik": 1801,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Trzemeski, Edward (1843-1905). Fotografie": 1905,
+		"Brandel, Konrad (1838-1920). Fotografie": 1920,
+		"Mieczkowski, Piotr (1849-1906)": 1906,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Mozart, Wolfgang Amadeus (1756-1791) Kompozytor": 1791,
+		"Mendelssohn-Bartholdy, Felix (1809-1847) Kompozytor": 1847
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanisław Koniecpolski - Diaryusz prawdziwy zwycięstwa nad Tatarami Battle of Martynów 1624 title page (Polona BJ St. Dr. 26505 I)",
+			"description_en": "Title page of Diaryusz prawdziwy zwycięstwa nad Tatarami otrzymanego roku 1624 dnia 20 czerwca (contemporary printed account of Field Crown Hetman Stanisław Koniecpolski's victory over the Crimean Tatars at the Battle of Martynów), printed in 1624. Jagiellonian Library (BJ St. Dr. 26505 I), 21.0 MP full-resolution scan.",
+			"categories": [
+				"1624 books",
+				"Polish-language books",
+				"Stanisław Koniecpolski",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1624"
+		},
+		{
+			"seq": 3,
+			"stem": "Jakub Niemojewski - Odpowiedź na książki ks. Benedykta Herbesta Kraków 1569 title page (Polona 1569)",
+			"description_en": "Title page of Odpowiedź na książki księdza Benedykta Herbesta (Reformation polemic defending the Confession of the Bohemian Brethren) by Polish Protestant theologian Jakub Niemojewski (ca. 1532–1586), printed in Kraków in 1569. National Library of Poland, 2.5 MP full-resolution scan.",
+			"categories": [
+				"1569 books",
+				"Polish-language books",
+				"16th-century books from Poland",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1569"
+		},
+		{
+			"seq": 4,
+			"stem": "Nicolas Trigault - Nowiny abo Dzieje dwuletnie chineńskie Kraków 1616 opening dedication page (Polona SD XVII.3.2562)",
+			"description_en": "Opening dedication page to Archbishop of Lviv Jan Andrzej Próchnicki from Nicolas Trigault's (1577–1628) Nowiny abo Dzieje dwuletnie chineńskie (Jesuit letters from China 1610–1611, translated into Polish by Szymon Wysocki), printed in Kraków at the Łazarz Press by Maciej Jędrzejowczyk in 1616. National Library of Poland (SD XVII.3.2562), 7.2 MP full-resolution scan.",
+			"categories": [
+				"1616 books",
+				"Polish-language books",
+				"Nicolas Trigault",
+				"National Library of Poland"
+			],
+			"date_override": "1616"
+		},
+		{
+			"seq": 6,
+			"stem": "Sebastian Stawicki - Prałat liliowy Samuel Krupka Przecławski funeral sermon Kraków 1660 title page (Polona SD W.1.3503)",
+			"description_en": "Title page of Prałat liliowy, funeral sermon for Canon Samuel Krupka Przecławski by Pauline preacher Sebastian Stawicki (1622–1670), printed in Kraków by the widow and heirs of Franciszek Cezary in 1660. National Library of Poland (SD W.1.3503), 7.8 MP full-resolution scan.",
+			"categories": [
+				"1660 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1660"
+		},
+		{
+			"seq": 8,
+			"stem": "Schwedische Schantz uff dem Weisselstrom - 1627 Polish-Swedish War Vistula fort engraving 65 MP (Polona ZZK 28 293)",
+			"description_en": "Contemporary Polish-Swedish War (1626–1629) broadside military engraving Schwedische Schantz uff dem Weisselstrom, welche 9 Meilen über Dantzigk gelegen ist im Jahr 1627 (Swedish sconce fortification on the Vistula River above Gdańsk), 1627. National Library of Poland (ZZK 28 293), 65.4 MP full-resolution scan.",
+			"categories": [
+				"1627 maps",
+				"Old maps of Poland",
+				"Vistula"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1627",
+			"author_override": "Anonymous German broadside cartographer (1627)"
+		},
+		{
+			"seq": 9,
+			"stem": "Pierre-François Tardieu and Dubuisson - Inde Indostan Bengale Northern India Paris 1782 153 MP (Polona ZZK 5 046)",
+			"description_en": "Copperplate map Inde, Indostan, Bengale &c. et partie septentrionale de la presqu'isle en deçà du Gange (Northern India, Hindustan, and Bengal), engraved by Pierre-François Tardieu (1711–1771) and Dubuisson, published in Paris in 1782. National Library of Poland (ZZK 5 046), 152.7 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of India",
+				"Old maps of Bengal"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1782",
+			"author_override": "Engraved by Pierre-François Tardieu (1711–1771) and Dubuisson (Paris, 1782)"
+		},
+		{
+			"seq": 10,
+			"stem": "Karl von Spruner - Die Herzogthümer Saxonia und Lotharingia inferior Gotha Perthes 1864 95 MP (Polona ZZK 3 356)",
+			"description_en": "Hand-outlined historical map Die Herzogthümer Saxonia und Lotharingia inferior, Thuringia, Osterland, Hassia by Karl von Spruner (1803–1892), engraved by Wilhelm Alt and published in Gotha by Justus Perthes in 1864. National Library of Poland (ZZK 3 356), 94.6 MP full-resolution scan.",
+			"categories": [
+				"1864 maps",
+				"Karl Spruner von Merz",
+				"Old maps of Germany"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1864",
+			"author_override": "Karl von Spruner (1803–1892), engraved by Wilhelm Alt (d. 1865)"
+		},
+		{
+			"seq": 11,
+			"stem": "Jędrzej Słowaczyński - Karta Szlązka Polish map of Silesia Paris 1844 80 MP (Polona ZZK 425)",
+			"description_en": "Polish-language hand-outlined map Karta Szlązka (Silesia) by Jędrzej Słowaczyński (1807–1847), published in Paris in 1844. National Library of Poland (ZZK 425), 79.5 MP full-resolution scan.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Silesia",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1844",
+			"author_override": "Jędrzej Słowaczyński (1807–1847)"
+		},
+		{
+			"seq": 12,
+			"stem": "August Wilhelm von Fils and Reymann - Gross Glogau Głogów topographic sheet Glogau 1831-1858 101 MP (Polona ZZK S-5 321 A)",
+			"description_en": "Detailed Reymann topographic sheet Gross Glogau (Głogów, Lower Silesia) by August Wilhelm von Fils (1799–1878) and Gottlob Daniel Reymann (1759–1837), engraved by Selmar Siebert and Heinrich Brose, published in Glogau by Carl Flemming in 1831–1858. National Library of Poland (ZZK S-5 321 A), 101.2 MP full-resolution scan.",
+			"categories": [
+				"1850s maps",
+				"Old maps of Silesia",
+				"Głogów"
+			],
+			"date_override": "1831–1858"
+		},
+		{
+			"seq": 13,
+			"stem": "Gottlob Daniel Reymann and Eduard Vogel von Falckenstein - Mainz topographic sheet 1840-1850 60 MP (Polona ZZK S-5 422 A)",
+			"description_en": "Detailed Reymann topographic map sheet Mainz (Rhine-Main region) by Gottlob Daniel Reymann (1759–1837) and Eduard Vogel von Falckenstein (1797–1885), engraved by Selmar Siebert and Heinrich Brose, 1840–1850. National Library of Poland (ZZK S-5 422 A), 60.1 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Mainz"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840–1850",
+			"author_override": "Gottlob Daniel Reymann (1759–1837) and Eduard Vogel von Falckenstein (1797–1885)"
+		},
+		{
+			"seq": 14,
+			"stem": "Julius Löwenberg - Ziemia podług projekcyi Merkatora Polish Mercator world map Berlin 1843 25 MP (Polona ZZK 3 371)",
+			"description_en": "Polish-language hand-colored Mercator-projection world map Ziemia podług projekcyi Merkatora by German geographer Julius Löwenberg (1800–1893), published in Berlin by F. Silber in 1843. National Library of Poland (ZZK 3 371), 25.1 MP full-resolution scan.",
+			"categories": [
+				"1843 maps",
+				"Old maps of the world",
+				"Polish-language maps"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 15,
+			"stem": "Pierre-François Tardieu and Dubuisson - Inde partie méridionale Southern India and Ceylon Paris 1782 156 MP (Polona ZZK 5 045)",
+			"description_en": "Copperplate map Inde, partie méridionale de la presqu'isle en deçà du Gange (Southern India, Deccan, Malabar, Coromandel, and Ceylon), engraved by Pierre-François Tardieu (1711–1771) and Dubuisson, published in Paris in 1782. National Library of Poland (ZZK 5 045), 156.0 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of India",
+				"Old maps of Sri Lanka"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1782",
+			"author_override": "Engraved by Pierre-François Tardieu (1711–1771) and Dubuisson (Paris, 1782)"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Was für eine Harmonie ist das literary engraving Göttingen 1787 (Polona G.1214)",
+			"description_en": "Genre copperplate engraving depicting a domestic music scene captioned \"Was für eine Harmonie ist das?\", engraved by Daniel Nikolaus Chodowiecki (1726–1801) and published in Göttingen by Johann Christian Dieterich in 1787. National Library of Poland (G.1214), 4.8 MP full-resolution scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki"
+			],
+			"use_artwork_template": true,
+			"date_override": "1787"
+		},
+		{
+			"seq": 18,
+			"stem": "Jacques Callot - Les Mystères de la Passion Scene 10 Entombment of Christ etching 1629-1631 (Polona G.2362-Sz.)",
+			"description_en": "Miniature circular Baroque etching Scene 10 (Entombment of Christ) from the cycle Les Mystères de la Passion, etched by Jacques Callot (1592–1635) in 1629–1631. National Library of Poland (G.2362/Sz.), 1.6 MP full-resolution scan.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"Entombment of Christ"
+			],
+			"use_artwork_template": true,
+			"date_override": "1629–1631"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Man viewing a painting on an easel red chalk drawing ca 1780 20 MP (Polona R.10740-I)",
+			"description_en": "Original sanguine (red chalk) drawing depicting a standing gentleman examining a painting on an easel (Mężczyzna oglądający obraz na sztaludze), drawn by Daniel Nikolaus Chodowiecki (1726–1801) around 1780. National Library of Poland (R.10740/I), 20.1 MP full-resolution scan.",
+			"categories": [
+				"Drawings by Daniel Chodowiecki"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1780"
+		},
+		{
+			"seq": 22,
+			"stem": "Johann Elias Ridinger - Equestrian lancer exercise copperplate engraving 1734-1767 (Polona G.32520)",
+			"description_en": "Equestrian dressage copperplate engraving Der Anritt im Schritt die Lanze auf dem Obertheil des Schenckels haltend, engraved by Johann Elias Ridinger (1698–1767) between 1734 and 1767. National Library of Poland (G.32520), 5.0 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Horses in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "1734–1767"
+		},
+		{
+			"seq": 23,
+			"stem": "Carlo Bartolomeo Rastrelli - Tomb monument design for Marshal Noël Bouton de Chamilly drawing 1715 (Polona R.5506)",
+			"description_en": "Baroque architectural and sculptural wash drawing designing the funerary monument of Marshal of France Noël Bouton de Chamilly (1636–1715), drawn by Carlo Bartolomeo Rastrelli (1666–1744) in 1715. National Library of Poland (R.5506), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"18th-century drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1715"
+		},
+		{
+			"seq": 24,
+			"stem": "Edward Trzemeski - Pidhirtsi Castle Podhorce Ottoman tent captured at Khotyn Chocim ca 1880 67 MP (Polona F.20275-IV A)",
+			"description_en": "Large-format albumen interior photograph documenting the historic Ottoman tent trophy from the Battle of Khotyn (Namiot turecki spod Chocimia) displayed at Pidhirtsi (Podhorce) Castle, photographed by Edward Trzemeski (1843–1905) around 1880. National Library of Poland (F.20275/IV A), 66.5 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"1880s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Konrad Brandel - Portrait of Jan Sobierajski cabinet photograph Warsaw 11 April 1887 (Polona F.72920-W)",
+			"description_en": "Albumen cabinet portrait of Jan Sobierajski, photographed in Warsaw by Konrad Brandel (1838–1920) on 11 April 1887 (Brandel Warszawa studio imprint and date on verso). National Library of Poland (F.72920/W), 13.0 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1887 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1887-04-11"
+		},
+		{
+			"seq": 26,
+			"stem": "Piotr Mieczkowski - Portrait of Polish actor and theater historian Edward Webersfeld Lviv 1886 (Polona F.471)",
+			"description_en": "Albumen cabinet portrait of Polish actor, director, and theater historian Edward Webersfeld (1845–1918), photographed in Lviv by Piotr Mieczkowski (1849–1906) in 1886 (Zakład Fotograficzny Piotra Mieczkowskiego we Lwowie imprint and autograph dedication on verso). National Library of Poland (F.471), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Edward Webersfeld",
+				"1886 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1886"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Portrait of a woman from the Kutyłowski family Warsaw 1880-1890 (Polona F.43625)",
+			"description_en": "Albumen carte-de-visite portrait of an unidentified woman from the Kutyłowski family circle, photographed in Warsaw by Jan Mieczkowski (1830–1889) between 1880 and 1889 (J. Mieczkowski w Warszawie studio imprint on verso). National Library of Poland (F.43625), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1880–1889"
+		},
+		{
+			"seq": 30,
+			"stem": "Jan Mieczkowski - Portrait of brothers Zygmunt and Jan Chełmski Warsaw ca 1872 (Polona F.114000-AFF.III-139)",
+			"description_en": "Albumen carte-de-visite double portrait of young brothers Zygmunt and Jan Chełmski, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1872 (Jan Mieczkowski Fotograf w Warszawie studio imprint on verso). National Library of Poland (F.114000/AFF.III-139), 5.6 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1872"
+		},
+		{
+			"seq": 31,
+			"stem": "Wolfgang Amadeus Mozart - Horn Quintet arr. Ernst Naumann Leipzig Breitkopf 1858 title page (Polona Mus.III.94.702)",
+			"description_en": "Title page of Wolfgang Amadeus Mozart's (1756–1791) Horn Quintet (K. 407) arranged for piano four hands by Ernst Naumann (1832–1910), published in Leipzig by Breitkopf & Härtel in 1858. National Library of Poland (Mus.III.94.702), 24.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1850s music"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 32,
+			"stem": "Wolfgang Amadeus Mozart - Trois rondeaux No. 2 in A minor Berlin Bote and Bock ca 1880 illustrated title page (Polona Mus.III.91.879)",
+			"description_en": "Illustrated lithographed title page of Collection d'Oeuvres Classiques containing Wolfgang Amadeus Mozart's (1756–1791) Rondo in A minor (K. 511), published in Berlin by Ed. Bote & G. Bock around 1880. National Library of Poland (Mus.III.91.879), 21.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Wolfgang Amadeus Mozart - Symphony No. 8 in D major for piano four hands Leipzig Breitkopf ca 1840 title page (Polona Mus.III.96.243)",
+			"description_en": "Oblong title page of Wolfgang Amadeus Mozart's (1756–1791) Symphonien (No. 8 in D major) arranged for piano four hands, published in Leipzig by Breitkopf & Härtel around 1840. National Library of Poland (Mus.III.96.243), 23.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 34,
+			"stem": "Wolfgang Amadeus Mozart - Rondo concertant KV 269 arr. Friedrich Hermann Leipzig Breitkopf 1883 title page (Polona Mus.III.92.577)",
+			"description_en": "Title page of Wolfgang Amadeus Mozart's (1756–1791) Rondo concertant in B-flat major, K. 269, arranged for violin and piano by Friedrich Hermann (1828–1907) and published in Leipzig by Breitkopf & Härtel in 1883. National Library of Poland (Mus.III.92.577), 22.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1880s music"
+			],
+			"date_override": "1883"
+		},
+		{
+			"seq": 35,
+			"stem": "Felix Mendelssohn-Bartholdy - Lieder ohne Worte No. 20 ed. Ernst Pauer Leipzig Senff ca 1880 title page (Polona Mus.III.87.015)",
+			"description_en": "Red-and-black printed title page of Felix Mendelssohn-Bartholdy's (1809–1847) Lieder ohne Worte (No. 20, edited with poetic mottos by Ernst Pauer, 1826–1905), published in Leipzig by Bartholf Senff around 1880. National Library of Poland (Mus.III.87.015), 18.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Felix Mendelssohn",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Felix Mendelssohn-Bartholdy - Lieder ohne Worte No. 24 in A major Bonn Simrock ca 1850 title page (Polona Mus.III.87.007)",
+			"description_en": "Decorative lithographed title page of Felix Mendelssohn-Bartholdy's (1809–1847) Lieder ohne Worte (No. 24 in A major), published in Bonn by N. Simrock around 1850. National Library of Poland (Mus.III.87.007), 23.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Felix Mendelssohn",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 37,
+			"stem": "Felix Mendelssohn-Bartholdy - Midsummer Night Dream Scherzo Op. 61 Leipzig Breitkopf 1845 title page (Polona Mus.III.96.240)",
+			"description_en": "Early oblong title page of Felix Mendelssohn-Bartholdy's (1809–1847) Scherzo, Intermezzo, Notturno, and Hochzeitsmarsch from A Midsummer Night's Dream, Op. 61, published in Leipzig by Breitkopf & Härtel in 1845. National Library of Poland (Mus.III.96.240), 22.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"A Midsummer Night's Dream (Mendelssohn)",
+				"1840s music"
+			],
+			"date_override": "1845"
+		}
+	]
+}
