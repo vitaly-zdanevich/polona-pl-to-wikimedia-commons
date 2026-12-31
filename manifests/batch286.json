@@ -1,0 +1,333 @@
+{
+	"batch": 286,
+	"summary_title": "Add Polona Batch 286 (26 verified full-res scans)",
+	"summary_body": "26 curated full-resolution scans (COM:OVERCAT parent-pruned): four 1654-1680 Baroque imprints (Krakow Lacki, Grodzinski, Orminski St. John Cantius, Poznan Mlodzianowski), seven 21-187 MP maps (187 MP Glatz & 174 MP Danzig by Joseph Edmund Woerl 1838, 170 MP 1771 Kanter Biecz county, 59 MP 1837 Streit Posen 31x upgrade, 31 MP 1837 Wilhelm Kolberg cartography manual, 28 MP 1649 Philippe Briet Poland, 21 MP 1849 Heck/Brockhaus Warsaw), four master prints (117 MP Ridinger horse, 95 MP Oleszczynski Tomb of Queen Catherine Opalinska in Nancy, 41 MP ca. 1597 Adriaen Collaert elephants & rhinoceros, Jean Varin), five verified photographs (67 MP 83x upgraded Trzemeski Pidhirtsi Castle Queen Marie Casimire piano, 56 MP 1865 Walery Rzewuski group portrait of Grottger's Krakow circle, Trzemeski Stanislaw Dobrzanski, Sebald, Dutkiewicz), and six Moniuszko scores (incl. 1840 Berlin).",
+	"creator_death_years": {
+		"Łacki, Kasper ( -1680)": 1680,
+		"Grodziński, Mikołaj. Autor": 1690,
+		"Ormiński, Stanisław (?-1690) Autor": 1690,
+		"Młodzianowski, Tomasz (1622-1686)": 1686,
+		"Woerl, Joseph Edmund (1803-1865) Autor Opracowanie": 1865,
+		"Kolberg, Wilhelm (1807-1877) Autor": 1877,
+		"Briet, Philippe (1601-1668) Autor": 1668,
+		"Streit, Friedrich Wilhelm (1772-1839) Autor Rysunki": 1839,
+		"Collaert, Adriaen (ca 1560-1618). Rytownik": 1618,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Ridinger, Johann Elias (1698-1767) Rytownik": 1767,
+		"Sebald, Józef (1853-1931). Fotografie": 1931,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Dutkiewicz, Melecjusz (1836-1897)": 1897,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Kasper Łącki - Kolumny sławy Zygmunt Aleksander Tarło funeral sermon Kraków Cezary 1654 title page (Polona BJ Cam. E. XIII. 25-8)",
+			"description_en": "Title page of Kolumny sławy nieumierającej, funeral sermon for Castellan of Przemyśl Zygmunt Aleksander Tarło by Canon Kasper Łącki (d. 1680), printed in Kraków by the widow and heirs of Franciszek Cezary in 1654. Jagiellonian Library (BJ Cam. E. XIII. 25 (8)), 17.9 MP full-resolution scan.",
+			"categories": [
+				"1654 books",
+				"Polish-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 2,
+			"stem": "Mikołaj Grodziński - Ogród fiołkowy karmelitański na Piasku przy Krakowie Kraków 1673 title page (Polona SD XVII.4.4)",
+			"description_en": "Woodcut-bordered title page of Ogród fiołkowy karmelitański na Piasku przy Krakowie (history of the miraculous icon of Our Lady of Piasek in Kraków) by Mikołaj Grodziński, printed in Kraków by the heirs of Krzysztof Schedel in 1673. National Library of Poland (SD XVII.4.4), 16.1 MP full-resolution scan.",
+			"categories": [
+				"1673 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1673"
+		},
+		{
+			"seq": 3,
+			"stem": "Stanisław Ormiński - Troiste echo St. John Cantius sermon Kraków Piotrkowczyk 1668 title page (Polona SD W.1.992)",
+			"description_en": "Title page of Troiste echo głosu wołającego... Kazanie przy dorocznym feście bł. Jana Kantego by Dominican preacher Stanisław Ormiński (d. 1690), printed in Kraków by Stanisław Piotrkowczyk in 1668. National Library of Poland (SD W.1.992), 14.2 MP full-resolution scan.",
+			"categories": [
+				"1668 books",
+				"Polish-language books",
+				"John Cantius",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1668"
+		},
+		{
+			"seq": 5,
+			"stem": "Tomasz Młodzianowski - Rozmyślania albo Lekcja Duchowna Księga Wtóra Poznań 1680 title page (Polona BJ St. Dr. 585891 I-2)",
+			"description_en": "Title page of Rozmyślania albo Lekcja Duchowna miasto Kazania, Księga Wtóra by Polish Jesuit preacher and writer Tomasz Młodzianowski (1622–1686), printed in Poznań by the Jesuit College Press in 1680. Jagiellonian Library (BJ St. Dr. 585891 I/2), 19.1 MP full-resolution scan.",
+			"categories": [
+				"1680 books",
+				"Polish-language books",
+				"Tomasz Młodzianowski",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1680"
+		},
+		{
+			"seq": 6,
+			"stem": "Jan Jakub Kanter - Powiat biecki Biecz district map Königsberg 1771 170 MP (Polona ZZK 5 408)",
+			"description_en": "Hand-outlined copperplate map of Biecz County (Powiat biecki, Lesser Poland), published in Königsberg by Johann Jakob Kanter (1738–1786) in 1771. National Library of Poland (ZZK 5 408), 169.7 MP full-resolution scan.",
+			"categories": [
+				"1771 maps",
+				"Old maps of Poland",
+				"Biecz"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1771",
+			"author_override": "Published by Johann Jakob Kanter (1738–1786)"
+		},
+		{
+			"seq": 7,
+			"stem": "Joseph Edmund Woerl - Danzig topographic map Freiburg Herder 1838 174 MP (Polona ZZK 51 988 A)",
+			"description_en": "Detailed color-highlighted topographic lithographed map Danzig (Gdańsk, Vistula delta, and Bay of Gdańsk) by German cartographer Joseph Edmund Woerl (1803–1865), published in Freiburg im Breisgau by Bartholomä Herder in 1838. National Library of Poland (ZZK 51 988 A), 174.1 MP full-resolution scan.",
+			"categories": [
+				"1838 maps",
+				"Old maps of Gdańsk",
+				"Joseph Edmund Woerl"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Georg Heck and Brockhaus - Warschau Warszawa city plan Leipzig 1849 21 MP (Polona ZZK 36 853)",
+			"description_en": "Steel-engraved city plan Warschau (Warszawa) compiled by Johann Georg Heck (1795–1857), engraved by Karl Jättnig, and published in Leipzig by F. A. Brockhaus in 1849. National Library of Poland (ZZK 36 853), 20.8 MP full-resolution scan.",
+			"categories": [
+				"1849 maps",
+				"Old maps of Warsaw"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1849",
+			"author_override": "Johann Georg Heck (1795–1857), published by F. A. Brockhaus"
+		},
+		{
+			"seq": 9,
+			"stem": "Joseph Edmund Woerl - Glatz Kłodzko topographic map Freiburg Herder 1838 187 MP (Polona ZZK 54 714 A)",
+			"description_en": "Detailed topographic lithographed map Glatz (Kłodzko Valley, Silesia, and northeastern Bohemia) by German cartographer Joseph Edmund Woerl (1803–1865), published in Freiburg im Breisgau by Bartholomä Herder in 1838. National Library of Poland (ZZK 54 714 A), 187.3 MP full-resolution scan.",
+			"categories": [
+				"1838 maps",
+				"Old maps of Silesia",
+				"Kłodzko",
+				"Joseph Edmund Woerl"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 11,
+			"stem": "Wilhelm Kolberg - Wzory rysowania mapp i planów cartographic manual Warsaw 1837 title page 31 MP (Polona ZZK W-825)",
+			"description_en": "Illustrated trilingual Polish-French-Russian title page with surveying vignette of Wzory rysowania mapp i planów (Models for Drawing Maps and Plans) by Polish engineer Wilhelm Kolberg (1807–1877), drawn by Kajetan Jaskierski and lithographed in Warsaw by Walenty Bułakowski in 1837. National Library of Poland (ZZK W-825), 31.2 MP full-resolution scan.",
+			"categories": [
+				"1837 books",
+				"Cartography",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 12,
+			"stem": "Philippe Briet - Le Royaume de Pologne Paris Cramoisy 1649 28 MP (Polona ZZK 54 770 A)",
+			"description_en": "Copperplate map Le Royaume de Pologne by French Jesuit cartographer Philippe Briet (1601–1668), published in Paris by Sébastien and Gabriel Cramoisy in 1649. National Library of Poland (ZZK 54 770 A), 27.8 MP full-resolution scan.",
+			"categories": [
+				"1649 maps",
+				"Philippe Briet",
+				"Old maps of Poland"
+			],
+			"date_override": "1649"
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Wilhelm Streit - Die Preussische Provinz Posen Berlin Natorff 1837 59 MP (Polona ZZK 4 973)",
+			"description_en": "Hand-outlined copperplate map Die Preussische Provinz Posen (Grand Duchy / Province of Posen) by Friedrich Wilhelm Streit (1772–1839), published in Berlin by W. Natorff & Comp. in 1837. National Library of Poland (ZZK 4 973), 58.6 MP full-resolution scan.",
+			"categories": [
+				"1837 maps",
+				"Old maps of Greater Poland"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 15,
+			"stem": "Adriaen Collaert - Elephants and Rhinoceros Antwerp ca 1597 copperplate engraving 41 MP (Polona G.29404-I)",
+			"description_en": "Renaissance natural-history copperplate engraving depicting two elephants and a rhinoceros in a coastal landscape (Słonie i nosorożec), engraved in Antwerp by Adriaen Collaert (ca. 1560–1618) around 1597. National Library of Poland (G.29404/I), 40.6 MP full-resolution scan.",
+			"categories": [
+				"Adriaen Collaert",
+				"16th-century engravings",
+				"Elephants in art",
+				"Rhinoceroses in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1597"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczyński - Tomb of Queen Catherine Opalińska in Nancy by Nicolas Sébastien Adam 1832-1833 95 MP (Polona G.1943-Sz.)",
+			"description_en": "Large-format engraving of the funerary monument of Queen Catherine Opalińska (1680–1747) sculpted by Nicolas Sébastien Adam in Notre-Dame-de-Bonsecours Church in Nancy, engraved by Antoni Oleszczyński (1794–1879) in 1832–1833. National Library of Poland (G.1943/Sz.), 95.1 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Katarzyna Leszczyńska (née Opalińska)",
+				"19th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832–1833"
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczyński after Gérard Edelinck - Portrait of medallist Jean Varin engraving 1843 (Polona G.1984)",
+			"description_en": "Portrait engraving of French royal sculptor and medallist Jean Varin (1607–1672), engraved by Antoni Oleszczyński (1794–1879) in 1843 after Gérard Edelinck (1640–1707). National Library of Poland (G.1984), 6.7 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Jean Varin",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1843"
+		},
+		{
+			"seq": 19,
+			"stem": "Johann Elias Ridinger - Dappled stallion in classical arch frame pre-1767 117 MP (Polona G.32536-WAF.422)",
+			"description_en": "Large-format equestrian copperplate engraving depicting a dappled horse standing beneath a classical stone arch, engraved by Johann Elias Ridinger (1698–1767) before 1767. National Library of Poland (G.32536/WAF.422), 117.2 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Horses in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1767"
+		},
+		{
+			"seq": 23,
+			"stem": "Józef Sebald - Portrait of Maria Wereszczyńska cabinet photograph Kraków 1891 (Polona F.2442-W)",
+			"description_en": "Cabinet studio portrait photograph of Maria Wereszczyńska, photographed in Kraków by Józef Sebald (1853–1931) and inscribed 15 May 1891 on verso (J. Sebald w Krakowie studio imprint on verso). National Library of Poland (F.2442/W), 18.6 MP full-resolution scan.",
+			"categories": [
+				"Józef Sebald",
+				"1891 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1891"
+		},
+		{
+			"seq": 24,
+			"stem": "Walery Rzewuski - Group portrait of twenty Kraków artists and friends of Artur Grottger 1865 56 MP (Polona F-165)",
+			"description_en": "Large-format albumen group portrait of twenty Kraków artists, writers, and friends of painter Artur Grottger gathered in a courtyard behind a slate dated 1865, photographed by Walery Rzewuski (1837–1888) in 1865. John Paul II Catholic University of Lublin Library (F-165), 55.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1865 photographs",
+				"Group portraits",
+				"Albumen prints"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Melecjusz Dutkiewicz - Portrait of Józefa Kraszewska carte-de-visite Warsaw ca 1875 (Polona Kraszewscy 18)",
+			"description_en": "Albumen carte-de-visite portrait of Józefa Kraszewska (daughter of Kajetan and Maria née Rulikowska), photographed in Warsaw by Melecjusz Dutkiewicz (1836–1897) around 1875 (Atelier Photographique Meletius Dutkiewicz Varsovie imprint on verso). National Library of Poland (Pamiątki rodziny Kraszewskich 18), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Melecjusz Dutkiewicz",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Edward Trzemeski - Pidhirtsi Castle Podhorce Queen Marie Casimire harpsichord piano ca 1880 67 MP (Polona F.20274-IV A)",
+			"description_en": "Large-format albumen interior photograph of the historic piano/harpsichord attributed to Queen Marie Casimire (Fortepian królowej Marysieńki) at Pidhirtsi (Podhorce) Castle, photographed by Edward Trzemeski (1843–1905) around 1880. National Library of Poland (F.20274/IV A), 66.6 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"1880s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Edward Trzemeski - Portrait of Polish playwright and actor Stanisław Dobrzański Lviv ca 1879 (Polona F.446)",
+			"description_en": "Albumen carte-de-visite portrait of Polish playwright, actor, and theater director Stanisław Dobrzański (1847–1880), photographed in Lviv by Edward Trzemeski (1843–1905) around 1879 (E. Trzemeski we Lwowie studio imprint on verso). National Library of Poland (F.446), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"Stanisław Dobrzański",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1879"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanisław Moniuszko - Hrabina Act 2 No. 13 Piosnka Broni Warsaw Gebethner and Wolff ca 1880 score 29 MP (Polona Mus.III.127.462)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) opera Hrabina (libretto by Włodzimierz Wolski), Act 2 No. 13 Piosnka Broni, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.127.462), 29.1 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Stanisław Moniuszko - Pierwszy śpiewnik domowy Żal dziewczyny Warsaw ca 1880 title page (Polona Mus.III.90.855-10)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Pierwszy śpiewnik domowy (containing Żal dziewczyny, lyrics under the pen name Eleonora Sztyrmer / Ludwik Sztyrmer, 1809–1886), published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.90.855/10), 23.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanisław Moniuszko - Moje bogactwa from Jawnuta Vilnius Zawadzki ca 1870 title page (Polona Mus.III.63.147)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Moje bogactwa from the operetta Jawnuta (lyrics by Jan Nepomucen Jaśkowski, 1807–1882), published in Vilnius by Józef Zawadzki around 1870. National Library of Poland (Mus.III.63.147), 12.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanisław Moniuszko - Trzech Budrysów Die Drei Budrisse Berlin Bote and Bock 1840 title page (Polona Mus.II.19.226 Cim.)",
+			"description_en": "Early bilingual Polish-German title page of Stanisław Moniuszko's (1819–1872) ballad Trzech Budrysów / Die Drei Budrisse (poem by Adam Mickiewicz, German translation by Georg von Blankensee, 1792–1867), published in Berlin by Ed. Bote & G. Bock in 1840. National Library of Poland (Mus.II.19.226 Cim.), 12.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"Adam Mickiewicz",
+				"1840s music"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 34,
+			"stem": "Stanisław Moniuszko - Piosnka bez tytułu lyrics by J. I. Kraszewski Warsaw 1862 title page (Polona BJ Muz. 32434 III-9)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Piosnka bez tytułu (lyrics by Józef Ignacy Kraszewski, 1812–1887), published in Warsaw by Gebethner & Wolff in 1862. Jagiellonian Library (BJ Muz. 32434 III /9), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"Józef Ignacy Kraszewski",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 35,
+			"stem": "Stanisław Moniuszko - Improwizacya Adama Mickiewicza Vilnius Zawadzki ca 1860 title page (Polona BJ Muz. 32434 III-2)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Improwizacya Adama Mickiewicza, published in Vilnius by Józef Zawadzki around 1860. Jagiellonian Library (BJ Muz. 32434 III /2), 11.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"Adam Mickiewicz",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
