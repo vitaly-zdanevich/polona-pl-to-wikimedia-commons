@@ -1,0 +1,258 @@
+{
+  "batch": 332,
+  "description": "Polona Batch 332 (1495 Strasbourg Mikolaj z Blonia incunabulum, 1517 Krakow Jan Haller first-edition Maciej z Miechowa Tractatus de duabus Sarmatiis, 1614 Greifswald / 1652 Wittenberg Calovius / 1658 Stettin Micraelius disputations, 164 MP ca 1750 Emanuel Bowen & 147 MP pre-1661 Beauplan/Allard Poland-Lithuania maps, 145 MP 1826 Kolberg Lublin Voivodeship & 42-63 MP Szczesny Morawski Mielec plans, 97 MP 1829 polychrome Dietrich/Piwarski Warsaw hall & 1789 Chodowiecki Stanislaus Augustus abduction, Jozef Czechowicz Zwierzyniec Vilnius, 1886 Wedrowiec nr 33, Berr/Kummer/Verdi/Parish Alvars/Dohler scores)",
+  "creator_death_years": {
+    "Mundinus, Kaspar Gottfried (1633-1671). Respondent": 1671,
+    "Ludenius, Petrus (1589-1667) Respondent": 1667,
+    "Maciej z Miechowa (ok. 1457-1523)": 1523,
+    "Mikołaj z Błonia (?-ca 1448) Autor": 1448,
+    "Schwartz, Josua (1632-1709) Respondent": 1709,
+    "Morawski, Szczęsny (1818-1898)": 1898,
+    "Kolberg, Krzysztof Juliusz Henryk (1776-1831)": 1831,
+    "Bowen, Emanuel (ok. 1693-1767). Autor": 1767,
+    "Beauplan, Guillaume le Vasseur de (ok. 1600-1675)": 1675,
+    "Dietrich, Friedrich Christoph (1779-1847)": 1847,
+    "Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+    "Czechowicz, Józef (1819-1888)": 1888,
+    "Berr, Friedrich (1794-1838)": 1838,
+    "Kummer, Friedrich August (1797-1879)": 1879,
+    "Verdi, Giuseppe (1813-1901). Kompozytor": 1901,
+    "Parish-Alvars, Elias (1808-1849)": 1849,
+    "Döhler, Theodor (1814-1856)": 1856
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Johann Micraelius and Kaspar Gottfried Mundinus - Disputatio metaphysica title page Stettin 1658 (Polona SD XVII.3.7010 adl.)",
+      "description_en": "1658 Stettin (Szczecin) academic philosophical disputation title page presided over by Pomeranian historian and rector Johann Micraelius (1597–1658) with respondent Kaspar Gottfried Mundinus (1633–1671), printed by Georg Götzke. National Library of Poland (SD XVII.3.7010 adl.), 9.4 MP scan.",
+      "categories": [
+        "1658 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1658"
+    },
+    {
+      "seq": 2,
+      "stem": "Moevius Volschow and Petrus Ludenius - Thematum de microcosmo disputatio IV title page Greifswald 1614 (Polona SD XVII.3.12740 adl.)",
+      "description_en": "1614 Greifswald academic disputation title page (Thematum de microcosmo, disputatio IV) presided over by Moevius Völschow (1588–1650) with respondent Petrus Ludenius (1589–1667), printed by Augustin Ferber. National Library of Poland (SD XVII.3.12740 adl.), 8.6 MP scan.",
+      "categories": [
+        "1614 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1614"
+    },
+    {
+      "seq": 3,
+      "stem": "Maciej z Miechowa - Tractatus de duabus Sarmatiis first-edition woodcut title page Krakow Jan Haller 1517 (Polona SD XVI.Qu.1562)",
+      "description_en": "First-edition Renaissance woodcut-bordered title page spread of Polish historian and geographer Maciej z Miechowa's (ca. 1457–1523) landmark treatise Tractatus de duabus Sarmatiis Asiana et Europiana, printed in Kraków by Jan Haller on 31 October 1517. National Library of Poland (SD XVI.Qu.1562), 9.1 MP scan.",
+      "categories": [
+        "1517 books",
+        "Latin-language books",
+        "Maciej Miechowita",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1517-10-31"
+    },
+    {
+      "seq": 4,
+      "stem": "Mikolaj z Blonia - Sermones de tempore et de sanctis sive Viridarius incunabulum title page Strasbourg 1494-1495 (Polona SD Inc.F.1789)",
+      "description_en": "1494–1495 Strasbourg incunabulum title page of Polish medieval canonist Mikołaj z Błonia's (d. ca. 1448) Sermones de tempore et de sanctis, sive Viridarius, printed by Georg Husner. National Library of Poland (SD Inc.F.1789), 17.5 MP scan.",
+      "categories": [
+        "1495 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1494-1495"
+    },
+    {
+      "seq": 6,
+      "stem": "Abraham Calovius and Josua Schwartz - Disputatio theologica de Ecclesia Lutherana title page Wittenberg 1652 (Polona SD XVII.3.12516 adl.)",
+      "description_en": "1652 Wittenberg Lutheran theological disputation title page (Disputatio theologica de Ecclesia Lutherana) presided over by Abraham Calovius (1612–1686) with respondent Josua Schwartz (1632–1709), printed by Johann Hake. National Library of Poland (SD XVII.3.12516 adl.), 9.4 MP scan.",
+      "categories": [
+        "1652 books",
+        "Latin-language books",
+        "Abraham Calov",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1652"
+    },
+    {
+      "seq": 8,
+      "stem": "Szczesny Morawski - Historical reconstruction map of Mielec before 1636 1873 42 MP (Polona ZZK 2 132)",
+      "description_en": "1873 historical reconstruction map of Mielec prior to 1636 along the Wisłoka River (Mielec przed 1636 wedle śladów pozostałych tudzież opisów i podań), drawn by Galician historian Szczęsny Morawski (1818–1898). National Library of Poland (ZZK 2 132), 42.2 MP full-resolution scan.",
+      "categories": [
+        "1873 maps",
+        "Mielec",
+        "Polish-language maps"
+      ],
+      "date_override": "1873"
+    },
+    {
+      "seq": 11,
+      "stem": "Philipp Jakob Beumer - Der kleine Geograph Hand-Atlas fur Elementarschulen title page Wesel 1871 (Polona ZZK 0.292)",
+      "description_en": "1871 Wesel elementary school geography atlas title page of Philipp Jakob Beumer's (1809–1885) Der kleine Geograph, oder Hand-Atlas für Elementarschulen, published by August Bagel. National Library of Poland (ZZK 0.292), 23.4 MP scan.",
+      "categories": [
+        "1871 books",
+        "Atlases",
+        "Title pages"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1871",
+      "author_override": "Philipp Jakob Beumer (1809–1885), published by August Bagel (Wesel, 1871)"
+    },
+    {
+      "seq": 12,
+      "stem": "Juliusz Kolberg - General map of Lublin Voivodeship Mappa jeneralna wojewodztwa lubelskiego Warsaw 1826 145 MP (Polona M-2635)",
+      "description_en": "Monumental 1826 hand-colored lithographed administrative map of Lublin Voivodeship (Mappa jeneralna województwa lubelskiego / Carte générale du Palatinat de Lublin), compiled by Juliusz Kolberg (1776–1831) and printed at the School Lithographic Institute in Warsaw. Nicolaus Copernicus University Library in Toruń (M-2635), 145.1 MP full-resolution scan.",
+      "categories": [
+        "1826 maps",
+        "Old maps of Lublin Voivodeship",
+        "Polish-language maps"
+      ],
+      "date_override": "1826"
+    },
+    {
+      "seq": 13,
+      "stem": "Emanuel Bowen - Nuova ed esatta carte della Polonia e Lituania copperplate map ca 1750 164 MP (Polona ZZK 33 328)",
+      "description_en": "Monumental Italian-edition 18th-century copperplate map of the Polish-Lithuanian Commonwealth divided into voivodeships (Nuova ed esatta carte della Polonia, Lituania, &c.), by English royal geographer Emanuel Bowen (ca. 1693–1767), ca. 1750. National Library of Poland (ZZK 33 328), 164.0 MP full-resolution scan.",
+      "categories": [
+        "1750 maps",
+        "Old maps of Poland",
+        "Old maps of Lithuania",
+        "Emanuel Bowen"
+      ],
+      "date_override": "ca. 1750"
+    },
+    {
+      "seq": 14,
+      "stem": "Guillaume Le Vasseur de Beauplan and Huych Allard - Nova totius Regni Poloniae Magnique Ducatus Lithuaniae map Amsterdam pre-1661 147 MP (Polona ZZK 14 839)",
+      "description_en": "Monumental 17th-century Dutch copperplate map of the Polish-Lithuanian Commonwealth (Nova totius Regni Poloniae Magniq[ue] Ducatus Lithuaniae cum suis palatinatibus ac confiniis), compiled by Guillaume Le Vasseur de Beauplan (ca. 1600–1675) and engraved by Huych Allard (1625–1691) in Amsterdam before 1661. National Library of Poland (ZZK 14 839), 146.6 MP full-resolution scan.",
+      "categories": [
+        "1661 maps",
+        "Old maps of Poland",
+        "Old maps of Lithuania",
+        "Guillaume le Vasseur de Beauplan"
+      ],
+      "date_override": "pre-1661"
+    },
+    {
+      "seq": 15,
+      "stem": "Szczesny Morawski - Historical reconstruction plan of Mielec Castle in 1548 ca 1873 63 MP (Polona ZZK 2 131)",
+      "description_en": "Ca. 1873 historical reconstruction plan of Mielec Castle in 1548 based on archival records and visible earthworks (Mielec — zamek r. 1548), drawn by Szczęsny Morawski (1818–1898). National Library of Poland (ZZK 2 131), 63.0 MP full-resolution scan.",
+      "categories": [
+        "1873 maps",
+        "Mielec",
+        "Polish-language maps"
+      ],
+      "date_override": "ca. 1873"
+    },
+    {
+      "seq": 16,
+      "stem": "Fryderyk Dietrich after Jan Feliks Piwarski - Memorial chamber displaying Emperor Alexander I Polish uniform Warsaw 1829 97 MP (Polona G.10964 III)",
+      "description_en": "1829 hand-colored aquatint interior view (Sala środkowa gdzie złożony mundur polski Najjaśniejszego Aleksandra I) depicting the Warsaw ceremonial hall where Emperor Alexander I's Polish uniform was placed in state, engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Jan Feliks Piwarski (1794–1859). National Library of Poland (G.10964/III), 97.2 MP full-resolution scan.",
+      "categories": [
+        "Fryderyk Krzysztof Dietrich",
+        "Jan Feliks Piwarski",
+        "Alexander I of Russia",
+        "1829 prints"
+      ],
+      "date_override": "1829"
+    },
+    {
+      "seq": 21,
+      "stem": "Daniel Chodowiecki - Abduction of King Stanislaw II August in 1771 Gewaltsame Entfuhrung etching 1789 (Polona G.1034 Sz.)",
+      "description_en": "1789 historical etching by Daniel Chodowiecki (1726–1801) depicting the 1771 abduction attempt against Polish King Stanisław II August by Bar Confederates (Gewaltsame Entführung des Königs von Pohlen Stanislaus Augustus 1771). National Library of Poland (G.1034/Sz.), 25.2 MP scan.",
+      "categories": [
+        "Prints by Daniel Chodowiecki",
+        "Stanislaus II August of Poland",
+        "1789 prints"
+      ],
+      "date_override": "1789"
+    },
+    {
+      "seq": 28,
+      "stem": "Jozef Czechowicz - Zverynas Zwierzyniec riverside pavilion in Vilnius albumen photograph 1879-1882 (Polona F.27380 W)",
+      "description_en": "Historic 1879–1882 albumen photograph of the Žvėrynas (Zwierzyniec) Neris riverfront and wooden villa in Vilnius by Józef Czechowicz (1819–1888), published by Wydawnictwo Elizy Orzeszkowej i S-ki. National Library of Poland (F.27380/W), 4.2 MP scan.",
+      "categories": [
+        "Józef Czechowicz",
+        "Vilnius in the 1880s",
+        "1880s photographs"
+      ],
+      "date_override": "1879-1882"
+    },
+    {
+      "seq": 31,
+      "stem": "Wedrowiec illustrated weekly Vol. 24 No. 33 19 August 1886 front page Warsaw (Polona P.35011 A)",
+      "description_en": "Front page of the Warsaw illustrated weekly magazine Wędrowiec (Year 24, No. 33, 19 August 1886, featuring an obituary of writer Jan Lam), published by Józef Unger's press. National Library of Poland (P.35011 A), 28.2 MP scan.",
+      "categories": [
+        "Wędrowiec (magazine)",
+        "1886 newspapers"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1886-08-19",
+      "author_override": "Wędrowiec (Warsaw, 1886)"
+    },
+    {
+      "seq": 33,
+      "stem": "Friedrich Berr and Alexandre Fessy - Huitieme fantaisie on Rossini Guillaume Tell Schott title page Mainz 1830-1831 (Polona Mus.III.99.396 Cim.)",
+      "description_en": "1830–1831 Mainz engraved title page of Friedrich Berr's (1794–1838) and Alexandre Fessy's (1804–1856) Huitième fantaisie pour piano et clarinette on Gioachino Rossini's Guillaume Tell, published by Les fils de B. Schott. National Library of Poland (Mus.III.99.396 Cim.), 9.8 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gioachino Rossini",
+        "1830s music"
+      ],
+      "date_override": "1830-1831"
+    },
+    {
+      "seq": 35,
+      "stem": "Friedrich August Kummer - Transcriptionen beliebter Lieder von Franz Schubert Op. 117b No. 19 Cranz title page Hamburg 1860-1867 (Polona Mus.III.98.120)",
+      "description_en": "1860–1867 Hamburg ornamental title page of cellist-composer Friedrich August Kummer's (1797–1879) Transcriptionen beliebter Lieder von Franz Schubert für Violoncello und Pianoforte, Op. 117b No. 19 (Morgengruss), published by A. Cranz. National Library of Poland (Mus.III.98.120), 12.4 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Franz Schubert",
+        "1860s music"
+      ],
+      "date_override": "1860-1867"
+    },
+    {
+      "seq": 36,
+      "stem": "Giuseppe Verdi - Der Troubadour Il Trovatore No. 10 Cavatine Spina title page Vienna ca 1850 (Polona Mus.III.95.843)",
+      "description_en": "Early Vienna vocal-score title page (ca. 1850s) of Giuseppe Verdi's (1813–1901) opera Der Troubadour / Il Trovatore (No. 10, Cavatine D'amor sull'ali rosee), published by C. A. Spina. National Library of Poland (Mus.III.95.843), 28.1 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Giuseppe Verdi",
+        "1850s music"
+      ],
+      "date_override": "ca. 1850"
+    },
+    {
+      "seq": 37,
+      "stem": "Elias Parish Alvars - Divertissement on Bellini Beatrice di Tenda Op. 38 Mechetti title page Vienna 1838 (Polona Mus.III.85.772)",
+      "description_en": "1838 Vienna title page of English harpist-composer Elias Parish Alvars's (1808–1849) Divertissement sur des motifs favoris de l'opéra Beatrice di Tenda de Bellini pour la harpe, Op. 38, published by Pietro Mechetti. National Library of Poland (Mus.III.85.772), 12.9 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Elias Parish Alvars",
+        "1830s music"
+      ],
+      "date_override": "1838"
+    },
+    {
+      "seq": 38,
+      "stem": "Theodor Dohler - Fantaisie brillante on Bellini Beatrice di Tenda Op. 38 Chabal score page Paris ca 1840 (Polona Mus.III.97.223)",
+      "description_en": "Ca. 1840 Paris engraved opening score page of Theodor Döhler's (1814–1856) Fantaisie brillante sur Beatrice di Tenda de Bellini, Op. 38, published by Chabal. National Library of Poland (Mus.III.97.223), 27.6 MP scan.",
+      "categories": [
+        "Theodor Döhler",
+        "Sheet music",
+        "1840s music"
+      ],
+      "date_override": "ca. 1840"
+    }
+  ]
+}
