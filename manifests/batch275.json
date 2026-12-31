@@ -1,0 +1,300 @@
+{
+	"batch": 275,
+	"summary_title": "Add Polona Batch 275 manifest and receipts",
+	"summary_body": "Adds 24 curated full-resolution scans (COM:OVERCAT parent-pruned): 1589 Vilnius Jan Karcan Stanislaw Grodzicki Gregorian calendar sermons, 1675 Vilnius Kazimierz Wijuk Kojalowicz & 1677 Krakow Rychlowski, six 54-181 MP maps (181 MP 1789 Pohlmann Gollotho/Schoenborno estate, 153 MP 1811 Engelhardt Prussia/Duchy of Warsaw border, 112 MP 1772 Ochakiv siege, 81 MP 1849 Prussian territorial growth, 58 MP 1841 Chodzko Battle of Kliszow, 54 MP Glatz Fortress), 134 MP 1756 Bartolomeo Rastrelli Winter Palace Grand Church architectural section watercolor, four master prints (two 67-68 MP 1819 Aleksander Orlowski Persian soldiers, 1776 Norblin Susanna, 1722 Kilian Christian Gottlieb Schwarz), three 58-60 MP albumen photographs (1867 Teodor Szajnok Jakub Sobieski monument in Zhovkva, Antonio Perini Venice Doge Palace, Fratelli Alinari Bargello), 1874 Wedrowiec No. 260, and six Mozart (1798-1880) and Strauss I scores.",
+	"creator_death_years": {
+		"Grodzicki, Stanisław (1541-1613)": 1613,
+		"Kojałowicz, Kazimierz Wijuk (1617-1674)": 1674,
+		"Rychłowski, Franciszek (ca 1611-1673)": 1673,
+		"Chodźko, Leonard (1800-1871)": 1871,
+		"Engelhardt, Friedrich Bernhard (1768-1854)": 1854,
+		"Norblin, Jan Piotr (1745-1830) Rytownik": 1830,
+		"Orłowski, Aleksander (1777-1832). Rytownik": 1832,
+		"Kilian, Wolfgang Philipp (1654-1732). Rytownik": 1732,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Szajnok, Teodor (1833-1894)": 1894,
+		"Perini, Antonio (1830-1879)": 1879,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Strauss, Johann (1804-1849). Kompozytor": 1849
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Stanisław Grodzicki - O Poprawie Kalendarza Kazanie dwoje Vilnius 1589 Jan Karcan title page (Polona BJ St. Dr. Cim. 4994)",
+			"description_en": "Ornamental woodcut-bordered title page of O Poprawie Kalendarza Kazanie dwoje (Two Sermons on the Gregorian Calendar Reform, preached at Białystok in 1587) by Jesuit rector Stanisław Grodzicki (1541–1613), printed in Vilnius by Jan Karcan in 1589. Jagiellonian Library (BJ St. Dr. Cim. 4994), 20.8 MP full-resolution scan.",
+			"categories": [
+				"1589 books",
+				"Polish-language books",
+				"Gregorian calendars",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1589"
+		},
+		{
+			"seq": 3,
+			"stem": "Kazimierz Wijuk Kojałowicz - Kazania o Męce Pańskiej Vilnius Jesuit Academy Press 1675 title page (Polona 8645 I)",
+			"description_en": "Title page of Kazania o Męce Pańskiej (Good Friday Passion Sermons) by Lithuanian Jesuit writer Kazimierz Wijuk Kojałowicz (1617–1674), printed at the Vilnius Jesuit Academy Press in 1675. Franciscan Order collection (8645 I), 21.9 MP full-resolution scan.",
+			"categories": [
+				"1675 books",
+				"Polish-language books",
+				"Title pages"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 4,
+			"stem": "Franciszek Rychłowski - Kazania na święta całego roku Kraków Academic Press 1677 title page (Polona SD XVII.4.2680)",
+			"description_en": "Rubricated ornamental title page of Kazania na święta całego roku (Annual Feast Sermons) by Polish Franciscan preacher Franciszek Rychłowski (ca. 1611–1673), printed in Kraków at the Academic Press in 1677. National Library of Poland (SD XVII.4.2680 adl.), 15.7 MP full-resolution scan.",
+			"categories": [
+				"1677 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1677"
+		},
+		{
+			"seq": 5,
+			"stem": "Die Erwerbungen des preussischen Staates - historical territorial growth map of Prussia Berlin 1849 81 MP (Polona ZZK 6 177)",
+			"description_en": "Color-coded historical school map Die Erwerbungen des preussischen Staates (Territorial acquisitions of Brandenburg-Prussia by reign), compiled by H. Freudenfeldt and Friedrich Wilhelm Pfeiffer, lithographed by W. Hagelberg, and published in Berlin by Hugo Bieler in 1849. National Library of Poland (ZZK 6 177), 80.8 MP full-resolution scan.",
+			"categories": [
+				"1849 maps",
+				"Old maps of Prussia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1849",
+			"author_override": "H. Freudenfeldt and Friedrich Wilhelm Pfeiffer; pub. Hugo Bieler (Berlin, 1849)"
+		},
+		{
+			"seq": 6,
+			"stem": "Christoph Hermann von Manstein - Plan de la ville d Otschakow (Ochakiv siege) Lyon 1772 112 MP (Polona ZZK 1 389)",
+			"description_en": "Engraved siege plan Plan de la ville d'Otschakow assiégée par les Turcs et les Tartares (Ochakiv on the Dnieper-Bug estuary during the 1737 Russo-Turkish War), from Christoph Hermann von Manstein's (1711–1757) Mémoires, engraved by J. J. Rolffsen and published in Lyon in 1772. National Library of Poland (ZZK 1 389), 112.1 MP full-resolution scan.",
+			"categories": [
+				"1772 maps",
+				"Old maps of Ochakiv"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1772",
+			"author_override": "Christoph Hermann von Manstein (1711–1757), engraved by J. J. Rolffsen"
+		},
+		{
+			"seq": 7,
+			"stem": "Leonard Chodźko and Aleksander Zakrzewski - Plan de la bataille de Kliszów (1702) Paris 1839-1841 58 MP (Polona ZZK 1 395)",
+			"description_en": "Hand-colored Great Northern War battle plan Plan de la bataille de Kliszów livrée le 9/19 juillet 1702 (Battle of Kliszów between Charles XII of Sweden and Augustus II), compiled by Leonard Chodźko (1800–1871) and engraved by Aleksander Zakrzewski (1799–1866) in Paris, 1839–1841. National Library of Poland (ZZK 1 395), 58.0 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Great Northern War",
+				"Leonard Chodźko"
+			],
+			"date_override": "1839–1841"
+		},
+		{
+			"seq": 8,
+			"stem": "Friedrich Bernhard Engelhardt - Landes-Grenze zwischen dem Königreich Preussen und dem Herzogthum Warschau 1807 Berlin 1811 153 MP (Polona M-742)",
+			"description_en": "Hand-outlined treaty border map Landes-Grenze zwischen dem Königreich Preussen und dem Herzogthum Warschau nach der am 10ten November 1807 geschlossenen Convention (Elbing Convention border between Prussia and the Duchy of Warsaw), drawn by Friedrich Bernhard Engelhardt (1768–1854), engraved by Carl Maré, and published in Berlin by Simon Schropp & Comp. in 1811. Nicolaus Copernicus University Library in Toruń (M-742), 152.7 MP full-resolution scan.",
+			"categories": [
+				"1811 maps",
+				"Old maps of the Duchy of Warsaw",
+				"Old maps of Prussia"
+			],
+			"date_override": "1811"
+		},
+		{
+			"seq": 11,
+			"stem": "C. W. Pohlmann - Plan of the noble estates of Gollotho and Schoenborno (Unisław) manuscript survey 1789 181 MP (Polona ZZK 2 129)",
+			"description_en": "Hand-drawn colored cadastral estate survey Plan von dem Adelichen Guth Gollotho und Schoenborno im Unislawschen (Chełmno Land, West Prussia), surveyed by C. W. Pohlmann in 1789. National Library of Poland (ZZK 2 129), 181.3 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Manuscript maps",
+				"Old maps of Pomerania"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "C. W. Pohlmann (surveyor, 1789)"
+		},
+		{
+			"seq": 12,
+			"stem": "Plan der Vestung Glatz (Kłodzko Fortress) Seven Years War siege map Nuremberg Raspe 1757-1764 54 MP (Polona ZZK 36 445)",
+			"description_en": "Hand-colored Seven Years' War fortress plan Plan der Vestung Glatz nebst umliegender Situation (Siege of Kłodzko / Glatz Fortress in Silesia), published in Nuremberg by Gabriel Nikolaus Raspe (1712–1785) between 1757 and 1764. National Library of Poland (ZZK 36 445), 53.5 MP full-resolution scan.",
+			"categories": [
+				"1760s maps",
+				"Kłodzko Fortress",
+				"Seven Years' War"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1757–1764",
+			"author_override": "Published by Gabriel Nikolaus Raspe (1712–1785, Nuremberg)"
+		},
+		{
+			"seq": 13,
+			"stem": "Jean-Pierre Norblin de la Gourdaine - Susanna and the Elders etching 1776 30 MP (Polona G.67990-I)",
+			"description_en": "Rembrandt-inspired biblical etching Susanna and the Elders (Zuzanna i starcy), etched by Jean-Pierre Norblin de la Gourdaine (1745–1830) in 1776. National Library of Poland (G.67990/I), 29.6 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Susannah",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1776"
+		},
+		{
+			"seq": 16,
+			"stem": "Aleksander Orłowski - Standing Persian soldier facing front lithograph 1819 68 MP (Polona G.53894-II)",
+			"description_en": "Romantic crayon lithograph depicting a standing Persian soldier holding a rifle in traditional uniform and tall astrakhan hat, drawn by Polish-Russian artist Aleksander Orłowski (1777–1832) in 1819. National Library of Poland (G.53894/II), 67.8 MP full-resolution scan.",
+			"categories": [
+				"Aleksander Orłowski",
+				"19th-century lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1819"
+		},
+		{
+			"seq": 17,
+			"stem": "Aleksander Orłowski - Standing Persian soldier in profile lithograph 1819 67 MP (Polona G.53893-II)",
+			"description_en": "Romantic crayon lithograph depicting a Persian soldier standing in three-quarter profile with rifle, drawn by Aleksander Orłowski (1777–1832) in 1819. National Library of Poland (G.53893/II), 67.4 MP full-resolution scan.",
+			"categories": [
+				"Aleksander Orłowski",
+				"19th-century lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1819"
+		},
+		{
+			"seq": 18,
+			"stem": "Wolfgang Philipp Kilian - Portrait of philologist Christian Gottlieb Schwarz engraving 1722 (Polona G.30095-WAF.129)",
+			"description_en": "Copperplate portrait engraving of German classical philologist and Altdorf professor Christian Gottlieb Schwarz (1675–1751), engraved by Wolfgang Philipp Kilian (1654–1732) in 1722. National Library of Poland (G.30095/WAF.129), 14.8 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"Christian Gottlieb Schwarz",
+				"18th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1722"
+		},
+		{
+			"seq": 20,
+			"stem": "Bartolomeo Francesco Rastrelli - Interior architectural section of the Winter Palace Grand Church St Petersburg 1755-1756 134 MP (Polona R.5279-WAF.85)",
+			"description_en": "Original Russian Baroque architectural drawing in ink and watercolor Profil de l'intérieur de l'église du nouveau Palais d'Hiver de Pierre (Cross-section of the Grand Church of the Winter Palace in St. Petersburg), by Bartolomeo Francesco Rastrelli (ca. 1700–1771), 1755–1756. National Library of Poland (R.5279/WAF.85), 134.3 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"18th-century architectural drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1755–1756"
+		},
+		{
+			"seq": 21,
+			"stem": "Teodor Szajnok - Monument of Jakub Sobieski in Zhovkva Collegiate Church albumen photograph 1867 60 MP (Polona F-158)",
+			"description_en": "Albumen photograph of the Baroque marble funerary monument of Jakub Sobieski (1590–1646, father of King John III Sobieski) in the Collegiate Church of St. Lawrence in Zhovkva, photographed by Lviv photographer Teodor Szajnok (1833–1894) in 1867. Catholic University of Lublin Library (F-158), 59.5 MP full-resolution scan.",
+			"categories": [
+				"Jakub Sobieski",
+				"Albumen prints"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 22,
+			"stem": "Antonio Perini - Venice Doge s Palace facade from the lagoon albumen photograph ca 1870 59 MP (Polona F.24873-AFF.IV-10)",
+			"description_en": "Large-format albumen print depicting the Doge's Palace (Palazzo Ducale) and Riva degli Schiavoni in Venice with gondolas, photographed by Antonio Perini (1830–1879) around 1870. National Library of Poland (F.24873/AFF.IV-10), 59.3 MP full-resolution scan.",
+			"categories": [
+				"Antonio Perini",
+				"Doge's Palace (Venice)",
+				"Venice in the 1870s"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli Alinari - Florence Bargello stone tabernacle by Benedetto da Rovezzano albumen photograph ca 1880 58 MP (Polona F.56026-IV A)",
+			"description_en": "Large-format architectural albumen print Firenze, R. Museo Nazionale (Bargello): Edicola in pietra by Benedetto da Rovezzano, published by Fratelli Alinari (ed.ne Alinari) around 1880. National Library of Poland (F.56026/IV A), 58.3 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Palazzo del Bargello (Florence)",
+				"Benedetto da Rovezzano"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890)"
+		},
+		{
+			"seq": 28,
+			"stem": "Wędrowiec Series 2 Vol. 10 No. 260 (24 December 1874) front page Hawaii Sandwich Islands engraving (Polona P.35011 A)",
+			"description_en": "Illustrated front page of Polish geographical and cultural weekly Wędrowiec, Series 2, Vol. 10, No. 260 (24 December 1874), featuring a wood engraving illustrating a voyage to the Sandwich Islands (Hawaii), published in Warsaw by Józef Unger (1817–1874). National Library of Poland (P.35011 A), 12.3 MP full-resolution scan.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1874 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1874-12-24",
+			"author_override": "Published by Józef Unger (1817–1874)"
+		},
+		{
+			"seq": 29,
+			"stem": "Wolfgang Amadeus Mozart - Romanze As-dur Echos des Pianistes Berlin Fürstner ca 1880 title page (Polona Mus.III.83.645)",
+			"description_en": "Series title page Echos des Pianistes for Wolfgang Amadeus Mozart's (1756–1791) Romanze in A-flat major, published in Berlin by Adolph Fürstner around 1880. National Library of Poland (Mus.III.83.645), 27.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Wolfgang Amadeus Mozart - Sinfonie Oeuvre 38 orchestral parts Offenbach André 1806 title page (Polona Mus.III.99.280 Cim.)",
+			"description_en": "Engraved calligraphic title page of Wolfgang Amadeus Mozart's (1756–1791) Symphony, Oeuvre 38 (2nd edition), published in Offenbach am Main by Johann André in 1806. National Library of Poland (Mus.III.99.280 Cim.), 11.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1800s music"
+			],
+			"date_override": "1806"
+		},
+		{
+			"seq": 32,
+			"stem": "Wolfgang Amadeus Mozart - La Clemenza di Tito string quartet arrangement Vienna Artaria 1798 title page (Polona Mus.III.638)",
+			"description_en": "Engraved calligraphic title page of Wolfgang Amadeus Mozart's (1756–1791) opera La Clemenza di Tito arranged as string quartets, published in Vienna by Artaria & Comp. in 1798. National Library of Poland (Mus.III.638), 24.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"La clemenza di Tito (Mozart)",
+				"Sheet music of Wolfgang Amadeus Mozart‎"
+			],
+			"date_override": "1798"
+		},
+		{
+			"seq": 33,
+			"stem": "Wolfgang Amadeus Mozart - Die Entführung aus dem Serail string quartet arrangement Vienna Artaria 1803-1805 title page (Polona Mus.III.98.544 Cim.)",
+			"description_en": "Engraved calligraphic title page of Wolfgang Amadeus Mozart's (1756–1791) opera Die Entführung aus dem Serail (L'Enlèvement du Sérail) arranged as string quartets, published in Vienna by Artaria & Comp. in 1803–1805. National Library of Poland (Mus.III.98.544 Cim.), 24.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Die Entführung aus dem Serail",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1800s music"
+			],
+			"date_override": "1803–1805"
+		},
+		{
+			"seq": 34,
+			"stem": "Wolfgang Amadeus Mozart - An Chloe (Do Chloe) Perles Harmoniques Warsaw Sennewald ca 1870 title page (Polona Mus.III.146.309)",
+			"description_en": "Series title page Perles Harmoniques for Wolfgang Amadeus Mozart's (1756–1791) art song An Chloe (Polish translation Do Chloe by Jan Chęciński, 1826–1874), published in Warsaw by Gustaw Sennewald around 1870. National Library of Poland (Mus.III.146.309), 33.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Johann Strauss I - Sängerslust-Polka Warsaw Hoesick 1872 title page (Polona Mus.III.162.224 Cim.)",
+			"description_en": "Decorative series title page Tańce Ulubione Warszawskie na fortepian for Johann Strauss I's (1804–1849) Sängerslust-Polka, published in Warsaw by Ferdynand Hoesick in 1872. National Library of Poland (Mus.III.162.224 Cim.), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1870s music"
+			],
+			"date_override": "1872"
+		}
+	]
+}
