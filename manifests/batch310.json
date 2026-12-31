@@ -1,0 +1,253 @@
+{
+	"batch": 310,
+	"description": "Polona Batch 310 (184 MP 1800 Mollo West-Galizien, five 76-100 MP 1789-1800 Reilly/Seher maps, 31 MP 1780 Norblin Pustelnik, Chodowiecki & Ridinger prints, 1863 Rzewuski Jan Fabiani & Szubert portraits, 58 MP Moniuszko manuscript)",
+	"creator_death_years": {
+		"Chodowiecki, Daniel (1726-1801) Rytownik": 1801,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Moniuszko, Stanisław (1819-1872). Kompozytor": 1872,
+		"Moniuszko, Stanisław (1819-1872) Kompozytor": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Franz Johann Joseph von Reilly - Eastern Districts of Galicia and Lodomeria Vienna 1789 77 MP (Polona ZZK 2 786)",
+			"description_en": "Hand-outlined copperplate map Des Koenigreichs Galizien und Lodomerien östliche Kreise (Eastern Galicia: Lviv, Brody, Tarnopol, Stanisławów, and Bukovina) by Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793), published in Vienna in 1789. National Library of Poland (ZZK 2 786), 76.7 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793)"
+		},
+		{
+			"seq": 2,
+			"stem": "Franz Johann Joseph von Reilly - Voivodeships of Posen Kalisz Gnesen and Kuyavia Greater Poland Vienna 1789 76 MP (Polona ZZK 3 746)",
+			"description_en": "Hand-outlined copperplate map Der königlichen Republik Polen Woiwodschaften Posen, Kalisz, Gnesen, Brzesc u. Inowroclaw (Greater Poland and Kuyavia) by Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801) and published in Vienna in 1789. National Library of Poland (ZZK 3 746), 76.3 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Greater Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801)"
+		},
+		{
+			"seq": 3,
+			"stem": "Georg Ignaz Metzburg and Johann Liechtenstern - West-Galizien astronomical-trigonometric survey Vienna Mollo 1800 184 MP (Polona ZZK 1 760)",
+			"description_en": "Monumental copperplate survey map West-Galizien (New/West Galicia from Kraków and Sandomierz to Lublin and Siedlce) with picturesque rural cartouche, surveyed under Georg Ignaz von Metzburg (1735–1798), drawn by Johann Liechtenstern, engraved by Keresztély Junker (1757–1841), and published in Vienna by T. Mollo & Comp. in 1800. National Library of Poland (ZZK 1 760), 183.8 MP full-resolution scan.",
+			"categories": [
+				"1800 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1800",
+			"author_override": "Georg Ignaz von Metzburg (1735–1798), engraved by Keresztély Junker (1757–1841) (Vienna, 1800)"
+		},
+		{
+			"seq": 4,
+			"stem": "Franz Johann Joseph von Reilly - Central Districts of Galicia and Lodomeria Vienna 1789 100 MP (Polona ZZK 14 718)",
+			"description_en": "Hand-outlined copperplate map Des Koenigreichs Galizien und Lodomerien mittlere Kreise (Central Galicia: Przemyśl, Rzeszów, Sanok, Sambor, and Żółkiew) by Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793), published in Vienna in 1789. National Library of Poland (ZZK 14 718), 99.5 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793)"
+		},
+		{
+			"seq": 5,
+			"stem": "Franz Johann Joseph von Reilly - Southeastern Kingdom of Prussia East Prussia and Masuria Vienna 1789 76 MP (Polona ZZK 3 800)",
+			"description_en": "Hand-outlined copperplate map Des Königreichs Preussen ostsüdlicher Theil (East Prussia, Warmia, and Masuria) by Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793), published in Vienna in 1789. National Library of Poland (ZZK 3 800), 76.3 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of East Prussia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793)"
+		},
+		{
+			"seq": 7,
+			"stem": "Joseph Seher - Königreich der Niederlande Kingdom of the Netherlands Vienna ca 1800 95 MP (Polona ZZK 21 289)",
+			"description_en": "Hand-outlined copperplate map Königreich der Niederlande (Low Countries: Netherlands, Belgium, and Luxembourg) engraved by Joseph Seher (1781–1836) in Vienna around 1800. National Library of Poland (ZZK 21 289), 94.8 MP full-resolution scan.",
+			"categories": [
+				"1800 maps",
+				"Old maps of the Netherlands",
+				"Old maps of Belgium"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1800",
+			"author_override": "Engraved by Joseph Seher (1781–1836) (Vienna, ca. 1800)"
+		},
+		{
+			"seq": 10,
+			"stem": "Daniel Chodowiecki - Nimm das hin und wenn dirs schmeckt engraving Göttingen 1787 (Polona G.1213)",
+			"description_en": "Literary book illustration engraving captioned \"Nimm das hin; und wenn dirs schmeckt so heisse mich ein andermal wieder lügen!\", engraved by Daniel Nikolaus Chodowiecki (1726–1801) and published in Göttingen by Johann Christian Dieterich in 1787. National Library of Poland (G.1213), 5.1 MP full-resolution scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki"
+			],
+			"use_artwork_template": true,
+			"date_override": "1787"
+		},
+		{
+			"seq": 11,
+			"stem": "Johann Elias Ridinger - Der Ausritt in der kleinen Gallopade mit dem Dard equestrian engraving 1734-1767 (Polona G.32526)",
+			"description_en": "Baroque equestrian copperplate engraving Le commencement au petit galop avec le dard depicting a rider holding a javelin in a palace courtyard riding school, engraved by Johann Elias Ridinger (1698–1767) in 1734–1767. National Library of Poland (G.32526), 5.3 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Men riding horses in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "1734–1767"
+		},
+		{
+			"seq": 14,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Kneeling hermit praying etching 1780 31 MP (Polona G.66821)",
+			"description_en": "Rembrandt-inspired chiaroscuro etching depicting a kneeling bearded hermit raising his hands in prayer beside a crucifix and open book (Pustelnik), etched by Jean-Pierre Norblin de La Gourdaine (1745–1830) in 1780. National Library of Poland (G.66821), 30.9 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings",
+				"Hermits in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "1780"
+		},
+		{
+			"seq": 15,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Standing man in white smock etching 1779 (Polona G.67032)",
+			"description_en": "Miniature character etching depicting a standing Polish peasant or artisan in a long white coat (Mężczyzna w białym kitlu), etched by Jean-Pierre Norblin de La Gourdaine (1745–1830) in 1779. National Library of Poland (G.67032), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1779"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Dieser weisse kalte jungfräuliche Schnee engraving Göttingen 1787 (Polona G.1216)",
+			"description_en": "Literary book illustration engraving captioned \"Dieser weisse, kalte, jungfräuliche Schnee kühlt die Hitze meiner Leber ab\", engraved by Daniel Nikolaus Chodowiecki (1726–1801) and published in Göttingen by Johann Christian Dieterich in 1787. National Library of Poland (G.1216), 5.0 MP full-resolution scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki"
+			],
+			"use_artwork_template": true,
+			"date_override": "1787"
+		},
+		{
+			"seq": 17,
+			"stem": "Awit Szubert - Portrait of Tomasz Wojnarski Kraków 1885 28 MP (Polona F.35981-W)",
+			"description_en": "Albumen cabinet-card portrait of Tomasz Wojnarski, photographed in Kraków by Awit Szubert (1837–1919) in 1885 (A. Szubert w Krakowie Ulica Krupnicza Nr 7 studio imprint on recto and verso). National Library of Poland (F.35981/W), 28.4 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1885 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 18,
+			"stem": "Awit Szubert - Portrait of Józef Galant Kraków 1885 (Polona F.35978-W)",
+			"description_en": "Albumen cabinet-card portrait of Józef Galant, photographed in Kraków by Awit Szubert (1837–1919) in 1885 (A. Szubert w Krakowie Ulica Krupnicza Nr 7 studio imprint on recto and verso). National Library of Poland (F.35978/W), 16.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1885 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 19,
+			"stem": "Awit Szubert - Portrait of Józef Gracki Kraków 1885 (Polona F.35980-W)",
+			"description_en": "Albumen cabinet-card portrait of Józef Gracki, photographed in Kraków by Awit Szubert (1837–1919) in 1885 (A. Szubert w Krakowie Ulica Krupnicza Nr 7 studio imprint on recto and verso). National Library of Poland (F.35980/W), 16.8 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1885 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 21,
+			"stem": "Walery Rzewuski - Portrait of January Uprising insurgent Jan Fabiani Kraków 1863 (Polona F.6856-AFF.III-31)",
+			"description_en": "Albumen carte-de-visite full-length portrait of January Uprising insurgent Jan Fabiani in uniform and fur cap, photographed in Kraków by Walery Rzewuski (1837–1888) in 1863 (Walery Rzewuski Fotografował w Krakowie Ulica Kopernika Nr 29 blue stamp on verso). National Library of Poland (F.6856/AFF.III-31), 11.2 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"January Uprising",
+				"1863 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 24,
+			"stem": "Stanisław Moniuszko - Verbum nobile one-act opera Warsaw Gustaw Sennewald ca 1880 title page (Polona Mus.III.120.327)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) one-act comic opera Verbum nobile (libretto by Jan Chęciński, 1826–1874; piano arrangement by Adolf Gustaw Sonnenfeld, 1837–1914), published in Warsaw by G. Sennewald around 1880. National Library of Poland (Mus.III.120.327), 21.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Stanisław Moniuszko - Hrabina Act 1 No. 6 Recitativo and Aria of Kazimierz Warsaw ca 1880 score 30 MP (Polona Mus.III.95.857-6)",
+			"description_en": "Engraved vocal-piano score page of Act 1 No. 6 (Recitativo i aria Kazimierza \"Od twojej woli\") from Stanisław Moniuszko's (1819–1872) opera Hrabina (The Countess, libretto by Włodzimierz Wolski, 1824–1882), published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.95.857/6), 29.7 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Stanisław Moniuszko - Entuzjasta lyrics by Jan Prusinowski Vilnius Józef Zawadzki ca 1880 score (Polona Mus.III.63.116-14)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) song Entuzjasta (lyrics by Jan Prusinowski, 1818–1892), published in Vilnius by Józef Zawadzki around 1880. National Library of Poland (Mus.III.63.116/14), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanisław Moniuszko - Siódmy Śpiewnik domowy Seventh Home Songbook Warsaw 1877 ornamental title page (Polona Mus.III.75.583)",
+			"description_en": "Ornamental lithographed title page with table of contents of Stanisław Moniuszko's (1819–1872) Siódmy Śpiewnik domowy (Seventh Home Songbook), published posthumously in Warsaw by the composer's widow in 1877. National Library of Poland (Mus.III.75.583), 21.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Modlitwa sacred organ and vocal score Warsaw Gebethner and Wolff ca 1870 26 MP (Polona Mus.III.71.173)",
+			"description_en": "Engraved vocal and organ score page of Stanisław Moniuszko's (1819–1872) sacred work Modlitwa (Muzyka kościelna No. 18), published in Warsaw by Gebethner & Wolff around 1870. National Library of Poland (Mus.III.71.173), 26.1 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1870s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - O Ojcze nasz z pokorą Cię błagamy manuscript score copied by Aleksander Walicki ca 1870 58 MP (Polona Mus.41-4)",
+			"description_en": "Handwritten 19th-century choral manuscript score of Stanisław Moniuszko's (1819–1872) sacred piece \"O Ojcze nasz z pokorą Cię błagamy\", copied by Moniuszko's biographer Aleksander Walicki (1826–1893) around 1870. National Library of Poland (Mus.41/4), 58.1 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Musical manuscripts"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
