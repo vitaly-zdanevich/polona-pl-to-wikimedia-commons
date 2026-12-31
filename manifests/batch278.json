@@ -1,0 +1,282 @@
+{
+	"batch": 278,
+	"summary_title": "Add Polona Batch 278 (22 verified full-res scans)",
+	"summary_body": "22 curated full-resolution scans (COM:OVERCAT parent-pruned): 1622 Vilnius Leon Mamonicz imprint of Rochowicz funeral sermon for Grand Hetman Jan Karol Chodkiewicz, eight 35-190 MP maps (190 MP Austrian Empire in Polish, 184 MP 1789 Kindermann Styria, 180 MP 1635 van Langren Mechelen/Aarschot, 158 MP 1747 Tobias Mayer Glatz/Munsterberg, 157 MP 1642 Scultetus/Blaeu Glogow, 84 MP Lelewel/Chodzko Poland, 71 MP 1808 Smith Hungary, 35 MP Walker Europe), 106 MP Teodor Szajnok documentary photograph of laying the Union of Lublin Mound cornerstone in Lviv (11 Aug 1869), five verified Szajnok/Brandel/Schwartz photographs (Alfred Potocki, Jadwiga Sapieha, Juterbog, Brandenburg), Kielisinski Krakow etching, and six Moniuszko (30 MP Flis), Beethoven, Bach, and Strauss II scores.",
+	"creator_death_years": {
+		"Rochowicz, Stanisław (?-1636)": 1636,
+		"Scultetus, Jonas (1603-1664)": 1664,
+		"Langren, Michael Floris van (1600-1675)": 1675,
+		"Mayer, Tobias (1723-1762)": 1762,
+		"Kindermann, Joseph Karl (1744-1801)": 1801,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Szajnok, Teodor (1833-1894)": 1894,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Schwartz, Friedrich Albert (1836-1906)": 1906,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Bach, Johann Sebastian (1685-1750)": 1750,
+		"Strauss, Johann (1825-1899). Kompozytor": 1899
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanisław Rochowicz - Funeral sermon for Hetman Jan Karol Chodkiewicz Vilnius Leon Mamonicz 1622 title page (Polona SD W.1.3263)",
+			"description_en": "Title page of Kazanie na rocznicy ś. pamięci Jana Karola Chodkiewicza (memorial sermon for Grand Hetman of Lithuania Jan Karol Chodkiewicz) by Stanisław Rochowicz (d. 1636), printed in Vilnius at the press of Leon Mamonicz around 24 September 1622. National Library of Poland (SD W.1.3263), 8.5 MP full-resolution scan.",
+			"categories": [
+				"1622 books",
+				"Polish-language books",
+				"Jan Karol Chodkiewicz",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1622"
+		},
+		{
+			"seq": 2,
+			"stem": "Joachim Lelewel and Leonard Chodźko - Pologne hand-colored map Paris ante 1830 84 MP (Polona ZZK 0.231)",
+			"description_en": "Hand-colored map Pologne based on Joachim Lelewel (1786–1861) and Leonard Chodźko (1800–1871), engraved by Thierry in Paris before 1830. National Library of Poland (ZZK 0.231), 83.6 MP full-resolution scan.",
+			"categories": [
+				"19th-century maps of Poland",
+				"Leonard Chodźko",
+				"Joachim Lelewel"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "before 1830",
+			"author_override": "Joachim Lelewel (1786–1861) and Leonard Chodźko (1800–1871)"
+		},
+		{
+			"seq": 3,
+			"stem": "Jonas Scultetus and Blaeu - Ducatus Silesiae Glogani Vera Delineatio Amsterdam 1642 157 MP (Polona ZZK 8 196)",
+			"description_en": "Copperplate map Ducatus Silesiae Glogani Vera Delineatio (Duchy of Głogów, Lower Silesia) by Jonas Scultetus (1603–1664), published in Amsterdam by Joan and Cornelius Blaeu in 1642. National Library of Poland (ZZK 8 196), 156.5 MP full-resolution scan.",
+			"categories": [
+				"1642 maps",
+				"Jonas Scultetus",
+				"Joan Blaeu",
+				"Old maps of Silesia",
+				"Głogów"
+			],
+			"date_override": "1642"
+		},
+		{
+			"seq": 4,
+			"stem": "Michael Floris van Langren - Mechlinia Dominium et Aerschot Ducatus ca 1635 180 MP (Polona ZZK 7 198)",
+			"description_en": "Copperplate map Mechlinia Dominium et Aerschot Ducatus (Lordship of Mechelen and Duchy of Aarschot, Brabant) by Flemish cartographer and astronomer Michael Floris van Langren (1598–1675), ca. 1635. National Library of Poland (ZZK 7 198), 180.2 MP full-resolution scan.",
+			"categories": [
+				"1630s maps",
+				"Michael van Langren",
+				"Old maps of Brabant",
+				"Mechelen"
+			],
+			"date_override": "ca. 1635"
+		},
+		{
+			"seq": 5,
+			"stem": "Tobias Mayer - La Comté de Glatz avec le Principauté de Münsterberg Homann Heirs 1747 158 MP (Polona ZZK 15)",
+			"description_en": "Hand-colored copperplate map La Comté de Glatz avec le Principauté de Münsterberg (County of Kłodzko and Duchy of Ziębice) by Tobias Mayer (1723–1762) after Johann Christoph Müller, published in Nuremberg by Homann Heirs in 1747. National Library of Poland (ZZK 15), 158.0 MP full-resolution scan.",
+			"categories": [
+				"1747 maps",
+				"Tobias Mayer",
+				"Old maps of Silesia",
+				"Kłodzko"
+			],
+			"date_override": "1747"
+		},
+		{
+			"seq": 6,
+			"stem": "Charles Smith - Hungary London 1808 hand-colored map 71 MP (Polona ZZK 22 973)",
+			"description_en": "Hand-colored copperplate map Hungary, engraved by E. Jones and published in London by Charles Smith in 1808. National Library of Poland (ZZK 22 973), 71.3 MP full-resolution scan.",
+			"categories": [
+				"1808 maps",
+				"Old maps of Hungary"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1808",
+			"author_override": "Published by Charles Smith (London, 1808), engraved by E. Jones"
+		},
+		{
+			"seq": 7,
+			"stem": "John Walker and James Thomson - Europe London 1808-1823 map 35 MP (Polona ZZK 22 884)",
+			"description_en": "Copperplate map Europe by John Walker (1759–1830), engraved by James Thomson (1790–1850) in London between 1808 and 1823. National Library of Poland (ZZK 22 884), 35.4 MP full-resolution scan.",
+			"categories": [
+				"19th-century maps of Europe"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1808–1823",
+			"author_override": "John Walker (1759–1830), engraved by James Thomson (1790–1850)"
+		},
+		{
+			"seq": 8,
+			"stem": "Joseph Karl Kindermann - Inner-Oesterreich Grätzerkreis Graz 1789 184 MP (Polona ZZK 131)",
+			"description_en": "Hand-outlined copperplate map of Inner Austria (Graz district / Steiermark) from Die Provinz Inner-Oesterreich by Joseph Karl Kindermann (1744–1801), engraved by Keresztély Junker and published in Graz by Franz Xaver Miller in 1789. National Library of Poland (ZZK 131), 183.9 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Styria",
+				"Graz"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 9,
+			"stem": "Cesarstwo Austryackie Polish-language map of the Austrian Empire Vienna ca 1870 190 MP (Polona ZZK 3 318)",
+			"description_en": "Hand-colored Polish-language map Cesarstwo Austryackie (Austrian Empire / Austria-Hungary), published in Vienna around 1870. National Library of Poland (ZZK 3 318), 189.6 MP full-resolution scan.",
+			"categories": [
+				"1870s maps of Austria-Hungary",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1870",
+			"author_override": "Anonymous cartographer (Vienna, ca. 1870)"
+		},
+		{
+			"seq": 17,
+			"stem": "Kajetan Kielisiński - W Krakowie etching 1841 (Polona BJ Graf. I. 8757)",
+			"description_en": "Miniature architectural etching titled W Krakow[ie] depicting a historic corner building in Kraków, etched by Kajetan Wincenty Kielisiński (1808–1849) in 1841. Jagiellonian Library (BJ Graf. I. 8757), 1.8 MP full-resolution scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1841 prints",
+				"Kraków in art",
+				"Biblioteka Jagiellońska"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841"
+		},
+		{
+			"seq": 19,
+			"stem": "Teodor Szajnok - Portrait of Count Alfred Józef Potocki Lviv ca 1864 (Polona F.3158)",
+			"description_en": "Albumen carte-de-visite portrait of Polish nobleman and Minister-President of Cisleithania Count Alfred Józef Potocki (1817–1889), photographed in Lviv by Teodor Szajnok (1833–1894) around 1864 (studio imprint on verso). National Library of Poland (F.3158), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"Alfred Potocki",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1864"
+		},
+		{
+			"seq": 20,
+			"stem": "Konrad Brandel - Portrait of ballerina W. Witkenstein Warsaw ca 1875 (Polona F.631)",
+			"description_en": "Albumen carte-de-visite portrait of ballet dancer W. Witkenstein in costume, photographed in Warsaw by Konrad Brandel (1838–1920) around 1875 (Konrad Brandel Warszawa studio imprint on verso). National Library of Poland (F.631), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 21,
+			"stem": "Teodor Szajnok - Portrait of Princess Jadwiga Sapieha née Sanguszko Lviv ca 1865 (Polona F.15076)",
+			"description_en": "Albumen carte-de-visite portrait of Princess Jadwiga Sapieha née Sanguszko (1830–1918), photographed in Lviv by Teodor Szajnok (1833–1894) around 1865. National Library of Poland (F.15076), 3.9 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"Jadwiga Sapieżyna",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 22,
+			"stem": "Teodor Szajnok - Laying cornerstone of Union of Lublin Mound by Franciszek Smolka in Lviv 11 August 1869 106 MP (Polona F.22368-V)",
+			"description_en": "Large-format albumen documentary photograph Założenie kamienia węgielnego \"Kopca Unji\" przez Fr. Smolkę, we Lwowie na Wysokim Zamku dnia 11 sierpnia 1869 r. (ceremonial laying of the cornerstone of the Union of Lublin Mound on High Castle Hill in Lviv by Franciszek Smolka on 11 August 1869), photographed by Teodor Szajnok (1833–1894) and published by Konstanty Dzbański (1823–1897) in 1870–1877. National Library of Poland (F.22368/V), 105.6 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"Union of Lublin Mound in Lviv",
+				"Franciszek Smolka",
+				"1869 photographs",
+				"Albumen prints"
+			],
+			"date_override": "1869-08-11"
+		},
+		{
+			"seq": 23,
+			"stem": "Friedrich Albert Schwartz - Jüterbog St. Mary Church Liebfrauenkirche 1888 26 MP (Polona F-986)",
+			"description_en": "Architectural albumen photograph of St. Mary's Church (Liebfrauenkirche) in Jüterbog, photographed by Friedrich Albert Schwartz (1836–1906) in 1888. John Paul II Catholic University of Lublin Library (F-986), 25.5 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Friedrich Albert Schwartz",
+				"Liebfrauenkirche Jüterbog",
+				"1888 photographs"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 24,
+			"stem": "Friedrich Albert Schwartz - Brandenburg St. Catherine Church south chapel 1888 26 MP (Polona F-976)",
+			"description_en": "Architectural albumen photograph of the south chapel of St. Catherine's Church (St. Katharinen) in Brandenburg an der Havel, photographed by Friedrich Albert Schwartz (1836–1906) in 1888. John Paul II Catholic University of Lublin Library (F-976), 26.3 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Friedrich Albert Schwartz",
+				"St. Katharinen (Brandenburg an der Havel)",
+				"1888 photographs"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 25,
+			"stem": "Stanisław Moniuszko - Flis opera w jednym akcie No. 2i Dumka Zosi Warsaw Sennewald ca 1860 title page 30 MP (Polona Mus.III.127.389-2)",
+			"description_en": "Lithographed title page of Stanisław Moniuszko's (1819–1872) one-act opera Flis (The Raftsman, libretto by Stanisław Bogusławski), No. 2i Dumka Zosi, published in Warsaw by Gustaw Sennewald around 1860. National Library of Poland (Mus.III.127.389/2), 30.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 26,
+			"stem": "Stanisław Moniuszko - Coś i ktoś Epitalamium Warsaw ca 1876 title page (Polona BJ Muz. 10107 III 15)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Coś i ktoś: Epitalamium (lyrics by Edward Żeligowski), published in Warsaw by Aleksandra Müller and Adolf Kowalski around 1876. Jagiellonian Library (BJ Muz. 10107 III 15), 13.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1876"
+		},
+		{
+			"seq": 27,
+			"stem": "Ludwig van Beethoven - Sonate pathétique Op. 13 Warsaw Gebethner and Wolff ca 1880 title page (Polona Mus.III.111.617)",
+			"description_en": "Title page of Ludwig van Beethoven's (1770–1827) Piano Sonata No. 8 in C minor, Op. 13 (\"Sonate pathétique\"), published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.111.617), 23.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"Piano Sonata No. 8 (Beethoven)",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Johann Sebastian Bach arr. Hermann Ritter - Lento Leipzig Kistner ca 1880 title page (Polona Mus.III.145.802)",
+			"description_en": "Title page of Johann Sebastian Bach's (1685–1750) Lento, arranged by Hermann Ritter (1849–1926) and published in Leipzig by Fr. Kistner around 1880. National Library of Poland (Mus.III.145.802), 23.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Johann Sebastian Bach",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Strauss II - Kinderspiele Polka Op. 304 Warsaw Julian Müller ca 1870 title page (Polona Mus.III.162.228 Cim.)",
+			"description_en": "Title page of Johann Strauss II's (1825–1899) Kinderspiele Polka, Op. 304, published in Warsaw by Julian Müller around 1870. National Library of Poland (Mus.III.162.228 Cim.), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Strauss II - Wien mein Sinn Walzer Op. 192 Vienna Haslinger 1857 title page (Polona Mus.III.96.569)",
+			"description_en": "Title page of Johann Strauss II's (1825–1899) waltz Wien, mein Sinn!, Op. 192, published in Vienna by Carl Haslinger in 1857. National Library of Poland (Mus.III.96.569), 17.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1850s music"
+			],
+			"date_override": "1857"
+		}
+	]
+}
