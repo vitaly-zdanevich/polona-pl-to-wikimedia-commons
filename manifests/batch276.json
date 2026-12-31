@@ -1,0 +1,306 @@
+{
+	"batch": 276,
+	"summary_title": "Add Polona Batch 276 (24 verified full-res scans)",
+	"summary_body": "24 curated full-resolution scans (COM:OVERCAT parent-pruned): 1491 Strasbourg Martin Flach rubricated St. Augustine incunabulum, 1618 Krakow Starowolski by Maciej Jedrzejowczyk, six 25-172 MP historical maps (172 MP 1635 Blaeu/Gerritsz Tabula Russiae with Moscow plan, 171 MP 1780 Gussefeld Brandenburg & Pomerania, 158 MP 1639 Janssonius Leon & Asturias, 118 MP 1535 Servetus/Pirckheimer Ptolemy, 90 MP 1855 Crimean War atlas, 25 MP 1608 Magini Poland), 68 MP Orlowski Imperial Courier lithograph, three Wolfgang Philipp Kilian portraits, five studio-verified Angerer/Beyer/Szajnok portraits (incl. Jozef Miniewski 1863 & early Beyer Potocki frames), and seven Moniuszko, Strauss family, and Mendelssohn scores.",
+	"creator_death_years": {
+		"Starowolski, Szymon (1588-1656)": 1656,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Güssefeld, Franz Ludwig (1744-1807)": 1807,
+		"Orłowski, Aleksander (1777-1832). Rytownik": 1832,
+		"Kilian, Wolfgang Philipp (1654-1732). Rytownik": 1732,
+		"Angerer, Ludwig (1827-1879)": 1879,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Szajnok, Teodor (1833-1894)": 1894,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Strauss, Johann (1825-1899). Kompozytor": 1899,
+		"Strauss, Josef (1827-1870). Kompozytor": 1870,
+		"Strauss, Johann (1804-1849). Kompozytor": 1849,
+		"Strauss, Johann (1825-1899) Kompozytor": 1899,
+		"Mendelssohn-Bartholdy, Felix (1809-1847). Kompozytor": 1847
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Szymon Starowolski - Wielkiego Turka listy Kraków 1618 Maciej Jędrzejowczyk woodcut title page (Polona 1618)",
+			"description_en": "Woodcut-bordered title page of Wielkiego Turka listy by Polish polymath and historian Szymon Starowolski (1588–1656), printed in Kraków by Maciej Jędrzejowczyk (d. 1638) in 1618. National Library of Poland, 3.7 MP full-resolution scan.",
+			"categories": [
+				"1618 books",
+				"Polish-language books",
+				"Szymon Starowolski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1618"
+		},
+		{
+			"seq": 2,
+			"stem": "Saint Augustine - Opuscula plurima Strasbourg 1491 Martin Flach rubricated incunabulum page (Polona SD Inc.F.1824)",
+			"description_en": "Hand-rubricated incunabulum page from Saint Augustine's (354–430) Opuscula plurima (followed by Possidius's De vita et moribus sancti Augustini), printed in Strasbourg by Martin Flach (1440–1500) on 11 August 1491. National Library of Poland (SD Inc.F.1824), 17.0 MP full-resolution scan.",
+			"categories": [
+				"1491 books",
+				"Latin-language books",
+				"Augustinus",
+				"National Library of Poland"
+			],
+			"date_override": "1491-08-11"
+		},
+		{
+			"seq": 4,
+			"stem": "Michael Servetus and Willibald Pirckheimer Ptolemy - Tabula VIII Europae Lyon 1535 woodcut map 118 MP (Polona ZZK 14 768)",
+			"description_en": "Renaissance woodcut Ptolemaic map Tabula VIII Europae (European Sarmatia, Poland, Lithuania, and the Black Sea) from Michael Servetus's (1511–1553) and Willibald Pirckheimer's (1470–1530) edition of Ptolemy's Geographia, printed in Lyon by Melchior and Gaspar Trechsel in 1535. National Library of Poland (ZZK 14 768), 117.6 MP full-resolution scan.",
+			"categories": [
+				"1535 maps",
+				"Ptolemy",
+				"Old maps of Europe",
+				"16th-century woodcuts"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1535",
+			"author_override": "Claudius Ptolemy, edited by Michael Servetus (1511–1553) and Willibald Pirckheimer (1470–1530)"
+		},
+		{
+			"seq": 5,
+			"stem": "Franz Ludwig Güssefeld - Mark Brandenburg und Herzogthum Pommern Nuremberg Homann Heirs 1780 171 MP (Polona ZZK 6 097)",
+			"description_en": "Hand-colored copperplate map Der nördliche Theil des Ober Sächsischen Kreises oder die Mark Brandenburg und das Herzogthum Pommern by Franz Ludwig Güssefeld (1744–1807), published in Nuremberg by Homann Heirs in 1780. National Library of Poland (ZZK 6 097), 170.7 MP full-resolution scan.",
+			"categories": [
+				"1780 maps",
+				"Maps by Franz Ludwig Güssefeld",
+				"Old maps of Brandenburg",
+				"Old maps of Pomerania"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 6,
+			"stem": "Giovanni Antonio Magini - Poloniae Regnum Cologne 1608 hand-colored copperplate map 25 MP (Polona ZZK 22 659)",
+			"description_en": "Hand-colored copperplate map Poloniae Regnum from Giovanni Antonio Magini's (1555–1617) edition of Ptolemy's Geographia, published in Cologne by Peter Keschedt in 1608. National Library of Poland (ZZK 22 659), 25.4 MP full-resolution scan.",
+			"categories": [
+				"1608 maps",
+				"Maps by Giovanni Antonio Magini",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1608",
+			"author_override": "Giovanni Antonio Magini (1555–1617)"
+		},
+		{
+			"seq": 7,
+			"stem": "Carl Flemming - Vollständiger Kriegs-Handatlas Crimean War atlas cover Glogau 1855 90 MP (Polona ZZK 0.320)",
+			"description_en": "Printed atlas cover Flemming's Vollständiger Kriegs-Handatlas für alle diejenigen, welche sich für Operationen der Armeen und Flotten in dem Kriege Russlands mit der Türkei, England und Frankreich lebhaft interessiren (Crimean War atlas in 20 sheets by Friedrich Handtke and A. Theinert), published in Glogau by Carl Flemming in 1855. National Library of Poland (ZZK 0.320), 89.8 MP full-resolution scan.",
+			"categories": [
+				"1855 books",
+				"German-language books",
+				"Crimean War",
+				"Atlases"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1855",
+			"author_override": "Carl Flemming Verlag, Friedrich Handtke (1815–1879), and A. Theinert"
+		},
+		{
+			"seq": 10,
+			"stem": "Johannes Janssonius - Legionis Regnum et Asturiarum Principatus Amsterdam 1639 158 MP (Polona ZZK 9 144)",
+			"description_en": "Copperplate map Legionis Regnum et Asturiarum Principatus (Kingdom of León and Principality of Asturias, Spain), published in Amsterdam by Johannes Janssonius (1588–1664) in 1639. National Library of Poland (ZZK 9 144), 157.9 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Maps by Jan Janssonius",
+				"Old maps of Asturias",
+				"Old maps of the Kingdom of León"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1639",
+			"author_override": "Johannes Janssonius (1588–1664)"
+		},
+		{
+			"seq": 11,
+			"stem": "Willem and Joan Blaeu after Hessel Gerritsz - Tabula Russiae with Moscow plan Amsterdam 1635 172 MP (Polona ZZK 4 688)",
+			"description_en": "Hand-colored copperplate map Tabula Russiae ex autographo, quod delineandum curavit Foedor filius Tzaris Boris desumta, featuring an inset plan of Moscow and a view of Arkhangelsk, published in Amsterdam by Willem Jansz Blaeu (1571–1638) and Joan Blaeu (1596–1673) after Hessel Gerritsz (1581–1632) in 1635. National Library of Poland (ZZK 4 688), 172.0 MP full-resolution scan.",
+			"categories": [
+				"1635 maps",
+				"Joan Blaeu",
+				"Hessel Gerritsz",
+				"Old maps of Moscow"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1635",
+			"author_override": "Willem Jansz Blaeu (1571–1638), Joan Blaeu (1596–1673), and Hessel Gerritsz (1581–1632)"
+		},
+		{
+			"seq": 12,
+			"stem": "Aleksander Orłowski - Imperial Courier troika lithograph 1819 68 MP (Polona G.23349-III)",
+			"description_en": "Early Russian-school lithograph depicting an imperial courier riding a galloping troika (Kurier cesarski), drawn on stone by Aleksander Orłowski (1777–1832) in 1819. National Library of Poland (G.23349/III), 68.1 MP full-resolution scan.",
+			"categories": [
+				"Aleksander Orłowski",
+				"1819 prints",
+				"Troika"
+			],
+			"use_artwork_template": true,
+			"date_override": "1819"
+		},
+		{
+			"seq": 13,
+			"stem": "Wolfgang Philipp Kilian - Portrait of Johann Elias Reu copperplate engraving pre-1732 (Polona G.30093-WAF.129)",
+			"description_en": "Baroque copperplate portrait engraving of Nuremberg scholar Johann Elias Reu (1628–1667), engraved by Wolfgang Philipp Kilian (1654–1732) before 1732. National Library of Poland (G.30093/WAF.129), 13.1 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"18th-century portrait engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1732"
+		},
+		{
+			"seq": 14,
+			"stem": "Wolfgang Philipp Kilian - Portrait of Georg Mauricius copperplate engraving pre-1732 (Polona G.30094-WAF.129)",
+			"description_en": "Baroque copperplate portrait engraving of German humanist and poet Georg Mauricius (1539–1610), engraved by Wolfgang Philipp Kilian (1654–1732) before 1732. National Library of Poland (G.30094/WAF.129), 13.6 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"18th-century portrait engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1732"
+		},
+		{
+			"seq": 15,
+			"stem": "Wolfgang Philipp Kilian - Portrait of Georg Glacianus copperplate engraving pre-1732 43 MP (Polona G.30544-WAF.186)",
+			"description_en": "Baroque copperplate portrait engraving of German physician Georg Glacianus (1549–1607), engraved by Wolfgang Philipp Kilian (1654–1732) before 1732. National Library of Poland (G.30544/WAF.186), 43.0 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"18th-century portrait engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1732"
+		},
+		{
+			"seq": 20,
+			"stem": "Ludwig Angerer - Portrait of Zygmunt Dembowski carte-de-visite Vienna ca 1865 (Polona F.15118)",
+			"description_en": "Albumen carte-de-visite portrait of Polish politician Zygmunt Dembowski (1823–1896), photographed in Vienna by Ludwig Angerer (1827–1879) around 1865 (L. Angerer Wien studio imprint on verso). National Library of Poland (F.15118), 3.9 MP full-resolution scan.",
+			"categories": [
+				"Ludwig Angerer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Early framed portrait of Antoni Potocki Warsaw 1845-1850 (Polona F.86076)",
+			"description_en": "Early framed portrait photograph of Antoni Potocki, created in Warsaw by pioneering Polish photographer Karol Beyer (1818–1877) between 1845 and 1850. National Library of Poland (F.86076), 4.4 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1840s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1845–1850"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Early framed portrait of Izabela Potocka Warsaw 1845-1850 (Polona F.86077)",
+			"description_en": "Early framed portrait photograph of Izabela Potocka, created in Warsaw by pioneering Polish photographer Karol Beyer (1818–1877) between 1845 and 1850. National Library of Poland (F.86077), 4.9 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1840s portrait photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1845–1850"
+		},
+		{
+			"seq": 24,
+			"stem": "Teodor Szajnok - Portrait of Włodzimierz Borkowski carte-de-visite Lviv ca 1860 (Polona F.15068)",
+			"description_en": "Albumen carte-de-visite portrait of Włodzimierz Borkowski, photographed in Lviv by Teodor Szajnok (1833–1894) around 1860 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.15068), 4.0 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Teodor Szajnok - Portrait of January Uprising colonel Józef Miniewski Lviv 1863 (Polona F.6812)",
+			"description_en": "Albumen carte-de-visite portrait of January Uprising officer Józef Miniewski (1841–1926), photographed in Lviv by Teodor Szajnok (1833–1894) in 1863 (Teodor Szajnok Lwów studio imprint on verso). National Library of Poland (F.6812), 4.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"Józef Miniewski",
+				"1863 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanisław Moniuszko - Wiosna Błyszczą krople rosy Vilnius Zawadzki ca 1880 score (Polona Mus.III.89.032)",
+			"description_en": "Sheet music score of Stanisław Moniuszko's (1819–1872) song Wiosna (\"Błyszczą krople rosy\", lyrics by Stefan Witwicki), published in Vilnius by Józef Zawadzki around 1880. National Library of Poland (Mus.III.89.032), 21.8 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Johann Strauss II - Die Fledermaus 2. Potpourri arr. Friedrich Burgmüller Offenbach ca 1870 title page (Polona Mus.III.85.762)",
+			"description_en": "Title page of 2. Potpourri aus Motiven der Operette \"Die Fledermaus\" by Johann Strauss II (1825–1899), arranged for piano by Friedrich Burgmüller (1806–1874) and published in Offenbach am Main by Johann André around 1870. National Library of Poland (Mus.III.85.762), 30.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Die Fledermaus"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Johann Strauss II - Heski Holki Polka Op. 80 Vienna Mechetti 1850 title page (Polona Mus.III.126.918 Cim.)",
+			"description_en": "Title page of the first edition of Johann Strauss II's (1825–1899) Heski Holki Polka for piano, Op. 80, published in Vienna by Pietro Mechetti qm Carlo in 1850. National Library of Poland (Mus.III.126.918 Cim.), 23.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1850s music"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 30,
+			"stem": "Josef Strauss - Frauenherz Polka-Mazur Op. 166 Warsaw Kaufmann 1871-1872 title page (Polona Mus.III.162.233 Cim.)",
+			"description_en": "Title page of Josef Strauss's (1827–1870) Frauenherz Polka-Mazur, Op. 166, published in Warsaw by Joseph Kaufmann in 1871–1872. National Library of Poland (Mus.III.162.233 Cim.), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Josef Strauss",
+				"1870s music"
+			],
+			"date_override": "1871–1872"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Strauss I - Gabrielen-Walzer Op. 68 Vienna Haslinger 1833 title page (Polona Mus.III.96.648)",
+			"description_en": "Title page of Johann Strauss I's (1804–1849) Gabrielen-Walzer for piano, Op. 68, published in Vienna by Tobias Haslinger in 1833. National Library of Poland (Mus.III.96.648), 25.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1830s music"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 32,
+			"stem": "Johann Strauss II - Erinnerung an Covent-Garden Walzer Op. 329 Vienna Spina 1869 title page (Polona Mus.III.96.957)",
+			"description_en": "Title page of Johann Strauss II's (1825–1899) waltz Erinnerung an Covent-Garden, Op. 329, published in Vienna by C. A. Spina in 1869. National Library of Poland (Mus.III.96.957), 20.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1860s music"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 33,
+			"stem": "Felix Mendelssohn-Bartholdy - Praeludium et Fuga in E minor Mainz Schott ca 1850 title page (Polona Mus.III.86.307)",
+			"description_en": "Title page of Felix Mendelssohn-Bartholdy's (1809–1847) Praeludium et Fuga in E minor for piano, published in Mainz by Les Fils de B. Schott around 1850. National Library of Poland (Mus.III.86.307), 28.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Felix Mendelssohn",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		}
+	]
+}
