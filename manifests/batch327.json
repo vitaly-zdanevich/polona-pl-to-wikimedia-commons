@@ -1,0 +1,252 @@
+{
+	"batch": 327,
+	"description": "Polona Batch 327 (100 MP 1481 illuminated Biblia cum glossa ordinaria, 1561 Krakow Biblia Leopolity first complete Polish Catholic Bible, 1651/1663 disputations & 1673 Martin Hanke, 1793 Sotzmann Prussian atlas, 87 MP 1749 polychrome Rastrelli Tsarskoye Selo iron gate, 66 MP Gmelin Tivoli, Ridinger & Smokowski Stefan Czarniecki, three Chodowiecki etchings, 1837 Meyer dedicated to Chopin / 1842 first-year Donizetti Linda di Chamounix / Dohler / Beethoven / Hunten / Popp scores)",
+	"creator_death_years": {
+		"Hanke, Martin (1633-1709) Autor": 1709,
+		"Sotzmann, Daniel Friedrich (1754-1840). Autor": 1840,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Smokowski, Wincenty (1797-1876) Rytownik": 1876,
+		"Gmelin, Wilhelm Friedrich (1760-1820). Rytownik": 1820,
+		"Meyer, Leopold von (1816-1883)": 1883,
+		"Döhler, Theodor (1814-1856)": 1856,
+		"Donizetti, Gaetano (1797-1848) Kompozytor": 1848,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Hünten, Franz (1793-1878). Kompozytor": 1878,
+		"Popp, Wilhelm (1828-1903)": 1903
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Biblia cum glossa ordinaria illuminated incunabulum folio Strasbourg Adolf Rusch 1481 100 MP (Polona BJ St. Dr. Inc. 999)",
+			"description_en": "Monumental illuminated incunabulum folio with hand-painted red initial from Part 1 of Biblia Latina cum glossa ordinaria (attributed to Walahfrid Strabo and Anselm of Laon), printed in Strasbourg by Adolf Rusch for Anton Koberger in 1481. Jagiellonian Library (BJ St. Dr. Inc. 999), 100.1 MP full-resolution scan.",
+			"categories": [
+				"1481 books",
+				"Latin Bibles",
+				"Glossa ordinaria",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1481",
+			"author_override": "Printed by Adolf Rusch for Anton Koberger (Strasbourg, 1481)"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Balthasar Charisius and Daniel Beck - Disputatio juridica de appellationibus title page Frankfurt an der Oder 1651 (Polona SD XVII.3.6991 adl.)",
+			"description_en": "1651 Frankfurt (Oder) academic legal disputation title page (Disputatio juridica de appellationibus) presided over by Johann Balthasar Charisius (1615–1675) with respondent Daniel Beck, printed by Nikolaus Koch. National Library of Poland (SD XVII.3.6991 adl.), 10.2 MP scan.",
+			"categories": [
+				"1651 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1651",
+			"author_override": "Praeses Johann Balthasar Charisius (1615–1675), respondent Daniel Beck (Frankfurt an der Oder, 1651)"
+		},
+		{
+			"seq": 4,
+			"stem": "Daniel Schultze and Andreas von Sparfeld - Disputatio politica de servitute title page Stettin 1663 (Polona SD XVII.3.31925 adl.)",
+			"description_en": "1663 Stettin (Szczecin) academic political disputation title page (Disputatio politica de servitute) presided over by Daniel Schultze (1625–1681) with respondent Andreas von Sparfeld, printed by Johann Valentin Rhete. National Library of Poland (SD XVII.3.31925 adl.), 10.7 MP scan.",
+			"categories": [
+				"1663 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1663",
+			"author_override": "Praeses Daniel Schultze (1625–1681), respondent Andreas von Sparfeld (Stettin, 1663)"
+		},
+		{
+			"seq": 5,
+			"stem": "Martin Hanke - Orationes parentales nuptiales aliae title page Leipzig 1673 (Polona SD S.1.352)",
+			"description_en": "1673 Leipzig title page of Silesian historian and rector Martin Hanke's (1633–1709) Martini Hankii Orationes, parentales, nuptiales, aliae, published by Lorenz Sigmund Körner. National Library of Poland (SD S.1.352), 4.7 MP scan.",
+			"categories": [
+				"1673 books",
+				"Latin-language books",
+				"Martin Hanke (historian)",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1673"
+		},
+		{
+			"seq": 6,
+			"stem": "Biblia Leopolity first complete Polish Catholic Bible woodcut title page Krakow Szarfenberger 1561 21 MP (Polona SD XVI.F.224)",
+			"description_en": "Renaissance woodcut-bordered title page of Biblia Leopolity (Biblia to iest kxięgi Stharego y Nowego Zakonu na polski ięzyk), the first complete printed Catholic Bible in Polish, edited by Jan Leopolita (1523–1572) and printed in Kraków by Mikołaj and Stanisław Szarfenberger in 1561. National Library of Poland (SD XVI.F.224), 20.5 MP full-resolution scan.",
+			"categories": [
+				"1561 books",
+				"Polish Bibles",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1561",
+			"author_override": "Edited by Jan Leopolita (1523–1572), printed by Mikołaj and Stanisław Szarfenberger (Kraków, 1561)"
+		},
+		{
+			"seq": 10,
+			"stem": "Daniel Friedrich Sotzmann - Atlas von den Koniglich-Preussischen Staaten engraved title page Hamburg 1793 (Polona ZZK 0.1 832)",
+			"description_en": "1793 engraved cartographic atlas title page of Daniel Friedrich Sotzmann's (1754–1840) Atlas von den Königlich-Preussischen Staaten in XX Blättern, engraved by E. Gürsch and published in Hamburg by Carl Ernst Bohn. National Library of Poland (ZZK 0.1 832), 33.7 MP scan.",
+			"categories": [
+				"1793 maps",
+				"Daniel Friedrich Sotzmann",
+				"Title pages"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Elias Ridinger - Moralizing animal fable engraving Wer auf das spiel erpicht Augsburg pre-1767 (Polona G.9403 Sz.1)",
+			"description_en": "18th-century copperplate moralizing animal fable engraving by Johann Elias Ridinger (1698–1767) with German and Latin verse motto (\"Wer auf das Spiel erpicht...\"), Augsburg, before 1767. National Library of Poland (G.9403/Sz.1), 5.1 MP scan.",
+			"categories": [
+				"Johann Elias Ridinger"
+			],
+			"date_override": "pre-1767"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Wedding of the Duke of York Vermahlung des Herzogs von Jork etching 1792 (Polona G.1373 Sz.7)",
+			"description_en": "1792 historical etching by Daniel Chodowiecki (1726–1801) from Begebenheiten aus der neueren Zeitgeschichte (plate 1, Vermählung des Herzogs von York / Mariage du Duc d'York), published in Göttingen by Johann Christian Dieterich. National Library of Poland (G.1373/Sz.7).",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1792 prints"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Die neue Franzosische Constitution French Revolution etching Gottingen 1791 (Polona G.986)",
+			"description_en": "1791 historical etching Die neue Französische Constitution by Daniel Chodowiecki (1726–1801), published in Göttingen by Johann Christian Dieterich, depicting the adoption of the French Constitution of 1791. National Library of Poland (G.986), 6.0 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"French Revolution in art",
+				"1791 prints"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Anecdoten aus dem Leben Friedrichs II Anecd. XII etching 1788 (Polona G.1080 Sz.)",
+			"description_en": "1788 historical etching by Daniel Chodowiecki (1726–1801) from Anecdoten aus dem Leben Friedrichs II (Anecd. XII: \"Nun Mutter, seyd ihr immer noch so böse?\"). National Library of Poland (G.1080/Sz.), 27.4 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Frederick II of Prussia",
+				"1788 prints"
+			],
+			"date_override": "1788"
+		},
+		{
+			"seq": 18,
+			"stem": "Francesco Bartolomeo Rastrelli - Polychrome iron fence gate design with Empress Elizabeth monogram for Tsarskoye Selo 1749 87 MP (Polona R.5306 WAF.88)",
+			"description_en": "1749 polychrome Rococo architectural design drawing by Francesco Bartolomeo Rastrelli (ca. 1700–1771) for an openwork iron fence gate crowned with the gilded monogram of Empress Elizabeth Petrovna for the palace at Tsarskoye Selo. National Library of Poland (R.5306/WAF.88), 86.9 MP full-resolution scan.",
+			"categories": [
+				"Tsarskoe Selo",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1749"
+		},
+		{
+			"seq": 19,
+			"stem": "Wincenty Smokowski - Portrait of Hetman Stefan Czarniecki print 1852 (Polona G.63545 I)",
+			"description_en": "1852 historical portrait print of Polish military commander Hetman Stefan Czarniecki (1599–1665) by Wincenty Smokowski (1797–1876). National Library of Poland (G.63545/I), 17.7 MP scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"Stefan Czarniecki",
+				"1852 prints"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 20,
+			"stem": "Wilhelm Friedrich Gmelin - Tempio della Tosse and Villa d Este in Tivoli landscape engraving pre-1800 66 MP (Polona G.14239 II)",
+			"description_en": "Large-format Italian landscape copperplate engraving (before 1800) by German-Roman master Wilhelm Friedrich Gmelin (1760–1820), depicting the ancient Tempio della Tosse and Villa d'Este in Tivoli. National Library of Poland (G.14239/II), 65.9 MP full-resolution scan.",
+			"categories": [
+				"Wilhelm Friedrich Gmelin",
+				"Tivoli in art",
+				"18th-century engravings"
+			],
+			"date_override": "pre-1800"
+		},
+		{
+			"seq": 28,
+			"stem": "Leopold von Meyer - Fantaisie sur un air de Bellini dedicated to Frederic Chopin Troupenas title page Paris 1837 (Polona Mus.III.111.065 Cim.)",
+			"description_en": "1837 Paris title page of Austrian pianist Leopold von Meyer's (1816–1883) Fantaisie pour le piano sur un air de Bellini, dedicated to Frédéric Chopin (\"dédiée à F. Chopin\"), published by E. Troupenas & Cie. National Library of Poland (Mus.III.111.065 Cim.), 30.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 29,
+			"stem": "Theodor Dohler - Fantaisie sur La favorita de Donizetti Op. 51 Schlesinger title page Berlin 1839-1841 (Polona Mus.III.97.001)",
+			"description_en": "1839–1841 Berlin title page of pianist-composer Theodor Döhler's (1814–1856) Fantaisie sur des thèmes de l'opéra La favorita de Donizetti, Op. 51, published by Ad. Mt. Schlesinger. National Library of Poland (Mus.III.97.001), 25.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Theodor Döhler",
+				"1840s music"
+			],
+			"date_override": "1839-1841"
+		},
+		{
+			"seq": 30,
+			"stem": "Gaetano Donizetti - Linda di Chamounix No. 2 Recit und Ballata first-year Diabelli title page Vienna 1842 (Polona Mus.III.97.019)",
+			"description_en": "1842 Vienna first-year vocal score title page of Gaetano Donizetti's (1797–1848) opera Linda di Chamounix (No. 2, Recit. und Ballàta, translated and arranged by Heinrich Proch), published by A. Diabelli u. Comp. National Library of Poland (Mus.III.97.019), 23.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1840s music"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 31,
+			"stem": "Ludwig van Beethoven ed. Franz Liszt - Piano Trio Op. 1 No. 1 Holle title page Wolfenbuttel ca 1860 (Polona Mus.III.146.201)",
+			"description_en": "Ornamental series title page (ca. 1860) of Ludwig van Beethoven's (1770–1827) Sämmtliche Trios edited by Franz Liszt (Heft 1, Opus 1 No. 1 E-flat major), published in Wolfenbüttel by L. Holle. National Library of Poland (Mus.III.146.201), 23.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Franz Hunten - 2 Rondeaux sur des Motifs de Rossini Op. 42 Schott title page Mainz ca 1850 (Polona Mus.III.87.708)",
+			"description_en": "Ca. 1850 Mainz title page of German composer Franz Hünten's (1793–1878) 2 Rondeaux sur des motifs de Rossini pour le piano, Op. 42, published by Les fils de B. Schott. National Library of Poland (Mus.III.87.708), 12.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Hünten",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Wilhelm Popp - La moisson d or fantasies on Donizetti operas Cranz title page Hamburg 1860-1867 (Polona Mus.III.79.343 9)",
+			"description_en": "1860–1867 Hamburg title page of German flutist-composer Wilhelm Popp's (1828–1903) La moisson d'or: petites fantaisies instructives on opera themes of Gaetano Donizetti, published by A. Cranz. National Library of Poland (Mus.III.79.343/9), 22.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1860s music"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 34,
+			"stem": "Ludwig van Beethoven ed. Franz Liszt - Piano Sonata Op. 26 Holle title page Wolfenbuttel ca 1860 (Polona Mus.III.146.405)",
+			"description_en": "Ornamental series title page (ca. 1860) of Ludwig van Beethoven's (1770–1827) Sonaten für das Pianoforte solo edited by Franz Liszt (Heft 12, Grosse Sonate As-dur Op. 26), published in Wolfenbüttel by L. Holle. National Library of Poland (Mus.III.146.405), 23.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
