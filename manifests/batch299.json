@@ -1,0 +1,353 @@
+{
+	"batch": 299,
+	"description": "Polona Batch 299 (1487 Padua Bagellardo pediatrics & 1495 Leipzig Kachelofen incunables, 113 MP 1705 Battle of Warsaw, 73 MP Krakau, 1635 Callot, Fajans/Szubert, 1805 Beethoven Op. 65 & 1855 Chopin Op. 69)",
+	"creator_death_years": {
+		"Bagellardo, Paolo ( -1494)": 1494,
+		"Januszowski, Jan (1550-1613)": 1613,
+		"Pociej, Hipacy (1541-1613)": 1613,
+		"Karp, Andrzej (?-1678). Autor": 1678,
+		"Fils, August Wilhelm von (1799-1878) Autor Rysunki": 1878,
+		"Fils, August Wilhelm von (1799-1878). Autor Rysunki": 1878,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Fajans, Maksymilian (1827-1890). Fotografie": 1890,
+		"Szubert, Awit (1837-1919). Fotografie": 1919,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Beethoven, Ludwig van (1770-1827) Kompozytor": 1827,
+		"Bach, Johann Sebastian (1685-1750). Kompozytor": 1750,
+		"Beethoven, Ludwig van (1770-1827). Kompozytor": 1827
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Privilegia et indulgentiae Fratrum Minorum Leipzig Konrad Kachelofen 1495 woodcut incunable title page 30 MP (Polona BJ St. Dr. Inc. 80)",
+			"description_en": "Fifteenth-century incunable woodcut title page of Privilegia et indulgentiae Fratrum Minorum Ordinis S. Francisci depicting Saint Francis of Assisi receiving the stigmata, printed in Leipzig by Konrad Kachelofen in 1495. Jagiellonian Library (BJ St. Dr. Inc. 80), 29.7 MP full-resolution scan.",
+			"categories": [
+				"1495 books",
+				"Latin-language books",
+				"Francis of Assisi",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1495",
+			"author_override": "Printed by Konrad Kachelofen (Leipzig, 1495)"
+		},
+		{
+			"seq": 2,
+			"stem": "Libellus auro praestantior de animae praeparatione Hagenau Thomas Anshelm 1520 woodcut title page (Polona SD XVI.Qu.3536 adl.)",
+			"description_en": "Renaissance woodcut-bordered title page of Libellus auro praestantior de animae praeparatione in extremo laborantis, printed in Hagenau by Thomas Anshelm (d. 1523) and edited by Johann Setzer (d. 1532) in September 1520. National Library of Poland (SD XVI.Qu.3536 adl.), 9.7 MP full-resolution scan.",
+			"categories": [
+				"1520 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1520-09",
+			"author_override": "Printed by Thomas Anshelm (d. 1523), edited by Johann Setzer (d. 1532)"
+		},
+		{
+			"seq": 3,
+			"stem": "Paolo Bagellardo - De infantium aegritudinibus et remediis Padua 1487 incunable first page 22 MP (Polona BJ St. Dr. Inc. 23)",
+			"description_en": "First text page with woodcut floral initial of Italian physician Paolo Bagellardo's (d. 1494) De infantium aegritudinibus et remediis, the first printed treatise on pediatrics in history, printed in Padua by Matthaeus Cerdonis on 10 November 1487. Jagiellonian Library (BJ St. Dr. Inc. 23), 22.2 MP full-resolution scan.",
+			"categories": [
+				"1487 books",
+				"Latin-language books",
+				"Pediatrics",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1487-11-10"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan Januszowski - Statuta prawa y constitucie koronne Kraków Drukarnia Łazarzowa 1600 page (Polona SD XVI.F.504)",
+			"description_en": "Ornamental opening page (\"Przywiley Pierwszy Ludwika Króla w Koszycach\") from Polish jurist and royal printer Jan Januszowski's (1550–1613) Statuta prawa y constitucie koronne łacińskie y polskie, printed in Kraków at the Drukarnia Łazarzowa on 24 July 1600. National Library of Poland (SD XVI.F.504), 18.2 MP full-resolution scan.",
+			"categories": [
+				"1600 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1600-07-24"
+		},
+		{
+			"seq": 5,
+			"stem": "Statuta Sigismundi Primi Poloniae Regis Kraków Hieronim Wietor April 1524 red-and-black title page (Polona SD XVI.F.1016)",
+			"description_en": "Red-and-black Renaissance title page of Statuta serenissimi domini Sigismundi Primi Poloniae Regis in conventibus generalibus edita et promulgata, printed in Kraków by Hieronim Wietor (ca. 1480–1546/1547) in April 1524. National Library of Poland (SD XVI.F.1016), 14.5 MP full-resolution scan.",
+			"categories": [
+				"1524 books",
+				"Latin-language books",
+				"Sigismund I of Poland",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1524-04",
+			"author_override": "Sigismund I the Old, printed by Hieronim Wietor (Kraków, April 1524)"
+		},
+		{
+			"seq": 6,
+			"stem": "Hipacy Pociej - O przywileiach nadanych od najjaśniejszych Królów Polskich Vilnius 1605 title page (Polona SD XVII.3.4619)",
+			"description_en": "Typographic-bordered title page of O przywileiach nadanych od naiaśnieyszych Królów Polskich by Uniate Metropolitan of Kyiv Hipacy Pociej (Ipatii Potii, 1541–1613), defending the Union of Brest, printed in Vilnius in 1605. National Library of Poland (SD XVII.3.4619), 9.4 MP full-resolution scan.",
+			"categories": [
+				"1605 books",
+				"Polish-language books",
+				"Union of Brest",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1605"
+		},
+		{
+			"seq": 7,
+			"stem": "Andrzej Karp - Dyamenty na ozdobę kościoła Jadwigi ś. Kraków Schedel Press 1675 title page (Polona SD XVII.3.15514)",
+			"description_en": "Baroque title page of Dyamenty na ozdobę kościoła Jadwigi ś. księżnej polskiej na Stradomiu przy Krakowie (consecration sermon for St. Hedwig's Church in Stradom, Kraków) by Cistercian preacher Andrzej Karp (d. 1678), printed in Kraków by the heirs of Krzysztof Schedel in 1675. National Library of Poland (SD XVII.3.15514), 6.8 MP full-resolution scan.",
+			"categories": [
+				"1675 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 8,
+			"stem": "Firmin-Didot - La France à la paix d'Aix-la-Chapelle en 1668 Paris 1843 (Polona 35-VIII)",
+			"description_en": "Hand-outlined historical map La France à la paix d'Aix-la-Chapelle en 1668, published in Paris by Firmin-Didot frères in 1843. Hieronim Łopaciński Public Library in Lublin (35/VIII), 2.8 MP full-resolution scan.",
+			"categories": [
+				"1843 maps",
+				"Old maps of France"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1843",
+			"author_override": "Firmin-Didot frères (Paris, 1843)"
+		},
+		{
+			"seq": 9,
+			"stem": "August Wilhelm von Fils and Reymann - Krakau Kraków topographic sheet Glogau 1831 73 MP (Polona ZZK S-8 818 A)",
+			"description_en": "Detailed Reymann topographic map sheet Krakau (Free City of Kraków and surrounding Vistula valley) drawn by August Wilhelm von Fils (1799–1878) and Gottlob Daniel Reymann (1759–1837), engraved by Selmar Siebert (1808–1885) and Heinrich Brose (1805–1868), published in Glogau by Carl Flemming in 1831. National Library of Poland (ZZK S-8 818 A), 73.3 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Kraków"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 10,
+			"stem": "Firmin-Didot - Royes des Franks à la mort de Clovis en 511 Paris 1840 (Polona 26-VIII)",
+			"description_en": "Hand-outlined historical map Royes des Franks à la mort de Clovis en 511 avec les conquêtes de Thierry, published in Paris by Firmin-Didot frères in 1840. Hieronim Łopaciński Public Library in Lublin (26/VIII), 3.1 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of France"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840",
+			"author_override": "Firmin-Didot frères (Paris, 1840)"
+		},
+		{
+			"seq": 11,
+			"stem": "Firmin-Didot - La France en 741 après la mort de Charles Martel Paris 1840 (Polona 29-VIII)",
+			"description_en": "Hand-outlined historical map La France en 741 après la mort de Charles Martel, published in Paris by Firmin-Didot frères in 1840. Hieronim Łopaciński Public Library in Lublin (29/VIII), 3.1 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of France"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840",
+			"author_override": "Firmin-Didot frères (Paris, 1840)"
+		},
+		{
+			"seq": 12,
+			"stem": "August Wilhelm von Fils and Reymann - Bromberg Bydgoszcz topographic sheet ca 1836 70 MP (Polona ZZK S-30 805 A)",
+			"description_en": "Detailed Reymann topographic map sheet Bromberg (Bydgoszcz and Vistula-Brda confluence) drawn by August Wilhelm von Fils (1799–1878) and Gottlob Daniel Reymann (1759–1837), engraved by Ernst Reyher, around 1836. National Library of Poland (ZZK S-30 805 A), 69.7 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of Bydgoszcz"
+			],
+			"date_override": "ca. 1836"
+		},
+		{
+			"seq": 13,
+			"stem": "Battle of Warsaw 1705 - Delineation von der Action zwischen Schweden und Sachsen Frankfurt Merians Erben 1718 113 MP (Polona ZZK 1 229)",
+			"description_en": "Great Northern War copperplate battle engraving Delineation von der Action, welche zwischen denen Schweden und Saxen, nebst denen Pohlen, vorgegangen bey Warschau depicting the Battle of Warsaw (31 July 1705), engraved by C. Albrecht and published in Frankfurt am Main by Merians Erben in 1718. National Library of Poland (ZZK 1 229), 112.8 MP full-resolution scan.",
+			"categories": [
+				"1718 maps",
+				"Battle of Warsaw (1705)",
+				"Old maps of Warsaw"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1718",
+			"author_override": "Engraved by C. Albrecht, published by Merians Erben (Frankfurt am Main, 1718)"
+		},
+		{
+			"seq": 14,
+			"stem": "August Wilhelm von Fils and Reymann - Kreutzburg Kluczbork topographic sheet 1832-1843 72 MP (Polona ZZK S-8 813 A)",
+			"description_en": "Detailed Reymann topographic map sheet Kreutzburg (Kluczbork, Upper Silesia) drawn by August Wilhelm von Fils (1799–1878) and Gottlob Daniel Reymann (1759–1837), engraved by Wilhelm Jättnig (1806–1842), 1832–1843. National Library of Poland (ZZK S-8 813 A), 71.8 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Silesia",
+				"Kluczbork"
+			],
+			"date_override": "1832–1843"
+		},
+		{
+			"seq": 15,
+			"stem": "Gottlob Daniel Reymann and Fils - Grossenhayn Großenhain topographic sheet 1835 65 MP (Polona ZZK S-8 795 A)",
+			"description_en": "Detailed Reymann topographic map sheet Grossenhayn (Großenhain, Saxony) drawn by Gottlob Daniel Reymann (1759–1837), August Wilhelm von Fils (1799–1878), and H. von Poyda, engraved by Wilhelm Voss in 1835. National Library of Poland (ZZK S-8 795 A), 65.3 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Saxony",
+				"Großenhain"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Gottlob Daniel Reymann (1759–1837), August Wilhelm von Fils (1799–1878), and H. von Poyda, engraved by Wilhelm Voss (1835)"
+		},
+		{
+			"seq": 22,
+			"stem": "Jacques Callot - La conversion de saint Paul etching Paris Israel Henriet 1635 29 MP (Polona G.2742-Sz.)",
+			"description_en": "Baroque etching La conversion de saint Paul (Conversion of Saint Paul) by French printmaker Jacques Callot (1592–1635), published in Paris by Israël Henriet (ca. 1590–1661) in 1635. National Library of Poland (G.2742/Sz.), 29.1 MP full-resolution scan.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"Conversion of Saint Paul"
+			],
+			"use_artwork_template": true,
+			"date_override": "1635"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Portrait of an unidentified woman with flowers Warsaw ca 1880 (Polona F.119371-W)",
+			"description_en": "Albumen carte-de-visite portrait of an unidentified young woman seated beside flowers, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1880 (Jan Mieczkowski w Warszawie studio imprint on recto and Paris 1878 gold-medal imprint on verso). National Library of Poland (F.119371/W), 4.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Profile portrait of Helena Modrzejewska Warsaw ca 1870 (Polona F.405)",
+			"description_en": "Albumen carte-de-visite oval profile portrait of Polish actress Helena Modrzejewska (Modjeska, 1840–1909), photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1870 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.405), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Maksymilian Fajans - Portrait of an unidentified man with sideburns Warsaw 1865 (Polona F.3007-W)",
+			"description_en": "Albumen carte-de-visite portrait of an unidentified gentleman with sideburns, photographed in Warsaw by Maksymilian Fajans (1827–1890) in 1865 (Zakład Artystyczno-Litograficzny i Fotograficzny Maksymiliana Fajansa w Warszawie studio imprint on recto and verso). National Library of Poland (F.3007/W), 13.2 MP full-resolution scan.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1865 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Maksymilian Fajans - Cabinet portrait of an unidentified woman Warsaw 1868-1881 26 MP (Polona F.30018-G)",
+			"description_en": "Albumen cabinet-card portrait of an unidentified woman wearing a bow collar, photographed in Warsaw by Maksymilian Fajans (1827–1890) in 1868–1881 (Cabinet-Portrait M. Fajans Varsovie studio imprint printed on recto). National Library of Poland (F.30018/G), 26.2 MP full-resolution scan.",
+			"categories": [
+				"Maksymilian Fajans",
+				"1870s portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1868–1881"
+		},
+		{
+			"seq": 29,
+			"stem": "Awit Szubert - Portrait of Leon Jan Rosenbusch Kraków 1885 29 MP (Polona F.35972-W)",
+			"description_en": "Albumen cabinet-card vignette portrait of Leon Jan Rosenbusch, photographed in Kraków by Awit Szubert (1837–1919) in 1885 (A. Szubert w Krakowie Ulica Krupnicza Nr 7 studio imprint on recto and verso). National Library of Poland (F.35972/W), 28.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1885 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 30,
+			"stem": "Awit Szubert - Portrait of Jan Grudziński Kraków 1885 (Polona F.41419-W)",
+			"description_en": "Albumen cabinet-card vignette portrait of Jan Grudziński, photographed in Kraków by Awit Szubert (1837–1919) in 1885 (A. Szubert w Krakowie Ulica Krupnicza Nr 7 studio imprint on recto and verso). National Library of Poland (F.41419/W), 16.9 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1885 portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 31,
+			"stem": "Frédéric Chopin ed. Julian Fontana - Deux Valses Op. 69 Berlin Schlesinger 1855 first-edition title page (Polona Mus.III.112.551 Cim.)",
+			"description_en": "First posthumous edition (1855) title page of Frédéric Chopin's (1810–1849) Deux Valses, Op. 69 Nos. 1 and 2, prepared for publication by Julian Fontana (1810–1869) and published in Berlin by A. M. Schlesinger in 1855. National Library of Poland (Mus.III.112.551 Cim.), 24.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 33,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - Nocturne Op. 37 No. 1 Leipzig Fr. Kistner ca 1880 score (Polona BJ Muz. 10752 III 2-11)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Nocturne in G minor, Op. 37 No. 1, edited by Karol Mikuli (1819–1897) and published in Leipzig by Fr. Kistner around 1880. Jagiellonian Library (BJ Muz. 10752 III 2/11), 13.0 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Frédéric Chopin - Valse brillante Op. 34 No. 2 Warsaw Gebethner and Wolff ca 1870 title page 26 MP (Polona Mus.III.146.675)",
+			"description_en": "Polish illustrated series title page (Utwory Fr. Chopina — Walce) for Frédéric Chopin's (1810–1849) Valse brillante, Op. 34 No. 2, published in Warsaw by Gebethner & Wolff around 1870. National Library of Poland (Mus.III.146.675), 26.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Ludwig van Beethoven - Deux Sonates Op. 14 No. 2 Offenbach Johann André ca 1870 green title page (Polona Mus.III.96.142)",
+			"description_en": "Green ornamental lithographed title page of Ludwig van Beethoven's (1770–1827) Deux Sonates pour le pianoforte, Op. 14 No. 2 in G major, published in Offenbach am Main by Johann André around 1870. National Library of Poland (Mus.III.96.142), 23.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Johann Sebastian Bach ed. Friedrich Chrysander - 15 Inventionen und Sinfonien Wolfenbüttel Holle 1856 title page (Polona Mus.III.78.760-1-4 Cim.)",
+			"description_en": "Title page of Johann Sebastian Bach's (1685–1750) Sammlung der Clavier-Compositionen, Band 1 Heft 4: 15 Inventionen und Sinfonien, edited by musicologist Friedrich Chrysander (1826–1901) and published in Wolfenbüttel by L. Holle in 1856. National Library of Poland (Mus.III.78.760/1/4 Cim.), 24.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Sebastian Bach",
+				"1850s music"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 37,
+			"stem": "Ludwig van Beethoven - Scena ed Aria Ah perfido Op. 65 Leipzig C. F. Peters 1805 title page (Polona Mus.III.112.507 Cim.)",
+			"description_en": "Early 1805 engraved title page of Ludwig van Beethoven's (1770–1827) concert aria Scena ed Aria \"Ah! perfido, spergiuro\", Op. 65, published in Leipzig by C. F. Peters in 1805. National Library of Poland (Mus.III.112.507 Cim.), 20.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1800s music"
+			],
+			"date_override": "1805"
+		}
+	]
+}
