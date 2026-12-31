@@ -1,0 +1,254 @@
+{
+	"batch": 300,
+	"description": "Polona Batch 300 (1523 Wietor Erasmus, 1537 Prague Fabri, 1600 Januszowski Statuta, 101-118 MP Silesian/Prussian maps, 1861 Beyer Ksawery Szlenkier, 1841 first-edition Chopin Op. 44)",
+	"creator_death_years": {
+		"Erazm z Rotterdamu (1467-1536)": 1536,
+		"Januszowski, Jan (1550-1613)": 1613,
+		"Piegłowski, Rajmund (16..-16..)": 1700,
+		"Fabri, Johann (1478-1541)": 1541,
+		"Witzleben, Benno von (1808-1872)": 1872,
+		"Monin, Charles V. (18..-1880) Autor": 1880,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Erasmus of Rotterdam - Opus de conscribendis epistolis Kraków Hieronim Wietor 1523 woodcut title page (Polona BJ St. Dr. Cim. 92)",
+			"description_en": "Renaissance woodcut-bordered title page with Latin, Greek, and Hebrew motto of Desiderius Erasmus's (1467–1536) Opus de conscribendis epistolis, printed in Kraków by Hieronim Wietor in 1523. Jagiellonian Library (BJ St. Dr. Cim. 92), 11.6 MP full-resolution scan.",
+			"categories": [
+				"1523 books",
+				"Latin-language books",
+				"Erasmus",
+				"16th-century woodcuts",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1523"
+		},
+		{
+			"seq": 2,
+			"stem": "Jan Januszowski - Statuta prawa y constitucie koronne Book V judicial section Kraków 1600 (Polona SD XVI.F.585)",
+			"description_en": "Woodcut-initialed opening page of Book V (\"Księgi Piąte Sądowe\") from Polish jurist and royal printer Jan Januszowski's (1550–1613) Statuta prawa y constitucie koronne łacińskie y polskie, printed in Kraków at the Drukarnia Łazarzowa on 24 July 1600. National Library of Poland (SD XVI.F.585), 17.6 MP full-resolution scan.",
+			"categories": [
+				"1600 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1600-07-24"
+		},
+		{
+			"seq": 3,
+			"stem": "Rajmund Piegłowski - Pokoy y Niesmiertelnosc Prince Włodzimierz Czetwertyński funeral sermon Kraków 1675 title page (Polona BJ Cam. E. XIII. 25-15)",
+			"description_en": "Baroque title page of Pokoy y Niesmiertelnosc Iaśnie Oświeconego Włodzimierza Swatopełka Xiążęcia Czetwertyńskiego (funeral sermon delivered in the Łuck Dominican church by Carmelite preacher Rajmund Piegłowski), printed in Kraków by the heirs of Krzysztof Schedel in 1675. Jagiellonian Library (BJ Cam. E. XIII. 25 (15)), 21.8 MP full-resolution scan.",
+			"categories": [
+				"1675 books",
+				"Polish-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan Januszowski - Statuta prawa y constitucie koronne Kraków Drukarnia Łazarzowa 1600 red-and-black title page (Polona SD XVI.F.601)",
+			"description_en": "Red-and-black Renaissance main title page of Statuta prawa y constitucie koronne łacińskie y polskie z Statutów Łaskiego y Herborta compiled by Jan Januszowski (1550–1613), printed in Kraków at the Drukarnia Łazarzowa on 24 July 1600. National Library of Poland (SD XVI.F.601), 19.0 MP full-resolution scan.",
+			"categories": [
+				"1600 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1600-07-24"
+		},
+		{
+			"seq": 5,
+			"stem": "Johann Fabri - Sermo pro foelici victoria adversus infideles Prague Jan Had 1537 woodcut title page 26 MP (Polona BJ St. Dr. Cim. 6306)",
+			"description_en": "Renaissance woodcut-bordered title page of Sermo Ioannis Fabri Episcopi Viennensis pro foelici victoria adversus infideles by Bishop of Vienna Johann Fabri (1478–1541), printed in Prague by Jan Had in 1537. Jagiellonian Library (BJ St. Dr. Cim. 6306), 26.0 MP full-resolution scan.",
+			"categories": [
+				"1537 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1537"
+		},
+		{
+			"seq": 6,
+			"stem": "Gottlob Daniel Reymann - Lauenburg Lębork topographic sheet Glogau pre-1850 101 MP (Polona ZZK S-5 284 A)",
+			"description_en": "Hand-outlined Reymann topographic map sheet Lauenburg (Lębork, Pomerania) by Gottlob Daniel Reymann (1759–1837), engraved by Karl Jättnig (fl. ca. 1796–1835) and published in Glogau by Carl Flemming before 1850. National Library of Poland (ZZK S-5 284 A), 100.5 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Pomerania",
+				"Lębork"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "before 1850",
+			"author_override": "Gottlob Daniel Reymann (1759–1837), engraved by Karl Jättnig (fl. ca. 1796–1835)"
+		},
+		{
+			"seq": 7,
+			"stem": "Ernst Haupt and Reymann - Czenstochau Częstochowa topographic sheet 1834-1843 71 MP (Polona ZZK S-5 139 A)",
+			"description_en": "Detailed Reymann topographic map sheet Czenstochau (Częstochowa and surrounding Polish Jura) drawn by Ernst Haupt and Gottlob Daniel Reymann (1759–1837), engraved by Ernst Reyher, 1834–1843. National Library of Poland (ZZK S-5 139 A), 71.1 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Częstochowa"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1834–1843",
+			"author_override": "Ernst Haupt and Gottlob Daniel Reymann (1759–1837), engraved by Ernst Reyher"
+		},
+		{
+			"seq": 9,
+			"stem": "J. B. R. Wiesner - Neustaedter Kreis Prudnik County map Breslau Leuckart 1825-1835 118 MP (Polona ZZK 5 704)",
+			"description_en": "Hand-outlined copperplate administrative map Neustaedter Kreis (Prudnik County, Upper Silesia) drawn by J. B. R. Wiesner, printed by Johann David Grüson (1780–1848), and published in Breslau by F. E. C. Leuckart in 1825–1835. National Library of Poland (ZZK 5 704), 118.2 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of Silesia",
+				"Prudnik"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1825–1835",
+			"author_override": "J. B. R. Wiesner, published by F. E. C. Leuckart (Breslau, 1825–1835)"
+		},
+		{
+			"seq": 10,
+			"stem": "J. Blume - Regierungsbezirk Liegnitz Legnica Prussian administrative map Erfurt 1831 107 MP (Polona ZZK 445)",
+			"description_en": "Hand-outlined lithographed administrative map Charte vom Königlich Preussischen Regierungsbezirk Liegnitz nach seiner Eintheilung in 19 Kreise by J. Blume, published in Erfurt in 1831. National Library of Poland (ZZK 445), 106.5 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Silesia",
+				"Legnica"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1831",
+			"author_override": "J. Blume, published by Müllersche Buchhandlung (Erfurt, 1831)"
+		},
+		{
+			"seq": 11,
+			"stem": "Ferdinand August von Witzleben - Regierungsbezirk Magdeburg Prussian administrative map Erfurt 1831 105 MP (Polona ZZK 451)",
+			"description_en": "Hand-outlined lithographed administrative map Charte vom Königlich Preussischen Regierungsbezirk Magdeburg nach seiner Eintheilung in 14 Kreise (Province of Saxony), published in Erfurt by Müllersche Buchhandlung and printed at C. A. Eyraud's Kunstanstalt in Neuhaldensleben in 1831. National Library of Poland (ZZK 451), 104.7 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Saxony-Anhalt",
+				"Magdeburg"
+			],
+			"date_override": "1831",
+			"author_override": "Ferdinand August von Witzleben (1800–1859), published by Müllersche Buchhandlung (Erfurt, 1831)"
+		},
+		{
+			"seq": 12,
+			"stem": "Charles V. Monin - Empire romain historical map Paris Binet 1839 56 MP (Polona ZZK 3 586)",
+			"description_en": "Hand-outlined copperplate historical map Empire romain (Roman Empire and Mediterranean provinces) by French cartographer Charles V. Monin (d. 1880), published in Paris by Binet in 1839. National Library of Poland (ZZK 3 586), 55.7 MP full-resolution scan.",
+			"categories": [
+				"1839 maps",
+				"Maps of the Roman Empire"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 13,
+			"stem": "J. B. R. Wiesner - Kreuzburger Kreis Kluczbork County map Breslau Leuckart 1825-1835 101 MP (Polona ZZK 15 148)",
+			"description_en": "Hand-outlined copperplate administrative map Kreuzburger Kreis (Kluczbork County, Upper Silesia) drawn by J. B. R. Wiesner and published in Breslau by F. E. C. Leuckart in 1825–1835. National Library of Poland (ZZK 15 148), 101.2 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of Silesia",
+				"Kluczbork"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1825–1835",
+			"author_override": "J. B. R. Wiesner, published by F. E. C. Leuckart (Breslau, 1825–1835)"
+		},
+		{
+			"seq": 18,
+			"stem": "Karol Beyer - Portrait of Ludwik Górski and his wife Paulina Warsaw ca 1865 (Polona F.59578)",
+			"description_en": "Albumen carte-de-visite double portrait of Polish agrarian activist Ludwik Górski (1818–1908) and his wife Paulina née Krasińska, photographed in Warsaw by Karol Beyer (1818–1877) around 1865 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.59578), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 19,
+			"stem": "Karol Beyer - Portrait of Warsaw industrialist Ksawery Szlenkier with 1861 mourning armband Warsaw 1861 (Polona F.119177-W)",
+			"description_en": "Albumen carte-de-visite full-length portrait of Warsaw industrialist and 1861 City Delegation member Franciszek Ksawery Szlenkier (1815–1871) wearing a patriotic mourning armband, photographed in Warsaw by Karol Beyer (1818–1877) in 1861 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.119177/W), 3.9 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw Riots 1861",
+				"1861 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 22,
+			"stem": "Frédéric Chopin - Balladen für das Pianoforte Leipzig Breitkopf and Härtel 1862-1873 title page (Polona Mus.II.17.256)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) Balladen für das Pianoforte (Op. 23, 38, 47, 52), published in Leipzig by Breitkopf & Härtel in 1862–1873. National Library of Poland (Mus.II.17.256), 6.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "1862–1873"
+		},
+		{
+			"seq": 23,
+			"stem": "Frédéric Chopin - Nocturne III Op. 15 Leipzig Breitkopf and Härtel ca 1865 title page (Polona Mus.III.111.773)",
+			"description_en": "Bordered series title page (Notturnos für das Pianoforte) for Frédéric Chopin's (1810–1849) Nocturne III, Op. 15, published in Leipzig by Breitkopf & Härtel around 1865. National Library of Poland (Mus.III.111.773), 12.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Frédéric Chopin - Trois Nocturnes Op. 15 Warsaw Gebethner and Wolff ca 1865 illustrated title page (Polona Mus.III.113.852)",
+			"description_en": "Illustrated series title page (Oeuvres de Fr. Chopin — Nocturnes) for Frédéric Chopin's (1810–1849) Trois Nocturnes, Op. 15, published in Warsaw by Gebethner & Wolff around 1865. National Library of Poland (Mus.III.113.852), 13.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin - Piano Sonata No. 2 Op. 35 Leipzig Breitkopf and Härtel ca 1850 title page (Polona BJ Muz. 10402 III)",
+			"description_en": "Early engraved title page of Frédéric Chopin's (1810–1849) Sonate pour le piano, Op. 35 (Funeral March Sonata), published in Leipzig by Breitkopf & Härtel around 1850. Jagiellonian Library (BJ Muz. 10402 III), 14.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin arr. Ernst David Wagner - Chant polonais Życzenie Op. 74 No. 1 Warsaw Gebethner ca 1870 title page (Polona Mus.III.149.303)",
+			"description_en": "Ornamental series title page (Album du Pianiste) for Frédéric Chopin's (1810–1849) Chant polonais: Życzenie (Op. 74 No. 1), arranged for piano by Ernst David Wagner (1806–1883) and published in Warsaw by Gebethner & Wolff around 1870. National Library of Poland (Mus.III.149.303), 13.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Frédéric Chopin - Polonaise Op. 44 Vienna Pietro Mechetti 1841 first-edition title page (Polona Mus.III.117.808)",
+			"description_en": "First-edition (1841) ornamental engraved title page of Frédéric Chopin's (1810–1849) Polonaise in F-sharp minor, Op. 44 (dedicated to Princess Charles de Beauvau née de Komar), published in Vienna by Pietro Mechetti qm. Carlo in 1841. National Library of Poland (Mus.III.117.808), 13.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1840s music"
+			],
+			"date_override": "1841"
+		}
+	]
+}
