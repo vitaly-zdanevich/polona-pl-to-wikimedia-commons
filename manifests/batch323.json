@@ -1,0 +1,366 @@
+{
+	"batch": 323,
+	"description": "Polona Batch 323 (1485 Basel Amerbach, 1486/1497 Strasbourg, 1496 Koberger & 1501 Munich incunabula, 187 MP 1874 Kosinski geological map of Poland, 138 MP 1815 Staszic/Vogel Tatry panorama, 84 MP Polish Army battle order under Wladyslaw IV, 91 MP 1749 Rastrelli Tsarskoye Selo Grand Grotto, 1790 Chodowiecki William Tell, 78 MP Roberto Rive Palazzo Pitti, 56 MP Alinari Uffizi Hall of Self-Portraits, 40 MP Paolo Salviati St. Mark Basilica, Gounod/Beethoven/Rossini scores)",
+	"creator_death_years": {
+		"Wann, Paul (1423-1489)": 1489,
+		"La Palu, Pierre de (1278-1342) Autor": 1342,
+		"Wójcicka, Jadwiga (ok. 1850-1933). Autor": 1933,
+		"Kosiński, Wincenty (1834-1883). Autor": 1883,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Kilian, Georg Christoph (1709-1781)": 1781,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Rive, Roberto (?-1889)": 1889,
+		"Salviati, Paolo (1818-1894)": 1894,
+		"Mayer, Charles (1799-1862) Opracowanie": 1862,
+		"Kątski, Antoni (1817-1899). Kompozytor": 1899,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Truzzi, Luigi (1799-1864)": 1864,
+		"Wallace, William Vincent (1812-1865)": 1865,
+		"Leybach, Ignace Xavier Joseph (1817-1891) Kompozytor": 1891
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Paul Wann - Sermones de praeservatione hominis a peccato Quadragesimale title leaf Munich Hans Schobser ca 1500-1501 (Polona BJ St. Dr. Inc. 249)",
+			"description_en": "Gothic-type incunabulum title page of Bavarian theologian Paul Wann's (1423–1489) Quadragesimale (Sermones de praeservatione hominis a peccato), printed in Munich by Hans Schobser around 1500–1501. Jagiellonian Library (BJ St. Dr. Inc. 249), 23.5 MP scan.",
+			"categories": [
+				"1500s books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1500-1501"
+		},
+		{
+			"seq": 2,
+			"stem": "Pierre de La Palu - Sermones quadragesimales Thesauri novi incunabulum title leaf Nuremberg Anton Koberger 1496 (Polona SD Inc.F.1307a adl.)",
+			"description_en": "Incunabulum title page of Sermones quadragesimales Thesauri novi (traditionally attributed to Pierre de La Palu, 1278–1342), printed in Nuremberg by Anton Koberger in 1496. National Library of Poland (SD Inc.F.1307a adl.), 19.3 MP scan.",
+			"categories": [
+				"1496 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 3,
+			"stem": "Pierre de La Palu - Sermones Thesauri novi de tempore incunabulum title leaf Nuremberg Anton Koberger 1496 (Polona SD Inc.F.1307 adl.)",
+			"description_en": "Incunabulum title page with early monastic provenance inscription of Sermones Thesauri novi de tempore, printed in Nuremberg by Anton Koberger in 1496. National Library of Poland (SD Inc.F.1307 adl.), 19.4 MP scan.",
+			"categories": [
+				"1496 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 4,
+			"stem": "Pierre de La Palu - Sermones Thesauri novi de sanctis rubricated Tabula incunabulum leaf Strasbourg 1486 (Polona SD Inc.F.1272)",
+			"description_en": "Rubricated double-column gothic incunabulum Tabula alphabetica leaf from Sermones Thesauri novi de sanctis, printed in Strasbourg in 1486. National Library of Poland (SD Inc.F.1272), 16.8 MP scan.",
+			"categories": [
+				"1486 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1486"
+		},
+		{
+			"seq": 5,
+			"stem": "Pseudo-Petrus de Palude - Sermones Thesauri novi de sanctis rubricated incunabulum spread Basel Johann Amerbach 1485 61 MP (Polona Inc.74.III)",
+			"description_en": "Rubricated incunabulum double-page opening with hand-painted red initials of Sermones Thesauri novi de sanctis, printed in Basel by Johann Amerbach in 1485. Franciscan Library (Inc.74.III), 61.1 MP full-resolution scan.",
+			"categories": [
+				"1485 books",
+				"Latin-language books"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1485",
+			"author_override": "Pseudo-Petrus de Palude, printed by Johann Amerbach (Basel, 1485)"
+		},
+		{
+			"seq": 6,
+			"stem": "Pierre de La Palu - Sermones Thesauri novi de tempore rubricated incunabulum leaf Strasbourg Martin Flach 1497 (Polona SD Inc.F.1024)",
+			"description_en": "Rubricated gothic incunabulum Tabula leaf of Sermones Thesauri novi de tempore, printed in Strasbourg by Martin Flach in 1497. National Library of Poland (SD Inc.F.1024), 14.1 MP scan.",
+			"categories": [
+				"1497 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1497"
+		},
+		{
+			"seq": 7,
+			"stem": "Pierre de La Palu - Sermones Thesauri novi de sanctis rubricated incunabulum leaf Nuremberg Anton Koberger 1496 (Polona SD Inc.F.1786 adl.)",
+			"description_en": "Rubricated gothic incunabulum Tabula alphabetica leaf of Sermones Thesauri novi de sanctis, printed in Nuremberg by Anton Koberger in 1496. National Library of Poland (SD Inc.F.1786 adl.), 16.8 MP scan.",
+			"categories": [
+				"1496 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1496"
+		},
+		{
+			"seq": 9,
+			"stem": "Jozef Kosminski - Map of the Kingdom of Poland Karta Krolestwa Polskiego lithograph Warsaw 1837-1845 (Polona ZZK 3 507)",
+			"description_en": "Hand-colored lithographed map of Congress Poland (Karta Królestwa Polskiego), printed in Warsaw at the Lithography Press of Józef Kośmiński between 1837 and 1845. National Library of Poland (ZZK 3 507), 23.1 MP scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Congress Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1837-1845",
+			"author_override": "Józef Kośmiński Lithography Press (Warsaw, 1837–1845)"
+		},
+		{
+			"seq": 10,
+			"stem": "Antoni Dal Trozzo - Map of the Kingdom of Poland Mappa Krolestwa Polskiego hand-colored map Warsaw 1829 (Polona ZZK 1 648)",
+			"description_en": "Hand-colored 1829 map of the eight voivodeships of Congress Poland (Mappa Królestwa Polskiego), published in Warsaw by Antoni Dal Trozzo (1790–1868). National Library of Poland (ZZK 1 648), 29.6 MP scan.",
+			"categories": [
+				"1829 maps",
+				"Old maps of Congress Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1829",
+			"author_override": "Published by Antoni Dal Trozzo (1790–1868), Warsaw 1829"
+		},
+		{
+			"seq": 11,
+			"stem": "Stanislaw Staszic Zygmunt Vogel and Louis-Pierre Baltard - Tatry z strony Polski Tatra Mountains geological panorama Warsaw 1815 138 MP (Polona ZZK 3 635 A)",
+			"description_en": "Monumental 1815 engraved panoramic view of the Tatra Mountains seen from the Polish side (Tatry z strony Polski), drawn by Zygmunt Vogel (1764–1826), engraved by Louis-Pierre Baltard (1764–1846), and published in Warsaw in Stanisław Staszic's (1755–1826) landmark treatise O ziemiorodztwie Karpatów. National Library of Poland (ZZK 3 635 A), 138.0 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Staszic",
+				"Zygmunt Vogel",
+				"Tatra Mountains in art",
+				"1815 prints"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1815",
+			"author_override": "Stanisław Staszic (1755–1826) and Zygmunt Vogel (1764–1826), engraved by Louis-Pierre Baltard (1764–1846)"
+		},
+		{
+			"seq": 12,
+			"stem": "Jadwiga Wojcicka - Overview map of the Kingdom of Poland Mapa pogladowa Krolestwa Polskiego Warsaw 1885 (Polona ZZK A.204)",
+			"description_en": "1885 chromolithographed physical and administrative overview map of Congress Poland (Mapa poglądowa Królestwa Polskiego), compiled by Jadwiga Wójcicka (ca. 1850–1933), drawn by Władysław Sandecki, and published in Warsaw by Stanisław Szafarkiewicz. National Library of Poland (ZZK A.204), 35.0 MP scan.",
+			"categories": [
+				"1885 maps",
+				"Old maps of Congress Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 13,
+			"stem": "Wincenty Kosinski - Geological map of the Kingdom of Poland Mappa geologiczna Krolestwa Polskiego Warsaw 1874 187 MP (Polona ZZK 1 792)",
+			"description_en": "Monumental 1874 color-coded geological map of Congress Poland (Mappa geologiczna Królestwa Polskiego) with stratigraphic legend, authored by mining engineer Wincenty Kosiński (1834–1883), lithographed by Władysław Walkiewicz (1833–1900), and published in Warsaw by Encyklopedia Rolnicza. National Library of Poland (ZZK 1 792), 186.7 MP full-resolution scan.",
+			"categories": [
+				"1874 maps",
+				"Geological maps of Poland",
+				"Old maps of Congress Poland"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 15,
+			"stem": "Battle order of the Polish Army under King Wladyslaw IV Vasa after Comte d Avaux pre-1816 84 MP (Polona ZZK 5 406)",
+			"description_en": "Hand-colored tactical order-of-battle diagram of the Polish-Lithuanian Army under King Władysław IV Vasa (Szyk bojowy armii polskiej za Władysława IV), copied prior to 1816 from a 1635 diplomatic drawing sent by French ambassador Claude de Mesmes, Comte d'Avaux (1595–1650). National Library of Poland (ZZK 5 406), 84.3 MP full-resolution scan.",
+			"categories": [
+				"Military maps",
+				"Wladislaus IV of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1816",
+			"author_override": "After Claude de Mesmes, Comte d'Avaux (1595–1650); published before 1816"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Anecdotes of Peter the Great surgical operations Anecdote LXXI etching 1789 (Polona G.1046 Sz.)",
+			"description_en": "1789 historical etching by Daniel Chodowiecki (1726–1801) illustrating Jacob von Stählin's Anecdotes of Peter the Great (Anecdote LXXI, Peter des Grossen chirurgische Operationen). National Library of Poland (G.1046/Sz.), 24.3 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Peter I of Russia in art",
+				"1789 prints"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 17,
+			"stem": "Georg Christoph Kilian - Franciscan Conventuals ornate Baroque tribute engraving Augsburg pre-1779 (Polona G.48423)",
+			"description_en": "Ornate Baroque copperplate tribute engraving (pre-1779) by Augsburg engraver Georg Christoph Kilian (1709–1781) with putti and cartouche border for the Order of Friars Minor Conventual. National Library of Poland (G.48423).",
+			"categories": [
+				"Georg Christoph Kilian",
+				"18th-century engravings"
+			],
+			"date_override": "pre-1779"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Tobias Smollett Peregrine Pickle plate 10 etching 1785 (Polona G.1097 Sz.)",
+			"description_en": "1785 literary etching (plate 10) by Daniel Chodowiecki (1726–1801) illustrating the German edition of Tobias Smollett's novel The Adventures of Peregrine Pickle. National Library of Poland (G.1097/Sz.).",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1785 prints"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration to Isabelle de Montolieu Caroline de Lichtfield courtyard etching 1786 (Polona G.1181 Sz.)",
+			"description_en": "1786 literary etching by Daniel Chodowiecki (1726–1801) illustrating Isabelle de Montolieu's novel Caroline de Lichtfield. National Library of Poland (G.1181/Sz.), 10.4 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1786 prints"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 20,
+			"stem": "Francesco Bartolomeo Rastrelli - Facade of the Grand Grotto Pavilion at Tsarskoye Selo drawing 1749 91 MP (Polona R.5308 WAF.88)",
+			"description_en": "1749 Baroque architectural elevation drawing by Francesco Bartolomeo Rastrelli (ca. 1700–1771) depicting the facade of the Grotto Pavilion in the Old Garden of Tsarskoye Selo (Facade de la Grande Grotte qui a été bâtie dans le vieux jardin du Sarskezelau). National Library of Poland (R.5308/WAF.88), 90.6 MP full-resolution scan.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Tsarskoe Selo",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1749"
+		},
+		{
+			"seq": 21,
+			"stem": "Francesco Bartolomeo Rastrelli - Rococo doors for the Chinese Cabinet at Peterhof drawing 1750-1755 42 MP (Polona R.5300 WAF.88)",
+			"description_en": "Baroque architectural interior drawing (1750–1755) by Francesco Bartolomeo Rastrelli (ca. 1700–1771) depicting carved Rococo doors for the Chinese Cabinet at Peterhof Palace. National Library of Poland (R.5300/WAF.88), 42.1 MP scan.",
+			"categories": [
+				"Grand Peterhof Palace",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1750-1755"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Anecdotes of Peter the Great rescuing sailors Anecdote CXII etching 1789 (Polona G.1053 Sz.)",
+			"description_en": "1789 historical etching by Daniel Chodowiecki (1726–1801) illustrating Jacob von Stählin's Anecdotes of Peter the Great (Anecdote CXII, Peter the Great wading into icy water to save stranded sailors, leading to his fatal illness). National Library of Poland (G.1053/Sz.), 24.3 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Peter I of Russia in art",
+				"1789 prints"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - William Tell Ursprung der Schweizerfreiheit etching 1790 (Polona G.998 Sz.)",
+			"description_en": "1790 historical etching (plate 11) by Daniel Chodowiecki (1726–1801) depicting William Tell shooting the apple off his son's head (Ursprung der Schweizerfreiheit / Origine de la liberté des Suisses). National Library of Poland (G.998/Sz.), 26.3 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Wilhelm Tell",
+				"1790 prints"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 24,
+			"stem": "Roberto Rive - Palazzo Pitti in Florence albumen photograph ca 1875 78 MP (Polona F.12881 IV A)",
+			"description_en": "Large-format albumen architectural photograph (ca. 1875, No. 1432) by Italian photographer Roberto Rive (d. 1889), showing the rusticated Renaissance facade and forecourt of Palazzo Pitti in Florence. National Library of Poland (F.12881/IV A), 77.9 MP full-resolution scan.",
+			"categories": [
+				"Roberto Rive",
+				"Palazzo Pitti",
+				"1870s photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Uffizi Gallery Hall of Self-Portraits with Medici Vase photograph Florence ca 1880 56 MP (Polona F.12459 IV)",
+			"description_en": "Large-format albumen interior photograph (ca. 1880) published by Fratelli Alinari (Ed.ne Alinari, Florence; founders Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890), depicting the historic Sala dei Ritratti (Hall of Artists' Self-Portraits) in the Uffizi Gallery with the ancient Medici Vase in the foreground and Élisabeth Vigée Le Brun's self-portrait on an easel. National Library of Poland (F.12459/IV), 55.6 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"Uffizi",
+				"Medici Vase",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo 1832–1865, Giuseppe 1836–1890, Romualdo 1830–1890)"
+		},
+		{
+			"seq": 28,
+			"stem": "Paolo Salviati - Facade of St. Marks Basilica in Venice albumen photograph ca 1875 40 MP (Polona F.20836 F.T.IV A)",
+			"description_en": "Large-format albumen architectural photograph (ca. 1875, No. 180) signed in the negative by Venetian photographer Paolo Salviati (1818–1894), depicting the Byzantine facade of St. Mark's Basilica and Piazza San Marco in Venice. National Library of Poland (F.20836/F.T.IV A), 39.8 MP full-resolution scan.",
+			"categories": [
+				"Paolo Salviati",
+				"St. Mark's Basilica (Venice)",
+				"1870s photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 30,
+			"stem": "Charles Mayer after Charles Gounod - Fruehlingslied floral chromolitho title page Vienna 1873 (Polona Mus.III.94.338)",
+			"description_en": "Botanical chromolithographed title page (1873) of Charles Mayer's (1799–1862) piano transcription of Charles Gounod's (1818–1893) Frühlingslied, published in Vienna by V. Kratochwill. National Library of Poland (Mus.III.94.338), 21.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1870s music"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 31,
+			"stem": "Antoni Katski - Souvenir de Faust Op. 238 after Gounod Bote and Bock title page Berlin ca 1880 (Polona Mus.III.77.045)",
+			"description_en": "Ornamental title page (ca. 1880) of Polish pianist Antoni Kątski's (Antoine de Kontski, 1817–1899) Souvenir de Faust Op. 238 on themes from Charles Gounod's opera, published in Berlin and Posen by Ed. Bote & G. Bock. National Library of Poland (Mus.III.77.045), 13.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Antoni Kątski",
+				"Charles Gounod",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Ludwig van Beethoven ed. William Dorrell - The Sonatas of Beethoven Complete Edition Boosey title page London ca 1870 (Polona Mus.II.22.690)",
+			"description_en": "Title page (ca. 1870) of The Sonatas of Beethoven for the Piano Forte (Complete Edition), edited by English pianist William Dorrell (1810–1896) and published in London by Boosey & Co. National Library of Poland (Mus.II.22.690), 15.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Luigi Truzzi - Czerny e Rossini Divertimento per pianoforte Op. 23 Canti score page Milan ca 1837 (Polona Mus.III.162.076 Cim.)",
+			"description_en": "First score page (ca. 1837) of Italian arranger Luigi Truzzi's (1799–1864) Divertimento per pianoforte Op. 23 on themes of Carl Czerny and Gioachino Rossini, published in Milan by G. Canti. National Library of Poland (Mus.III.162.076 Cim.), 11.3 MP scan.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"1830s music"
+			],
+			"date_override": "ca. 1837"
+		},
+		{
+			"seq": 34,
+			"stem": "William Vincent Wallace - Les cloches du soir Op. 86 air russe de Beethoven illustrated title page Leipzig ca 1855 (Polona Mus.III.106.327)",
+			"description_en": "Lithograph-illustrated title page (ca. 1855) of Irish composer William Vincent Wallace's (1812–1865) Les cloches du soir Op. 86 on a Russian air by Beethoven, published in Leipzig by J. Schuberth & Co. National Library of Poland (Mus.III.106.327), 24.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"William Vincent Wallace",
+				"1850s music"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 35,
+			"stem": "Ignace Leybach - Fantaisie sur l opera Faust de Gounod Op. 35 Gebethner and Wolff title page Warsaw ca 1880 (Polona Mus.III.97.194)",
+			"description_en": "Ornamental title cover (ca. 1880) of Album du Pianiste featuring Ignace Leybach's (1817–1891) Fantaisie sur l'opéra Faust de Gounod Op. 35, published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.97.194), 22.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
