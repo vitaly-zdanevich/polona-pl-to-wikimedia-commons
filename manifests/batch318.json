@@ -1,0 +1,333 @@
+{
+	"batch": 318,
+	"description": "Polona Batch 318 (1497 Trithemius & 1498 Maillard incunabula, 1599 Beza, 1650 Krakow Tscherning frontispiece, 149 MP 1863 Orgelbrand Poland, 95 MP 1835 Wrotnowski Lithuania 1831 map, 93 MP 1840 SDUK Warsaw, 92 MP 1869 Walery Rzewuski King Casimir III royal regalia, signed 1859 Textoris Krakow panorama, Beethoven/Mendelssohn/Liszt/Kurpinski scores)",
+	"creator_death_years": {
+		"Niseno, Diego (?-1656) Autor": 1656,
+		"Maillard, Olivier (1430-1502) Autor": 1502,
+		"Trithemius, Johannes (1462-1516) Autor": 1516,
+		"Béze, Théodore de (1519-1605) Autor": 1605,
+		"Las Cases, Emmanuel de (1766-1842) Autor": 1842,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Textoris, Leopold (1822-1885) Fotografie": 1885,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Beethoven, Ludwig van (1770-1827) Kompozytor": 1827,
+		"Mendelssohn-Bartholdy, Felix (1809-1847) Kompozytor": 1847,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Weiss, Julius (1814-1898) Kompozytor": 1898,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Strauss, Josef (1827-1870)": 1870
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Diego Niseno and Dawid Tscherning - Sermones aurei Vol. 2 engraved Baroque frontispiece Krakow 1650 (Polona SD XVII.3.956 adl.)",
+			"description_en": "Engraved Baroque architectural title page of Diego Niseno's (d. 1656) Sermones aurei in omnia Evangelia dominicalia, Vol. 2 (translated by Johannes Freylinck), engraved by Dawid Tscherning (ca. 1615–1691) and printed in Kraków by Łukasz Kupisz in 1650. National Library of Poland (SD XVII.3.956 adl.), 9.4 MP scan.",
+			"categories": [
+				"1650 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 3,
+			"stem": "Olivier Maillard - Sermones de adventu red-and-black incunabulum title leaf Lyon 1498 (Polona SD Inc.Qu.400)",
+			"description_en": "Red-and-black incunabulum title page of French Franciscan preacher Olivier Maillard's (1430–1502) Sermones de adventu (Parts I–III), printed in Lyon by Jean de Vingle in 1498 with early provenance inscriptions. National Library of Poland (SD Inc.Qu.400), 7.6 MP scan.",
+			"categories": [
+				"1498 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1498"
+		},
+		{
+			"seq": 4,
+			"stem": "Johannes Trithemius - De laudibus sanctissimae matris Annae incunabulum title page Leipzig ca 1497 (Polona SD Inc.Qu.104)",
+			"description_en": "Gothic-type incunabulum title page of German humanist abbot Johannes Trithemius's (1462–1516) De laudibus sanctissimae matris Annae, printed in Leipzig by Melchior Lotter around 1497. National Library of Poland (SD Inc.Qu.104), 9.5 MP scan.",
+			"categories": [
+				"1497 books",
+				"Latin-language books",
+				"Johannes Trithemius",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1497"
+		},
+		{
+			"seq": 5,
+			"stem": "Theodore de Beze - Theodori Bezae Vezelii Poemata varia title page Geneva 1599 (Polona SD XVI.O.4938)",
+			"description_en": "Renaissance title page of Calvinist theologian and poet Théodore de Bèze's (1519–1605) Poemata varia (printed in Geneva by Jacob Stoer in 1599), bearing the Załuski Library provenance stamp (J. A. Załuski). National Library of Poland (SD XVI.O.4938).",
+			"categories": [
+				"1599 books",
+				"Latin-language books",
+				"Théodore de Bèze",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1599"
+		},
+		{
+			"seq": 6,
+			"stem": "Zegota Wywialkowski - Plan of Krakow Miasto Krakow lithographed city map Krakow 1874 58 MP (Polona ZZK 1 260)",
+			"description_en": "1874 lithographed street plan of Kraków (Miasto Kraków) with city coat of arms, published in Kraków by Żegota Wywiałkowski (1823–1896). National Library of Poland (ZZK 1 260), 58.0 MP full-resolution scan.",
+			"categories": [
+				"1874 maps",
+				"Old maps of Kraków"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1874",
+			"author_override": "Published by Żegota Wywiałkowski (1823–1896), Kraków 1874"
+		},
+		{
+			"seq": 8,
+			"stem": "Emmanuel de Las Cases and Regina Korzeniowska - Atlas historyczny genealogiczny chronologiczny i geograficzny title page Vilnius 1844 53 MP (Polona A.71)",
+			"description_en": "Title page of the Polish edition of Emmanuel de Las Cases's (A. Le Sage, 1766–1842) Atlas historyczny, genealogiczny, chronologiczny i geograficzny, translated and expanded with Polish and Lithuanian historical tables by Regina Korzeniowska (1793–1874), printed in Vilnius by Józef Zawadzki in 1844. Hieronim Łopaciński Public Library in Lublin (A.71), 53.2 MP scan.",
+			"categories": [
+				"1844 books",
+				"Polish-language books",
+				"Title pages"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 10,
+			"stem": "Maurycy Orgelbrand - Map of Poland and neighboring provinces with postal roads and railways Vilnius 1863 149 MP (Polona ZZK 6 956)",
+			"description_en": "Large-format 1863 lithographed map of historical Poland and neighboring provinces showing postal roads and railways (Mapa Polski i ościennych prowincyj), published in Vilnius by Maurycy Orgelbrand (1826–1904). National Library of Poland (ZZK 6 956), 148.7 MP full-resolution scan.",
+			"categories": [
+				"1863 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1863",
+			"author_override": "Published by Maurycy Orgelbrand (1826–1904), Vilnius 1863"
+		},
+		{
+			"seq": 11,
+			"stem": "Feliks Wrotnowski - Map of 1831 November Uprising military operations in Lithuania Paris 1835 95 MP (Polona ZZK 3 640)",
+			"description_en": "Engraved 1835 historical military map illustrating the 1831 November Uprising operations in Lithuania (Karta jeograficzna służąca do objaśnienia działań wojennych na Litwie 1831), compiled by Feliks Wrotnowski (1803–1871) and printed in Paris by Charles Dien. National Library of Poland (ZZK 3 640), 94.9 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Lithuania",
+				"November Uprising",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Feliks Wrotnowski (1803–1871), printed by Charles Dien (Paris, 1835)"
+		},
+		{
+			"seq": 12,
+			"stem": "Jozef Miklaszewski and Joachim Lelewel - Polska za Mieczyslawa 990 hand-colored historical map Warsaw 1821 (Polona ZZK 3 510 A)",
+			"description_en": "Hand-colored 1821 lithographed historical map of Poland under Mieszko I in 990 (Polska za Mieczysława r. 990), designed after Joachim Lelewel (1786–1861) and Józef Miklaszewski (d. 1833) and published in Warsaw by Jan Glücksberg. National Library of Poland (ZZK 3 510 A), 20.7 MP scan.",
+			"categories": [
+				"1821 maps",
+				"Old maps of Poland",
+				"Joachim Lelewel",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1821",
+			"author_override": "After Joachim Lelewel (1786–1861) and Józef Miklaszewski (d. 1833), published by Jan Glücksberg (Warsaw, 1821)"
+		},
+		{
+			"seq": 13,
+			"stem": "William Barnard Clarke and T. E. Nicholson - Warsaw SDUK city plan with Vistula skyline panorama London 1840 93 MP (Polona ZZK 22 740)",
+			"description_en": "Hand-colored engraved city plan of Warsaw (Warsaw / Warszawa) with a panoramic Vistula skyline vignette and architectural monument elevations along the bottom, drawn by W. B. Clarke, engraved by T. E. Nicholson, and published in London by Charles Knight & Co. for the Society for the Diffusion of Useful Knowledge in 1840. National Library of Poland (ZZK 22 740), 93.3 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of Warsaw",
+				"Society for the Diffusion of Useful Knowledge (Great Britain)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840",
+			"author_override": "Drawn by W. B. Clarke, engraved by T. E. Nicholson, published by Charles Knight & Co. (London, 1840)"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia etching 1787 (Polona G.1390 Sz.)",
+			"description_en": "1787 literary etching by Daniel Chodowiecki (1726–1801) illustrating Fanny Burney's novel Cecilia. National Library of Poland (G.1390/Sz.), 9.5 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1787 prints"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 15,
+			"stem": "Fryderyk Dietrich - Portrait of priest and philanthropist Gabriel Piotr Baudouin engraving 1837 (Polona G.9649)",
+			"description_en": "1837 engraved portrait by Fryderyk Krzysztof Dietrich (1779–1847) depicting Warsaw Vincentian priest and hospital founder Gabriel Piotr Baudouin (Boduin, 1689–1768). National Library of Poland (G.9649).",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Gabriel Piotr Baudouin",
+				"1837 prints"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Camille oder Briefe zweyer Maedchen etching 1787 (Polona G.1201 Sz.)",
+			"description_en": "1787 literary etching by Daniel Chodowiecki (1726–1801) illustrating Camille, oder Briefe zweyer Mädchen aus unserm Zeitalter. National Library of Poland (G.1201/Sz.), 10.8 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1787 prints"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Der Bettler satirical Dance of Death etching 1791 (Polona G.975 Sz.)",
+			"description_en": "1791 satirical Dance of Death etching by Daniel Chodowiecki (1726–1801) depicting a beggar confronting Death (Der Bettler). National Library of Poland (G.975/Sz.), 24.0 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Danse Macabre",
+				"1791 prints"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Centi Folium Stultorum Arztney-Narr plate 4 etching 1782 (Polona G.1344 Sz.)",
+			"description_en": "1782 satirical etching by Daniel Chodowiecki (1726–1801) from Centi-Folium Stultorum after Abraham a Sancta Clara (Plate 4, Arztney-Narr / Malade imaginaire). National Library of Poland (G.1344/Sz.), 8.9 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1782 prints"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Camille oder Briefe zweyer Maedchen plate 6 etching 1787 (Polona G.1200 Sz.)",
+			"description_en": "1787 literary etching (plate 6) by Daniel Chodowiecki (1726–1801) illustrating Camille, oder Briefe zweyer Mädchen aus unserm Zeitalter. National Library of Poland (G.1200/Sz.), 10.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1787 prints"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Sophiens Reise von Memel nach Sachsen plate 8 etching 1777 (Polona G.1226 Sz.)",
+			"description_en": "1777 literary etching (plate 8) by Daniel Chodowiecki (1726–1801) illustrating Johann Timotheus Hermes's novel Sophiens Reise von Memel nach Sachsen. National Library of Poland (G.1226/Sz.), 8.4 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1777 prints"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Illustration to Marie-Joseph Chenier Charles IX plate 12 etching 1790 (Polona G.1023 Sz.)",
+			"description_en": "1790 literary etching (plate 12) by Daniel Chodowiecki (1726–1801) illustrating Marie-Joseph Chénier's tragedy Charles IX, ou la Saint-Barthélemy. National Library of Poland (G.1023/Sz.), 23.5 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1790 prints"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 26,
+			"stem": "Leopold Textoris - View of Skalka and Wawel from Krzemionki signed dated salted-paper photograph Krakow 20 December 1859 (Polona F.12673 III)",
+			"description_en": "Early salted-paper panoramic photograph of Skałka Church and Wawel Hill in Kraków seen from Krzemionki, signed and dated in ink on the mount by Kraków photographer Leopold Textoris (1822–1885) on 20 December 1859. National Library of Poland (F.12673/III), 20.7 MP scan.",
+			"categories": [
+				"1859 photographs",
+				"Wawel",
+				"Kraków in the 19th century"
+			],
+			"date_override": "1859-12-20"
+		},
+		{
+			"seq": 27,
+			"stem": "Walery Rzewuski - Crown scepter orb and ring of King Casimir III the Great excavated at Wawel photograph Krakow 1869 92 MP (Polona F-167)",
+			"description_en": "Historic 1869 albumen photograph taken in Kraków by Walery Rzewuski (1837–1888), documenting the medieval funeral regalia (crown, scepter, orb, and ring) of King Casimir III the Great retrieved upon the opening of his tomb in Wawel Cathedral on 21 June 1869. John Paul II Catholic University of Lublin University Library (F-167), 92.4 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Casimir III of Poland",
+				"Crown jewels of Poland",
+				"1869 photographs"
+			],
+			"date_override": "1869-06-21"
+		},
+		{
+			"seq": 29,
+			"stem": "Gaetano Donizetti - Lucretia Borgia and Bellini Norma Maly Wirtuoz title page Warsaw ca 1870 (Polona Mus.III.154.508)",
+			"description_en": "Ornamental title page (ca. 1870) of Mały Wirtuoz (opera excerpts from Gaetano Donizetti's Lucrezia Borgia and Vincenzo Bellini's Norma arranged for piano by Ludwik Dietz d'Arma, 1850–1936), published in Warsaw by J. Müller. National Library of Poland (Mus.III.154.508), 26.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Ludwig van Beethoven - Trois Sonatas Op. 2 No. 1 dedicated to Joseph Haydn Bote and Bock title page Berlin 1838 (Polona Mus.III.94.763)",
+			"description_en": "Engraved 1838 title page of Ludwig van Beethoven's (1770–1827) Trois Sonatas pour piano-forte, Op. 2 (No. 1, dedicated to Joseph Haydn), published in Berlin by Ed. Bote & G. Bock. National Library of Poland (Mus.III.94.763), 21.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1830s music"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 31,
+			"stem": "Felix Mendelssohn Bartholdy - Sechs Lieder ohne Worte Op. 62 dedicated to Clara Schumann Simrock title page Bonn ca 1851 (Polona Mus.III.87.009)",
+			"description_en": "Blue-ink ornamental title page (ca. 1851) of Felix Mendelssohn Bartholdy's (1809–1847) Sechs Lieder ohne Worte für das Pianoforte, Op. 62 (Heft 5, dedicated to Clara Schumann), published in Bonn by N. Simrock. National Library of Poland (Mus.III.87.009), 24.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Felix Mendelssohn",
+				"1850s music"
+			],
+			"date_override": "ca. 1851"
+		},
+		{
+			"seq": 32,
+			"stem": "Franz Liszt - Hungarian Rhapsody No. 8 VIII Rhapsodie hongroise Schott score page Mainz ca 1870 (Polona Mus.III.162.876)",
+			"description_en": "Opening score page (ca. 1870) of Franz Liszt's (1811–1886) Hungarian Rhapsody No. 8 (VIII. Rhapsodie hongroise), published in Mainz by B. Schott's Söhne. National Library of Poland (Mus.III.162.876), 23.4 MP scan.",
+			"categories": [
+				"Franz Liszt",
+				"Sheet music",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Julius Weiss - Six morceaux instructives on Beethoven and Schubert melodies Bote and Bock title page Berlin 1854 (Polona Mus.III.87.714)",
+			"description_en": "Ornamental title page (1854) of Julius Weiss's (1814–1898) Six morceaux instructives en forme de petites fantaisies on themes of Ludwig van Beethoven and Franz Schubert, published in Berlin by Ed. Bote & G. Bock. National Library of Poland (Mus.III.87.714), 21.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1850s music"
+			],
+			"date_override": "1854"
+		},
+		{
+			"seq": 34,
+			"stem": "Karol Kurpinski - Polonez composed for the Warsaw Royal Viceroy ball 18 January 1823 title page Warsaw 1823 (Polona Mus.II.17.298 Cim.)",
+			"description_en": "1823 Warsaw engraved title page of Karol Kurpiński's (1785–1857) Polonez on themes from Gioachino Rossini's opera Zelmira, performed on 18 January 1823 at the Royal Viceroy's ball in Warsaw, published by Franciszek Klukowski. National Library of Poland (Mus.II.17.298 Cim.), 11.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1820s music"
+			],
+			"date_override": "1823"
+		},
+		{
+			"seq": 35,
+			"stem": "Josef Strauss - Etiquette Polka Warsaw J. Kaufmann edition first score page pre-1865 (Polona Mus.III.82.697 Cim.)",
+			"description_en": "First score page (pre-1865) of Josef Strauss's (1827–1870) Etiquette Polka française, published in Warsaw by J. Kaufmann (lithographed by J. Mękarski). National Library of Poland (Mus.III.82.697 Cim.), 10.7 MP scan.",
+			"categories": [
+				"Josef Strauss",
+				"Sheet music",
+				"1860s music"
+			],
+			"date_override": "pre-1865"
+		}
+	]
+}
