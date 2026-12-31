@@ -1,0 +1,276 @@
+{
+	"batch": 292,
+	"summary_title": "Add Polona Batch 292 (22 verified full-res scans)",
+	"summary_body": "22 curated full-resolution scans (COM:OVERCAT parent-pruned): 1653 Krakow Piotr Skarga Bractwo milosierdzia, 1676 Bandello/Belleforest Polish romance & 1678 Leszno Sanner, seven 41-115 MP maps (115 MP 1730 Guillaume Delisle Southern Hemisphere / Terres Australes, 113 MP 1855 Spruner Baltic & Teutonic Order, 81 MP 1859 Herkner European Russia, 71 MP Berghaus Zwickau, 65 MP 1821 Spremberg, 43 MP 1748 Le Rouge Poland, 1825 Juliusz Kolberg mountain-hachuring manual), 40 MP Antoni Oleszczynski 1573 Polish Embassy to Paris, five Karol Beyer photographs (1862 John III Sobieski Monument in Lazienki, 1861 Tytus Chalubinski, portraits), and six Moniuszko scores (incl. 1845 Vilnius Premier Nocturne & 1859 Rybka).",
+	"creator_death_years": {
+		"Sanner, Stanisław (?-1695)": 1695,
+		"Skarga, Piotr (1536-1612)": 1612,
+		"Berghaus, Heinrich Karl Wilhelm (1797-1884). Autor": 1884,
+		"Herkner, Józef (1802-1864) Autor": 1864,
+		"Delisle, Guillaume (1675-1726) Autor": 1726,
+		"Spruner, Karl von (1803-1892) Autor": 1892,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Historya barzo ucieszna after Matteo Bandello and Belleforest - 1676 Polish Baroque title page (Polona SD XVII.3.5768)",
+			"description_en": "Ornate typographic title page of Historya barzo ucieszna z francuskiego języka przełożona (17th-century Polish Baroque romance adapted from François de Belleforest and Matteo Bandello, attributed to Łukasz Opaliński), printed in 1676. National Library of Poland (SD XVII.3.5768), 7.0 MP full-resolution scan.",
+			"categories": [
+				"1676 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1676",
+			"author_override": "After Matteo Bandello (1485–1561) and François de Belleforest (1530–1583), attributed to Łukasz Opaliński (1581–1654)"
+		},
+		{
+			"seq": 2,
+			"stem": "Stanisław Sanner - Owca Chrystusowa Bishop Jan Stanisław Zbąski dedication Leszno 1678 (Polona SD XVII.4.210)",
+			"description_en": "Dedication page to Bishop of Przemyśl Jan Stanisław Zbąski from Stanisław Sanner's (d. 1695) Owca Chrystusowa (life of Saint Stanislaus of Szczepanów), printed in Leszno by Michał Buck (1616–1701) in 1678. National Library of Poland (SD XVII.4.210), 7.6 MP full-resolution scan.",
+			"categories": [
+				"1678 books",
+				"Polish-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1678"
+		},
+		{
+			"seq": 3,
+			"stem": "Piotr Skarga - Bractwo miłosierdzia w Krakowie u św. Barbary Kraków Cezary 1653 title page (Polona SD XVII.3.2151)",
+			"description_en": "Title page of Bractwo miłosierdzia w Krakowie u św. Barbary zaczęte Roku Pańskiego 1584 by Polish Jesuit orator and writer Piotr Skarga (1536–1612), printed in Kraków by the widow and heirs of Franciszek Cezary in 1653. National Library of Poland (SD XVII.3.2151), 8.5 MP full-resolution scan.",
+			"categories": [
+				"1653 books",
+				"Polish-language books",
+				"Piotr Skarga",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1653"
+		},
+		{
+			"seq": 4,
+			"stem": "Gottlob Daniel Reymann - Spremberg Lusatia topographic sheet 1816-1821 65 MP (Polona ZZK S-8 796 A)",
+			"description_en": "Hand-outlined topographic map sheet Spremberg (Lower Lusatia) by Gottlob Daniel Reymann (1759–1837), engraved by Karl Jättnig between 1816 and 1821. National Library of Poland (ZZK S-8 796 A), 64.5 MP full-resolution scan.",
+			"categories": [
+				"1820s maps",
+				"Old maps of Brandenburg",
+				"Spremberg"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1816–1821",
+			"author_override": "Gottlob Daniel Reymann (1759–1837), engraved by Karl Jättnig"
+		},
+		{
+			"seq": 5,
+			"stem": "Heinrich Berghaus and Reymann - Zwickau Saxony topographic sheet pre-1843 71 MP (Polona ZZK S-5 155 A)",
+			"description_en": "Detailed Reymann topographic map sheet Zwickau (Saxony) by Heinrich Karl Wilhelm Berghaus (1797–1884) and Gottlob Daniel Reymann (1759–1837), engraved by Heinrich Brose before 1843. National Library of Poland (ZZK S-5 155 A), 71.0 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Saxony",
+				"Zwickau"
+			],
+			"date_override": "before 1843"
+		},
+		{
+			"seq": 6,
+			"stem": "Georges-Louis Le Rouge - La Pologne Paris 1748 hand-colored map 43 MP (Polona ZZK 9 009)",
+			"description_en": "Hand-colored copperplate map La Pologne (Polish-Lithuanian Commonwealth), published in Paris by Georges-Louis Le Rouge (1712–ca. 1790) in 1748. National Library of Poland (ZZK 9 009), 42.5 MP full-resolution scan.",
+			"categories": [
+				"1748 maps",
+				"Old maps of Poland",
+				"Georges-Louis Le Rouge"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1748",
+			"author_override": "Georges-Louis Le Rouge (1712–ca. 1790)"
+		},
+		{
+			"seq": 7,
+			"stem": "Juliusz Kolberg - Teorya rysowania gór podług Lehmana Warsaw 1825 cartographic manual cover 41 MP (Polona ZZK W-946)",
+			"description_en": "Printed ornamental green wrapper cover of Teorya rysowania gór podług Lehmana (Polish cartographic hachuring manual translated by Juliusz Kolberg, 1776–1831, after Johann Georg Lehmann and F. A. W. Netto), published in Warsaw in 1825. National Library of Poland (ZZK W-946), 41.4 MP full-resolution scan.",
+			"categories": [
+				"1825 books",
+				"Polish-language books",
+				"Cartography",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1825",
+			"author_override": "Translated by Juliusz Kolberg (1776–1831), engraved by Józef Sławiński"
+		},
+		{
+			"seq": 8,
+			"stem": "Józef Herkner - Rossja europejska Polish map of European Russia Warsaw 1859 81 MP (Polona ZZK 8 774)",
+			"description_en": "Polish-language hand-outlined lithographed map Rossja europejska (European Russia) by Józef Herkner (1802–1864), lithographed by Robert Baumann in Warsaw in 1859. National Library of Poland (ZZK 8 774), 80.8 MP full-resolution scan.",
+			"categories": [
+				"1859 maps",
+				"Old maps of Russia",
+				"Polish-language maps"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 9,
+			"stem": "Guillaume Delisle - Hémisphère Méridional Terres Australes Amsterdam Covens and Mortier 1730 115 MP (Polona ZZK 2 222)",
+			"description_en": "Hand-colored copperplate polar-projection map Hémisphère Méridional pour voir plus distinctement les Terres Australes (Southern Hemisphere showing New Holland / early Australia, New Zealand, South America, and southern Africa) by French royal cartographer Guillaume Delisle (1675–1726), published in Amsterdam by Covens & Mortier in 1730. National Library of Poland (ZZK 2 222), 114.5 MP full-resolution scan.",
+			"categories": [
+				"1730 maps",
+				"Maps by Guillaume Delisle",
+				"Maps of the southern hemisphere"
+			],
+			"date_override": "1730"
+		},
+		{
+			"seq": 10,
+			"stem": "Karl von Spruner - Die Ostsee-Länder Polen und Litthauen XIII. Jahrhundert Gotha Perthes 1854-1855 113 MP (Polona ZZK 7 195)",
+			"description_en": "Hand-outlined historical map Die Ostsee-Länder Polen und Litthauen im Anfange des XIII. Jahrhunderts & Die Ordens-Gebiete in Preussen und Livland by Karl von Spruner (1803–1892), published in Gotha by Justus Perthes in 1854–1855. National Library of Poland (ZZK 7 195), 112.8 MP full-resolution scan.",
+			"categories": [
+				"1850s maps",
+				"Karl Spruner von Merz",
+				"Old maps of Poland",
+				"State of the Teutonic Order"
+			],
+			"date_override": "1854–1855"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczyński - Entry of Polish envoys into Paris to offer the crown to Henry of Valois 1573 engraving 1832-1833 40 MP (Polona G.4337-I)",
+			"description_en": "Historical copperplate engraving Wjazd posłów polskich do Paryża po Henryka Walezjusza Elekta (Triumphal entry of the 1573 Polish diplomatic embassy into Paris to offer the crown to Henry of Valois), engraved by Antoni Oleszczyński (1794–1879) in 1832–1833. National Library of Poland (G.4337/I), 40.4 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Henry III of Poland and France",
+				"19th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832–1833"
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Beyer - Group portrait of four unidentified women Warsaw 1861-1867 (Polona F.72915-W)",
+			"description_en": "Albumen carte-de-visite group portrait of four unidentified women in dark crinoline dresses, photographed in Warsaw by Karol Beyer (1818–1877) between 1861 and 1867 (Photographie de Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.72915/W), 4.2 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861–1867"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Portrait of physician and Tatra pioneer Tytus Chałubiński Warsaw 1861 (Polona F.68938)",
+			"description_en": "Albumen carte-de-visite portrait of Polish physician, botanist, and Tatra Mountains pioneer Tytus Chałubiński (1820–1889) reading at a desk, photographed in Warsaw by Karol Beyer (1818–1877) in 1861 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.68938), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Tytus Chałubiński",
+				"1861 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of Siemiątkowska née Potocka Warsaw ca 1863 (Polona F.13932)",
+			"description_en": "Albumen carte-de-visite seated portrait of Countess Siemiątkowska née Potocka, photographed in Warsaw by Karol Beyer (1818–1877) around 1863 (Photographie de Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.13932), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Portrait of Józef Stecki Warsaw 1861 (Polona F.2533)",
+			"description_en": "Albumen carte-de-visite portrait of Józef Stecki, photographed in Warsaw by Karol Beyer (1818–1877) in 1861 (Photographie de Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.2533), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - King John III Sobieski Monument in Łazienki Park Warsaw 1862 photograph (Polona F.115622-IV)",
+			"description_en": "Early architectural albumen photograph W Łazienkach depicting the equestrian monument of King John III Sobieski on Agrykola Bridge in Royal Łazienki Park, Warsaw, photographed by Karol Beyer (1818–1877) in 1862. National Library of Poland (F.115622/IV), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"John III Sobieski Monument in Warsaw",
+				"1862 photographs"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanisław Moniuszko - Chwała na wysokości Domine ne in furore tuo Warsaw Hösick ca 1880 title page (Polona Mus.III.128.512)",
+			"description_en": "Title page of the sacred music collection Chwała na wysokości (containing Stanisław Moniuszko's Domine, ne in furore tuo / Panie gdy serce drży), published in Warsaw by Ferdynand Hösick around 1880. National Library of Poland (Mus.III.128.512), 24.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Psalm pierwszy after Franciszek Karpiński Warsaw Hösick ca 1880 score (Polona Mus.III.128.515)",
+			"description_en": "Engraved vocal-organ score page of Stanisław Moniuszko's (1819–1872) Psalm pierwszy (Polish paraphrase by Franciszek Karpiński, 1741–1825), published in Warsaw by Ferdynand Hösick around 1880. National Library of Poland (Mus.III.128.515), 23.1 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - Premier Nocturne pour le piano Vilnius Klukowski ca 1845 title page (Polona Mus.III.71.004 Cim.)",
+			"description_en": "Early calligraphic lithographed title page of Stanisław Moniuszko's (1819–1872) Premier Nocturne for piano, published in Vilnius by Antoni Klukowski around 1845. National Library of Poland (Mus.III.71.004 Cim.), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1840s music"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanisław Moniuszko - Taniec cyganki for piano Warsaw Glücksberg 1852-1859 title page (Polona Mus.III.70.997 Cim.)",
+			"description_en": "Blue-bordered lithographed title page of Stanisław Moniuszko's (1819–1872) Taniec cyganki for piano, published in Warsaw by Michał Glücksberg in 1852–1859. National Library of Poland (Mus.III.70.997 Cim.), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music"
+			],
+			"date_override": "1852–1859"
+		},
+		{
+			"seq": 31,
+			"stem": "Stanisław Moniuszko - Daniel polka pour le piano Warsaw Friedlein 1852-1859 title page (Polona Mus.III.70.995 Cim.)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Daniel Polka for piano (dedicated to Hermann Ciliax), published in Warsaw by Rudolf Friedlein in 1852–1859. National Library of Poland (Mus.III.70.995 Cim.), 11.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music"
+			],
+			"date_override": "1852–1859"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanisław Moniuszko - Rybka ballad by Adam Mickiewicz Vilnius Zawadzki 1859 illustrated title page 26 MP (Polona Mus.III.127.029 Cim.)",
+			"description_en": "Illustrated lithographed title page with mermaid border for Stanisław Moniuszko's (1819–1872) ballad Rybka (poem by Adam Mickiewicz), published in Vilnius by Józef Zawadzki (lithographed in Leipzig by C. G. Röder) in 1859. National Library of Poland (Mus.III.127.029 Cim.), 25.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"Adam Mickiewicz",
+				"1850s music"
+			],
+			"date_override": "1859"
+		}
+	]
+}
