@@ -1,0 +1,335 @@
+{
+	"batch": 282,
+	"summary_title": "Add Polona Batch 282 (26 verified full-res scans)",
+	"summary_body": "26 curated full-resolution scans (COM:OVERCAT parent-pruned): four 1650-1679 Baroque imprints (Poznan Baszkowski, Krakow Stawicki Jasna Gora, Orminski, Stockholm Anders Lilliehook), six 31-166 MP historical maps (166 MP 1872 Carl Wolff 1772 Poland, 126 MP 1851 Skrzypinski medieval Europe, 115 MP 1525 Strasbourg Lorenz Fries/Gruninger Ptolemy, 76 MP 1816 Mathieu Dumas Campagne 1800, 38 MP 1559 Munster/Honterus Poland, 1756 London Seven Years War march to Prussia), seven master prints (Matthaus Merian Linz & Rudesheim, 74 MP Bartolozzi Triumph of Faith, Caspar Merian King Michal Korybut Wisniowiecki, 1777 Chodowiecki, 69 MP Franciszek Orlowski Jeremias Falck, 71 MP Wolfgang Kilian Wallenstein), 1888 Friedrich Albert Schwartz Brick Gothic tower, 1861 Tygodnik Illustrowany No. 69 (Tadeusz Czacki), and seven Moniuszko scores.",
+	"creator_death_years": {
+		"Baszkowski, Samuel (?-1682)": 1682,
+		"Stawicki, Sebastian (1622-1670). Autor": 1670,
+		"Ormiński, Stanisław ( -1690)": 1690,
+		"Lilliehöök, Anders (1635-1685)": 1685,
+		"Dumas, Mathieu (1753-1837). Autor": 1837,
+		"Merian, Matthäus (1593-1650)": 1650,
+		"Bartolozzi, Francesco (1727-1815). Rytownik": 1815,
+		"Merian, Caspar (1627-1686)": 1686,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Orłowski, Franciszek (fl. ca 1801-1820)": 1840,
+		"Kilian, Wolfgang (1581-1662) Rytownik": 1662,
+		"Schwartz, Friedrich Albert (1836-1906)": 1906,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Samuel Baszkowski - Rycerz zbrojny funeral sermon for Andrzej Karol Grudziński Poznań 1679 title page (Polona SD XVII.3.1298 adl.)",
+			"description_en": "Title page of Rycerz zbrojny przysionku swojego pilnie strzegący, funeral sermon for Voivode of Poznań Andrzej Karol Grudziński by Samuel Baszkowski (d. 1682), printed in Poznań by the Jesuit College Press in 1679. National Library of Poland (SD XVII.3.1298 adl.), 9.5 MP full-resolution scan.",
+			"categories": [
+				"1679 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1679"
+		},
+		{
+			"seq": 2,
+			"stem": "Sebastian Stawicki - Ołtarz według wizerunku Jasna Góra sermon Kraków 1650 title page (Polona SD W.1.1311)",
+			"description_en": "Title page of Ołtarz według wizerunku od Boga Mojżeszowego podany (sermon on the translation of the miraculous icon of Our Lady of Częstochowa at Jasna Góra) by Pauline preacher Sebastian Stawicki (1622–1670), printed in Kraków by Łukasz Kupisz in 1650. National Library of Poland (SD W.1.1311), 7.3 MP full-resolution scan.",
+			"categories": [
+				"1650 books",
+				"Polish-language books",
+				"Jasna Góra",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 3,
+			"stem": "Stanisław Ormiński - Gość Trójcy Przenajświętszej St. Francis Borgia sermon Kraków 1671 title page (Polona BJ St. Dr. 42381 I)",
+			"description_en": "Title page of Gość Trójcy Przenajświętszej abo Kazanie o Świętym Franciszku Borgii by Dominican preacher Stanisław Ormiński (d. 1690), printed in Kraków by Stanisław Piotrkowczyk in 1671. Jagiellonian Library (BJ St. Dr. 42381 I), 18.6 MP full-resolution scan.",
+			"categories": [
+				"1671 books",
+				"Polish-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1671"
+		},
+		{
+			"seq": 4,
+			"stem": "Anders Lilliehöök - Responsio ad libellum memoriale Stockholm ca 1677 title page (Polona SD XVII.3.15381)",
+			"description_en": "Title page of Responsio ad libellum memoriale s. regiae majestati et Reipublicae Poloniae nuper abs Danico ministro exhibitum by Swedish diplomat and envoy to Poland Anders Lilliehöök (1635–1685), published in Stockholm around 1677. National Library of Poland (SD XVII.3.15381), 17.6 MP full-resolution scan.",
+			"categories": [
+				"1677 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1677"
+		},
+		{
+			"seq": 5,
+			"stem": "Map of the several countries through which the Russians are to pass in their March to Prussia London ca 1756 31 MP (Polona ZZK 23 701)",
+			"description_en": "Seven Years' War British engraved map Map of the several countries thró which the Russians are to pass in their March to Prussia (showing Baltic Sea, Livonia, Lithuania, Poland, and Prussia), published in London around 1756. National Library of Poland (ZZK 23 701), 30.7 MP full-resolution scan.",
+			"categories": [
+				"1750s maps",
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"Seven Years' War"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1756",
+			"author_override": "Anonymous British cartographer (London, ca. 1756)"
+		},
+		{
+			"seq": 6,
+			"stem": "Carl Wolff - Das ehemalige Königreich Polen nach den Grenzen von 1772 Hamburg 1872 166 MP (Polona ZZK 1 678)",
+			"description_en": "Color lithographed historical map Das ehemalige Königreich Polen nach den Grenzen von 1772 (the former Polish-Lithuanian Commonwealth in its 1772 borders) by Carl Wolff (1803–1869), published in Hamburg by L. Friederichsen & Co. in 1872. National Library of Poland (ZZK 1 678), 166.1 MP full-resolution scan.",
+			"categories": [
+				"1872 maps",
+				"Old maps of the Polish-Lithuanian Commonwealth"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1872",
+			"author_override": "Carl Wolff (1803–1869), published by L. Friederichsen & Co."
+		},
+		{
+			"seq": 7,
+			"stem": "Piotr Skrzypiński - Krajobraz średnich wieków Warsaw 1851 historical map 126 MP (Polona ZZK 5 293 A)",
+			"description_en": "Polish-language hand-colored historical map Krajobraz średnich wieków (Europe and the Mediterranean in the Middle Ages) by Piotr Skrzypiński (1817–1902), engraved by Paweł Kresse and printed in Warsaw by J. V. Fleck in 1851. National Library of Poland (ZZK 5 293 A), 126.4 MP full-resolution scan.",
+			"categories": [
+				"1851 maps",
+				"Old maps of Europe",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1851",
+			"author_override": "Piotr Skrzypiński (1817–1902), engraved by Paweł Kresse"
+		},
+		{
+			"seq": 8,
+			"stem": "Lorenz Fries and Johannes Grüninger Ptolemy - Tabula moderna Hungariae Poloniae Russiae Prussiae et Valachiae Strasbourg 1525 115 MP (Polona ZZK 14 634)",
+			"description_en": "Renaissance woodcut map Tabula moderna Hungariae, Poloniae, Russiae, Prussiae & Valachiae from Lorenz Fries's (1489–1531) edition of Ptolemy's Geographia, printed in Strasbourg by Johannes Grüninger (1455–1531) in 1525. National Library of Poland (ZZK 14 634), 115.0 MP full-resolution scan.",
+			"categories": [
+				"1525 maps",
+				"Maps by Lorenz Fries",
+				"Old maps of Poland",
+				"Old maps of Hungary",
+				"16th-century woodcuts"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1525",
+			"author_override": "Lorenz Fries (1489–1531), printed by Johannes Grüninger (1455–1531)"
+		},
+		{
+			"seq": 10,
+			"stem": "Mathieu Dumas - Précis des événemens militaires Campagne 1800 Paris 1816 map 76 MP (Polona ZZK 0.697)",
+			"description_en": "Napoleonic campaign map from Mathieu Dumas's (1753–1837) Précis des événemens militaires: Campagne 1800, engraved by Ambroise Tardieu (1788–1841) and published in Paris by Treuttel et Würtz in 1816. National Library of Poland (ZZK 0.697), 75.5 MP full-resolution scan.",
+			"categories": [
+				"1816 maps",
+				"War of the Second Coalition",
+				"Mathieu Dumas"
+			],
+			"date_override": "1816"
+		},
+		{
+			"seq": 11,
+			"stem": "Sebastian Münster and Johannes Honterus - De regno et tota regione Poloniae woodcut map Basel 1559 38 MP (Polona ZZK 22 654)",
+			"description_en": "Renaissance woodcut map of Poland and Sarmatia (De regno & tota regione Poloniae, Liber IIII) after Johannes Honterus (1498–1549) in Sebastian Münster's (1488–1552) Cosmographia, printed in Basel by Heinrich Petri in 1559. National Library of Poland (ZZK 22 654), 37.8 MP full-resolution scan.",
+			"categories": [
+				"1559 maps",
+				"Maps by Sebastian Münster",
+				"Old maps of Poland",
+				"16th-century woodcuts"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1559",
+			"author_override": "Sebastian Münster (1488–1552) after Johannes Honterus (1498–1549)"
+		},
+		{
+			"seq": 13,
+			"stem": "Matthäus Merian - Linz panorama and fortified town plan copperplate engraving 1646 36 MP (Polona G.67619-I)",
+			"description_en": "Copperplate panoramic view and fortified town plan of Linz (Lintz), engraved by Matthäus Merian the Elder (1593–1650) in 1646. National Library of Poland (G.67619/I), 36.1 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Linz",
+				"17th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1646"
+		},
+		{
+			"seq": 14,
+			"stem": "Matthäus Merian - Rüdesheim am Rhein panoramic engraving 1646 21 MP (Polona G.67621-I)",
+			"description_en": "Copperplate Rhine riverfront panorama of Rüdesheim am Rhein (Rüdesheim), engraved by Matthäus Merian the Elder (1593–1650) in 1646. National Library of Poland (G.67621/I), 21.4 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Rüdesheim am Rhein",
+				"17th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1646"
+		},
+		{
+			"seq": 15,
+			"stem": "Francesco Bartolozzi after Giustino Menescardi - Triumph of Faith engraving 1758 74 MP (Polona G.31163-WAF.256)",
+			"description_en": "Large Rococo copperplate engraving Triumph of Faith (Triumf wiary), engraved by Francesco Bartolozzi (1727–1815) after Giustino Menescardi (ca. 1720–post 1779) around 1758. National Library of Poland (G.31163/WAF.256), 74.2 MP full-resolution scan.",
+			"categories": [
+				"Francesco Bartolozzi",
+				"18th-century engravings"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1758"
+		},
+		{
+			"seq": 16,
+			"stem": "Caspar Merian - Portrait of King Michał Korybut Wiśniowiecki engraving 1677 (Polona G.57123-I)",
+			"description_en": "Baroque copperplate portrait engraving of King of Poland Michał Korybut Wiśniowiecki (1640–1673), engraved by Caspar Merian (1627–1686) in 1677. National Library of Poland (G.57123/I), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Caspar Merian",
+				"Michał Korybut Wiśniowiecki",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "1677"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Engraved vignette dated 1777 (Polona E.4173)",
+			"description_en": "Fine copperplate etching by Polish-German printmaker Daniel Nikolaus Chodowiecki (1726–1801), dated 1777. National Library of Poland (E.4173), 19.5 MP full-resolution scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1777"
+		},
+		{
+			"seq": 18,
+			"stem": "Franciszek Orłowski - Portrait of engraver Jeremias Falck 1801-1820 69 MP (Polona G.10852-III)",
+			"description_en": "Large-format oval portrait print of Gdańsk Baroque master engraver Jeremias Falck (ca. 1610–1677), created by Franciszek Orłowski (fl. ca. 1801–1820). National Library of Poland (G.10852/III), 68.7 MP full-resolution scan.",
+			"categories": [
+				"Jeremias Falck",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1801–1820"
+		},
+		{
+			"seq": 19,
+			"stem": "Wolfgang Kilian - Portrait of Adam von Waldstein engraving pre-1662 71 MP (Polona G.45657-AFG.60-IV)",
+			"description_en": "Baroque copperplate portrait engraving of Bohemian statesman Adam von Waldstein (Adam Herr von Wallenstein, 1570–1638), engraved by Wolfgang Kilian (1581–1662) before 1662. National Library of Poland (G.45657/AFG.60/IV), 70.9 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Wolfgang Kilian",
+				"17th-century engraved portraits"
+			],
+			"use_artwork_template": true,
+			"date_override": "before 1662"
+		},
+		{
+			"seq": 24,
+			"stem": "Friedrich Albert Schwartz - North German Brick Gothic tower albumen photograph 1888 25 MP (Polona F-989)",
+			"description_en": "Architectural albumen photograph of a medieval North German Brick Gothic tower, photographed by Friedrich Albert Schwartz (1836–1906) in 1888. John Paul II Catholic University of Lublin Library (F-989), 24.7 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Friedrich Albert Schwartz",
+				"1888 photographs",
+				"Brick Gothic"
+			],
+			"date_override": "1888"
+		},
+		{
+			"seq": 26,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 69 (19 January 1861) Tadeusz Czacki front page (Polona 1861)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Tygodnik Illustrowany, Vol. 3, No. 69 (19 January 1861), featuring a portrait of historian Tadeusz Czacki, published in Warsaw by Józef Unger (1817–1874). National Library of Poland, 17.3 MP full-resolution scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"Tadeusz Czacki",
+				"1861 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-01-19",
+			"author_override": "Published by Józef Unger (1817–1874)"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanisław Moniuszko - Do Niemna sonnet by Adam Mickiewicz Vilnius Zawadzki ca 1870 title page (Polona Mus.III.164.160)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Do Niemna (sonnet by Adam Mickiewicz), published in Vilnius by Józef Zawadzki around 1870. National Library of Poland (Mus.III.164.160), 13.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"Adam Mickiewicz",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Six Romances and Songs No. 32 Kazak Moscow Jurgenson 1885 title page (Polona Mus.III.128.567)",
+			"description_en": "Russian-language title page of Stanisław Moniuszko's (1819–1872) Six Romances and Songs (No. 32 Kazak, Russian translation by Vladimir Benediktov, 1807–1873), published in Moscow by P. Jurgenson in 1885. National Library of Poland (Mus.III.128.567), 24.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - Siódmy śpiewnik domowy Sen Le songe Warsaw ca 1876 title page (Polona BJ Muz. 10107 III 11)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Siódmy śpiewnik domowy (containing Sen / Le songe after Marceline Desbordes-Valmore, trans. Maksymilian Radziszewski), published in Warsaw by Aleksandra Müller and Adolf Kowalski around 1876. Jagiellonian Library (BJ Muz. 10107 III 11), 15.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1876"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanisław Moniuszko - Pan Chorąży polonez from Hrabina Vilnius Zawadzki ca 1860 title page (Polona Mus.III.162.214 Cim.)",
+			"description_en": "Early lithographed title page of Stanisław Moniuszko's (1819–1872) Pan Chorąży (polonaise before Act 3 of Hrabina arranged for piano), published in Vilnius by Józef Zawadzki (printed in Leipzig by C. G. Röder) around 1860. National Library of Poland (Mus.III.162.214 Cim.), 13.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Stanisław Moniuszko - Halka opéra en quatre actes partition pour piano seul Warsaw 1864 title page (Polona BJ Muz. 156 III)",
+			"description_en": "Title page of the solo piano score of Stanisław Moniuszko's (1819–1872) four-act opera Halka, published in Warsaw by Gebethner & Wolff in 1864. Jagiellonian Library (BJ Muz. 156 III), 13.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Halka",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanisław Moniuszko - Sześć śpiewów Piast Kraków Wildt ca 1870 title page (Polona BJ Muz. 13706 III 2)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Sześć śpiewów (No. 2 Piast, lyrics by Maria Ilnicka, 1825–1897), published in Kraków by Juliusz Wildt around 1870. Jagiellonian Library (BJ Muz. 13706 III 2), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanisław Moniuszko - Mazury na fortepian Vilnius ca 1850 title page (Polona Mus.III.72.669 Cim.)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Mazury for piano, published in Vilnius around 1850. National Library of Poland (Mus.III.72.669 Cim.), 12.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		}
+	]
+}
