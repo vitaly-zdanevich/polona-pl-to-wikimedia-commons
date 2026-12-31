@@ -1,0 +1,212 @@
+{
+	"batch": 314,
+	"description": "Polona Batch 314 (1792 Chodowiecki Constitution of 3 May & Treaty of Jassy etchings, 66 MP Rastrelli Winter Palace parquet, Wierix St. Stanislaus Kostka, Collaert Orpheus, 50 MP Dietrich Mikolaj Wolski, Rzewuski wedding group, 48 MP Moniuszko manuscript & 1860 Tellefsen Chopin)",
+	"creator_death_years": {
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Wierix, Antoine (ca 1555-1604)": 1604,
+		"Collaert, Adriaen (ca 1560-1618)": 1618,
+		"Dietrich, Adolf Fryderyk (1817-1860)": 1860,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Moniuszko, Stanisław (1819-1872) Kompozytor": 1872,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Daniel Chodowiecki - Constitution of 3 May 1791 Die neue Polnische Constitution etching Goettingen 1792 (Polona G.1374)",
+			"description_en": "1792 etching by Daniel Chodowiecki (1726–1801) from Begebenheiten aus der neueren Zeitgeschichte (No. 2, Göttingen: J. C. Dieterich), allegorically celebrating the Polish Constitution of 3 May 1791 (Die neue Polnische Constitution / La nouvelle Constitution Polonoise). National Library of Poland (G.1374), 6.0 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Constitution of 3 May 1791",
+				"1792 prints"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 2,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Arzts marriage proposal etching 1780 (Polona G.1479 Sz.)",
+			"description_en": "1780 genre etching by Daniel Chodowiecki (1726–1801) depicting a humorous physician's marriage proposal (Heirats Antrag des Arzts / Proposition de mariage du médecin, plate 4). National Library of Poland (G.1479/Sz.), 9.1 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Physicians in art",
+				"1780 prints"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 3,
+			"stem": "Daniel Chodowiecki - Treaty of Jassy peace between Russia and Turkey etching Goettingen 1792 (Polona G.1375 Sz.7)",
+			"description_en": "1792 etching by Daniel Chodowiecki (1726–1801) from Begebenheiten aus der neueren Zeitgeschichte (No. 6, Göttingen: J. C. Dieterich), allegorizing the Treaty of Jassy between Russia and the Ottoman Empire. National Library of Poland (G.1375/Sz.7).",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1792 prints"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 4,
+			"stem": "Daniel Chodowiecki - Die Kinder Frankreichs drohen ihrer Mutter French Revolution etching Goettingen 1792 (Polona G.1376 Sz.7)",
+			"description_en": "1792 etching by Daniel Chodowiecki (1726–1801) from Begebenheiten aus der neueren Zeitgeschichte (No. 4, Göttingen: J. C. Dieterich), allegorizing the turmoil of the French Revolution (Die Kinder Frankreichs drohen ihrer Mutter). National Library of Poland (G.1376/Sz.7).",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"French Revolution in art",
+				"1792 prints"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 5,
+			"stem": "Francesco Bartolomeo Rastrelli - Fourth Winter Palace parquet floor design for Empress Elizabeth pre-1762 66 MP (Polona R.5397)",
+			"description_en": "Polychrome architectural drawing (pre-1762) by Francesco Bartolomeo Rastrelli (ca. 1700–1771) depicting an inlaid parquet floor design for the private apartments of Empress Elizabeth of Russia in the Fourth Winter Palace, Saint Petersburg. National Library of Poland (R.5397), 66.0 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"Parquetry",
+				"18th-century architectural drawings"
+			],
+			"date_override": "pre-1762"
+		},
+		{
+			"seq": 6,
+			"stem": "Antoine Wierix II - Saint Stanislaus Kostka receiving Holy Communion from angels engraving pre-1604 (Polona G.8245)",
+			"description_en": "Copperplate devotional engraving (pre-1604) by Flemish engraver Antoine Wierix II (ca. 1555–1604) depicting Saint Stanislaus Kostka receiving Holy Communion from angels accompanied by Saint Barbara. National Library of Poland (G.8245), 5.5 MP scan.",
+			"categories": [
+				"Antonius Wierix",
+				"Stanisław Kostka",
+				"16th-century engravings"
+			],
+			"date_override": "pre-1604"
+		},
+		{
+			"seq": 7,
+			"stem": "Adriaen Collaert - Orpheus charming the animals Animalium quadrupedum title plate engraving ca 1597 (Polona G.26014 I)",
+			"description_en": "Engraved title plate (ca. 1597) by Adriaen Collaert (ca. 1560–1618) for Animalium quadrupedum omnis generis verae et artificiosissimae delineationes, depicting Orpheus playing music surrounded by quadrupeds. National Library of Poland (G.26014/I), 16.1 MP plate scan.",
+			"categories": [
+				"Adriaen Collaert",
+				"Orpheus",
+				"1590s prints"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1597"
+		},
+		{
+			"seq": 8,
+			"stem": "Adolf Fryderyk Dietrich - Portrait of Grand Crown Marshal Mikolaj Wolski engraving pre-1860 50 MP (Polona G.29069 II)",
+			"description_en": "Engraved portrait (pre-1860) by Adolf Fryderyk Dietrich (1817–1860) depicting Polish-Lithuanian Grand Crown Marshal Mikołaj Wolski (1553–1630), with facsimile signature underneath. National Library of Poland (G.29069/II), 50.1 MP full-resolution scan.",
+			"categories": [
+				"Mikołaj Wolski (1553–1630)",
+				"19th-century engraved portraits of men"
+			],
+			"date_override": "pre-1860"
+		},
+		{
+			"seq": 10,
+			"stem": "Walery Rzewuski - Portrait of child Jozio Zaluski cabinet photograph Krakow 1879-1880 (Polona F.96091 G)",
+			"description_en": "Cabinet albumen studio portrait (1879–1880) taken in Kraków by Walery Rzewuski (1837–1888), portraying the boy Józio Załuski. National Library of Poland (F.96091/G), 25.8 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs of children"
+			],
+			"date_override": "1879-1880"
+		},
+		{
+			"seq": 12,
+			"stem": "Walery Rzewuski - Polish peasant wedding group studio photograph Krakow ca 1875 (Polona F.82269 G)",
+			"description_en": "Cabinet albumen ethnographic group photograph (ca. 1875) taken in Kraków by Walery Rzewuski (1837–1888), depicting a Polish peasant wedding party in traditional folk dress with a bass fiddler. National Library of Poland (F.82269/G), 27.2 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Traditional clothing of Poland in historical images",
+				"Wedding ceremonies in Poland",
+				"1870s photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 13,
+			"stem": "Walery Rzewuski - Portrait of Stanislaw Gorski carte de visite Krakow ca 1877 (Polona F.3136 W)",
+			"description_en": "Carte-de-visite albumen studio portrait (ca. 1877) taken in Kraków by Walery Rzewuski (1837–1888), portraying Stanisław Górski. National Library of Poland (F.3136/W), 9.6 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of men"
+			],
+			"date_override": "ca. 1877"
+		},
+		{
+			"seq": 15,
+			"stem": "Walery Rzewuski - Portrait of Dr. Marceli Dobrowolski carte de visite Krakow 1870-1873 (Polona F.96092 W)",
+			"description_en": "Carte-de-visite albumen profile portrait (1870–1873) taken in Kraków by Walery Rzewuski (1837–1888), portraying Dr. Marceli Dobrowolski of Kraków. National Library of Poland (F.96092/W), 10.9 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs of men"
+			],
+			"date_override": "1870-1873"
+		},
+		{
+			"seq": 17,
+			"stem": "Stanislaw Moniuszko - Wlasny stroj song manuscript score ca 1865 48 MP (Polona Mus.45)",
+			"description_en": "19th-century musical manuscript score (ca. 1865) of Stanisław Moniuszko's (1819–1872) song Własny strój (lyrics by Józef Grajnert, 1831–1910). National Library of Poland (Mus.45), 47.6 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Musical manuscripts"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 18,
+			"stem": "Stanislaw Moniuszko - Szesc piesni No. 2 Duma podolska Zupanski edition title page Poznan 1873-1882 (Polona Mus.III.71.047 2 Cim.)",
+			"description_en": "Title page (1873–1882) of Stanisław Moniuszko's (1819–1872) Sześć pieśni, No. 2 (Duma podolska, lyrics by Tymon Zaborowski, 1799–1828), published in Poznań by Jan Konstanty Żupański (1804–1883). National Library of Poland (Mus.III.71.047/2 Cim.), 22.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "1873-1882"
+		},
+		{
+			"seq": 19,
+			"stem": "Stanislaw Moniuszko - Straszny dwor Act 4 No. 14 Aria Hanny score page Warsaw ca 1880 (Polona Mus.III.98.444 14)",
+			"description_en": "First score page (ca. 1880) of Hanna's Aria (Act IV, No. 14, Dziwny niepokój duszą mą włada) from Stanisław Moniuszko's (1819–1872) opera The Haunted Manor (Straszny dwór, libretto by Jan Chęciński, 1826–1874), published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.98.444/14), 21.1 MP scan.",
+			"categories": [
+				"Straszny dwór",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 20,
+			"stem": "Stanislaw Moniuszko - Pierwszy Spiewnik Domowy No. 16 Dziad i baba title page Warsaw ca 1864 (Polona Mus.III.94.646 16)",
+			"description_en": "Title page (ca. 1864) of Stanisław Moniuszko's (1819–1872) Pierwszy Śpiewnik Domowy, No. 16 (Dziad i baba, lyrics by Józef Ignacy Kraszewski, 1812–1887), published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.94.646/16), 21.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "ca. 1864"
+		},
+		{
+			"seq": 21,
+			"stem": "Stanislaw Moniuszko - Msza Swieta Mass for two sopranos alto and organ title page Warsaw ca 1880 (Polona Mus.III.77.416)",
+			"description_en": "Title page (ca. 1880) of Stanisław Moniuszko's (1819–1872) Msza Święta (Mass for two sopranos, alto, and organ, text by Antoni Edward Odyniec, 1804–1885), published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.77.416), 21.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 22,
+			"stem": "Fryderyk Chopin - Collection des oeuvres pour le piano 6e livr. Thomas Tellefsen edition Paris 1860 (Polona Mus.III.124.940 6 Cim.)",
+			"description_en": "Illustrated title page (1860) of Frédéric Chopin's (1810–1849) Collection des œuvres pour le piano, 6th livraison (1 Bolero, 4 Ballades, 1 Barcarolle), edited by Chopin's pupil Thomas Tellefsen (1823–1874) and published in Paris by S. Richault. National Library of Poland (Mus.III.124.940/6 Cim.), 12.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"Thomas Tellefsen",
+				"1860s music"
+			],
+			"date_override": "1860"
+		}
+	]
+}
