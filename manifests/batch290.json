@@ -1,0 +1,316 @@
+{
+	"batch": 290,
+	"summary_title": "Add Polona Batch 290 (26 verified full-res scans)",
+	"summary_body": "26 curated full-resolution scans (COM:OVERCAT parent-pruned): 1654 Vilnius Basilian Press Galecki Chalecki sermon, ca. 1669 Krakow Liberiusz & 1677 Torun Joachim Frisich, seven 19-130 MP maps (130 MP Reymann/Fils Krakow-Czestochowa Upland, 77 MP 1844 Slowaczynski Galicia, 72 MP Handtke Stralsund, 63 MP 1821 Glogow, 50 MP 1693 Nicolas de Fer Syracuse, 43 MP 1734 Pomerania, ca. 1610 Wratislavia bird-eye plan), four master prints (47 MP Seweryn Oleszczynski Jozef Karol Skrodzki, 1820 Dietrich Temple of the Sibyl in Pulawy, two 1629-1631 Jacques Callot Passion etchings), six studio-verified Karol Beyer & Jan Mieczkowski photographs (General Jakub Lewinski 1861, autographed Adolf Hennel 1864, Zelenski brothers 1880, 20 MP Gacki couple), and six Moniuszko scores.",
+	"creator_death_years": {
+		"Liberiusz, Jacek (1599-1673). Autor": 1673,
+		"Gałecki, Antoni Mikołaj (?-non ante 1666)": 1690,
+		"Frisich, Joachim (1638-1684)": 1684,
+		"Fer, Nicolas de (1646-1720) Autor": 1720,
+		"Handtke, Friedrich H. (1815-1879)": 1879,
+		"Fils, August Wilhelm von (1799-1878) Autor Rysunki": 1878,
+		"Słowaczyński, Jędrzej (1807-1847) Autor": 1847,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jacek Liberiusz - Przyłbica żołnierska St. Ignatius sermon Kraków ca 1669 title page (Polona SD XVII.3.936 adl.)",
+			"description_en": "Title page of Przyłbica żołnierska z bogatym pszczół rojem (sermon on Saint Ignatius of Loyola) by Kraków preacher Jacek Liberiusz (1599–1673), printed in Kraków by Baltazar Śmieszkowic around 1669. National Library of Poland (SD XVII.3.936 adl.), 8.6 MP full-resolution scan.",
+			"categories": [
+				"1660s books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1669"
+		},
+		{
+			"seq": 3,
+			"stem": "Antoni Mikołaj Gałecki - Strzała wiecznej szczęśliwości Mikołaj Krzysztof Chalecki funeral sermon Vilnius 1654 title page (Polona SD XVII.3.15955)",
+			"description_en": "Woodcut-bordered title page of Strzała wiecznej szczęśliwości, funeral sermon for Voivode of Nowogródek Mikołaj Krzysztof Chalecki by Antoni Mikołaj Gałecki, printed in Vilnius at the Holy Trinity Basilian Press in 1654. National Library of Poland (SD XVII.3.15955), 14.8 MP full-resolution scan.",
+			"categories": [
+				"1654 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 4,
+			"stem": "Joachim Frisich - Themis Heliconia sive Epigrammata Juridica Toruń Coepsel 1677 title page (Polona BJ St. Dr. 18780 I)",
+			"description_en": "Title page of Themis Heliconia sive Epigrammata Juridica by German-Polish jurist and poet Joachim Frisich (1638–1684), printed in Toruń by Johann Coepsel in 1677. Jagiellonian Library (BJ St. Dr. 18780 I), 8.9 MP full-resolution scan.",
+			"categories": [
+				"1677 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1677"
+		},
+		{
+			"seq": 5,
+			"stem": "Nicolas de Fer - Siracuse ou Siracous Syracuse fortified harbor plan Paris 1693 50 MP (Polona ZZK 19 012)",
+			"description_en": "Copperplate fortified port plan Siracuse ou Siracous (Syracuse, Sicily) by French royal geographer Nicolas de Fer (1646–1720), published in Paris in 1693. National Library of Poland (ZZK 19 012), 49.9 MP full-resolution scan.",
+			"categories": [
+				"1693 maps",
+				"Maps by Nicolas de Fer",
+				"Old maps of Syracuse"
+			],
+			"date_override": "1693"
+		},
+		{
+			"seq": 6,
+			"stem": "Wratislavia Silesiae Metropolis - panoramic bird-eye plan of Wrocław ca 1610 19 MP (Polona ZZK 6 983)",
+			"description_en": "Early 17th-century copperplate bird's-eye view and city plan Wratislavia Silesiae Metropolis (Wrocław, Lower Silesia), ca. 1610. National Library of Poland (ZZK 6 983), 19.0 MP full-resolution scan.",
+			"categories": [
+				"1610s maps",
+				"Old maps of Wrocław"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1610",
+			"author_override": "Anonymous European cartographer (ca. 1610)"
+		},
+		{
+			"seq": 8,
+			"stem": "Henri du Sauzet - Duché de Pomeranie Amsterdam 1734 map 43 MP (Polona ZZK 31 387)",
+			"description_en": "Hand-outlined copperplate map Duché de Pomeranie (Duchy of Pomerania), published in Amsterdam by Henri du Sauzet (1687–1754) in 1734. National Library of Poland (ZZK 31 387), 42.5 MP full-resolution scan.",
+			"categories": [
+				"1734 maps",
+				"Old maps of Pomerania"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1734",
+			"author_override": "Published by Henri du Sauzet (1687–1754)"
+		},
+		{
+			"seq": 9,
+			"stem": "Friedrich H. Handtke - Regierungs-Bezirk Stralsund Glogau Flemming ca 1847 72 MP (Polona ZZK 457)",
+			"description_en": "Hand-outlined lithographed map Regierungs-Bezirk Stralsund (Stralsund district and Rügen island, Pomerania) by Friedrich H. Handtke (1815–1879), published in Glogau by Carl Flemming around 1847. National Library of Poland (ZZK 457), 71.9 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Pomerania",
+				"Maps by Friedrich Handtke"
+			],
+			"date_override": "ca. 1847"
+		},
+		{
+			"seq": 10,
+			"stem": "August Wilhelm von Fils and Reymann - Jura Krakowsko-Częstochowska Siewierz Krakau 1831-1847 130 MP (Polona ZZK S-22 190 A)",
+			"description_en": "Detailed Reymann Special-Karte topographic sheet covering Siewierz, Kraków, and the Kraków-Częstochowa Upland by August Wilhelm von Fils (1799–1878) and Gottlob Daniel Reymann (1759–1837), 1831–1847. National Library of Poland (ZZK S-22 190 A), 129.9 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Lesser Poland",
+				"Old maps of Silesia"
+			],
+			"date_override": "1831–1847"
+		},
+		{
+			"seq": 11,
+			"stem": "Jędrzej Słowaczyński - Karta Królestwa Galicyi i Lodomeryi Paris 1844 77 MP (Polona ZZK 426)",
+			"description_en": "Polish-language hand-outlined map Karta Królestwa Galicyi i Lodomeryi (Kingdom of Galicia and Lodomeria) by Jędrzej Słowaczyński (1807–1847), published in Paris in 1844. National Library of Poland (ZZK 426), 77.3 MP full-resolution scan.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Polish-language maps"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 12,
+			"stem": "Gross Glogau Głogów - early topographic map sheet 1816-1821 63 MP (Polona ZZK S-8 791 A)",
+			"description_en": "Early 19th-century hand-outlined topographic map sheet covering Głogów (Gross Glogau, Lower Silesia), engraved by Jäck between 1816 and 1821. National Library of Poland (ZZK S-8 791 A), 63.0 MP full-resolution scan.",
+			"categories": [
+				"1820s maps",
+				"Old maps of Silesia",
+				"Głogów"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1816–1821",
+			"author_override": "Engraved by Jäck (1816–1821)"
+		},
+		{
+			"seq": 13,
+			"stem": "Seweryn Oleszczyński - Portrait of physicist Józef Karol Skrodzki lithograph 1825-1850 47 MP (Polona G.28186-II)",
+			"description_en": "Lithographed portrait of Polish physicist and Rector of the University of Warsaw Józef Karol Skrodzki (1787–1832), drawn by Seweryn Oleszczyński (1801–1876) between 1825 and 1850. National Library of Poland (G.28186/II), 47.4 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"Józef Skrodzki",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1825–1850"
+		},
+		{
+			"seq": 17,
+			"stem": "Fryderyk Dietrich - Temple de la Sybille à Puławy aquatint 1820 (Polona G.34028)",
+			"description_en": "Hand-tinted architectural view Temple de la Sybille à Puławy (Temple of the Sibyl in Czartoryski Park, Puławy), engraved by Friedrich Christoph (Fryderyk) Dietrich (1779–1847) in 1820. National Library of Poland (G.34028), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Sybil Temple in Puławy",
+				"19th-century prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1820"
+		},
+		{
+			"seq": 18,
+			"stem": "Jacques Callot - Les Mystères de la Passion Scene 4 Crowning with Thorns etching 1629-1631 (Polona G.2366-Sz.)",
+			"description_en": "Miniature Baroque etching Scene 4 (Crowning with Thorns) from the cycle Les Mystères de la Passion, etched by Jacques Callot (1592–1635) in 1629–1631. National Library of Poland (G.2366/Sz.), 1.8 MP full-resolution scan.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"Jesus Christ being crowned with thorns"
+			],
+			"use_artwork_template": true,
+			"date_override": "1629–1631"
+		},
+		{
+			"seq": 19,
+			"stem": "Jacques Callot - Les Mystères de la Passion Scene 12 Harrowing of Hell etching 1629-1631 (Polona G.2360-Sz.)",
+			"description_en": "Miniature circular Baroque etching Scene 12 (Descent into Limbo / Harrowing of Hell) from the cycle Les Mystères de la Passion, etched by Jacques Callot (1592–1635) in 1629–1631. National Library of Poland (G.2360/Sz.), 1.8 MP full-resolution scan.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"Harrowing of Hell"
+			],
+			"use_artwork_template": true,
+			"date_override": "1629–1631"
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Beyer - Portrait of Róża Zamoyska née Potocka Warsaw pre-1862 (Polona F.13949)",
+			"description_en": "Albumen carte-de-visite portrait tentatively identified as Countess Róża Zamoyska née Potocka, photographed in Warsaw by Karol Beyer (1818–1877) before 1862 (Photographie de Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.13949), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1862"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Portrait of an elderly woman Warsaw ca 1860 (Polona F.13962-AFF.I-13)",
+			"description_en": "Albumen oval carte-de-visite portrait of an unidentified elderly woman, photographed in Warsaw by Karol Beyer (1818–1877) around 1860 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.13962/AFF.I-13), 0.9 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Portrait of General Jakub Lewiński Warsaw 1861 (Polona F.6686)",
+			"description_en": "Albumen carte-de-visite standing portrait of Polish Napoleonic and November Uprising Brigadier General Jakub Lewiński (1792–1867), photographed in Warsaw by Karol Beyer (1818–1877) in 1861 (Zakład Fotograficzny Karola Beyera studio imprint on verso). National Library of Poland (F.6686), 4.6 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Jakub Lewiński",
+				"1861 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Studio portrait of a married couple from the Gacki family Warsaw 1860-1869 20 MP (Polona F.46925-AFF.I-39)",
+			"description_en": "Albumen studio double portrait of a married couple from the Gacki family circle, photographed in Warsaw by Jan Mieczkowski (1830–1889) between 1860 and 1869 (J. Mieczkowski w Warszawie studio imprint on verso). National Library of Poland (F.46925/AFF.I-39), 19.8 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs"
+			],
+			"date_override": "1860–1869"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Group portrait of Władysław, Kazimierz and Stanisław Żeleński Warsaw 1880 (Polona F.43050)",
+			"description_en": "Albumen group portrait of brothers Władysław, Kazimierz, and Stanisław Żeleński (including composer Władysław Żeleński), photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1880 (Jan Mieczkowski w Warszawie imprint on recto and verso). National Library of Poland (F.43050), 2.8 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880 portrait photographs",
+				"Group portraits"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Autographed portrait of journalist Adolf Hennel Warsaw 1864 (Polona F.27396)",
+			"description_en": "Albumen studio portrait of Polish journalist and January Uprising activist Adolf Hennel (1829–1869), photographed in Warsaw by Jan Mieczkowski (1830–1889) and autographed by Hennel on verso on 19 August 1864 (Jan Mieczkowski Fotograf w Warszawie stamp on verso). National Library of Poland (F.27396), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1864 portrait photographs"
+			],
+			"date_override": "1864"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Hrabina Act 1 No. 5 Pieśń Chorążego Warsaw ca 1865 title page 30 MP (Polona Mus.III.127.480)",
+			"description_en": "Thematic-incipit title page of Stanisław Moniuszko's (1819–1872) opera Hrabina (libretto by Włodzimierz Wolski), Act 1 No. 5 Pieśń Chorążego, published in Warsaw by G. Gebethner i Spółka around 1865. National Library of Poland (Mus.III.127.480), 29.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - Dwie piosnki Agatki lyrics by Józef Korzeniowski Warsaw Friedlein 1852 score 30 MP (Polona Mus.III.127.878)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) Dwie piosnki Agatki (lyrics by Józef Korzeniowski, 1797–1863), published in Warsaw by Rudolf Friedlein in 1852. National Library of Poland (Mus.III.127.878), 29.7 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Sheet music"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 30,
+			"stem": "Stanisław Moniuszko - Mazur weselny for piano Warsaw Gebethner and Wolff ca 1880 title page 31 MP (Polona Mus.III.127.799)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) Mazur weselny for piano (dedicated to Aleksander Wańkowicz), published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.127.799), 31.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Stanisław Moniuszko - Jawnuta No. 1 Overture for piano Warsaw Sennewald ca 1860 title page 30 MP (Polona Mus.III.127.070 Cim.)",
+			"description_en": "Lithographed title page of Stanisław Moniuszko's (1819–1872) two-act operetta Jawnuta, No. 1 Overture arranged for piano, published in Warsaw by Gustaw Sennewald around 1860. National Library of Poland (Mus.III.127.070 Cim.), 29.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanisław Moniuszko - Pierwszy śpiewnik domowy Kochać Warsaw Friedlein 1853 title page (Polona Mus.III.145.108)",
+			"description_en": "Ornamental title page of Stanisław Moniuszko's (1819–1872) Pierwszy śpiewnik domowy (containing Kochać, lyrics by Julian Korsak, 1807–1855), published in Warsaw by Rudolf Friedlein in 1853. National Library of Poland (Mus.III.145.108), 21.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanisław Moniuszko - Flis No. 3 piano excerpts arr. Wilhelm Troschel Warsaw ca 1870 illustrated title page 26 MP (Polona Mus.III.63.099-3)",
+			"description_en": "Illustrated riverfront lithographed title page of Stanisław Moniuszko's (1819–1872) opera Flis (No. 3 piano excerpts arranged by Wilhelm Troschel, 1823–1887), published in Warsaw by Gustaw Sennewald around 1870. National Library of Poland (Mus.III.63.099/3), 25.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
