@@ -1,0 +1,195 @@
+{
+	"batch": 316,
+	"description": "Polona Batch 316 (72 MP 1818 Zygmunt Vogel Belweder Palace lithograph, Chodowiecki etchings, Boleslaw & Walery Rzewuski portraits, Moniuszko Vilnius/Warsaw/Moscow scores & Dunin-Marcinkiewicz manuscript)",
+	"creator_death_years": {
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Rzewuski, Bolesław (ca 1845-1880)": 1880,
+		"Rzewuski, Walery (1837-1888) Fotografie": 1888,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Rzewuski, Bolesław (ca 1845-1880). Fotografie": 1880,
+		"Moniuszko, Stanisław (1819-1872). Kompozytor": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Daniel Chodowiecki - Adelheid von Veltheim plate 11 etching 1783 (Polona G.1327 Sz.)",
+			"description_en": "1783 literary etching (plate 11) by Daniel Chodowiecki (1726–1801) illustrating Gustav Friedrich Wilhelm Großmann's opera libretto Adelheid von Veltheim. National Library of Poland (G.1327/Sz.), 9.1 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1783 prints"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 2,
+			"stem": "Daniel Chodowiecki - Johann Bunkels Leben plate 13 Arcadian scene etching 1778 (Polona G.1256 Sz.)",
+			"description_en": "1778 literary etching (plate 13) by Daniel Chodowiecki (1726–1801) illustrating the German edition of Thomas Amory's novel The Life of John Buncle (Johann Bunkels Leben). National Library of Poland (G.1256/Sz.), 10.3 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 3,
+			"stem": "Daniel Chodowiecki - Johann Bunkels Leben plate 10 country cottage scene etching 1778 (Polona G.13325 II)",
+			"description_en": "1778 literary etching (plate 10) by Daniel Chodowiecki (1726–1801) illustrating the German edition of Thomas Amory's novel The Life of John Buncle (Johann Bunkels Leben). National Library of Poland (G.13325/II), 19.9 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 4,
+			"stem": "Zygmunt Vogel - View of Belweder Palace in Warsaw lithograph 1818 72 MP (Polona G.860 Sz.)",
+			"description_en": "1818 lithograph by Zygmunt Vogel (1764–1826) depicting a panoramic view of Belweder Palace and its parklands in Warsaw (Widok Belwederu). National Library of Poland (G.860/Sz.), 71.5 MP full-resolution scan.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Belweder",
+				"1818 lithographs"
+			],
+			"date_override": "1818"
+		},
+		{
+			"seq": 6,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Oden Dichters marriage proposal etching 1780 (Polona G.1481 Sz.)",
+			"description_en": "1780 genre etching by Daniel Chodowiecki (1726–1801) depicting a humorous ode-poet's marriage proposal (Heirats Antrag des Oden Dichters / Proposition de mariage du poëte, plate 6). National Library of Poland (G.1481/Sz.), 8.8 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1780 prints"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 9,
+			"stem": "Boleslaw Rzewuski - Portrait of a man from the Gacki family carte de visite Radom 1866-1880 (Polona F.46918 AFF.I-39)",
+			"description_en": "Carte-de-visite albumen studio portrait (1866–1880) taken in Radom by pioneer Radom photographer Bolesław Rzewuski (ca. 1845–1880), portraying a gentleman from the Gacki family. National Library of Poland (F.46918/AFF.I-39), 19.1 MP scan.",
+			"categories": [
+				"1870s portrait photographs of men",
+				"History of Radom"
+			],
+			"date_override": "1866-1880"
+		},
+		{
+			"seq": 10,
+			"stem": "Walery Rzewuski - Portrait of Adam Kicinski in Polish kontusz robe carte de visite Krakow pre-1887 (Polona F.2549 W)",
+			"description_en": "Full-length carte-de-visite albumen photograph (pre-1887) taken in Kraków by Walery Rzewuski (1837–1888), portraying Adam Kiciński in traditional Polish nobleman's kontusz attire. National Library of Poland (F.2549/W), 3.9 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Long frock-coat Kontusz",
+				"1880s portrait photographs of men"
+			],
+			"date_override": "pre-1887"
+		},
+		{
+			"seq": 11,
+			"stem": "Walery Rzewuski - Portrait of an unidentified woman in a white veil carte de visite Krakow 1868-1870 (Polona F.86068 W)",
+			"description_en": "Carte-de-visite albumen portrait (1868–1870) taken in Kraków by Walery Rzewuski (1837–1888), portraying an unidentified young woman wearing a white veil. National Library of Poland (F.86068/W), 11.9 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs of women"
+			],
+			"date_override": "1868-1870"
+		},
+		{
+			"seq": 13,
+			"stem": "Boleslaw Rzewuski - Portrait of an unidentified bearded man carte de visite Radom ca 1870 (Polona F.29990 W)",
+			"description_en": "Carte-de-visite albumen studio portrait (ca. 1870) taken in Radom by pioneer Radom photographer Bolesław Rzewuski (ca. 1845–1880). National Library of Poland (F.29990/W), 26.9 MP scan.",
+			"categories": [
+				"1870s portrait photographs of men",
+				"History of Radom"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 15,
+			"stem": "Boleslaw Rzewuski - Portrait of Julian Weiss seated with dog carte de visite Radom pre-1876 (Polona F.2981 W)",
+			"description_en": "Carte-de-visite albumen studio portrait (pre-1876) taken in Radom by pioneer Radom photographer Bolesław Rzewuski (ca. 1845–1880), portraying Julian Weiss seated beside a small dog. National Library of Poland (F.2981/W), 13.6 MP scan.",
+			"categories": [
+				"1870s portrait photographs of men",
+				"History of Radom"
+			],
+			"date_override": "pre-1876"
+		},
+		{
+			"seq": 16,
+			"stem": "Stanislaw Moniuszko - Drugi Spiewnik Domowy Czy powroci title page Vilnius 1870 (Polona Mus.III.75.515 5)",
+			"description_en": "Ornamental title page (1870) of Stanisław Moniuszko's (1819–1872) Drugi Śpiewnik Domowy (2nd revised edition, including Czy powróci with lyrics by Józef Ignacy Kraszewski, 1812–1887), published in Vilnius by Józef Zawadzki. National Library of Poland (Mus.III.75.515/5), 12.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 17,
+			"stem": "Stanislaw Moniuszko - Hrabina opera Act 2 No. 13 Piosnka Broni score page Warsaw ca 1880 (Polona Mus.III.95.857 13)",
+			"description_en": "First score page (ca. 1880) of Bronia's Song (Act II, No. 13, Szemrze strumyk pod jaworem) from Stanisław Moniuszko's (1819–1872) opera The Countess (Hrabina, libretto by Włodzimierz Wolski, 1824–1882), published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.95.857/13), 30.0 MP scan.",
+			"categories": [
+				"Hrabina",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 18,
+			"stem": "Stanislaw Moniuszko - Halka Russian edition Act 4 No. 15 Dumka P. Jurgenson Moscow 1873 (Polona Mus.III.64.531)",
+			"description_en": "Bilingual Russian-Polish first score page (1873) of Jontek's Dumka (Act IV, No. 15) from Stanisław Moniuszko's (1819–1872) opera Halka, published in Moscow by P. Jurgenson. National Library of Poland (Mus.III.64.531), 20.0 MP scan.",
+			"categories": [
+				"Halka",
+				"Sheet music",
+				"1870s music"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 19,
+			"stem": "Stanislaw Moniuszko - Swaty song dedicated to Alfred Romer title page Vilnius ca 1855 (Polona Mus.III.75.628 Cim.)",
+			"description_en": "First edition title page (ca. 1855) of Stanisław Moniuszko's (1819–1872) song Swaty (lyrics by Edmund Wasilewski, 1814–1846; dedicated to painter Alfred Römer), published in Vilnius by Józef Zawadzki. National Library of Poland (Mus.III.75.628 Cim.), 12.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 20,
+			"stem": "Stanislaw Moniuszko - Pierwszy Spiewnik Domowy Gebethner and Wolff title page Warsaw ca 1870 (Polona Mus.III.75.605 Cim.)",
+			"description_en": "Title page (ca. 1870) of Stanisław Moniuszko's (1819–1872) Pierwszy Śpiewnik Domowy, published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.75.605 Cim.), 11.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 21,
+			"stem": "Stanislaw Moniuszko - Dwie zorze Wybor piosnek polskich title page Warsaw ca 1868 (Polona Mus.III.93.623)",
+			"description_en": "Title page (ca. 1868) of Stanisław Moniuszko's (1819–1872) song Dwie zorze (lyrics by Teofil Lenartowicz, 1822–1893) in Wybór piosnek polskich, published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.93.623), 30.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "ca. 1868"
+		},
+		{
+			"seq": 22,
+			"stem": "Stanislaw Moniuszko and Wincenty Dunin-Marcinkiewicz - Ach song manuscript score ca 1870 (Polona Mus.48 Cim.)",
+			"description_en": "19th-century manuscript vocal score (ca. 1870) of Stanisław Moniuszko's (1819–1872) song Ach!, setting lyrics by Belarusian-Polish poet and playwright Wincenty Dunin-Marcinkiewicz (1808–1884). National Library of Poland (Mus.48 Cim.), 23.3 MP scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Vintsent Dunin-Martsinkyevich",
+				"Musical manuscripts"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
