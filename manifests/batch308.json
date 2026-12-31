@@ -1,0 +1,278 @@
+{
+	"batch": 308,
+	"description": "Polona Batch 308 (186 MP 1666 Janssonius Crimea, 174 MP 1639 Scultetus Glatz, 159 MP Rovigo & 155 MP Catalonia, 122 MP 1588 Braun/Hogenberg Sulmona & Urbino, 1639 Jan Kochanowski & 1676 Morsztyn, Mieczkowski Lelewel, 1836 Chopin Op. 22)",
+	"creator_death_years": {
+		"Morsztyn, Hieronim (ok. 1581-ok. 1623) Autor": 1623,
+		"Treter, Tomasz (1547-1610) Autor": 1610,
+		"Kochanowski, Jan Autor": 1584,
+		"Dufour, Auguste Henri (1798-1865)": 1865,
+		"Scultetus, Jonas (1603-1664). Autor": 1664,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Hieronim Morsztyn - Antipasty małżeńskie Kraków Franciszek Cezary 1676 illustrated title page (Polona SD XVII.3.5723)",
+			"description_en": "Woodcut-illustrated Baroque title page of Polish poet Hieronim Morsztyn's (ca. 1581–ca. 1623) verse romance collection Antipasty małżeńskie (including Historia ucieszna o zacnej królewnie Banialuce), printed in Kraków by Franciszek Cezary in 1676. National Library of Poland (SD XVII.3.5723), 7.1 MP full-resolution scan.",
+			"categories": [
+				"1676 books",
+				"Polish-language books",
+				"17th-century woodcuts",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1676"
+		},
+		{
+			"seq": 4,
+			"stem": "Tomasz Treter - Depozyt Ciała y Krwie Iezusowey Kraków Franciszek Cezary Press 1663 title page (Polona SD XVII.3.16549)",
+			"description_en": "Red-and-black Baroque title page of Depozyt Ciała y Krwie Iezusowey (account of the Poznań Corpus Christi Carmelite church by Polish humanist Tomasz Treter, 1547–1610, translated by Franciszek Powsiński), printed in Kraków by the widow and heirs of Franciszek Cezary in 1663. National Library of Poland (SD XVII.3.16549), 7.7 MP full-resolution scan.",
+			"categories": [
+				"1663 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1663"
+		},
+		{
+			"seq": 5,
+			"stem": "Jan Kochanowski - Collected Polish works Kraków Andrzej Piotrkowczyk 1639 title page (Polona P-17-q-41)",
+			"description_en": "Baroque title page of the collected Polish works of Renaissance poet Jan Kochanowski (1530–1584), including Treny, Odprawa posłów greckich, Pieśni, and Szachy, printed in Kraków by Andrzej Piotrkowczyk in 1639. Hieronim Łopaciński Public Library in Lublin (P-17-q-41), 8.0 MP full-resolution scan.",
+			"categories": [
+				"1639 books",
+				"Polish-language books",
+				"Jan Kochanowski",
+				"Title pages"
+			],
+			"date_override": "1639"
+		},
+		{
+			"seq": 6,
+			"stem": "John Thomson and James Wyld - Russia in Europe Edinburgh 1819 55 MP (Polona ZZK 23 011)",
+			"description_en": "Hand-colored copperplate map Russia in Europe with scenic inset vignette, drawn by James Wyld (1790–1836), engraved by N. R. Hewitt, and published in Edinburgh by John Thomson & Co. in 1819. National Library of Poland (ZZK 23 011), 55.3 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Old maps of Russia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "James Wyld (1790–1836), engraved by N. R. Hewitt, published by John Thomson & Co. (Edinburgh, 1819)"
+		},
+		{
+			"seq": 7,
+			"stem": "Georg Braun and Hogenberg - Sulmo Ovidii patria Sulmona and Urbino bird-eye views Cologne 1588 122 MP (Polona ZZK 16 419)",
+			"description_en": "Hand-colored Renaissance copperplate bird's-eye city views of Sulmona (Sulmo Ovidii patria, birthplace of Ovid) and Urbino from Civitates Orbis Terrarum by Georg Braun (1541–1622) and Hogenberg, printed in Cologne by Gottfried von Kempen in 1588. National Library of Poland (ZZK 16 419), 121.7 MP full-resolution scan.",
+			"categories": [
+				"1588 maps",
+				"Civitates orbis terrarum (Braun & Hogenberg)",
+				"Sulmona",
+				"Urbino"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1588",
+			"author_override": "Georg Braun (1541–1622) and Hogenberg (Cologne, 1588)"
+		},
+		{
+			"seq": 8,
+			"stem": "Henricus Hondius and Janssonius - Polesino di Rovigo Venice Terraferma Amsterdam 1639 159 MP (Polona ZZK 9 157)",
+			"description_en": "Baroque Dutch copperplate regional map Polesino di Rovigo (Po and Adige delta in Veneto, Italy) with ornate cartouche, published in Amsterdam by Henricus Hondius (1597–1651) and Johannes Janssonius (1588–1664) in 1639. National Library of Poland (ZZK 9 157), 159.0 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Old maps of Veneto",
+				"Maps by Hendrik Hondius the Younger"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1639",
+			"author_override": "Henricus Hondius (1597–1651) and Johannes Janssonius (1588–1664)"
+		},
+		{
+			"seq": 9,
+			"stem": "Auguste Henri Dufour - Royaume de Pologne Paris Jules Renouard 1835 69 MP (Polona ZZK 1 412)",
+			"description_en": "Hand-outlined copperplate map Royaume de Pologne by French geographer Auguste Henri Dufour (1798–1865), engraved by Giraldon-Bovinet and published in Paris by Jules Renouard in 1835. National Library of Poland (ZZK 1 412), 68.8 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Poland",
+				"Maps by Auguste Henri Dufour"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 10,
+			"stem": "Johannes Janssonius - Taurica Chersonesus Crimea and Sea of Azov Amsterdam 1666 186 MP (Polona ZZK 1 633)",
+			"description_en": "Hand-outlined Baroque Dutch copperplate map Taurica Chersonesus, hodie Przecopsca, et Gazara dicitur depicting the Crimean Peninsula, Sea of Azov, and Black Sea coast, published in Amsterdam by the heirs of Johannes Janssonius (1588–1664) in 1666. National Library of Poland (ZZK 1 633), 185.5 MP full-resolution scan.",
+			"categories": [
+				"1666 maps",
+				"Old maps of Crimea",
+				"Maps by Jan Janssonius"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1666",
+			"author_override": "Johannes Janssonius (1588–1664)"
+		},
+		{
+			"seq": 12,
+			"stem": "Jonas Scultetus and Henricus Hondius - Comitatus Glatz County of Kłodzko Amsterdam 1639 174 MP (Polona ZZK 7 440)",
+			"description_en": "Baroque copperplate map Comitatus Glatz (County of Kłodzko, Sudetes) by Silesian cartographer Jonas Scultetus (1603–1664), published in Amsterdam by Henricus Hondius (1597–1651) in 1639. National Library of Poland (ZZK 7 440), 174.2 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Old maps of Silesia",
+				"Kłodzko",
+				"Jonas Scultetus",
+				"Maps by Hendrik Hondius the Younger"
+			],
+			"date_override": "1639"
+		},
+		{
+			"seq": 13,
+			"stem": "Johannes Janssonius - Catalonia Baroque copperplate map Amsterdam 1639 155 MP (Polona ZZK 9 145)",
+			"description_en": "Baroque Dutch copperplate regional map Catalonia (Principality of Catalonia, Barcelona, and Pyrenees) with sailing ships and heraldic cartouche, published in Amsterdam by Johannes Janssonius (1588–1664) in 1639. National Library of Poland (ZZK 9 145), 154.6 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Old maps of Catalonia",
+				"Maps by Jan Janssonius"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1639",
+			"author_override": "Johannes Janssonius (1588–1664)"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Mieczkowski - Oval portrait of an unidentified gentleman Warsaw ca 1870 (Polona F.29932)",
+			"description_en": "Albumen carte-de-visite oval portrait of an unidentified mustachioed gentleman, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1870 (Jan Mieczkowski Fotograf w Warszawie studio imprint on recto and verso). National Library of Poland (F.29932), 1.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Portrait of an unidentified young woman with book Warsaw 1887 (Polona F.29947)",
+			"description_en": "Albumen carte-de-visite portrait of an unidentified young woman seated with an open book, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1887 (Jan Mieczkowski w Warszawie studio imprint on recto and Paris 1878 gold-medal imprint on verso). National Library of Poland (F.29947), 1.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1887 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1887"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Seated portrait of an unidentified woman Warsaw ca 1860 (Polona F.72925)",
+			"description_en": "Albumen carte-de-visite seated portrait of an unidentified woman in dark silk dress, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1860 (Jan Mieczkowski Fotograf w Warszawie studio imprint on recto and verso). National Library of Poland (F.72925), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Vignette portrait of a young woman Warsaw 1874 (Polona F.44775-AFF.III-68)",
+			"description_en": "Albumen carte-de-visite vignette portrait of an unidentified young woman resting her chin on her hand, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1874 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.44775/AFF.III-68), 10.6 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1874 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Portrait of historian Joachim Lelewel in his study Warsaw pre-1861 (Polona F.2030)",
+			"description_en": "Albumen carte-de-visite portrait of Polish historian and politician Joachim Lelewel (1786–1861) seated in his book-lined study, issued in Warsaw by Jan Mieczkowski (1830–1889) before 1861 (Zakład Fotograficzny Jana Mieczkowskiego w Warszawie studio imprint on recto and verso). National Library of Poland (F.2030), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Joachim Lelewel",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1861"
+		},
+		{
+			"seq": 24,
+			"stem": "Frédéric Chopin - Mazurkas pour le Piano Copenhagen Wilhelm Hansen 1876 title page (Polona Mus.II.26.011)",
+			"description_en": "Ornamental title page of Frédéric Chopin's (1810–1849) Mazurkas pour le Piano (Edition nouvelle), published in Copenhagen by Wilhelm Hansen in 1876. National Library of Poland (Mus.II.26.011), 7.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin ed. Karl Klindworth - Rondeau Op. 16 Moscow P. Jurgenson 1875 title page (Polona Mus.III.63.646)",
+			"description_en": "Title page of Oeuvres de Fr. Chopin edited by Karl Klindworth (1830–1916) for Rondeau in E-flat major, Op. 16, published in Moscow by P. Jurgenson in 1875. National Library of Poland (Mus.III.63.646), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin - Waryacye na temat niemiecki posthumous Variations in E major Warsaw Echo Muzyczne 1880 score (Polona Mus.III.127.185-19 Cim.)",
+			"description_en": "Engraved score page of Frédéric Chopin's (1810–1849) posthumous Variations in E major on a German Air (Waryacye na temat niemiecki, \"Der Schweizerbub\"), published in Warsaw by Echo Muzyczne in 1880. National Library of Poland (Mus.III.127.185/19 Cim.), 13.2 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 27,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - Mazurka Op. 30 No. 2 Leipzig Fr. Kistner ca 1880 score (Polona BJ Muz. 10474 III 1-19)",
+			"description_en": "Engraved score page of Frédéric Chopin's (1810–1849) Mazurka in B minor, Op. 30 No. 2, edited by Karol Mikuli (1819–1897) and published in Leipzig by Fr. Kistner around 1880. Jagiellonian Library (BJ Muz. 10474 III 1/19), 14.0 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - Mazurka Op. 6 No. 2 Leipzig Fr. Kistner ca 1880 score (Polona BJ Muz. 10474 III 1-2)",
+			"description_en": "Engraved score page of Frédéric Chopin's (1810–1849) Mazurka in C-sharp minor, Op. 6 No. 2, edited by Karol Mikuli (1819–1897) and published in Leipzig by Fr. Kistner around 1880. Jagiellonian Library (BJ Muz. 10474 III 1/2), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Frédéric Chopin ed. Theodor Kullak - Polonaise Op. 26 No. 1 Berlin Schlesinger 1882 score (Polona BJ Muz. 10486 III 4-2)",
+			"description_en": "Engraved annotated score page of Frédéric Chopin's (1810–1849) Polonaise in C-sharp minor, Op. 26 No. 1, edited by Theodor Kullak (1818–1882) and published in Berlin by Schlesinger in 1882. Jagiellonian Library (BJ Muz. 10486 III 4/2), 13.1 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 30,
+			"stem": "Frédéric Chopin - Grande Polonaise brillante and Andante spianato Op. 22 Breitkopf Brandus ca 1836 title page (Polona BJ Muz. 6120 IV)",
+			"description_en": "Early engraved title page of Frédéric Chopin's (1810–1849) Grande Polonaise brillante précédée d'un Andante spianato, Op. 22 (dedicated to Baroness d'Est), published by Breitkopf & Härtel and Brandus et Cie around 1836. Jagiellonian Library (BJ Muz. 6120 IV), 14.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1836"
+		}
+	]
+}
