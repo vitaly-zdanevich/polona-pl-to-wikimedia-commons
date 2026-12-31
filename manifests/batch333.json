@@ -1,0 +1,274 @@
+{
+  "batch": 333,
+  "description": "Polona Batch 333 (1513 Strasbourg Morgenstern, 1549 Leuven Damiao de Gois Siege of Diu & 1650 Gdansk Henryk Nicolai, six 17-131 MP maps incl. 131 MP 1813 London Lavoisne/Gros Poland Prussia & Hungary, 74 MP 1859 Dufour & 73 MP 1796 Sotzmann Prussia and Poland, 1594 Jan Sadeler St. Ephrem, 1700 Gerard Edelinck portraits of Harcourt & Le Tellier, pre-1756 Jean Audran Road to Calvary & 61 MP 1845 Smokowski Ramoty i ramotki, Walery Rzewuski Kazimierz Krakow portrait, Jozef Czechowicz Sluszko Palace Vilnius & ca 1859 Leopold Textoris Bielany Kosciuszko Mound panorama, Chwatal/Czerny/Liszt scores)",
+  "creator_death_years": {
+    "Góis, Damião de (1502-1574)": 1574,
+    "Nicolai, Henryk (1605-1660)": 1660,
+    "Audran, Jean (1667-1756). Rytownik": 1756,
+    "Sadeler, Jan (1550-1600). Ryt": 1600,
+    "Smokowski, Wincenty (1797-1876). Rytownik": 1876,
+    "Edelinck, Gérard (1640-1707). Rytownik": 1707,
+    "Rzewuski, Walery (1837-1888)": 1888,
+    "Czechowicz, Józef (1819-1888)": 1888,
+    "Textoris, Leopold (1822-1885) Fotografie": 1885,
+    "Chwatal, Franz Xaver (1808-1879). Kompozytor": 1879,
+    "Czerny, Carl (1791-1857)": 1857,
+    "Czerny, Carl (1791-1857). Aranżacja": 1857,
+    "Liszt, Ferenc (1811-1886)": 1886
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Georg Morgenstern - Sermones contra omnem mundi perversum statum title page Strasbourg 1513 (Polona SD Inc.Qu.58 adl.)",
+      "description_en": "1513 Strasbourg early-printed title page of Leipzig canonist Georg Morgenstern's Sermones contra omnem mundi perversum statum, printed by Wilhelm Schaffner. National Library of Poland (SD Inc.Qu.58 adl.), 8.4 MP scan.",
+      "categories": [
+        "1513 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1513",
+      "author_override": "Georg Morgenstern (fl. 1502–1515), printed by Wilhelm Schaffner (Strasbourg, 1513)"
+    },
+    {
+      "seq": 2,
+      "stem": "Damiao de Gois - De bello Cambaico ultimo commentarii tres Second Siege of Diu title page Leuven 1549 (Polona SD Z.A.64 adl.)",
+      "description_en": "1549 Leuven Renaissance title page with woodcut printer's device of Portuguese humanist historian Damião de Góis's (1502–1574) De bello Cambaico ultimo commentarii tres (chronicle of the 1546 Second Siege of Diu), printed by Servatius Sassenus. National Library of Poland (SD Z.A.64 adl.), 8.8 MP scan.",
+      "categories": [
+        "1549 books",
+        "Latin-language books",
+        "Damião de Góis",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1549-01"
+    },
+    {
+      "seq": 4,
+      "stem": "Henryk Nicolai - De causa per accidens tractatus singularis title page Gdansk 1650 (Polona BJ St. Dr. Neolat. 937-4-7)",
+      "description_en": "1650 Gdańsk academic philosophical treatise title page of Henryk (Heinrich) Nicolai's (1605–1660) De causa per accidens, tractatus singularis philosophico-theologicus, printed by the widow and heirs of Georg Rhete. Jagiellonian Library (BJ St. Dr. Neolat. 937/4 (7)), 19.4 MP scan.",
+      "categories": [
+        "1650 books",
+        "Latin-language books",
+        "Title pages",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1650"
+    },
+    {
+      "seq": 6,
+      "stem": "C. Gros and C. V. Lavoisne - Geographical and Statistical Map of Poland Prussia and Hungary London 1813 131 MP (Polona ZZK 38 363)",
+      "description_en": "Monumental 1813 London hand-colored engraved historical-statistical map sheet (Map of Poland, Prussia and Hungary indicating celebrated sieges and battles), compiled by C. Gros and C. V. Lavoisne, engraved by John Walker (1787–1873), and published by J. Barfield. National Library of Poland (ZZK 38 363), 131.1 MP full-resolution scan.",
+      "categories": [
+        "1813 maps",
+        "Old maps of Poland",
+        "Old maps of Hungary",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1813",
+      "author_override": "C. Gros and C. V. Lavoisne, engraved by John Walker (1787–1873), published by J. Barfield (London, 1813)"
+    },
+    {
+      "seq": 7,
+      "stem": "Auguste Henri Dufour - Carte de la Prusse Orientale et de la Pologne Paris Paulin 1859 74 MP (Polona ZZK 25 387)",
+      "description_en": "1859 Parisian steel-engraved military campaign map of East Prussia and Poland (Carte de la Prusse Orientale et de la Pologne), drawn by Auguste Henri Dufour (1798–1865) for Adolphe Thiers's Histoire du Consulat et de l'Empire, published by Paulin. National Library of Poland (ZZK 25 387), 73.6 MP full-resolution scan.",
+      "categories": [
+        "1859 maps",
+        "Old maps of Poland",
+        "Old maps of East Prussia",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1859",
+      "author_override": "Auguste Henri Dufour (1798–1865), published by Paulin (Paris, 1859)"
+    },
+    {
+      "seq": 8,
+      "stem": "Daniel Friedrich Sotzmann - Preussen und Polen May 1794 hand-colored map Berlin 1796 73 MP (Polona ZZK 54 304 A)",
+      "description_en": "1796 Berlin hand-colored engraved map of Prussia and Poland showing the post-Second Partition borders as of May 1794 (Preussen und Polen, May 1794), drawn by Daniel Friedrich Sotzmann (1754–1840) and engraved by Benjamin Glassbach. National Library of Poland (ZZK 54 304 A), 72.9 MP full-resolution scan.",
+      "categories": [
+        "1796 maps",
+        "Old maps of Poland",
+        "Daniel Friedrich Sotzmann",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1796",
+      "author_override": "Daniel Friedrich Sotzmann (1754–1840), engraved by Benjamin Glassbach (Berlin, 1796)"
+    },
+    {
+      "seq": 9,
+      "stem": "Auguste Wahlen - Les jeunes voyageurs en Europe atlas title page Brussels 1824 (Polona ZZK 0.2 131)",
+      "description_en": "1824 Brussels atlas title page of Les jeunes voyageurs en Europe, ou description raisonnée des divers pays compris dans cette partie du monde, published by Auguste Wahlen. National Library of Poland (ZZK 0.2 131), 16.7 MP scan.",
+      "categories": [
+        "1824 books",
+        "Atlases",
+        "French-language books",
+        "Title pages"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1824",
+      "author_override": "Published by Auguste Wahlen (Brussels, 1824)"
+    },
+    {
+      "seq": 10,
+      "stem": "Nicolas-Leger Moutard - Carte de la Prusse de la Grande et Petite Pologne Paris 1789 44 MP (Polona ZZK 54 827 A)",
+      "description_en": "1789 Parisian copperplate map of Prussia, Greater Poland, and Lesser Poland showing the First Partition dismemberment of Kraków and Sandomierz voivodeships, published by Nicolas-Léger Moutard (ca. 1742–1803). National Library of Poland (ZZK 54 827 A), 43.5 MP full-resolution scan.",
+      "categories": [
+        "1789 maps",
+        "Old maps of Poland",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1789",
+      "author_override": "Published by Nicolas-Léger Moutard (ca. 1742–1803), Paris 1789"
+    },
+    {
+      "seq": 11,
+      "stem": "Jean Lattre - Royaumes de Pologne et de Prusse hand-colored map Paris 1783 (Polona ZZK 25 040)",
+      "description_en": "1783 Parisian hand-colored engraved map of the Kingdoms of Poland and Prussia (Royaumes de Pologne et de Prusse), published by Jean Lattré. National Library of Poland (ZZK 25 040), 34.9 MP scan.",
+      "categories": [
+        "1783 maps",
+        "Old maps of Poland",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1783",
+      "author_override": "Published by Jean Lattré (Paris, 1783)"
+    },
+    {
+      "seq": 13,
+      "stem": "Jean Audran after Pierre Mignard - The Road to Calvary Droga na Golgote engraving pre-1756 (Polona G.65074)",
+      "description_en": "Baroque copperplate engraving The Road to Calvary (Droga na Golgotę), engraved by Jean Audran (1667–1756) after Pierre Mignard (1612–1695), before 1756. National Library of Poland (G.65074), 19.8 MP scan.",
+      "categories": [
+        "Jean Audran",
+        "Pierre Mignard",
+        "18th-century engravings"
+      ],
+      "date_override": "pre-1756"
+    },
+    {
+      "seq": 14,
+      "stem": "Jan Sadeler after Maerten de Vos - Saint Ephrem the Syrian hermit engraving Munich 1594 (Polona BJ Graf. I. 17493)",
+      "description_en": "1594 Munich Renaissance copperplate engraving depicting Saint Ephrem the Syrian in the wilderness (from Solitudo sive Vitae Patrum Eremicolarum), engraved by Jan Sadeler (1550–1600) after Maerten de Vos (1532–1603). Jagiellonian Library (BJ Graf. I. 17493), 22.6 MP scan.",
+      "categories": [
+        "Jan Sadeler (I)",
+        "Maerten de Vos",
+        "Ephrem the Syrian",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1594"
+    },
+    {
+      "seq": 18,
+      "stem": "Wincenty Smokowski - Satirical vignette illustrations for August Wilkonski Ramoty i ramotki literackie 1845 61 MP (Polona G.50933 II)",
+      "description_en": "1845 satirical proof sheet of five narrative vignette illustrations by Wincenty Smokowski (1797–1876) for Polish humorist August Wilkoński's Ramoty i ramotki literackie. National Library of Poland (G.50933/II), 60.6 MP full-resolution scan.",
+      "categories": [
+        "Wincenty Smokowski",
+        "1845 prints"
+      ],
+      "date_override": "1845"
+    },
+    {
+      "seq": 19,
+      "stem": "Gerard Edelinck after Pierre Mignard - Portrait of Henri de Lorraine Count of Harcourt engraving 1700 67 MP (Polona G.25094 II)",
+      "description_en": "1700 Baroque engraved oval portrait of French military commander Henri de Lorraine, Count of Harcourt (1601–1666), engraved by Gérard Edelinck (1640–1707) after Pierre Mignard (1612–1695). National Library of Poland (G.25094/II), 67.1 MP full-resolution scan.",
+      "categories": [
+        "Gérard Edelinck",
+        "Henri, Count of Harcourt",
+        "1700 prints"
+      ],
+      "date_override": "1700"
+    },
+    {
+      "seq": 20,
+      "stem": "Gerard Edelinck after Jacob Ferdinand Voet - Portrait of Chancellor Michel Le Tellier engraving 1700 68 MP (Polona G.28886 II)",
+      "description_en": "1700 Baroque engraved oval portrait of Chancellor of France Michel Le Tellier (1603–1685), engraved by Gérard Edelinck (1640–1707) after Jacob Ferdinand Voet (1639–ca. 1700). National Library of Poland (G.28886/II), 68.0 MP full-resolution scan.",
+      "categories": [
+        "Gérard Edelinck",
+        "Michel Le Tellier",
+        "1700 prints"
+      ],
+      "date_override": "1700"
+    },
+    {
+      "seq": 21,
+      "stem": "Walery Rzewuski - Carte de visite portrait of Kazimierz Krakow photograph Krakow 1862-1867 (Polona F.6814)",
+      "description_en": "1862–1867 carte-de-visite albumen studio portrait of Kazimierz Kraków taken in Kraków by pioneer photographer Walery Rzewuski (1837–1888). National Library of Poland (F.6814), 4.7 MP scan.",
+      "categories": [
+        "Photographs by Walery Rzewuski",
+        "1860s portrait photographs of men"
+      ],
+      "date_override": "1862-1867"
+    },
+    {
+      "seq": 23,
+      "stem": "Jozef Czechowicz - Former Sluszko Palace along the Neris River in Vilnius albumen photograph 1879-1882 (Polona F.27377 W)",
+      "description_en": "Historic 1879–1882 albumen photograph of the Baroque Słuszko Palace (b. pałac Słuszków) overlooking timber rafts on the Neris River in Vilnius, by Józef Czechowicz (1819–1888), published by Wydawnictwo Elizy Orzeszkowej i S-ki. National Library of Poland (F.27377/W), 4.3 MP scan.",
+      "categories": [
+        "Józef Czechowicz",
+        "Sluškai Palace",
+        "Vilnius in the 1880s"
+      ],
+      "date_override": "1879-1882"
+    },
+    {
+      "seq": 26,
+      "stem": "Leopold Textoris - Bielany and Kosciuszko Mound in Krakow from Krzemionki signed salted-paper photograph ca 1859 (Polona F.12672 III)",
+      "description_en": "Early salted-paper panoramic photograph (ca. 1859) of Bielany and Kościuszko Mound in Kraków seen from Krzemionki, signed on the mount by Kraków photographer Leopold Textoris (1822–1885). National Library of Poland (F.12672/III), 20.3 MP scan.",
+      "categories": [
+        "1859 photographs",
+        "Kościuszko Mound",
+        "Kraków in the 19th century"
+      ],
+      "date_override": "ca. 1859"
+    },
+    {
+      "seq": 28,
+      "stem": "Franz Xaver Chwatal - Potpourri on Donizetti Gemma di Vergy Op. 69 Schlesinger score page Berlin 1843 (Polona Mus.III.94.585)",
+      "description_en": "1843 Berlin engraved score page of Franz Xaver Chwatal's (1808–1879) Potpourri amusant en forme de fantaisie on Gaetano Donizetti's Gemma di Vergy, Op. 69, published by A. M. Schlesinger. National Library of Poland (Mus.III.94.585), 20.7 MP scan.",
+      "categories": [
+        "Gaetano Donizetti",
+        "Sheet music",
+        "1840s music"
+      ],
+      "date_override": "1843"
+    },
+    {
+      "seq": 29,
+      "stem": "Carl Czerny - Second Decameron Musical Op. 175 Cah. 3 on Beethoven themes Probst title page Leipzig 1828-1829 (Polona Mus.III.98.502 Cim.)",
+      "description_en": "1828–1829 Leipzig title page of Carl Czerny's (1791–1857) Second Décaméron Musical, Op. 175 Cah. 3 (Fantaisie-Rondeau on melodies of Ludwig van Beethoven), published by H. A. Probst. National Library of Poland (Mus.III.98.502 Cim.), 33.3 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Carl Czerny",
+        "1820s music"
+      ],
+      "date_override": "1828-1829"
+    },
+    {
+      "seq": 31,
+      "stem": "Carl Czerny - I Puritani di V. Bellini 3 kleine Potpourris Op. 463 Haslinger title page Vienna ca 1837 (Polona Mus.III.129.325)",
+      "description_en": "Ca. 1837 Vienna title page of Carl Czerny's (1791–1857) I Puritani di V. Bellini: 3 kleine Potpourris für das Pianoforte, Op. 463, published by Tobias Haslinger. National Library of Poland (Mus.III.129.325), 21.4 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Carl Czerny",
+        "1830s music"
+      ],
+      "date_override": "ca. 1837"
+    },
+    {
+      "seq": 32,
+      "stem": "Franz Liszt - 6 Melodien von Franz Schubert No. 4 Trockne Blumen Schlesinger title page Berlin 1846 (Polona Mus.III.109.303 4)",
+      "description_en": "Ornamental 1846 Berlin title page of Franz Liszt's (1811–1886) 6 Melodien von Franz Schubert für Piano allein (No. 4, Trockne Blumen / La fleur fanée), published by Ad. Mt. Schlesinger. National Library of Poland (Mus.III.109.303/4), 21.3 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Franz Liszt",
+        "Franz Schubert",
+        "1840s music"
+      ],
+      "date_override": "1846"
+    }
+  ]
+}
