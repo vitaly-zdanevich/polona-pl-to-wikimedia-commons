@@ -1,0 +1,266 @@
+{
+	"batch": 285,
+	"summary_title": "Add Polona Batch 285 (21 verified full-res scans)",
+	"summary_body": "21 curated full-resolution scans (COM:OVERCAT parent-pruned): 1550 Mainz Jan Benedykt Solfa, 1651 Leszno Daniel Vetter imprint of Adam Gdacjusz Postilla popularis, 1639 Krakow Kmita & 1651 Poznan Danilowicz sermons, four 27-132 MP maps (132 MP 1590 Antwerp Lucas Janszoon Waghenaer hand-colored Baltic/Prussian nautical chart, 132 MP 1675 Hondius/Janssonius hand-colored Poland, 1824 Liesganig & 1820 Blaim Galicia), four master prints & drawings (97 MP zincograph & 52 MP original drawing by Jan Feliks Piwarski, Antoni Oleszczynski Adam Kazanowski & False Dmitry/Marina Mniszech), 1860 Adolphe Braun Swiss alpine chalet albumen print, 1879 Poznan Lech Tygodnik Illustrowany No. 15, and seven Beethoven (incl. 1811 Offenbach Op. 23 & 1860 Peters Op. 58), J. S. Bach, and Moniuszko scores.",
+	"creator_death_years": {
+		"Solfa, Jan Benedykt (1483-1564)": 1564,
+		"Gdacjusz, Adam (ok. 1609-1688)": 1688,
+		"Kmita, Mikołaj": 1670,
+		"Anioł od św. Teresy": 1680,
+		"Waghenaer, Lucas Janszoon (ok. 1534-1606)": 1606,
+		"Hondius, Jodocus (1594-1629). Autor": 1629,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Piwarski, Jan Feliks (1794-1859) Rysunki": 1859,
+		"Piwarski, Jan Feliks (1794-1859) Rytownik": 1859,
+		"Braun, Adolphe (1812-1877)": 1877,
+		"Beethoven, Ludwig van (1770-1827)": 1827,
+		"Bach, Johann Sebastian (1685-1750) Kompozytor": 1750,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan Benedykt Solfa - De visionibus et revelationibus Mainz Franz Behem 1550 title page (Polona SD XVI.O.6459)",
+			"description_en": "Title page of De visionibus et revelationibus naturalibus et divinis libellus by Polish royal physician and humanist Jan Benedykt Solfa (1483–1564), printed in Mainz by Franz Behem (1500–1582) in 1550. National Library of Poland (SD XVI.O.6459), 8.8 MP full-resolution scan.",
+			"categories": [
+				"1550 books",
+				"Latin-language books",
+				"16th-century books from Germany",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1550"
+		},
+		{
+			"seq": 2,
+			"stem": "Adam Gdacjusz - Postilla popularis Leszno Daniel Vetter 1651 woodcut title page (Polona SD XVII.3.352)",
+			"description_en": "Woodcut-bordered title page of Postilla popularis, to jest kazanie na Ewangelie święte by Silesian Polish Lutheran pastor and writer Adam Gdacjusz (ca. 1609–1688), printed in Leszno by Daniel Vetter (1592–1669) in 1651. National Library of Poland (SD XVII.3.352), 17.6 MP full-resolution scan.",
+			"categories": [
+				"1651 books",
+				"Polish-language books",
+				"Adam Gdacjusz",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 3,
+			"stem": "Mikołaj Kmita - Funeral sermon for Zofia Lubomirska née Ostrogska Kraków Schedel 1639 title page (Polona SD XVII.3.15101)",
+			"description_en": "Title page of Kazanie przy egzekwiach Zofii z Ostroga Lubomirskiej (funeral sermon for Zofia Ostrogska, wife of Voivode of Kraków Stanisław Lubomirski) by Mikołaj Kmita, printed in Kraków by Krzysztof Schedel in 1639. National Library of Poland (SD XVII.3.15101), 16.6 MP full-resolution scan.",
+			"categories": [
+				"1639 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1639"
+		},
+		{
+			"seq": 5,
+			"stem": "Anioł od św. Teresy - Podskarbi Jan Mikołaj Daniłowicz funeral sermon Poznań Regulus 1651 title page (Polona SD XVII.3.15904)",
+			"description_en": "Ornate typographic title page of Podskarbi według statutu Ewangelij postępujący (funeral sermon for Grand Treasurer of the Crown Jan Mikołaj Daniłowicz) by Carmelite preacher Anioł od św. Teresy, printed in Poznań by Wojciech Regulus (ca. 1595–1652) in 1651. National Library of Poland (SD XVII.3.15904), 16.3 MP full-resolution scan.",
+			"categories": [
+				"1651 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 6,
+			"stem": "Lucas Janszoon Waghenaer - De caerte ofte Zee custen van Pruijßen Memel to Hel Antwerp 1590 132 MP (Polona ZZK 46 881 A)",
+			"description_en": "Hand-colored Renaissance Dutch nautical chart De caerte ofte Zee custen van Pruijßen (Prussian and Baltic coastline from Klaipėda/Memel to Hel Peninsula, with sailing ships, compass rose, and sea monsters) by Lucas Janszoon Waghenaer (ca. 1534–1606), engraved by Joannes van Doetecum and published in Antwerp by Johannes Bellerus in 1590. National Library of Poland (ZZK 46 881 A), 131.5 MP full-resolution scan.",
+			"categories": [
+				"1590 maps",
+				"Maps by Lucas Janszoon Waghenaer",
+				"Old maps of the Baltic Sea",
+				"Old maps of Prussia"
+			],
+			"date_override": "1590"
+		},
+		{
+			"seq": 8,
+			"stem": "Joseph Liesganig and Daniel Huber - Koenigreich Galizien und Lodomerien Vienna 1824 title sheet 47 MP (Polona ZZK 25 980)",
+			"description_en": "Engraved title and scale sheet Koenigreich Galizien und Lodomerien herausgegeben im Jahre 1790 von Liesganig (updated 1824 by the Imperial-Royal Austrian General Quartermaster Staff, engraved by Daniel Huber). National Library of Poland (ZZK 25 980), 47.1 MP full-resolution scan.",
+			"categories": [
+				"1824 maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1824",
+			"author_override": "After Joseph Liesganig (1719–1799), Austrian General Quartermaster Staff (1824)"
+		},
+		{
+			"seq": 9,
+			"stem": "Johann Blaim - Strassenkarte von Galizien 1820 road map 27 MP (Polona ZZK 42 534 A)",
+			"description_en": "Copperplate road map Strassenkarte von Galizien with classical allegorical corner vignettes, drawn by Johann Blaim in 1820. National Library of Poland (ZZK 42 534 A), 27.2 MP full-resolution scan.",
+			"categories": [
+				"1820 maps",
+				"Old maps of Galicia (Central Europe)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1820",
+			"author_override": "Johann Blaim (1820)"
+		},
+		{
+			"seq": 11,
+			"stem": "Jodocus Hondius - Poloniae Nova et Accurata Descriptio Amsterdam Janssonius Heirs 1675 hand-colored 132 MP (Polona ZZK 10 763)",
+			"description_en": "Hand-colored copperplate map Poloniae Nova et Accurata Descriptio (Polish-Lithuanian Commonwealth) by Jodocus Hondius II (1594–1629), published in Amsterdam by the heirs of Johannes Janssonius in 1675. National Library of Poland (ZZK 10 763), 132.2 MP full-resolution scan.",
+			"categories": [
+				"1675 maps",
+				"Maps by Jodocus Hondius",
+				"Old maps of Poland"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 14,
+			"stem": "Antoni Oleszczyński - Portrait of Adam Kazanowski engraving 1832-1843 (Polona G.3179)",
+			"description_en": "Full-length historical portrait engraving of Crown Court Marshal Adam Kazanowski (1599–1649), engraved by Antoni Oleszczyński (1794–1879) between 1832 and 1843. National Library of Poland (G.3179), 13.6 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Adam Kazanowski",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832–1843"
+		},
+		{
+			"seq": 15,
+			"stem": "Jan Feliks Piwarski - Studies of three heads drawing 1834 52 MP (Polona R.18176-I)",
+			"description_en": "Original pencil and chalk drawing Studia głów depicting three expressive character heads, drawn by Polish painter and printmaker Jan Feliks Piwarski (1794–1859) in 1834. National Library of Poland (R.18176/I), 51.7 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"19th-century drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1834"
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Feliks Piwarski - Characteristic Polish types zincograph Warsaw 1840 97 MP (Polona G.11274-II)",
+			"description_en": "Large-format zincograph Typy charakterystyczne depicting three bearded male folk types, drawn on zinc by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Lithography Workshop in Warsaw in 1840. National Library of Poland (G.11274/II), 96.7 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"19th-century lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1840"
+		},
+		{
+			"seq": 20,
+			"stem": "Antoni Oleszczyński - False Dmitry I Marina Mniszech and Jerzy Mniszech 1605 engraving 1832-1833 (Polona G.14035)",
+			"description_en": "Triple historical portrait engraving Dimitr, Maryna, Mniszek 1605 (False Dmitry I, Marina Mniszech, and Jerzy Mniszech within an ornate architectural frame), engraved by Antoni Oleszczyński (1794–1879) in 1832–1833. National Library of Poland (G.14035), 11.4 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Marina Mniszech",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832–1833"
+		},
+		{
+			"seq": 24,
+			"stem": "Adolphe Braun - Swiss alpine chalet and lake landscape albumen photograph 1860 18 MP (Polona F.117249-III)",
+			"description_en": "Albumen landscape photograph of a traditional Swiss wooden chalet overlooking an alpine lake and mountain peaks (Widoki Szwajcarii), photographed by Adolphe Braun (1812–1877) in 1860. National Library of Poland (F.117249/III), 18.4 MP full-resolution scan.",
+			"categories": [
+				"Adolphe Braun",
+				"1860s photographs of Switzerland",
+				"Albumen prints"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Lech Tygodnik Illustrowany Vol. 2 No. 15 (12 April 1879) J. I. Kraszewski jubilee front page Poznań (Polona P.24626 A)",
+			"description_en": "Illustrated masthead front page of Poznań Polish weekly magazine Lech: tygodnik illustrowany, Year 2, No. 15 (12 April 1879), dedicated to Józef Ignacy Kraszewski's literary jubilee, edited and published by Józef Chociszewski (1837–1914). National Library of Poland (P.24626 A), 9.4 MP full-resolution scan.",
+			"categories": [
+				"Lech (Poznań periodical)",
+				"1879 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1879-04-12",
+			"author_override": "Edited and published by Józef Chociszewski (1837–1914)"
+		},
+		{
+			"seq": 27,
+			"stem": "Ludwig van Beethoven - Romance Op. 50 arr. Louis Winkler Braunschweig Litolff ca 1870 title page (Polona Mus.III.144.746)",
+			"description_en": "Decorative title page of Ludwig van Beethoven's (1770–1827) Romance No. 2 in F major for violin and orchestra, Op. 50, arranged for piano by Louis Winkler (1813–1886) and published in Braunschweig by Henry Litolff around 1870. National Library of Poland (Mus.III.144.746), 23.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Ludwig van Beethoven - Piano Concerto No. 4 Op. 58 Leipzig Peters 1860 title page (Polona Mus.II.29.407)",
+			"description_en": "Title page of the full score of Ludwig van Beethoven's (1770–1827) Piano Concerto No. 4 in G major, Op. 58, published in Leipzig and Berlin by C. F. Peters in 1860. National Library of Poland (Mus.II.29.407), 11.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"Piano Concerto No. 4 (Beethoven)",
+				"1860s music"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Ludwig van Beethoven - Violin Sonata No. 4 Op. 23 Offenbach André 1811 score (Polona Mus.III.127.969 Cim.)",
+			"description_en": "Early engraved violin part page of Ludwig van Beethoven's (1770–1827) Violin Sonata No. 4 in A minor, Op. 23, published in Offenbach am Main by Johann André in 1811. National Library of Poland (Mus.III.127.969 Cim.), 22.7 MP full-resolution scan.",
+			"categories": [
+				"Ludwig van Beethoven",
+				"1810s music",
+				"Sheet music"
+			],
+			"date_override": "1811"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Sebastian Bach - Deux Gavottes Recueil de compositions célèbres Moscow Jurgenson 1872 title page (Polona Mus.III.86.952)",
+			"description_en": "Title page of Recueil de compositions célèbres pour le piano containing Johann Sebastian Bach's (1685–1750) Deux Gavottes, published in Moscow by P. Jurgenson in 1872. National Library of Poland (Mus.III.86.952), 21.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Johann Sebastian Bach",
+				"1870s music"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Sebastian Bach ed. Rudolf Strobl - Presto du Concerto italien Warsaw Polak ca 1880 title page (Polona Mus.III.88.084)",
+			"description_en": "Title page of Répertoire des pièces classiques et modernes pour le piano edited by Warsaw Conservatory professor Rudolf Strobl (1831–1915), containing Johann Sebastian Bach's (1685–1750) Presto from the Italian Concerto, published in Warsaw by Louis Polak around 1880. National Library of Poland (Mus.III.88.084), 21.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Johann Sebastian Bach",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanisław Moniuszko - Piosenki obce No. 2 Stara kapota Warsaw Orgelbrand ca 1870 score (Polona Mus.III.63.138-2)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) Piosenki obce No. 2 Stara kapota (after Pierre-Jean de Béranger, trans. Władysław Syrokomla), published in Warsaw by Maurycy Orgelbrand around 1870. National Library of Poland (Mus.III.63.138/2), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1870s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Stanisław Moniuszko - Wieczorny dzwon Vilnius Zawadzki ca 1880 score (Polona Mus.III.63.144-12)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) song Wieczorny dzwon (after Ivan Kozlov, Polish translation by Stanisław August Lachowicz), published in Vilnius by Józef Zawadzki around 1880. National Library of Poland (Mus.III.63.144/12), 12.9 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1880s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
