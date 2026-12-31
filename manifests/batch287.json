@@ -1,0 +1,383 @@
+{
+	"batch": 287,
+	"summary_title": "Add Polona Batch 287 (31 verified full-res scans)",
+	"summary_body": "31 curated full-resolution scans (COM:OVERCAT parent-pruned): five 1536-1890 books (1536 Krakow Florian Ungler woodcut title, 1634 Vievis Lutheran Schonflissius, 31 MP 1680 Krakow Styiewicz, 1674 Bieganowski, Black Madonna of Czestochowa woodcut), six 23-155 MP maps (155 MP ca. 1825 St. Petersburg Daziaro Crimea, 135 MP 1833 Spazier Warsaw 1831 fortifications & barricades, 68 MP 1866 Dufour/Thiers 1806 Poland battles, three 1852-1853 Victor Adolphe Malte-Brun French department maps), seven master prints & drawings (83 MP Seweryn Oleszczynski Chawlowski, Antoni Oleszczynski Khmelnytsky, Kilinski & Chodkiewicz, Norblin after Rembrandt, Piwarski Szaniawski, Zygmunt Vogel Powazki), six verified photographs (two 49 MP Ignacy Krieger Krakow Corpus Christi choir stalls & Wawel Sigismund Chapel wall, four Edward Trzemeski Lviv portraits), and seven landmark Mozart & Beethoven scores (incl. 1809 Breitkopf first-edition Pastoral Symphony, Rubinstein-arranged Turkish March portrait cover, Arthur Sullivan Fidelio, and Charles Halle Moonlight Sonata).",
+	"creator_death_years": {
+		"Samuel Marochitanus": 1100,
+		"Schönflissius, Andrzej (1590-1654) Autor Autor dedykacji": 1654,
+		"Styiewicz, Sebastian": 1700,
+		"Przystałowski, Konstanty": 1700,
+		"Malte-Brun, Victor Adolphe (1816-1889)": 1889,
+		"Spazier, Richard Otto (1803-1854)": 1854,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Oleszczyński, Seweryn (1801-1876)": 1876,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Vogel, Zygmunt (1764-1826)": 1826,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Mozart, Wolfgang Amadeus (1756-1791). Kompozytor": 1791,
+		"Beethoven, Ludwig van (1770-1827)": 1827
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Samuel of Morocco - Epistola albo list rabi Samuela Kraków Florian Ungler 1536 woodcut title page (Polona SD XVI.O.593)",
+			"description_en": "Renaissance woodcut-bordered title page of Epistola albo list rabi Samuela (11th-century treatise attributed to Samuel of Morocco, translated into Polish), printed in Kraków by Florian Ungler (d. 1536) in 1536. National Library of Poland (SD XVI.O.593), 10.8 MP full-resolution scan.",
+			"categories": [
+				"1536 books",
+				"Polish-language books",
+				"16th-century books from Poland",
+				"16th-century woodcuts",
+				"National Library of Poland"
+			],
+			"date_override": "1536"
+		},
+		{
+			"seq": 2,
+			"stem": "Andrzej Schönflissius - Ultimum hominis christiani symbolum Vilnius 1634 title page (Polona SD XVII.3.5800)",
+			"description_en": "Title page of Ultimum hominis christiani symbolum albo Kazanie pogrzebne (Lutheran funeral sermon for Vilnius merchant Jerzy Sztrunk) by Polish-Lithuanian Lutheran preacher Andrzej Schönflissius (1590–1654), printed in Vievis (Wiewie) at the Holy Spirit Brotherhood Press in November 1634. National Library of Poland (SD XVII.3.5800), 7.5 MP full-resolution scan.",
+			"categories": [
+				"1634 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1634-11-11"
+		},
+		{
+			"seq": 3,
+			"stem": "Sebastian Styiewicz - Kazania na święta uroczyste Kraków Academic Press 1680 title page 31 MP (Polona 7433 I)",
+			"description_en": "Title page spread of Kazania na święta uroczyste Pana Zbawiciela Naszego by Franciscan preacher Sebastian Styiewicz, printed in Kraków by the Academic Press in 1680. Franciscan Order collection (7433 I), 31.1 MP full-resolution scan.",
+			"categories": [
+				"1680 books",
+				"Polish-language books",
+				"Title pages"
+			],
+			"date_override": "1680"
+		},
+		{
+			"seq": 5,
+			"stem": "Konstanty Przystałowski - Herkules polski Mikołaj Bieganowski funeral sermon Kraków 1674 title page (Polona SD W.1.3251)",
+			"description_en": "Title page of Herkules polski, funeral sermon for Castellan of Kamieniec Mikołaj Bieganowski (1601–1674) by Reformati preacher Konstanty Przystałowski, printed in Kraków by the heirs of Krzysztof Schedel in 1674. National Library of Poland (SD W.1.3251), 7.3 MP full-resolution scan.",
+			"categories": [
+				"1674 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1674"
+		},
+		{
+			"seq": 6,
+			"stem": "Historya o obrazie w Częstochowie Panny Maryey - ca 1890 woodcut facsimile title page (Polona Podr.SD Mag.F I.11)",
+			"description_en": "Woodcut title page depicting the Black Madonna of Częstochowa from a ca. 1890 facsimile reprint of the 16th-century book Historya o obrazie w Częstochowie Panny Maryey i o cudach rozmaitych tej wielebnej tablice. National Library of Poland (Podr.SD Mag.F I.11), 5.4 MP full-resolution scan.",
+			"categories": [
+				"Black Madonna of Częstochowa",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1890",
+			"author_override": "Anonymous Polish facsimile edition (ca. 1890, after 16th-century woodcut)"
+		},
+		{
+			"seq": 7,
+			"stem": "Victor Adolphe Malte-Brun - Département de l Oise Paris 1853 illustrated map 23 MP (Polona Lublin 66-VIII)",
+			"description_en": "Hand-colored engraved department map Département de l'Oise with regional vignettes by Victor Adolphe Malte-Brun (1816–1889), engraved by Georges Erhard Schièble (1821–1880) and published in Paris by Gustave Barba in 1853. Hieronim Łopaciński Voivodeship Public Library in Lublin (66/VIII), 23.3 MP full-resolution scan.",
+			"categories": [
+				"1853 maps",
+				"Old maps of Oise",
+				"Victor Adolphe Malte-Brun"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 9,
+			"stem": "Richard Otto Spazier - La ville les fortifications les barricades de Varsovie 19 Août 1831 Leipzig 1833 135 MP (Polona ZZK 1 234)",
+			"description_en": "Detailed lithographed military plan La ville, les fortifications, les barricades de Varsovie et les troupes Polonaises le 19 Août 1831 (defensive earthworks and street barricades of Warsaw during the November Uprising) by Richard Otto Spazier (1803–1854), lithographed by August Kneisel in Leipzig in 1833. National Library of Poland (ZZK 1 234), 134.5 MP full-resolution scan.",
+			"categories": [
+				"1833 maps",
+				"Old maps of Warsaw",
+				"Battle of Warsaw (1831)"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 10,
+			"stem": "Victor Adolphe Malte-Brun - Département du Loiret Paris 1852 illustrated map 24 MP (Polona Lublin 64-VIII)",
+			"description_en": "Hand-colored engraved department map Département du Loiret with regional vignettes by Victor Adolphe Malte-Brun (1816–1889), engraved by Georges Erhard Schièble (1821–1880) and published in Paris by Gustave Barba in 1852. Hieronim Łopaciński Voivodeship Public Library in Lublin (64/VIII), 23.6 MP full-resolution scan.",
+			"categories": [
+				"1852 maps",
+				"Old maps of Loiret",
+				"Victor Adolphe Malte-Brun"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 12,
+			"stem": "Joseph Daziaro - Generalnaya karta Poluostrova Kryma general map of Crimea St Petersburg ca 1825 155 MP (Polona ZZK 754)",
+			"description_en": "Russian-language hand-outlined copperplate map Генеральная карта Полуострова Крыма (General Map of the Crimean Peninsula with coastal vignettes and ethnic scenes), engraved by Trubnikov and published in St. Petersburg by Joseph Daziaro (1805–1865) around 1825. National Library of Poland (ZZK 754), 155.1 MP full-resolution scan.",
+			"categories": [
+				"1820s maps",
+				"Old maps of Crimea",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1825",
+			"author_override": "Published by Joseph Daziaro (1805–1865), engraved by Trubnikov"
+		},
+		{
+			"seq": 13,
+			"stem": "Victor Adolphe Malte-Brun - Département de l Indre Paris 1853 illustrated map 23 MP (Polona Lublin 73-VIII)",
+			"description_en": "Hand-colored engraved department map Département de l'Indre with regional vignettes by Victor Adolphe Malte-Brun (1816–1889), engraved by Georges Erhard Schièble (1821–1880) and published in Paris by Gustave Barba in 1853. Hieronim Łopaciński Voivodeship Public Library in Lublin (73/VIII), 22.7 MP full-resolution scan.",
+			"categories": [
+				"1853 maps",
+				"Old maps of Indre",
+				"Victor Adolphe Malte-Brun"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 14,
+			"stem": "Auguste Henri Dufour and Adolphe Thiers - Plans des environs de Czarnowo Pułtusk Gołymin et Soldau Paris 1866 68 MP (Polona ZZK 26 523)",
+			"description_en": "Four-panel Napoleonic battle map Plans des environs de Czarnowo, Pultusk, Golymin et Soldau (December 1806 War of the Fourth Coalition battles in Mazovia) drawn by Auguste Henri Dufour (1798–1865) for Adolphe Thiers's history, published in Paris in 1866. National Library of Poland (ZZK 26 523), 68.1 MP full-resolution scan.",
+			"categories": [
+				"1866 maps",
+				"War of the Fourth Coalition"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1866",
+			"author_override": "Auguste Henri Dufour (1798–1865), Thunot Duvotenay (1796–1875), and Adolphe Thiers (1797–1877)"
+		},
+		{
+			"seq": 15,
+			"stem": "Antoni Oleszczyński - Bohdan Khmelnytsky Hetman of the Cossacks engraving 1832-1833 (Polona G.14018)",
+			"description_en": "Full-length historical portrait engraving Bogdan Chmielnicki Hetman des Kosaks (Zaporozhian Hetman Bohdan Khmelnytsky, ca. 1595–1657), engraved by Antoni Oleszczyński (1794–1879) for Rozmaitości Polskie in 1832–1833. National Library of Poland (G.14018), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Bohdan Khmelnytsky",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832–1833"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczyński - Portrait of Jan Kiliński Kościuszko Uprising leader engraving 1832-1833 (Polona G.13983)",
+			"description_en": "Full-length historical portrait engraving Jean Kiliński (1760–1819, Warsaw shoemaker and leader of the 1794 Warsaw Uprising), engraved by Antoni Oleszczyński (1794–1879) in 1832–1833. National Library of Poland (G.13983), 11.3 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Jan Kiliński",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832–1833"
+		},
+		{
+			"seq": 17,
+			"stem": "Jean-Pierre Norblin de la Gourdaine after Rembrandt - Head of an old man writing etching 1781 (Polona G.67035)",
+			"description_en": "Portrait etching Głowa starca piszącego (head of an elderly scholar in profile) after Rembrandt van Rijn (1606–1669), etched by Jean-Pierre Norblin de la Gourdaine (1745–1830) in 1781. National Library of Poland (G.67035), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"Prints after Rembrandt",
+				"18th-century etchings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1781"
+		},
+		{
+			"seq": 18,
+			"stem": "Seweryn Oleszczyński - Portrait of playwright Klemens Chawłowski lithograph 1844 83 MP (Polona G.9694-III)",
+			"description_en": "Large-format lithographed portrait of Polish comedic playwright Klemens Chawłowski, drawn by Seweryn Oleszczyński (1801–1876) in 1844. National Library of Poland (G.9694/III), 82.9 MP full-resolution scan.",
+			"categories": [
+				"Seweryn Oleszczyński",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1844"
+		},
+		{
+			"seq": 19,
+			"stem": "Antoni Oleszczyński - Portrait of Grand Hetman Jan Karol Chodkiewicz engraving 1825-1850 (Polona G.13980)",
+			"description_en": "Full-length historical portrait engraving Carolus Chodkiewicz (Grand Hetman of Lithuania Jan Karol Chodkiewicz, 1560–1621), engraved by Antoni Oleszczyński (1794–1879) between 1825 and 1850. National Library of Poland (G.13980), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Prints by Antoni Oleszczyński in the National Library in Warsaw",
+				"Jan Karol Chodkiewicz",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1825–1850"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Feliks Piwarski - Portrait of Józef Kalasanty Szaniawski lithograph Warsaw 1833-1841 (Polona G.10561)",
+			"description_en": "Lithographed portrait of Polish philosopher and State Councillor Józef Kalasanty Szaniawski (1764–1843), drawn by Jan Feliks Piwarski (1794–1859) and printed in Warsaw by Walenty Bułakowski between 1833 and 1841. National Library of Poland (G.10561), 5.5 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Józef Kalasanty Szaniawski",
+				"19th-century portrait lithographs"
+			],
+			"use_artwork_template": true,
+			"date_override": "1833–1841"
+		},
+		{
+			"seq": 22,
+			"stem": "Zygmunt Vogel - Ruins of the triumphal arch in Powązki drawing ca 1800 (Polona R.4716-WAF.50)",
+			"description_en": "Architectural landscape drawing Ruina łuku triumfalnego w Powązkach (romantic garden ruins of Princess Izabela Czartoryska's estate in Powązki near Warsaw), drawn by Zygmunt Vogel (1764–1826) around 1800. National Library of Poland (R.4716 / WAF.50), 2.1 MP full-resolution scan.",
+			"categories": [
+				"Zygmunt Vogel",
+				"Warsaw in art",
+				"1800s drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1800"
+		},
+		{
+			"seq": 23,
+			"stem": "Ignacy Krieger - Grand Choir Stalls of Corpus Christi Basilica Kraków ca 1880 49 MP (Polona F.17813-AFF.III-42)",
+			"description_en": "Large-format albumen interior photograph Wielkie stalle w kościele Bożego Ciała (early Baroque carved choir stalls in Corpus Christi Basilica, Kazimierz, Kraków), photographed by Ignacy Krieger (1817–1889) around 1880. National Library of Poland (F.17813/AFF.III-42), 48.8 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Interior of the Corpus Christi Church in Kraków",
+				"1880s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 24,
+			"stem": "Ignacy Krieger - East wall Renaissance relief of Sigismund Chapel Wawel Cathedral ca 1880 49 MP (Polona F.17830-AFF.III-42)",
+			"description_en": "Large-format albumen architectural photograph Fragment ściany wschodniej kaplicy Zygmuntowskiej w katedrze na Wawelu (Renaissance carved stone pilasters and grille of Sigismund's Chapel, Wawel Cathedral, Kraków), photographed by Ignacy Krieger (1817–1889) around 1880. National Library of Poland (F.17830/AFF.III-42), 48.8 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Interior of the Sigismund Chapel",
+				"1880s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Trzemeski - Portrait of an unidentified boy in uniform Lviv ca 1875 (Polona F.119365-W)",
+			"description_en": "Albumen carte-de-visite portrait of an unidentified boy holding a walking stick, photographed in Lviv by Edward Trzemeski (1843–1905) around 1875 (E. Trzemeski we Lwowie studio imprint on verso). National Library of Poland (F.119365/W), 3.9 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Edward Trzemeski - Portrait of Maria Turczynowicz Lviv 1879 (Polona F.597)",
+			"description_en": "Albumen cabinet/carte-de-visite portrait of Maria Turczynowicz, photographed in Lviv by Edward Trzemeski (1843–1905) in 1879 (E. Trzemeski we Lwowie studio imprint and dedication dated Lwów 1879 on verso). National Library of Poland (F.597), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"1879 portrait photographs"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 27,
+			"stem": "Edward Trzemeski - Portrait of a gentleman of the Ramułt family circle Lviv 1875-1877 (Polona F.119807-AFF.III-149)",
+			"description_en": "Albumen carte-de-visite portrait of a bearded gentleman from the Ramułt family circle, photographed in Lviv by Edward Trzemeski (1843–1905) between 1875 and 1877 (E. Trzemeski we Lwowie studio imprint on verso). National Library of Poland (F.119807/AFF.III-149), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1875–1877"
+		},
+		{
+			"seq": 28,
+			"stem": "Edward Trzemeski - Portrait of a couple from the Ramułt family circle Lviv 1880-1887 (Polona F.119782-AFF.III-149)",
+			"description_en": "Albumen cabinet portrait of a couple in winter coats from the Ramułt family circle, photographed in Lviv by Edward Trzemeski (1843–1905) between 1880 and 1887 (E. Trzemeski we Lwowie Hotel Europejski studio imprint on verso). National Library of Poland (F.119782/AFF.III-149), 9.8 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"1880s portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "1880–1887"
+		},
+		{
+			"seq": 29,
+			"stem": "Wolfgang Amadeus Mozart - Wesele Figara Voi che sapete Warsaw Sennewald ca 1880 score (Polona Mus.III.94.182)",
+			"description_en": "Engraved vocal-piano score page of Wolfgang Amadeus Mozart's (1756–1791) aria Voi che sapete (\"Kto poznał miłość\", Polish translation by Jan Chęciński) from The Marriage of Figaro, published in Warsaw by Gustaw Sennewald around 1880. National Library of Poland (Mus.III.94.182), 24.0 MP full-resolution scan.",
+			"categories": [
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"Le nozze di Figaro",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 30,
+			"stem": "Wolfgang Amadeus Mozart - Titus La clemenza di Tito Berlin Bote and Bock ca 1870 illustrated title page (Polona Mus.III.93.513)",
+			"description_en": "Illustrated lithographed title page of Wolfgang Amadeus Mozart's (1756–1791) opera Titus (La clemenza di Tito, arranged by Friedrich Ferdinand Brissler, 1818–1893), published in Berlin by Ed. Bote & G. Bock around 1870. National Library of Poland (Mus.III.93.513), 13.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Ludwig van Beethoven - Largo from Piano Sonata Op. 10 No. 3 arr. Julius Sachs Mainz Schott 1868 title page (Polona Mus.III.118.778)",
+			"description_en": "Title page of the Largo from Ludwig van Beethoven's (1770–1827) Piano Sonata No. 7 in D major, Op. 10 No. 3, transcribed by Julius Sachs (1830–1887) and published in London and Mainz by B. Schott's Söhne in 1868. National Library of Poland (Mus.III.118.778), 24.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1860s music"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 32,
+			"stem": "Ludwig van Beethoven ed. Arthur Sullivan - Fidelio vocal score London Boosey ca 1880 title page (Polona Mus.II.21.758 Cim.)",
+			"description_en": "Title page of Ludwig van Beethoven's (1770–1827) opera Fidelio (Italian and English vocal score edited by English composer Arthur Sullivan, 1842–1900), published in London by Boosey and Co. around 1880. National Library of Poland (Mus.II.21.758 Cim.), 11.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Fidelio",
+				"Arthur Sullivan",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Ludwig van Beethoven arr. Anton Rubinstein - Marche à la turque illustrated title page Warsaw 1869 (Polona Mus.III.71.023 Cim.)",
+			"description_en": "Illustrated lithographed portrait title page of Ludwig van Beethoven's (1770–1827) Marche à la turque from The Ruins of Athens, arranged by Anton Rubinstein (1829–1894) and published in Warsaw by Joseph Kaufmann in 1869. National Library of Poland (Mus.III.71.023 Cim.), 12.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"Anton Rubinstein",
+				"1860s music"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 34,
+			"stem": "Ludwig van Beethoven - Sinfonie No. 6 Pastorale Op. 68 first edition orchestral parts Leipzig Breitkopf 1809 title page (Polona Mus.III.99.275 Cim.)",
+			"description_en": "Title page of the first edition of the orchestral parts of Ludwig van Beethoven's (1770–1827) Symphony No. 6 in F major, Op. 68 (\"Sinfonie Pastorale\", dedicated to Prince Lobkowitz and Count Razumovsky), published in Leipzig by Breitkopf & Härtel in 1809. National Library of Poland (Mus.III.99.275 Cim.), 14.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Symphony No. 6 (Beethoven)"
+			],
+			"date_override": "1809"
+		},
+		{
+			"seq": 35,
+			"stem": "Ludwig van Beethoven ed. Charles Hallé - The Moonlight Sonata Op. 27 No. 2 London Chappell ca 1860 title page (Polona Mus.III.77.931)",
+			"description_en": "Title page of Charles Hallé's edition of Ludwig van Beethoven's (1770–1827) Piano Sonata No. 14 in C-sharp minor, Op. 27 No. 2 (\"The Moonlight Sonata\"), published in London by Chappell & Co. around 1860. National Library of Poland (Mus.III.77.931), 22.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Piano Sonata No. 14 (Beethoven)",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
