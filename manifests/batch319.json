@@ -1,0 +1,282 @@
+{
+	"batch": 319,
+	"description": "Polona Batch 319 (1492 Amerbach Filelfo & 1496 Koberger Pius II illuminated incunabula, 1652 Celada, five 120-163 MP 1819-1875 Warsaw city plans, 112 MP 1759 Rastrelli stoves, 69 MP 1834 Dietrich/Schurer Krakowskie Przedmiescie, three 1865 Mieczkowski Warsaw streetscapes, Schumann & Strauss scores)",
+	"creator_death_years": {
+		"Pius II (papież ; 1405-1464) Autor": 1464,
+		"Celada, Diego de (1586-1661)": 1661,
+		"Philelphus, Franciscus": 1481,
+		"Miklaszewski, Józef (?-1833). Autor": 1833,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Mieczkowski, Jan (1830-1889). Fotografie": 1889,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Schumann, Robert (1810-1856)": 1856,
+		"Lewandowski, Leopold (1831-1896)": 1896
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pope Pius II Aeneas Silvius Piccolomini - Epistolae familiares illuminated incunabulum leaf Nuremberg Anton Koberger 1496 (Polona SD Inc.Qu.177)",
+			"description_en": "Illuminated opening leaf with hand-painted gold, red, and blue initial of Pope Pius II's (Aeneas Silvius Piccolomini, 1405–1464) Epistolae familiares, printed in Nuremberg by Anton Koberger on 17 May 1496. National Library of Poland (SD Inc.Qu.177), 9.4 MP scan.",
+			"categories": [
+				"1496 books",
+				"Latin-language books",
+				"Pius II",
+				"National Library of Poland"
+			],
+			"date_override": "1496-05-17"
+		},
+		{
+			"seq": 2,
+			"stem": "Diego de Celada - In Rutham Commentarii Litterales et Morales red-and-black title page Lublin and Antwerp 1652 54 MP (Polona BJ St. Dr. Aug. 6022)",
+			"description_en": "Red-and-black Baroque title page with engraved printer's vignette of Spanish Jesuit exegete Diego de Celada's (1586–1661) In Rutham Commentarii litterales et morales, published in 1652 for Lublin bookseller Georg Förster. Jagiellonian Library (BJ St. Dr. Aug. 6022), 54.4 MP full-resolution scan.",
+			"categories": [
+				"1652 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 3,
+			"stem": "Francesco Filelfo - Epistolae rubricated incunabulum opening leaf Basel Johann Amerbach 1492-1494 (Polona Inc.33.II adl.)",
+			"description_en": "Rubricated incunabulum opening spread with hand-painted red initial of Renaissance humanist Francesco Filelfo's (1398–1481) Epistolae, printed in Basel by Johann Amerbach in 1492–1494. Franciscan Library (Inc.33.II adl.), 32.5 MP scan.",
+			"categories": [
+				"1492 books",
+				"Latin-language books",
+				"Francesco Filelfo"
+			],
+			"page_index": 1,
+			"date_override": "1492-1494"
+		},
+		{
+			"seq": 6,
+			"stem": "Plan of Warsaw Plan Warszawy engraved city map Warsaw 1846 135 MP (Polona ZZK 1 235)",
+			"description_en": "Detailed 1846 Polish-language city plan of Warsaw and Praga (Plan Warszawy). National Library of Poland (ZZK 1 235), 135.3 MP full-resolution scan.",
+			"categories": [
+				"1846 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1846",
+			"author_override": "Anonymous cartographer (Warsaw, 1846)"
+		},
+		{
+			"seq": 7,
+			"stem": "Wilhelm Kolberg - Hand-colored Plan of Warsaw Plan Warszawy city map 1867 163 MP (Polona ZZK 1 050)",
+			"description_en": "Monumental 1867 hand-colored district plan of Warsaw (Plan Warszawy) with complete street directory, published by Wilhelm Kolberg (1807–1877). National Library of Poland (ZZK 1 050), 162.6 MP full-resolution scan.",
+			"categories": [
+				"1867 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867",
+			"author_override": "Published by Wilhelm Kolberg (1807–1877), Warsaw 1867"
+		},
+		{
+			"seq": 8,
+			"stem": "Jozef Miklaszewski and Joachim Lelewel - Polska za Boleslawa Wielkiego 1025 historical map Vilnius 1824 43 MP (Polona ZZK 5 326)",
+			"description_en": "1824 Vilnius engraved historical map of Poland under King Bolesław I the Brave in 1025 (Polska za Bolesława W.iego r. 1025), after Joachim Lelewel (1786–1861) and Józef Miklaszewski (d. 1833), published by Józef Zawadzki. National Library of Poland (ZZK 5 326), 43.4 MP scan.",
+			"categories": [
+				"1824 maps",
+				"Old maps of Poland",
+				"Joachim Lelewel",
+				"Polish-language maps"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 9,
+			"stem": "Wilhelm Kolberg - Hand-colored Plan of Warsaw Plan Warszawy city map 1873 134 MP (Polona ZZK 39 673)",
+			"description_en": "1873 hand-colored city plan of Warsaw (Plan Warszawy) with district divisions and street index, published by Wilhelm Kolberg (1807–1877) and lithographed by S. Rybasiewicz. National Library of Poland (ZZK 39 673), 134.4 MP full-resolution scan.",
+			"categories": [
+				"1873 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1873",
+			"author_override": "Published by Wilhelm Kolberg (1807–1877), Warsaw 1873"
+		},
+		{
+			"seq": 11,
+			"stem": "Quartermaster General Staff - General plan of Warsaw Plan ogolny Warszawy lithographed city map 1819 120 MP (Polona ZZK 1 237)",
+			"description_en": "1819 official general plan of Warsaw (Plan ogólny Warszawy) compiled by the Corps of Military Engineers of the Kingdom of Poland and lithographed at the Quartermaster General Staff press in Warsaw. National Library of Poland (ZZK 1 237), 120.3 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "Corps of Military Engineers of the Kingdom of Poland (Warsaw, 1819)"
+		},
+		{
+			"seq": 13,
+			"stem": "Wilhelm Kolberg - Plan of Warsaw Plan Warszawy detailed city map 1875 155 MP (Polona ZZK 336)",
+			"description_en": "1875 detailed city plan of Warsaw (Plan Warszawy) with full street and landmark index along both margins, published by Wilhelm Kolberg (1807–1877). National Library of Poland (ZZK 336), 155.0 MP full-resolution scan.",
+			"categories": [
+				"1875 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1875",
+			"author_override": "Published by Wilhelm Kolberg (1807–1877), Warsaw 1875"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration to Aloys Blumauer Virgils Aeneis travestirt plate 10 etching 1789 (Polona G.1063 Sz.)",
+			"description_en": "1789 satirical etching (plate 10) by Daniel Chodowiecki (1726–1801) illustrating Aloys Blumauer's travesty Virgils Aeneis travestirt. National Library of Poland (G.1063/Sz.), 23.6 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1789 prints"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 15,
+			"stem": "Fryderyk Dietrich after Steven van Herwijck - Portrait of Queen Catherine Jagiellon engraving 1830 (Polona G.9958)",
+			"description_en": "1830 engraved profile portrait by Fryderyk Krzysztof Dietrich (1779–1847) after a Renaissance medal by Steven Cornelisz van Herwijck, depicting Queen Catherine Jagiellon of Sweden (1526–1583). National Library of Poland (G.9958).",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Catherine Jagiellon",
+				"1830 prints"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Der Ahnenstolze satirical Dance of Death etching 1791 (Polona G.976 Sz.)",
+			"description_en": "1791 satirical Dance of Death etching by Daniel Chodowiecki (1726–1801) depicting a proud nobleman challenged by a skeleton (Der Ahnenstolze). National Library of Poland (G.976/Sz.), 24.9 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Danse Macabre",
+				"1791 prints"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Camille oder Briefe zweyer Maedchen plate 10 etching 1787 (Polona G.1204 Sz.)",
+			"description_en": "1787 literary etching (plate 10) by Daniel Chodowiecki (1726–1801) illustrating Camille, oder Briefe zweyer Mädchen aus unserm Zeitalter. National Library of Poland (G.1204/Sz.), 10.2 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1787 prints"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Camille oder Briefe zweyer Maedchen plate 2 etching 1787 (Polona G.1196 Sz.)",
+			"description_en": "1787 literary etching (plate 2) by Daniel Chodowiecki (1726–1801) illustrating Camille, oder Briefe zweyer Mädchen aus unserm Zeitalter. National Library of Poland (G.1196/Sz.), 10.4 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1787 prints"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia arbor scene etching 1787 (Polona G.1393 Sz.)",
+			"description_en": "1787 literary etching by Daniel Chodowiecki (1726–1801) illustrating Fanny Burney's novel Cecilia. National Library of Poland (G.1393/Sz.), 8.0 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1787 prints"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 20,
+			"stem": "Francesco Bartolomeo Rastrelli - Rococo tile stove design for the Winter Palace antechambers 1759 112 MP (Polona R.5272 WAF.84)",
+			"description_en": "Dated architectural drawing (7 October 1759) by Francesco Bartolomeo Rastrelli (ca. 1700–1771) depicting the elevation and floor plan of Rococo tile stoves for the antechambers of the stone Winter Palace in Saint Petersburg. National Library of Poland (R.5272/WAF.84), 112.3 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"Stoves in art",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1759-10-07"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Dietrich after Juliusz Schurer - Krakowskie Przedmiescie in Warsaw hand-colored aquatint 1834 69 MP (Polona G.69198 II)",
+			"description_en": "Hand-colored 1834 aquatint view of Krakowskie Przedmieście in Warsaw looking toward Sigismund's Column and the Royal Castle (Krakowskie Przedmieście w Warszawie / Faubourg de Cracovie à Varsovie), engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Juliusz Schürer (1808–1879). National Library of Poland (G.69198/II), 69.0 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Krakowskie Przedmieście Street in Warsaw",
+				"1834 prints"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Mieczkowski - Leszno Street and Carmelite Church in Warsaw carte de visite photograph 1861-1865 (Polona F.96106 W)",
+			"description_en": "Early Warsaw streetscape albumen photograph (1861–1865) taken by Jan Mieczkowski (1830–1889), showing Leszno Street and the Church of the Nativity of the Blessed Virgin Mary. National Library of Poland (F.96106/W), 11.6 MP scan.",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"Leszno Street in Warsaw",
+				"1860s photographs"
+			],
+			"date_override": "1861-1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Dluga Street and Garnizonowy Church in Warsaw carte de visite photograph 1861-1865 (Polona F.96109 W)",
+			"description_en": "Early Warsaw streetscape albumen photograph (1861–1865) taken by Jan Mieczkowski (1830–1889), looking down Długa Street toward the Field Cathedral of the Polish Army. National Library of Poland (F.96109/W), 11.0 MP scan.",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"Długa Street in Warsaw",
+				"1860s photographs"
+			],
+			"date_override": "1861-1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Jan Mieczkowski - Krakowskie Przedmiescie Street in Warsaw carte de visite photograph ca 1865 (Polona F.96110 W)",
+			"description_en": "Elevated 1860s Warsaw cityscape albumen photograph (ca. 1865) taken by Jan Mieczkowski (1830–1889), looking along Krakowskie Przedmieście Street. National Library of Poland (F.96110/W), 22.9 MP scan.",
+			"categories": [
+				"Photographs by Jan Mieczkowski in National Library in Warsaw",
+				"Krakowskie Przedmieście Street in Warsaw",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Strauss II - Der Zigeunerbaron Potpourri No. 1 A. Buettner score page St. Petersburg ca 1885 (Polona Mus.III.64.077)",
+			"description_en": "First score page (ca. 1885) of Potpourri No. 1 from Johann Strauss II's (1825–1899) operetta Der Zigeunerbaron (The Gypsy Baron), published in Saint Petersburg by A. Büttner. National Library of Poland (Mus.III.64.077), 12.0 MP scan.",
+			"categories": [
+				"Johann Strauss II",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 31,
+			"stem": "Robert Schumann - 8 Fantasiestuecke Op. 12 No. 3 Warum P. Jurgenson title page Moscow 1872 (Polona Mus.III.96.062)",
+			"description_en": "Blue-ink title page (1872) of Robert Schumann's (1810–1856) Œuvres complètes pour le piano (8 Fantasiestücke Op. 12, No. 3 Warum?), published in Moscow by P. Jurgenson. National Library of Poland (Mus.III.96.062), 12.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Robert Schumann",
+				"1870s music"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 32,
+			"stem": "Leopold Lewandowski - Johann Strauss Quadrille illustrated portrait title page Warsaw ca 1872 (Polona Mus.III.110.096 Cim.)",
+			"description_en": "Lithographed title page (ca. 1872) with portrait medallion of Johann Strauss II for Polish composer Leopold Lewandowski's (1831–1896) Johann Strauss Quadrille, published in Warsaw by Ferdinand Hösick. National Library of Poland (Mus.III.110.096 Cim.), 20.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1870s music"
+			],
+			"date_override": "ca. 1872"
+		}
+	]
+}
