@@ -1,0 +1,302 @@
+{
+	"batch": 298,
+	"description": "Polona Batch 298 (130 MP Jomini Zorndorf, 117 MP 1867 Warsaw cholera map, 100 MP Münster, 65 MP 1831 Warsaw assault, 1520 Wietor Valla, Syrokomla, Kłosy Kossak, Chopin)",
+	"creator_death_years": {
+		"Sierakowski, Jan (?-1681)": 1681,
+		"Valla, Giorgio (1447-1500)": 1500,
+		"Owidiusz (43 p.n.e.-ok. 17)": 17,
+		"Berghaus, Heinrich Karl Wilhelm (1797-1884). Autor Rysunki": 1884,
+		"Spazier, Richard Otto (1803-1854)": 1854,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Fabian Jan Sierakowski - Obraz z błogosławionego Stanisława Kostki Lublin 1666 title page (Polona SD XVII.3.16366)",
+			"description_en": "Baroque title page of Obraz z błogosławionego Stanisława Kostki w kościele oyców jezuitów lubelskim (sermon on Blessed Stanisław Kostka dedicated to Stanisław Koniecpolski by Dominican preacher Fabian Jan Sierakowski, d. 1681), printed in Lublin by Stanisław Krasuński in 1666. National Library of Poland (SD XVII.3.16366), 3.8 MP full-resolution scan.",
+			"categories": [
+				"1666 books",
+				"Polish-language books",
+				"Stanisław Kostka",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1666"
+		},
+		{
+			"seq": 3,
+			"stem": "Giorgio Valla - De Expedita Argumentandi Ratione Kraków Hieronim Wietor 1520 woodcut title page (Polona BJ St. Dr. Cim. 4236)",
+			"description_en": "Renaissance woodcut architectural-bordered title page of Italian humanist Giorgio Valla's (1447–1500) De Expedita Argumentandi Ratione Libellus, printed in Kraków by Hieronim Wietor in 1520. Jagiellonian Library (BJ St. Dr. Cim. 4236), 21.2 MP full-resolution scan.",
+			"categories": [
+				"1520 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1520"
+		},
+		{
+			"seq": 4,
+			"stem": "Ovid trans. Marco Antonio Valdera - L'Epistole d'Ovidio Venice Francesco Bariletti 1604 title page (Polona BJ Bien. A. V. 23)",
+			"description_en": "Woodcut-embellished title page of L'Epistole d'Ovidio (Heroides of Ovid, 43 BC–17 AD, translated into Italian ottava rima by Marco Antonio Valdera), printed in Venice by Francesco Bariletti in 1604. Jagiellonian Library (BJ Bien. A. V. 23), 8.9 MP full-resolution scan.",
+			"categories": [
+				"1604 books",
+				"Italian-language books",
+				"Ovid",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1604"
+		},
+		{
+			"seq": 5,
+			"stem": "Heinrich Berghaus and Reymann - Celle topographic sheet Glogau 1847-1850 71 MP (Polona ZZK S-5 041 A)",
+			"description_en": "Detailed Reymann topographic map sheet Celle (Lower Saxony) drawn by Heinrich Karl Wilhelm Berghaus (1797–1884) and Gottlob Daniel Reymann (1759–1837), engraved by F. Reyher and published in Glogau by Carl Flemming in 1847–1850. National Library of Poland (ZZK S-5 041 A), 70.9 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Lower Saxony",
+				"Celle"
+			],
+			"date_override": "1847–1850"
+		},
+		{
+			"seq": 6,
+			"stem": "L. Renner - Regierungsbezirk Münster Prussian administrative map Erfurt 1831 100 MP (Polona ZZK 467)",
+			"description_en": "Hand-outlined lithographed administrative map Charte vom Königlich Preussischen Regierungsbezirk Münster nach seiner Eintheilung in 10 Kreise by L. Renner, engraved by August Kneisel and published in Erfurt in 1831. National Library of Poland (ZZK 467), 99.9 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of North Rhine-Westphalia",
+				"Munster"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1831",
+			"author_override": "L. Renner, engraved by August Kneisel (Erfurt, 1831)"
+		},
+		{
+			"seq": 7,
+			"stem": "Richard Otto Spazier and Marian Brzozowski - Battle of Warsaw 6-7 September 1831 military map Leipzig 1833 65 MP (Polona ZZK 1 231)",
+			"description_en": "November Uprising military plan Croquis de l'attaque de la prise de Varsovie les 6 et 7 septembre 1831 illustrating the Russian assault on Warsaw's Wola fortifications, prepared by Richard Otto Spazier (1803–1854) and Marian Brzozowski (1803–1876) and published in Leipzig in 1833. National Library of Poland (ZZK 1 231), 64.8 MP full-resolution scan.",
+			"categories": [
+				"1833 maps",
+				"Battle of Warsaw (1831)",
+				"Old maps of Warsaw"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 10,
+			"stem": "Firmin-Didot - Les Royes Franks en 678 Austrasie et Neustrie Paris 1840 (Polona 28-VIII)",
+			"description_en": "Hand-outlined historical map Les Royes Franks en 678 à l'élection de Pépin de Héristal (Séparation de l'Austrasie et de la Neustrie), published in Paris by Firmin-Didot frères in 1840. Hieronim Łopaciński Public Library in Lublin (28/VIII), 3.0 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of France"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840",
+			"author_override": "Firmin-Didot frères (Paris, 1840)"
+		},
+		{
+			"seq": 11,
+			"stem": "Antoine-Henri de Jomini - Bataille de Zorndorf 25 August 1758 military plan Paris 1807 130 MP (Polona ZZK 3 484)",
+			"description_en": "Copperplate Seven Years' War battle map Bataille de Zorndorf gagnée par Frédéric contre les Russes le 25 Août 1758 (Sarbinowo, Pomerania), compiled by military theorist Antoine-Henri de Jomini (1779–1869), engraved by F. G. Wexelberg, and published in Paris by Giguet et Michaud in 1807. National Library of Poland (ZZK 3 484), 129.6 MP full-resolution scan.",
+			"categories": [
+				"1807 maps",
+				"Battle of Zorndorf"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1807",
+			"author_override": "Antoine-Henri de Jomini (1779–1869), engraved by F. G. Wexelberg (Paris, 1807)"
+		},
+		{
+			"seq": 12,
+			"stem": "Warsaw 1867 cholera epidemic sanitary city map Marceli Gotz lithography 117 MP (Polona ZZK 1 067)",
+			"description_en": "Bilingual Russian-Polish epidemiological city map Varshava = Warszawa: Sanitarnaya karta goroda s pokazaniem chisla umershikh ot kholery v 1867 g. showing street-level mortality during the 1867 Warsaw cholera outbreak, lithographed in Warsaw by Zakład Litograficzny Marcelego Gotza in 1867. National Library of Poland (ZZK 1 067), 117.3 MP full-resolution scan.",
+			"categories": [
+				"1867 maps",
+				"Old maps of Warsaw",
+				"Cholera"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867",
+			"author_override": "Zakład Litograficzny Marcelego Gotza (Warsaw, 1867)"
+		},
+		{
+			"seq": 18,
+			"stem": "Antoni Oleszczyński - Three historical miniature engravings Napoleon at table aristocrats and fallen knight ca 1850 66 MP (Polona G.1936-Sz.7)",
+			"description_en": "Uncut proof sheet displaying three miniature steel engravings (Napoleon at table with dignitaries, two aristocrats in conversation, and death of a knight on horseback) by Antoni Oleszczyński (1794–1879), ca. 1850. National Library of Poland (G.1936/Sz.7), 65.7 MP full-resolution scan.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"19th-century prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 19,
+			"stem": "Johann Elias Ridinger - Den Kopf mit dem Degen bey der Erden equestrian dressage engraving 1734-1767 (Polona G.32529)",
+			"description_en": "Baroque equestrian copperplate engraving Den Kopf mit dem Degen bey der Erden in dem Carier zu nehmen / En prenant la tête avec l'épée dans la carrière depicting a galloping rider spearing a target head from the ground, engraved by Johann Elias Ridinger (1698–1767) in 1734–1767. National Library of Poland (G.32529), 5.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Men riding horses in art"
+			],
+			"use_artwork_template": true,
+			"date_override": "1734–1767"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of actor Jan Popiel in stage costume Warsaw ca 1870 (Polona F.581)",
+			"description_en": "Albumen carte-de-visite theatrical portrait of actor Jan Sulima-Kostecki Popiel in costume holding a long pipe, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1870 (Jan Mieczkowski Fotograf w Warszawie studio imprint on recto and verso). National Library of Poland (F.581), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Vignette portrait of an unidentified woman Warsaw ca 1870 (Polona F.76468-AFF.III-96)",
+			"description_en": "Albumen carte-de-visite vignette portrait of an unidentified young woman, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1870 (Jan Mieczkowski w Warszawie studio imprint printed on recto mount). National Library of Poland (F.76468/AFF.III-96), 5.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Oval portrait of poet Władysław Syrokomla Warsaw pre-1862 (Polona F.13863-AFF.I-12)",
+			"description_en": "Albumen carte-de-visite oval portrait of Polish-Belarusian-Lithuanian poet Władysław Syrokomla (Ludwik Kondratowicz, 1823–1862), photographed in Warsaw by Jan Mieczkowski (1830–1889) before 1862 (Zakład Fotograficzny Jana Mieczkowskiego w Warszawie studio imprint on recto and verso). National Library of Poland (F.13863/AFF.I-12), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Władysław Syrokomla",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1862"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Jolanta in Henrik Hertz play Warsaw June 1873 (Polona F.400-W)",
+			"description_en": "Albumen carte-de-visite theatrical portrait of actress Helena Modrzejewska (Modjeska, 1840–1909) as Jolanta in Henrik Hertz's King René's Daughter at the Teatr Letni in Warsaw in June 1873, photographed by Jan Mieczkowski (1830–1889) (J. Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.400/W), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"1873 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1873-06"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Princess Eboli in Schiller Don Carlos Warsaw 1870-1876 (Polona F.404)",
+			"description_en": "Albumen carte-de-visite theatrical portrait of actress Helena Modrzejewska (Modjeska, 1840–1909) as Princess Eboli in Friedrich Schiller's Don Carlos, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1870–1876 (J. Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.404), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1870–1876"
+		},
+		{
+			"seq": 28,
+			"stem": "Kłosy Vol. 38 No. 971 7 February 1884 illustrated front page Juliusz Kossak Emir Rzewuski (Polona P.35004 A)",
+			"description_en": "Illustrated front page of the Warsaw weekly periodical Kłosy: czasopismo illustrowane, tygodniowe, Vol. 38, No. 971 (7 February 1884), featuring a woodcut illustration after Juliusz Kossak (1824–1899) for \"Duma o Emirze Rzewuskim\", published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 25.5 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"Juliusz Kossak",
+				"1884 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1884-02-07",
+			"author_override": "Kłosy, published by Salomon Lewental (1839–1902), illustration after Juliusz Kossak (1824–1899)"
+		},
+		{
+			"seq": 29,
+			"stem": "Frédéric Chopin - Zbiór śpiewów polskich Op. 74 No. 5 Gdzie lubi Warsaw Gebethner and Wolff ca 1885 title page (Polona Mus.III.82.453-5)",
+			"description_en": "Illustrated title page of Frédéric Chopin's (1810–1849) Zbiór śpiewów polskich (Polish Songs), Op. 74 No. 5 \"Gdzie lubi\" (lyrics by Stefan Witwicki, 1801–1847; edited by Julian Fontana, 1810–1869), published in Warsaw by Gebethner & Wolff around 1885. National Library of Poland (Mus.III.82.453/5), 12.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 30,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - Ballade No. 1 Op. 23 Leipzig Fr. Kistner ca 1880 score (Polona Mus.III.164.242)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Ballade No. 1 in G minor, Op. 23, edited by Chopin's pupil Karol Mikuli (1819–1897) and published in Leipzig by Fr. Kistner around 1880. National Library of Poland (Mus.III.164.242), 12.1 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Frédéric Chopin ed. François-Joseph Fétis - Oeuvres complets Vol. 1 Op. 1-14 Paris Schonenberger ca 1860 title page (Polona Mus.II.19.186-1 Cim.)",
+			"description_en": "Title page of Oeuvres complets de F. Chopin, Vol. 1 (Op. 1–14), edited by François-Joseph Fétis (1784–1871) and published in Paris by Schonenberger around 1860. National Library of Poland (Mus.II.19.186/1 Cim.), 12.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Frédéric Chopin - Deux Mazourkas Warsaw Rudolf Friedlein ca 1860 score (Polona Mus.III.98.246)",
+			"description_en": "Engraved piano score page of Frédéric Chopin's (1810–1849) Deux Mazourkas, published in Warsaw by Rudolf Fryderyk Friedlein (1811–1873) around 1860. National Library of Poland (Mus.III.98.246), 11.7 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1860s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 33,
+			"stem": "Frédéric Chopin ed. Herrmann Scholtz - Préludes und Rondos Leipzig C. F. Peters ca 1879 title page (Polona BJ Muz. 10368 III)",
+			"description_en": "Rose-printed ornamental title page of Frédéric Chopin's (1810–1849) Sämmtliche Pianoforte-Werke: Préludes und Rondos, edited by Herrmann Scholtz (1845–1918) and published in Leipzig by C. F. Peters around 1879. Jagiellonian Library (BJ Muz. 10368 III), 10.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1879"
+		},
+		{
+			"seq": 34,
+			"stem": "Frédéric Chopin ed. Karol Mikuli - Mazurka Op. 33 No. 1 Leipzig Fr. Kistner 1870-1890 score (Polona BJ Muz. 10474 III 1-22)",
+			"description_en": "Engraved piano score page of Frédéric Chopin's (1810–1849) Mazurka in G-sharp minor, Op. 33 No. 1, edited by Karol Mikuli (1819–1897) and published in Leipzig by Fr. Kistner in 1870–1890. Jagiellonian Library (BJ Muz. 10474 III 1/22), 14.2 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"page_index": 1,
+			"date_override": "1870–1890"
+		},
+		{
+			"seq": 35,
+			"stem": "Frédéric Chopin ed. Thomas Tellefsen - Collection des oeuvres pour le piano 3e livr. Paris Richault 1860 title page (Polona Mus.III.124.940-3 Cim.)",
+			"description_en": "Engraved architectural-framed title page of Collection des oeuvres pour le piano par Frédéric Chopin, 3e livraison (9 Mazurkas & 8 Valses), edited by Chopin's Norwegian pupil Thomas Tellefsen (1823–1874) and published in Paris by S. Richault in 1860. National Library of Poland (Mus.III.124.940/3 Cim.), 13.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "1860"
+		}
+	]
+}
