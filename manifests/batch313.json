@@ -1,0 +1,197 @@
+{
+	"batch": 313,
+	"description": "Polona Batch 313 (Ridinger lance gallop, Carlo Bartolomeo Rastrelli tabernacle & 1715 Chamilly tomb drawings, Dietrich/Piwarski Treasury uniform, Walery Rzewuski Helcel/Biesiadecki/peasant portraits, 1859 first-edition Moniuszko Halka Overture & Chopin scores)",
+	"creator_death_years": {
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Rastrelli, Bartolomeo Carlo (1675-1744)": 1744,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Moniuszko, Stanisław (1819-1872). Kompozytor": 1872
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Elias Ridinger - Kleine Gallopade an der Wand mit der Lanze riding school engraving 1734-1767 (Polona G.32521)",
+			"description_en": "Equestrian copperplate engraving (1734–1767) by Johann Elias Ridinger (1698–1767) depicting a horseman executing a lance gallop along the riding-school wall (Kleine Gallopade an der Wand mit der Lanze). National Library of Poland (G.32521), 5.0 MP scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Men riding horses in art"
+			],
+			"date_override": "1734-1767"
+		},
+		{
+			"seq": 2,
+			"stem": "Carlo Bartolomeo Rastrelli - Baroque church tabernacle architectural drawing 1721-1744 (Polona R.5490)",
+			"description_en": "Original pen-and-wash architectural design (1721–1744) by Carlo Bartolomeo Rastrelli (1675–1744) for an ornate Baroque church tabernacle. National Library of Poland (R.5490), 5.2 MP scan.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"Tabernacles",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1721-1744"
+		},
+		{
+			"seq": 3,
+			"stem": "Carlo Bartolomeo Rastrelli - Tomb monument design for Marshal Noel Bouton de Chamilly drawing 1715 (Polona R.5505)",
+			"description_en": "Original Baroque pen-and-ink design (1715) by Carlo Bartolomeo Rastrelli (1675–1744) for the funerary monument of Marshal of France Noël Bouton de Chamilly (1636–1715). National Library of Poland (R.5505), 4.9 MP scan.",
+			"categories": [
+				"Carlo Bartolomeo Rastrelli",
+				"Noël Bouton de Chamilly",
+				"1710s drawings"
+			],
+			"date_override": "1715"
+		},
+		{
+			"seq": 6,
+			"stem": "Daniel Chodowiecki - Treaty of Sistova peace between Austria and Turkey etching Goettingen 1792 (Polona G.1377 Sz.7)",
+			"description_en": "1792 etching by Daniel Chodowiecki (1726–1801) from Begebenheiten aus der neueren Zeitgeschichte (No. 3, Göttingen: J. C. Dieterich), allegorizing the 1791 peace between Austria and the Ottoman Empire (Treaty of Sistova). National Library of Poland (G.1377/Sz.7).",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1792 prints"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 7,
+			"stem": "Fryderyk Dietrich after Jan Feliks Piwarski - Polish Treasury Department civil uniform lithograph ca 1835 (Polona G.23910)",
+			"description_en": "Lithograph (ca. 1835) by Fryderyk Krzysztof Dietrich (1779–1847) after Jan Feliks Piwarski (1794–1859) depicting the official civil uniform frock coat of the Polish Treasury Department (Surdut mundurowy Wydziału Skarbowego). National Library of Poland (G.23910), 12.7 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Jan Feliks Piwarski",
+				"1830s lithographs"
+			],
+			"date_override": "ca. 1835"
+		},
+		{
+			"seq": 10,
+			"stem": "Walery Rzewuski - Portrait of banker Ludwik Edward Helcel carte de visite Krakow ca 1865 (Polona F.13848 AFF.I-11)",
+			"description_en": "Carte-de-visite albumen photograph (ca. 1865) taken in Kraków by Walery Rzewuski (1837–1888), portraying Kraków banker and philanthropist Ludwik Edward Helcel (1810–1872). National Library of Poland (F.13848/AFF.I-11).",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Ludwik Edward Helcel",
+				"1860s portrait photographs"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 11,
+			"stem": "Walery Rzewuski - Studio portrait of an unidentified woman in a light gown with train Krakow 1879 (Polona F.72807 G)",
+			"description_en": "Full-length cabinet albumen studio photograph (1879) taken in Kraków by Walery Rzewuski (1837–1888), portraying an unidentified woman in a light silk gown with a long train. National Library of Poland (F.72807/G), 22.6 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1879 portrait photographs"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 12,
+			"stem": "Walery Rzewuski - Portrait of pathologist Alfred Biesiadecki carte de visite Krakow ca 1870 (Polona F.43035 W)",
+			"description_en": "Carte-de-visite albumen portrait (ca. 1870) taken in Kraków by Walery Rzewuski (1837–1888), portraying Polish pathologist and Jagiellonian University professor Alfred Biesiadecki (1839–1889). National Library of Poland (F.43035/W), 6.0 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Alfred Biesiadecki",
+				"1870s portrait photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 14,
+			"stem": "Walery Rzewuski - Portrait of Emilia and Wiktoria Nurkowska carte de visite Krakow ca 1862 (Polona F.85680 W)",
+			"description_en": "Carte-de-visite albumen studio portrait (ca. 1862) taken in Kraków by Walery Rzewuski (1837–1888), portraying Emilia and Wiktoria Nurkowska in crinoline dresses. National Library of Poland (F.85680/W), 11.9 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs of women"
+			],
+			"date_override": "ca. 1862"
+		},
+		{
+			"seq": 15,
+			"stem": "Walery Rzewuski - Peasant woman with sieve and young peasant with whip Krakow ca 1875 (Polona F.82271 G)",
+			"description_en": "Cabinet albumen ethnographic studio photograph (ca. 1875) taken in Kraków by Walery Rzewuski (1837–1888), showing a Polish peasant woman holding a sieve and a young peasant man in folk costume. National Library of Poland (F.82271/G), 26.7 MP scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Traditional clothing of Poland in historical images",
+				"1870s photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 16,
+			"stem": "Fryderyk Chopin - Valses arranged for piano and violin by August Schulz Litolff title page Braunschweig 1880-1885 (Polona Mus.III.151.426)",
+			"description_en": "Ornamental title page (1880–1885) of Frédéric Chopin's (1810–1849) Valses arranged for piano and violin by August Schulz (1837–1909), published in Braunschweig by Henry Litolff's Verlag. National Library of Poland (Mus.III.151.426), 19.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1880-1885"
+		},
+		{
+			"seq": 17,
+			"stem": "Fryderyk Chopin - Piano Sonata No. 2 Op. 35 Anton Door edition Cranz score page Leipzig 1880-1885 (Polona Mus.III.151.438)",
+			"description_en": "Opening score page (1880–1885) of Frédéric Chopin's (1810–1849) Piano Sonata No. 2 in B-flat minor, Op. 35, edited by Anton Door (1833–1919), published in Leipzig by A. Cranz. National Library of Poland (Mus.III.151.438), 22.3 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "1880-1885"
+		},
+		{
+			"seq": 18,
+			"stem": "Stanislaw Moniuszko and Teodor Einert - Halka Overture first edition piano four hands Warsaw 1858-1859 (Polona Mus.III.71.027 Cim.)",
+			"description_en": "First edition score page (1858–1859) of the Overture to Stanisław Moniuszko's (1819–1872) four-act opera Halka, arranged for piano by Teodor Einert (1828–1866) and published in Warsaw by Gebethner i Spółka. National Library of Poland (Mus.III.71.027 Cim.), 11.9 MP scan.",
+			"categories": [
+				"Halka",
+				"Sheet music"
+			],
+			"date_override": "1858-1859"
+		},
+		{
+			"seq": 19,
+			"stem": "Stanislaw Moniuszko - Pierwszy Spiewnik Domowy No. 7 Piesn zeglarzy title page Warsaw ca 1864 (Polona Mus.III.104.577 7 Cim.)",
+			"description_en": "Title page (ca. 1864) of Stanisław Moniuszko's (1819–1872) Pierwszy Śpiewnik Domowy, No. 7 (Pieśń żeglarzy, lyrics by Edmund Wasilewski, 1814–1846), published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.104.577/7 Cim.), 22.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "ca. 1864"
+		},
+		{
+			"seq": 20,
+			"stem": "Stanislaw Moniuszko - Wybor piosnek polskich No. 13 Slowiczek title page Warsaw ca 1885 (Polona Mus.III.75.493 13)",
+			"description_en": "Title page (ca. 1885) of Stanisław Moniuszko's (1819–1872) Wybór piosnek polskich, No. 13 (Słowiczek, lyrics by Teofil Lenartowicz, 1822–1893), published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.75.493/13), 23.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 21,
+			"stem": "Stanislaw Moniuszko - Wybor piosnek polskich No. 2 Dla czego title page Warsaw ca 1875 (Polona Mus.III.75.479 2)",
+			"description_en": "Title page (ca. 1875) of Stanisław Moniuszko's (1819–1872) Wybór piosnek polskich, No. 2 (Dla czego), published in Warsaw by Gebethner & Wolff. National Library of Poland (Mus.III.75.479/2), 22.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 22,
+			"stem": "Stanislaw Moniuszko - Elegia for piano Album Muzyczne Nr 1 illustrated cover Warsaw ca 1870 (Polona Mus.III.94.866)",
+			"description_en": "Ornamental title cover (ca. 1870) of Album Muzyczne Nr 1 (supplement to Gazeta Muzyczna i Teatralna, Warsaw), featuring Stanisław Moniuszko's (1819–1872) Elegia for piano dedicated to Karol Mikuli. National Library of Poland (Mus.III.94.866), 29.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
