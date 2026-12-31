@@ -1,0 +1,336 @@
+{
+	"batch": 301,
+	"description": "Polona Batch 301 (8,000-file milestone! 176 MP Charle Hautes-Pyrénées, 136 MP Landeshut, 1855 Sevastopol siege, 1521 Solfa plague treatise, 1654 Assarino, 1861 Beyer Five Fallen & Adamkiewicz, Kłosy, 1836 Chopin Op. 5)",
+	"creator_death_years": {
+		"Assarino, Luca (1607-1672)": 1672,
+		"Solfa, Jan Benedykt (1483-1564)": 1564,
+		"Sommerfeld, Jan (?-1501)": 1501,
+		"Philippe de la Très Sainte Trinité (1603-1671)": 1671,
+		"Charle, Jean Baptiste Louis": 1850,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Orłowski, Franciszek (fl. ca 1801-1820)": 1820,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Luca Assarino - Nuova Scielta di Lettere Venice Giacomo Bortoli 1654 title page (Polona BJ Bien. A. VI. 15)",
+			"description_en": "Baroque title page of Italian writer and journalist Luca Assarino's (1602–1672) Nuova Scielta di Lettere, printed in Venice by Giacomo Bortoli in 1654. Jagiellonian Library (BJ Bien. A. VI. 15), 7.9 MP full-resolution scan.",
+			"categories": [
+				"1654 books",
+				"Italian-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 3,
+			"stem": "Jan Benedykt Solfa - Libellus novus de causis et curatione pestilentiae Kraków Hieronim Wietor 1521 woodcut title page (Polona SD XVI.Qu.119)",
+			"description_en": "Renaissance woodcut-bordered title page of Polish royal physician Jan Benedykt Solfa's (1483–1564) plague treatise Libellus novus de causis et curatione pestilentiae, printed in Kraków by Hieronim Wietor for Marek Szarfenberg in 1521. National Library of Poland (SD XVI.Qu.119), 8.3 MP full-resolution scan.",
+			"categories": [
+				"1521 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1521"
+		},
+		{
+			"seq": 4,
+			"stem": "Jan Sommerfeld - Modus epistolandi Ioannis Aesticampiani Kraków Hieronim Wietor 1522 woodcut title page (Polona BJ St. Dr. Cim. 4254)",
+			"description_en": "Renaissance woodcut-bordered title page of Polish humanist Jan Sommerfeld's (Johannes Aesticampianus, d. 1501) epistolary manual Modus epistolandi, printed in Kraków by Hieronim Wietor in 1522. Jagiellonian Library (BJ St. Dr. Cim. 4254), 21.6 MP full-resolution scan.",
+			"categories": [
+				"1522 books",
+				"Latin-language books",
+				"16th-century woodcuts",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1522"
+		},
+		{
+			"seq": 6,
+			"stem": "Philippe de la Très Sainte Trinité - Generalis Chronologia Mundi Lyon Antoine Julliéron 1663 title page (Polona BJ Bien. G. III. 15)",
+			"description_en": "Baroque title page of Discalced Carmelite historian Philippe de la Très Sainte Trinité's (1603–1671) Generalis Chronologia Mundi, printed in Lyon by Antoine Julliéron in 1663. Jagiellonian Library (BJ Bien. G. III. 15), 13.3 MP full-resolution scan.",
+			"categories": [
+				"1663 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1663"
+		},
+		{
+			"seq": 8,
+			"stem": "Crimean War Siege of Sevastopol - Positions occupées par les Armées Alliées devant Sébastopol Paris 1855 48 MP (Polona ZZK 830)",
+			"description_en": "Lithographed Crimean War military map Positions occupées par les Armées Alliées devant Sébastopol 1855 showing French, British, Sardinian, and Ottoman siege lines around Sevastopol, printed in Paris by Lithographie Centrale Mécanique in 1855. National Library of Poland (ZZK 830), 48.3 MP full-resolution scan.",
+			"categories": [
+				"1855 maps",
+				"Siege of Sevastopol (1854–55)",
+				"Old maps of Sevastopol"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1855",
+			"author_override": "Lithographie Centrale Mécanique (Paris, 1855)"
+		},
+		{
+			"seq": 9,
+			"stem": "Schuberth and Serz - Südliches Italien Southern Italy and Sicily Hamburg New York 1856 67 MP (Polona ZZK 1 893)",
+			"description_en": "Hand-outlined steel-engraved map Südliches Italien (Southern Italy, Kingdom of the Two Sicilies, and Sardinia), engraved in Nuremberg by Serz & Comp. and published in Hamburg and New York by Schuberth & Cie in 1856. National Library of Poland (ZZK 1 893), 67.1 MP full-resolution scan.",
+			"categories": [
+				"1856 maps",
+				"Old maps of Italy"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1856",
+			"author_override": "Kunst- und geographische Anstalt von Serz & Comp., published by Schuberth & Cie (1856)"
+		},
+		{
+			"seq": 10,
+			"stem": "Jean-Baptiste-Louis Charle - Hautes-Pyrénées French department map Paris 1833 176 MP (Polona ZZK 3 670)",
+			"description_en": "Hand-outlined copperplate French departmental map Hautes-Pyrénées by Jean-Baptiste-Louis Charle (1800–1850), engraved by Philippe Dumortier and Arnoul, published in Paris by Dauty and Roret in 1833. National Library of Poland (ZZK 3 670), 176.4 MP full-resolution scan.",
+			"categories": [
+				"1833 maps",
+				"Old maps of Hautes-Pyrénées"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 11,
+			"stem": "J. B. R. Wiesner - Leobschützer-Kreis Głubczyce County map Breslau Leuckart 1825-1835 100 MP (Polona ZZK 15 164)",
+			"description_en": "Hand-outlined copperplate administrative map Leobschützer-Kreis (Głubczyce County, Upper Silesia) drawn by J. B. R. Wiesner and published in Breslau by F. E. C. Leuckart in 1825–1835. National Library of Poland (ZZK 15 164), 99.6 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of Silesia",
+				"Głubczyce"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1825–1835",
+			"author_override": "J. B. R. Wiesner, published by F. E. C. Leuckart (Breslau, 1825–1835)"
+		},
+		{
+			"seq": 13,
+			"stem": "William Guthrie and John Russell - Poland from the best authorities London 1785 31 MP (Polona ZZK 25 388)",
+			"description_en": "Hand-outlined English copperplate map Poland from the best authorities after William Guthrie (1708–1770), engraved by John Russell (fl. 1763–1824) and published in London in 1785. National Library of Poland (ZZK 25 388), 30.9 MP full-resolution scan.",
+			"categories": [
+				"1785 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1785",
+			"author_override": "William Guthrie (1708–1770), engraved by John Russell (London, 1785)"
+		},
+		{
+			"seq": 14,
+			"stem": "Johanna Dorothea Sysang - Fort de St. Vierge Okopy Świętej Trójcy Jabłonowski fortress 1690 Leipzig 1774 54 MP (Polona ZZK 1 341)",
+			"description_en": "Copperplate star-fortress plan Fort de St. Vierge erigé par S.A. Jablonowski castelan de Cracovie et gr. general de l'armée en 1690 (Polish fortress erected on the Dniester by Hetman Stanisław Jan Jabłonowski), engraved by Johanna Dorothea Sysang (1729–1791) after De Jonsac and published in Leipzig by G. G. Sommer in 1774. National Library of Poland (ZZK 1 341), 54.0 MP full-resolution scan.",
+			"categories": [
+				"1774 maps",
+				"Old maps of Poland",
+				"Podolia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1774",
+			"author_override": "Engraved by Johanna Dorothea Sysang (1729–1791) after De Jonsac (Leipzig, 1774)"
+		},
+		{
+			"seq": 15,
+			"stem": "J. B. R. Wiesner - Landeshuter-Kreis Kamienna Góra County map Breslau Leuckart 1825-1835 136 MP (Polona ZZK 15 155)",
+			"description_en": "Hand-outlined copperplate administrative map Landeshuter-Kreis (Kamienna Góra County, Lower Silesia) drawn by J. B. R. Wiesner and published in Breslau by F. E. C. Leuckart in 1825–1835. National Library of Poland (ZZK 15 155), 135.7 MP full-resolution scan.",
+			"categories": [
+				"1830s maps",
+				"Old maps of Silesia",
+				"Kamienna Góra"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1825–1835",
+			"author_override": "J. B. R. Wiesner, published by F. E. C. Leuckart (Breslau, 1825–1835)"
+		},
+		{
+			"seq": 16,
+			"stem": "Antoni Oleszczyński - Piotr Włostowic Dunin ze Skrzynna historical engraving 1801-1850 (Polona G.33687)",
+			"description_en": "Historical illustration engraving with French biographical caption depicting 12th-century Polish palatine Piotr Włostowic (Piere Dunin de Skrzynno et Xionz), engraved by Antoni Oleszczyński (1794–1879) in the first half of the 19th century. National Library of Poland (G.33687), 1.3 MP full-resolution scan.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Piotr Włostowic",
+				"19th-century prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1801–1850"
+		},
+		{
+			"seq": 17,
+			"stem": "Antoni Oleszczyński - Portrait of Renaissance composer Marcin Leopolita Martinus Leopolita engraving 1832-1833 (Polona G.10109)",
+			"description_en": "Engraved portrait with French biographical note of 16th-century Polish Renaissance composer Marcin Leopolita (Martinus Leopolita, ca. 1537–1589), engraved by Antoni Oleszczyński (1794–1879) and printed by Dien in 1832–1833. National Library of Poland (G.10109), 9.5 MP full-resolution scan.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Marcin Leopolita",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832–1833"
+		},
+		{
+			"seq": 19,
+			"stem": "Franciszek Orłowski - Portrait of Gdańsk engraver Jeremias Falck 1801-1820 10 MP (Polona G.33691)",
+			"description_en": "Engraved oval portrait of 17th-century Gdańsk copperplate master Jeremias Falck (ca. 1610–1677), engraved by Franciszek Orłowski (fl. ca. 1801–1820). National Library of Poland (G.33691), 10.2 MP full-resolution scan.",
+			"categories": [
+				"Jeremias Falck",
+				"19th-century portrait prints"
+			],
+			"use_artwork_template": true,
+			"allow_anonymous_override": true,
+			"date_override": "1801–1820",
+			"author_override": "Franciszek Orłowski (fl. ca. 1801–1820)"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Portrait of Count Tomasz Potocki Warsaw 1860 (Polona F.6705)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Polish social reformer and publicist Count Tomasz Potocki (1809–1861), photographed in Warsaw by Karol Beyer (1818–1877) in 1860 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.6705), 4.5 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Commemorative composite photograph of the Five Fallen of 27 February 1861 Warsaw 1861 (Polona F.13749)",
+			"description_en": "Historic patriotic commemorative photomontage depicting the five portraits of the Five Fallen (Pięciu poległych: Filip Adamkiewicz, Michał Arcichiewicz, Karol Brendel, Marceli Karczewski, Zdzisław Rutkowski) above their 2 March 1861 Warsaw funeral procession, photographed and assembled in Warsaw by Karol Beyer (1818–1877) in 1861. National Library of Poland (F.13749), 5.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw Riots 1861",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Portrait of Grand Duke Konstantin Nikolayevich of Russia Warsaw ca 1861 (Polona F.13748)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Grand Duke Konstantin Nikolayevich of Russia (1827–1892, Viceroy of the Kingdom of Poland), photographed in Warsaw by Karol Beyer (1818–1877) around 1861 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.13748), 4.7 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Constantine Nikolaievich of Russia",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Portrait of Stanisław Karski Warsaw 1861-1863 (Polona F.2660)",
+			"description_en": "Albumen carte-de-visite full-length portrait of Polish political activist Stanisław Karski (1838–1890), photographed in Warsaw by Karol Beyer (1818–1877) in 1861–1863 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.2660), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1861–1863"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Post-mortem photograph of Filip Adamkiewicz of the Five Fallen Warsaw 28 February 1861 (Polona F.3088)",
+			"description_en": "Historic post-mortem albumen carte-de-visite photograph of tailor's journeyman Filip Adamkiewicz (d. 27 February 1861), one of the Five Fallen (Pięciu poległych) killed during the Warsaw patriotic manifestation on 27 February 1861, photographed on 28 February 1861 by Karol Beyer (1818–1877) (Photographie Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.3088), 1.0 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw Riots 1861",
+				"1861 photographs"
+			],
+			"date_override": "1861-02-28"
+		},
+		{
+			"seq": 30,
+			"stem": "Kłosy Vol. 5 No. 111 15 August 1867 illustrated front page (Polona P.35004 A)",
+			"description_en": "Illustrated front page of the Warsaw weekly periodical Kłosy: czasopismo illustrowane, tygodniowe, Vol. 5, No. 111 (15 August 1867), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 14.3 MP full-resolution scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867-08-15",
+			"author_override": "Kłosy, published by Salomon Lewental (1839–1902)"
+		},
+		{
+			"seq": 31,
+			"stem": "Frédéric Chopin ed. Theodor Kullak - Polonaise Op. 71 No. 2 Berlin Schlesinger 1882 title page (Polona Mus.III.107.648)",
+			"description_en": "Title page of Friedrich Chopin Klavierwerke / Piano Works instructive edition by Theodor Kullak (1818–1882) for Polonaise, Op. 71 No. 2, published in Berlin by Schlesinger in 1882. National Library of Poland (Mus.III.107.648), 13.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 32,
+			"stem": "Frédéric Chopin - Rondeau à la Mazur Op. 5 Leipzig Hofmeister Warsaw Sennewald 1836 title page (Polona Mus.III.117.801)",
+			"description_en": "First German/Warsaw edition (1836) engraved title page of Frédéric Chopin's (1810–1849) Rondeau à la Mazur pour le pianoforte, Op. 5 (dedicated to Countess Alexandrine de Moriolles), published in Leipzig by F. Hofmeister and in Warsaw by G. Sennewald in 1836. National Library of Poland (Mus.III.117.801), 12.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 33,
+			"stem": "Frédéric Chopin - Ballade No. 1 Op. 23 Leipzig Breitkopf and Härtel ca 1840 title page (Polona Mus.III.127.998 Cim)",
+			"description_en": "Early engraved title page of Frédéric Chopin's (1810–1849) Ballade pour le piano, Op. 23 (dedicated to Baron von Stockhausen), published in Leipzig by Breitkopf & Härtel around 1840. National Library of Poland (Mus.III.127.998 Cim), 11.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 34,
+			"stem": "Frédéric Chopin ed. Karl Klindworth - Deux Nocturnes Op. 55 Moscow Jurgenson ca 1880 title page (Polona Mus.III.146.579)",
+			"description_en": "Title page of Oeuvres de Fr. Chopin edited by Karl Klindworth (1830–1916) for Deux Nocturnes, Op. 55, published in Moscow by P. Jurgenson around 1880. National Library of Poland (Mus.III.146.579), 14.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Frédéric Chopin arr. August Schulz - Valses Braunschweig Henry Litolff 1880-1885 ornamental title page (Polona Mus.III.146.708)",
+			"description_en": "Ornamental lithographed Collection Litolff title page for Valses de Fr. Chopin transcribed by August Schulz (1837–1909), published in Braunschweig by Henry Litolff's Verlag in 1880–1885. National Library of Poland (Mus.III.146.708), 12.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1880–1885"
+		},
+		{
+			"seq": 36,
+			"stem": "Frédéric Chopin - Mazurka No. 1 Op. 17 No. 1 in B-flat major Leipzig Breitkopf and Härtel ca 1870 score 55 MP (Polona Mus.III.87.498)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Mazurka No. 1, Op. 17 No. 1 in B-flat major, published in Leipzig by Breitkopf & Härtel around 1870. National Library of Poland (Mus.III.87.498), 54.9 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1870s music",
+				"Sheet music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 37,
+			"stem": "Frédéric Chopin ed. Georges Mathias - Oeuvres choisies pour piano Paris Lemoine ca 1850 title page (Polona Mus.II.16.608)",
+			"description_en": "Title page of Oeuvres choisies pour piano par F. Chopin, edited by Chopin's pupil Georges Mathias (1826–1910) and published in Paris by Lemoine aîné around 1850. National Library of Poland (Mus.II.16.608), 15.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		}
+	]
+}
