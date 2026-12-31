@@ -1,0 +1,166 @@
+{
+	"batch": 334,
+	"description": "Polona Batch 334 (five 19-178 MP historical maps incl. 178 MP ca 1660 Frederik de Wit Poloniae et Silesiae descriptio, 143 MP ca 1700 Nicolas Langlois Carte de Pologne, 142 MP 1798 Sotzmann East/West/South/New East Prussia, 72 MP 1850 Warsaw Herkner Mappa Azyi & 1643 Jean Boisseau, 43 MP 1838 Celestin Nanteuil La Cuisine & Mazeppa lithographs, Dietrich/Vogel Lazienki Palace & Piwarski portrait of Kazimierz Wojniakowski, 43 MP ca 1865 Karol Ferdynand Lang St. Andrew Church in Lviv photograph, 1793 Vienna Artaria Josef Gelinek Variations on Mozart Die Zauberflote & Thalberg/Schubert-Album scores)",
+	"creator_death_years": {
+		"Wit, Frederick de (1630-1706)": 1706,
+		"Sotzmann, Daniel Friedrich (1754-1840). Autor": 1840,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Piwarski, Jan Feliks Rytownik": 1859,
+		"Nanteuil, Célestin (1813-1873)": 1873,
+		"Lang, Karol Ferdynand (1811-1906)": 1906,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Jelinek, Josef (1758-1825)": 1825,
+		"Schubert, Franz (1797-1828)": 1828
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Nicolas Langlois - Carte de Pologne et des Estats qui en dependent hand-colored map Paris ca 1700 143 MP (Polona ZZK 35 894)",
+			"description_en": "Monumental ca. 1700 Parisian hand-colored engraved map of the Polish-Lithuanian Commonwealth and neighboring territories (Carte de Pologne et des Estats qui en dépendent), published by Nicolas Langlois (1640–1703). National Library of Poland (ZZK 35 894), 143.3 MP full-resolution scan.",
+			"categories": [
+				"1700 maps",
+				"Old maps of Poland",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1700",
+			"author_override": "Published by Nicolas Langlois (1640–1703), Paris ca. 1700"
+		},
+		{
+			"seq": 5,
+			"stem": "Jean Boisseau - Polongne et Silesie hand-colored miniature map Paris 1643 (Polona ZZK 54 772 A)",
+			"description_en": "1643 Parisian hand-colored copperplate map of Poland and Silesia (Polongne et Silesie), published by Jean Boisseau (d. ca. 1657). National Library of Poland (ZZK 54 772 A), 19.4 MP scan.",
+			"categories": [
+				"1643 maps",
+				"Old maps of Silesia",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1643",
+			"author_override": "Published by Jean Boisseau (d. ca. 1657), Paris 1643"
+		},
+		{
+			"seq": 6,
+			"stem": "Frederik de Wit - Poloniae et Silesiae descriptio hand-colored map Amsterdam ca 1660 178 MP (Polona ZZK 22 686)",
+			"description_en": "Monumental ca. 1660 Amsterdam hand-colored copperplate map of the Kingdom of Poland and Duchy of Silesia (Poloniae et Silesiae descriptio) by Dutch cartographer Frederik de Wit (1630–1706). National Library of Poland (ZZK 22 686), 177.7 MP full-resolution scan.",
+			"categories": [
+				"1660 maps",
+				"Old maps of Silesia",
+				"Frederick de Wit"
+			],
+			"date_override": "ca. 1660"
+		},
+		{
+			"seq": 7,
+			"stem": "Daniel Friedrich Sotzmann - General Karte von Ost- West- Sud- und Neu-Ostpreussen Berlin Schropp 1798 142 MP (Polona ZZK 4 306)",
+			"description_en": "Monumental 1798 Berlin hand-colored engraved map of East, West, South, and New East Prussia according to the 1797 post-Third Partition boundary treaty, drawn by Daniel Friedrich Sotzmann (1754–1840), engraved by Carl Jäck (1763–1809), and published by Simon Schropp. National Library of Poland (ZZK 4 306), 141.6 MP full-resolution scan.",
+			"categories": [
+				"1798 maps",
+				"Old maps of Prussia",
+				"Old maps of Poland",
+				"Daniel Friedrich Sotzmann"
+			],
+			"date_override": "1798"
+		},
+		{
+			"seq": 8,
+			"stem": "Jozef Herkner Lithographic Press - Polish-language map of Asia Mappa Azyi Warsaw 1850 72 MP (Polona ZZK 21 276)",
+			"description_en": "1850 hand-colored Polish-language lithographed wall/school map of Asia (Mappa Azyi), printed and published in Warsaw by Zakład Litograficzny Józefa Herknera. National Library of Poland (ZZK 21 276), 72.0 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Asia",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1850",
+			"author_override": "Zakład Litograficzny Józefa Herknera (Warsaw, 1850)"
+		},
+		{
+			"seq": 10,
+			"stem": "Fryderyk Dietrich after Zygmunt Vogel - View of Lazienki Palace in Warsaw Widok palacu w Lazienkach ca 1835 (Polona G.11521 I)",
+			"description_en": "Ca. 1835 engraved architectural view of the Palace on the Isle in Royal Łazienki Park, Warsaw (Widok pałacu w Łazienkach), engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Zygmunt Vogel (1764–1826). National Library of Poland (G.11521/I), 5.8 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Zygmunt Vogel",
+				"Palace on the Water",
+				"1830s prints"
+			],
+			"date_override": "ca. 1835"
+		},
+		{
+			"seq": 11,
+			"stem": "Jan Feliks Piwarski after Kazimierz Wojniakowski - Portrait of painter Kazimierz Wojniakowski zincograph Warsaw pre-1859 (Polona T.IV 125)",
+			"description_en": "Pre-1859 Warsaw zincograph portrait of Polish Enlightenment painter Kazimierz Wojniakowski (ca. 1772–1812), executed by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Zincography Press after Wojniakowski's self-portrait. Hieronim Łopaciński Public Library in Lublin (T.IV/125), 10.8 MP scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Kazimierz Wojniakowski",
+				"19th-century portrait prints"
+			],
+			"date_override": "pre-1859"
+		},
+		{
+			"seq": 14,
+			"stem": "Celestin Nanteuil - La Cuisine French Romantic genre lithograph Paris 1838 43 MP (Polona G.53437 I)",
+			"description_en": "1838 Parisian Romantic genre lithograph La Cuisine by French illustrator and printmaker Célestin Nanteuil (1813–1873), printed by Aubert for Bauger et Cie. National Library of Poland (G.53437/I), 43.4 MP full-resolution scan.",
+			"categories": [
+				"Célestin Nanteuil",
+				"1838 lithographs"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 16,
+			"stem": "Celestin Nanteuil - Mazeppa Romantic lithograph cover Paris ca 1850 (Polona G.65335)",
+			"description_en": "Ca. 1850 Parisian Romantic lithograph depicting Ivan Mazepa tied to a wild horse (Mazeppa, published by Adolphe Catelin), by French printmaker Célestin Nanteuil (1813–1873). National Library of Poland (G.65335), 12.4 MP scan.",
+			"categories": [
+				"Célestin Nanteuil",
+				"Mazeppa",
+				"1850s lithographs"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Ferdynand Lang - Church of Saint Andrew Bernardine Church in Lviv albumen photograph ca 1865 43 MP (Polona F.12704 IV)",
+			"description_en": "Early architectural albumen photograph (ca. 1865) of the Baroque Church of St. Andrew (former Bernardine Monastery) in Lviv, taken by pioneer Lviv photographer Karol Ferdynand Lang (1811–1906). National Library of Poland (F.12704/IV), 43.0 MP full-resolution scan.",
+			"categories": [
+				"Historical images of Bernardine church, Lviv",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Sigismond Thalberg - Fantaisie sur La Straniera de Bellini Op. 9 Haslinger title page Vienna ca 1840 (Polona Mus.III.105.574)",
+			"description_en": "Ca. 1840 Vienna title page of Sigismond Thalberg's (1812–1871) Fantaisie sur des motifs de l'opéra La Straniera de Bellini, Op. 9, published by Tobias Haslinger. National Library of Poland (Mus.III.105.574), 22.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sigismund Thalberg",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 25,
+			"stem": "Josef Gelinek - Six Variations on Mozart Die Zauberflote Ein Madchen oder Weibchen Artaria title page Vienna 1793 (Polona Mus.III.604)",
+			"description_en": "1793 Vienna early-printed engraved title page of Abbé Josef Gelinek's (1758–1825) Six variations pour le clavecin ou piano-forte on \"Ein Mädchen oder Weibchen\" from Wolfgang Amadeus Mozart's Die Zauberflöte, published by Artaria & Comp. National Library of Poland (Mus.III.604), 24.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Wolfgang Amadeus Mozart",
+				"1790s music"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 29,
+			"stem": "Franz Schubert - Schubert-Album Sammlung sammtlicher Lieder Peters illustrated title page Leipzig ca 1870 (Polona Mus.II.16.533 5)",
+			"description_en": "Illustrated architectural-border title page (ca. 1870) with portrait bust of Franz Schubert (1797–1828) for Schubert-Album: Sammlung sämmtlicher Lieder (Original-Ausgabe), published in Leipzig and Berlin by C. F. Peters. National Library of Poland (Mus.II.16.533/5), 18.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Schubert",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
