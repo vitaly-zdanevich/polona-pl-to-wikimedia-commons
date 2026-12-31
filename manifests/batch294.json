@@ -1,0 +1,295 @@
+{
+	"batch": 294,
+	"description": "Polona Batch 294 (incunabula, 167 MP Goos Baltic chart, 129 MP Rastrelli Moscow Summer Palace, Dietrich, Mieczkowski, Chopin)",
+	"creator_death_years": {
+		"Marcin Polak (ca 1208-ca 1279)": 1279,
+		"Vega, Diego de la (15..-ca 1626)": 1626,
+		"Erasmus Roterodamus (1467-1536)": 1536,
+		"Panigarola, Francesco (1548-1594)": 1594,
+		"Fils, August Wilhelm von (1799-1878) Autor Rysunki": 1878,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Oleszczyński, Antoni (1794-1879)": 1879,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Martin of Opava - Sermones Martini de tempore et de sanctis Strasbourg 1484 incunable title page (Polona 11653578)",
+			"description_en": "Incunable title page of Sermones Martini de tempore et de sanctis super epistolas et evangelia cum promptuario exemplorum by Dominican chronicler Martin of Opava (Marcin Polak, ca. 1208–ca. 1279), printed in Strasbourg in 1484. National Library of Poland, 2.9 MP full-resolution scan.",
+			"categories": [
+				"1484 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1484"
+		},
+		{
+			"seq": 2,
+			"stem": "Diego de la Vega - Paradisus Gloriae Sanctorum Cologne Johannes Crithius 1610 title page (Polona 7661 I)",
+			"description_en": "Baroque title page spread with Kraków Franciscan library ex-libris of Paradisus Gloriae Sanctorum (conciones et exercitia) by Spanish Franciscan theologian Diego de la Vega (d. ca. 1626), printed in Cologne by Johannes Crithius in 1610. Franciscan Order Library in Kraków (7661 I), 16.2 MP full-resolution scan.",
+			"categories": [
+				"1610 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1610"
+		},
+		{
+			"seq": 3,
+			"stem": "Erasmus of Rotterdam - De Conscribendis Epistolis Amsterdam Boom 1670 engraved title page (Polona S7605 I)",
+			"description_en": "Copperplate engraved frontispiece title page and Kraków Franciscan ex-libris of Desiderius Erasmus's (1467–1536) letter-writing treatise Liber utilissimus De Conscribendis Epistolis, printed in Amsterdam by Hendrik and Dirk Boom in 1670. Franciscan Order Library in Kraków (S7605 I), 8.4 MP full-resolution scan.",
+			"categories": [
+				"1670 books",
+				"Latin-language books",
+				"Erasmus",
+				"Title pages"
+			],
+			"date_override": "1670"
+		},
+		{
+			"seq": 4,
+			"stem": "Francesco Panigarola - Prediche Venice Giovanni Battista Ciotti 1599 title page (Polona S7633 I adl.2)",
+			"description_en": "Renaissance title page with printer's device of Prediche by Bishop of Asti Francesco Panigarola (1548–1594), printed in Venice by Giovanni Battista Ciotti in 1599. Franciscan Order Library in Kraków (S7633 I adl.2), 13.6 MP full-resolution scan.",
+			"categories": [
+				"1599 books",
+				"Italian-language books",
+				"Title pages"
+			],
+			"date_override": "1599"
+		},
+		{
+			"seq": 5,
+			"stem": "Pieter Goos and Gerard Coeck - Pas-Caart van de Oost-Zee Baltic Sea nautical chart Amsterdam 1669 167 MP (Polona ZZK 9 372)",
+			"description_en": "Hand-colored Dutch copperplate nautical chart Pas-Caart van de Oost-Zee: Verthoonende Alle de ghelegentheydt tusschen 't Eylandt Rugen ende Wyborg (Baltic Sea from Rügen to Vyborg, with compass roses and rhumb lines), published in Amsterdam by Pieter Goos (1615–1675) and engraved by Gerard Coeck (1608–1645) in 1669. National Library of Poland (ZZK 9 372), 167.3 MP full-resolution scan.",
+			"categories": [
+				"1669 maps",
+				"Old maps of the Baltic Sea",
+				"Pieter Goos",
+				"Nautical charts"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1669",
+			"author_override": "Pieter Goos (1615–1675), engraved by Gerard Coeck (1608–1645)"
+		},
+		{
+			"seq": 6,
+			"stem": "John Walker - Poland copperplate map London Darton and Harvey 1802 36 MP (Polona ZZK 22 772)",
+			"description_en": "Copperplate map Poland (from Walker's Universal Gazetteer / Atlas) by English geographer John Walker (1759–1830), printed in London by Darton and Harvey in 1802. National Library of Poland (ZZK 22 772), 35.9 MP full-resolution scan.",
+			"categories": [
+				"1802 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1802",
+			"author_override": "John Walker (1759–1830), published by Darton & Harvey (London, 1802)"
+		},
+		{
+			"seq": 7,
+			"stem": "August Wilhelm von Fils and Reymann - Teschen Cieszyn topographic sheet pre-1847 67 MP (Polona ZZK S-8 819 A)",
+			"description_en": "Detailed Reymann topographic sheet Teschen (Cieszyn, Silesia) drawn by August Wilhelm von Fils (1799–1878) and Gottlob Daniel Reymann (1759–1837), engraved by Heinrich Brose (1805–1868) and Selmar Siebert (1808–1885), published before 1847. National Library of Poland (ZZK S-8 819 A), 66.5 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Silesia",
+				"Cieszyn"
+			],
+			"date_override": "before 1847"
+		},
+		{
+			"seq": 9,
+			"stem": "Bartolomeo Francesco Rastrelli - Facade of the Wooden Summer Palace of Empress Elizabeth in Moscow 1747 129 MP (Polona R.5323-WAF.91)",
+			"description_en": "Original architectural elevation drawing Façade du Palais d'Été du coté de la Cour batie au comencement du reigne de l'imperatrice Elisabeth (courtyard facade of Empress Elizabeth's wooden Summer Palace in Moscow), drawn by imperial court architect Bartolomeo Francesco Rastrelli (ca. 1700–1771) in 1747. National Library of Poland (R.5323/WAF.91), 128.5 MP full-resolution scan.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"18th-century architectural drawings",
+				"Architecture of Moscow"
+			],
+			"use_artwork_template": true,
+			"date_override": "1747"
+		},
+		{
+			"seq": 12,
+			"stem": "Antoni Oleszczyński - Skon Stefana Czarnieckiego w Sokołówce r. 1665 engraving 1832-1843 (Polona G.14015)",
+			"description_en": "Historical steel engraving Skon Stefana Czarnieckiego w Sokołówce r. 1665 (Death of Polish commander Hetman Stefan Czarniecki in Sokołówka in 1665), engraved by Antoni Oleszczyński (1794–1879) in 1832–1843. National Library of Poland (G.14015), 10.3 MP full-resolution scan.",
+			"categories": [
+				"Antoni Oleszczyński",
+				"Stefan Czarniecki",
+				"19th-century prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1832–1843"
+		},
+		{
+			"seq": 13,
+			"stem": "Fryderyk Krzysztof Dietrich - Le Palais du Lieutenant du Roi à Varsovie Namiestnikowski Palace aquatint 1820 (Polona G.34025)",
+			"description_en": "Sepia aquatint view Le Palais du Lieutenant du Roi à Varsovie depicting the Viceroy's Palace (Pałac Namiestnikowski, now Presidential Palace) on Krakowskie Przedmieście in Warsaw, engraved by Fryderyk Krzysztof Dietrich (1779–1847) in 1820. National Library of Poland (G.34025), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Presidential Palace in Warsaw",
+				"19th-century prints"
+			],
+			"use_artwork_template": true,
+			"date_override": "1820"
+		},
+		{
+			"seq": 16,
+			"stem": "Jan Mieczkowski - Portrait of Maria Laura Mielęcka née Biernawska Warsaw ca 1865 (Polona F.113969-AFF.III-139)",
+			"description_en": "Albumen carte-de-visite portrait of Maria (inscribed Laura on verso) Mielęcka née Biernawska, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1865 (J. Mieczkowski Róg Senatorskiej i Miodowej N° 496 w Warszawie studio imprint on verso). National Library of Poland (F.113969/AFF.III-139), 5.9 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 17,
+			"stem": "Jan Mieczkowski - Portrait of two women from the Mielęcki family circle Warsaw ca 1872 (Polona F.113996-AFF.III-139)",
+			"description_en": "Albumen carte-de-visite double portrait of two women from the Mielęcki family circle, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1872 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.113996/AFF.III-139), 5.6 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1872"
+		},
+		{
+			"seq": 18,
+			"stem": "Jan Mieczkowski - Portrait of young Jan Chełmski Warsaw ca 1870 (Polona F.114030-AFF.III-139)",
+			"description_en": "Albumen carte-de-visite child portrait of Jan Chełmski, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1870 (J. Mieczkowski w Warszawie studio imprint on verso). National Library of Poland (F.114030/AFF.III-139), 5.4 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Gabriela in Froufrou Warsaw ca 1871 (Polona F.407)",
+			"description_en": "Albumen carte-de-visite theatrical portrait of actress Helena Modrzejewska (Modjeska, 1840–1909) as Gabriela in Henri Meilhac and Ludovic Halévy's play Froufrou, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1871 (J. Mieczkowski w Warszawie studio imprint on dark-mount recto and verso). National Library of Poland (F.407), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1871"
+		},
+		{
+			"seq": 20,
+			"stem": "Jan Mieczkowski - Portrait of agronomist Adam Mieczyński Warsaw 1869 (Polona F.2332)",
+			"description_en": "Albumen carte-de-visite portrait of Polish agronomist and writer Adam Mieczyński (1828–1892), bearing his signed 28 December 1869 dedication to Józef Ignacy Kraszewski on verso, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1869 (J. Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.2332), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1869 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Ophelia in Hamlet Warsaw 1871 (Polona F.589)",
+			"description_en": "Albumen carte-de-visite theatrical portrait of actress Helena Modrzejewska (Modjeska, 1840–1909) as Ophelia in William Shakespeare's Hamlet, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1871 (J. Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.589), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"Ophelia",
+				"1871 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of Jurkowska Warsaw 1886 (Polona F.43635)",
+			"description_en": "Albumen carte-de-visite vignette portrait of Madame Jurkowska, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1886 (Jan Mieczkowski w Warszawie studio imprint on recto and Paris 1878 gold-medal imprint on verso). National Library of Poland (F.43635), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1886 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1886"
+		},
+		{
+			"seq": 23,
+			"stem": "Frédéric Chopin - Là ci darem la mano Variations Op. 2 Vienna Haslinger 1839 ornamental title page (Polona Mus.III.109.315)",
+			"description_en": "Blue ornamental lithographed title page of Frédéric Chopin's (1810–1849) Variations on Mozart's \"Là ci darem la mano\" for piano solo, Op. 2 (dedicated to Tytus Woyciechowski), published in Vienna by Tobias Haslinger in 1839. National Library of Poland (Mus.III.109.315), 13.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 24,
+			"stem": "Frédéric Chopin - Deux Nocturnes Op. 32 Warsaw Gebethner and Wolff ca 1880 illustrated title page (Polona Mus.III.113.149)",
+			"description_en": "Illustrated series title page (Oeuvres de Fr. Chopin) with composer portrait medallion for Frédéric Chopin's (1810–1849) Deux Nocturnes, Op. 32, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.113.149), 13.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin - Douze Études Op. 25 Liv. 1 Leipzig Breitkopf and Härtel ca 1855 title page (Polona Mus.III.63.590-1)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) Douze Études pour le piano, Op. 25, Book 1 (dedicated to Countess Marie d'Agoult), published in Leipzig by Breitkopf & Härtel around 1855. National Library of Poland (Mus.III.63.590/1), 24.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1850s music"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin - Deux Nocturnes Op. 62 Warsaw Gebethner and Wolff ca 1865 illustrated title page (Polona Mus.III.113.145)",
+			"description_en": "Polish-language illustrated series title page (Utwory Fr. Chopina) for Frédéric Chopin's (1810–1849) Deux Nocturnes, Op. 62, published in Warsaw by Gebethner & Wolff around 1865. National Library of Poland (Mus.III.113.145), 13.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Frédéric Chopin - Waltzes Op. 69 Nos. 1 and 2 Warsaw Gebethner and Wolff ca 1880 title page (Polona Mus.III.122.119)",
+			"description_en": "Illustrated series title page (Oeuvres de Fr. Chopin — Valses) for Frédéric Chopin's (1810–1849) posthumous Waltzes, Op. 69 Nos. 1 and 2, published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.122.119), 12.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Frédéric Chopin arr. Adrien François Servais - Nocturne Op. 9 No. 2 Mainz Schott 1884 title page (Polona Mus.III.118.934)",
+			"description_en": "Ornamental title page of Frédéric Chopin's (1810–1849) Nocturne, Op. 9 No. 2, transcribed for cello and piano by Belgian cellist Adrien François Servais (1807–1866), published in Mainz and Leipzig by B. Schott's Söhne in 1884. National Library of Poland (Mus.III.118.934), 12.7 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 29,
+			"stem": "Frédéric Chopin ed. Theodor Kullak - Polonaise-Fantaisie Op. 61 Berlin Schlesinger 1882 score (Polona BJ Muz. 10486 III 4-8)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Polonaise-Fantaisie, Op. 61, edited with annotations by Theodor Kullak (1818–1882), published in Berlin by Schlesinger in 1882. Jagiellonian Library (BJ Muz. 10486 III 4/8), 12.3 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1880s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1882"
+		}
+	]
+}
