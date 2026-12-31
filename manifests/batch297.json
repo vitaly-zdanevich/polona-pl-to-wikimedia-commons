@@ -1,0 +1,336 @@
+{
+	"batch": 297,
+	"description": "Polona Batch 297 (161 MP Piwarski Grajek Mazur, 125 MP Seher Hungary, 103 MP Aachen, 100 MP Charles Smith Poland, 1529 Froben Augustine, 1629 Bembus, 1847 Chopin Op. 64)",
+	"creator_death_years": {
+		"Engelgrave, Hendrik (1610-1670)": 1670,
+		"Bembus, Mateusz (ok. 1567-1645)": 1645,
+		"Augustyn (święty ; 354-430) Autor": 430,
+		"Ludovicus Granatensis": 1588,
+		"Blume, Friedrich (1797-1874)": 1874,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Trzemeski, Edward (1843-1905). Fotografie": 1905,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Hendrik Engelgrave - Lucis Evangelicae Caeleste Pantheon Cologne Jacob van Meurs 1659 title page (Polona 7796 I)",
+			"description_en": "Baroque title page of Jesuit emblematist Hendrik Engelgrave's (1610–1670) Lucis Evangelicae sub velum Sacrorum Emblematum Reconditae, Pars Tertia: Caeleste Pantheon, published in Cologne by Jacob van Meurs in 1659. Franciscan Order Library in Kraków (7796 I), 9.7 MP full-resolution scan.",
+			"categories": [
+				"1659 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1659"
+		},
+		{
+			"seq": 2,
+			"stem": "Mateusz Bembus - Wizerunk szlachcica prawdziwego Andrzej Bobola funeral sermon Vilnius 1629 title page (Polona SD XVII.3.16569)",
+			"description_en": "Baroque bordered title page of Wizerunk szlachcica prawdziwego w kazaniu na pogrzebie Andrzeja Bobole (funeral sermon for Crown Chamberlain Andrzej Bobola by Jesuit royal preacher Mateusz Bembus, ca. 1567–1645, with preface by Jakub Szczawiński and edition by Bishop Eustachy Wołłowicz), printed in Vilnius in 1629. National Library of Poland (SD XVII.3.16569), 6.5 MP full-resolution scan.",
+			"categories": [
+				"1629 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1629"
+		},
+		{
+			"seq": 3,
+			"stem": "Saint Augustine ed. Erasmus - Operum Tomus X Basel Froben May 1529 title page (Polona 1529 Froben)",
+			"description_en": "Renaissance title page with Froben caduceus printer's mark of Tomus X of the Opera of Saint Augustine of Hippo (354–430), edited by Desiderius Erasmus (1467–1536) and printed in Basel by the Froben press in May 1529. Franciscan Order Library in Kraków, 23.9 MP full-resolution scan.",
+			"categories": [
+				"1529 books",
+				"Latin-language books",
+				"Erasmus",
+				"Title pages"
+			],
+			"date_override": "1529-05"
+		},
+		{
+			"seq": 4,
+			"stem": "Statuta Sigismundi Primi Poloniae Regis Kraków Wietor Press ca 1550 title page (Polona SD XVI.F.732)",
+			"description_en": "Renaissance title page of Statuta serenissimi domini Sigismundi primi Poloniae regis in conventibus generalibus edita et promulgata, printed in Kraków by Barbara Wietorowa (after Hieronim Wietor's 1524 edition) around 1550. National Library of Poland (SD XVI.F.732), 16.0 MP full-resolution scan.",
+			"categories": [
+				"1550s books",
+				"Latin-language books",
+				"Sigismund I of Poland",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1550",
+			"author_override": "Sigismund I the Old, printed by Hieronim and Barbara Wietor (Kraków, ca. 1550)"
+		},
+		{
+			"seq": 5,
+			"stem": "Luis de Granada - Conciones de praecipuis sanctorum festis Antwerp Christophe Plantin 1584 title page (Polona XVI 58)",
+			"description_en": "Renaissance title page with Christophe Plantin's golden compass printer's mark of Spanish Dominican theologian Luis de Granada's (1504–1588) Conciones de praecipuis sanctorum festis, printed in Antwerp by Christophe Plantin in 1584. Płock Scientific Society Library (XVI, 58), 11.2 MP full-resolution scan.",
+			"categories": [
+				"1584 books",
+				"Latin-language books",
+				"Luis de Granada",
+				"Title pages"
+			],
+			"date_override": "1584"
+		},
+		{
+			"seq": 6,
+			"stem": "Johanna Dorothea Sysang - Rocher de Kamieniec Kamianets-Podilskyi fortress plan Leipzig 1774 43 MP (Polona ZZK 1 351)",
+			"description_en": "Copperplate fortress plan Rocher de Kamieniec depicting the dramatic Smotrych River gorge and fortified old town of Kamianets-Podilskyi (Kamieniec Podolski), engraved by Johanna Dorothea Sysang (1729–1791) after De Jonsac and published in Leipzig by G. G. Sommer in 1774. National Library of Poland (ZZK 1 351), 42.7 MP full-resolution scan.",
+			"categories": [
+				"1774 maps",
+				"Kamianets-Podilskyi",
+				"Podolia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1774",
+			"author_override": "Engraved by Johanna Dorothea Sysang (1729–1791) after De Jonsac (Leipzig, 1774)"
+		},
+		{
+			"seq": 7,
+			"stem": "Joseph Seher - Östlicher Theil des Königreiches Ungarn nebst Siebenbürgen Vienna ca 1800 125 MP (Polona ZZK 21 292)",
+			"description_en": "Hand-outlined copperplate map Östlicher Theil des Königreiches Ungarn nebst Siebenbürgen und dem Militaergraenzland (Eastern Kingdom of Hungary, Transylvania, and Military Frontier) by Joseph Seher (1781–1836), published in Vienna around 1800. National Library of Poland (ZZK 21 292), 125.4 MP full-resolution scan.",
+			"categories": [
+				"1800 maps",
+				"Old maps of Hungary",
+				"Old maps of Transylvania"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1800",
+			"author_override": "Joseph Seher (1781–1836)"
+		},
+		{
+			"seq": 8,
+			"stem": "Charles Smith - Poland hand-colored map London 1816 71 MP (Polona ZZK 25 393)",
+			"description_en": "Hand-colored copperplate map Poland showing the post-Congress of Vienna borders, published in London by Charles Smith (fl. 1799–1852) in 1816. National Library of Poland (ZZK 25 393), 71.1 MP full-resolution scan.",
+			"categories": [
+				"1816 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1816",
+			"author_override": "Charles Smith (fl. 1799–1852, London)"
+		},
+		{
+			"seq": 9,
+			"stem": "Darton and Harvey - Poland hand-colored map London 1803 38 MP (Polona ZZK 22 781)",
+			"description_en": "Hand-colored copperplate map Poland published in London by William Darton and Joseph Harvey in 1803. National Library of Poland (ZZK 22 781), 37.6 MP full-resolution scan.",
+			"categories": [
+				"1803 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1803",
+			"author_override": "William Darton & Joseph Harvey (London, 1803)"
+		},
+		{
+			"seq": 10,
+			"stem": "Charles Smith - Poland hand-colored map London 1808 100 MP (Polona ZZK 22 780)",
+			"description_en": "Hand-colored copperplate map Poland published in London by Charles Smith (fl. 1799–1852) in 1808. National Library of Poland (ZZK 22 780), 100.4 MP full-resolution scan.",
+			"categories": [
+				"1808 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1808",
+			"author_override": "Charles Smith (fl. 1799–1852, London)"
+		},
+		{
+			"seq": 11,
+			"stem": "Firmin-Didot - La France à la paix des Pyrénées en 1659 Paris 1843 (Polona 34-VIII)",
+			"description_en": "Hand-outlined historical map La France à la paix des Pyrénées en 1659, published in Paris by Firmin-Didot frères in 1843. Hieronim Łopaciński Public Library in Lublin (34/VIII), 2.8 MP full-resolution scan.",
+			"categories": [
+				"1843 maps",
+				"Old maps of France"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1843",
+			"author_override": "Firmin-Didot frères (Paris, 1843)"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Blume - Regierungsbezirk Aachen Prussian administrative map Erfurt 1831 103 MP (Polona ZZK 450)",
+			"description_en": "Hand-outlined lithographed administrative map Charte vom Königlich Preussischen Regierungsbezirk Aachen nach seiner Eintheilung in 11 Kreise by Friedrich Blume (1797–1874), engraved by August Kneisel and published in Erfurt in 1831. National Library of Poland (ZZK 450), 103.3 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Aachen"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 13,
+			"stem": "Joseph Liesganig and Kindermann - Ost-Galizien Sheet 4 Stanisławów Zaleszczyki Czernowitz Vienna 1803 77 MP (Polona 51-II-d)",
+			"description_en": "Copperplate regional map Ost-Galizien, 4. Blatt covering the Stanisławów (Ivano-Frankivsk), Zaleszczyki (Zalishchyky), and Czernowitz (Chernivtsi) districts, compiled after Joseph Liesganig (1719–1799) by Joseph Marx von Liechtenstern (1765–1828), Joseph Karl Kindermann (1744–1801), and Karl Joseph Kipferling, published in Vienna in 1803. Hieronim Łopaciński Public Library in Lublin (51/II-d), 76.6 MP full-resolution scan.",
+			"categories": [
+				"1803 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Bukovina"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1803",
+			"author_override": "Joseph Liesganig (1719–1799), Joseph Marx von Liechtenstern (1765–1828), Joseph Karl Kindermann (1744–1801), and Karl Joseph Kipferling (Vienna, 1803)"
+		},
+		{
+			"seq": 14,
+			"stem": "Jan Feliks Piwarski - Grajek Mazur z okolic Warszawy zincograph Warsaw 1841 161 MP (Polona G.67011-III)",
+			"description_en": "Genre zincograph Grajek Mazur z okolic Warszawy – czyli poczęstne z przygrywką depicting a Masovian village fiddler playing for peasants near Warsaw, drawn by Polish printmaker Jan Feliks Piwarski (1794–1859) and printed at the Bank of Poland Zincography Works in Warsaw in 1841. National Library of Poland (G.67011/III), 160.7 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"19th-century lithographs",
+				"Masovia"
+			],
+			"use_artwork_template": true,
+			"date_override": "1841"
+		},
+		{
+			"seq": 19,
+			"stem": "Bartolomeo Francesco Rastrelli - Tsarskoye Selo Baroque decorative molding drawing Sarchasello No. 23 1751-1760 (Polona R.5493)",
+			"description_en": "Original architectural ornament drawing Sarchasello Nro. 23° (Baroque carved scroll molding design for the Catherine Palace at Tsarskoye Selo) by Bartolomeo Francesco Rastrelli (ca. 1700–1771), 1751–1760. National Library of Poland (R.5493), 4.3 MP full-resolution scan.",
+			"categories": [
+				"Francesco Bartolomeo Rastrelli",
+				"Tsarskoe Selo",
+				"18th-century architectural drawings"
+			],
+			"use_artwork_template": true,
+			"date_override": "1751–1760"
+		},
+		{
+			"seq": 22,
+			"stem": "Edward Trzemeski - Portrait of Teodor Krokiewicz Lviv ca 1885 (Polona F.41414-W)",
+			"description_en": "Albumen cabinet-card portrait of Teodor Krokiewicz, photographed in Lviv by Edward Trzemeski (1843–1905) around 1885 (E. Trzemeski we Lwowie ul. Kopernika L. 9 studio imprint on recto and verso). National Library of Poland (F.41414/W), 11.3 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"1880s portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Portrait of ballet dancer Konstanty Turczynowicz in stage costume Warsaw ca 1865 (Polona F.595)",
+			"description_en": "Albumen carte-de-visite theatrical portrait of Warsaw ballet soloist Konstanty Turczynowicz (son of ballet master Roman Turczynowicz) in stage costume, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1865 (Jan Mieczkowski w Warszawie studio imprint on recto). National Library of Poland (F.595), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Portrait of journalist Adolf Hennel Warsaw pre-1864 (Polona F.2681)",
+			"description_en": "Albumen carte-de-visite seated portrait of Polish journalist and January Uprising participant Adolf Hennel (1830–1869), photographed in Warsaw by Jan Mieczkowski (1830–1889) before 1864 (Jan Mieczkowski Fotograf w Warszawie studio imprint on recto and verso). National Library of Poland (F.2681), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1864"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Child portrait of Rudolf Jachowicz Warsaw ca 1856 (Polona F.2864)",
+			"description_en": "Albumen carte-de-visite child portrait of Rudolf Jachowicz, photographed in Warsaw by Jan Mieczkowski (1830–1889) around 1856 (Jan Mieczkowski w Warszawie studio imprint on recto and verso). National Library of Poland (F.2864), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1850s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1856"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Helena Modrzejewska as Ophelia holding flowers Warsaw 1871 (Polona F.2018)",
+			"description_en": "Albumen carte-de-visite theatrical portrait of actress Helena Modrzejewska (Modjeska, 1840–1909) as Ophelia holding wildflowers in Shakespeare's Hamlet, photographed in Warsaw by Jan Mieczkowski (1830–1889) in 1871 (Jan Mieczkowski Fotograf w Warszawie studio imprint on recto and verso). National Library of Poland (F.2018), 1.4 MP full-resolution scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"Helena Modrzejewska",
+				"Ophelia",
+				"1871 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 29,
+			"stem": "Frédéric Chopin arr. Ludwik Grossman - Terkotka lyrics by Kornel Ujejski Warsaw Kaufmann 1872 title page (Polona Mus.III.63.638)",
+			"description_en": "Ornamental series title page (Lutnia: Arje i Romanse) of Terkotka, vocal arrangement of Frédéric Chopin's (1810–1849) mazurka by Ludwik Grossman (1835–1915) with Polish lyrics by Kornel Ujejski (1823–1897), published in Warsaw by Józef Kaufmann in 1872. National Library of Poland (Mus.III.63.638), 14.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 30,
+			"stem": "Frédéric Chopin - Trois Mazurkas Op. 56 Warsaw Gebethner and Wolff ca 1865 illustrated title page (Polona Mus.III.145.692)",
+			"description_en": "Illustrated Polish series title page (Utwory Fr. Chopina — Mazury) for Frédéric Chopin's (1810–1849) Trois Mazurkas, Op. 56, published in Warsaw by Gebethner & Wolff around 1865. National Library of Poland (Mus.III.145.692), 14.2 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 31,
+			"stem": "Frédéric Chopin arr. Karol Studziński - Zakochana lyrics by Kornel Ujejski Warsaw Kaufmann 1872 title page (Polona Mus.III.96.763)",
+			"description_en": "Ornamental title page (Oeuvres de Chopin) of Zakochana, vocal mazurka arrangement after Frédéric Chopin (1810–1849) by Karol Studziński (1828–1883) with lyrics by Kornel Ujejski (1823–1897), published in Warsaw by J. Kaufmann in 1872. National Library of Poland (Mus.III.96.763), 15.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 32,
+			"stem": "Frédéric Chopin ed. Carl Reinecke - Pianoforte-Werke Vol. 2 Etuden Leipzig Breitkopf and Härtel 1880-1885 cover (Polona Mus.III.149.391-2)",
+			"description_en": "Illustrated cover featuring a winged musical figure for Frédéric Chopin's (1810–1849) Pianoforte-Werke, Band 2: Etuden, edited by Carl Reinecke (1824–1910) and published in Leipzig by Breitkopf & Härtel in 1880–1885. National Library of Poland (Mus.III.149.391/2), 12.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1880–1885"
+		},
+		{
+			"seq": 33,
+			"stem": "Frédéric Chopin - Trois Valses Op. 64 No. 2 Leipzig Breitkopf and Härtel 1847 first-edition title page (Polona Mus.III.145.870)",
+			"description_en": "First-edition year (1847) engraved title page of Frédéric Chopin's (1810–1849) Trois Valses pour le piano, Op. 64 (No. 2 in C-sharp minor, dedicated to Baroness Nathaniel de Rothschild), published in Leipzig by Breitkopf & Härtel in 1847. National Library of Poland (Mus.III.145.870), 14.4 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1840s music"
+			],
+			"date_override": "1847"
+		},
+		{
+			"seq": 34,
+			"stem": "Frédéric Chopin - Mazurkas No. 21 Op. 56 No. 1 Leipzig Breitkopf and Härtel ca 1870 title page 55 MP (Polona Mus.III.87.478)",
+			"description_en": "Bordered title page of Frédéric Chopin's (1810–1849) Mazurkas für das Pianoforte, No. 21 (Op. 56 No. 1 in B major), published in Leipzig by Breitkopf & Härtel around 1870. National Library of Poland (Mus.III.87.478), 54.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Frédéric Chopin - Mazurka No. 9 Op. 30 No. 1 in C minor Leipzig Breitkopf and Härtel ca 1870 score 55 MP (Polona Mus.III.87.490)",
+			"description_en": "Engraved first score page of Frédéric Chopin's (1810–1849) Mazurka No. 9, Op. 30 No. 1 in C minor, published in Leipzig by Breitkopf & Härtel around 1870. National Library of Poland (Mus.III.87.490), 55.4 MP full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"1870s music",
+				"Sheet music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1870"
+		}
+	]
+}
