@@ -1,0 +1,244 @@
+{
+	"batch": 293,
+	"summary_title": "Add Polona Batch 293 (19 verified full-res scans)",
+	"summary_body": "19 curated full-resolution scans (COM:OVERCAT parent-pruned): 1641 Krakow Franciszek Cezary Szymon Okolski Orbis Polonus heraldic armorial title spread, seven 57-182 MP maps (182 MP 1680 Oxford Janssonio-Waesberge/Moses Pitt Nova totius Livoniae, 125 MP 1857 Stieler Prussia & Posen, 121 MP 1821 Warsaw General Quartermaster Staff city plan, 101 MP Coslin/Koszalin, 71 MP Merseburg, 71 MP Salzwedel, 57 MP 1794 London Wilkinson/Conder hand-colored Partition of Poland), 23 MP 1779 Daniel Chodowiecki Gil Blas title page, five Karol Beyer photographs (historic 28 Feb 1861 post-mortem photograph of Michal Arcichiewicz of the Five Fallen, chemist Jakub Natanson, Colonel Marcin Tarnowski), 1877 Wedrowiec No. 42 front page, and four Mendelssohn & Mozart scores.",
+	"creator_death_years": {
+		"Okolski, Szymon (1580-1653)": 1653,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Mendelssohn-Bartholdy, Felix (1809-1847) Kompozytor": 1847,
+		"Mendelssohn-Bartholdy, Felix (1809-1847). Kompozytor": 1847,
+		"Mozart, Wolfgang Amadeus (1756-1791). Kompozytor": 1791
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Szymon Okolski - Orbis Polonus Vol. 1 Kraków Franciszek Cezary 1641 title page spread (Polona SD W.3.1203 I adl.)",
+			"description_en": "Title page spread of Orbis Polonus (monumental three-volume Latin heraldic armorial of Polish-Lithuanian nobility) by Dominican historian Szymon Okolski (1580–1653), printed in Kraków by Franciszek Cezary (1583–1651) in 1641. National Library of Poland (SD W.3.1203 I adl.), 20.6 MP full-resolution scan.",
+			"categories": [
+				"1641 books",
+				"Latin-language books",
+				"Szymon Okolski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1641"
+		},
+		{
+			"seq": 3,
+			"stem": "Adolf Stieler - Die Preussische Provinzen Preussen und Posen Gotha Perthes 1857 125 MP (Polona ZZK 23 048)",
+			"description_en": "Hand-outlined copperplate map Die Preussischen Provinzen Preussen und Posen (East & West Prussia and Grand Duchy of Posen, with overview inset of the Prussian state) from Adolf Stieler's (1775–1836) Hand-Atlas, published in Gotha by Justus Perthes in 1857. National Library of Poland (ZZK 23 048), 125.4 MP full-resolution scan.",
+			"categories": [
+				"1857 maps",
+				"Stielers Handatlas",
+				"Old maps of Prussia",
+				"Old maps of Greater Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1857",
+			"author_override": "Adolf Stieler (1775–1836), published by Justus Perthes (Gotha, 1857)"
+		},
+		{
+			"seq": 4,
+			"stem": "Gottlob Daniel Reymann - Salzwedel Altmark topographic sheet Glogau 1847-1850 71 MP (Polona ZZK S-5 042 A)",
+			"description_en": "Detailed Reymann topographic sheet Salzwedel (Altmark / Saxony-Anhalt) by Gottlob Daniel Reymann (1759–1837), engraved by C. F. Wolff and published in Glogau by Carl Flemming in 1847–1850. National Library of Poland (ZZK S-5 042 A), 70.9 MP full-resolution scan.",
+			"categories": [
+				"1840s maps",
+				"Old maps of Saxony-Anhalt",
+				"Salzwedel"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1847–1850",
+			"author_override": "Gottlob Daniel Reymann (1759–1837), engraved by C. F. Wolff"
+		},
+		{
+			"seq": 5,
+			"stem": "Robert Wilkinson and Thomas Conder - Poland with its dismembered provinces London 1794 hand-colored 57 MP (Polona ZZK 16 166)",
+			"description_en": "Hand-colored copperplate map Poland with its dismembred provinces, drawn from the best authorities (showing the Second Partition of Poland), engraved by Thomas Conder (1747–1831) and published in London by Robert Wilkinson on 1 January 1794. National Library of Poland (ZZK 16 166), 57.1 MP full-resolution scan.",
+			"categories": [
+				"1794 maps",
+				"Old maps of Poland",
+				"Partitions of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1794-01-01",
+			"author_override": "Engraved by Thomas Conder (1747–1831), published by Robert Wilkinson (London, 1794)"
+		},
+		{
+			"seq": 7,
+			"stem": "Gottlob Daniel Reymann and Heinrich Berghaus - Merseburg topographic sheet 1859 71 MP (Polona ZZK S-5 107 A)",
+			"description_en": "Detailed Reymann topographic map sheet Merseburg (Saxony-Anhalt) by Gottlob Daniel Reymann (1759–1837) and Heinrich Berghaus (1797–1884), engraved by Heinrich Brose in 1859. National Library of Poland (ZZK S-5 107 A), 71.1 MP full-resolution scan.",
+			"categories": [
+				"1859 maps",
+				"Old maps of Saxony-Anhalt",
+				"Merseburg"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1859",
+			"author_override": "Gottlob Daniel Reymann (1759–1837) and Heinrich Berghaus (1797–1884)"
+		},
+		{
+			"seq": 8,
+			"stem": "Gottlob Daniel Reymann - Cöslin Koszalin Pomerania topographic sheet Glogau 1843-1859 101 MP (Polona ZZK S-5 270 A)",
+			"description_en": "Detailed Reymann topographic sheet Cöslin (Koszalin and Baltic coast of Pomerania) by Gottlob Daniel Reymann (1759–1837), engraved by Friedrich Rudolf von Rothenburg (1796–1851) and published in Glogau by Carl Flemming in 1843–1859. National Library of Poland (ZZK S-5 270 A), 101.4 MP full-resolution scan.",
+			"categories": [
+				"1850s maps",
+				"Old maps of Pomerania",
+				"Koszalin"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1843–1859",
+			"author_override": "Gottlob Daniel Reymann (1759–1837), engraved by Friedrich Rudolf von Rothenburg (1796–1851)"
+		},
+		{
+			"seq": 9,
+			"stem": "General Quartermaster Staff - Plan of Warsaw Warszawa lithographed city map 1821 121 MP (Polona ZZK 8 950)",
+			"description_en": "Official Congress Poland lithographed city plan Warszawa, printed at the General Quartermaster Staff Lithography Workshop in Warsaw (w Litografii Sztabu Kwatermistrzostwa Generalnego) in 1821. National Library of Poland (ZZK 8 950), 120.5 MP full-resolution scan.",
+			"categories": [
+				"1821 maps",
+				"Old maps of Warsaw"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1821",
+			"author_override": "Zakład Litograficzny Kwatermistrzostwa Generalnego (Warsaw, 1821)"
+		},
+		{
+			"seq": 10,
+			"stem": "Janssonio-Waesbergios and Moses Pitt - Nova totius Livoniae accurata descriptio Oxford 1680 182 MP (Polona ZZK 7 896)",
+			"description_en": "Hand-colored copperplate map Nova totius Livoniae accurata descriptio (historical Livonia, Latvia, and Estonia) from The English Atlas, published in Oxford by Johannes Janssonius van Waesberge (ca. 1616–1681) and Moses Pitt (1641–1697) in 1680. National Library of Poland (ZZK 7 896), 181.5 MP full-resolution scan.",
+			"categories": [
+				"1680 maps",
+				"Old maps of Livonia",
+				"Old maps of Latvia",
+				"Old maps of Estonia"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1680",
+			"author_override": "Johannes Janssonius van Waesberge (ca. 1616–1681) and Moses Pitt (1641–1697)"
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Gil Blas de Santillana Vol. 1 illustrated title page Berlin 1779 23 MP (Polona G.1282-Sz.)",
+			"description_en": "Engraved illustrated title page with equestrian vignette for Volume 1 of Alain-René Lesage's novel Gil Blas von Santillana, engraved by Daniel Nikolaus Chodowiecki (1726–1801) and published in Berlin by Christian Friedrich Himburg in 1779. National Library of Poland (G.1282/Sz.), 23.2 MP full-resolution scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"Gil Blas"
+			],
+			"use_artwork_template": true,
+			"date_override": "1779"
+		},
+		{
+			"seq": 18,
+			"stem": "Karol Beyer - Portrait of Colonel Marcin Tarnowski Warsaw pre-1862 (Polona F.15072)",
+			"description_en": "Albumen carte-de-visite standing portrait of Polish cavalry Colonel Marcin Tarnowski (1778–1862), photographed in Warsaw by Karol Beyer (1818–1877) before 1862 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.15072), 3.7 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "before 1862"
+		},
+		{
+			"seq": 21,
+			"stem": "Karol Beyer - Post-mortem photograph of Michał Arcichiewicz one of the Five Fallen of Warsaw 28 February 1861 (Polona F.13750)",
+			"description_en": "Historic albumen post-mortem photograph of 16-year-old student Michał Arcichiewicz (1844–1861), one of the Five Fallen (Pięciu poległych) killed during the 27 February 1861 patriotic demonstration in Warsaw, photographed on 28 February 1861 by Karol Beyer (1818–1877) (Photographie de Charles Beyer Varsovie imprint on verso). National Library of Poland (F.13750), 4.6 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw Riots 1861",
+				"1861 photographs"
+			],
+			"date_override": "1861-02-28"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Upadek pod krzyżem art reproduction carte-de-visite Warsaw 1860-1867 (Polona F.67451-W)",
+			"description_en": "Albumen carte-de-visite art-reproduction photograph of a religious painting depicting Christ falling under the Cross (Upadek pod krzyżem), photographed in Warsaw by Karol Beyer (1818–1877) between 1860 and 1867 (Zakład Fotograficzny Karola Beyera studio imprint on verso). National Library of Poland (F.67451/W), 4.1 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s photographs",
+				"Cartes de visite"
+			],
+			"date_override": "1860–1867"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Portrait of an unidentified gentleman Warsaw ca 1860 (Polona F.119323-W)",
+			"description_en": "Albumen carte-de-visite standing portrait of an unidentified gentleman beside an ornate chair, photographed in Warsaw by Karol Beyer (1818–1877) around 1860 (Photographie de Charles Beyer Varsovie studio imprint on verso). National Library of Poland (F.119323/W), 3.6 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of chemist Jakub Natanson Warsaw ca 1861 (Polona F.119288-W)",
+			"description_en": "Albumen carte-de-visite standing portrait of pioneering Polish organic chemist Jakub Natanson (1832–1884, discoverer of fuchsine dye), photographed in Warsaw by Karol Beyer (1818–1877) around 1861 (Zakład Fotograficzny Karola Beyera w Warszawie studio imprint on verso). National Library of Poland (F.119288/W), 3.7 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"Jakub Natanson",
+				"1861 portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 25,
+			"stem": "Wędrowiec Series 3 Vol. 2 No. 42 (18 October 1877) illustrated front page (Polona P.35011 A)",
+			"description_en": "Illustrated wood-engraved front page of Polish weekly magazine Wędrowiec, Series 3, 1877, Vol. 2, No. 42 (18 October 1877), published in Warsaw by Józef Unger. National Library of Poland (P.35011 A), 12.9 MP full-resolution scan.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1877 in Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1877-10-18",
+			"author_override": "Published by Józef Unger"
+		},
+		{
+			"seq": 27,
+			"stem": "Felix Mendelssohn-Bartholdy - Piano Concerto No. 1 Op. 25 ed. Julius Rietz Leipzig Breitkopf ca 1875 title page (Polona Mus.III.88.272)",
+			"description_en": "Title page of Felix Mendelssohn-Bartholdy's (1809–1847) Piano Concerto No. 1 in G minor, Op. 25 (critical edition by Julius Rietz, 1812–1877), published in Leipzig by Breitkopf & Härtel around 1875. National Library of Poland (Mus.III.88.272), 20.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Felix Mendelssohn",
+				"1870s music"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 29,
+			"stem": "Felix Mendelssohn-Bartholdy - Na skrzydłach pieśni Auf Flügeln des Gesanges Warsaw Sennewald ca 1860 score (Polona Mus.III.94.124)",
+			"description_en": "Engraved vocal-piano score page of Felix Mendelssohn-Bartholdy's (1809–1847) song Auf Flügeln des Gesanges (Op. 34 No. 2, Polish translation Na skrzydłach pieśni by Jan Chęciński), published in Warsaw by Gustaw Sennewald around 1860. National Library of Poland (Mus.III.94.124), 11.4 MP full-resolution scan.",
+			"categories": [
+				"Felix Mendelssohn",
+				"1860s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Felix Mendelssohn-Bartholdy - Płyńmy Vogue Léger Zéphir duet Warsaw Hösick ca 1880 score (Polona Mus.III.88.002)",
+			"description_en": "Engraved vocal duet score page of Felix Mendelssohn-Bartholdy's (1809–1847) Płyńmy! / Vogue, Léger Zéphir! (Polish translation by Jan Chęciński), published in Warsaw by Ferdynand Hösick around 1880. National Library of Poland (Mus.III.88.002), 12.2 MP full-resolution scan.",
+			"categories": [
+				"Felix Mendelssohn",
+				"1880s music",
+				"Sheet music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Wolfgang Amadeus Mozart - Violin Sonatas No. 9 in F major Berlin Bote and Bock 1854 illustrated title page 29 MP (Polona Mus.III.94.398)",
+			"description_en": "Illustrated lithographed title page of Wolfgang Amadeus Mozart's (1756–1791) Sonates pour Pianoforte et Violon (No. 9 in F major), published in Berlin by Ed. Bote & G. Bock in 1854. National Library of Poland (Mus.III.94.398), 28.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Sheet music of Wolfgang Amadeus Mozart‎",
+				"1850s music"
+			],
+			"date_override": "1854"
+		}
+	]
+}
