@@ -1,0 +1,320 @@
+{
+	"batch": 330,
+	"description": "Polona Batch 330 (1487 Paratus incunabulum, 1512 Krakow Ungler hand-colored woodcut Zaborowski, 1566 Marcin Kromer, 1644 Martin Opitz, 1650 Valentin Thilo Baroque engraved title & 1652 Georg Wosegin Konigsberg disputation, six 69-158 MP maps incl. 158 MP 1689 Cantelli Pomerania, 107 MP 1729 van der Aa Poland & 84 MP 1829 Pyadyshev Vilnius Governorate, 146 MP 1784 Morghen/Domenichino, 126 MP 1780 Piranesi, 1586 Goltzius Horatius Cocles, 1652 Hondius Zbigniew Gorajski, 1713 Drevet Thomas Fairfax, two ca 1860 Cuccioni Rome stereoviews, 1809-1810 Haydn Symphony No. 88 & Czerny/Popp/Antoni Katski scores)",
+	"creator_death_years": {
+		"Parschitz, Nicolaus (fl. 1652-1656)": 1656,
+		"Thilo, Valentin (1607-1662)": 1662,
+		"Opitz, Martin (1597-1639) Autor": 1639,
+		"Kromer, Marcin (1512-1589)": 1589,
+		"Zaborowski, Stanisław (ca 1470-1530)": 1530,
+		"Pâdyšev, Vasilij Pietrovič (1768-1835)": 1835,
+		"Cantelli, Giacomo (1643-1695)": 1695,
+		"Brion de La Tour, Louis (czynny 1756-1803) Autor": 1803,
+		"Smokowski, Wincenty (1797-1876)": 1876,
+		"Morghen, Rafaello (1758-1833) Rytownik": 1833,
+		"Hondius, Wilhelm (post 1597-1652)": 1652,
+		"Goltzius, Hendrick (1558-1616). Rytownik": 1616,
+		"Drevet, Pierre (1663-1738). Rytownik": 1738,
+		"Piranesi, Giovanni Battista (1720-1778)": 1778,
+		"Cuccioni, Tommaso (1790-1864)": 1864,
+		"Czerny, Carl (1791-1857)": 1857,
+		"Popp, Wilhelm (1828-1903)": 1903,
+		"Kątski, Antoni (1817-1899)": 1899,
+		"Haydn, Joseph (1732-1809)": 1809
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Georg Wosegin and Nicolaus Parschitz - Disputatio medica De Ictero title page Konigsberg 1652 (Polona BJ Cam. M. IX. 18 18)",
+			"description_en": "1652 Königsberg medical professorship disputation title page (Disputatio medica De Ictero, pro loco professionis extraordinariae) by physician and mathematician Georg Wosegin (1624–1705) with respondent Nicolaus Parschitz, printed by Johann Reusner. Jagiellonian Library (BJ Cam. M. IX. 18 (18)), 22.3 MP scan.",
+			"categories": [
+				"1652 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1652",
+			"author_override": "Praeses Georg Wosegin (1624–1705), respondent Nicolaus Parschitz (Königsberg, 1652)"
+		},
+		{
+			"seq": 2,
+			"stem": "Valentin Thilo - Panegyrici academici Baroque engraved title page Konigsberg 1650 (Polona SD XVII.3.3882)",
+			"description_en": "Engraved Baroque architectural title page of Königsberg rhetoric professor Valentin Thilo the Younger's (1607–1662) Panegyrici academici vel Orationes solennes, printed by Johann Reusner in 1650. National Library of Poland (SD XVII.3.3882), 9.3 MP scan.",
+			"categories": [
+				"1650 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 3,
+			"stem": "Martin Opitz - Weltliche Poemata Part 2 woodcut-bordered title page Frankfurt 1644 (Polona SD XVII.3.5277 II adl.)",
+			"description_en": "Woodcut-bordered Baroque title page of German poet Martin Opitz's (1597–1639) Weltliche Poemata (Der Ander Theil), published in Frankfurt am Main by Thomas Matthias Götze in 1644. National Library of Poland (SD XVII.3.5277 II adl.), 4.7 MP scan.",
+			"categories": [
+				"1644 books",
+				"German-language books",
+				"Martin Opitz",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1644"
+		},
+		{
+			"seq": 4,
+			"stem": "Marcin Kromer - Sermones Tres Synodici title page Cologne Maternus Cholinus 1566 (Polona BJ St. Dr. Cim. 578)",
+			"description_en": "1566 Cologne Renaissance title page of Polish humanist, bishop, and historian Marcin Kromer's (1512–1589) Martini Cromeri Sermones Tres Synodici, printed by Maternus Cholinus. Jagiellonian Library (BJ St. Dr. Cim. 578), 12.2 MP scan.",
+			"categories": [
+				"1566 books",
+				"Latin-language books",
+				"Martinus Cromerus",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1566"
+		},
+		{
+			"seq": 5,
+			"stem": "Paratus - Sermones de tempore et de sanctis incunabulum title page Strasbourg Martin Flach ca 1487-1490 (Polona SD Inc.F.1266 adl.)",
+			"description_en": "Incunabulum title page with extensive contemporary manuscript annotations of the medieval sermon collection Sermones Parati de tempore et de sanctis, printed in Strasbourg by Martin Flach around 1487–1490. National Library of Poland (SD Inc.F.1266 adl.), 13.9 MP scan.",
+			"categories": [
+				"1487 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1487-1490",
+			"author_override": "Paratus (anonymous medieval preacher), printed by Martin Flach (Strasbourg, ca. 1487–1490)"
+		},
+		{
+			"seq": 6,
+			"stem": "Stanislaw Zaborowski - Contra malos divites et usurarios tractatus hand-colored woodcut title page Krakow Florian Ungler 1512 (Polona)",
+			"description_en": "Hand-colored Renaissance woodcut title page depicting a usurer at his counting table flanked by devils, from Polish jurist Stanisław Zaborowski's (ca. 1470–1530) Contra malos divites et usurarios tractatus, printed in Kraków by Florian Ungler on 10 April 1512. National Library of Poland, 2.9 MP scan.",
+			"categories": [
+				"1512 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1512-04-10"
+		},
+		{
+			"seq": 8,
+			"stem": "Vasily Pyadyshev - General map of Vilnius Governorate Generalnaia karta Vilenskoi gubernii St. Petersburg 1829 84 MP (Polona ZZK 13 809)",
+			"description_en": "Bilingual Russian-Polish 1829 hand-colored engraved general map of Vilnius Governorate showing postal roads, stations, and administrative borders (Генеральная карта Виленской губернии / Mappa generalna gubernii wileńskiej), compiled by Vasily Pyadyshev (1768–1835) at the Military Topographical Depot in Saint Petersburg. National Library of Poland (ZZK 13 809), 83.7 MP full-resolution scan.",
+			"categories": [
+				"1829 maps",
+				"Old maps of Lithuania",
+				"Maps of Vilno Governorate",
+				"Russian-language maps"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 10,
+			"stem": "Antonio Zatta - Northern Upper Saxony Pomerania and Brandenburg hand-colored map Venice 1782 91 MP (Polona ZZK 22 719)",
+			"description_en": "1782 Venetian hand-colored copperplate map of Northern Upper Saxony covering Pomerania, Brandenburg, and the Baltic coast (Parte settentrionale del circolo dell'Alta Sassonia), engraved by Giovanni Zuliani and Giovanni Marco Pitteri and published by Antonio Zatta (1730–1804). National Library of Poland (ZZK 22 719), 91.1 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of Pomerania",
+				"Antonio Zatta"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1782",
+			"author_override": "Published by Antonio Zatta (1730–1804), Venice 1782"
+		},
+		{
+			"seq": 12,
+			"stem": "Giacomo Cantelli - La Pomerania Swedish and Brandenburg Pomerania map Rome De Rossi 1689 158 MP (Polona ZZK 18 604)",
+			"description_en": "Monumental 1689 Roman copperplate map of Pomerania divided between Swedish Pomerania and Brandenburg-Prussia (La Pomerania divisa in Citeriore ò Reale et in Ulteriore ò Ducale), drawn by Giacomo Cantelli (1643–1695), engraved by Antonio Barbey, and published by Giovanni Giacomo De Rossi. National Library of Poland (ZZK 18 604), 158.0 MP full-resolution scan.",
+			"categories": [
+				"1689 maps",
+				"Old maps of Pomerania",
+				"Giacomo Cantelli da Vignola"
+			],
+			"date_override": "1689"
+		},
+		{
+			"seq": 13,
+			"stem": "Louis Brion de La Tour - Etats de Pologne et de Lithuanie decorative frame map Paris Desnos 1766 69 MP (Polona ZZK 25 050)",
+			"description_en": "1766 Parisian hand-colored engraved map of the Polish-Lithuanian Commonwealth and Prussia inside an ornate Rococo cartouche frame (États de Pologne et de Lithuanie), by Louis Brion de La Tour (d. 1803), published by Louis Charles Desnos. National Library of Poland (ZZK 25 050), 68.7 MP full-resolution scan.",
+			"categories": [
+				"1766 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"French-language maps"
+			],
+			"date_override": "1766"
+		},
+		{
+			"seq": 14,
+			"stem": "Pieter van der Aa - Grande Pologne et Prusse copperplate map Leiden 1729 107 MP (Polona ZZK 16 154)",
+			"description_en": "1729 Dutch copperplate regional map of Greater Poland and Prussia with borders of Lusatia, Moravia, and Lithuania (Grande Pologne et Prusse), published in Leiden by Pieter van der Aa (1659–1733). National Library of Poland (ZZK 16 154), 107.0 MP full-resolution scan.",
+			"categories": [
+				"1729 maps",
+				"Old maps of Poland",
+				"Pieter van der Aa"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1729",
+			"author_override": "Published by Pieter van der Aa (1659–1733), Leiden 1729"
+		},
+		{
+			"seq": 15,
+			"stem": "Louis Brion de La Tour - Etats de Pologne et de Lithuanie with geographical sidebars Paris Desnos 1786 95 MP (Polona ZZK 52 353 A)",
+			"description_en": "1786 Parisian hand-colored engraved map of Poland, Lithuania, and Prussia flanked by printed French geographical commentary (États de Pologne et de Lithuanie), by Louis Brion de La Tour (d. 1803), published by Louis Charles Desnos. National Library of Poland (ZZK 52 353 A), 94.6 MP full-resolution scan.",
+			"categories": [
+				"1786 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"French-language maps"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 16,
+			"stem": "Wincenty Smokowski - Portrait of King John III Sobieski print 1852 (Polona G.63546 I)",
+			"description_en": "1852 historical portrait print of Polish King John III Sobieski (1629–1696) by Wincenty Smokowski (1797–1876). National Library of Poland (G.63546/I), 2.8 MP scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"John III of Poland",
+				"1852 prints"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 17,
+			"stem": "Wincenty Smokowski - King Sigismund I the Old holding the Peace Diploma with the Teutonic Order illustration Warsaw ca 1843-1846 46 MP (Polona BJ Graf. I. 7367)",
+			"description_en": "Romantic historical illustration (ca. 1843–1846) by Wincenty Smokowski (1797–1876) showing Polish King Sigismund I the Old (1467–1548) holding the 1525 Treaty of Kraków peace diploma with the Teutonic Order. Jagiellonian Library (BJ Graf. I. 7367), 45.8 MP full-resolution scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"Sigismund I of Poland",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1843-1846"
+		},
+		{
+			"seq": 19,
+			"stem": "Raffaello Morghen after Domenichino - Diana and her Nymphs Deliae tutela deae fugaces engraving 1784 146 MP (Polona G.54326 WAF.1661)",
+			"description_en": "Monumental 1784 Italian copperplate engraving Deliae tutela deae fugaces (The Hunt of Diana), engraved by Raffaello Morghen (1758–1833) after Domenichino's (1581–1641) Borghese Gallery masterpiece. National Library of Poland (G.54326/WAF.1661), 146.0 MP full-resolution scan.",
+			"categories": [
+				"Raffaello Morghen",
+				"Domenichino",
+				"1784 prints"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 20,
+			"stem": "Willem Hondius - Portrait of Castellan Zbigniew Gorajski copperplate engraving 1652 (Polona G.1605 Sz.7)",
+			"description_en": "1652 Baroque engraved oval portrait by Willem Hondius (after 1597–1652) depicting Polish Calvinist nobleman, diplomat, and Castellan of Kiev Zbigniew Gorajski (ca. 1596–1655). National Library of Poland (G.1605/Sz.7), 12.8 MP scan.",
+			"categories": [
+				"Willem Hondius",
+				"1652 prints"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 21,
+			"stem": "Hendrick Goltzius - Horatius Cocles from The Roman Heroes Mannerist engraving 1586 (Polona G.62873 I)",
+			"description_en": "1586 Dutch Mannerist copperplate engraving of Roman hero Horatius Cocles by Hendrick Goltzius (1558–1616), from the celebrated series The Roman Heroes. National Library of Poland (G.62873/I), 27.7 MP scan.",
+			"categories": [
+				"Hendrick Goltzius",
+				"Horatius Cocles",
+				"1586 prints"
+			],
+			"date_override": "1586"
+		},
+		{
+			"seq": 22,
+			"stem": "Pierre Drevet after Adriaen van der Werff - Portrait of General Thomas Fairfax engraving ca 1713 64 MP (Polona G.3055 II)",
+			"description_en": "Ca. 1713 Baroque engraved portrait of English Parliamentary general Thomas Fairfax, 3rd Lord Fairfax of Cameron (1612–1671), engraved by Pierre Drevet (1663–1738) after Adriaen van der Werff (1659–1722). National Library of Poland (G.3055/II), 64.4 MP full-resolution scan.",
+			"categories": [
+				"Pierre Drevet",
+				"Thomas Fairfax, 3rd Lord Fairfax of Cameron",
+				"1713 prints"
+			],
+			"date_override": "ca. 1713"
+		},
+		{
+			"seq": 23,
+			"stem": "Giovanni Battista Piranesi - Trofei di Ottaviano Augusto engraved frontispiece Rome 1780 126 MP (Polona BJ Graf. 119 V Albumy)",
+			"description_en": "Monumental architectural etching title plate from Giovanni Battista Piranesi's (1720–1778) Trofei di Ottaviano Augusto innalzati per la vittoria ad Actium e conquista dell'Egitto, Rome, 1780. Jagiellonian Library (BJ Graf. 119 V Albumy), 126.0 MP full-resolution scan.",
+			"categories": [
+				"Giovanni Battista Piranesi",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 24,
+			"stem": "Tommaso Cuccioni - Arch of Constantine in Rome stereoview albumen photograph ca 1860 (Polona F.80813 G)",
+			"description_en": "Early stereoscopic albumen photograph (ca. 1860) by Rome photographer Tommaso Cuccioni (1790–1864) showing the Arch of Constantine in Rome. National Library of Poland (F.80813/G), 8.8 MP scan.",
+			"categories": [
+				"Tommaso Cuccioni",
+				"Arch of Constantine (Rome)",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 28,
+			"stem": "Tommaso Cuccioni - Pantheon facade in Rome stereoview albumen photograph ca 1860 (Polona F.80835 G)",
+			"description_en": "Early stereoscopic albumen photograph (ca. 1860) by Rome photographer Tommaso Cuccioni (1790–1864) showing the Pantheon and Piazza della Rotonda in Rome. National Library of Poland (F.80835/G), 8.8 MP scan.",
+			"categories": [
+				"Tommaso Cuccioni",
+				"Pantheon (Rome)",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Carl Czerny - Impromptu brillant sur un motif a la Rossini Op. 205 Peters title page Leipzig pre-1833 (Polona Mus.III.98.503 Cim.)",
+			"description_en": "Pre-1833 Leipzig engraved title page of Carl Czerny's (1791–1857) Impromptu brillant sur un motif à la Rossini pour le pianoforte, Op. 205, published by C. F. Peters. National Library of Poland (Mus.III.98.503 Cim.), 23.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Czerny",
+				"1830s music"
+			],
+			"date_override": "pre-1833"
+		},
+		{
+			"seq": 32,
+			"stem": "Wilhelm Popp as H. Alberti - Le petit artiste Der kleine Virtuose on Meyerbeer themes Cranz title page Hamburg 1860-1867 (Polona Mus.III.79.339 5)",
+			"description_en": "1860–1867 Hamburg title page of German composer Wilhelm Popp's (1828–1903, under pseudonym H. Alberti) Le petit artiste / Der kleine Virtuose on opera themes of Giacomo Meyerbeer, published by A. Cranz. National Library of Poland (Mus.III.79.339/5), 11.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giacomo Meyerbeer",
+				"1860s music"
+			],
+			"date_override": "1860-1867"
+		},
+		{
+			"seq": 33,
+			"stem": "Antoni Katski - Grande Fantaisie sur Attila de Verdi Op. 133 Trautwein title page Berlin 1844-1851 (Polona Mus.III.112.548 Cim.)",
+			"description_en": "Ornamental 1844–1851 Berlin title page of Polish pianist-composer Antoni Kątski's (Antoine de Kontski, 1817–1899) Grande Fantaisie sur des motifs de l'Opéra Attila de Verdi, Op. 133, published by T. Trautwein. National Library of Poland (Mus.III.112.548 Cim.), 26.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Antoni Kątski",
+				"Giuseppe Verdi",
+				"1840s music"
+			],
+			"date_override": "1844-1851"
+		},
+		{
+			"seq": 34,
+			"stem": "Joseph Haydn - Symphony No. 88 Hob. I 88 Oeuvre 56 Andre title page Offenbach 1809-1810 (Polona Mus.III.99.285 Cim.)",
+			"description_en": "1809–1810 Offenbach am Main engraved orchestral parts title page of Joseph Haydn's (1732–1809) Sinfonie Oeuvre 56 Liv. 2 (Symphony No. 88 in G major, Hob. I:88), published by Johann André. National Library of Poland (Mus.III.99.285 Cim.), 12.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Joseph Haydn",
+				"1810s music"
+			],
+			"date_override": "1809-1810"
+		}
+	]
+}
