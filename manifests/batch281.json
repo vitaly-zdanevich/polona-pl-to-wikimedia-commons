@@ -1,0 +1,220 @@
+{
+	"batch": 281,
+	"summary_title": "Add Polona Batch 281 (17 verified full-res scans)",
+	"summary_body": "17 curated full-resolution scans (COM:OVERCAT parent-pruned): 1676 Oliwa Monastery Press Wojciech Tylkowski Opusculum bipartitum, six 34-112 MP European maps (112 MP 1750s British Europe, 68 MP 1854 Russian railway map of Europe, 59 MP ca. 1850 John Rapkin Europe, 53 MP 1811 Manchester Russell & Allen Europe, 52 MP 1812 Malte-Brun/Lapie Europe, 34 MP 1843 Findlay/Kelly Europe), four verified albumen photographs (49 MP Ignacy Krieger Wawel Sigismund Chapel Silver Altar, 48 MP Krieger Krakow Sukiennice north facade, 5.8x upgraded Edward Trzemeski Pidhirtsi Castle Chinese Room, Konrad Brandel Kraszewski siblings), and six Moniuszko and Beethoven scores.",
+	"creator_death_years": {
+		"Tylkowski, Wojciech (1625-1695). Autor": 1695,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"[Krieger, Ignacy (1820-1889)]": 1889,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Beethoven, Ludwig van (1770-1827)": 1827
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Wojciech Tylkowski - Opusculum bipartitum Oliwa Monastery Press 1676 title page (Polona SD XVII.1.1194 adl.)",
+			"description_en": "Title page of Opusculum bipartitum pro suscipientibus et exercentibus sacros ordines by Polish Jesuit polymath Wojciech Tylkowski (1624–1695), printed at the Oliwa Cistercian Monastery Press by Jakub Werner in 1676. National Library of Poland (SD XVII.1.1194 adl.), 3.9 MP full-resolution scan.",
+			"categories": [
+				"1676 books",
+				"Latin-language books",
+				"Wojciech Tylkowski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1676"
+		},
+		{
+			"seq": 2,
+			"stem": "Conrad Malte-Brun and Pierre Lapie - Europe Paris Buisson 1812 map 52 MP (Polona ZZK 2 249)",
+			"description_en": "Hand-outlined copperplate map Europe by Conrad Malte-Brun (1775–1826) and Pierre Lapie (1779–1850), engraved by Jean-Baptiste-Pierre Tardieu and Giraldon, published in Paris by François Buisson in 1812. National Library of Poland (ZZK 2 249), 52.4 MP full-resolution scan.",
+			"categories": [
+				"1812 maps",
+				"Old maps of Europe",
+				"Malthe Conrad Bruun",
+				"Pierre M. Lapie"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1812",
+			"author_override": "Conrad Malte-Brun (1775–1826) and Pierre Lapie (1779–1850)"
+		},
+		{
+			"seq": 4,
+			"stem": "John Rapkin - Europe London Printing and Publishing Company ca 1850 illustrated map 59 MP (Polona ZZK 22 895)",
+			"description_en": "Steel-engraved map Europe with decorative border vignettes, drawn and engraved by British cartographer John Rapkin (1813–1899) for the London Printing and Publishing Company around 1850. National Library of Poland (ZZK 22 895), 59.1 MP full-resolution scan.",
+			"categories": [
+				"1850s maps",
+				"Maps by John Rapkin",
+				"Old maps of Europe"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "John Rapkin (1813–1899)"
+		},
+		{
+			"seq": 5,
+			"stem": "Karta zheleznykh dorog v Evrope - Russian railway map of Europe 1854 68 MP (Polona Lublin 7-VII)",
+			"description_en": "Russian-language railway map Карта железных дорог в Европе (Map of Railways in Europe, 1854). Hieronim Łopaciński Voivodeship Public Library in Lublin (7/VII), 67.8 MP full-resolution scan.",
+			"categories": [
+				"1854 maps",
+				"Old maps of Europe",
+				"Rail transport in Europe",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1854",
+			"author_override": "Anonymous Russian cartographer (1854)"
+		},
+		{
+			"seq": 6,
+			"stem": "Europe - British copperplate map 1750s 112 MP (Polona ZZK 22 832)",
+			"description_en": "Copperplate map Europe published in Great Britain in the 1750s. National Library of Poland (ZZK 22 832), 112.4 MP full-resolution scan.",
+			"categories": [
+				"1750s maps",
+				"Old maps of Europe"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1750s",
+			"author_override": "Anonymous British cartographer (1750s)"
+		},
+		{
+			"seq": 8,
+			"stem": "Alexander Findlay and Thomas Kelly - Europe London 1843 map 34 MP (Polona ZZK 22 868)",
+			"description_en": "Engraved map Europe drawn by Alexander Findlay (1790–1870) and published in London by Thomas Kelly in 1843. National Library of Poland (ZZK 22 868), 34.0 MP full-resolution scan.",
+			"categories": [
+				"1843 maps",
+				"Old maps of Europe"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1843",
+			"author_override": "Alexander Findlay (1790–1870), published by Thomas Kelly"
+		},
+		{
+			"seq": 9,
+			"stem": "Russell and Allen - A map of Europe from the best authorities Manchester 1811 53 MP (Polona ZZK 22 849)",
+			"description_en": "Copperplate map A map of Europe from the best authorities, published in Manchester by Russell & Allen in 1811. National Library of Poland (ZZK 22 849), 52.8 MP full-resolution scan.",
+			"categories": [
+				"1811 maps",
+				"Old maps of Europe"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1811",
+			"author_override": "Russell & Allen (Manchester, 1811)"
+		},
+		{
+			"seq": 19,
+			"stem": "Konrad Brandel - Portrait of siblings Bogusław, Józefa and Antonina Kraszewski Warsaw ca 1875 (Polona Kraszewscy 10)",
+			"description_en": "Albumen carte-de-visite group portrait of siblings Bogusław, Józefa, and Antonina Kraszewski, photographed in Warsaw by Konrad Brandel (1838–1920) around 1875 (Konrad Brandel Warszawa studio imprint on verso). National Library of Poland (Pamiątki rodziny Kraszewskich 10), 4.3 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Konrad Brandel",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 20,
+			"stem": "Ignacy Krieger - Inner side of the Silver Altar in Sigismund Chapel Wawel Cathedral ca 1880 49 MP (Polona F.17826-AFF.III-42)",
+			"description_en": "Large-format albumen photograph Strona wewnętrzna ołtarza srebrnego w kaplicy Zygmuntowskiej (interior relief panels of the 1538 Nuremberg Silver Altar in Sigismund's Chapel, Wawel Cathedral, Kraków), photographed by Ignacy Krieger (1817–1889) around 1880. National Library of Poland (F.17826/AFF.III-42), 48.8 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Silver altar of the Sigismund Chapel",
+				"1880s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Ignacy Krieger - Kraków Cloth Hall Sukiennice north facade ca 1879 48 MP (Polona F-155)",
+			"description_en": "Large-format albumen architectural photograph Sukiennice (strona północna) showing the north facade of the Kraków Cloth Hall on the Main Market Square following Tomasz Pryliński's restoration, photographed by Ignacy Krieger (1817–1889) around 1879. John Paul II Catholic University of Lublin Library (F-155), 48.1 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Sukiennice",
+				"1870s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1879"
+		},
+		{
+			"seq": 23,
+			"stem": "Edward Trzemeski - Pidhirtsi Castle Podhorce Chinese Room interior photograph ca 1880 (Polona F.20280)",
+			"description_en": "Albumen interior photograph of the Chinese Room (Pokój chiński) at Pidhirtsi (Podhorce) Castle, photographed by Edward Trzemeski (1843–1905) around 1880. National Library of Poland (F.20280), 4.6 MP full-resolution scan.",
+			"categories": [
+				"Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"1880s photographs",
+				"Albumen prints"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 24,
+			"stem": "Stanisław Moniuszko - Matysek gawęda Vilnius Zawadzki 1857 title page (Polona Mus.III.111.078 Cim.)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) song Matysek: gawęda (lyrics by Władysław Syrokomla), published in Vilnius by Józef Zawadzki (lithographed in Leipzig by C. G. Röder) in 1857. National Library of Poland (Mus.III.111.078 Cim.), 23.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1850s music"
+			],
+			"date_override": "1857"
+		},
+		{
+			"seq": 25,
+			"stem": "Stanisław Moniuszko - Flis opera w jednym akcie No. 2 Dumka Zosi Warsaw Sennewald ca 1865 score (Polona Mus.III.71.026 Cim.)",
+			"description_en": "Engraved vocal-piano score page of Dumka Zosi (No. 2) from Stanisław Moniuszko's (1819–1872) one-act opera Flis (libretto by Stanisław Bogusławski), published in Warsaw by Gustaw Sennewald around 1865. National Library of Poland (Mus.III.71.026 Cim.), 23.0 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1860s music",
+				"Sheet music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 27,
+			"stem": "Stanisław Moniuszko - Pieśń żeglarzy Warsaw Friedlein 1853 score (Polona Mus.III.145.109)",
+			"description_en": "Engraved vocal-piano score page of Stanisław Moniuszko's (1819–1872) song Pieśń żeglarzy (lyrics by Edmund Wasilewski), published in Warsaw by Rudolf Friedlein in 1853. National Library of Poland (Mus.III.145.109), 21.3 MP full-resolution scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"1850s music",
+				"Sheet music"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 28,
+			"stem": "Stanisław Moniuszko - Muzyka kościelna O Władco świata Warsaw Gebethner and Wolff ca 1880 title page (Polona Mus.III.128.519)",
+			"description_en": "Title page of Stanisław Moniuszko's (1819–1872) sacred music series Muzyka kościelna (O Władco świata for mezzo-soprano or baritone with organ), published in Warsaw by Gebethner & Wolff around 1880. National Library of Poland (Mus.III.128.519), 24.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Stanisław Moniuszko - Sześć pieśni Utarczka Poznań Żupański 1873-1882 title page (Polona Mus.III.71.047-5 Cim.)",
+			"description_en": "Decorative title page of Stanisław Moniuszko's (1819–1872) Sześć pieśni z towarzyszeniem fortepianu (No. 5 Utarczka, lyrics by Franciszek Żygliński), published in Poznań by Jan Konstanty Żupański in 1873–1882. National Library of Poland (Mus.III.71.047/5 Cim.), 20.1 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "1873–1882"
+		},
+		{
+			"seq": 30,
+			"stem": "Ludwig van Beethoven - Nad mogiłą In questa tomba oscura Warsaw Sennewald ca 1875 score (Polona BJ Muz. 14379 III)",
+			"description_en": "Engraved vocal-piano score page of Ludwig van Beethoven's (1770–1827) arietta In questa tomba oscura (WoO 133, Polish translation Nad mogiłą by Jan Chęciński), published in Warsaw by Gustaw Sennewald around 1875. Jagiellonian Library (BJ Muz. 14379 III), 14.3 MP full-resolution scan.",
+			"categories": [
+				"Ludwig van Beethoven",
+				"1870s music",
+				"Sheet music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1875"
+		}
+	]
+}
