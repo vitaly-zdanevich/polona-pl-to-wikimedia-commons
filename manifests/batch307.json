@@ -1,0 +1,264 @@
+{
+	"batch": 307,
+	"description": "Polona Batch 307 (175 MP 1662 Janssonius Alexander the Great, 174 MP 1706 Battle of Kalisz, 172 MP Valk/Schenk Orkney & Shetland, 147 MP 1757 Tobias Mayer Poland, 1556 Pietro Bembo, 1663 Puteanus, Rzewuski Pan Tadeusz & Tarnowski, 1836 Chopin Op. 23)",
+	"creator_death_years": {
+		"Puteanus, Erycius (1574-1646) Autor": 1646,
+		"Bembo, Pietro (1470-1547)": 1547,
+		"Mayer, Tobias (1723-1762). Autor": 1762,
+		"Janssonius, Johannes (1588-1664) Autor Wydawca": 1664,
+		"Rzewuski, Walery (1837-1888)": 1888,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Erycius Puteanus - Epistolarum Atticarum promulsis Cologne Simon Pauli 1663 title page (Polona SD XVII.3.5343 adl.)",
+			"description_en": "Red-and-black Baroque title page with woodcut printer's device of Flemish humanist Erycius Puteanus's (1574–1646) Epistolarum Atticarum promulsis, published in Cologne by Simon Pauli in 1663. National Library of Poland (SD XVII.3.5343 adl.), 5.2 MP full-resolution scan.",
+			"categories": [
+				"1663 books",
+				"Latin-language books",
+				"Erycius Puteanus",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1663"
+		},
+		{
+			"seq": 2,
+			"stem": "Erycius Puteanus - Epistolarum selectarum apparatus miscellaneus Cologne Simon Pauli 1663 title page (Polona SD XVII.3.5345 adl.)",
+			"description_en": "Baroque title page of Flemish humanist Erycius Puteanus's (1574–1646) Epistolarum selectarum apparatus miscellaneus et novus, published in Cologne by Simon Pauli in 1663. National Library of Poland (SD XVII.3.5345 adl.), 4.8 MP full-resolution scan.",
+			"categories": [
+				"1663 books",
+				"Latin-language books",
+				"Erycius Puteanus",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1663"
+		},
+		{
+			"seq": 3,
+			"stem": "Pietro Bembo - Epistolarum Leonis Decimi nomine scriptarum libri XVI Basel Michael Isengrin 1556 title page (Polona SD XVI.O.759 t.II)",
+			"description_en": "Renaissance title page of Italian humanist Cardinal Pietro Bembo's (1470–1547) papal correspondence Epistolarum Leonis Decimi pontificis maximi nomine scriptarum libri sexdecim, printed in Basel by Michael Isengrin (1500–1557) in 1556. National Library of Poland (SD XVI.O.759 t. II), 6.9 MP full-resolution scan.",
+			"categories": [
+				"1556 books",
+				"Latin-language books",
+				"Pietro Bembo",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1556"
+		},
+		{
+			"seq": 6,
+			"stem": "Tobias Mayer - Les Royaumes de Pologne et de Prusse Paris Daumont 1757 147 MP (Polona ZZK 35 896)",
+			"description_en": "Hand-outlined copperplate map Les Royaumes de Pologne et de Prusse by German astronomer and cartographer Tobias Mayer (1723–1762), published in Paris by Jean-François Daumont in 1757. National Library of Poland (ZZK 35 896), 146.9 MP full-resolution scan.",
+			"categories": [
+				"1757 maps",
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"Tobias Mayer"
+			],
+			"date_override": "1757"
+		},
+		{
+			"seq": 7,
+			"stem": "Aleksandr Khatov - Battle of Kalisz 29 October 1706 Great Northern War plan St. Petersburg 1819 174 MP (Polona ZZK 1 841)",
+			"description_en": "Engraved Great Northern War military battle plan depicting the Battle of Kalisz (29 October 1706), compiled by General Aleksandr Ilyich Khatov (1781–1846), engraved by Bogatyrev, and printed in Saint Petersburg in 1819. National Library of Poland (ZZK 1 841), 173.7 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Battle of Kalisz (1706)",
+				"Old maps of Kalisz",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "Aleksandr Ilyich Khatov (1781–1846), engraved by Bogatyrev (Saint Petersburg, 1819)"
+		},
+		{
+			"seq": 10,
+			"stem": "Gerard Valk and Petrus Schenk - Orcadum et Schetlandiae Insularum Orkney and Shetland Islands Amsterdam 1673-1719 172 MP (Polona ZZK 15 349)",
+			"description_en": "Hand-colored Dutch copperplate double map Orcadum et Schetlandiae Insularum accuratissima descriptio depicting the Orkney and Shetland Islands of Scotland with sailing ships and baroque cartouche, published in Amsterdam by Gerard Valk (ca. 1650–1726) and Petrus Schenk (1660–1711) in 1673–1719. National Library of Poland (ZZK 15 349), 171.8 MP full-resolution scan.",
+			"categories": [
+				"1700s maps",
+				"Old maps of Scotland",
+				"Pieter Schenk (I)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1673–1719",
+			"author_override": "Gerard Valk (ca. 1650–1726) and Petrus Schenk (1660–1711)"
+		},
+		{
+			"seq": 11,
+			"stem": "John Thomson and James Wyld - Poland with inset vignette Edinburgh 1819 78 MP (Polona ZZK 23 586)",
+			"description_en": "Hand-outlined copperplate map Poland featuring a scenic inset engraving, drawn by James Wyld (1790–1836), engraved by N. R. Hewitt, and published in Edinburgh by John Thomson & Co. (1777–1840) in 1819. National Library of Poland (ZZK 23 586), 77.5 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Old maps of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "James Wyld (1790–1836), engraved by N. R. Hewitt, published by John Thomson & Co. (Edinburgh, 1819)"
+		},
+		{
+			"seq": 12,
+			"stem": "Johannes Janssonius - Alexandri Magni Macedonis Expeditio conquests of Alexander the Great Amsterdam 1662 175 MP (Polona ZZK 4 289)",
+			"description_en": "Baroque Dutch historical copperplate map Alexandri Magni Macedonis Expeditio illustrating the campaigns of Alexander the Great from Macedonia and Egypt across Persia to the Indus River, with elaborate figural cartouches, published in Amsterdam by Johannes Janssonius (1588–1664) in 1662. National Library of Poland (ZZK 4 289), 174.5 MP full-resolution scan.",
+			"categories": [
+				"1662 maps",
+				"Maps of the Macedonian Empire",
+				"Maps by Jan Janssonius"
+			],
+			"date_override": "1662"
+		},
+		{
+			"seq": 13,
+			"stem": "Walery Rzewuski - Child portrait of Zofia Potocka Kraków ca 1881 (Polona F.113803)",
+			"description_en": "Albumen carte-de-visite child portrait of Zofia Potocka, photographed in Kraków by Walery Rzewuski (1837–1888) around 1881 (Walery Rzewuski Kraków Wesoła-dom własny studio imprint on recto and illustrated studio verso). National Library of Poland (F.113803), 5.6 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1880s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1881"
+		},
+		{
+			"seq": 14,
+			"stem": "Walery Rzewuski - Full-length portrait of Waleria Mycielska née Tarnowska Kraków ca 1865 (Polona F.113805)",
+			"description_en": "Albumen carte-de-visite full-length portrait of Countess Waleria Mycielska née Tarnowska in crinoline dress, photographed in Kraków by Walery Rzewuski (1837–1888) around 1865 (Walery Rzewuski Fotografował w Krakowie Ulica Kopernika Nr 29 studio imprint on verso). National Library of Poland (F.113805), 5.2 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1860s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 15,
+			"stem": "Walery Rzewuski - Portrait of Princess Renia Sanguszko née Sapieha Kraków ca 1875 (Polona F.113825)",
+			"description_en": "Albumen carte-de-visite portrait of Princess Renia Sanguszko née Sapieha leaning at a desk, photographed in Kraków by Walery Rzewuski (1837–1888) around 1875 (W. Rzewuski w Krakowie studio imprint on recto and illustrated studio verso). National Library of Poland (F.113825), 5.3 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 17,
+			"stem": "Walery Rzewuski - Józef Haller as Uhlan from Mickiewicz Pan Tadeusz Kraków ca 1873 25 MP (Polona F.72772-G)",
+			"description_en": "Albumen cabinet-card theatrical tableau portrait of Józef Haller dressed in Polish Napoleonic uhlan uniform for scenes from Adam Mickiewicz's Pan Tadeusz, photographed in Kraków by Walery Rzewuski (1837–1888) around 1873 (Fotografował z natury Walery Rzewuski w Krakowie imprint on recto and verso). National Library of Poland (F.72772/G), 25.4 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Pan Tadeusz",
+				"1870s portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "ca. 1873"
+		},
+		{
+			"seq": 18,
+			"stem": "Walery Rzewuski - Seated portrait of literary historian Stanisław Tarnowski Kraków pre-1888 (Polona F.72805-G)",
+			"description_en": "Albumen cabinet-card seated portrait of Polish literary historian and Jagiellonian University rector Count Stanisław Tarnowski (1837–1917) holding a book, photographed in Kraków by Walery Rzewuski (1837–1888) before 1888 (Walery Rzewuski Kraków Wesoła-dom własny studio imprint on recto and verso). National Library of Poland (F.72805/G), 6.0 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Stanisław Tarnowski",
+				"1880s portrait photographs",
+				"Cabinet cards"
+			],
+			"date_override": "before 1888"
+		},
+		{
+			"seq": 19,
+			"stem": "Walery Rzewuski - Vignette bust portrait of Stanisław Tarnowski Kraków ca 1875 (Polona F.113777)",
+			"description_en": "Albumen carte-de-visite vignette bust portrait of Count Stanisław Tarnowski (1837–1917), photographed in Kraków by Walery Rzewuski (1837–1888) around 1875 (W. Rzewuski w Krakowie studio imprint on recto and illustrated studio verso). National Library of Poland (F.113777), 5.3 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Walery Rzewuski",
+				"Stanisław Tarnowski",
+				"1870s portrait photographs",
+				"Cartes de visite"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 20,
+			"stem": "Frédéric Chopin arr. Karol Mikuli - Concert-Allegro Op. 46 for two pianos Leipzig Fr. Kistner 1880 title page (Polona Mus.III.146.181)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) Allegro de Concert (Concert-Allegro), Op. 46, arranged for two pianos by Karol Mikuli (1819–1897) and published in Leipzig by Fr. Kistner in 1880. National Library of Poland (Mus.III.146.181), 15.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 21,
+			"stem": "Frédéric Chopin - Notturnos für das Pianoforte Neue Ausgabe Leipzig Breitkopf and Härtel ca 1880 title page (Polona Mus.II.29.411)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) Notturnos für das Pianoforte (Neue Ausgabe), published in Leipzig by Breitkopf & Härtel around 1880. National Library of Poland (Mus.II.29.411), 15.3 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 22,
+			"stem": "Frédéric Chopin ed. Antoine Marmontel - 24 Préludes 2e livre Paris Heugel ca 1863 title page 26 MP (Polona Mus.III.162.043 Cim.)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) 24 Préludes, Op. 28 (2e livre), edited by Antoine Marmontel (1816–1898) and published in Paris by Heugel et Cie (Au Ménestrel) around 1863. National Library of Poland (Mus.III.162.043 Cim.), 25.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 23,
+			"stem": "Frédéric Chopin arr. Leopold Grützmacher - Préludes et Études choisis for cello and piano Braunschweig Litolff ca 1885 cover (Polona Mus.III.122.987)",
+			"description_en": "Collection Litolff cover of Préludes et Études choisis by Frédéric Chopin (1810–1849), transcribed for cello and piano by Leopold Grützmacher (1835–1900) and published in Braunschweig by Henry Litolff around 1885. National Library of Poland (Mus.III.122.987), 20.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 24,
+			"stem": "Frédéric Chopin arr. Karol Mikuli - Prelude Op. 28 No. 13 for soprano women chorus and ensemble Leipzig Kistner 1881 title page (Polona BJ Muz. 10535 III)",
+			"description_en": "Title page of Frédéric Chopin's (1810–1849) 13th Prelude from Op. 28, transcribed for soprano solo, women's chorus, violin, cello, organ/harmonium, and piano by Karol Mikuli (1819–1897), published in Leipzig by Fr. Kistner in 1881. Jagiellonian Library (BJ Muz. 10535 III), 15.5 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1881"
+		},
+		{
+			"seq": 25,
+			"stem": "Frédéric Chopin - Ballade No. 1 Op. 23 Leipzig Breitkopf Paris Schlesinger London Wessel ca 1836 first-edition title page (Polona BJ Muz. 10789 III)",
+			"description_en": "First-edition (ca. 1836) engraved title page of Frédéric Chopin's (1810–1849) Ballade No. 1 in G minor, Op. 23 (dedicated to Baron von Stockhausen), issued jointly by Breitkopf & Härtel, Maurice Schlesinger, and Wessel & Co. Jagiellonian Library (BJ Muz. 10789 III), 12.6 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1836"
+		},
+		{
+			"seq": 26,
+			"stem": "Frédéric Chopin ed. Carl Reinecke - Pianoforte-Werke Abt. 1 Leipzig Breitkopf and Härtel ca 1870 ornamental title page (Polona BJ Muz. 10800 III 1)",
+			"description_en": "Ornamental lithographed title page of Frédéric Chopin's (1810–1849) Pianoforte-Werke, Erste Abtheilung, edited by Carl Reinecke (1824–1910) and published in Leipzig by Breitkopf & Härtel around 1870. Jagiellonian Library (BJ Muz. 10800 III 1), 10.8 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
