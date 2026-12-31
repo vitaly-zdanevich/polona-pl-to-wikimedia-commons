@@ -1,0 +1,309 @@
+{
+	"batch": 324,
+	"description": "Polona Batch 324 (1492 Venice Petrarch & 1499-1500 Tuebingen Gabriel Biel incunabula, 59 MP 1654 Gdansk Johannes Hevelius Epistolae IV, 1618 Rakow Socinus & 1656 Pastorius, 175 MP 1844 Stolzman Poland, 72 MP 1862 Kolberg & 69 MP 1863 Zejszner mining atlas, 176 MP Rastrelli Tsarskoye Selo, five Chodowiecki etchings, Alinari St. Mark Basilica / Cuccioni Forum of Nerva / Ninci Temple of Saturn photographs, Burgmuller/Liszt/Beethoven scores)",
+	"creator_death_years": {
+		"Biel, Gabriel": 1495,
+		"Dondini, Guglielmo (1606-1678)": 1678,
+		"Heweliusz, Jan (1611-1687)": 1687,
+		"Pastorius, Joachim (1611-1681)": 1681,
+		"Petrarca, Francesco (1304-1374) Autor": 1374,
+		"Socyn, Faust (1539-1604). Autor": 1604,
+		"Kolberg, Juliusz (1776-1831)": 1831,
+		"Zejszner, Ludwik (1805-1871) Autor": 1871,
+		"Stolzman, Karol (1794-1854). Autor": 1854,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Cuccioni, Tommaso (1790-1864)": 1864,
+		"Ninci, Giuseppe (1823-1890)": 1890,
+		"Burgmüller, Friedrich (1806-1874). Kompozytor": 1874,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Beethoven, Ludwig van (1770-1827)": 1827
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Gabriel Biel - Sermones T. I-IV incunabulum title page Tuebingen Johann Otmar 1499-1500 (Polona Inc.31.II)",
+			"description_en": "Incunabulum title page with Franciscan library bookplate of scholastic theologian Gabriel Biel's (d. 1495) Sermones (T. I–IV), printed in Tübingen by Johann Otmar for Friedrich Meynberger in 1499–1500. Franciscan Library (Inc.31.II), 35.2 MP scan.",
+			"categories": [
+				"1500 books",
+				"Latin-language books",
+				"Gabriel Biel",
+				"Title pages"
+			],
+			"date_override": "1499-1500"
+		},
+		{
+			"seq": 2,
+			"stem": "Guglielmo Dondini - Carmina including John II Casimir coronation ode title page Venice 1655 (Polona SD XVII.2.947)",
+			"description_en": "1655 Venice title page of Jesuit Latin poet Guglielmo Dondini's (1606–1678) Carmina (printed by Francesco Baba), including his triumphal poem on the coronation of Polish King John II Casimir. National Library of Poland (SD XVII.2.947), 6.1 MP scan.",
+			"categories": [
+				"1655 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1655"
+		},
+		{
+			"seq": 3,
+			"stem": "Johannes Hevelius - Epistolae IV on the 1652 solar eclipse and lunar libration title page Gdansk 1654 59 MP (Polona BJ St. Dr. 59039 III)",
+			"description_en": "Baroque title page of astronomer Johannes Hevelius's (Jan Heweliusz, 1611–1687) Epistolae IV (on the 1652 solar eclipse, lunar libration, and astronomical observations), printed in Gdańsk by Andreas Julius Müller at the author's expense in 1654. Jagiellonian Library (BJ St. Dr. 59039 III), 59.2 MP full-resolution scan.",
+			"categories": [
+				"1654 books",
+				"Latin-language books",
+				"Johannes Hevelius",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 4,
+			"stem": "Joachim Pastorius - Orationes duae inaugural historical orations title page Gdansk 1656 (Polona BJ St. Dr. 10931 I)",
+			"description_en": "1656 Gdańsk title page of historian and royal secretary Joachim Pastorius's (1611–1681) Orationes duae (on the principal writers of history), printed by the widow and heirs of Georg Rhete. Jagiellonian Library (BJ St. Dr. 10931 I), 24.6 MP scan.",
+			"categories": [
+				"1656 books",
+				"Latin-language books",
+				"Joachim Pastorius",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1656"
+		},
+		{
+			"seq": 5,
+			"stem": "Francesco Petrarca - Epistolae familiares incunabulum title leaf Venice 1492 (Polona SD Inc.Qu.114)",
+			"description_en": "Incunabulum title leaf with early provenance annotations of Francesco Petrarca's (1304–1374) Epistolae familiares (edited by Sebastiano Manilio), printed in Venice by Giovanni and Gregorio de' Gregori on 13 September 1492. National Library of Poland (SD Inc.Qu.114), 9.5 MP scan.",
+			"categories": [
+				"1492 books",
+				"Latin-language books",
+				"Francesco Petrarca",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1492-09-13"
+		},
+		{
+			"seq": 6,
+			"stem": "Faustus Socinus - Ad amicos epistolae edited by Valentin Schmalz title page Rakow 1618 (Polona SD XVII.2.1077)",
+			"description_en": "1618 Raków title page of Socinian theologian Faustus Socinus's (Faust Socyn, 1539–1604) Ad amicos epistolae, edited by Valentin Schmalz (Walenty Smalc) and printed at the Polish Brethren press of Sebastian Sternacki. National Library of Poland (SD XVII.2.1077), 4.8 MP scan.",
+			"categories": [
+				"1618 books",
+				"Latin-language books",
+				"Fausto Sozzini",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1618"
+		},
+		{
+			"seq": 8,
+			"stem": "Juliusz Kolberg and Wilhelm Kolberg - Mappa Krolestwa Polskiego hand-colored map Warsaw 1862 72 MP (Polona 28 II)",
+			"description_en": "1862 Warsaw hand-colored engraved map of Congress Poland and bordering regions (Mappa Królestwa Polskiego wraz z częścią pogranicznych państw), compiled by Juliusz Kolberg (1776–1831) and updated by Wilhelm Kolberg (1807–1877), published by J. G. Arnhold. Hieronim Łopaciński Public Library in Lublin (28/II), 71.8 MP full-resolution scan.",
+			"categories": [
+				"1862 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 9,
+			"stem": "Ludwik Zejszner - Topographical Atlas of the Eastern Mining District of Congress Poland Warsaw 1862-1863 69 MP (Polona A.76)",
+			"description_en": "Geological and topographical map sheet from Ludwik Zejszner's (1805–1871) Atlas topograficzny okręgu wschodniego górnictwa w Królestwie Polskim, published in Warsaw by the Mining Department of the Government Commission of Revenue and Treasury in 1862–1863. Hieronim Łopaciński Public Library in Lublin (A.76), 69.2 MP full-resolution scan.",
+			"categories": [
+				"1863 maps",
+				"Geological maps of Poland",
+				"Old maps of Poland"
+			],
+			"date_override": "1862-1863"
+		},
+		{
+			"seq": 13,
+			"stem": "Postal map of the Kingdom of Poland Karta pocztowa Krolestwa Polskiego 1823 51 MP (Polona ZZK 9 169)",
+			"description_en": "1823 postal route map of the Kingdom of Poland based on the 1823 postal tariff (Karta pocztowa Królestwa Polskiego podług taryffy na r. 1823). National Library of Poland (ZZK 9 169), 50.8 MP full-resolution scan.",
+			"categories": [
+				"1823 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1823",
+			"author_override": "Anonymous cartographer (1823)"
+		},
+		{
+			"seq": 15,
+			"stem": "Karol Stolzman - Strategic-partisan map of Poland Mappa Polski z podzialem strategiczno-partyzanckim Paris 1844 175 MP (Polona ZZK 1 698 A)",
+			"description_en": "Monumental 1844 lithographed strategic-partisan map of Poland (Mappa Polski z podziałem strategiczno-partyzanckim zastosowanym do Partyzantki), compiled by Polish insurrectionary theorist Karol Stolzman (1794–1854) and lithographed in Paris by E. Kaeppelin. National Library of Poland (ZZK 1 698 A), 175.0 MP full-resolution scan.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 17,
+			"stem": "Francesco Bartolomeo Rastrelli - Edifices de la residence imperiale de Czarskoeselo 3e Cahier polychrome drawing 1748-1759 176 MP (Polona WAF.89)",
+			"description_en": "Monumental polychrome architectural presentation drawing (1748–1759) by Francesco Bartolomeo Rastrelli (ca. 1700–1771) from Édifices de la résidence impériale de Czarskoeselo (3e Cahier). National Library of Poland (WAF.89), 176.0 MP full-resolution scan.",
+			"categories": [
+				"Tsarskoe Selo",
+				"18th-century architectural drawings"
+			],
+			"date_override": "1748-1759"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Isabelle de Montolieu Caroline de Lichtfield Eloquence paternelle etching 1786 (Polona G.1172 Sz.)",
+			"description_en": "1786 literary etching by Daniel Chodowiecki (1726–1801) illustrating Isabelle de Montolieu's novel Caroline de Lichtfield (\"Éloquence paternelle\"). National Library of Poland (G.1172/Sz.), 10.5 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1786 prints"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration to Isabelle de Montolieu Caroline de Lichtfield Cher Lindorff etching 1786 (Polona G.1174 Sz.)",
+			"description_en": "1786 literary etching by Daniel Chodowiecki (1726–1801) illustrating Isabelle de Montolieu's novel Caroline de Lichtfield (\"Cher Lindorff\"). National Library of Poland (G.1174/Sz.), 10.1 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1786 prints"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Isabelle de Montolieu Caroline de Lichtfield Lindorff seroit-il ici etching 1786 (Polona G.1178 Sz.)",
+			"description_en": "1786 literary etching by Daniel Chodowiecki (1726–1801) illustrating Isabelle de Montolieu's novel Caroline de Lichtfield (\"Lindorff seroit-il ici?\"). National Library of Poland (G.1178/Sz.), 10.6 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1786 prints"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Illustration to Tobias Smollett Peregrine Pickle plate 5 etching 1785 (Polona G.1092 Sz.)",
+			"description_en": "1785 literary etching (plate 5) by Daniel Chodowiecki (1726–1801) illustrating Tobias Smollett's novel The Adventures of Peregrine Pickle. National Library of Poland (G.1092/Sz.), 3.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1785 prints"
+			],
+			"date_override": "1785"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Die Monate oder auch Jahreszeiten genannt plate 2 etching 1777 (Polona G.13165 II)",
+			"description_en": "1777 genre etching (plate 2) by Daniel Chodowiecki (1726–1801) from the series Die Monate oder auch Jahreszeiten genannt. National Library of Poland (G.13165/II), 4.3 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1777 prints"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli Alinari - Basilica of Saint Mark facade in Venice albumen photograph ca 1880 56 MP (Polona F.12363 IV)",
+			"description_en": "Architectural albumen photograph (ca. 1880) by Fratelli Alinari (ed.ne Alinari) showing the western facade of St. Mark's Basilica in Venice (Venezia, la basilica di S. Marco). National Library of Poland (F.12363/IV), 56.3 MP full-resolution scan.",
+			"categories": [
+				"Fotografia Alinari",
+				"St. Mark's Basilica (Venice)",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Fratelli Alinari (Leopoldo Alinari 1832–1865, Giuseppe Alinari 1836–1890, Romualdo Alinari 1830–1890)"
+		},
+		{
+			"seq": 29,
+			"stem": "Tommaso Cuccioni - Forum of Nerva Foro di Pallade in Rome stereoview albumen photograph ca 1860 (Polona F.80823 G)",
+			"description_en": "Early stereoscopic albumen photograph (ca. 1860) by Rome photographer Tommaso Cuccioni (1790–1864) showing the Colonnacce ruins of the Forum of Nerva (Foro di Pallade) in Rome. National Library of Poland (F.80823/G), 8.8 MP scan.",
+			"categories": [
+				"Tommaso Cuccioni",
+				"Forum Nervae",
+				"1860s photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Giuseppe Ninci - Temple of Saturn in the Roman Forum albumen photograph ca 1875 47 MP (Polona F.59461 VI)",
+			"description_en": "Architectural albumen photograph (ca. 1875) by Rome photographer Giuseppe Ninci (1823–1890) showing the surviving columns of the Temple of Saturn in the Roman Forum. National Library of Poland (F.59461/VI), 47.4 MP full-resolution scan.",
+			"categories": [
+				"Temple of Saturn, Rome",
+				"1870s photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 31,
+			"stem": "Friedrich Burgmuller - Fleurs melodiques Op. 82 No. 9 on Bellini La Straniera Schott title page Mainz 1843 (Polona Mus.III.96.441)",
+			"description_en": "1843 Mainz title page of Friedrich Burgmüller's (1806–1874) Fleurs mélodiques, Op. 82, 3e Suite No. 9 (Fantaisie sur La Straniera de Bellini), published by Les fils de B. Schott. National Library of Poland (Mus.III.96.441), 20.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Friedrich Burgmüller",
+				"1840s music"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 32,
+			"stem": "Franz Liszt - Deux transcriptions apres Rossini No. 2 La Charite Schott title page Mainz 1853 (Polona Mus.III.85.987)",
+			"description_en": "1853 Mainz title page of Franz Liszt's (1811–1886) Deux transcriptions d'après Rossini (No. 2, La Charité), published by Les fils de B. Schott. National Library of Poland (Mus.III.85.987), 12.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1850s music"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 33,
+			"stem": "G. W. Marks - Trois Fantaisies Op. 64 No. 2 on Bellini Norma Hofmeister title page Leipzig 1837-1838 (Polona Mus.III.83.667)",
+			"description_en": "1837–1838 Leipzig title page of Trois Fantaisies à quatre mains pour le pianoforte on operas of Vincenzo Bellini (Op. 64 No. 2, La Norma), issued under the collective publisher pseudonym G. W. Marks by F. Hofmeister. National Library of Poland (Mus.III.83.667), 11.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1830s music"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1837-1838",
+			"author_override": "G. W. Marks (publisher pseudonym), after Vincenzo Bellini (1801–1835)"
+		},
+		{
+			"seq": 34,
+			"stem": "Ludwig van Beethoven ed. Franz Liszt - Piano Sonata Op. 2 No. 1 Holle title page Wolfenbuttel ca 1860 (Polona Mus.III.146.396)",
+			"description_en": "Ornamental series title page (ca. 1860) of Ludwig van Beethoven's (1770–1827) Sonaten für das Pianoforte solo edited by Franz Liszt (Heft 1, Sonate f-moll Op. 2 No. 1), published in Wolfenbüttel by L. Holle. National Library of Poland (Mus.III.146.396), 22.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Ludwig van Beethoven ed. Franz Liszt - Piano Sonata Op. 10 No. 2 Holle title page Wolfenbuttel ca 1860 (Polona Mus.III.146.400)",
+			"description_en": "Ornamental series title page (ca. 1860) of Ludwig van Beethoven's (1770–1827) Sonaten für das Pianoforte solo edited by Franz Liszt (Heft 6, Sonate F-dur Op. 10 No. 2), published in Wolfenbüttel by L. Holle. National Library of Poland (Mus.III.146.400), 23.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ludwig van Beethoven",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Liszt - Valse de opera Faust de Gounod Bote and Bock title page Berlin 1863-1871 (Polona Mus.III.78.722 Cim.)",
+			"description_en": "Lithographed title page (1863–1871) of Franz Liszt's (1811–1886) Valse de l'opéra Faust de Gounod pour le piano, published in Berlin and Poznań by Bote & G. Bock. National Library of Poland (Mus.III.78.722 Cim.), 22.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1860s music"
+			],
+			"date_override": "1863-1871"
+		}
+	]
+}
