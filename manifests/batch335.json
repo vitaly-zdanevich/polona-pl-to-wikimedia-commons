@@ -1,0 +1,325 @@
+{
+  "batch": 335,
+  "description": "Polona Batch 335 (1494 Strasbourg St. Vincent Ferrer & 1499 Venice Ioannes de Aquila incunabula, 1511 Lyon Leonardus de Utino, five 36-123 MP maps incl. 123 MP 1782 Zatta Prussia & Polish Prussia, 111 MP 1729 van der Aa Poznan Voivodeship, 96 MP 1820 Smith Treaty of Vienna Prussia & 51 MP 1758 Endersch Prussia, 1831 Dietrich/Piwarski November Uprising uniforms incl. hand-colored Wolny Strzelec pieszy, 1832 Adolf Piwarski portrait of Antoni Brodowski & Jan Feliks Piwarski Hugo Kollataj, two 49 MP Ignacy Krieger St. Barbara Church Krakow photographs, 26 MP ca 1865 Karol Ferdynand Lang Lviv St. John Church & two Jozef Czechowicz Vilnius views, four 1865-1887 Klosy front pages, Liszt/Dohler/Moritz Dietrich scores)",
+  "creator_death_years": {
+    "Vincentius Ferrerius, (s.)": 1419,
+    "Leonardus de Utino (ca 1400-ca 1470)": 1470,
+    "Ioannes de Aquila": 1479,
+    "Aa, Pieter van der (1659-1733). Autor": 1733,
+    "Endersch, Johann Friedrich (1705-1769)": 1769,
+    "Dietrich, Friedrich Christoph (1779-1847) Rytownik": 1847,
+    "Piwarski, Adolf (1817-1870)": 1870,
+    "Piwarski, Jan Feliks Rytownik": 1859,
+    "Czechowicz, Józef (1819-1888)": 1888,
+    "Lang, Karol Ferdynand (1811-1906)": 1906,
+    "Krieger, Ignacy (1820-1889)": 1889,
+    "Liszt, Ferenc (1811-1886)": 1886,
+    "Döhler, Theodor (1814-1856)": 1856,
+    "Dietrich, Moritz (1816-1887)": 1887
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Saint Vincent Ferrer - Sermones de tempore et de sanctis incunabulum title page Strasbourg 1493-1494 (Polona Inc.63.III)",
+      "description_en": "Incunabulum title spread with Franciscan library ex-libris bookplate of St. Vincent Ferrer's (1350–1419) Sermones de tempore et de sanctis (Parts I–III), printed in Strasbourg by Georg Husner in 1493–1494. Franciscan Library (Inc.63.III), 28.8 MP scan.",
+      "categories": [
+        "1494 books",
+        "Latin-language books",
+        "Saint Vincent Ferrer",
+        "Title pages"
+      ],
+      "date_override": "1493-1494"
+    },
+    {
+      "seq": 2,
+      "stem": "Leonardus de Utino - Sermones floridi de tempore title page Lyon Jean Clein 1511 (Polona 2416 II Cim)",
+      "description_en": "1511 Lyon title page of Dominican preacher Leonardus de Utino's (ca. 1400–ca. 1470) Sermones floridi de tempore (edited by Jodocus Badius Ascensius), printed by Jean Clein. Princes Czartoryski Library, National Museum in Kraków (2416 II Cim), 25.8 MP scan.",
+      "categories": [
+        "1511 books",
+        "Latin-language books",
+        "Title pages",
+        "Czartoryski Library in Kraków"
+      ],
+      "date_override": "1511"
+    },
+    {
+      "seq": 3,
+      "stem": "Ioannes de Aquila - Sermones quadragesimales incunabulum title leaf Venice Pietro Quarengi 1499 (Polona Inc.212.I)",
+      "description_en": "1499 Venetian incunabulum title leaf of Dominican preacher Ioannes de Aquila's (d. 1479) Sermones quadragesimales (edited by Benedictus Brixianus), printed by Pietro Quarengi for Alessandro Calcedonio on 21 October 1499. Franciscan Library (Inc.212.I), 19.3 MP scan.",
+      "categories": [
+        "1499 books",
+        "Latin-language books",
+        "Title pages"
+      ],
+      "date_override": "1499-10-21"
+    },
+    {
+      "seq": 5,
+      "stem": "Pieter van der Aa - Palatinat de Posnanie Poznan Voivodeship copperplate map Leiden ca 1729 111 MP (Polona ZZK 1 624)",
+      "description_en": "Monumental ca. 1729 Dutch copperplate regional map of Poznań Voivodeship in Greater Poland (Palatinat de Posnanie, le premier de la Grande Pologne), published in Leiden by Pieter van der Aa (1659–1733). National Library of Poland (ZZK 1 624), 110.5 MP full-resolution scan.",
+      "categories": [
+        "1729 maps",
+        "Old maps of Greater Poland",
+        "Pieter van der Aa"
+      ],
+      "date_override": "ca. 1729"
+    },
+    {
+      "seq": 7,
+      "stem": "Antonio Zatta - Il Regno di Prussia con la Prussia Polacca hand-colored map Venice 1782 123 MP (Polona ZZK 33 501)",
+      "description_en": "Monumental 1782 Venetian hand-colored copperplate map of the Kingdom of Prussia and Polish Royal Prussia (Il Regno di Prussia con la Prussia Polacca), engraved by Giovanni Marco Pitteri and Giovanni Zuliani and published by Antonio Zatta (1730–1804). National Library of Poland (ZZK 33 501), 123.0 MP full-resolution scan.",
+      "categories": [
+        "1782 maps",
+        "Old maps of Prussia",
+        "Old maps of Poland",
+        "Antonio Zatta"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1782",
+      "author_override": "Published by Antonio Zatta (1730–1804), Venice 1782"
+    },
+    {
+      "seq": 8,
+      "stem": "Johann Friedrich Endersch - Mappa geographica Borussiam orientalem aeque occidentalem Elbing 1758 51 MP (Polona ZZK 9 377)",
+      "description_en": "1758 copperplate map of East and West Prussia (Mappa geographica Borussiam orientalem aeque occidentalem) by Royal Mathematician Johann Friedrich Endersch (1705–1769), published in Elbing (Elbląg) by Friedrich Hampe. National Library of Poland (ZZK 9 377), 51.3 MP full-resolution scan.",
+      "categories": [
+        "1758 maps",
+        "Old maps of Prussia",
+        "Johann Friedrich Endersch"
+      ],
+      "date_override": "1758"
+    },
+    {
+      "seq": 9,
+      "stem": "Charles Smith - The Prussian dominions with the Kingdom of Hanover Treaty of Vienna 1815 map London 1820 96 MP (Polona ZZK 23 045)",
+      "description_en": "1820 London hand-colored engraved map of Prussia and the Kingdom of Hanover arranged according to the Congress of Vienna Treaty of June 1815, published by Charles Smith. National Library of Poland (ZZK 23 045), 95.9 MP full-resolution scan.",
+      "categories": [
+        "1820 maps",
+        "Old maps of Prussia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1820",
+      "author_override": "Published by Charles Smith (London, 1820)"
+    },
+    {
+      "seq": 10,
+      "stem": "Archibald Fullarton - Prussia hand-colored steel-engraved map London pre-1850 (Polona ZZK 26 500)",
+      "description_en": "Pre-1850 London hand-colored engraved map of Prussia (including Silesia, Posen, Pomerania, and East/West Prussia), published by Archibald Fullarton & Co. National Library of Poland (ZZK 26 500), 35.8 MP scan.",
+      "categories": [
+        "1850 maps",
+        "Old maps of Prussia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "pre-1850",
+      "author_override": "Archibald Fullarton & Co. (London, before 1850)"
+    },
+    {
+      "seq": 13,
+      "stem": "Fryderyk Dietrich after Jan Feliks Piwarski - 9th Regiment of Krakusi Infantry Colonel Samuel Rozycki 1831 (Polona G.7999 I)",
+      "description_en": "1831 November Uprising military uniform engraving depicting the 9th Regiment of Krakusi Infantry under Colonel Samuel Różycki (Półk 9. Piechoty Krakusów / Le 9. Régiment d'Infanterie de Cracuses), engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Jan Feliks Piwarski (1794–1859). National Library of Poland (G.7999/I), 37.2 MP scan.",
+      "categories": [
+        "Fryderyk Krzysztof Dietrich",
+        "Jan Feliks Piwarski",
+        "November Uprising",
+        "1831 prints"
+      ],
+      "date_override": "1831"
+    },
+    {
+      "seq": 16,
+      "stem": "Fryderyk Dietrich after Jan Feliks Piwarski - Hand-colored Volunteer Riflemen Wolny Strzelec pieszy 1831 45 MP (Polona G.7998 I)",
+      "description_en": "Hand-colored 1831 November Uprising military uniform print depicting Polish Volunteer Riflemen (Wolny Strzelec pieszy / Le Chasseur à pied du Corps de francs-tireurs), engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Jan Feliks Piwarski (1794–1859). National Library of Poland (G.7998/I), 45.3 MP full-resolution scan.",
+      "categories": [
+        "Fryderyk Krzysztof Dietrich",
+        "Jan Feliks Piwarski",
+        "November Uprising",
+        "1831 prints"
+      ],
+      "date_override": "1831"
+    },
+    {
+      "seq": 18,
+      "stem": "Adolf Piwarski after Antoni Brodowski - Portrait of painter Antoni Brodowski lithograph Warsaw 1832 (Polona G.9669 III)",
+      "description_en": "1832 Warsaw memorial lithograph portrait of Polish Neoclassical painter and Warsaw University professor Antoni Brodowski (1784–1832), executed by Adolf Piwarski (1817–1870) after Brodowski's self-portrait. National Library of Poland (G.9669/III), 36.6 MP scan.",
+      "categories": [
+        "Antoni Brodowski",
+        "1832 lithographs"
+      ],
+      "date_override": "1832"
+    },
+    {
+      "seq": 19,
+      "stem": "Jan Feliks Piwarski after Jan Nepomucen Glowacki - Portrait of Hugo Kollataj zincograph Warsaw pre-1859 (Polona T.IV 109)",
+      "description_en": "Pre-1859 Warsaw zincograph portrait of Polish Enlightenment reformer and co-author of the Constitution of 3 May Hugo Kołłątaj (1750–1812), executed by Jan Feliks Piwarski (1794–1859) after Jan Nepomucen Głowacki (1802–1847). Hieronim Łopaciński Public Library in Lublin (T.IV/109), 6.6 MP scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "Hugo Kołłątaj",
+        "19th-century portrait prints"
+      ],
+      "date_override": "pre-1859"
+    },
+    {
+      "seq": 21,
+      "stem": "Jozef Czechowicz - Interior of Verkiai Palace near Vilnius albumen photograph 1879-1882 (Polona F.27371 W)",
+      "description_en": "Historic 1879–1882 interior albumen photograph of Verkiai Palace (Wnętrze pałacu w Werkach) near Vilnius by Józef Czechowicz (1819–1888), published by Wydawnictwo Elizy Orzeszkowej i S-ki. National Library of Poland (F.27371/W), 4.1 MP scan.",
+      "categories": [
+        "Józef Czechowicz",
+        "Verkiai Palace",
+        "Vilnius in the 1880s"
+      ],
+      "date_override": "1879-1882"
+    },
+    {
+      "seq": 23,
+      "stem": "Karol Ferdynand Lang - Church of Saint John the Baptist in Lviv albumen photograph ca 1865 (Polona F.35014 W)",
+      "description_en": "Early architectural albumen photograph (ca. 1865) of the medieval Church of St. John the Baptist in Lviv (Najstarszy kościół lwowski św. Jana) by pioneer Lviv photographer Karol Ferdynand Lang (1811–1906). National Library of Poland (F.35014/W), 26.3 MP scan.",
+      "categories": [
+        "Saint John the Baptist church, Lviv",
+        "1860s photographs"
+      ],
+      "date_override": "ca. 1865"
+    },
+    {
+      "seq": 24,
+      "stem": "Ignacy Krieger - Ossuary chapel at Saint Barbara Church in Krakow albumen photograph ca 1870 49 MP (Polona F.17804 AFF.III-42)",
+      "description_en": "Architectural albumen photograph (ca. 1870) by Kraków master photographer Ignacy Krieger (1820–1889) showing the historic ossuary facade at St. Barbara's Church in Kraków (Kostnica przy kościele św. Barbary). National Library of Poland (F.17804/AFF.III-42), 48.8 MP full-resolution scan.",
+      "categories": [
+        "Photographs by Ignacy Krieger",
+        "Church of St. Barbara in Kraków",
+        "1870s photographs"
+      ],
+      "date_override": "ca. 1870"
+    },
+    {
+      "seq": 25,
+      "stem": "Jozef Czechowicz - Former Bonifraters Church in Vilnius albumen photograph 1879-1882 (Polona F.27379 W)",
+      "description_en": "Historic 1879–1882 albumen photograph of the former Bonifraters Church (Church of the Holy Cross / Kościół po-bonifraterski) in Vilnius by Józef Czechowicz (1819–1888), published by Wydawnictwo Elizy Orzeszkowej i S-ki. National Library of Poland (F.27379/W), 4.3 MP scan.",
+      "categories": [
+        "Józef Czechowicz",
+        "Vilnius in the 1880s",
+        "1880s photographs"
+      ],
+      "date_override": "1879-1882"
+    },
+    {
+      "seq": 26,
+      "stem": "Ignacy Krieger - Gothic entrance porch of Saint Barbara Church in Krakow albumen photograph ca 1870 49 MP (Polona F.17821 AFF.III-42)",
+      "description_en": "Architectural albumen photograph (ca. 1870) by Kraków master photographer Ignacy Krieger (1820–1889) showing the Gothic entrance porch of St. Barbara's Church in Kraków (Wchód do kościoła św. Barbary). National Library of Poland (F.17821/AFF.III-42), 48.8 MP full-resolution scan.",
+      "categories": [
+        "Photographs by Ignacy Krieger",
+        "Church of St. Barbara in Kraków",
+        "1870s photographs"
+      ],
+      "date_override": "ca. 1870"
+    },
+    {
+      "seq": 27,
+      "stem": "Klosy illustrated weekly Vol. 33 No. 837 14 July 1881 front page Warsaw (Polona P.35004 A)",
+      "description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 33, No. 837, 14 July 1881), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 14.3 MP scan.",
+      "categories": [
+        "Kłosy (magazine)",
+        "1881 newspapers"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1881-07-14",
+      "author_override": "Published by Salomon Lewental (1839–1902), Warsaw 1881"
+    },
+    {
+      "seq": 28,
+      "stem": "Klosy illustrated weekly Vol. 45 No. 1154 11 August 1887 front page Warsaw (Polona P.35004 A)",
+      "description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 45, No. 1154, 11 August 1887), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.9 MP scan.",
+      "categories": [
+        "Kłosy (magazine)",
+        "1887 newspapers"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1887-08-11",
+      "author_override": "Published by Salomon Lewental (1839–1902), Warsaw 1887"
+    },
+    {
+      "seq": 29,
+      "stem": "Klosy illustrated weekly Vol. 1 No. 22 30 November 1865 front page Warsaw (Polona P.35004 A)",
+      "description_en": "Early first-year front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 1, No. 22, 30 November 1865), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.9 MP scan.",
+      "categories": [
+        "Kłosy (magazine)",
+        "1865 newspapers"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1865-11-30",
+      "author_override": "Published by Salomon Lewental (1839–1902), Warsaw 1865"
+    },
+    {
+      "seq": 30,
+      "stem": "Klosy illustrated weekly Vol. 9 No. 235 30 December 1869 front page Warsaw (Polona P.35004 A)",
+      "description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 9, No. 235, 30 December 1869), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 25.2 MP scan.",
+      "categories": [
+        "Kłosy (magazine)",
+        "1869 newspapers"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1869-12-30",
+      "author_override": "Published by Salomon Lewental (1839–1902), Warsaw 1869"
+    },
+    {
+      "seq": 31,
+      "stem": "Franz Liszt after Franz Schubert - Schuberts Marsche No. 2 Diabelli title page Vienna ca 1845 (Polona Mus.II.20.709 Cim.)",
+      "description_en": "Ca. 1845 Vienna title page of Franz Liszt's (1811–1886) piano transcription Schubert's Märsche No. 2 (dedicated to Henri Mortier de Fontaine), published by A. Diabelli & Co. National Library of Poland (Mus.II.20.709 Cim.), 21.4 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Franz Liszt",
+        "Franz Schubert",
+        "1840s music"
+      ],
+      "date_override": "ca. 1845"
+    },
+    {
+      "seq": 32,
+      "stem": "Theodor Dohler - Fantaisie brillante on Bellini Beatrice di Tenda Op. 38 Schott title page Mainz 1841 (Polona Mus.III.145.322)",
+      "description_en": "1841 Mainz title page of Theodor Döhler's (1814–1856) Fantaisie brillante sur Beatrice di Tenda de Bellini, Op. 38, published by Les fils de B. Schott. National Library of Poland (Mus.III.145.322), 20.4 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Theodor Döhler",
+        "1840s music"
+      ],
+      "date_override": "1841"
+    },
+    {
+      "seq": 34,
+      "stem": "Franz Liszt after Franz Schubert - La Serenade Gebethner and Wolff score page Warsaw ca 1880 (Polona Mus.III.151.735)",
+      "description_en": "Ca. 1880 Warsaw opening score page of Franz Liszt's (1811–1886) piano transcription of Franz Schubert's Ständchen (La Sérénade, Album du pianiste No. 48), published by Gebethner & Wolff. National Library of Poland (Mus.III.151.735), 19.3 MP scan.",
+      "categories": [
+        "Franz Liszt",
+        "Franz Schubert",
+        "Sheet music",
+        "1880s music"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 35,
+      "stem": "Franz Liszt after Franz Schubert - Soirees de Vienne Valses-Caprices Spina illustrated title page Vienna 1876-1879 (Polona Mus.III.96.898)",
+      "description_en": "Illustrated decorative title page (1876–1879) of Franz Liszt's (1811–1886) Soirées de Vienne: Valses-caprices d'après F. Schubert, published in Vienna by C. A. Spina and in Hamburg by August Cranz. National Library of Poland (Mus.III.96.898), 11.9 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Franz Liszt",
+        "Franz Schubert",
+        "1870s music"
+      ],
+      "date_override": "1876-1879"
+    },
+    {
+      "seq": 37,
+      "stem": "Moritz Dietrich - Bouquet-quadrille on Verdi La Traviata and Sicilian Vespers Friedlein title page Warsaw ca 1857 (Polona BJ Muz. 14351 III)",
+      "description_en": "Ca. 1857 Warsaw ornamental title page of Moritz Dietrich's (1816–1887) Bouquet-quadrille on Giuseppe Verdi's La Traviata and Les Vêpres siciliennes, published by Rudolf Friedlein. Jagiellonian Library (BJ Muz. 14351 III), 14.5 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Giuseppe Verdi",
+        "1850s music",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "ca. 1857"
+    }
+  ]
+}
