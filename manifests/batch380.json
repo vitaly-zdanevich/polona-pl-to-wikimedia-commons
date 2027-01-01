@@ -1,0 +1,137 @@
+{
+  "batch": 380,
+  "summary": "Polona Batch 380 (63 MP 1666 Gdansk Johannes Hevelius Descriptio Cometae Anno 1665 astronomical title page, 107 MP 1836 Weimar Carl Ferdinand Weiland England & 85 MP 1750s Rigobert Bonne Cercle d Autriche maps, 1617 Jacques Callot Les deux Turcs etching, 21 MP 1863 Teodor Szajnok Lviv portrait of Stefania Gnoinska daughter, 1823 Leipzig Ignaz Moscheles Polonoise, 1838-1845 Sigismond Thalberg Andante Op. 32 / Airs russes Op. 17 / blue filigree Theme original Op. 45, 1870 Peters Louis Spohr Jessonda & 1868-1873 Warsaw Emanuel Kania on Moniuszko Haunted Manor)",
+  "creator_death_years": {
+    "Heweliusz, Jan (1611-1687)": 1687,
+    "Weiland, Carl Ferdinand (1782-1847) Autor": 1847,
+    "Bonne, Rigobert (1727-1795)": 1795,
+    "Callot, Jacques (1592-1635)": 1635,
+    "Szajnok, Teodor (1833-1894)": 1894,
+    "Moscheles, Ignaz (1794-1870)": 1870,
+    "Thalberg, Sigismond (1812-1871)": 1871,
+    "Spohr, Louis (1784-1859)": 1859,
+    "Kania, Emanuel (1827-1887). Kompozytor": 1887
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Johannes Hevelius - Descriptio Cometae Anno 1665 astronomical title page Gdansk 1666 63 MP (Polona BJ St. Dr. 224971 IV)",
+      "description_en": "1666 Gdańsk monumental Baroque astronomical title page with engraved vignette of the Great Comet of 1665 over Gdańsk on astronomer Johannes Hevelius's (1611–1687) Descriptio Cometae Anno Aerae Christ. MDCLXV Exorti, illustrated by Adolf Boy (1612–ca. 1682) and printed by Szymon Reiniger. Jagiellonian Library (BJ St. Dr. 224971 IV), 63.2 MP full-resolution scan.",
+      "categories": [
+        "1666 books",
+        "Latin-language books",
+        "Johannes Hevelius",
+        "Comets",
+        "Title pages",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1666"
+    },
+    {
+      "seq": 6,
+      "stem": "Carl Ferdinand Weiland - England hand-colored copperplate map Weimar Geographisches Institut 1836 107 MP (Polona 12 VIII)",
+      "description_en": "1836 Weimar hand-colored copperplate map of England and Wales (England), compiled by Carl Ferdinand Weiland (1782–1847) and published by the Geographisches Institut. Wojewódzka Biblioteka Publiczna w Lublinie (12/VIII), 106.9 MP full-resolution scan.",
+      "categories": [
+        "1836 maps",
+        "Old maps of England",
+        "Carl Ferdinand Weiland",
+        "German-language maps"
+      ],
+      "date_override": "1836"
+    },
+    {
+      "seq": 7,
+      "stem": "Rigobert Bonne and Pietro Scattaglia - Cercle d Autriche copperplate map 1750s 85 MP (Polona ZZK 22 792)",
+      "description_en": "1750s copperplate map of the Austrian Circle of the Holy Roman Empire (Cercle d'Autriche) by French Royal Hydrographer Rigobert Bonne (1727–1795), engraved by Pietro Scattaglia. National Library of Poland (ZZK 22 792), 84.5 MP full-resolution scan.",
+      "categories": [
+        "Old maps of Austria",
+        "Rigobert Bonne",
+        "French-language maps"
+      ],
+      "date_override": "1750s"
+    },
+    {
+      "seq": 12,
+      "stem": "Jacques Callot - Les deux Turcs coiffes d un turban Baroque etching 1617 (Polona G.53563 I)",
+      "description_en": "1617 Baroque copperplate etching from the Capricci series depicting two turbaned Ottoman figures (Les deux Turcs coiffés d'un turban avec une aigrette) by Lorraine master Jacques Callot (1592–1635). National Library of Poland (G.53563/I), 8.9 MP scan.",
+      "categories": [
+        "Etchings by Jacques Callot",
+        "1617 prints"
+      ],
+      "date_override": "1617"
+    },
+    {
+      "seq": 19,
+      "stem": "Teodor Szajnok - Portrait of the Daughter of Stefania Gnoinska albumen print Lviv 1863 21 MP (Polona F.87710 AFF.I-77)",
+      "description_en": "1863 Lviv albumen studio full-length portrait of the daughter of Stefania Gnoińska, photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.87710/AFF.I-77), 20.6 MP scan.",
+      "categories": [
+        "1863 photographs"
+      ],
+      "date_override": "1863"
+    },
+    {
+      "seq": 22,
+      "stem": "Ignaz Moscheles - Polonoise pour le pianoforte title page Leipzig Hofmeister ca 1823 (Polona Mus.III.127.989 Cim.)",
+      "description_en": "Ca. 1823 Leipzig engraved title page of Bohemian pianist and composer Ignaz Moscheles's (1794–1870) Polonoise pour le pianoforte, published by F. Hofmeister. National Library of Poland (Mus.III.127.989 Cim.), 13.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Ignaz Moscheles",
+        "1820s music"
+      ],
+      "date_override": "ca. 1823"
+    },
+    {
+      "seq": 23,
+      "stem": "Sigismond Thalberg - 2 Airs russes varies Op. 17 title page Vienna Haslinger 1842-1843 (Polona Mus.III.83.608)",
+      "description_en": "1842–1843 Vienna engraved title page of Sigismond Thalberg's (1812–1871) 2 Airs russes variés pour le piano Op. 17, published by Veuve Haslinger & Fils. National Library of Poland (Mus.III.83.608), 22.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "1840s music"
+      ],
+      "date_override": "1842-1843"
+    },
+    {
+      "seq": 25,
+      "stem": "Louis Spohr - Jessonda Oper in 3 Akten ornamental title page Leipzig C. F. Peters 1870 (Polona Mus.II.21.672)",
+      "description_en": "1870 Leipzig ornamental architectural lithographed title page of German Romantic composer Louis Spohr's (1784–1859) opera Jessonda (Oper in 3 Akten), published by C. F. Peters. National Library of Poland (Mus.II.21.672), 13.8 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Louis Spohr",
+        "1870s music"
+      ],
+      "date_override": "1870"
+    },
+    {
+      "seq": 26,
+      "stem": "Sigismond Thalberg - Andante pour le pianoforte Op. 32 title page Leipzig Breitkopf und Hartel 1838-1839 (Polona Mus.III.153.819)",
+      "description_en": "1838–1839 Leipzig engraved title page of Sigismond Thalberg's (1812–1871) Andante pour le pianoforte Op. 32, published by Breitkopf & Härtel. National Library of Poland (Mus.III.153.819), 32.5 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "1830s music"
+      ],
+      "date_override": "1838-1839"
+    },
+    {
+      "seq": 27,
+      "stem": "Emanuel Kania after Stanislaw Moniuszko - Illustrations sur Le Chateau Mysterieux Op. 35 title page Warsaw 1868-1873 (Polona Mus.III.72.457)",
+      "description_en": "1868–1873 Warsaw baroque-cartouche lithographed title page of Emanuel Kania's (1827–1887) Illustrations sur l'opéra Le Château Mystérieux (Straszny Dwór / The Haunted Manor) de St. Moniuszko Op. 35, published by Gebethner & Wolff. National Library of Poland (Mus.III.72.457), 11.4 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Emanuel Kania",
+        "Stanisław Moniuszko",
+        "1870s music"
+      ],
+      "date_override": "1868-1873"
+    },
+    {
+      "seq": 28,
+      "stem": "Sigismond Thalberg - Theme original et etude Op. 45 blue filigree title page Vienna Mechetti ca 1845 (Polona Mus.III.106.727)",
+      "description_en": "Ca. 1845 Vienna blue-filigree lithographed title page bearing a printed composer signature on Sigismond Thalberg's (1812–1871) Thème original et étude pour le piano Op. 45, published by Pietro Mechetti (1777–1850). National Library of Poland (Mus.III.106.727), 21.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "1840s music"
+      ],
+      "date_override": "ca. 1845"
+    }
+  ]
+}
