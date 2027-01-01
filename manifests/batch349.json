@@ -1,0 +1,309 @@
+{
+	"batch": 349,
+	"description": "Polona Batch 349 (1487 Strasbourg Johann Herolt incunabulum, 59 MP 1573 Venice Cardinal Stanislaw Hozjusz Opera omnia Czartoryski Library & 1675 Cologne St. Ephrem Opera omnia, 1794 Wilkinson Silesia & ca 1850 Breslau Urban Kern Hungary and Galicia maps, three 44-123 MP Aleksander Orlowski works incl. 1794 Kosciuszko Uprising insurgents drawing, 123 MP 1819 Persian Shah wife & 103 MP 1830 Cossack, 1622 Wolfgang Kilian Empress Eleonora Gonzaga, four 1827-1836 Fryderyk Dietrich Warsaw views & Jan Kochanowski, ca 1860 Karol Beyer Alojzy Zolkowski 2.9x upgrade, four 1868-1887 Klosy front pages, 1840 Leipzig Franz Liszt Rondeau fantastique dedicated to George Sand / 1855 Milan Ricordi illustrated Verdi Rigoletto / 1849-1851 Warsaw Verdi Macbeth & Ernani / Jozef Wieniawski scores)",
+	"creator_death_years": {
+		"Hozjusz, Stanisław (1504-1579)": 1579,
+		"Efrem Syryjczyk (święty ; ok. 306-373)": 373,
+		"Herolt, Johann (1380?-1468) Autor": 1468,
+		"Kilian, Wolfgang (1581-1662). Ryt": 1662,
+		"Orłowski, Aleksander (1777-1832)": 1832,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Beyer, Ferdinand (1803-1863)": 1863,
+		"Verdi, Giuseppe (1813-1901)": 1901
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Cardinal Stanislaw Hozjusz - Opera omnia Renaissance title page Venice Domenico Nicolini 1573 59 MP (Polona 1219 III Cim)",
+			"description_en": "1573 Venetian Renaissance title page with woodcut printer's device of Polish Counter-Reformation Cardinal and Prince-Bishop of Warmia Stanisław Hozjusz's (Stanislaus Hosius, 1504–1579) Opera omnia, printed by Domenico Nicolini da Sabbio. Princes Czartoryski Library in Kraków (1219 III Cim), 59.1 MP full-resolution scan.",
+			"categories": [
+				"1573 books",
+				"Latin-language books",
+				"Stanisław Hozjusz",
+				"Title pages",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1573"
+		},
+		{
+			"seq": 3,
+			"stem": "Saint Ephrem the Syrian - Opera omnia Baroque engraved title page Cologne 1675 (Polona SD XVI.F.3119 adl.)",
+			"description_en": "1675 Cologne red-and-black Baroque title page with copperplate devotional vignette of Saint Ephrem the Syrian's (ca. 306–373) Opera omnia (Latin translation by Gerardus Vossius), published by Johann Wilhelm Friessem. National Library of Poland (SD XVI.F.3119 adl.), 22.7 MP scan.",
+			"categories": [
+				"1675 books",
+				"Latin-language books",
+				"Ephrem the Syrian",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Herolt - Sermones Discipuli incunabulum title page Strasbourg 1487 (Polona SD Inc.F.1372)",
+			"description_en": "1487 Strasbourg incunabulum title leaf with contemporary monastic ownership inscriptions of Dominican preacher Johann Herolt's (ca. 1380–1468) Sermones Discipuli de tempore et de sanctis. National Library of Poland (SD Inc.F.1372), 15.9 MP scan.",
+			"categories": [
+				"1487 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1487"
+		},
+		{
+			"seq": 6,
+			"stem": "Robert Wilkinson and Thomas Conder - A map of the Dutchy of Silesia London 1794 57 MP (Polona ZZK 34 624)",
+			"description_en": "1794 London hand-colored copperplate map of the Duchy of Silesia (A map of The Dutchy of Silesia drawn from the Best Authorities), engraved by Thomas Conder and published by Robert Wilkinson (d. ca. 1825). National Library of Poland (ZZK 34 624), 56.9 MP full-resolution scan.",
+			"categories": [
+				"1794 maps",
+				"Old maps of Silesia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1794",
+			"author_override": "Engraved by Thomas Conder, published by Robert Wilkinson (d. ca. 1825), London 1794"
+		},
+		{
+			"seq": 10,
+			"stem": "Johann Urban Kern - Ungarn Galizien Slavonien Kroatien Siebenburgen Moldau Wallachey map Breslau ca 1850 53 MP (Polona ZZK 2 656)",
+			"description_en": "Ca. 1850 Breslau lithographed regional map of Hungary, Galicia, Slavonia, Croatia, Transylvania, Moldavia, and Wallachia, published by Johann Urban Kern (1811–1868). National Library of Poland (ZZK 2 656), 52.7 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Hungary",
+				"Old maps of Galicia (Central Europe)",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "Published by Johann Urban Kern (1811–1868), Breslau ca. 1850"
+		},
+		{
+			"seq": 14,
+			"stem": "Wolfgang Kilian - Portrait of Holy Roman Empress Eleonora Gonzaga engraving Augsburg 1622 (Polona BJ Graf. I. 21357)",
+			"description_en": "1622 Augsburg Baroque copperplate portrait of Holy Roman Empress Eleonora Gonzaga (1598–1655), consort of Emperor Ferdinand II, engraved by Wolfgang Kilian (1581–1662). Jagiellonian Library (BJ Graf. I. 21357), 27.4 MP scan.",
+			"categories": [
+				"Wolfgang Kilian",
+				"Eleonora Gonzaga, Holy Roman Empress (1598-1655)",
+				"1622 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1622"
+		},
+		{
+			"seq": 15,
+			"stem": "Aleksander Orlowski - Sketches of 1794 Kosciuszko Uprising insurgents cavalrymen drawing 1794 44 MP (Polona R.4319 WAF.11)",
+			"description_en": "1794 eyewitness pencil-and-ink sketches of six Polish cavalrymen and insurgents during the Kościuszko Uprising (Szkice powstańców z czasów insurekcji), drawn by Polish-Russian Romantic master Aleksander Orłowski (1777–1832). National Library of Poland (R.4319/WAF.11), 44.3 MP full-resolution scan.",
+			"categories": [
+				"Aleksander Orłowski",
+				"1794 drawings"
+			],
+			"date_override": "1794"
+		},
+		{
+			"seq": 16,
+			"stem": "Aleksander Orlowski - Mounted Cossack with lance slung behind his back lithograph 1830 103 MP (Polona BJ Graf. I. 21451)",
+			"description_en": "Monumental 1830 Romantic lithograph depicting a mounted Cossack horseman with his lance slung behind his back (Kozak na koniu z piką przytroczoną za plecami), by Aleksander Orłowski (1777–1832). Jagiellonian Library (BJ Graf. I. 21451), 102.6 MP full-resolution scan.",
+			"categories": [
+				"Aleksander Orłowski",
+				"1830 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 17,
+			"stem": "Aleksander Orlowski - Persian Shah wife on horseback guided by a rider lithograph 1819 123 MP (Polona BJ Graf. I. 21452)",
+			"description_en": "Monumental 1819 Orientalist Romantic lithograph depicting a veiled Persian lady riding on horseback across a mountain pass escorted by a horseman (Żona szacha perskiego w czarczafie jadąca konno), by Aleksander Orłowski (1777–1832). Jagiellonian Library (BJ Graf. I. 21452), 123.4 MP full-resolution scan.",
+			"categories": [
+				"Aleksander Orłowski",
+				"1819 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 18,
+			"stem": "Fryderyk Krzysztof Dietrich - Evangelical Cemetery in Warsaw Cmentarz ewangelicki aquatint 1835 (Polona G.33967)",
+			"description_en": "1835 Warsaw architectural aquatint depicting the Neoclassical Halpert Chapel in the Evangelical-Augsburg Cemetery in Warsaw (Cmentarz ewangelicki w Warszawie), by Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.33967), 5.1 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Warsaw in art",
+				"1835 prints"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 19,
+			"stem": "Fryderyk Krzysztof Dietrich - View of Krasinski Square in Warsaw aquatint 1827-1828 (Polona G.33972)",
+			"description_en": "1827–1828 Warsaw urban architectural aquatint depicting Krasiński Square and Palace (Widok placu Krasińskich w Warszawie / Vue du place dit Krasinski à Varsovie), by Fryderyk Krzysztof Dietrich (1779–1847), published by Antoni Dal Trozzo. National Library of Poland (G.33972), 4.0 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Krasiński Square in Warsaw",
+				"1828 prints"
+			],
+			"date_override": "1827-1828"
+		},
+		{
+			"seq": 20,
+			"stem": "Fryderyk Krzysztof Dietrich - Portrait of Renaissance poet Jan Kochanowski print 1836 (Polona G.24960)",
+			"description_en": "1836 portrait engraving of Polish Renaissance poet Jan Kochanowski (1530–1584) by Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.24960), 3.3 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Jan Kochanowski",
+				"1836 prints"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Krzysztof Dietrich - View of the Palace of the Government Commission for Internal Affairs Warsaw 1827-1828 (Polona G.33974)",
+			"description_en": "1827–1828 Warsaw architectural aquatint depicting the Mostowski Palace, seat of the Government Commission for Internal Affairs and Police (Widok pałacu Kommisyi Rządowéy Spraw Wewnętrznych i Policyi w Warszawie), by Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.33974), 3.9 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Mostowski Palace",
+				"1828 prints"
+			],
+			"date_override": "1827-1828"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Portrait of actor Alojzy Zolkowski carte-de-visite photograph Warsaw ca 1860 (Polona F.2439 W)",
+			"description_en": "Ca. 1860 Warsaw studio carte-de-visite albumen portrait of Polish comic actor Alojzy Gonzaga Jazon Żółkowski (1814–1889), photographed by Karol Beyer (1818–1877). National Library of Poland (F.2439/W), 4.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Alojzy Gonzaga Jazon Żółkowski",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1860",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy illustrated weekly Vol. 6 No. 133 16 January 1868 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 6, No. 133, 16 January 1868), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.4 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-01-16",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1868)"
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy illustrated weekly Vol. 16 No. 411 15 May 1873 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 16, No. 411, 15 May 1873), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.3 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1873 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1873-05-15",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1873)"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy illustrated weekly Vol. 44 No. 1132 10 March 1887 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 44, No. 1132, 10 March 1887), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.3 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1887 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1887-03-10",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1887)"
+		},
+		{
+			"seq": 32,
+			"stem": "Klosy illustrated weekly Vol. 10 No. 253 5 May 1870 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 10, No. 253, 5 May 1870), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.8 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1870 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1870-05-05",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1870)"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Wieniawski - Fantaisie et Fugue Op. 25 dedicated to Joachim Raff Kistner title page Leipzig 1874-1879 (Polona Mus.III.72.605)",
+			"description_en": "1874–1879 Leipzig title page of Józef Wieniawski's (1837–1912) Fantaisie et Fugue pour piano, Op. 25 (dedicated to Joachim Raff), published by Fr. Kistner. National Library of Poland (Mus.III.72.605), 13.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1870s music"
+			],
+			"date_override": "1874-1879"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt - Rondeau fantastique El Contrabandista dedicated to George Sand Hofmeister title page Leipzig ca 1840 (Polona Mus.III.104.233)",
+			"description_en": "Ca. 1840 Leipzig rose-tinted ornamental title page of Franz Liszt's (1811–1886) Rondeau fantastique sur un thème espagnol (El Contrabandista, S. 252) dedicated to writer George Sand, published by Friedrich Hofmeister. National Library of Poland (Mus.III.104.233), 29.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Wieniawski - Polonaise en Ut C major Op. 13 Andre score page Offenbach 1856 (Polona Mus.III.110.114 Cim.)",
+			"description_en": "1856 Offenbach am Main engraved opening score page of Józef Wieniawski's (1837–1912) Polonaise in C major for piano, Op. 13, published by Johann André. National Library of Poland (Mus.III.110.114 Cim.), 21.2 MP scan.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"1850s music"
+			],
+			"date_override": "1856"
+		},
+		{
+			"seq": 36,
+			"stem": "Ferdinand Beyer after Vincenzo Bellini - Repertoire des jeunes pianistes La Sonnambula green title page Warsaw ca 1865 (Polona Mus.III.104.536 Cim.)",
+			"description_en": "Ca. 1865 Warsaw green-printed decorative Gothic title page of Ferdinand Beyer's (1803–1863) Répertoire des jeunes pianistes on Vincenzo Bellini's La Sonnambula, published by Lithographie J. Müller. National Library of Poland (Mus.III.104.536 Cim.), 19.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 37,
+			"stem": "Giuseppe Verdi - Rigoletto Ricordi illustrated lithograph vocal score title page Milan ca 1855 (Polona Mus.II.17.786)",
+			"description_en": "Ca. 1855 Milan illustrated lithographed stage-scene title page of Giuseppe Verdi's (1813–1901) opera Rigoletto (libretto by Francesco Maria Piave, arranged by Luigi Truzzi), published by Giovanni Ricordi. National Library of Poland (Mus.II.17.786), 22.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giuseppe Verdi",
+				"1850s music"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 38,
+			"stem": "Giuseppe Verdi - Macbeth No. 2 Sleepwalking Scene Sennewald title page Warsaw 1849 (Polona Mus.III.112.570 Cim.)",
+			"description_en": "1849 Warsaw early Polish-edition engraved score title page of No. 2 Gran scena del sonnambulismo from Giuseppe Verdi's (1813–1901) opera Macbeth, published by Gustaw Sennewald. National Library of Poland (Mus.III.112.570 Cim.), 13.2 MP scan.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Sheet music",
+				"1840s music"
+			],
+			"date_override": "1849"
+		},
+		{
+			"seq": 39,
+			"stem": "Giuseppe Verdi - Ernani No. 3 Scena ed Aria Sennewald score title page Warsaw 1851 (Polona Mus.III.112.571 Cim.)",
+			"description_en": "1851 Warsaw engraved score title page of No. 3 Scena ed Aria Lo vedremo veglio audace from Giuseppe Verdi's (1813–1901) opera Ernani, published by Gustaw Sennewald. National Library of Poland (Mus.III.112.571 Cim.), 13.1 MP scan.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Sheet music",
+				"1850s music"
+			],
+			"date_override": "1851"
+		}
+	]
+}
