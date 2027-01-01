@@ -1,0 +1,346 @@
+{
+	"batch": 360,
+	"summary": "Polona Batch 360 (1497 Venice Virgil Opera incunabulum, 1616 Oppenheim Michael Maier De Circulo Physico alchemical diagram, 1652 Lublin Augustyn Dobrowolski engraved title page & 1664 Torun disputation, six 20-115 MP maps incl. 115 MP 1880 Vienna Military Geographical Institute Krakau, 84 MP Reymann/Fils Krakau, 58 MP 1879 Kozenn Galicya, 1719 Manesson-Mallet Cracovie & two 1885 Mitau Julius Doring archaeological maps, eight 8-32 MP Daniel Chodowiecki etchings, four 15-30 MP Karoli & Pusch Warsaw studio portraits incl. operetta star Adolfina Zimajer, 1835 Rossini Les Soirees Musicales / 1844 Donizetti / 1832 Kurpinski / Handel / Gounod Faust scores)",
+	"creator_death_years": {
+		"Maier, Michael (1568-1622)": 1622,
+		"Dobrowolski, Augustyn (-1665)": 1665,
+		"Wergiliusz (70-19 p.n.e.) Autor": 1498,
+		"Kozenn, Blasius (1821-1871). Autor": 1871,
+		"Fils, August Wilhelm von (1799-1878) Autor Rysunki": 1878,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Gounod, Charles François (1818-1893)": 1893,
+		"Händel, Georg Friedrich (1685-1759)": 1759,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893,
+		"Rossini, Gioacchino (1792-1868) Kompozytor": 1868,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Donizetti, Gaetano (1797-1848). Kompozytor": 1848
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Michael Maier - De Circulo Physico Quadrato Hoc est Auro alchemical diagram title page Oppenheim 1616 (Polona BJ Bien. K. III. 21 b)",
+			"description_en": "1616 Oppenheim alchemical treatise title page featuring the geometric circle-in-square diagram of gold (De Circulo Physico, Quadrato: Hoc est, Auro) by Rosicrucian physician Michael Maier (1568–1622), published by Lukas Jennis. Jagiellonian Library (BJ Bien. K. III. 21 (b)), 24.3 MP scan.",
+			"categories": [
+				"1616 books",
+				"Latin-language books",
+				"Michael Maier",
+				"Alchemy",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1616"
+		},
+		{
+			"seq": 3,
+			"stem": "Augustyn Dobrowolski - Paradisus Eucharisticus Baroque engraved title page Lublin 1652 (Polona 8854 I)",
+			"description_en": "1652 Lublin Baroque allegorical copperplate title page of Cistercian theologian Augustyn Dobrowolski's (d. 1665) Paradisus Eucharisticus in Paradiso Mariano, published by Georg Förster. Franciscan Order Library (8854 I), 4.7 MP scan.",
+			"categories": [
+				"1652 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 4,
+			"stem": "Virgil - Opera cum commentis Servii incunabulum title leaf Venice Simon Bevilaqua 1497 (Polona SD Inc.F.1147)",
+			"description_en": "20 February 1497 Venetian Renaissance incunabulum title leaf of Roman poet Virgil's (70–19 BC) Opera with commentaries of Servius, Cristoforo Landino (1425–1498), Antonio Mancinelli, Aelius Donatus, and Domizio Calderini, printed by Simon Bevilaqua. National Library of Poland (SD Inc.F.1147), 16.0 MP scan.",
+			"categories": [
+				"1497 books",
+				"Latin-language books",
+				"Virgil",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1497-02-20",
+			"author_override": "Publius Vergilius Maro (70–19 BC), commentaries by Servius, Cristoforo Landino (1425–1498), and others, printed by Simon Bevilaqua (Venice, 20 February 1497)"
+		},
+		{
+			"seq": 5,
+			"stem": "Christian Bojo and Johann Neunachbar - Disputatio theologica title page Torun 1664 (Polona SD XVII.3.16796)",
+			"description_en": "May 1664 Toruń Academic Gymnasium theological disputation title page (Disputatio theologica de gloriosa Christi resurrectione) by Christian Bojo under praeses Johann Neunachbar (1624–1680), printed by Michał Karnall. National Library of Poland (SD XVII.3.16796), 8.1 MP scan.",
+			"categories": [
+				"1664 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1664-05",
+			"author_override": "Christian Bojo under praeses Johann Neunachbar (1624–1680), printed by Michał Karnall (Toruń, 1664)"
+		},
+		{
+			"seq": 7,
+			"stem": "Blasius Kozenn - Galicya z wielkim ksiestwem krakowskiem i Bukowina map Vienna Holzel 1879 58 MP (Polona ZZK 6 423)",
+			"description_en": "1879 Vienna Polish-language physical-political map of Galicia, the Grand Duchy of Kraków, and Bukovina (Galicya z wielkim księstwem krakowskiém i Bukowiną), compiled by Slovenian-Austrian cartographer Blasius Kozenn (1821–1871) and published by Eduard Hölzel (1817–1885). National Library of Poland (ZZK 6 423), 58.4 MP full-resolution scan.",
+			"categories": [
+				"1879 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Polish-language maps"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 9,
+			"stem": "Imperial-Royal Military Geographical Institute - Umgebungs-Karte von Krakau 1 to 75000 map Vienna 1880 115 MP (Polona ZZK 1 249)",
+			"description_en": "Monumental 1880 Viennese military topographical map of Kraków and its environs at scale 1:75,000 (Umgebungs-Karte von Krakau), compiled by the k.k. Militär-Geographisches Institut. National Library of Poland (ZZK 1 249), 114.8 MP full-resolution scan.",
+			"categories": [
+				"1880 maps",
+				"Old maps of Kraków",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1880",
+			"author_override": "k.k. Militär-Geographisches Institut (Vienna, 1880)"
+		},
+		{
+			"seq": 10,
+			"stem": "Julius Doring - Lage von Apulia auf der Hohe von Polnisch-Grosen archaeological map Mitau 1885 (Polona ZZK 3 411)",
+			"description_en": "1885 Mitau (Jelgava) archaeological site location map showing the ancient Curonian hillfort site of Apulia near Polnisch-Grösen (Lage von Apulia auf der Höhe von Polnisch-Grösen), based on field surveys by Julius Döring (1818–1898). National Library of Poland (ZZK 3 411), 20.1 MP scan.",
+			"categories": [
+				"1885 maps",
+				"Old maps of Latvia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1885",
+			"author_override": "Julius Döring (1818–1898), Mitau 1885"
+		},
+		{
+			"seq": 12,
+			"stem": "Allain Manesson-Mallet - Cracovie Baroque panoramic view of Krakow Frankfurt 1719 (Polona ZZK 22 666)",
+			"description_en": "1719 Frankfurt am Main German-edition Baroque copperplate view of Kraków and Wawel Hill (Cracovie / Die Stadt Crakau), after French cartographer Allain Manesson-Mallet (1630–1706), published by Johann Adam Jung (1675–1737). National Library of Poland (ZZK 22 666), 22.8 MP scan.",
+			"categories": [
+				"1719 maps",
+				"Kraków in art",
+				"Alain Manesson-Mallet"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1719",
+			"author_override": "After Allain Manesson-Mallet (1630–1706), published by Johann Adam Jung (Frankfurt am Main, 1719)"
+		},
+		{
+			"seq": 13,
+			"stem": "August Wilhelm von Fils and Gottlob Daniel Reymann - Krakau topographical sheet Glogau Flemming 1859-1868 84 MP (Polona ZZK S-30 818 A)",
+			"description_en": "1859–1868 Glogau (Głogów) detailed topographical map sheet of Kraków and borderlands (Krakau) from Reymann's Topographische Special-Karte von Deutschland, drawn by August Wilhelm von Fils (1799–1878), engraved by Heinrich Brose (1805–1868), and published by Carl Flemming. National Library of Poland (ZZK S-30 818 A), 84.0 MP full-resolution scan.",
+			"categories": [
+				"1860s maps",
+				"Old maps of Kraków",
+				"German-language maps"
+			],
+			"date_override": "1859-1868"
+		},
+		{
+			"seq": 14,
+			"stem": "Courland Provincial Museum - Grosen und Umgebung archaeological region map Mitau 1885 (Polona ZZK 3 410)",
+			"description_en": "1885 Mitau (Jelgava) archaeological region map of Grösen and the Varduva/Venta borderland (Grösen und Umgebung), published for the Courland Provincial Museum and Courland Society for Literature and Art by J. F. Steffenhagen. National Library of Poland (ZZK 3 410), 20.4 MP scan.",
+			"categories": [
+				"1885 maps",
+				"Old maps of Latvia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1885",
+			"author_override": "Courland Provincial Museum / Courland Society for Literature and Art (Mitau, 1885)"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration to Johann Timotheus Hermes Sophiens Reise bedroom scene etching 1776 (Polona G.13310 II)",
+			"description_en": "1776 book-illustration copperplate etching for Johann Timotheus Hermes's popular German novel Sophiens Reise von Memel nach Sachsen, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13310/II), 10.1 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1776 prints"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Naturliche und affectirte Handlungen des Lebens Reitbahn Plate 11 etching 1779 (Polona G.1462 Sz.)",
+			"description_en": "1779 Berlin satirical copperplate etching Reitbahn / Manège (Plate 11 from Natürliche und affectirte Handlungen des Lebens contrasting natural and affected equestrian horsemanship), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1462/Sz.), 16.4 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Habillements Berlinois four fashion figures etching 1780 (Polona G.1307 Sz.)",
+			"description_en": "1780 Berlin satirical fashion copperplate etching Habillements Berlinois (Plate 3 depicting four 18th-century Berlin dress styles), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1307/Sz.), 10.0 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1780 prints"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Sophiens Reise von Memel nach Sachsen seated couple etching 1776 (Polona G.1444 Sz.)",
+			"description_en": "1776 book-illustration copperplate etching for Johann Timotheus Hermes's Sophiens Reise von Memel nach Sachsen (Vol. II), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1444/Sz.), 8.3 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1776 prints"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration to Johann August Eberhard Amyntor etching 1782 (Polona G.1382 Sz.)",
+			"description_en": "1782 narrative copperplate etching for Johann August Eberhard's epistolary novel Amyntor: eine Geschichte in Briefen, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1382/Sz.), 18.8 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1782 prints"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Friedrich Nicolai Sebaldus Nothanker stairway scene etching 1773 (Polona G.1410 Sz.)",
+			"description_en": "1773 Berlin book-illustration etching for Friedrich Nicolai's Leben und die Meinungen des Herrn Magister Sebaldus Nothanker, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1410/Sz.), 23.1 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1773 prints"
+			],
+			"date_override": "1773"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Illustration to Kotzebue Die Indianer in England Plate 5 etching 1790 (Polona G.1001 Sz)",
+			"description_en": "1790 theatrical copperplate etching illustrating August von Kotzebue's play Die Indianer in England (Act I, Scene 14), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1001/Sz), 30.7 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Illustration to Kotzebue Die Indianer in England Plate 6 etching 1790 (Polona G.1005 Sz)",
+			"description_en": "1790 theatrical copperplate etching illustrating August von Kotzebue's play Die Indianer in England (Act II, Scene 7), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1005/Sz), 31.5 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 23,
+			"stem": "Karoli and Pusch - Portrait of a young woman of the Swiacki family from Bielica photograph Warsaw ca 1885 (Polona F.33939 W)",
+			"description_en": "Ca. 1885 Warsaw studio albumen portrait of a young woman of the Świacki family from Bielica, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.33939/W), 27.7 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 24,
+			"stem": "Karoli and Pusch - Portrait of operetta singer Adolfina Zimajer photograph Warsaw ca 1880 (Polona F.2134 W)",
+			"description_en": "Ca. 1880 Warsaw theatrical studio albumen portrait of Polish operetta singer and actress Adolfina Zimajer (1852–1939), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 1, Warsaw). National Library of Poland (F.2134/W), 14.6 MP scan.",
+			"categories": [
+				"Adolfina Zimajer",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 25,
+			"stem": "Karoli and Pusch - Portrait of Emilia Helena Mozdzenska photograph Warsaw ca 1880 (Polona F.96135 G)",
+			"description_en": "Ca. 1880 Warsaw studio cabinet albumen portrait of Emilia Helena Możdżeńska (née Wojciechowska), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 6, Warsaw). National Library of Poland (F.96135/G), 29.5 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 27,
+			"stem": "Karoli and Pusch - Portrait of S. Paprocka photograph Warsaw ca 1880 (Polona F.96532 W)",
+			"description_en": "Ca. 1880 Warsaw studio cabinet albumen portrait of S. Paprocka leaning on a carved balustrade, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.96532/W), 22.7 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 30,
+			"stem": "Charles Gounod - Faust No. 1 Spiew Siebla Sennewald ornamental title page Warsaw ca 1880 (Polona BJ Muz. 9236 III 1)",
+			"description_en": "Ca. 1880 Warsaw ornamental title page of Charles Gounod's (1818–1893) opera Faust (No. 1 Śpiew Siebla, Polish lyrics by Leopold Matuszyński, 1820–1893), published by Gustaw Sennewald. Jagiellonian Library (BJ Muz. 9236 III 1), 14.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1880s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "George Frideric Handel - Modlitwa za kraj Polish text by Tomasz August Olizarowski score Paris ca 1860 (Polona BJ Muz. 24759 II)",
+			"description_en": "Ca. 1860 Paris Polish-emigré patriotic choral hymn score Modlitwa za kraj (music by George Frideric Handel, 1685–1759, Polish lyrics by Tomasz August Olizarowski, 1811–1879). Jagiellonian Library (BJ Muz. 24759 II), 6.1 MP scan.",
+			"categories": [
+				"Georg Friedrich Händel",
+				"Sheet music",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Charles Gounod - Faust Margerita Album spiewow salonowych Hoesick title page Warsaw 1870 (Polona Mus.III.94.655)",
+			"description_en": "1870 Warsaw decorative title page of Album śpiewów salonowych Jana Chęcińskiego (containing Charles Gounod's Faust aria Margerita), published by Ferdynand Wilhelm Hoesick. National Library of Poland (Mus.III.94.655), 11.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1870s music"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Gioachino Rossini - Les Soirees Musicales Schott thematic title page Mainz pre-1835 (Polona Mus.III.97.240)",
+			"description_en": "Pre-1835 Mainz thematic catalogue title page of Gioachino Rossini's (1792–1868) Les Soirées Musicales (eight ariettes and four duos, Italian text by Carlo Pepoli, 1796–1881), published by Les fils de B. Schott. National Library of Poland (Mus.III.97.240), 25.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gioachino Rossini",
+				"1830s music"
+			],
+			"date_override": "pre-1835"
+		},
+		{
+			"seq": 34,
+			"stem": "Karol Kurpinski - Spiewka Karmelka engraved vocal score Warsaw 1828-1832 (Polona BJ Muz. 39039 II)",
+			"description_en": "1828–1832 Warsaw engraved song score Śpiewka Karmelka by Karol Kurpiński (1785–1857). Jagiellonian Library (BJ Muz. 39039 II), 10.7 MP scan.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1828-1832"
+		},
+		{
+			"seq": 35,
+			"stem": "Gaetano Donizetti - Maria di Rohan Cavatina Cupa fatal mestizia Diabelli score Vienna 1843-1844 (Polona Mus.II.23.666 Cim.)",
+			"description_en": "1843–1844 Vienna engraved vocal score page of Cavatina Cupa fatal mestizia from Gaetano Donizetti's (1797–1848) opera Maria di Rohan, edited and published by Anton Diabelli (1781–1858). National Library of Poland (Mus.II.23.666 Cim.), full-resolution scan.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"1840s music"
+			],
+			"page_index": 1,
+			"date_override": "1843-1844"
+		}
+	]
+}
