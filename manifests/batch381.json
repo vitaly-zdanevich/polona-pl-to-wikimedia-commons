@@ -1,0 +1,186 @@
+{
+	"batch": 381,
+	"summary": "Polona Batch 381 (1521 Krakow Jan Haller Maciej of Miechow Descriptio Sarmatiarum woodcut battle title page, 1556 Basel Oporinus Siegmund von Herberstein Rerum Moscoviticarum Commentarii & 1573 Paris Jean Dorat/Ronsard Ballet des Polonais for Henry of Valois, four 25-181 MP maps incl. 181 MP 1790 Graz Kindermann Carinthia, 163 MP 1878 Vienna Pauliny/Wanka/Albach Hernstein, 128 MP 1870 Vienna Heinrich Grave 9-District Vienna plan & 1823 Rome Bernardo Olivieri Polonia 1770, plus 1836-1879 Lodwigowski Halka, John Field Concert As-dur, Louis Spohr Faust, Julian Fontana Polish songs, 1845-1846 Moscheles Souvenirs de Jenny Lind & Thalberg Nocturnes Op. 16)",
+	"creator_death_years": {
+		"Maciej z Miechowa (ok. 1457-1523)": 1523,
+		"Herberstein, Siegmund von (1486-1566)": 1566,
+		"Dorat, Jean (1508-1588)": 1588,
+		"Kindermann, Joseph Karl (1744-1801)": 1801,
+		"Łodwigowski, Edward Stefan (1815-1895)": 1895,
+		"Field, John (1782-1837)": 1837,
+		"Spohr, Louis (1784-1859)": 1859,
+		"Fontana, Julian (1810-1869)": 1869,
+		"Moscheles, Ignaz (1794-1870)": 1870,
+		"Thalberg, Sigismond (1812-1871)": 1871
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Maciej of Miechow - Descriptio Sarmatiarum Asianae et Europianae woodcut battle title page Krakow Jan Haller 1521 (Polona SD XVI.Qu.1521)",
+			"description_en": "1521 Kraków Renaissance woodcut battle title page of Maciej of Miechów's (Miechowita, ca. 1457–1523) landmark Eastern European ethnography Descriptio Sarmatiarum Asianae et Europianae, printed by Jan Haller (ca. 1467–1525). National Library of Poland (SD XVI.Qu.1521), 6.7 MP scan (4.8x resolution upgrade over existing Commons scans).",
+			"categories": [
+				"1521 books",
+				"Latin-language books",
+				"Maciej Miechowita",
+				"Johann Haller (printer)",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1521"
+		},
+		{
+			"seq": 3,
+			"stem": "Siegmund von Herberstein - Rerum Moscoviticarum Commentarii title page Basel Johann Oporinus 1556 (Polona SD Z.A.129 adl.)",
+			"description_en": "August 1556 Basel Renaissance folio title page bearing Johann Oporinus's (1507–1568) Arion-on-dolphin printer's mark on Habsburg diplomat Siegmund von Herberstein's (1486–1566) classic account of Muscovy Rerum Moscoviticarum Commentarii. National Library of Poland (SD Z.A.129 adl.), 20.8 MP scan.",
+			"categories": [
+				"1556 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1556-08"
+		},
+		{
+			"seq": 4,
+			"stem": "Jean Dorat Pierre de Ronsard and Amadis Jamyn - Magnificentissimi spectaculi Ballet des Polonais title page Paris 1573 (Polona SD XVI.Qu.6015)",
+			"description_en": "1573 Paris royal Renaissance title page of Jean Dorat's (1508–1588), Pierre de Ronsard's (1524–1585), and Amadis Jamyn's (ca. 1538–ca. 1585) poetic description of Catherine de' Medici's famed Tuileries Ballet des Polonais celebrating Henry of Valois's election as King of Poland (Magnificentissimi spectaculi a regina regum matre editi in Henrici regis Poloniae gratulationem descriptio), printed by Fédéric Morel. National Library of Poland (SD XVI.Qu.6015), 7.3 MP scan.",
+			"categories": [
+				"1573 books",
+				"Latin-language books",
+				"Jean Dorat",
+				"Pierre de Ronsard",
+				"Henry III of Poland and France",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1573"
+		},
+		{
+			"seq": 7,
+			"stem": "Heinrich Grave - Neuester Plan von Wien in IX Bezirken color city map Vienna Carl Gerold 1870 128 MP (Polona ZZK 114)",
+			"description_en": "Monumental 1870 Vienna color-lithographed nine-district street plan of Vienna showing the newly laid Ringstraße (Neuester Plan von Wien in IX Bezirken), compiled by Austrian engineer Heinrich Gravé (1832–1901) and published by Carl Gerold's Sohn. National Library of Poland (ZZK 114), 128.3 MP full-resolution scan.",
+			"categories": [
+				"1870 maps",
+				"Old maps of Vienna",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1870",
+			"author_override": "Heinrich Gravé (1832–1901), published by Carl Gerold's Sohn (Vienna, 1870)"
+		},
+		{
+			"seq": 8,
+			"stem": "Joseph Karl Kindermann - Inner-Oesterreich Unterkarnten Klagenfurter Kreis map Graz 1790 181 MP (Polona ZZK 10 987)",
+			"description_en": "Monumental 1790 Graz copperplate map of Lower Carinthia (Unterkärnten oder der Klagenfurter Kreis) from the Inner Austria atlas (Die Provinz Inner-Oesterreich), compiled by Joseph Karl Kindermann (1744–1801), engraved by Keresztély Junker (1757–1841), and published by Franz Xaver Miller. National Library of Poland (ZZK 10 987), 180.5 MP full-resolution scan.",
+			"categories": [
+				"1790 maps",
+				"Old maps of Carinthia",
+				"German-language maps"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 10,
+			"stem": "Pauliny Wanka von Lenzenheim and Albach - Detail-Karte von Hernstein und Hohe Wand map Vienna 1878 163 MP (Polona ZZK 11 921)",
+			"description_en": "Monumental 1878 Vienna color relief topographical map of Schloss Hernstein and the imperial hunting park on the Hohe Wand in Lower Austria (Detail-Karte von Hernstein und Plan des Thiergartens auf der Hohen Wand), by Austro-Hungarian military cartographers Jakob Josef Pauliny (1827–1899), Joseph Wanka von Lenzenheim (1828–1907), and Julius von Albach (1840–1925). National Library of Poland (ZZK 11 921), 163.1 MP full-resolution scan.",
+			"categories": [
+				"1878 maps",
+				"Old maps of Austria",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1878",
+			"author_override": "Jakob Josef Pauliny (1827–1899), Joseph Wanka von Lenzenheim (1828–1907), and Julius von Albach (1840–1925), 1878"
+		},
+		{
+			"seq": 12,
+			"stem": "Bernardo Olivieri - La Polonia comme era nell 1770 Italian copperplate map Rome 1823 (Polona ZZK 54 295 A)",
+			"description_en": "1823 Rome hand-colored Italian-language copperplate map of pre-partition Poland (La Polonia comme era nell 1770), published by Bernardo Olivieri. National Library of Poland (ZZK 54 295 A), 24.8 MP scan.",
+			"categories": [
+				"1823 maps",
+				"Old maps of Poland",
+				"Italian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1823",
+			"author_override": "Bernardo Olivieri (Rome, 1823)"
+		},
+		{
+			"seq": 25,
+			"stem": "Edward Stefan Lodwigowski after Stanislaw Moniuszko - Bouquet de Melodies sur Halka Op. 50 title page Warsaw ca 1870 (Polona Mus.III.153.563)",
+			"description_en": "Ca. 1870 Warsaw red floral lithographed title page of Edward Stefan Łodwigowski's (1815–1895) Bouquet de Mélodies sur l'opéra Halka de St. Moniuszko Op. 50 No. 1, published by Gebethner & Wolff. National Library of Poland (Mus.III.153.563), 24.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 26,
+			"stem": "John Field edited by Friedrich August Roitzsch - Piano Concerto in A-flat major title page Leipzig C. F. Peters 1874-1879 (Polona Mus.III.64.572)",
+			"description_en": "1874–1879 Leipzig ornamental lithographed title page of John Field's (1782–1837) Piano Concerto in A-flat major, edited by Friedrich August Roitzsch (1805–1889) and published by C. F. Peters. National Library of Poland (Mus.III.64.572), 11.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"John Field (composer)",
+				"1870s music"
+			],
+			"date_override": "1874-1879"
+		},
+		{
+			"seq": 27,
+			"stem": "Louis Spohr arranged by William Forde - Polonaise de Faust title page Bonn Simrock ca 1850 (Polona Mus.III.164.028)",
+			"description_en": "Ca. 1850 Bonn engraved title page of 3 Polonaises favorites (after Ogiński, Louis Spohr's Faust, and Mayseder) arranged for flutes and piano by William Forde, published by Nikolaus Simrock. National Library of Poland (Mus.III.164.028), 21.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Louis Spohr",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 28,
+			"stem": "Louis Spohr - Faust vocal score title page London Boosey and Sons ca 1860 (Polona Mus.II.21.756 Cim.)",
+			"description_en": "Ca. 1860 London decorative title page of Louis Spohr's (1784–1859) Romantic opera Faust for voice and pianoforte with English and German words, published by Boosey and Sons. National Library of Poland (Mus.II.21.756 Cim.), 13.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Louis Spohr",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Julian Fontana - Smutna rzeka and Zakochana Polish songs title page Warsaw Friedlein 1857 (Polona Mus.III.126.798 Cim)",
+			"description_en": "1857 Warsaw calligraphic engraved title page of Polish pianist and Frédéric Chopin's lifelong confidant Julian Fontana's (1810–1869) Polish songs Smutna rzeka, Przypadek, Wyjazd (lyrics by Stefan Witwicki) and Zakochana (lyrics by Józef Bohdan Zaleski), published by Rudolf Friedlein. National Library of Poland (Mus.III.126.798 Cim), 12.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Julian Fontana",
+				"1850s music"
+			],
+			"date_override": "1857"
+		},
+		{
+			"seq": 31,
+			"stem": "Ignaz Moscheles - Souvenirs de Jenny Lind fantaisie brillante title page Leipzig Kistner 1845-1846 (Polona Mus.III.101.518)",
+			"description_en": "1845–1846 Leipzig turquoise-panel lithographed title page of Ignaz Moscheles's (1794–1870) Souvenirs de Jenny Lind: fantaisie brillante pour le piano sur des airs suédois celebrating Swedish soprano Jenny Lind, published by Fr. Kistner. National Library of Poland (Mus.III.101.518), 25.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Ignaz Moscheles",
+				"Jenny Lind",
+				"1840s music"
+			],
+			"date_override": "1845-1846"
+		},
+		{
+			"seq": 32,
+			"stem": "Sigismond Thalberg - Deux Nocturnes Op. 16 engraved title page Vienna Haslinger 1836 (Polona Mus.III.99.441)",
+			"description_en": "1836 Vienna sunburst-motif engraved title page of Sigismond Thalberg's (1812–1871) Deux Nocturnes pour le piano-forte Op. 16, published by Tobias Haslinger (1787–1842). National Library of Poland (Mus.III.99.441), 13.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1830s music"
+			],
+			"date_override": "1836"
+		}
+	]
+}
