@@ -1,0 +1,364 @@
+{
+	"batch": 354,
+	"summary": "Polona Batch 354 (1518 Venice Aldus Manutius Giovanni Pontano Opera omnia, 1542 Basel Eusebius woodcut title page, 1618 Frankfurt Michael Maier Tripus Aureus alchemical treatises, 1650 Konigsberg Valentin Thilo & 1597/1635 disputations, six 71-185 MP maps incl. 185 MP 1882 Mieczyslaw Dabrowski / 123 MP 1885 Kummersberg / 116 MP 1881 Krakow city plans, 168 MP 1639 Scultetus/Hondius Ducatus Breslanus, 162 MP 1856 Lviv roads map & 71 MP Reymann Breslau, 115 MP 1759 Bartolomeo Francesco Rastrelli Smolny Monastery iconostasis & 69 MP 1762 Winter Palace Imperial Library cross-section, 119 MP Philipp Kilian, 1594 Raphael Sadeler/Maerten de Vos St. Benedict & four Daniel Chodowiecki etchings incl. 1778 Hamlet & 1787 Coriolanus, three Karoli & Pusch Warsaw theatrical portraits, ca 1845 Philadelphia Karol Kurpinski The Varsovian / 1831 Kurpinski / 1815-1818 Jozef Elsner / Meyerbeer / Schubert scores)",
+	"creator_death_years": {
+		"Euzebiusz z Cezarei (263?-339)": 339,
+		"Thilo, Valentin (1607-1662)": 1662,
+		"Pontano, Giovanni Gioviano (ok. 1426-1503)": 1503,
+		"Scultetus, Jonas (1603-1664). Autor": 1664,
+		"Dąbrowski, Mieczysław": 1920,
+		"Kummersberg, Carl von (1797-1877)": 1877,
+		"Kilian, Philipp (1628-1693). Rytownik": 1693,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Sadeler, Raphael (ok. 1560-ok. 1632). Ryt": 1632,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864,
+		"Elsner, Józef (1769-1854)": 1854,
+		"Schubert, Franz (1797-1828)": 1828
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Michael Maier - Tripus Aureus alchemical treatises engraved title page Frankfurt Lukas Jennis 1618 (Polona BJ Bien. K. III. 21 a)",
+			"description_en": "1618 Frankfurt am Main title page with copperplate alchemical laboratory vignette of Michael Maier's (1568–1622) Tripus Aureus, hoc est, Tres Tractatus Chymici Selectissimi (collecting works attributed to Basilius Valentinus, Thomas Norton, and Abbot Cremer), published by Lukas Jennis. Jagiellonian Library (BJ Bien. K. III. 21 (a)), 21.9 MP scan.",
+			"categories": [
+				"1618 books",
+				"Latin-language books",
+				"Michael Maier",
+				"Alchemy",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1618",
+			"author_override": "Edited by Michael Maier (1568–1622), treatises by Basilius Valentinus, Thomas Norton (1422–1514), and Abbot Cremer, published by Lukas Jennis (Frankfurt, 1618)"
+		},
+		{
+			"seq": 2,
+			"stem": "Georgius Calmannus and Johannes Maccovius - Disputatio theologica title page Franeker 1635 (Polona SD XVII.3.1553)",
+			"description_en": "1635 Franeker Reformed theological disputation title page (Disputatio theologica continens theses miscellaneas) by Silesian respondent Georgius Calmannus under Polish Calvinist praeses Johannes Maccovius (Jan Makowski, 1588–1644), printed by Uldrick Balck. National Library of Poland (SD XVII.3.1553), 8.7 MP scan.",
+			"categories": [
+				"1635 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1635",
+			"author_override": "Georgius Calmannus under praeses Johannes Maccovius (Jan Makowski, 1588–1644), printed by Uldrick Balck (Franeker, 1635)"
+		},
+		{
+			"seq": 3,
+			"stem": "Eusebius of Caesarea - Opera omnia Renaissance woodcut border title page Basel Heinrich Petri 1542 (Polona SD Z.A.117)",
+			"description_en": "1542 Basel Renaissance architectural woodcut-bordered title page of Church historian Eusebius of Caesarea's (ca. 263–339) Opera omnia, printed by Heinrich Petri (1508–1579). National Library of Poland (SD Z.A.117), 19.0 MP scan.",
+			"categories": [
+				"1542 books",
+				"Latin-language books",
+				"Eusebius of Caesarea",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1542"
+		},
+		{
+			"seq": 4,
+			"stem": "David Groper and Peter Dagartz - Disputatio secunda De sponsalibus title page Greifswald 1597 (Polona SD XVI.Qu.4783 adl.)",
+			"description_en": "1597 Greifswald legal disputation title page (Disputatio secunda De sponsalibus, nuptiis et legitimatione) by David Groper under praeses Peter Dagartz, printed by Augustin Ferber. National Library of Poland (SD XVI.Qu.4783 adl.), 4.7 MP scan.",
+			"categories": [
+				"1597 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1597",
+			"author_override": "David Groper under praeses Peter Dagartz, printed by Augustin Ferber (Greifswald, 1597)"
+		},
+		{
+			"seq": 6,
+			"stem": "Valentin Thilo - Panegyrici Academici title page Konigsberg Johann Reusner 1650 (Polona BJ Bien. H. V. 11 a)",
+			"description_en": "1650 Königsberg Baroque academic orations title page of rhetorician Valentin Thilo the Younger's (1607–1662) Panegyrici Academici, vel Orationes Solennes honoring the Kings of Poland-Sweden and Electors of Brandenburg, printed by Johann Reusner. Jagiellonian Library (BJ Bien. H. V. 11. (a)), 25.4 MP scan.",
+			"categories": [
+				"1650 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 7,
+			"stem": "Giovanni Gioviano Pontano - Opera omnia Aldine Press anchor title page Venice 1518 (Polona SD Z.A.57 I)",
+			"description_en": "June 1518 Venice Aldine Press title page bearing the iconic anchor-and-dolphin printer's device of Neapolitan humanist Giovanni Gioviano Pontano's (ca. 1426–1503) Opera omnia soluta oratione composita, printed in aedibus Aldi et Andreae soceri (Aldus Manutius heirs and Andrea Torresano, 1451–1529). National Library of Poland (SD Z.A.57 I), 8.4 MP scan.",
+			"categories": [
+				"1518 books",
+				"Latin-language books",
+				"Aldus Manutius",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1518-06"
+		},
+		{
+			"seq": 8,
+			"stem": "Mapa goscincow w Lwowskim okregu administracyjnym Galicyi road map Lviv 1856 162 MP (Polona ZZK 5 759)",
+			"description_en": "Monumental 1856 lithographed road network map of the Lviv Administrative District of Galicia (Mapa gościńców w Lwowskim okręgu administracyjnym Galicyi 1856), printed by the Imperial-Royal Galician Government Printing Office in Lviv. National Library of Poland (ZZK 5 759), 161.8 MP full-resolution scan.",
+			"categories": [
+				"1856 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1856",
+			"author_override": "Imperial-Royal Galician Government Printing Office (Lviv, 1856)"
+		},
+		{
+			"seq": 10,
+			"stem": "Jonas Scultetus and Henricus Hondius - Ducatus Breslanus sive Wratislaviensis hand-colored map Amsterdam 1639 168 MP (Polona ZZK 32 724)",
+			"description_en": "Monumental 1639 Amsterdam hand-colored copperplate map of the Duchy of Breslau with a detailed inset fortification plan of Wrocław (Ducatus Breslanus sive Wratislaviensis), surveyed by Jonas Scultetus (1603–1664) and Jerzy Vechner (1590–1647) and published by Henricus Hondius (1597–1651). National Library of Poland (ZZK 32 724), 168.0 MP full-resolution scan.",
+			"categories": [
+				"1639 maps",
+				"Old maps of Wrocław",
+				"Hendrik Hondius the Younger"
+			],
+			"date_override": "1639"
+		},
+		{
+			"seq": 12,
+			"stem": "J. A. Heimberger - Plan miasta Krakowa 1881 hand-colored city map Krakow 1881 116 MP (Polona ZZK 8 871)",
+			"description_en": "Monumental 1881 hand-colored lithographed city plan of Kraków with numbered street and landmark index (Plan miasta Krakowa 1881), published by J. A. Heimberger and lithographed by Pruszyński. National Library of Poland (ZZK 8 871), 116.4 MP full-resolution scan.",
+			"categories": [
+				"1881 maps",
+				"Old maps of Kraków",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1881",
+			"author_override": "Published by J. A. Heimberger, lithographed by Pruszyński (Kraków, 1881)"
+		},
+		{
+			"seq": 13,
+			"stem": "Mieczyslaw Dabrowski - Plan krol. stol. miasta Krakowa hand-colored city map Krakow 1882 185 MP (Polona ZZK 1 248)",
+			"description_en": "Monumental 1882 hand-colored lithographed city map of Kraków bearing the royal eagle and city coats of arms (Plan król. stoł. miasta Krakowa), drawn by Polish engineer Mieczysław Junosza Dąbrowski (1853–1920) and published by Henryk Müldner. National Library of Poland (ZZK 1 248), 184.5 MP full-resolution scan.",
+			"categories": [
+				"1882 maps",
+				"Old maps of Kraków",
+				"Polish-language maps"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 14,
+			"stem": "Gottlob Daniel Reymann - Breslau topographical survey map Glogau Carl Flemming 1855-1874 71 MP (Polona ZZK S-5 136 A)",
+			"description_en": "1855–1874 Glogau (Głogów) detailed topographical sheet of Wrocław and Lower Silesia (Breslau) from Gottlob Daniel Reymann's (1759–1837) Topographische Special-Karte von Deutschland, drawn by August Wilhelm von Fils (1799–1878), engraved by Wilhelm Jättnig (1806–1842), and published by Carl Flemming. National Library of Poland (ZZK S-5 136 A), 71.0 MP full-resolution scan.",
+			"categories": [
+				"1870s maps",
+				"Old maps of Wrocław",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1855-1874",
+			"author_override": "Gottlob Daniel Reymann (1759–1837), August Wilhelm von Fils (1799–1878), engraved by Wilhelm Jättnig (1806–1842), published by Carl Flemming (Glogau, 1855–1874)"
+		},
+		{
+			"seq": 15,
+			"stem": "Carl von Kummersberg - Plan von Krakau administrative map Vienna Artaria 1885 123 MP (Polona ZZK 4 710)",
+			"description_en": "Monumental 1885 Viennese copperplate city and environs plan of Kraków (Plan von Krakau, from Kummersberg's 61-sheet Karte von Galizien nach der Bukowina), compiled by Carl von Kummersberg (1797–1877), engraved by F. Biller, and published by Artaria & Comp. National Library of Poland (ZZK 4 710), 123.0 MP full-resolution scan.",
+			"categories": [
+				"1885 maps",
+				"Old maps of Kraków",
+				"German-language maps"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 16,
+			"stem": "Philipp Kilian - Portrait of Wenzeslaus Buhle Baroque engraving pre-1693 119 MP (Polona G.30202 WAF.143)",
+			"description_en": "Monumental pre-1693 Augsburg Baroque copperplate portrait of Wenzeslaus Buhle within a laurel-wreathed oval frame, engraved by Philipp Kilian (1628–1693). National Library of Poland (G.30202/WAF.143), 118.9 MP full-resolution scan.",
+			"categories": [
+				"Philipp Kilian",
+				"17th-century prints"
+			],
+			"date_override": "pre-1693"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Hamlet Act IV Scene 11 Doebbelin as Ghost and Brockmann as Hamlet etching 1778 (Polona G.13188 II)",
+			"description_en": "1778 Berlin theatrical copperplate etching depicting Shakespeare's Hamlet (Act IV, Scene 11: Seht Ihr denn nichts hier? — Karl Theophil Döbbelin as the Ghost, Johann Franz Hieronymus Brockmann as Hamlet, and Madame Hencke as Gertrude), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13188/II), 17.5 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Hamlet in art",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Coriolanus Act V Scene 3 etching Lauenburg 1787 (Polona G.1183)",
+			"description_en": "1787 Lauenburg theatrical etching illustrating Shakespeare's Coriolanus (Act V, Scene 3: Schütte deinen Schmerz in meine Brust), etched by Daniel Chodowiecki (1726–1801) for J. G. Berenberg. National Library of Poland (G.1183), 4.8 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1787 prints"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration to Thomas Amory Johann Bunkels Leben etching 1778 (Polona G.13322 II)",
+			"description_en": "1778 narrative book illustration etching (Plate 16) for the German edition of Thomas Amory's novel Johann Bunkels Leben, Bemerkungen und Meinungen, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13322/II), 20.1 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Matthias Claudius Paul Erdmanns Fest etching 1771-1791 (Polona G.1356 Sz.)",
+			"description_en": "1771–1791 narrative etching illustrating Matthias Claudius's Paul Erdmanns Fest from Asmus omnia sua secum portans, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1356/Sz.), 13.0 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki"
+			],
+			"date_override": "1771-1791"
+		},
+		{
+			"seq": 21,
+			"stem": "Bartolomeo Francesco Rastrelli - Baroque iconostasis elevation for the small church of Smolny Monastery Saint Petersburg 1750-1759 115 MP (Polona R.5280 WAF.85)",
+			"description_en": "Monumental 1750–1759 ink, wash, and gold-heightened architectural elevation drawing of the Rococo-Baroque iconostasis for the small church of the Smolny Convent in Saint Petersburg, by Imperial Russian Court Architect Francesco Bartolomeo Rastrelli (ca. 1700–1771). National Library of Poland (R.5280/WAF.85), 114.8 MP full-resolution scan.",
+			"categories": [
+				"Smolny monastery",
+				"Architectural drawings"
+			],
+			"date_override": "1750-1759"
+		},
+		{
+			"seq": 22,
+			"stem": "Bartolomeo Francesco Rastrelli - Winter Palace Imperial Library side cross-section drawing 1762 69 MP (Polona R.5285 WAF.86)",
+			"description_en": "1762 ink and rose-watercolor architectural cross-section drawing of the side elevation of the Imperial Library in the stone Winter Palace, Saint Petersburg (Profil' bokovoi storony biblioteki Ego Imperatorskago Velichestva v Zimnem kamennom dvortse), by Francesco Bartolomeo Rastrelli (ca. 1700–1771). National Library of Poland (R.5285/WAF.86), 68.9 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"Architectural drawings"
+			],
+			"date_override": "1762"
+		},
+		{
+			"seq": 23,
+			"stem": "Raphael Sadeler after Maerten de Vos - Saint Benedict of Nursia in wilderness engraving Munich 1594 (Polona BJ Graf. I. 17497)",
+			"description_en": "1594 Munich Flemish Mannerist hermit-landscape copperplate engraving depicting Saint Benedict of Nursia praying in the rocky wilderness of Subiaco (Vixit in abrupto Benedictus vertice montis), engraved by Raphael Sadeler (ca. 1560–ca. 1632) after Maerten de Vos (1532–1603). Jagiellonian Library (BJ Graf. I. 17497), 22.8 MP scan.",
+			"categories": [
+				"Raphael Sadeler",
+				"Maerten de Vos",
+				"Benedict of Nursia",
+				"1594 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1594"
+		},
+		{
+			"seq": 24,
+			"stem": "Karoli and Pusch - Portrait of actor Romuald Wasilewski photograph Warsaw ca 1870 (Polona F.533)",
+			"description_en": "Ca. 1870 Warsaw theatrical studio albumen portrait of Polish actor Romuald Wasilewski in military uniform, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.533), 6.0 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1870s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1870",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 25,
+			"stem": "Karoli and Pusch - Portrait of actress Maria Wisnowska photograph Warsaw ca 1885 (Polona F.427)",
+			"description_en": "Ca. 1885 Warsaw theatrical studio albumen portrait of Polish stage actress Maria Wisnowska (1859–1890), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.427), 6.0 MP scan.",
+			"categories": [
+				"Maria Wisnowska",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 26,
+			"stem": "Karoli and Pusch - Portrait of actress Jadwiga Czaki photograph Warsaw ca 1885 (Polona F.443)",
+			"description_en": "Ca. 1885 Warsaw theatrical studio albumen portrait of Polish stage actress Jadwiga Czaki (1860–1924), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.443), 6.0 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 31,
+			"stem": "Karol Kurpinski - The Varsovian Warszawianka illustrated American edition Philadelphia A. Fiot ca 1845 (Polona BJ Muz. 26285 III)",
+			"description_en": "Ca. 1845 Philadelphia lithographed title page with Polish cavalry vignette of Karol Kurpiński's (1785–1857) national hymn The Varsovian (Warszawianka, \"Poles, awake! 'tis your day of glory\"), translated into English by Polish-American author Paul Soboleski (1816–1884) and published by A. Fiot. Jagiellonian Library (BJ Muz. 26285 III), 13.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1840s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 32,
+			"stem": "Karol Kurpinski - Uczucia patrjoty November Uprising patriotic song Brzezina Warsaw ca 1831 (Polona BJ Muz. 374 III)",
+			"description_en": "Ca. 1831 Warsaw November Uprising engraved title page of Karol Kurpiński's (1785–1857) patriotic song Uczucia patrjoty, published by Antoni Brzezina. Jagiellonian Library (BJ Muz. 374 III), 12.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1831"
+		},
+		{
+			"seq": 33,
+			"stem": "Giacomo Meyerbeer - Robert der Teufel Potpourri arranged by C. T. Brunner Holle score Wolfenbuttel ca 1850 (Polona Mus.III.96.577)",
+			"description_en": "Ca. 1850 Wolfenbüttel engraved piano score page of Potpourri über Motive der Oper Robert der Teufel by Giacomo Meyerbeer (1791–1864), arranged by Christian Traugott Brunner (1792–1874) and published by L. Holle. National Library of Poland (Mus.III.96.577), 25.7 MP scan.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Elsner - Deux Polonoises for Empress Mother Maria Feodorovna Klukowski title page Warsaw 1818 (Polona Mus.II.21.760 Cim.)",
+			"description_en": "1818 Warsaw engraved title page of Polish composer Józef Elsner's (1769–1854) Deux Polonoises pour le piano-forte performed at the City of Warsaw ball honoring Empress Mother Maria Feodorovna, published by Franciszek Klukowski. National Library of Poland (Mus.II.21.760 Cim.), 10.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Elsner",
+				"1810s music"
+			],
+			"date_override": "1818"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Schubert - Serenada Standchen Polish edition Friedlein ornamental title page Warsaw ca 1860 (Polona Mus.III.154.681)",
+			"description_en": "Ca. 1860 Warsaw ornamental lithographed title page of Franz Schubert's (1797–1828) Serenada (Ständchen) with Polish lyrics by Jan Chęciński (1826–1874), published by Rudolf Friedlein. National Library of Poland (Mus.III.154.681), 30.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Schubert",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Jozef Elsner - Hymn Veni Sancte Spiritus dedicated to Adam Jerzy Czartoryski title page Leipzig ca 1815 (Polona BJ Muz. 17 III)",
+			"description_en": "Ca. 1815 Leipzig Breitkopf & Härtel engraved title page of Józef Elsner's (1769–1854) Hymn Veni Sancte Spiritus for the opening of the Warsaw Society of Friends of Religious and National Music, dedicated to Prince Adam Jerzy Czartoryski. Jagiellonian Library (BJ Muz. 17 III), 13.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Elsner",
+				"1810s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1815"
+		}
+	]
+}
