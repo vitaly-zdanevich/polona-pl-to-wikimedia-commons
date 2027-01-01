@@ -1,0 +1,332 @@
+{
+	"batch": 348,
+	"description": "Polona Batch 348 (1488 Strasbourg Jean Gerson Opera incunabulum & 1661 Frankfurt-Oder Paul Radosch orations, six 8-188 MP maps incl. 188 MP ca 1735 Matthaus Seutter Wratislavia Breslau plan & skyline panorama, 181 MP 1681 & 172 MP 1638 Jonas Scultetus Silesia 1.8x upgrade, 61 MP 1790 Borghi, 1799 Mollo West Galicia & 1762 Lobeck, 113 MP 1661 Robert Nanteuil Guillaume de Lamoignon, 52 MP 1648 Jeremias Falck Prudentia, 51 MP 1839 Celestin Nanteuil & 1834 Rabelais after Delacroix, 38 MP 1777-1778 Vincenzo Brenna polychrome Roman mosaic floors & Ponheimer landscape, five 1860-1865 Karol Beyer Warsaw portraits & ca 1885 Krakow Mien & Sebald portrait, 1780 Berlin Hummel Joseph Haydn Op. 32 Quartets / 1813-1824 Karol Kurpinski / Jozef Wieniawski / Gounod / Verdi scores)",
+	"creator_death_years": {
+		"Gerson, Jean (1363-1429) Autor": 1429,
+		"Borghi, Bartolomeo (1750-1821)": 1821,
+		"Scultetus, Jonas (1603-1664)": 1664,
+		"Seutter, Matthäus (1678-1756)": 1756,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Nanteuil, Célestin (1813-1873). Rytownik": 1873,
+		"Nanteuil, Célestin (1813-1873) Rytownik": 1873,
+		"Ponheimer, Kilian (1757-1828)": 1828,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Falck, Jeremiasz (ca 1610-1677). Rytownik": 1677,
+		"Haydn, Joseph (1732-1809)": 1809,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Gounod, Charles (1818-1893)": 1893,
+		"Verdi, Giuseppe (1813-1901). Kompozytor": 1901
+	},
+	"items": [
+		{
+			"seq": 3,
+			"stem": "Jean Gerson - Opera rubricated incunabulum opening leaf Strasbourg 1488 (Polona SD Inc.F.1185)",
+			"description_en": "1488 Strasbourg rubricated incunabulum opening leaf of Chancellor of the University of Paris Jean Gerson's (1363–1429) Opera (Part II, moral treatises), printed by Johannes Grüninger with types of Johann Prüss and Martin Flach. National Library of Poland (SD Inc.F.1185), 17.0 MP scan.",
+			"categories": [
+				"1488 books",
+				"Latin-language books",
+				"Jean Gerson",
+				"National Library of Poland"
+			],
+			"date_override": "1488"
+		},
+		{
+			"seq": 6,
+			"stem": "Paul Radosch - Orationes in memoriam Thomae Werlieni title page Frankfurt an der Oder 1661 (Polona SD XVII.3.1980 adl.)",
+			"description_en": "1661 Frankfurt an der Oder academic oration title page (Orationes in memoriam Thomae Werlieni: De gratitudine, De dignitate literarum) by Silesian student Paul Radosch at Alma Viadrina. National Library of Poland (SD XVII.3.1980 adl.), 4.0 MP scan.",
+			"categories": [
+				"1661 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1661",
+			"author_override": "Paul Radosch (Frankfurt an der Oder, 1661)"
+		},
+		{
+			"seq": 8,
+			"stem": "Tobias Lobeck - Ducatus Silesiae Inferioris Tabula miniature hand-colored map Augsburg ca 1762 (Polona ZZK 22 856)",
+			"description_en": "Ca. 1762 Augsburg hand-colored miniature copperplate map of Lower Silesia (Ducatus Silesiae Inferioris Tabula) by Tobias Lobeck. National Library of Poland (ZZK 22 856), 8.1 MP scan.",
+			"categories": [
+				"1762 maps",
+				"Old maps of Silesia",
+				"Latin-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1762",
+			"author_override": "Tobias Lobeck (Augsburg, ca. 1762)"
+		},
+		{
+			"seq": 9,
+			"stem": "Bartolomeo Borghi - La Slesia Prussiana hand-colored Italian map Siena 1790 61 MP (Polona ZZK 46 052)",
+			"description_en": "1790 Siena hand-colored copperplate map of Prussian Silesia (La Slesia Prussiana) by Italian geographer Bartolomeo Borghi (1750–1821), engraved by Giovanni Valerio Pasquali and published by Vincenzo Pazzini Carli. National Library of Poland (ZZK 46 052), 60.8 MP full-resolution scan.",
+			"categories": [
+				"1790 maps",
+				"Old maps of Silesia",
+				"Italian-language maps"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 10,
+			"stem": "Georg Ignaz von Metzburg and Johann Liechtenstern - West-Galizien trigonometrical survey map Vienna Mollo 1799 34 MP (Polona ZZK 24 245)",
+			"description_en": "1799 Viennese copperplate map of Austrian West Galicia (West-Galizien), based on the astronomical-trigonometrical survey of Georg Ignaz von Metzburg (1735–1798), drawn by Johann Liechtenstern, engraved by Keresztély Junker (1757–1841), and published by Tranquillo Mollo & Comp. National Library of Poland (ZZK 24 245), 33.8 MP full-resolution scan.",
+			"categories": [
+				"1799 maps",
+				"Old maps of Galicia (Central Europe)",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1799",
+			"author_override": "After Georg Ignaz von Metzburg (1735–1798), engraved by Keresztély Junker (1757–1841), Vienna 1799"
+		},
+		{
+			"seq": 12,
+			"stem": "Jonas Scultetus and Willem and Joan Blaeu - Silesia Inferior hand-colored map Amsterdam 1638 172 MP (Polona ZZK 8 215)",
+			"description_en": "Monumental 1638 Amsterdam hand-colored copperplate map of Lower Silesia (Silesia Inferior), surveyed by Sprottau cartographer Jonas Scultetus (1603–1664) and published by Willem Janszoon Blaeu (1571–1638) and Joan Blaeu (1596–1673). National Library of Poland (ZZK 8 215), 171.8 MP full-resolution scan.",
+			"categories": [
+				"1638 maps",
+				"Old maps of Silesia",
+				"Willem Blaeu"
+			],
+			"date_override": "1638"
+		},
+		{
+			"seq": 14,
+			"stem": "Jonas Scultetus and Moses Pitt - Silesiae Ducatus accurata et vera delineatio Oxford 1681 181 MP (Polona ZZK 5 637)",
+			"description_en": "Monumental 1681 Oxford copperplate map of the Duchy of Silesia (Silesiae Ducatus accurata et vera delineatio), originally compiled by Jonas Scultetus (1603–1664) and issued by Johannes Janssonius van Waesberge, Moses Pitt (1641–1697), and Steven Swart (1641–1683). National Library of Poland (ZZK 5 637), 180.5 MP full-resolution scan.",
+			"categories": [
+				"1681 maps",
+				"Old maps of Silesia",
+				"Latin-language maps"
+			],
+			"date_override": "1681"
+		},
+		{
+			"seq": 15,
+			"stem": "Matthaus Seutter - Wratislavia hand-colored city plan and panoramic prospect of Breslau Augsburg ca 1735 188 MP (Polona ZZK 33 500)",
+			"description_en": "Monumental ca. 1735 Augsburg hand-colored copperplate fortification plan of Wrocław accompanied by a full-width panoramic skyline view across the Oder (Wratislavia antiquissima et celeberrima Ducat. Silesiaci Metropolis), by imperial cartographer Matthäus Seutter (1678–1756). National Library of Poland (ZZK 33 500), 187.5 MP full-resolution scan.",
+			"categories": [
+				"1735 maps",
+				"Old maps of Wrocław",
+				"Matthäus Seutter"
+			],
+			"date_override": "ca. 1735"
+		},
+		{
+			"seq": 16,
+			"stem": "Robert Nanteuil - Portrait of First President Guillaume de Lamoignon engraving 1661 113 MP (Polona G.30499 WAF.181)",
+			"description_en": "Monumental 1661 French Baroque copperplate portrait of First President of the Parlement of Paris Guillaume de Lamoignon (1617–1677), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30499/WAF.181), 112.6 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"Guillaume de Lamoignon",
+				"1661 prints"
+			],
+			"date_override": "1661"
+		},
+		{
+			"seq": 18,
+			"stem": "Celestin Nanteuil after Aimee Brune - Allegory of Envy L Envie lithograph 1839 51 MP (Polona G.49049 I)",
+			"description_en": "1839 French Romantic allegorical lithograph L'Envie (Allegory of Envy), lithographed by Célestin Nanteuil (1813–1873) after Aimée Brune-Pagès (1803–1866). National Library of Poland (G.49049/I), 50.9 MP full-resolution scan.",
+			"categories": [
+				"Célestin Nanteuil",
+				"1839 prints"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 19,
+			"stem": "Celestin Nanteuil after Eugene Delacroix - Portrait de Rabelais lithograph Paris 1834 (Polona T.I 149)",
+			"description_en": "1834 Paris Romantic lithograph Portrait de Rabelais (François Rabelais in his study), lithographed by Célestin Nanteuil (1813–1873) after Eugène Delacroix (1798–1863) and printed by Delaunois. Regional Public Library in Lublin (T.I/149), 12.4 MP scan.",
+			"categories": [
+				"Célestin Nanteuil",
+				"Eugène Delacroix",
+				"François Rabelais",
+				"1834 prints"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 20,
+			"stem": "Kilian Ponheimer after Franz Kobell - Rural cottage landscape etching Vienna pre-1828 (Polona G.68529)",
+			"description_en": "Pre-1828 Viennese pastoral etching depicting a rustic thatched cottage amid trees, etched by Kilian Ponheimer (1757–1828) after Franz Kobell and published by J. Eder. National Library of Poland (G.68529), 6.0 MP scan.",
+			"categories": [
+				"1820s prints"
+			],
+			"date_override": "pre-1828"
+		},
+		{
+			"seq": 21,
+			"stem": "Vincenzo Brenna - Polychrome classical mosaic floor designs for a bath hall drawing 1777-1778 (Polona R.5034 WAF.68)",
+			"description_en": "1777–1778 Neoclassical polychrome watercolor architectural drawing depicting two Roman mosaic pavement designs for a villa bath hall, by Italian-Polish-Russian architect Vincenzo Brenna (1745–1820). National Library of Poland (R.5034/WAF.68), 38.1 MP scan.",
+			"categories": [
+				"Vincenzo Brenna",
+				"Architectural drawings",
+				"Mosaics in art"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 23,
+			"stem": "Jeremias Falck - Prudentia allegorical copperplate engraving 1648 52 MP (Polona G.1510 Sz.)",
+			"description_en": "1648 Baroque allegorical copperplate engraving Prudentia (personification of Prudence holding a compass and mirror), engraved by Jeremias Falck (ca. 1610–1677). National Library of Poland (G.1510/Sz.), 52.1 MP full-resolution scan.",
+			"categories": [
+				"Jeremias Falck",
+				"1648 prints"
+			],
+			"date_override": "1648"
+		},
+		{
+			"seq": 24,
+			"stem": "Mien and Sebald - Portrait of J. W. Kloch cabinet photograph Krakow ca 1885 (Polona F.649)",
+			"description_en": "Ca. 1885 Kraków studio cabinet albumen portrait of J. W. Kloch, photographed by Atelier Mien & Sebald (Juliusz Mien 1842–1905 and Józef Sebald 1852/1853–1931, ul. Sławkowska 31, Kraków). National Library of Poland (F.649), 6.0 MP scan.",
+			"categories": [
+				"Juliusz Mien",
+				"Józef Sebald",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Mien & Sebald (Juliusz Mien 1842–1905 and Józef Sebald 1852/1853–1931), Kraków"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Portrait of Jadwiga Korzeniowska carte-de-visite photograph Warsaw 1865 (Polona F.52525 W)",
+			"description_en": "1865 Warsaw studio carte-de-visite albumen portrait of young Jadwiga Korzeniowska, photographed by Karol Beyer (1818–1877). National Library of Poland (F.52525/W), 4.2 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1865 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1865",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Portrait of Norbert Jeske carte-de-visite photograph Warsaw 1863 (Polona F.2571 W)",
+			"description_en": "1863 Warsaw studio carte-de-visite albumen portrait of Norbert Jeske, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2571/W), 3.9 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1863 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1863",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Portrait of Waclaw Luszczewski carte-de-visite photograph Warsaw ca 1860 (Polona F.2258 W)",
+			"description_en": "Ca. 1860 Warsaw studio carte-de-visite albumen portrait of Polish official and literary patron Wacław Łuszczewski (1806–1867), photographed by Karol Beyer (1818–1877). National Library of Poland (F.2258/W), 4.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1860",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Portrait of Bishop Maciej Majerczak carte-de-visite photograph Warsaw ca 1863 (Polona F.2256 W)",
+			"description_en": "Ca. 1863 Warsaw studio carte-de-visite albumen portrait of Bishop Maciej Majerczak (1800–1870), Apostolic Administrator of the Diocese of Kielce, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2256/W), 4.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1863 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1863",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Portrait of Aleksander Ostrowski carte-de-visite photograph Warsaw ca 1861 (Polona F.119167 W)",
+			"description_en": "Ca. 1861 Warsaw studio carte-de-visite albumen portrait of Aleksander Ostrowski, photographed by Karol Beyer (1818–1877). National Library of Poland (F.119167/W), 3.9 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1861",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 31,
+			"stem": "Joseph Haydn - Trois Quatuors Hob. III 57-59 Oeuvre XXXII Hummel engraved title page Berlin ca 1780 (Polona Mus.III.644)",
+			"description_en": "Ca. 1780 Berlin Rococo-bordered engraved title page of Joseph Haydn's (1732–1809) Trois Quatuors pour deux Violons, Taille et Violoncelle (Hob. III:57–59, Oeuvre XXXII Libro I), published by Johann Julius Hummel. National Library of Poland (Mus.III.644), 23.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Joseph Haydn",
+				"1780s music"
+			],
+			"date_override": "ca. 1780"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Wieniawski - Deuxieme Tarantelle Op. 35 Kistner title page Leipzig 1874-1879 (Polona Mus.III.72.603)",
+			"description_en": "1874–1879 Leipzig title page of Polish pianist-composer Józef Wieniawski's (1837–1912) Deuxième Tarantelle pour piano, Op. 35 (dedicated to Annette Essipoff), published by Fr. Kistner. National Library of Poland (Mus.III.72.603), 13.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1870s music"
+			],
+			"date_override": "1874-1879"
+		},
+		{
+			"seq": 33,
+			"stem": "Karol Kurpinski - Trois polonoises pour le pianoforte Breitkopf und Hartel title page Leipzig ca 1813 (Polona Mus.II.24.764 Cim)",
+			"description_en": "Ca. 1813 Leipzig engraved title page of Polish Romantic composer Karol Kurpiński's (1785–1857) Trois polonoises pour le pianoforte, published by Breitkopf & Härtel. National Library of Poland (Mus.II.24.764 Cim), 12.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1810s music"
+			],
+			"date_override": "ca. 1813"
+		},
+		{
+			"seq": 34,
+			"stem": "Karol Kurpinski - Polonoise on Rule Britannia and God Save the King title page Warsaw 1819 (Polona Mus.II.21.763 Cim)",
+			"description_en": "1819 Warsaw engraved title page of Karol Kurpiński's (1785–1857) Polonoise à grand orchestre arranged for piano-forte on Rule Britannia and God Save the King, dedicated to the Duke of Cumberland. National Library of Poland (Mus.II.21.763 Cim), 10.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1810s music"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 35,
+			"stem": "Karol Kurpinski - Polonez na dzien 11 wrzesnia 1824 Klukowski title page Warsaw 1824 (Polona Mus.II.17.297 Cim.)",
+			"description_en": "1824 Warsaw engraved title page of Karol Kurpiński's (1785–1857) Polonez for 11 September 1824, published by Franciszek Klukowski. National Library of Poland (Mus.II.17.297 Cim.), 11.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1820s music"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 36,
+			"stem": "Charles Gounod - Vingt Melodies 2me Recueil Choudens illustrated cover Paris ca 1880 (Polona Mus.II.23.422)",
+			"description_en": "Ca. 1880 Paris neoclassical architectural illustrated cover of Charles Gounod's (1818–1893) Vingt Mélodies pour chant et piano (2me Recueil), published by Choudens Père & Fils. National Library of Poland (Mus.II.23.422), 14.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Giuseppe Verdi - Rigoletto No. 9 Bouquet de Melodies Bernstein blue-bordered title page Warsaw ca 1880 (Polona Mus.III.93.300)",
+			"description_en": "Ca. 1880 Warsaw blue-bordered ornamental title page of Giuseppe Verdi's (1813–1901) Rigoletto (No. 9, Bouquet de Mélodies pour le piano), published by Karol Bernstein. National Library of Poland (Mus.III.93.300), 28.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giuseppe Verdi",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
