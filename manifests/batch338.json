@@ -1,0 +1,325 @@
+{
+	"batch": 338,
+	"description": "Polona Batch 338 (1556 Konigsberg Luigi Lippomano & Mikolaj Radziwill Duae Epistolae & 1667 Konigsberg Christian Dreier disputation, six 6-193 MP maps incl. 193 MP 1749 Mayer/Nieprzecki Grand Duchy of Lithuania, 144 MP 1609 Mercator/Hondius Lithuania, 74 MP 1789 Reilly SE Lithuania, 72 MP 1832 Brussels Michal Pietkiewicz Lithuania, 68 MP 1711 Cluver Prussia & 1853 Wilhelm Kolberg Warsaw-Vienna railway map, 87 MP 1843 Smokowski Ksawery Raumski, 70 MP 1627 Merian Regensburg ceremony, 67 MP 1700 Edelinck Francois Pithou, 1650 Falck King Wladyslaw IV, pre-1638 Kilian Mikolaj Krzysztof Radziwill, Audran/Gillot & Smokowski St. Adalbert/Poniatowski, four 1861 Karol Beyer portraits incl. Jozef Ignacy Kraszewski & Stanislaw Hiszpanski, 1820-1821 Warsaw Karol Kurpinski / Donizetti / Bellini scores)",
+	"creator_death_years": {
+		"Lippomano, Luigi (1496-1559)": 1559,
+		"Kolberg, Wilhelm (1807-1877). Autor Wydawca": 1877,
+		"Mercator, Gerard (1512-1594)": 1594,
+		"Kilian, Lucas (1579-1637)": 1637,
+		"Smokowski, Wincenty (1797-1876) Rytownik": 1876,
+		"Audran, Jean (1667-1756). Rytownik": 1756,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Bellini, Vincenzo (1801-1835)": 1835,
+		"Kurpiński, Karol (1785-1857)": 1857
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Luigi Lippomano and Mikolaj Radziwill the Black - Duae Epistolae title page Konigsberg Ioannes Daubmannus 1556 (Polona 930 II Cim)",
+			"description_en": "1556 Königsberg Renaissance Reformation controversy title page of Duae Epistolae (letters between Papal Nuncio Luigi Lippomano, 1496–1559, and Grand Chancellor of Lithuania Mikołaj \"the Black\" Radziwiłł, 1515–1565), edited by Pietro Paolo Vergerio and printed by Hans Daubmann. Princes Czartoryski Library in Kraków (930 II Cim), 17.9 MP scan.",
+			"categories": [
+				"1556 books",
+				"Latin-language books",
+				"Mikołaj Radziwiłł the Black",
+				"Title pages",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1556"
+		},
+		{
+			"seq": 5,
+			"stem": "Christian Dreier and Michael Geisler - De Principiis Fidei Christianae Disputatio VIII title page Konigsberg 1667 (Polona BJ St. Dr. 585807 I)",
+			"description_en": "1667 Königsberg Lutheran theological disputation title page (De Principiis Fidei Christianae, Disputatio VIII) presided over by Christian Dreier (1610–1688) with respondent Michael Geisler, printed by Friedrich Reusner. Jagiellonian Library (BJ St. Dr. 585807 I), 19.4 MP scan.",
+			"categories": [
+				"1667 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1667",
+			"author_override": "Praeses Christian Dreier (1610–1688), respondent Michael Geisler (Königsberg, 1667)"
+		},
+		{
+			"seq": 6,
+			"stem": "Philipp Cluver and John Harris - Prussiae nova tabula copperplate map London 1711 68 MP (Polona ZZK 14 747)",
+			"description_en": "1711 London copperplate map of Prussia (Prussiae nova tabula), after geographer Philipp Clüver (1580–1622), engraved by John Harris (fl. 1680–1740) and printed by Matthew Jenour for John Nicholson (d. 1717). National Library of Poland (ZZK 14 747), 68.1 MP full-resolution scan.",
+			"categories": [
+				"1711 maps",
+				"Old maps of Prussia",
+				"Latin-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1711",
+			"author_override": "After Philipp Clüver (1580–1622), engraved by John Harris (fl. 1680–1740), London 1711"
+		},
+		{
+			"seq": 7,
+			"stem": "Wilhelm Kolberg - Map of the Warsaw-Vienna and Krakow Railways Stuttgart 1853 (Polona ZZK 17 761)",
+			"description_en": "1853 lithographed railway map showing the Warsaw–Vienna and Kraków railway lines with surrounding corridors (Mappa dróg żelaznych: Warszawsko-Wiedeńskiej i Krakowskiej), compiled and published by Polish engineer Wilhelm Kolberg (1807–1877) and lithographed by Franz Malte in Stuttgart. National Library of Poland (ZZK 17 761), 5.5 MP scan.",
+			"categories": [
+				"1853 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 9,
+			"stem": "Franz Johann Joseph von Reilly - Southeastern Grand Duchy of Lithuania map Vienna 1789 74 MP (Polona ZZK 3 891)",
+			"description_en": "1789 Viennese hand-colored copperplate map of the southeastern Grand Duchy of Lithuania (Des Grosherzogthums Litauen ostsüdlicher Theil), published by Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching. National Library of Poland (ZZK 3 891), 74.0 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Lithuania",
+				"Franz Johann Joseph von Reilly",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793), Vienna 1789"
+		},
+		{
+			"seq": 11,
+			"stem": "Gerardus Mercator and Jodocus Hondius - Lithvania copperplate map Amsterdam 1609 144 MP (Polona ZZK 14 614)",
+			"description_en": "Monumental 1609 Amsterdam copperplate map of the Grand Duchy of Lithuania (Lithvania), originally compiled by Gerardus Mercator (1512–1594) and published by Jodocus Hondius (1563–1612). National Library of Poland (ZZK 14 614), 144.3 MP full-resolution scan.",
+			"categories": [
+				"1609 maps",
+				"Old maps of Lithuania",
+				"Gerardus Mercator"
+			],
+			"date_override": "1609"
+		},
+		{
+			"seq": 12,
+			"stem": "Michal Pietkiewicz - Carte de la Lithuanie russe Brussels 1832 72 MP (Polona ZZK 3 587)",
+			"description_en": "1832 Brussels lithographed political-geographical map of the historical Lithuanian and Belarusian lands under Russian rule (Carte de la Lithuanie russe), compiled by Polish émigré participant of the November Uprising Michał Pietkiewicz (d. 1834) and printed by Lith. de David et Chéon. National Library of Poland (ZZK 3 587), 72.3 MP full-resolution scan.",
+			"categories": [
+				"1832 maps",
+				"Old maps of Lithuania",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1832",
+			"author_override": "Michał Pietkiewicz (d. 1834), Brussels 1832"
+		},
+		{
+			"seq": 13,
+			"stem": "Tobias Mayer and Jan Nieprzecki - Magni Ducatus Lituaniae Homann Heirs map Nuremberg 1749 193 MP (Polona ZZK 2 895)",
+			"description_en": "Monumental 1749 Nuremberg hand-colored copperplate map of the Grand Duchy of Lithuania divided into voivodeships and districts (Magni Ducatus Lituaniae in suos Palatinatus et Districtus Divisus / Carte du Grand Duché de Lituanie), compiled by astronomer Tobias Mayer (1723–1762) from the geographical surveys of Jesuit cartographer Jan Nieprzecki (1718–1750) and published by Homann Heirs. National Library of Poland (ZZK 2 895), 192.8 MP full-resolution scan.",
+			"categories": [
+				"1749 maps",
+				"Old maps of Lithuania",
+				"Latin-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1749",
+			"author_override": "Tobias Mayer (1723–1762) after Jan Nieprzecki (1718–1750), published by Homann Heirs (Nuremberg, 1749)"
+		},
+		{
+			"seq": 14,
+			"stem": "Lucas Kilian - Portrait of Prince Mikolaj Krzysztof Radziwill the Orphan engraving pre-1638 (Polona G.10401)",
+			"description_en": "Pre-1638 Augsburg copperplate portrait of Prince Mikołaj Krzysztof \"the Orphan\" Radziwiłł (1549–1616), Duke of Olyka and Nesvizh and Voivode of Vilnius, engraved by Lucas Kilian (1579–1637) and published by Dominicus Custos. National Library of Poland (G.10401), 5.9 MP scan.",
+			"categories": [
+				"Lucas Kilian",
+				"1630s prints"
+			],
+			"date_override": "pre-1638"
+		},
+		{
+			"seq": 15,
+			"stem": "Wincenty Smokowski - Saint Adalbert of Prague Swiety Wojciech historical print 1852 (Polona G.63550 I)",
+			"description_en": "1852 historical portrait print of Saint Adalbert of Prague (Święty Wojciech, ca. 956–997) by Wincenty Smokowski (1797–1876). National Library of Poland (G.63550/I), 19.2 MP scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"Adalbert of Prague",
+				"1852 prints"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 16,
+			"stem": "Jean Audran after Claude Gillot - La Passion de la guerre exprimee par des satires guerriers etching pre-1756 (Polona G.44558 AFG.73 V)",
+			"description_en": "Pre-1756 French Baroque allegorical satirical etching La Passion de la guerre exprimée par des satires guerriers, engraved by Jean Audran (1667–1756) after Claude Gillot (1673–1722). National Library of Poland (G.44558/AFG.73/V), 32.8 MP scan.",
+			"categories": [
+				"Jean Audran",
+				"Claude Gillot"
+			],
+			"date_override": "pre-1756"
+		},
+		{
+			"seq": 17,
+			"stem": "Jeremias Falck - Portrait of King Wladyslaw IV Vasa engraving ca 1650 (Polona G.45496)",
+			"description_en": "Ca. 1650 Gdańsk Baroque oval copperplate portrait of Polish-Lithuanian King Władysław IV Vasa (1595–1648), engraved by Jeremias Falck (ca. 1610–1677) and published by Georg Förster. National Library of Poland (G.45496), 21.1 MP scan.",
+			"categories": [
+				"Jeremias Falck",
+				"Wladislaus IV of Poland",
+				"1650 prints"
+			],
+			"date_override": "ca. 1650"
+		},
+		{
+			"seq": 18,
+			"stem": "Wincenty Smokowski - Portrait of Ksawery Raumski zincograph Warsaw 1843 87 MP (Polona G.10409 III)",
+			"description_en": "1843 Warsaw zincograph portrait of Ksawery Raumski, engraved by Wincenty Smokowski (1797–1876) after Nowosielski and printed at the Zincography of the Bank of Poland. National Library of Poland (G.10409/III), 87.4 MP full-resolution scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"1843 prints"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 19,
+			"stem": "Wincenty Smokowski - Portrait of Stanislaw Poniatowski print 1852 (Polona G.63540 I)",
+			"description_en": "1852 historical portrait print of Stanisław Poniatowski by Wincenty Smokowski (1797–1876). National Library of Poland (G.63540/I), 10.8 MP scan.",
+			"categories": [
+				"Wincenty Smokowski",
+				"1852 prints"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 20,
+			"stem": "Gerard Edelinck - Portrait of French jurist Francois Pithou copperplate engraving 1700 67 MP (Polona G.26215 II)",
+			"description_en": "1700 Baroque engraved portrait of French jurist and humanist scholar François Pithou (1543–1621) by Gérard Edelinck (1640–1707), from Charles Perrault's Les Hommes illustres. National Library of Poland (G.26215/II), 67.4 MP full-resolution scan.",
+			"categories": [
+				"Gérard Edelinck",
+				"François Pithou",
+				"1700 prints"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 21,
+			"stem": "Matthaus Merian after Johann Paul Schwender - Cornerstone ceremony of Trinity Church in Regensburg 1627 70 MP (Polona G.9412 II)",
+			"description_en": "1627 Baroque historical broadside etching depicting the solemn cornerstone-laying ceremony held by the Regensburg City Council for the Protestant Dreieinigkeitskirche, engraved by Matthäus Merian the Elder (1593–1650) after Johann Paul Schwender. National Library of Poland (G.9412/II), 70.1 MP full-resolution scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Regensburg",
+				"1627 prints"
+			],
+			"date_override": "1627"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Portrait of Antoni Trembicki carte-de-visite photograph Warsaw 1861 (Polona F.119332 W)",
+			"description_en": "1861 Warsaw carte-de-visite albumen studio portrait of Antoni Trembicki by pioneer Polish photographer Karol Beyer (1818–1877). National Library of Poland (F.119332/W), 3.5 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Portrait of Stanislaw Eugeniusz Hiszpanski carte-de-visite photograph Warsaw 1861 (Polona F.119330 W)",
+			"description_en": "1861 Warsaw carte-de-visite albumen studio portrait of Warsaw master shoemaker and 1861 Civic Delegation member Stanisław Eugeniusz Hiszpański (1815–1890), by Karol Beyer (1818–1877). National Library of Poland (F.119330/W), 3.5 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of August Trzetrzewinski photograph Warsaw 1861 (Polona F.2544)",
+			"description_en": "1861 Warsaw albumen studio portrait of August Trzetrzewiński by Karol Beyer (1818–1877). National Library of Poland (F.2544), 1.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Portrait of Jozef Ignacy Kraszewski with mourning armband Warsaw 1861 (Polona F.119331 W)",
+			"description_en": "1861 Warsaw carte-de-visite albumen portrait of Polish novelist and historian Józef Ignacy Kraszewski (1812–1887) wearing a patriotic mourning armband during the 1861 Warsaw demonstrations, photographed by Karol Beyer (1818–1877). National Library of Poland (F.119331/W), 3.7 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Józef Ignacy Kraszewski",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 29,
+			"stem": "Gaetano Donizetti - Preghiera from La Favorite score title page Warsaw 1841 (Polona Mus.III.128.718 Cim.)",
+			"description_en": "1841 Warsaw engraved score page of the Preghiera from Gaetano Donizetti's (1797–1848) opera La Favorite (Faworyta). National Library of Poland (Mus.III.128.718 Cim.), 25.7 MP scan.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"1840s music"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 30,
+			"stem": "Gaetano Donizetti arranged by Wilhelm Troschel - Maria di Rohan Cavatina Sennewald title page Warsaw ca 1870 (Polona Mus.III.154.024)",
+			"description_en": "Ca. 1870 Warsaw title page of Cavatina from Gaetano Donizetti's (1797–1848) Maria di Rohan, arranged by Polish singer-composer Wilhelm Troschel (1823–1887) and published by G. Sennewald. National Library of Poland (Mus.III.154.024), 23.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Vincenzo Bellini arranged by Wilhelm Troschel - La Sonnambula Lunatyczka Sennewald title page Warsaw ca 1870 (Polona Mus.III.163.043)",
+			"description_en": "Ca. 1870 Warsaw title page of Vincenzo Bellini's (1801–1835) La Sonnambula (Lunatyczka), arranged by Wilhelm Troschel (1823–1887) and published by G. Sennewald. National Library of Poland (Mus.III.163.043), 20.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 32,
+			"stem": "Vincenzo Bellini arranged by Luigi Truzzi - La Sonnambula Ricordi engraved title page Milan ca 1850 (Polona Mus.II.17.784)",
+			"description_en": "Ca. 1850 Milan engraved vocal-score title page of Vincenzo Bellini's (1801–1835) opera La Sonnambula, arranged by Luigi Truzzi (1799–1864) and published by Giovanni Ricordi. National Library of Poland (Mus.II.17.784), 32.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Karol Kurpinski - Polonaise and Mazurka dedicated to Genowefa Puslowska score Warsaw ca 1821 (Polona Mus.II.17.294 Cim.)",
+			"description_en": "Ca. 1821 Warsaw engraved title page of Polish Romantic composer Karol Kurpiński's (1785–1857) Polonez do tańcowania i mazurek dedicated to Countess Genowefa Pusłowska. National Library of Poland (Mus.II.17.294 Cim.), 11.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1820s music"
+			],
+			"date_override": "ca. 1821"
+		},
+		{
+			"seq": 34,
+			"stem": "Karol Kurpinski - Polski taniec performed at the Viceroy Ball title page Warsaw 1820 (Polona Mus.II.17.300 Cim.)",
+			"description_en": "1820 Warsaw engraved title page of Karol Kurpiński's (1785–1857) Polski taniec performed at the Viceroy's ball in Warsaw. National Library of Poland (Mus.II.17.300 Cim.), 11.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1820s music"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 35,
+			"stem": "Vincenzo Bellini arranged by Wilhelm Troschel - I Puritani quartet excerpt Sennewald title page Warsaw ca 1880 (Polona Mus.III.95.432)",
+			"description_en": "Ca. 1880 Warsaw title page of a quartet excerpt from Vincenzo Bellini's (1801–1835) opera I Puritani, arranged by Wilhelm Troschel (1823–1887) and published by G. Sennewald. National Library of Poland (Mus.III.95.432), 29.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
