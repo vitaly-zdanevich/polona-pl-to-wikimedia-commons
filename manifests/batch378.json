@@ -1,0 +1,252 @@
+{
+	"batch": 378,
+	"summary": "Polona Batch 378 (1507 Nuremberg Hieronymus Holtzel Vademecum Missale itinerantium & 1661 Amsterdam Michael Radau Orator Extemporaneus, 168 MP 1871 Vienna Josef von Scheda Paris Central-Europa sheet, 148 MP 1859 Vienna Artaria Carlo Cerri Italia road & postal map & 80 MP 1669 London Richard Blome/Nicolas Sanson Poland map, eight 1861-1875 Teodor Szajnok Lviv studio portraits incl. Julia Branicka & Maria Potocka, two 1867 Klosy front pages, 1823 Leipzig Breitkopf & Hartel Niccolo Paganini 24 Caprices first German edition, 1872 Wladyslaw Krogulski Moniuszko Elegy portrait cover, 1861 Moniuszko Trzy chwile Krakowiaka, 1837 Jozef Brzowski Mazurkas & Chopin/Sarasate scores)",
+	"creator_death_years": {
+		"Radau, Michael (1617-1687)": 1687,
+		"Scheda, Josef von (1815-1888). Autor Rysunki": 1888,
+		"Szajnok, Teodor (1833-1894)": 1894,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Chopin, Fryderyk (1810-1849) Kompozytor": 1849,
+		"Krogulski, Władysław (1843-1934)": 1934,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Brzowski, Józef (1805-1888)": 1888,
+		"Paganini, Niccolò (1782-1840)": 1840
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Michael Radau - Orator Extemporaneus Seu Artis Oratoriae Breviarium title page Amsterdam 1661 (Polona BJ Bien. A. VI. 9 b)",
+			"description_en": "1661 Amsterdam Baroque title page of Braunsberg Jesuit rhetorician Michael Radau's (1617–1687) influential rhetorical manual Orator Extemporaneus, Seu Artis Oratoriae Breviarium Bipartitum, edited by Adam Motkowski and printed by Jacob van Meurs. Jagiellonian Library (BJ Bien. A. VI. 9 (b)), 10.1 MP scan.",
+			"categories": [
+				"1661 books",
+				"Latin-language books",
+				"Michael Radau",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1661"
+		},
+		{
+			"seq": 2,
+			"stem": "Vademecum Missale itinerantium red Gothic title page Nuremberg Hieronymus Holtzel 1507 (Polona SD Inc.Qu.502 adl.)",
+			"description_en": "24 September 1507 Nuremberg red Gothic Renaissance title page of the portable travelers' missal Vademecum: Missale itinerantium seu Missae peculiares valde devotae, printed by Hieronymus Höltzel (d. post 1532). National Library of Poland (SD Inc.Qu.502 adl.), 8.0 MP scan.",
+			"categories": [
+				"1507 books",
+				"Latin-language books",
+				"Missals",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1507-09-24",
+			"author_override": "Printed by Hieronymus Höltzel (Nuremberg, 24 September 1507)"
+		},
+		{
+			"seq": 3,
+			"stem": "Josef von Scheda - General-Karte von Central-Europa Paris sheet Vienna 1871 168 MP (Polona ZZK 12 050)",
+			"description_en": "Monumental 1871 Vienna finely hachured topographical sheet of northern France and Paris from the 47-sheet General-Karte von Central-Europa, drafted and published by Austro-Hungarian military cartographer Josef von Scheda (1815–1888). National Library of Poland (ZZK 12 050), 167.7 MP full-resolution scan.",
+			"categories": [
+				"1871 maps",
+				"Old maps of Paris",
+				"German-language maps"
+			],
+			"date_override": "1871"
+		},
+		{
+			"seq": 4,
+			"stem": "Carlo Cerri - Carta stradale e postale dell Italia road and postal map Vienna Artaria 1859 148 MP (Polona ZZK 13 213)",
+			"description_en": "Monumental 1859 Vienna copperplate road and postal map of Italy (Carta stradale e postale dell'Italia) based on cartographer Carlo Cerri (fl. 1840–1860) and published by Artaria e Compagni. National Library of Poland (ZZK 13 213), 148.0 MP full-resolution scan.",
+			"categories": [
+				"1859 maps",
+				"Old maps of Italy",
+				"Italian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1859",
+			"author_override": "Carlo Cerri (fl. 1840–1860), published by Artaria & Co. (Vienna, 1859)"
+		},
+		{
+			"seq": 6,
+			"stem": "Richard Blome Francis Lamb and Nicolas Sanson - A Mapp of the Estates of the Crowne of Poland London 1669 80 MP (Polona ZZK 14 662)",
+			"description_en": "1669 London Baroque copperplate map of the Polish-Lithuanian Commonwealth (A mapp of the estates of the Crowne of Poland) after Royal Geographer Nicolas Sanson (1600–1667), engraved by Francis Lamb and published by Richard Blome (1641–1705). National Library of Poland (ZZK 14 662), 80.4 MP full-resolution scan.",
+			"categories": [
+				"1669 maps",
+				"Old maps of Poland",
+				"Richard Blome",
+				"Nicolas Sanson",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1669",
+			"author_override": "Richard Blome (1641–1705) after Nicolas Sanson (1600–1667), engraved by Francis Lamb (London, 1669)"
+		},
+		{
+			"seq": 17,
+			"stem": "Teodor Szajnok - Portrait of Julia Branicka nee Potocka carte-de-visite Lviv ca 1875 (Polona F.13881)",
+			"description_en": "Ca. 1875 Lviv carte-de-visite albumen studio portrait of Countess Julia Branicka née Potocka (1854–1921), photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.13881), 6.0 MP scan.",
+			"categories": [
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 18,
+			"stem": "Teodor Szajnok - Portrait of Maria Potocka nee Sanguszko carte-de-visite Lviv ca 1875 (Polona F.15084)",
+			"description_en": "Ca. 1875 Lviv carte-de-visite albumen studio portrait of Countess Maria Potocka née Sanguszko (1830–1903), photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.15084), 3.9 MP scan.",
+			"categories": [
+				"Maria Potocka",
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 19,
+			"stem": "Teodor Szajnok - Portrait of Maria Jadwiga and Stanislaw Stadnicki carte-de-visite Lviv 1863 (Polona F.15030 AFF.III-34)",
+			"description_en": "1863 Lviv carte-de-visite albumen double portrait of Maria Jadwiga and Stanisław Stadnicki (1836–1900), photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.15030/AFF.III-34), 3.8 MP scan.",
+			"categories": [
+				"1863 photographs"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 20,
+			"stem": "Teodor Szajnok - Portrait of Teresa Kownacka nee Litynska carte-de-visite Lviv pre-1862 (Polona F.15119)",
+			"description_en": "Pre-1862 Lviv carte-de-visite albumen studio portrait of Teresa Kownacka née Lityńska, photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.15119), 3.8 MP scan.",
+			"categories": [
+				"1862 photographs"
+			],
+			"date_override": "pre-1862"
+		},
+		{
+			"seq": 21,
+			"stem": "Teodor Szajnok - Portrait of an Unidentified Woman in Crinoline Lviv ca 1862 (Polona F.13905)",
+			"description_en": "Ca. 1862 Lviv carte-de-visite albumen studio portrait of an unidentified lady in crinoline dress, photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.13905), 5.4 MP scan.",
+			"categories": [
+				"1862 photographs"
+			],
+			"date_override": "ca. 1862"
+		},
+		{
+			"seq": 22,
+			"stem": "Teodor Szajnok - Portrait of an Elderly Woman from the Stadnicki Circle Lviv pre-1862 (Polona F.15028)",
+			"description_en": "Pre-1862 Lviv carte-de-visite albumen studio portrait of an elderly lady from the Stadnicki family circle of Radawiec Wielki and Osmolice, photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.15028), 3.8 MP scan.",
+			"categories": [
+				"1862 photographs"
+			],
+			"date_override": "pre-1862"
+		},
+		{
+			"seq": 23,
+			"stem": "Teodor Szajnok - Portrait of a Gentleman in Polish Kontusz Coat Lviv ca 1863 20 MP (Polona F.87736 AFF.I-77)",
+			"description_en": "Ca. 1863 Lviv albumen studio full-length portrait of a gentleman wearing Polish national dress (czamara), photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.87736/AFF.I-77), 20.4 MP scan.",
+			"categories": [
+				"1863 photographs"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 24,
+			"stem": "Teodor Szajnok - Portrait of Maria Potocka with Daughters Julia and Klementyna Lviv ca 1861 (Polona F.113811)",
+			"description_en": "Ca. 1861 Lviv carte-de-visite albumen group portrait of Countess Maria Potocka née Sanguszko (1830–1903) with her young daughters Julia and Klementyna, photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.113811), 5.3 MP scan.",
+			"categories": [
+				"Maria Potocka",
+				"1861 photographs"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy illustrated weekly Vol. 5 No. 129 19 December 1867 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 5, No. 129, 19 December 1867) featuring a mountain landscape wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 14.5 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867-12-19",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1867)"
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy illustrated weekly Vol. 4 No. 99 22 May 1867 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 4, No. 99, 22 May 1867) featuring a portrait wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 14.0 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867-05-22",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1867)"
+		},
+		{
+			"seq": 27,
+			"stem": "Frederic Chopin arranged by Pablo de Sarasate - Nocturne Op. 9 No. 2 violin and piano score Moscow Gutheil ca 1880 (Polona Mus.III.104.410)",
+			"description_en": "Ca. 1880 Moscow engraved score opening of Frédéric Chopin's (1810–1849) Nocturne in E-flat major Op. 9 No. 2 transcribed for violin and piano by Spanish virtuoso Pablo de Sarasate (1844–1908), published by A. Gutheil. National Library of Poland (Mus.III.104.410), 25.1 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Pablo de Sarasate",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Frederic Chopin edited by Julian Fontana - Fantaisie-Impromptu Op. 66 piano score opening Berlin Schlesinger ca 1860 (Polona Mus.III.112.855)",
+			"description_en": "Ca. 1860 Berlin early engraved piano score opening of Frédéric Chopin's (1810–1849) Fantaisie-Impromptu in C-sharp minor Op. 66, edited by Julian Fontana (1810–1869) and published by Ad. Mt. Schlesinger. National Library of Poland (Mus.III.112.855), 18.2 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Wladyslaw Krogulski - Elegja na smierc Stanislawa Moniuszki portrait title page Warsaw Kaufmann 1872 (Polona Mus.III.128.945 Cim.)",
+			"description_en": "1872 Warsaw commemorative lithographed title page with an oval portrait of Stanisław Moniuszko (1819–1872) on Władysław Krogulski's (1843–1934) Elegja na śmierć St. Moniuszki for piano, published by Józef Kaufmann. National Library of Poland (Mus.III.128.945 Cim.), 24.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Władysław Krogulski (1843-1934)",
+				"Stanisław Moniuszko",
+				"1870s music"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanislaw Moniuszko - Trzy chwile Krakowiaka dedicated to Jozef Nowakowski title page Warsaw 1861 (Polona BJ Muz. 32434 III 20)",
+			"description_en": "1861 Warsaw decorative lithographed title page of Stanisław Moniuszko's (1819–1872) vocal cycle Trzy chwile Krakowiaka (lyrics by Włodzimierz Wolski, 1824–1882), dedicated to Józef Nowakowski and published by Gebethner i Wolff. Jagiellonian Library (BJ Muz. 32434 III/20), 11.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Brzowski - Quatre Mazurkas pour le piano-forte Op. 8 title page Leipzig Kistner 1837 (Polona BJ Muz. 914 III)",
+			"description_en": "1837 Leipzig and Moscow engraved title page of Polish composer Józef Brzowski's (1805–1888) Quatre mazurkas pour le piano-forté Op. 8, dedicated to Karolina Pawłowska and published by Fr. Kistner & C. F. W. Siegel. Jagiellonian Library (BJ Muz. 914 III), 14.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Brzowski",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 34,
+			"stem": "Niccolo Paganini - 24 Caprices pour le Violon first German edition title page Leipzig Breitkopf und Hartel 1823 (Polona Mus.III.77.285)",
+			"description_en": "1823 Leipzig first German edition calligraphic engraved title page of Italian violin virtuoso Niccolò Paganini's (1782–1840) landmark 24 Caprices pour le Violon (Op. 1), published by Breitkopf & Härtel. National Library of Poland (Mus.III.77.285), 12.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Niccolò Paganini",
+				"1820s music"
+			],
+			"date_override": "1823"
+		}
+	]
+}
