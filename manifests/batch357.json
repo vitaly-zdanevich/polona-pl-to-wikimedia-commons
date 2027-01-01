@@ -1,0 +1,389 @@
+{
+	"batch": 357,
+	"summary": "Polona Batch 357 (1483 Verona Roberto Valturio De re militari illuminated incunabulum, 1514 Krakow Jan Haller Pope John XXI with Polish-Lithuanian-Krakow heraldic woodcut, 1512 Strasbourg Mikolaj z Blonia, 1528 Vienna Fabri/Logau, 1583 Torun Johann Sturm & 1664 Franeker Ulrik Huber/Wichert, seven 37-150 MP maps incl. 150 MP 1850 Seweryn Oleszczynski Warsaw plan, 145 MP 1859 Dufour/Thiers Vistula-Pregel, 70 MP 1700 Nicolas de Fer Varsovie skyline plan, 66 MP 1831 Florence Pianta di Warsavia, 58 MP 1825 Leonard Schmidtner Warsaw with 18 architectural vignettes, 50 MP 1771 London John Andrews Warsaw & 37 MP 1726 Bodenehr Warsovia, 116 MP 1854 Adolf Fryderyk Dietrich/Henryk Pillati Warsaw horse races & seven F. K. Dietrich views/tombs incl. 1830 Copernicus Monument, 67 MP Boleslaw V tomb, Queen Catherine Jagiellon Uppsala tomb, Wawel royal tombs, St. Mary Basilica & Belweder, three Karoli & Pusch portraits incl. soprano Regina Pinkert, 1797 London Handel Harpsichord Lessons / 1860-1868 Michal Kleofas Oginski / 1830 Kurpinski / Meyerbeer / Offenbach / Gounod scores)",
+	"creator_death_years": {
+		"Mikołaj z Błonia ( -ca 1448)": 1448,
+		"Jan XXI (papież ; ok. 1220-1277)": 1277,
+		"Logau, Jerzy (1484-1553)Fabri, Johann (1478-1541)": 1553,
+		"Sturm, Johann (1507-1589)": 1589,
+		"Valturio, Roberto (1413-1483) Autor": 1483,
+		"Schmidtner, Leonard (ok. 1800-ok. 1872)": 1872,
+		"Bodenehr, Gabriel (młodszy)": 1792,
+		"Fer, Nicolas de (1646-1720)": 1720,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Dietrich, Adolf Fryderyk (1817-1860)": 1860,
+		"Händel, Georg Friedrich (1685-1759)": 1759,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864,
+		"Ogiński, Michał Kleofas (1765-1833)": 1833,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Offenbach, Jacques (1819-1880). Kompozytor": 1880,
+		"Gounod, Charles (1818-1893)": 1893
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Krzysztof Wichert and Ulrik Huber - Disputatio historico-politica de majestate title page Franeker 1664 (Polona SD XVII.3.1964 adl.)",
+			"description_en": "1664 Franeker political-law disputation title page (Disputatio historico-politica de majestate) by Polish respondent Krzysztof Wichert under Dutch jurist Ulrik Huber (1636–1694), printed by Johannes Wellens. National Library of Poland (SD XVII.3.1964 adl.), 4.6 MP scan.",
+			"categories": [
+				"1664 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1664",
+			"author_override": "Krzysztof Wichert under praeses Ulrik Huber (1636–1694), printed by Johannes Wellens (Franeker, 1664)"
+		},
+		{
+			"seq": 2,
+			"stem": "Mikolaj z Blonia - Tractatus sacerdotalis post-incunabulum title page Strasbourg Johann Knoblouch 1512 (Polona 879 II Cim)",
+			"description_en": "1512 Strasbourg post-incunabulum title leaf of Polish canonist Mikołaj z Błonia's (d. ca. 1448) Tractatus sacerdotalis de sacramentis, printed by Johann Knoblouch (d. 1528). Princes Czartoryski Library in Kraków (879 II Cim), 17.3 MP scan.",
+			"categories": [
+				"1512 books",
+				"Latin-language books",
+				"Title pages",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1512"
+		},
+		{
+			"seq": 3,
+			"stem": "Pope John XXI Petrus Hispanus - Textus summularum heraldic woodcut title page Krakow Jan Haller 1514 (Polona BJ St. Dr. Cim. 4111)",
+			"description_en": "1514 Kraków Renaissance woodcut title page displaying the coats of arms of Poland (White Eagle), Lithuania (Pogoń), and Kraków on Pope John XXI's (Petrus Hispanus, ca. 1220–1277) Textus summularum, printed by Jan Haller (1467–1525). Jagiellonian Library (BJ St. Dr. Cim. 4111), 21.2 MP scan.",
+			"categories": [
+				"1514 books",
+				"Latin-language books",
+				"Johann Haller (printer)",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1514"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Fabri and Georg von Logau - Sermones aliquot salubres title page Vienna Johann Singriener 1528 (Polona BJ St. Dr. Cim. 6305)",
+			"description_en": "1528 Vienna Renaissance title page of Catholic theologian Johann Fabri's (1478–1541) Sermones aliquot salubres adversus Anabaptistas edited by Silesian humanist Georg von Logau (1484–1553), printed by Johann Singriener. Jagiellonian Library (BJ St. Dr. Cim. 6305), 25.1 MP scan.",
+			"categories": [
+				"1528 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1528"
+		},
+		{
+			"seq": 5,
+			"stem": "Johann Sturm - Neanisci five dialogues woodcut-bordered title page Torun Melchior Nering 1583 (Polona SD XVI.O.6231)",
+			"description_en": "1583 Toruń Renaissance schoolbook title page of Strasbourg humanist educator Johann Sturm's (1507–1589) Neanisci (Dialogi V), printed by Melchior Nering (d. 1587). National Library of Poland (SD XVI.O.6231), 10.1 MP scan.",
+			"categories": [
+				"1583 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1583"
+		},
+		{
+			"seq": 6,
+			"stem": "Roberto Valturio - Opera dell arte militare De re militari illuminated incunabulum Verona 1483 (Polona SD Inc.F.1149)",
+			"description_en": "17 February 1483 Verona Italian-language Renaissance incunabulum opening leaf of military engineer Roberto Valturio's (1413–1483) Opera dell'arte militare (translated by Paolo Ramusio, 1443–1506, printed by Boninus de Boninis, 1450–1528), featuring a hand-illuminated gold and polychrome floral initial. National Library of Poland (SD Inc.F.1149), 17.9 MP scan.",
+			"categories": [
+				"1483 books",
+				"Italian-language books",
+				"Roberto Valturio",
+				"National Library of Poland"
+			],
+			"date_override": "1483-02-17"
+		},
+		{
+			"seq": 7,
+			"stem": "Auguste Henri Dufour and Thunot Duvotenay - Carte du pays compris entre la Vistule et la Pregel Paris 1859 145 MP (Polona ZZK 25 386)",
+			"description_en": "Monumental 1859 Paris historical campaign map of East and West Prussia between the Vistula and Pregel rivers (Carte du pays compris entre la Vistule et la Pregel), drawn by Auguste Henri Dufour (1798–1865) and Thunot Duvotenay (1796–1875) for Adolphe Thiers (1797–1877), engraved by Charles Dyonnet, and published by Paulin. National Library of Poland (ZZK 25 386), 144.7 MP full-resolution scan.",
+			"categories": [
+				"1859 maps",
+				"Old maps of Prussia",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1859",
+			"author_override": "Auguste Henri Dufour (1798–1865) and Thunot Duvotenay (1796–1875), engraved by Charles Dyonnet, published by Paulin (Paris, 1859)"
+		},
+		{
+			"seq": 8,
+			"stem": "Seweryn Oleszczynski - Plan goroda Varshavy 1850 lithographed city map Warsaw 1850 150 MP (Polona ZZK 1 060)",
+			"description_en": "Monumental 1850 Russian-language lithographed city plan of Warsaw (Plan goroda Varshavy 1850), engraved by Seweryn Oleszczyński (1801–1876) at the Warsaw Educational District Lithography. National Library of Poland (ZZK 1 060), 150.4 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Warsaw",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1850",
+			"author_override": "Engraved by Seweryn Oleszczyński (1801–1876), Warsaw 1850"
+		},
+		{
+			"seq": 9,
+			"stem": "Leonard Schmidtner - Plan de Varsovie bordered by 18 architectural building views Warsaw 1825 58 MP (Polona ZZK 579)",
+			"description_en": "1825 Warsaw engraved city plan of Warsaw framed by 18 architectural vignette elevations of principal public buildings (Plan de Varsovie avec les principaux édifices de cette capitale), by Polish-German architect Leonard Schmidtner (ca. 1800–ca. 1872). National Library of Poland (ZZK 579), 57.8 MP full-resolution scan.",
+			"categories": [
+				"1825 maps",
+				"Old maps of Warsaw",
+				"French-language maps"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 10,
+			"stem": "Gabriel Bodenehr the Younger - Warsovia Warschau copperplate city plan Augsburg 1726 (Polona ZZK 20 202)",
+			"description_en": "1726 Augsburg Baroque copperplate fortification plan of Warsaw along the Vistula with bilingual German-Latin historical notes (Warsovia = Warschau), by Gabriel Bodenehr the Younger (1705–1792). National Library of Poland (ZZK 20 202), 37.2 MP scan.",
+			"categories": [
+				"1726 maps",
+				"Old maps of Warsaw",
+				"Gabriel Bodenehr"
+			],
+			"date_override": "1726"
+		},
+		{
+			"seq": 12,
+			"stem": "W. Poloski and V. Batelli - Pianta di Warsavia November Uprising map Florence 1831 66 MP (Polona ZZK 22 297)",
+			"description_en": "1831 Florence Italian copperplate city map of Warsaw issued during the Polish November Uprising (Pianta di Warsavia), drawn by W. Poloski, engraved by G. G., and published by V. Batelli e Figli. National Library of Poland (ZZK 22 297), 66.1 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Warsaw",
+				"Italian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1831",
+			"author_override": "Drawn by W. Poloski, engraved by G. G., published by V. Batelli e Figli (Florence, 1831)"
+		},
+		{
+			"seq": 13,
+			"stem": "Nicolas de Fer - Varsovie city plan and Vistula panoramic prospect Paris 1700 70 MP (Polona ZZK 1 227)",
+			"description_en": "1700 Paris Baroque copperplate city plan of Warsaw paired with a wide panoramic skyline view across the Vistula River (Varsovie), by French royal geographer Nicolas de Fer (1646–1720) and engraved by Antoine Coquart (1668–1707). National Library of Poland (ZZK 1 227), 69.9 MP full-resolution scan.",
+			"categories": [
+				"1700 maps",
+				"Old maps of Warsaw",
+				"Nicolas de Fer",
+				"French-language maps"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 14,
+			"stem": "John Andrews - A plan of the city of Warsaw copperplate map London 1771 50 MP (Polona ZZK 14 738)",
+			"description_en": "1771 London copperplate plan of Warsaw with numbered English key to royal palaces, churches, and districts (A plan of the city of Warsaw), engraved by John Andrews (1736–1809). National Library of Poland (ZZK 14 738), 50.3 MP full-resolution scan.",
+			"categories": [
+				"1771 maps",
+				"Old maps of Warsaw",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1771",
+			"author_override": "Engraved by John Andrews (1736–1809), London 1771"
+		},
+		{
+			"seq": 15,
+			"stem": "Fryderyk Krzysztof Dietrich after Johan Peringskiold - Tomb of Queen Catherine Jagiellon in Uppsala Cathedral 1830 (Polona G.10911)",
+			"description_en": "1830 aquatint engraving depicting the Renaissance marble funerary monument of Polish-Swedish Queen Catherine Jagiellon (1526–1583) in Uppsala Cathedral (Monum. Sereniss. Reginae Catharinae Jagellonicae in Templo Cathedrali Upsalensi), by Fryderyk Krzysztof Dietrich (1779–1847) after Johan Peringskiöld (1654–1720). National Library of Poland (G.10911), 14.0 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Catherine Jagiellon",
+				"1830 prints"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 16,
+			"stem": "Fryderyk Krzysztof Dietrich - View of Krakowskie Przedmiescie and Sigismund Column Warsaw 1827-1829 (Polona G.33976 WAF 658)",
+			"description_en": "1827–1829 Warsaw architectural aquatint depicting Krakowskie Przedmieście and Sigismund's Column (Vue du faubourg de Cracovie prise du côté de la Colonne du Roi Sigismond), by Fryderyk Krzysztof Dietrich (1779–1847), published by Antoni Dal Trozzo. National Library of Poland (G.33976/WAF 658), 6.0 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Krakowskie Przedmieście Street in Warsaw",
+				"1820s prints"
+			],
+			"date_override": "1827-1829"
+		},
+		{
+			"seq": 17,
+			"stem": "Fryderyk Krzysztof Dietrich after Michal Stachowicz - Tombs of King Wladyslaw I and King Casimir III in Wawel Cathedral 1822-1827 (Polona G.10952)",
+			"description_en": "1822–1827 double-plate aquatint depicting the Gothic royal canopy tombs of King Władysław I the Elbow-High (Monumentum Regis Lokietek) and King Casimir III the Great (Monumentum Casimiri Magni) in Wawel Cathedral, Kraków, engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Michał Stachowicz (1768–1825). National Library of Poland (G.10952), 6.0 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Michał Stachowicz",
+				"Wawel Cathedral",
+				"1820s prints"
+			],
+			"date_override": "1822-1827"
+		},
+		{
+			"seq": 18,
+			"stem": "Fryderyk Krzysztof Dietrich - St. Mary Basilica in Krakow Kosciol Panny Maryi etching 1835 (Polona G.11414 I)",
+			"description_en": "1835 architectural vignette engraving of St. Mary's Basilica on the Main Market Square in Kraków (Kościół Panny Maryi w Krakowie), by Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.11414/I), 13.5 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Saint Mary Basilica in Kraków",
+				"1835 prints"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 19,
+			"stem": "Adolf Fryderyk Dietrich after Henryk Pillati - Horse races in Warsaw peasant race aquatint 1854 116 MP (Polona G.7843 III)",
+			"description_en": "Monumental 1854 Warsaw aquatint depicting the peasant horse race at Mokotów Field (Wyścigi konne w Warszawie - Gonitwa włościańska), engraved by Adolf Fryderyk Dietrich (1817–1860) after Polish genre painter Henryk Pillati (1832–1894). National Library of Poland (G.7843/III), 115.9 MP full-resolution scan.",
+			"categories": [
+				"Henryk Pillati",
+				"Horse racing in art",
+				"1854 prints"
+			],
+			"date_override": "1854"
+		},
+		{
+			"seq": 20,
+			"stem": "Fryderyk Krzysztof Dietrich after Piwarski and Thorvaldsen - Nicolaus Copernicus Monument Warsaw 1830 (Polona G.10922)",
+			"description_en": "1830 Warsaw commemorative aquatint of Bertel Thorvaldsen's (1770–1844) bronze statue of Nicolaus Copernicus unveiled on 11 May 1830 (Nicolao Copernico Grata Patria Nat. 1473 † 1543), engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Jan Feliks Piwarski (1794–1859). National Library of Poland (G.10922), 16.5 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Nicolaus Copernicus Monument in Warsaw",
+				"1830 prints"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Krzysztof Dietrich after Michal Stachowicz - Tomb of Duke Boleslaw V the Chaste Monumentum Boleslai Pudici 1822-1827 67 MP (Polona G.10904 III)",
+			"description_en": "1822–1827 aquatint engraving depicting the Baroque wall monument of Polish High Duke Bolesław V the Chaste (Monumentum Boleslai Pudici) in Kraków, engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Michał Stachowicz (1768–1825). National Library of Poland (G.10904/III), 66.8 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Michał Stachowicz",
+				"1820s prints"
+			],
+			"date_override": "1822-1827"
+		},
+		{
+			"seq": 22,
+			"stem": "Fryderyk Krzysztof Dietrich - View of Belweder Palace in Warsaw aquatint 1835 (Polona G.4165)",
+			"description_en": "1835 Warsaw architectural aquatint depicting the Neoclassical garden facade of Belweder Palace (Widok Belwederu w Warszawie), by Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.4165), 5.0 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Belweder",
+				"1835 prints"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 25,
+			"stem": "Karoli and Pusch - Portrait of actress Aleksandra Lude photograph Warsaw ca 1885 (Polona F.636)",
+			"description_en": "Ca. 1885 Warsaw theatrical studio albumen portrait of Polish stage actress Aleksandra Lüde (1853–1920), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 6, Warsaw). National Library of Poland (F.636), 6.0 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 28,
+			"stem": "Karoli and Pusch - Operatic soprano Regina Pinkert in stage costume photograph Warsaw 1880-1890 (Polona F.3675)",
+			"description_en": "1880–1890 Warsaw full-length theatrical studio albumen portrait of Polish-Italian coloratura soprano Regina Pinkert (1869–1931) in operatic stage costume, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 6, Warsaw). National Library of Poland (F.3675), 6.0 MP scan.",
+			"categories": [
+				"Regina Pinkert",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1880-1890",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 29,
+			"stem": "Karoli and Pusch - Portrait of Zofia Lebrun photograph Warsaw ca 1880 (Polona F.3455)",
+			"description_en": "Ca. 1880 Warsaw theatrical studio albumen portrait of Zofia Lebrun, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.3455), 6.0 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 30,
+			"stem": "George Frideric Handel - Lessons for the Harpsichord Samuel Arnold edition title page London 1787-1797 (Polona Mus.III.145.889)",
+			"description_en": "1787–1797 London engraved title page of Samuel Arnold's complete edition of George Frideric Handel's (1685–1759) Lessons for the Harpsichord, first published in the year 1720. National Library of Poland (Mus.III.145.889), 22.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Georg Friedrich Händel",
+				"1790s music"
+			],
+			"date_override": "1787-1797"
+		},
+		{
+			"seq": 31,
+			"stem": "Giacomo Meyerbeer - Le Prophete Brandus ornamental engraved title page Paris ca 1850 (Polona Mus.III.96.482)",
+			"description_en": "Ca. 1850 Paris ornamental engraved vocal-score title page of Giacomo Meyerbeer's (1791–1864) grand opera Le Prophète (libretto by Eugène Scribe, 1791–1861), published by Brandus et Cie. National Library of Poland (Mus.III.96.482), 24.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giacomo Meyerbeer",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 32,
+			"stem": "Michal Kleofas Oginski - Les Adieux a la Patrie Polonaise celebre title page Leipzig Krakow ca 1868 (Polona BJ Muz. 13194 III)",
+			"description_en": "Ca. 1868 Leipzig/Kraków title page of Prince Michał Kleofas Ogiński's (1765–1833) famous polonaise Les Adieux à la Patrie (Pożegnanie Ojczyzny), published by Carl Schulze. Jagiellonian Library (BJ Muz. 13194 III), 13.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Michał Kleofas Ogiński",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1868"
+		},
+		{
+			"seq": 33,
+			"stem": "Karol Kurpinski - Duma o generale Jasinskim engraved vocal score Warsaw ca 1830 (Polona BJ Muz. 39040 II)",
+			"description_en": "Ca. 1830 Warsaw engraved patriotic song score Duma o generale Jasińskim (commemorating Kościuszko Uprising General Jakub Jasiński) by Karol Kurpiński (1785–1857). Jagiellonian Library (BJ Muz. 39040 II), 9.2 MP scan.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 34,
+			"stem": "Michal Kleofas Oginski - Cztery ulubione polonezy No. 2 illustrated title page Warsaw ca 1860 (Polona Mus.III.154.997)",
+			"description_en": "Ca. 1860 Warsaw lithographed title page with vignette of noble couple dancing the polonaise for Michał Kleofas Ogiński's (1765–1833) Cztery ulubione polonezy No. 2, published by J. Kaufmann i Spółka. National Library of Poland (Mus.III.154.997), 29.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Michał Kleofas Ogiński",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Jacques Offenbach - Opowiesci Hoffmanna Tales of Hoffmann Echo Muzyczne score Warsaw 1885 (Polona Mus.III.85.600)",
+			"description_en": "1885 Warsaw music supplement page of Jacques Offenbach's (1819–1880) Opowieści Hoffmanna (Les Contes d'Hoffmann), published by Echo Muzyczne, Teatralne i Artystyczne. National Library of Poland (Mus.III.85.600), 12.7 MP scan.",
+			"categories": [
+				"Jacques Offenbach",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 36,
+			"stem": "Charles Gounod - Ave Maria Zdrowas Marja Hoesick vocal score Warsaw ca 1870 (Polona Mus.III.122.125)",
+			"description_en": "Ca. 1870 Warsaw engraved score page of Charles Gounod's (1818–1893) Ave Maria (Zdrowaś Marja) from the Désirée Artôt concert repertoire, published by Ferdynand Wilhelm Hoesick (1835–1900). National Library of Poland (Mus.III.122.125), 20.6 MP scan.",
+			"categories": [
+				"Charles Gounod",
+				"Sheet music",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
