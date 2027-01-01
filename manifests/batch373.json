@@ -1,0 +1,312 @@
+{
+	"batch": 373,
+	"summary": "Polona Batch 373 (42 MP 1521 Krakow hand-colored Maciej of Miechow Chronica Polonorum, 1559 Basel Marianus Scotus & Martin of Opava Chronica, 1494 Nuremberg Breviarium Cracoviense & 1653 Rome Szymon Starowolski Breviarium, six 15-63 MP maps of Russia & Europe incl. 58 MP Tallis/Rapkin vignette Russia in Europe, 63 MP 1840 Cruchley, 52 MP Chambers, 1822 & pre-1860 Sidney Hall & 1835 Warsaw Kosminski Europa, 64 MP & 18 MP 1633 Wilhelm Hondius after Van Dyck portraits of Infanta Isabella Clara Eugenia & King Frederick V of Bohemia, 49 MP James McArdell after Van Dyck Finding of Moses mezzotint, 77 MP Giacomo Brogi Paestum Temple of Neptune, four 68-71 MP Felix Bonfils albumen prints of Athens Erechtheion & Olympieion, Damascus Umayyad Mosque & Jerusalem Holy Sepulchre, 1861 Karol Beyer Adolf Kurtz, 1866 Klosy front page, and first-edition 1833 Leipzig Chopin Nocturnes Op. 9 No. 2 & 1839 Leipzig Chopin 24 Preludes Op. 28 plus 1875-1890 Chopin scores)",
+	"creator_death_years": {
+		"Starowolski, Szymon (1588-1656)": 1656,
+		"Marianus Scotus (1028-1082?)": 1082,
+		"Maciej z Miechowa (ok. 1457-1523)": 1523,
+		"Hondius, Wilhelm (po 1597-1652). Rytownik": 1652,
+		"McArdell, James (ca 1729-1765). Rytownik": 1765,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Brogi, Giacomo (1822-1881)": 1881,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Chopin, Fryderyk (1810-1849). Kompozytor": 1849
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Szymon Starowolski - Breviarium iuris pontificii Baroque title page Rome 1653 (Polona SD XVII.3.1854)",
+			"description_en": "1653 Rome Baroque title page with heraldic woodcut of Polish historian and canonist Szymon Starowolski's (1588–1656) Breviarium iuris pontificii, printed by Francesco Moneta for Giovanni Battista and Giuseppe Corvo. National Library of Poland (SD XVII.3.1854), 5.0 MP scan.",
+			"categories": [
+				"1653 books",
+				"Latin-language books",
+				"Szymon Starowolski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1653"
+		},
+		{
+			"seq": 4,
+			"stem": "Breviarium Cracoviense Gnesnense et Posnaniense red-and-black incunabulum leaf Nuremberg Kasper Hochfeder 1494 (Polona BJ St. Dr. Inc. 3079)",
+			"description_en": "1494 Nuremberg red-and-black Gothic incunabulum opening leaf of the Polish liturgical Breviarium Cracoviense, Gnesnense et Posnaniense, printed by Kasper Hochfeder. Jagiellonian Library (BJ St. Dr. Inc. 3079), 18.0 MP scan.",
+			"categories": [
+				"1494 books",
+				"Latin-language books",
+				"Breviaries",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1494",
+			"author_override": "Printed by Kasper Hochfeder (Nuremberg, 1494)"
+		},
+		{
+			"seq": 6,
+			"stem": "Marianus Scotus and Martin of Opava - Chronica first-edition title page Basel Johann Oporinus 1559 (Polona 28 III Cim)",
+			"description_en": "1559 Basel first printed edition title page of Irish medieval chronicler Marianus Scotus's (1028–1082/83) World Chronicle (Chronica) together with Martin of Opava's (ca. 1208–1279) Chronicon pontificum et imperatorum, bearing Johann Oporinus's Arion-on-dolphin printer's mark and printed by Jakob Kündig (1537–1564). Princes Czartoryski Library, National Museum in Kraków (28 III Cim), 31.5 MP scan.",
+			"categories": [
+				"1559 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1559"
+		},
+		{
+			"seq": 7,
+			"stem": "Maciej of Miechow - Chronica Polonorum hand-colored Renaissance woodcut title page Krakow Hieronim Wietor 1521 42 MP (Polona SD XVI.F.610 adl.)",
+			"description_en": "1 December 1521 Kraków hand-colored Renaissance architectural woodcut title page depicting Saint Stanislaus and Polish heraldic shields on Maciej of Miechów's (Miechowita, ca. 1457–1523) Chronica Polonorum (the first printed history of Poland), edited by Jost Ludwik Decjusz and printed by Hieronim Wietor. National Library of Poland (SD XVI.F.610 adl.), 41.8 MP full-resolution scan.",
+			"categories": [
+				"1521 books",
+				"Latin-language books",
+				"Maciej Miechowita",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1521-12-01"
+		},
+		{
+			"seq": 10,
+			"stem": "Sidney Hall - Russia hand-colored map London Longman pre-1860 (Polona ZZK 22 876)",
+			"description_en": "Pre-1860 London hand-colored engraved map of European Russia and Congress Poland (Russia), engraved by Sidney Hall and published by Longman & Co. National Library of Poland (ZZK 22 876), 38.2 MP scan.",
+			"categories": [
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1860",
+			"author_override": "Engraved by Sidney Hall, published by Longman & Co. (London, pre-1860)"
+		},
+		{
+			"seq": 11,
+			"stem": "Sidney Hall - Russia copperplate map London Longman 1822 (Polona ZZK 22 881)",
+			"description_en": "1822 London hand-colored copperplate map of European Russia (Russia), drawn by Sidney Hall and published by Longman, Hurst, Rees, Orme & Brown. National Library of Poland (ZZK 22 881), 34.0 MP scan.",
+			"categories": [
+				"1822 maps",
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1822",
+			"author_override": "Drawn by Sidney Hall, published by Longman, Hurst, Rees, Orme & Brown (London, 1822)"
+		},
+		{
+			"seq": 12,
+			"stem": "John Rapkin and J. and F. Tallis - Russia in Europe vignette map London ca 1850 58 MP (Polona ZZK 23 580)",
+			"description_en": "Ca. 1850 London decorative steel-engraved map of European Russia with architectural corner vignettes (Russia in Europe), drawn by John Rapkin, engraved by T. Fleming, illustrated by A. H. Wray, and published by J. & F. Tallis. National Library of Poland (ZZK 23 580), 57.7 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "Drawn by John Rapkin, published by J. & F. Tallis (London, ca. 1850)"
+		},
+		{
+			"seq": 13,
+			"stem": "W. and R. Chambers - Russia in Europe color-lithographed map London and Edinburgh pre-1883 52 MP (Polona ZZK 27 039)",
+			"description_en": "Pre-1883 London and Edinburgh color-printed map of European Russia and the western borderlands (Russia in Europe), published by W. & R. Chambers. National Library of Poland (ZZK 27 039), 51.6 MP full-resolution scan.",
+			"categories": [
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1883",
+			"author_override": "W. & R. Chambers (London & Edinburgh, pre-1883)"
+		},
+		{
+			"seq": 14,
+			"stem": "Jozef Kosminski and Julian Cichocki - Europa Polish-language lithographed map Warsaw 1835 (Polona 1835 Europa)",
+			"description_en": "1835 Warsaw Polish-language lithographed map of Europe (Europa), published by Józef Kośmiński (b. ca. 1797) and engraved by Julian Cichocki. National Library of Poland, 15.2 MP scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Europe",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Józef Kośmiński (b. ca. 1797), engraved by Julian Cichocki (Warsaw, 1835)"
+		},
+		{
+			"seq": 15,
+			"stem": "George Frederick Cruchley - Russia in Europe hand-colored map London 1840 63 MP (Polona ZZK 23 007)",
+			"description_en": "1840 London hand-colored engraved map of European Russia (Russia in Europe), published by George Frederick Cruchley (1797–1880). National Library of Poland (ZZK 23 007), 62.7 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1840",
+			"author_override": "George Frederick Cruchley (1797–1880), London 1840"
+		},
+		{
+			"seq": 18,
+			"stem": "Wilhelm Hondius after Anthony van Dyck - Portrait of King Frederick V of Bohemia engraving 1633 (Polona G.1609 Sz.)",
+			"description_en": "1633 Baroque oval copperplate portrait of Elector Palatine and King Frederick V of Bohemia (Friderico D.G. Bohemiae Regi), engraved by Wilhelm Hondius (post 1597–1652) after Anthony van Dyck (1599–1641). National Library of Poland (G.1609/Sz.), 18.0 MP scan.",
+			"categories": [
+				"Willem Hondius",
+				"Anthony van Dyck",
+				"1633 prints"
+			],
+			"date_override": "1633"
+		},
+		{
+			"seq": 20,
+			"stem": "Wilhelm Hondius after Anthony van Dyck - Portrait of Infanta Isabella Clara Eugenia of Spain engraving 1633 64 MP (Polona G.1612 Sz.)",
+			"description_en": "1633 monumental Baroque oval copperplate portrait of Archduchess and Infanta Isabella Clara Eugenia of Spain in Poor Clare habit, engraved by Wilhelm Hondius (post 1597–1652) after Anthony van Dyck (1599–1641). National Library of Poland (G.1612/Sz.), 64.1 MP full-resolution scan.",
+			"categories": [
+				"Willem Hondius",
+				"Anthony van Dyck",
+				"Infanta Isabella Clara Eugenia of Spain",
+				"1633 prints"
+			],
+			"date_override": "1633"
+		},
+		{
+			"seq": 22,
+			"stem": "James McArdell after Anthony van Dyck - Finding of Moses Baroque mezzotint pre-1800 49 MP (Polona G.8450 III)",
+			"description_en": "18th-century Baroque mezzotint of the Finding of Moses (Znalezienie Mojżesza), engraved by Irish master James McArdell (ca. 1729–1765) after Anthony van Dyck (1599–1641). National Library of Poland (G.8450/III), 49.0 MP scan.",
+			"categories": [
+				"James McArdell",
+				"Anthony van Dyck",
+				"Finding of Moses",
+				"Mezzotints"
+			],
+			"date_override": "pre-1765"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Portrait of Adolf Kurtz carte-de-visite photograph Warsaw ca 1861 (Polona F.119289 W)",
+			"description_en": "Ca. 1861 Warsaw carte-de-visite albumen studio portrait of Polish economist and January Uprising activist Adolf Kurtz (1815–1877), photographed by Karol Beyer (1818–1877) and published by Józef Kaufmann & Co. National Library of Poland (F.119289/W), 3.5 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 26,
+			"stem": "Giacomo Brogi - Pesto Tempio di Nettuno Temple of Hera II albumen print ca 1875 77 MP (Polona F.12872 IV A)",
+			"description_en": "Ca. 1875 monumental albumen architectural photograph showing the full Doric exterior of the Temple of Hera II (traditionally called the Temple of Neptune) at Paestum, Italy (Pesto, tempio di Nettuno), by Florentine photographer Giacomo Brogi (1822–1881). National Library of Poland (F.12872/IV A), 76.5 MP full-resolution scan.",
+			"categories": [
+				"Photographs by Giacomo Brogi",
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Felix Bonfils - Acropolis of Athens Erechtheion from the east albumen print pre-1885 69 MP (Polona F.20403 AFF.III-54)",
+			"description_en": "Pre-1885 monumental mounted albumen photograph of the Erechtheion temple from the east on the Acropolis of Athens, by French photographer Félix Bonfils (1831–1885). National Library of Poland (F.20403/AFF.III-54), 68.7 MP full-resolution scan.",
+			"categories": [
+				"Félix Bonfils",
+				"1880s photographs"
+			],
+			"date_override": "pre-1885"
+		},
+		{
+			"seq": 28,
+			"stem": "Felix Bonfils - Tombeau de Saint Jean dans la grande mosquee Umayyad Mosque Damascus albumen print ca 1870 69 MP (Polona F.20404 AFF.III-54)",
+			"description_en": "Ca. 1870 monumental mounted albumen photograph of the Shrine of Saint John the Baptist inside the Umayyad Mosque in Damascus (Tombeau de Saint Jean dans la grande mosquée), by French photographer Félix Bonfils (1831–1885). National Library of Poland (F.20404/AFF.III-54), 68.6 MP full-resolution scan.",
+			"categories": [
+				"Félix Bonfils",
+				"Umayyad Mosque",
+				"1870 photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Felix Bonfils - Temple of Olympian Zeus and Acropolis of Athens albumen print pre-1885 68 MP (Polona F.20396 AFF.III-54)",
+			"description_en": "Pre-1885 monumental mounted albumen photograph of the Corinthian columns of the Temple of Olympian Zeus with the Acropolis of Athens in the background, by French photographer Félix Bonfils (1831–1885). National Library of Poland (F.20396/AFF.III-54), 67.6 MP full-resolution scan.",
+			"categories": [
+				"Félix Bonfils",
+				"1880s photographs"
+			],
+			"date_override": "pre-1885"
+		},
+		{
+			"seq": 30,
+			"stem": "Felix Bonfils - Interieur du Saint-Sepulcre Church of the Holy Sepulchre Jerusalem albumen print ca 1870 71 MP (Polona F.20335 AFF.III-54)",
+			"description_en": "Ca. 1870 monumental mounted albumen photograph of the Edicule interior of the Church of the Holy Sepulchre in Jerusalem (Intérieur du Saint-Sépulcre), by French photographer Félix Bonfils (1831–1885). National Library of Poland (F.20335/AFF.III-54), 70.9 MP full-resolution scan.",
+			"categories": [
+				"Félix Bonfils",
+				"Holy Sepulchre",
+				"1870 photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy illustrated weekly Vol. 2 No. 30 24 January 1866 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 2, No. 30, 24 January 1866) featuring an alpine waterfall wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.9 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1866 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1866-01-24",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1866)"
+		},
+		{
+			"seq": 32,
+			"stem": "Frederic Chopin - Etudes Op. 25 No. 6 illustrated portrait medallion title page Warsaw Gebethner i Wolff 1880-1890 (Polona BJ Muz. 10489 III 6)",
+			"description_en": "1880–1890 Warsaw illustrated portrait-medallion lithographed title page of Frédéric Chopin's (1810–1849) Études Op. 25 No. 6 in G-sharp minor, published by Gebethner i Wolff. Jagiellonian Library (BJ Muz. 10489 III 6), 15.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1880-1890"
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin edited by Karl Klindworth - Etude Op. 25 No. 8 in D-flat major score Berlin 1875 (Polona BJ Muz. 10472 III 17)",
+			"description_en": "1875 Berlin and Moscow printed piano score page of Frédéric Chopin's (1810–1849) Étude Op. 25 No. 8 in D-flat major, critically edited by Karl Klindworth (1830–1916) and published by Bote & Bock / P. Jurgenson. Jagiellonian Library (BJ Muz. 10472 III 17), 13.9 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 35,
+			"stem": "Frederic Chopin arranged by Jozef Nowakowski - Zemsta dziewczyny mazurek medallion title page Warsaw ca 1880 (Polona BJ Muz. 10285 III 8)",
+			"description_en": "Ca. 1880 Warsaw illustrated portrait-medallion lithographed title page of Frédéric Chopin's (1810–1849) mazurka song Zemsta dziewczyny arranged by Józef Nowakowski (1800–1865) with lyrics by Bogumił Wisłocki (ca. 1830–1881), published by Gebethner i Wolff. Jagiellonian Library (BJ Muz. 10285 III 8), 11.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1880s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Frederic Chopin - Vingt-quatre Preludes Op. 28 Cahier 1 first-edition title page Leipzig Breitkopf und Hartel 1839 (Polona Mus.III.127.513)",
+			"description_en": "1839 Leipzig first German edition engraved title page of Frédéric Chopin's (1810–1849) Vingt-quatre Préludes pour le piano Op. 28 (Cahier I), dedicated to his friend Joseph Christoph Kessler and published by Breitkopf & Härtel. National Library of Poland (Mus.III.127.513), 20.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 38,
+			"stem": "Frederic Chopin - Trois Nocturnes Oeuvre 9 No. 2 first-edition title page Leipzig F. Kistner 1833 (Polona Mus.III.80.749 Cim.)",
+			"description_en": "1833 Leipzig first German edition engraved title page of Frédéric Chopin's (1810–1849) Trois Nocturnes pour le pianoforte Op. 9 (No. 2 in E-flat major), dedicated to Marie Pleyel and published by F. Kistner. National Library of Poland (Mus.III.80.749 Cim.), 24.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1833"
+		}
+	]
+}
