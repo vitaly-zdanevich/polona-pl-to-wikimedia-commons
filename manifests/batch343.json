@@ -1,0 +1,333 @@
+{
+  "batch": 343,
+  "description": "Polona Batch 343 (1493 Cologne Ulrich Zell Gerardus von Harderwijck incunabulum & 1650 Frankfurt-Oder Johann Brunnemann / Charisius disputation, five 24-143 MP maps incl. 143 MP pre-1772 Polen Litauen und Kurland, 125 MP 1618 Braun & Hogenberg Posnania & Crosno double panorama, 110 MP 1807 Wilkinson Silesia, 67 MP Cluver Prussia & 1824 Vilnius Lelewel/Waga Lechja 1139, 127 MP 1668 Robert Nanteuil Honore Courtin, 80 MP pre-1767 hand-colored Johann Elias Ridinger Ziegen-Bock, 61 MP 1851 & 33 MP ca 1845 Celestin Nanteuil lithographs, four Matthaus Merian portraits incl. King Philip IV of Spain, five ca 1860-1885 Paris & Vilnius photographs by Mayer & Pierson incl. Prince Adam Jerzy Czartoryski & Anna Czartoryska plus Aleksander Strauss & Neurdein Chateau de Pierrefonds, 47 MP 1821 Warsaw Jozef Elsner Taniec polski / Meyerbeer / Rossini / Gounod scores)",
+  "creator_death_years": {
+    "Charisius, Johann Balthasar (1615-1675). Respondent": 1675,
+    "Harderwijck, Gerardus von (ok. 1455-1503). Autor": 1503,
+    "Merian, Matthäus (1593-1650). Rytownik": 1650,
+    "Nanteuil, Célestin (1813-1873). Rytownik": 1873,
+    "Nanteuil, Robert (1623-1678). Rytownik": 1678,
+    "Ridinger, Johann Elias (1698-1767)": 1767,
+    "Meyerbeer, Giacomo (1791-1864)": 1864,
+    "Rossini, Gioacchino (1792-1868)": 1868,
+    "Elsner, Józef (1769-1854)": 1854,
+    "Rossini, Gioacchino (1792-1868). Kompozytor": 1868,
+    "Gounod, Charles (1818-1893)": 1893
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Johann Balthasar Charisius and Johann Brunnemann - Disputatio inauguralis title page Frankfurt an der Oder 1650 (Polona SD XVII.3.6990 adl.)",
+      "description_en": "1650 Frankfurt an der Oder legal doctoral disputation title page (Disputatio inauguralis ad L. civitas XXVII d. de reb. credit.) by respondent Johann Balthasar Charisius (1615–1675) under jurist praeses Johann Brunnemann (1608–1672), printed by Nikolaus Koch. National Library of Poland (SD XVII.3.6990 adl.), 10.5 MP scan.",
+      "categories": [
+        "1650 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1650"
+    },
+    {
+      "seq": 3,
+      "stem": "Gerardus von Harderwijck - Copulata super omnes tractatus Parvorum logicalium incunabulum title page Cologne Ulrich Zell 1493 (Polona SD Inc.F.1028 adl.)",
+      "description_en": "1493 Cologne incunabulum title page of scholastic philosopher Gerardus von Harderwijck's (ca. 1455–1503) Copulata super omnes tractatus Parvorum logicalium Petri Hispani, printed by Cologne pioneer printer Ulrich Zell on 5 June 1493. National Library of Poland (SD Inc.F.1028 adl.), 16.3 MP scan.",
+      "categories": [
+        "1493 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1493-06-05"
+    },
+    {
+      "seq": 4,
+      "stem": "Georg Braun and Abraham Hogenberg - Posnania and Crosno Poznan and Krosno Odrzanskie double panorama Cologne 1618 125 MP (Polona ZZK 18 633)",
+      "description_en": "Monumental 1618 Cologne uncolored copperplate double-view plate pairing a bird's-eye view of Poznań (Posnania) above a panoramic prospect of Krosno Odrzańskie (Crosno), from Georg Braun (1541–1622) and Abraham Hogenberg's (fl. 1590–1656) Civitates Orbis Terrarum. National Library of Poland (ZZK 18 633), 124.6 MP full-resolution scan.",
+      "categories": [
+        "1618 maps",
+        "Maps of Poznań",
+        "Krosno Odrzańskie",
+        "Civitates orbis terrarum (Braun & Hogenberg)"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1618",
+      "author_override": "Georg Braun (1541–1622) and Abraham Hogenberg (fl. 1590–1656), published by Anton Hierat (Cologne, 1618)"
+    },
+    {
+      "seq": 5,
+      "stem": "Philipp Cluver - Prussiae nova tabula copperplate map Wolfenbuttel 1671-1729 67 MP (Polona ZZK 24 850)",
+      "description_en": "1671–1729 Wolfenbüttel copperplate map of Royal and Ducal Prussia (Prussiae nova tabula), after geographer Philipp Clüver (1580–1622). National Library of Poland (ZZK 24 850), 67.1 MP full-resolution scan.",
+      "categories": [
+        "Old maps of Prussia",
+        "Latin-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1671-1729",
+      "author_override": "After Philipp Clüver (1580–1622), Wolfenbüttel 1671–1729"
+    },
+    {
+      "seq": 6,
+      "stem": "Robert Wilkinson - Silesia hand-colored copperplate map London 1807 110 MP (Polona ZZK 23 059)",
+      "description_en": "Monumental 1807 London hand-colored copperplate map of Silesia (Silesia), engraved by B. Smith and published by Robert Wilkinson (d. ca. 1825). National Library of Poland (ZZK 23 059), 110.2 MP full-resolution scan.",
+      "categories": [
+        "1807 maps",
+        "Old maps of Silesia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1807",
+      "author_override": "Published by Robert Wilkinson (d. ca. 1825), engraved by B. Smith (London, 1807)"
+    },
+    {
+      "seq": 9,
+      "stem": "Joachim Lelewel and Teodor Waga - Lechja divided among the sons of Boleslaw III Wrymouth 1139 historical map Vilnius 1824 (Polona ZZK 5 328)",
+      "description_en": "1824 Vilnius engraved historical map of medieval Poland fragmented among the sons of Bolesław III Wrymouth in 1139 (Lechja między synów Krzywoustego podzielona r. 1139), based on Joachim Lelewel (1786–1861) for Teodor Waga's (1739–1801) and Józef Miklaszewski's (d. 1833) Historya książąt i królów polskich, published by Józef Zawadzki. National Library of Poland (ZZK 5 328), 24.0 MP scan.",
+      "categories": [
+        "1824 maps",
+        "Old maps of Poland",
+        "Joachim Lelewel",
+        "Polish-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1824",
+      "author_override": "After Joachim Lelewel (1786–1861), for Teodor Waga (1739–1801) and Józef Miklaszewski (d. 1833), Vilnius 1824"
+    },
+    {
+      "seq": 10,
+      "stem": "Polen Litauen und Kurland pre-partition hand-colored German map pre-1772 143 MP (Polona ZZK 48 975 A)",
+      "description_en": "Monumental pre-1772 hand-colored German copperplate map of the Polish-Lithuanian Commonwealth and Duchy of Courland prior to the First Partition (Polen, Litauen und Kurland). National Library of Poland (ZZK 48 975 A), 143.1 MP full-resolution scan.",
+      "categories": [
+        "Old maps of Poland",
+        "Old maps of Lithuania",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "pre-1772",
+      "author_override": "Anonymous 18th-century German cartographer (before 1772)"
+    },
+    {
+      "seq": 11,
+      "stem": "Matthaus Merian - Portrait of Landgrave Louis V of Hesse-Darmstadt engraving pre-1650 (Polona G.13388 I)",
+      "description_en": "Pre-1650 copperplate portrait of Louis V, Landgrave of Hesse-Darmstadt (1577–1626), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13388/I), 13.6 MP scan.",
+      "categories": [
+        "Matthäus Merian",
+        "Louis V, Landgrave of Hesse-Darmstadt",
+        "1640s prints"
+      ],
+      "date_override": "pre-1650"
+    },
+    {
+      "seq": 12,
+      "stem": "Matthaus Merian - Portrait of diplomat Johann Jacob Wolff von Todenwarth engraving pre-1650 (Polona G.13417 I)",
+      "description_en": "Pre-1650 copperplate portrait of Hesse-Darmstadt statesman and Peace of Westphalia envoy Johann Jacob Wolff von Todenwarth (1585–1657), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13417/I), 17.7 MP scan.",
+      "categories": [
+        "Matthäus Merian",
+        "1640s prints"
+      ],
+      "date_override": "pre-1650"
+    },
+    {
+      "seq": 13,
+      "stem": "Matthaus Merian - Portrait of diplomat Adolf Wilhelm von Krosigk engraving pre-1650 (Polona G.13387 I)",
+      "description_en": "Pre-1650 copperplate portrait of Hesse-Kassel privy councillor and Peace of Westphalia envoy Adolf Wilhelm von Krosigk (1609–1657), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13387/I), 17.5 MP scan.",
+      "categories": [
+        "Matthäus Merian",
+        "1640s prints"
+      ],
+      "date_override": "pre-1650"
+    },
+    {
+      "seq": 14,
+      "stem": "Celestin Nanteuil after Antoine Etex - Gypsy Girl Cyganka Romantic lithograph 1851 61 MP (Polona G.49018 II)",
+      "description_en": "1851 French Romantic lithograph depicting a young woman with a goat in a countryside landscape (Cyganka), lithographed by Célestin Nanteuil (1813–1873) after Antoine Étex (1808–1888). National Library of Poland (G.49018/II), 61.1 MP full-resolution scan.",
+      "categories": [
+        "Célestin Nanteuil",
+        "Antoine Étex",
+        "1851 prints"
+      ],
+      "date_override": "1851"
+    },
+    {
+      "seq": 15,
+      "stem": "Robert Nanteuil - Portrait of diplomat Honore Courtin copperplate engraving 1668 127 MP (Polona G.30494 WAF.180)",
+      "description_en": "Monumental 1668 French Baroque copperplate portrait of French diplomat and councillor of state Honoré Courtin (1626–1703), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30494/WAF.180), 127.3 MP full-resolution scan.",
+      "categories": [
+        "Robert Nanteuil",
+        "Honoré Courtin",
+        "1668 prints"
+      ],
+      "date_override": "1668"
+    },
+    {
+      "seq": 16,
+      "stem": "Celestin Nanteuil - Illustrated cover for Loisa Puget song Le Berger de la montagne lithograph ca 1845 (Polona G.53550 I)",
+      "description_en": "Ca. 1845 French Romantic lithographed illustrated music cover for Loïsa Puget's song Le Berger de la montagne, by Célestin Nanteuil (1813–1873). National Library of Poland (G.53550/I), 33.1 MP scan.",
+      "categories": [
+        "Célestin Nanteuil",
+        "1840s prints"
+      ],
+      "date_override": "ca. 1845"
+    },
+    {
+      "seq": 17,
+      "stem": "Matthaus Merian - Portrait of King Philip IV of Spain engraving 1635-1650 (Polona G.13373 I)",
+      "description_en": "1635–1650 copperplate portrait of King Philip IV of Spain (1605–1665), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13373/I), 16.3 MP scan.",
+      "categories": [
+        "Matthäus Merian",
+        "Philip IV of Spain",
+        "1640s prints"
+      ],
+      "date_override": "1635-1650"
+    },
+    {
+      "seq": 18,
+      "stem": "Johann Elias Ridinger - Tragus vel Hircus Ziegen-Bock hand-colored wildlife engraving pre-1767 80 MP (Polona G.9229 II)",
+      "description_en": "Pre-1767 Augsburg hand-colored natural-history copperplate engraving of a billy goat (Tragus vel Hircus / Ziegen-Bock) by German animalier master Johann Elias Ridinger (1698–1767). National Library of Poland (G.9229/II), 80.1 MP full-resolution scan.",
+      "categories": [
+        "Johann Elias Ridinger",
+        "Capra aegagrus (illustrations)"
+      ],
+      "date_override": "pre-1767"
+    },
+    {
+      "seq": 20,
+      "stem": "Mayer and Pierson - Portrait of Kazimierz Szwykowski carte-de-visite photograph Paris 1860-1869 (Polona F.2347)",
+      "description_en": "1860–1869 Paris studio carte-de-visite albumen portrait of Kazimierz Szwykowski, photographed by imperial photographers Mayer & Pierson (Léopold-Ernest Mayer 1822–1895 and Pierre-Louis Pierson 1822–1913). National Library of Poland (F.2347), 4.1 MP scan.",
+      "categories": [
+        "Mayer et Pierson",
+        "1860s photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1860-1869",
+      "author_override": "Mayer & Pierson (Léopold-Ernest Mayer 1822–1895 and Pierre-Louis Pierson 1822–1913), Paris"
+    },
+    {
+      "seq": 22,
+      "stem": "Mayer and Pierson - Portrait of Prince Adam Jerzy Czartoryski photograph Paris pre-1861 (Polona F.2080)",
+      "description_en": "Pre-1861 Paris studio albumen portrait of Polish statesman and leader of the Great Emigration Prince Adam Jerzy Czartoryski (1770–1861), photographed by Mayer & Pierson (Léopold-Ernest Mayer 1822–1895 and Pierre-Louis Pierson 1822–1913). National Library of Poland (F.2080), 6.0 MP scan.",
+      "categories": [
+        "Mayer et Pierson",
+        "Adam Jerzy Czartoryski",
+        "1860s photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "pre-1861",
+      "author_override": "Mayer & Pierson (Léopold-Ernest Mayer 1822–1895 and Pierre-Louis Pierson 1822–1913), Paris"
+    },
+    {
+      "seq": 23,
+      "stem": "Aleksander Strauss - Portrait of Zofia Zubow nee Bilewicz photograph Vilnius ca 1882 (Polona F.85716 W)",
+      "description_en": "Ca. 1882 Vilnius studio albumen portrait of Zofia Zubow née Bilewicz, photographed by Vilnius portraitist Aleksander Władysław Strauss (1834–1896). National Library of Poland (F.85716/W), 11.9 MP scan.",
+      "categories": [
+        "Portrait photographs",
+        "1880s photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1882",
+      "author_override": "Aleksander Władysław Strauss (1834–1896), Vilnius"
+    },
+    {
+      "seq": 24,
+      "stem": "Mayer and Pierson - Portrait of Princess Anna Czartoryska nee Sapieha with family Paris 1861-1863 (Polona F.88375 W)",
+      "description_en": "1861–1863 Paris studio carte-de-visite albumen group portrait of Princess Anna Zofia Czartoryska née Sapieha (1799–1864) with family members, photographed by Mayer & Pierson (Léopold-Ernest Mayer 1822–1895 and Pierre-Louis Pierson 1822–1913). National Library of Poland (F.88375/W), 1.0 MP scan.",
+      "categories": [
+        "Mayer et Pierson",
+        "Anna Zofia Czartoryska",
+        "1860s photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1861-1863",
+      "author_override": "Mayer & Pierson (Léopold-Ernest Mayer 1822–1895 and Pierre-Louis Pierson 1822–1913), Paris"
+    },
+    {
+      "seq": 25,
+      "stem": "Neurdein Freres - Chateau de Pierrefonds Salle des Preux interior albumen photograph ca 1885 (Polona F.73020 IV)",
+      "description_en": "Ca. 1885 French architectural albumen photograph showing the restored Gothic Revival Salle des Preux inside Château de Pierrefonds, photographed by Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914, Paris). National Library of Poland (F.73020/IV), 28.7 MP scan.",
+      "categories": [
+        "Neurdein",
+        "Salle des Preuses of the Château de Pierrefonds",
+        "1880s photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1885",
+      "author_override": "Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914), Paris"
+    },
+    {
+      "seq": 26,
+      "stem": "Giacomo Meyerbeer - Robert le Diable Brandus vocal score title page Paris pre-1872 (Polona Mus.II.19.912 Cim.)",
+      "description_en": "Pre-1872 Paris ornamental vocal-score title page of Giacomo Meyerbeer's (1791–1864) grand opera Robert le Diable (libretto by Eugène Scribe and Casimir Delavigne), published by Brandus & Cie. National Library of Poland (Mus.II.19.912 Cim.), 12.7 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Giacomo Meyerbeer",
+        "1870s music"
+      ],
+      "date_override": "pre-1872"
+    },
+    {
+      "seq": 27,
+      "stem": "Giacomo Meyerbeer - Die Afrikanerin L Africaine illustrated vocal score title page Berlin Bote und Bock 1866 (Polona Mus.III.112.600 Cim.)",
+      "description_en": "1866 Berlin and Posen illustrated tropical-palm lithographed title page of Giacomo Meyerbeer's (1791–1864) opera Die Afrikanerin (L'Africaine, libretto by Eugène Scribe, German translation by Ferdinand Gumbert, 1818–1896), published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.112.600 Cim.), 24.2 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Giacomo Meyerbeer",
+        "1860s music"
+      ],
+      "date_override": "1866"
+    },
+    {
+      "seq": 28,
+      "stem": "Gioachino Rossini - Stabat Mater Joubert vocal score cover Paris ca 1880 (Polona Mus.II.23.301)",
+      "description_en": "Ca. 1880 Paris ornamental medieval-lettering vocal score title cover of Gioachino Rossini's (1792–1868) Stabat Mater, published by C. Joubert. National Library of Poland (Mus.II.23.301), 14.0 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gioachino Rossini",
+        "1880s music"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 29,
+      "stem": "Jozef Elsner - Taniec polski dedicated to Jozef Dyzmanski Letronne title page Warsaw 1821 47 MP (Polona Mus.II.28.873 Cim.)",
+      "description_en": "1821 Warsaw lithographed title page of Polish composer and Chopin's teacher Józef Elsner's (1769–1854) Taniec polski performed on 19 March 1821, printed by Louis René Letronne (1790–1842). National Library of Poland (Mus.II.28.873 Cim.), 47.0 MP full-resolution scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Józef Elsner",
+        "1820s music"
+      ],
+      "date_override": "1821"
+    },
+    {
+      "seq": 30,
+      "stem": "Gioachino Rossini - Gran Rondo from Semiramide Ricordi engraved score Milan ca 1830 (Polona Mus.III.94.745)",
+      "description_en": "Ca. 1830 Milan engraved opening score page of the Gran Rondo In sì barbara sciagura from Gioachino Rossini's (1792–1868) opera Semiramide, published by Giovanni Ricordi. National Library of Poland (Mus.III.94.745), 27.4 MP scan.",
+      "categories": [
+        "Gioachino Rossini",
+        "Sheet music",
+        "1830s music"
+      ],
+      "date_override": "ca. 1830"
+    },
+    {
+      "seq": 31,
+      "stem": "Gioachino Rossini - Messe Solennelle Joubert vocal score cover Paris ca 1880 (Polona Mus.II.23.448)",
+      "description_en": "Ca. 1880 Paris vocal score cover of Gioachino Rossini's (1792–1868) Petite Messe Solennelle (Messe Solennelle à 4 parties et choeurs), published by C. Joubert. National Library of Poland (Mus.II.23.448), 15.5 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gioachino Rossini",
+        "1880s music"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 32,
+      "stem": "Charles Gounod and Johann Sebastian Bach - Modlitwa wysluchana Sennewald blue-bordered title page Warsaw ca 1870 (Polona Mus.III.75.370)",
+      "description_en": "Ca. 1870 Warsaw blue-bordered lithographed title page of Charles Gounod's (1818–1893) Ave Maria / Modlitwa wysłuchana on J. S. Bach's Prelude (Polish lyrics by Jan Chęciński, 1826–1874), published by Gustaw Sennewald. National Library of Poland (Mus.III.75.370), 12.9 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Charles Gounod",
+        "1870s music"
+      ],
+      "date_override": "ca. 1870"
+    }
+  ]
+}
