@@ -1,0 +1,366 @@
+{
+	"batch": 350,
+	"description": "Polona Batch 350 (31.5 MP 1563 Brest-Litovsk Brest Bible woodcut title page 2.76x Commons upgrade, 1503 Cologne Heinrich von Gorkum, 1527 Basel Froben/Erasmus St. Ambrose & 1589 Torun Ulrich Schober Carmina nuptialia, six 21-186 MP maps incl. 186 MP 1806 Weimar Schmidburg East & West Galicia, 90 MP 1772 & 36 MP 1737 Siege of Danzig 1734 plans, 84 MP 1860 Handtke/Sohr West Prussia, pre-1800 John Gibson Breslau & 1885 Mitau Julius Doring archaeological survey, 73 MP 1713 Bernhard Vogel mezzotint, 68 MP ca 1614 Lucas Kilian, 53 MP 1569 Philippe Galle/Heemskerck, 1598 Raphael Sadeler/Ligozzi Ecce Homo, 1835 Georg Friedrich Vogel Sigismund I Wawel Chapel, Dietrich/Stachowicz Leszek the Black tomb & two 1779 Jan Piotr Norblin etchings, four 1860-1867 Karol Beyer Warsaw portraits incl. opera singer Wilhelm Troschel in Les Huguenots, 46 MP 1825 & 1819 Karol Kurpinski / Henryk Wieniawski Kuyawiak / Offenbach / Meyerbeer / Donizetti scores)",
+	"creator_death_years": {
+		"Heinrich von Gorkum (około 1386-1431)": 1431,
+		"Ambroży (święty ; ok. 337-397)": 397,
+		"Döring, Julius (1818-1898) Autor": 1898,
+		"Vogel, Bernhard (1683-1737). Ryt": 1737,
+		"Galle, Philippe (1537-1612). Ryt": 1612,
+		"Vogel, Georg Friedrich (1797-1836)": 1836,
+		"Sadeler, Raphael (ok. 1560-ok. 1632). Rytownik": 1632,
+		"Kilian, Lucas (1579-1637) Rytownik": 1637,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Norblin, Jan Piotr (1745-1830). Rytownik": 1830,
+		"Kurpiński, Karol (1785-1857)": 1857,
+		"Offenbach, Jacques (1819-1880). Kompozytor": 1880,
+		"Wieniawski, Henryk (1835-1880)": 1880,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864,
+		"Donizetti, Gaetano (1797-1848). Kompozytor": 1848,
+		"Donizetti, Gaetano (1797-1848) Kompozytor": 1848
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Brest Bible Radziwill Bible Renaissance woodcut title page Brest-Litovsk 1563 (Polona SD XVI.F.294)",
+			"description_en": "1563 Brest-Litovsk Renaissance architectural woodcut title page of the Brest Bible (Biblia święta, Radziwiłł Bible), the first complete Protestant translation of the Bible into Polish, funded by Prince Mikołaj \"the Black\" Radziwiłł (1515–1565) and printed by Cyprian Bazylik on 4 September 1563. National Library of Poland (SD XVI.F.294), 31.5 MP full-resolution scan.",
+			"categories": [
+				"Brest Bible",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1563-09-04",
+			"author_override": "Funded by Mikołaj Radziwiłł the Black (1515–1565), printed by Cyprian Bazylik (Brest-Litovsk, 4 September 1563)"
+		},
+		{
+			"seq": 3,
+			"stem": "Heinrich von Gorkum - Tractatus consultatorii woodcut-initial title page Cologne Quentel 1503 (Polona BJ St. Dr. Inc. 239)",
+			"description_en": "1503 Cologne Gothic post-incunabulum title page with figurative woodcut initial and contemporary marginalia of Dutch-German Thomist theologian Heinrich von Gorkum's (ca. 1386–1431) Tractatus consultatorii, printed by the heirs of Heinrich Quentel. Jagiellonian Library (BJ St. Dr. Inc. 239), 21.6 MP scan.",
+			"categories": [
+				"1503 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1503"
+		},
+		{
+			"seq": 4,
+			"stem": "Ulrich Schober and Johannes Hubner - Carmina nuptialia Renaissance wedding poems title page Torun 1589 (Polona 76 III Cim)",
+			"description_en": "1589 Toruń Renaissance woodcut-bordered occasional poem title page (Carmina nuptialia for Georg Sieber and Anna Gretsch), by humanist rector Ulrich Schober (1559–1598) and Johannes Hübner, printed by Andrzej Koteniusz. Princes Czartoryski Library in Kraków (76 III Cim), 18.9 MP scan.",
+			"categories": [
+				"1589 books",
+				"Latin-language books",
+				"Title pages",
+				"Czartoryski Library in Kraków"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1589",
+			"author_override": "Ulrich Schober (1559–1598) and Johannes Hübner, printed by Andrzej Koteniusz (Toruń, 1589)"
+		},
+		{
+			"seq": 5,
+			"stem": "Saint Ambrose edited by Erasmus of Rotterdam - Omnia opera Froben title page Basel 1527 (Polona SD XVI.F.482)",
+			"description_en": "1527 Basel Renaissance humanist edition title page with Johann Froben's (ca. 1460–1527) caduceus printer's device of Saint Ambrose of Milan's (ca. 337–397) Omnia opera, edited by Desiderius Erasmus of Rotterdam (1467–1536). National Library of Poland (SD XVI.F.482), 22.8 MP scan.",
+			"categories": [
+				"1527 books",
+				"Latin-language books",
+				"Saint Ambrose",
+				"Desiderius Erasmus",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1527"
+		},
+		{
+			"seq": 6,
+			"stem": "Georg Rudolph von Schmidburg - Charte von Ost und West Galizien Weimar 1806 186 MP (Polona ZZK 33 332)",
+			"description_en": "Monumental 1806 Weimar hand-colored copperplate map of East and West Galicia based on astronomical surveys (Charte von Ost und West Galizien), drawn by Georg Rudolph von Schmidburg (1746–1816) and published by the Geographisches Institut Weimar. National Library of Poland (ZZK 33 332), 186.1 MP full-resolution scan.",
+			"categories": [
+				"1806 maps",
+				"Old maps of Galicia (Central Europe)",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1806",
+			"author_override": "Georg Rudolph von Schmidburg (1746–1816), Geographisches Institut (Weimar, 1806)"
+		},
+		{
+			"seq": 7,
+			"stem": "Friedrich Handtke and Karl Sohr - West-Preussen hand-colored map Glogau Flemming 1860 84 MP (Polona ZZK 23 696)",
+			"description_en": "1860 Glogau (Głogów) hand-colored lithographed regional map of West Prussia (West-Preussen), by Friedrich Handtke (1815–1879) and Karl Sohr (1844–1901), published by Carl Flemming. National Library of Poland (ZZK 23 696), 84.0 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Old maps of West Prussia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1860",
+			"author_override": "Friedrich Handtke (1815–1879) and Karl Sohr (1844–1901), published by Carl Flemming (Glogau, 1860)"
+		},
+		{
+			"seq": 8,
+			"stem": "Julius Doring - Schweden Schantze an der Wardau archaeological site survey map Mitau 1885 (Polona ZZK 3 412)",
+			"description_en": "1885 Mitau (Jelgava) archaeological fortification survey map of the Schweden Schantze (Burgberg) on the Varduva River west of Polish Grösen, drawn by Baltic-German painter and archaeologist Julius Döring (1818–1898) for the Kurland Provincial Museum and Courland Society for Literature and Art. National Library of Poland (ZZK 3 412), 20.5 MP scan.",
+			"categories": [
+				"1885 maps",
+				"Old maps of Latvia",
+				"German-language maps"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 9,
+			"stem": "John Gibson - Environs of Breslau Wroclaw 18th-century engraved military map pre-1800 59 MP (Polona ZZK 22 835)",
+			"description_en": "Pre-1800 English copperplate map of Breslau (Wrocław) and its surroundings along the Oder River, engraved by John Gibson (fl. 1750–1792). National Library of Poland (ZZK 22 835), 58.9 MP full-resolution scan.",
+			"categories": [
+				"Old maps of Wrocław",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1800",
+			"author_override": "Engraved by John Gibson (fl. 1750–1792)"
+		},
+		{
+			"seq": 10,
+			"stem": "Christoph Hermann von Manstein - Plan de la Ville de Dantzig et du Fort de Weichselmunde 1734 siege Lyon 1772 90 MP (Polona ZZK 7 052)",
+			"description_en": "1772 Lyon copperplate siege map of Gdańsk and the Wisłoujście Fortress during the 1734 Siege of Danzig (Plan de la Ville de Dantzig et du Fort de Weichselmunde assiégés par l'Armée Russe l'an 1734), after Christoph Hermann von Manstein (1711–1757), engraved by J. J. Rolffsen and published by Jean-Marie Bruyset. National Library of Poland (ZZK 7 052), 90.4 MP full-resolution scan.",
+			"categories": [
+				"1772 maps",
+				"Old maps of Gdańsk",
+				"Siege of Danzig (1734)",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1772",
+			"author_override": "After Christoph Hermann von Manstein (1711–1757), engraved by J. J. Rolffsen, published by Jean-Marie Bruyset (Lyon, 1772)"
+		},
+		{
+			"seq": 12,
+			"stem": "Pierre Massuet - Plan de Dantzic et des ouvrages exterieurs 1734 siege Amsterdam 1737 (Polona ZZK 7 066)",
+			"description_en": "1737 Amsterdam copperplate siege plan of Gdańsk and its outer fortifications taken in July 1734 (Plan de Dantzic & des ouvrages extérieurs de cette ville prise par les Russiens le 7 juillet 1734), from Pierre Massuet (1698–1776), published by François L'Honoré. National Library of Poland (ZZK 7 066), 35.9 MP scan.",
+			"categories": [
+				"1737 maps",
+				"Old maps of Gdańsk",
+				"Siege of Danzig (1734)",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1737",
+			"author_override": "Pierre Massuet (1698–1776), published by François L'Honoré (Amsterdam, 1737)"
+		},
+		{
+			"seq": 14,
+			"stem": "Bernhard Vogel - Mezzotint portrait of Nuremberg patrician Christoph Andreas Harsdorffer Augsburg 1713 73 MP (Polona BJ Graf. I. 23477)",
+			"description_en": "1713 Augsburg Baroque mezzotint portrait of Nuremberg patrician Christoph Andreas Harsdörffer von Enderndorf (1648–1712), engraved by Bernhard Vogel (1683–1737). Jagiellonian Library (BJ Graf. I. 23477), 73.2 MP full-resolution scan.",
+			"categories": [
+				"1713 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1713"
+		},
+		{
+			"seq": 15,
+			"stem": "Philippe Galle after Maerten van Heemskerck - King Josiah destroying the altar at Bethel engraving 1569 53 MP (Polona BJ Graf. I. 21344)",
+			"description_en": "1569 Flemish Mannerist biblical copperplate engraving depicting King Josiah destroying the idolatrous altar at Bethel (2 Kings 23), engraved by Philippe Galle (1537–1612) after Maerten van Heemskerck (1498–1574). Jagiellonian Library (BJ Graf. I. 21344), 53.3 MP full-resolution scan.",
+			"categories": [
+				"Philips Galle",
+				"Maarten van Heemskerck",
+				"1569 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1569"
+		},
+		{
+			"seq": 16,
+			"stem": "Georg Friedrich Vogel - King Sigismund I painting above the Jagiellonian Chapel in Wawel Cathedral engraving 1835 (Polona G.10743 III)",
+			"description_en": "1835 Polish engraving reproducing the Renaissance royal portrait of King Sigismund I the Old surrounded by coats of arms above the Jagiellonian (Sigismund) Chapel in Wawel Cathedral, Kraków, by Georg Friedrich Vogel (1797–1836). National Library of Poland (G.10743/III), 24.7 MP scan.",
+			"categories": [
+				"Sigismund I of Poland",
+				"Wawel Cathedral",
+				"1835 prints"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 17,
+			"stem": "Raphael Sadeler after Jacopo Ligozzi - Ecce Homo Venetian Mannerist engraving 1598 (Polona G.31130 WAF.252)",
+			"description_en": "1598 Mannerist copperplate engraving Ecce Homo (Christ crowned with thorns presented to the crowd), engraved by Raphael Sadeler I (ca. 1560–ca. 1632) after Italian painter Jacopo Ligozzi (1547–1627). National Library of Poland (G.31130/WAF.252), 40.8 MP scan.",
+			"categories": [
+				"Raphael Sadeler",
+				"Jacopo Ligozzi",
+				"Ecce homo",
+				"1598 prints"
+			],
+			"date_override": "1598"
+		},
+		{
+			"seq": 18,
+			"stem": "Lucas Kilian - Portrait of Wolfgang Sigmund von Losenstein engraving ca 1614 68 MP (Polona G.45557 AFG.60 IV)",
+			"description_en": "Ca. 1614 Augsburg Mannerist copperplate portrait of Austrian nobleman Wolfgang Sigmund von Losenstein (1567–1626), engraved by Lucas Kilian (1579–1637). National Library of Poland (G.45557/AFG.60/IV), 68.4 MP full-resolution scan.",
+			"categories": [
+				"Lucas Kilian",
+				"1614 prints"
+			],
+			"date_override": "ca. 1614"
+		},
+		{
+			"seq": 19,
+			"stem": "Fryderyk Krzysztof Dietrich after Michal Stachowicz - Tomb of Duke Leszek II the Black Monumentum Lesconis Nigri Krakow 1822-1827 (Polona G.10926)",
+			"description_en": "1822–1827 aquatint engraving of the Renaissance-Baroque tomb monument of Polish High Duke Leszek II the Black (d. 1288) in the Dominican Basilica in Kraków (Monumentum Lesconis Nigri), engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Michał Stachowicz (1768–1825). National Library of Poland (G.10926), 36.7 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Michał Stachowicz",
+				"1820s prints"
+			],
+			"date_override": "1822-1827"
+		},
+		{
+			"seq": 20,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Portrait of a young Polish nobleman etching 1779 (Polona G.61565 I)",
+			"description_en": "1779 character etching of a standing young Polish nobleman in fur-lined coat and cap (Portret młodego szlachcica) by French-Polish master Jean-Pierre Norblin de La Gourdaine (Jan Piotr Norblin, 1745–1830). National Library of Poland (G.61565/I), 11.3 MP scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 21,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Profile portrait of a bearded man etching 1779 (Polona G.61564 I)",
+			"description_en": "1779 Rembrandt-inspired profile character etching of an older bearded man (Portret męski) by Jean-Pierre Norblin de La Gourdaine (Jan Piotr Norblin, 1745–1830). National Library of Poland (G.61564/I), 17.0 MP scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of an unidentified man with top hat carte-de-visite photograph Warsaw 1860-1867 (Polona F.27393 W)",
+			"description_en": "1860–1867 Warsaw studio carte-de-visite albumen portrait of an unidentified gentleman in a fur-collared coat holding a top hat, photographed by Karol Beyer (1818–1877). National Library of Poland (F.27393/W), 4.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1860-1867",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Opera singer Wilhelm Troschel in Giacomo Meyerbeer Les Huguenots photograph Warsaw pre-1866 (Polona F.511)",
+			"description_en": "Pre-1866 Warsaw studio albumen theatrical portrait of Polish operatic bass and composer Wilhelm Troschel (1823–1887) costumed for Giacomo Meyerbeer's Les Huguenots, photographed by Karol Beyer (1818–1877). National Library of Poland (F.511), 6.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Wilhelm Troschel",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1866",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Portrait of Franciszek Weglenski carte-de-visite photograph Warsaw ca 1861 (Polona F.68937 W)",
+			"description_en": "Ca. 1861 Warsaw studio carte-de-visite albumen portrait of Franciszek Węgleński, photographed by Karol Beyer (1818–1877). National Library of Poland (F.68937/W), 3.9 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1861",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Portrait of Kazimierz Brzezinski carte-de-visite photograph Warsaw 1864 (Polona F.50013 W)",
+			"description_en": "1864 Warsaw studio carte-de-visite albumen portrait of Warsaw lawyer Kazimierz Brzeziński (1824–1916), photographed by Karol Beyer (1818–1877). National Library of Poland (F.50013/W), 4.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1864 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1864",
+			"author_override": "Karol Beyer (1818–1877), Warsaw"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Kurpinski - Taniec polski performed by 120 artists Klukowski title page Warsaw 1825 46 MP (Polona Mus.II.28.847 Cim.)",
+			"description_en": "1825 Warsaw engraved title page of Karol Kurpiński's (1785–1857) Taniec polski performed by 120 musicians (lyrics by Ludwik Osiński and Franciszek Grzymała), published by Franciszek Klukowski. National Library of Poland (Mus.II.28.847 Cim.), 45.9 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1820s music"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Kurpinski - Wyklad systematyczny zasad muzyki systematic music theory treatise title page Warsaw 1819 (Polona Mus.II.19.232 Cim.)",
+			"description_en": "1819 Warsaw engraved title page of Karol Kurpiński's (1785–1857) music theory treatise Wykład systematyczny zasad muzyki na klawikord dedicated to the Warsaw Society of Friends of Learning, published by Franciszek Klukowski. National Library of Poland (Mus.II.19.232 Cim.), 16.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1810s music"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 31,
+			"stem": "Jacques Offenbach - Das Madchen von Elizondo Bote und Bock vocal score title page Berlin 1859-1860 (Polona Mus.II.21.694)",
+			"description_en": "1859–1860 Berlin vocal score title page of Jacques Offenbach's (1819–1880) one-act comic opera Das Mädchen von Elizondo (Pépito, libretto by Léon Battu and Jules Moinaux), published by Ed. Bote & G. Bock. National Library of Poland (Mus.II.21.694), 7.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Jacques Offenbach",
+				"1860s music"
+			],
+			"date_override": "1859-1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Henryk Wieniawski - Kuyawiak 2nd Mazurka for violin Jurgenson title page Moscow ca 1880 (Polona Mus.III.101.551)",
+			"description_en": "Ca. 1880 Moscow title page of Polish virtuoso violinist-composer Henryk Wieniawski's (1835–1880) Kuyawiak (Danse nationale polonaise, 2e Mazourka), published by P. Jurgenson. National Library of Poland (Mus.III.101.551), 13.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Henryk Wieniawski",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Giacomo Meyerbeer - Die Afrikanerin No. 1 Romanze Bote und Bock score page Berlin ca 1870 (Polona Mus.III.97.348)",
+			"description_en": "Ca. 1870 Berlin engraved score page of No. 1 Romanze from Giacomo Meyerbeer's (1791–1864) opera Die Afrikanerin (L'Africaine), published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.97.348), 10.3 MP scan.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Gaetano Donizetti - Lucia di Lammermoor C. F. Peters illustrated vocal score title page Leipzig ca 1870 (Polona Mus.II.21.746)",
+			"description_en": "Ca. 1870 Leipzig Edition Peters classical-bordered title page of Gaetano Donizetti's (1797–1848) opera Lucia di Lammermoor, published by C. F. Peters. National Library of Poland (Mus.II.21.746), 13.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 35,
+			"stem": "Gaetano Donizetti - Lucrezia Borgia aria Stern and Latte ornamental title page Berlin and Paris ca 1840 (Polona Mus.III.95.944)",
+			"description_en": "Ca. 1840 Berlin and Paris ornamental title page of Gaetano Donizetti's (1797–1848) inserted aria Anch'io provai le tenere smanie for Lucrezia Borgia, published by Stern & Co. and Bernard Latte. National Library of Poland (Mus.III.95.944), 24.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		}
+	]
+}
