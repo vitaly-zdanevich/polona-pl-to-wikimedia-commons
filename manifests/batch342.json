@@ -1,0 +1,228 @@
+{
+	"batch": 342,
+	"description": "Polona Batch 342 (84 MP 1718 Henri Abraham Chatelain Atlas historique title page, 45 MP 1618 Braun & Hogenberg hand-colored Posnania & 1812 Johann Walch Prussia and Warsaw, 139 MP 1662 Robert Nanteuil Duc de La Meilleraye, 116 MP 1659 Nanteuil Saint-Brisson, 114 MP ca 1660 Nanteuil Duc de Bouillon, 68 MP 1819 Piwarski after Rembrandt, 58 MP 1649 Cornelis Galle Johann Fromhold, 38 MP 1777-1778 Vincenzo Brenna polychrome Roman mosaic floors & Martin Elias Ridinger stags, four ca 1885 Neurdein Freres albumen photographs of Compiegne & Avignon Cathedral, 1873 Warsaw Johannes Brahms Hungarian Dances / Offenbach / Rossini / Gounod scores)",
+	"creator_death_years": {
+		"Châtelain, Henri Abraham (1684-1743). Autor": 1743,
+		"Ridinger, Martin Elias (ca 1730-1780)": 1780,
+		"Brenna, Vincenzo (1745-1820)": 1820,
+		"Piwarski, Jan Feliks (1794-1859). Rytownik": 1859,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Galle, Cornelis (1615-1678). Rytownik": 1678,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Gounod, Charles (1818-1893)": 1893,
+		"Brahms, Johannes (1833-1897)": 1897
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Henri Abraham Chatelain - Atlas historique Tome II red-and-black engraved title page Amsterdam 1718 84 MP (Polona ZZK 0.156)",
+			"description_en": "1718 Amsterdam red-and-black printed Baroque title page with engraved vignette of Henri Abraham Châtelain's (1684–1743) Atlas historique, ou nouvelle introduction à l'histoire, à la chronologie & à la géographie ancienne & moderne (Tome II, Part 1: Germany, Prussia, Hungary, Bohemia), published by L'Honoré & Châtelain. National Library of Poland (ZZK 0.156), 83.9 MP full-resolution scan.",
+			"categories": [
+				"1718 books",
+				"Atlases",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1718"
+		},
+		{
+			"seq": 2,
+			"stem": "Georg Braun and Abraham Hogenberg - Posnania elegans Poloniae hand-colored bird-eye view of Poznan Cologne 1618 45 MP (Polona ZZK 21 429)",
+			"description_en": "1618 Cologne hand-colored copperplate bird's-eye cityscape of Poznań (Posnania elegans Poloniae in finibus Silesiae Civitas) from Civitates Orbis Terrarum by Georg Braun (1541–1622) and Abraham Hogenberg (fl. 1590–1656), published by Anton Hierat. National Library of Poland (ZZK 21 429), 45.1 MP full-resolution scan.",
+			"categories": [
+				"1618 maps",
+				"Maps of Poznań",
+				"Civitates orbis terrarum (Braun & Hogenberg)"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1618",
+			"author_override": "Georg Braun (1541–1622) and Abraham Hogenberg (fl. 1590–1656), published by Anton Hierat (Cologne, 1618)"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Walch - Preussen und Warschau hand-colored Napoleonic-era map Augsburg 1812 33 MP (Polona ZZK 45 935)",
+			"description_en": "1812 Augsburg hand-colored copperplate map of the Kingdom of Prussia and the Duchy of Warsaw (Preussen und Warschau), published by Johann Walch (1757–1816). National Library of Poland (ZZK 45 935), 32.7 MP full-resolution scan.",
+			"categories": [
+				"1812 maps",
+				"Old maps of Prussia",
+				"Old maps of Poland",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1812",
+			"author_override": "Johann Walch (1757–1816), Augsburg 1812"
+		},
+		{
+			"seq": 4,
+			"stem": "Martin Elias Ridinger after Georg Adam Eger - Two Stags killed on 18 November 1756 Augsburg engraving 1756-1767 (Polona G.9318)",
+			"description_en": "1756–1767 Augsburg wildlife hunting engraving depicting two red-deer stags of 14 and 12 points killed on 18 November 1756, engraved by Martin Elias Ridinger (ca. 1730–1780) after Georg Adam Eger (1727–1808) and published by Johann Elias Ridinger (1698–1767). National Library of Poland (G.9318), 33.9 MP scan.",
+			"categories": [
+				"Martin Elias Ridinger",
+				"Johann Elias Ridinger",
+				"Red deer in art"
+			],
+			"date_override": "1756-1767"
+		},
+		{
+			"seq": 5,
+			"stem": "Vincenzo Brenna - Polychrome classical mosaic floor designs for a villa triclinium drawing 1777-1778 (Polona R.5032)",
+			"description_en": "1777–1778 Neoclassical polychrome architectural watercolor drawing depicting two Roman mosaic pavement designs for a square villa triclinium, by Italian-Polish-Russian architect Vincenzo Brenna (1745–1820). National Library of Poland (R.5032), 37.7 MP scan.",
+			"categories": [
+				"Vincenzo Brenna",
+				"Architectural drawings",
+				"Mosaics in art"
+			],
+			"date_override": "1777-1778"
+		},
+		{
+			"seq": 6,
+			"stem": "Jan Feliks Piwarski after Rembrandt - Man in Oriental Dress etching Warsaw 1819 68 MP (Polona G.12120 I)",
+			"description_en": "1819 etching depicting a bearded man in Oriental turban and robe (Mężczyzna w stroju wschodnim), etched by Polish printmaker Jan Feliks Piwarski (1794–1859) after Georg Friedrich Schmidt's (1712–1775) print after Rembrandt (1606–1669). National Library of Poland (G.12120/I), 68.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"1819 prints"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 8,
+			"stem": "Robert Nanteuil - Portrait of Pierre Seguier Marquis de Saint-Brisson engraving 1659 116 MP (Polona G.30504 WAF.182)",
+			"description_en": "Monumental 1659 French Baroque copperplate portrait of Pierre Séguier, Marquis de Saint-Brisson (d. 1669), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30504/WAF.182), 115.5 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"1659 prints"
+			],
+			"date_override": "1659"
+		},
+		{
+			"seq": 9,
+			"stem": "Robert Nanteuil after Justus van Egmont - Portrait of Marshal Charles de La Porte Duc de La Meilleraye engraving 1662 139 MP (Polona G.30509 WAF.182)",
+			"description_en": "Monumental 1662 French Baroque copperplate portrait of Marshal of France Charles de La Porte, 1st Duke of La Meilleraye (1602–1664), engraved by Robert Nanteuil (1623–1678) after Justus van Egmont (1601–1674). National Library of Poland (G.30509/WAF.182), 139.2 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"Charles de La Porte",
+				"1662 prints"
+			],
+			"date_override": "1662"
+		},
+		{
+			"seq": 10,
+			"stem": "Cornelis Galle II after Anselm van Hulle - Portrait of Brandenburg envoy Johann Fromhold engraving 1649 58 MP (Polona G.9564 II)",
+			"description_en": "1649 Flemish Baroque copperplate portrait of Brandenburg-Prussia Peace of Westphalia envoy Johann Fromhold (1602–1653), engraved by Cornelis Galle the Younger (1615–1678) after Anselm van Hulle (1601–after 1674). National Library of Poland (G.9564/II), 57.8 MP full-resolution scan.",
+			"categories": [
+				"Cornelis Galle (II)",
+				"Anselm van Hulle",
+				"1649 prints"
+			],
+			"date_override": "1649"
+		},
+		{
+			"seq": 11,
+			"stem": "Robert Nanteuil - Portrait of Frederic-Maurice de La Tour d Auvergne Duc de Bouillon engraving ca 1660 114 MP (Polona G.30436 WAF.174)",
+			"description_en": "Monumental ca. 1660 French Baroque copperplate portrait of Frédéric-Maurice de La Tour d'Auvergne, Duc de Bouillon (1605–1652), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30436/WAF.174), 113.7 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"Frédéric Maurice de La Tour d'Auvergne, Duke of Bouillon",
+				"1660 prints"
+			],
+			"date_override": "ca. 1660"
+		},
+		{
+			"seq": 15,
+			"stem": "Neurdein Freres - Compiegne Statue of Joan of Arc albumen photograph ca 1885 (Polona F.73030 IV)",
+			"description_en": "Ca. 1885 French architectural albumen photograph of the bronze Statue of Joan of Arc on Place de l'Hôtel-de-Ville in Compiègne, photographed by Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914, Paris). National Library of Poland (F.73030/IV), 28.8 MP scan.",
+			"categories": [
+				"Neurdein",
+				"Compiègne",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914), Paris"
+		},
+		{
+			"seq": 16,
+			"stem": "Neurdein Freres - Compiegne Hotel de Ville facade albumen photograph ca 1885 (Polona F.73046 IV)",
+			"description_en": "Ca. 1885 French architectural albumen photograph of the Flamboyant Gothic Hôtel de Ville of Compiègne, photographed by Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914, Paris). National Library of Poland (F.73046/IV), 28.9 MP scan.",
+			"categories": [
+				"Neurdein",
+				"Town hall of Compiègne",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914), Paris"
+		},
+		{
+			"seq": 17,
+			"stem": "Neurdein Freres - Interior of Notre-Dame des Doms Cathedral Avignon albumen photograph ca 1885 (Polona F.17132 II)",
+			"description_en": "Ca. 1885 French architectural albumen photograph showing the vaulted nave interior of Avignon Cathedral (Cathédrale Notre-Dame-des-Doms d'Avignon), photographed by Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914, Paris). National Library of Poland (F.17132/II), 12.5 MP scan.",
+			"categories": [
+				"Neurdein",
+				"Interior of Cathédrale Notre-Dame des Doms d'Avignon",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914), Paris"
+		},
+		{
+			"seq": 18,
+			"stem": "Neurdein Freres - Compiegne Eglise Saint-Antoine west facade albumen photograph ca 1885 (Polona F.73050 IV)",
+			"description_en": "Ca. 1885 French architectural albumen photograph of the Gothic west portal of Église Saint-Antoine in Compiègne, photographed by Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914, Paris). National Library of Poland (F.73050/IV), 28.5 MP scan.",
+			"categories": [
+				"Neurdein",
+				"Église Saint-Antoine de Compiègne",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Neurdein Frères (Étienne Neurdein 1832–1918 and Louis-Antonin Neurdein 1846–1914), Paris"
+		},
+		{
+			"seq": 20,
+			"stem": "Jacques Offenbach and Leopold Matuszynski - Piesn Rolanda from Gaduly Muller title page Warsaw ca 1860 (Polona Mus.III.154.685)",
+			"description_en": "Ca. 1860 Warsaw lithographed title page of Pieśń Rolanda from Jacques Offenbach's (1819–1880) operetta Les Bavards (Gaduły) with Polish lyrics by Leopold Matuszyński (1820–1893), published by J. Müller. National Library of Poland (Mus.III.154.685), 31.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Jacques Offenbach",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 21,
+			"stem": "Gioachino Rossini - Cavatina from Otello Klukowski engraved score Warsaw 1827-1829 (Polona Mus.III.111.016 Cim.)",
+			"description_en": "1827–1829 Warsaw engraved opening score page of the Cavatina Ah ieźli duszę moję from Gioachino Rossini's (1792–1868) opera Otello, published by Franciszek Klukowski. National Library of Poland (Mus.III.111.016 Cim.), 28.1 MP scan.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"1820s music"
+			],
+			"date_override": "1827-1829"
+		},
+		{
+			"seq": 23,
+			"stem": "Charles Gounod - Angeli Custodes Mass No. 1 Kyrie Goddard title page London 1873 (Polona Mus.II.29.344 1)",
+			"description_en": "1873 London vocal score title page of Charles Gounod's (1818–1893) Mass Angeli Custodes (No. 1, Kyrie, with Latin and English words), published by Goddard & Co. National Library of Poland (Mus.II.29.344/1), 11.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1870s music"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 25,
+			"stem": "Johannes Brahms - Dwa tance wegierskie Hungarian Dances Nos. 1 and 2 Sennewald title page Warsaw 1873 (Polona Mus.III.110.067 Cim.)",
+			"description_en": "1873 Warsaw early Polish-edition title page of Johannes Brahms's (1833–1897) Hungarian Dances Nos. 1 and 2 for piano (Dwa tańce węgierskie Jana Brahmsa), published by Gustaw Sennewald. National Library of Poland (Mus.III.110.067 Cim.), 25.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johannes Brahms",
+				"1870s music"
+			],
+			"date_override": "1873"
+		}
+	]
+}
