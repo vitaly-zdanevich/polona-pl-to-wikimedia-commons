@@ -1,0 +1,273 @@
+{
+	"batch": 375,
+	"summary": "Polona Batch 375 (70 MP 1519 Basel Hans Lutzelburger woodcut Missale Vratislaviense, 1513 Krakow Jan Haller Statuta Gnesnensia woodcut arms, 1650 Comenius Clavis & 1676 Leipzig Christian Funcke, seven 79-161 MP maps incl. 161 MP 1881 Warsaw Otto Fleck East-Central Europe, 158 MP 1881 Vienna Artaria Fried/Biller Europa, 94 MP 1785 Venice Antonio Zatta Russia Asiatica, three 86-90 MP 1835-1845 London SDUK Russia in Europe sheets & 79 MP 1806 Weimar Charte von Europa, 80 MP 1837 Llanta after Raffet hand-colored Waterloo 1815 grenadier, 63 MP Juste-Francois Boucher neoclassical sarcophagus, 39 MP pre-1534 Marcantonio Raimondi Bacchanalian engraving, 1828 Cleghorn/Shepherd hand-colored New Church Waterloo Road London, Lemaitre 1834 Waterloo eagle & ca 1862 Gavarni drawing, plus 1839 Vienna Haslinger first-edition Hexameron by Liszt/Chopin/Thalberg/Pixis/Herz/Czerny, 1843 Schott first-edition Liszt Reminiscences de Norma, Chopin/Franchomme Op. 38 & 1872 Warsaw Kaufmann Chopin cover)",
+	"creator_death_years": {
+		"Funcke, Christian (1626-1695)": 1695,
+		"Komenský, Jan Amos (1592-1670)": 1670,
+		"Lemaitre, Augustin François (1797-1870)": 1870,
+		"Llanta, Jacques François Gaudérique (1807-1864)": 1864,
+		"Cleghorn, John (fl. ca 1827-1880). Rytownik": 1880,
+		"Raimondi, Marcantonio (ca 1480-ca 1534). Rytownik": 1534,
+		"Boucher, Juste-François (1736-1782). Rytownik": 1782,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Statuta diocesana pro dioecesi Gneznensi Renaissance heraldic woodcut title page Krakow Jan Haller 1513 (Polona SD XVI.Qu.109)",
+			"description_en": "14 January 1513 Kraków Renaissance title page with royal Polish Eagle and archiepiscopal heraldic woodcuts on the Statuta diocesana pro dioecesi Gneznensi, printed by Jan Haller (ca. 1467–1525). National Library of Poland (SD XVI.Qu.109), 10.0 MP scan.",
+			"categories": [
+				"1513 books",
+				"Latin-language books",
+				"Johann Haller (printer)",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1513-01-14",
+			"author_override": "Printed by Jan Haller (ca. 1467–1525), Kraków, 14 January 1513"
+		},
+		{
+			"seq": 3,
+			"stem": "Hans Lutzelburger - Missale secundum Rubricam Vratislaviensis dioecesis Renaissance woodcut title page Basel 1519 70 MP (Polona BJ St. Dr. Cim. 8015)",
+			"description_en": "1519 Basel monumental red-and-black Renaissance woodcut title page depicting Saint John the Baptist within an ornate architectural frame on the Missale secundum Rubricam Vratislaviensis dioecesis (Wrocław Missal), cut by woodblock master Hans Lützelburger (ca. 1495–1526) and printed by Thomas Wolff for Blasius Salomon. Jagiellonian Library (BJ St. Dr. Cim. 8015), 70.3 MP full-resolution scan.",
+			"categories": [
+				"1519 books",
+				"Latin-language books",
+				"Missals",
+				"Hans Lützelburger",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1519",
+			"author_override": "Woodcut by Hans Lützelburger (ca. 1495–1526), printed by Thomas Wolff for Blasius Salomon (Basel, 1519)"
+		},
+		{
+			"seq": 4,
+			"stem": "Christian Funcke - Quadripartitum Historico-Politicum Orbis Hodie-Imperantis Breviarium title page Leipzig 1676 (Polona S7601 I 2)",
+			"description_en": "1676 Leipzig Baroque title page spread of historian Christian Funcke's (1626–1695) geopolitical compendium Quadripartitum Historico-Politicum Orbis Hodie-Imperantis Breviarium (Vol. 2), printed by Johann Erich Hahn for Johann Adam Kästner. Franciscan Order Library (S7601 I/2), 8.4 MP scan.",
+			"categories": [
+				"1676 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1676"
+		},
+		{
+			"seq": 5,
+			"stem": "Jan Amos Komensky - Januae Linguarum novissimae Clavis Grammatica Latino-Vernacula title page 1650 (Polona BJ Gram. 271)",
+			"description_en": "1650 Baroque title page of Jan Amos Komenský's (Comenius, 1592–1670) linguistic treatise Januae Linguarum novissimae Clavis: Grammatica Latino-Vernacula. Jagiellonian Library (BJ. Gram. 271), 11.9 MP scan.",
+			"categories": [
+				"1650 books",
+				"Latin-language books",
+				"Comenius",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 6,
+			"stem": "Society for the Diffusion of Useful Knowledge - Russia in Europe Part II map London Baldwin and Cradock 1835 90 MP (Polona ZZK 22 938)",
+			"description_en": "1835 London hand-colored steel-engraved regional map of northern European Russia (Russia in Europe, Part II), compiled from Vasily Pyadyshev (1768–1835) and Fyodor Litke (1797–1882) and published by Baldwin & Cradock for the Society for the Diffusion of Useful Knowledge. National Library of Poland (ZZK 22 938), 89.9 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Society for the Diffusion of Useful Knowledge, published by Baldwin & Cradock (London, 1835)"
+		},
+		{
+			"seq": 7,
+			"stem": "Society for the Diffusion of Useful Knowledge - Russia in Europe Part VII map London Baldwin and Cradock 1835 86 MP (Polona ZZK 22 941)",
+			"description_en": "1835 London hand-colored steel-engraved map of southwestern European Russia, Ukraine, and the Black Sea coast (Russia in Europe, Part VII), engraved by J. & C. Walker and published by Baldwin & Cradock for the Society for the Diffusion of Useful Knowledge. National Library of Poland (ZZK 22 941), 85.9 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Engraved by J. & C. Walker for the Society for the Diffusion of Useful Knowledge, published by Baldwin & Cradock (London, 1835)"
+		},
+		{
+			"seq": 8,
+			"stem": "Otto Fleck Lithography - East-Central Europe hydrographic outline map Warsaw 1881 161 MP (Polona ZZK W-334)",
+			"description_en": "Monumental 1881 Warsaw lithographed physical-hydrographic outline map of East-Central Europe from the Baltic to the Black Sea, printed at Otto Fleck's Lithography (Litografia Ottona Flecka). National Library of Poland (ZZK W-334), 161.1 MP full-resolution scan.",
+			"categories": [
+				"1881 maps",
+				"Old maps of Europe",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1881",
+			"author_override": "Litografia Ottona Flecka (Warsaw, 1881)"
+		},
+		{
+			"seq": 9,
+			"stem": "Franz Fried and Dominick Biller - Karte von Europa monumental map Vienna Artaria 1881 158 MP (Polona ZZK 45 925)",
+			"description_en": "Monumental 1881 Vienna lithographed map of Europe (Karte von Europa), compiled by Franz Fried (ca. 1790–post 1866), engraved by Dominick Biller (1812–1884), and published by Artaria & Comp. National Library of Poland (ZZK 45 925), 158.3 MP full-resolution scan.",
+			"categories": [
+				"1881 maps",
+				"Old maps of Europe",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1881",
+			"author_override": "Compiled by Franz Fried, engraved by Dominick Biller (1812–1884), published by Artaria & Co. (Vienna, 1881)"
+		},
+		{
+			"seq": 11,
+			"stem": "Society for the Diffusion of Useful Knowledge - Russia in Europe Part V map London Charles Knight 1845 88 MP (Polona ZZK 22 951)",
+			"description_en": "1845 London hand-colored steel-engraved map of central European Russia including Moscow (Russia in Europe, Part V), based in part on Ludwig August von Fallon (1776–1828) and published by Charles Knight & Co. National Library of Poland (ZZK 22 951), 87.5 MP full-resolution scan.",
+			"categories": [
+				"1845 maps",
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1845",
+			"author_override": "Society for the Diffusion of Useful Knowledge, published by Charles Knight & Co. (London, 1845)"
+		},
+		{
+			"seq": 12,
+			"stem": "Geographisches Institut Weimar - Charte von Europa copperplate map Weimar 1806 79 MP (Polona ZZK 9 167)",
+			"description_en": "1806 Weimar hand-colored copperplate map of Napoleonic-era Europe (Charte von Europa), published by the Geographisches Institut. National Library of Poland (ZZK 9 167), 79.0 MP full-resolution scan.",
+			"categories": [
+				"1806 maps",
+				"Old maps of Europe",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1806",
+			"author_override": "Geographisches Institut (Weimar, 1806)"
+		},
+		{
+			"seq": 13,
+			"stem": "Antonio Zatta - Russia Asiatica divisa nelle sue Provincie map Venice 1785 94 MP (Polona ZZK 22 705)",
+			"description_en": "1785 Venice hand-colored copperplate map of Siberia and Asiatic Russia with a scenic Baroque cartouche (Russia Asiatica, divisa nelle sue Provincie), published by Antonio Zatta (1730–1804). National Library of Poland (ZZK 22 705), 93.9 MP full-resolution scan.",
+			"categories": [
+				"1785 maps",
+				"Old maps of Siberia",
+				"Antonio Zatta",
+				"Italian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1785",
+			"author_override": "Antonio Zatta (1730–1804), Venice 1785"
+		},
+		{
+			"seq": 15,
+			"stem": "Augustin Francois Lemaitre - Waterloo Imperial Eagle engraving Paris Perrotin 1834 (Polona G.68775 I)",
+			"description_en": "1834 Paris symbolic Napoleonic copperplate vignette depicting a wounded imperial eagle perched over abandoned artillery at Waterloo (Waterloo), engraved by Augustin-François Lemaître (1797–1870) and published by Perrotin. National Library of Poland (G.68775/I), 10.7 MP scan.",
+			"categories": [
+				"Battle of Waterloo",
+				"1834 prints"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 17,
+			"stem": "Jacques-Francois Llanta after Denis Auguste Marie Raffet - Waterloo 1815 hand-colored lithograph pre-1837 80 MP (Polona G.38243 WAF.1255)",
+			"description_en": "Pre-1837 monumental hand-colored Romantic lithograph Waterloo, 1815 depicting a wounded French Imperial Guard grenadier gripping the tattered tricolor flag, lithographed by Jacques-François Gaudérique Llanta (1807–1864) after Denis Auguste Marie Raffet (1804–1860). National Library of Poland (G.38243/WAF.1255), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Auguste Raffet",
+				"Battle of Waterloo",
+				"1837 prints"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 18,
+			"stem": "Types anglais a la Gavarni satirical ink drawing ca 1862 31 MP (Polona R.22211 I)",
+			"description_en": "Ca. 1862 satirical ink genre drawing of a mother and child inscribed Types anglais (à la Gavarni), after French draftsman Paul Gavarni (1804–1866). National Library of Poland (R.22211/I), 30.7 MP scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1860s drawings"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1862",
+			"author_override": "After Paul Gavarni (1804–1866), ca. 1862"
+		},
+		{
+			"seq": 19,
+			"stem": "John Cleghorn after Thomas Hosmer Shepherd - New Church Waterloo Road London hand-colored engraving 1828 (Polona G.61054 I)",
+			"description_en": "1828 London hand-colored architectural steel engraving of St John's Church, Waterloo Road (New Church, Waterloo Road), engraved by John Cleghorn (active 1824–1880) after Thomas Hosmer Shepherd (1793–1864). National Library of Poland (G.61054/I), 24.4 MP scan.",
+			"categories": [
+				"1828 prints"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 20,
+			"stem": "Marcantonio Raimondi - Bacchanalian Scene Renaissance frieze engraving pre-1534 39 MP (Polona G.31289 WAF.264)",
+			"description_en": "Pre-1534 Italian High Renaissance copperplate frieze engraving depicting a classical Bacchanalian procession (Scena bachiczna) by Marcantonio Raimondi (ca. 1480–ca. 1534). National Library of Poland (G.31289/WAF.264), 39.4 MP scan.",
+			"categories": [
+				"Engravings by Marcantonio Raimondi"
+			],
+			"date_override": "pre-1534"
+		},
+		{
+			"seq": 21,
+			"stem": "Juste-Francois Boucher - Neoclassical Design for a Sarcophagus with an Obelisk engraving Paris 1755-1768 63 MP (Polona G.31969 WAF.342)",
+			"description_en": "1755–1768 Paris neoclassical architectural funerary engraving depicting a monumental sarcophagus and obelisk within a domed niche (Projekt sarkofagu z obeliskiem) from Livre de tombeaux, designed and engraved by Juste-François Boucher (1736–1782). National Library of Poland (G.31969/WAF.342), 63.2 MP full-resolution scan.",
+			"categories": [
+				"1760s prints",
+				"Architectural drawings"
+			],
+			"date_override": "1755-1768"
+		},
+		{
+			"seq": 26,
+			"stem": "Liszt Chopin Thalberg Pixis Herz and Czerny - Hexameron Morceau de Concert first-edition title page Vienna Haslinger 1839 (Polona Mus.III.64.622 Cim)",
+			"description_en": "1839 Vienna first Austrian edition lithographed title page of Hexaméron: Morceau de concert, Grandes variations de bravoure pour piano sur la marche des Puritains de Bellini, collaboratively composed for Princess Cristina Trivulzio di Belgiojoso by Franz Liszt, Sigismond Thalberg, Johann Peter Pixis, Henri Herz, Carl Czerny, and Frédéric Chopin, published by Tobias Haslinger. National Library of Poland (Mus.III.64.622 Cim), 12.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1839",
+			"author_override": "Franz Liszt (1811–1886), Frédéric Chopin (1810–1849), Sigismond Thalberg (1812–1871), Johann Peter Pixis (1788–1874), Henri Herz (1803–1888), and Carl Czerny (1791–1857), after Vincenzo Bellini (Vienna, 1839)"
+		},
+		{
+			"seq": 27,
+			"stem": "Franz Liszt - Reminiscences de Norma de Bellini S. 394 first-edition title page Mainz Schott 1843 (Polona Mus.III.94.921)",
+			"description_en": "1843 Mainz first-edition engraved title page of Franz Liszt's (1811–1886) virtuoso operatic fantasy Réminiscences de Norma (S. 394, on Vincenzo Bellini's opera Norma), published by Les Fils de B. Schott. National Library of Poland (Mus.III.94.921), 12.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1840s music"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 29,
+			"stem": "Frederic Chopin arranged by Auguste Franchomme - Ballade Op. 38 cello and piano score Leipzig Breitkopf und Hartel ca 1872 (Polona BJ Muz. 27496 III)",
+			"description_en": "Ca. 1872 Leipzig engraved score opening of Frédéric Chopin's (1810–1849) Ballade No. 2 Op. 38 arranged for violoncello and piano by his close friend cellist Auguste Franchomme (1808–1884), published by Breitkopf & Härtel. Jagiellonian Library (BJ Muz. 27496 III), 14.1 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1872"
+		},
+		{
+			"seq": 30,
+			"stem": "Frederic Chopin arranged by Jozef Nowakowski - Zemsta dziewczyny illustrated title page Warsaw Kaufmann 1872 (Polona Mus.III.63.677)",
+			"description_en": "1872 Warsaw cherub-and-portrait illustrated lithographed title page of Frédéric Chopin's (1810–1849) mazurka song Zemsta dziewczyny arranged by Józef Nowakowski (1800–1865) with text by Bogumił Wisłocki (ca. 1830–1881), published by Józef Kaufmann. National Library of Poland (Mus.III.63.677), 13.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1872"
+		}
+	]
+}
