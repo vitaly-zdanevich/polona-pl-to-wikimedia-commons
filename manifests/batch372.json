@@ -1,0 +1,265 @@
+{
+  "batch": 372,
+  "summary": "Polona Batch 372 (six 1481-1495 incunabula incl. 1486 Memmingen Paulus Florentinus woodcut portrait, 75 MP 1495 Freiberg & 73 MP 1485 Mainz Peter Schoffer Missale Misnense, 1481 Venice Missale Romanum, 1485 Leipzig Psalterium & 1494 Nuremberg Georg Stuchs Missale Brandenburgense, 1796 London Poland partition map, five 31-48 MP 1633-1650 Stefano della Bella Entrata in Roma Polish Ambassador procession etchings & Horseman, Rossmassler after Van Dyck portrait, 71 MP ca 1875 Felix Bonfils Garden of Gethsemane Jerusalem, 33 MP ca 1880 Ignacy Krieger Cellari tomb in St Mary Basilica Krakow, 1861 Karol Beyer Ludwik Gorski portrait, 1840 John Field Piano Concerto No. 3, 1850 Sigismond Thalberg Norma Fantasy & Jozef Nowakowski Op. 63 editions)",
+  "creator_death_years": {
+    "Paulus Florentinus (ok. 1440-1499) Autor": 1499,
+    "Della Bella, Stefano (1610-1664). Rytownik": 1664,
+    "Rossmässler, Friedrich (1775-1858) Rytownik": 1858,
+    "Krieger, Ignacy (1820-1889)": 1889,
+    "Bonfils, Félix (1831-1885)": 1885,
+    "Beyer, Karol (1818-1877)": 1877,
+    "Nowakowski, Józef (1800-1865)": 1865,
+    "Field, John (1782-1837). Kompozytor": 1837,
+    "Thalberg, Sigismond (1812-1871)": 1871
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Paulus Florentinus - Breviarium totius iuris canonici woodcut author portrait incunabulum Memmingen 1486 (Polona SD Inc.F.1364)",
+      "description_en": "1486 Memmingen Gothic incunabulum title page featuring a woodcut study portrait of Italian canonist Paulus Florentinus (ca. 1440–1499) on his Breviarium totius iuris canonici, printed by Albrecht Kunne. National Library of Poland (SD Inc.F.1364), 13.7 MP scan.",
+      "categories": [
+        "1486 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1486"
+    },
+    {
+      "seq": 2,
+      "stem": "Missale Misnense red-and-black incunabulum folio Freiberg Konrad Kachelofen 1495 75 MP (Polona SD Inc.F.1540)",
+      "description_en": "9 November 1495 Freiberg monumental red-and-black two-column Gothic incunabulum leaf from the Missale Misnense (Meissen Missal), printed by Konrad Kachelofen (1450–1529). National Library of Poland (SD Inc.F.1540), 75.5 MP full-resolution scan.",
+      "categories": [
+        "1495 books",
+        "Latin-language books",
+        "Missals",
+        "Konrad Kachelofen",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1495-11-09",
+      "author_override": "Printed by Konrad Kachelofen (1450–1529), Freiberg, 9 November 1495"
+    },
+    {
+      "seq": 3,
+      "stem": "Missale Romanum liturgical calendar incunabulum Venice Baptista de Tortis 1481 (Polona SD Inc.F.1745)",
+      "description_en": "31 August 1481 Venice red-and-black Gothic incunabulum liturgical calendar leaf from the Missale Romanum, printed by Baptista de Tortis et socii. National Library of Poland (SD Inc.F.1745), 23.1 MP scan.",
+      "categories": [
+        "1481 books",
+        "Latin-language books",
+        "Missals",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1481-08-31",
+      "author_override": "Printed by Baptista de Tortis et socii (Venice, 31 August 1481)"
+    },
+    {
+      "seq": 4,
+      "stem": "Psalterium Latinum rubricated Gothic incunabulum leaf Leipzig Konrad Kachelofen 1485 (Polona SD Inc.F.1072a adl.)",
+      "description_en": "1485 Leipzig hand-rubricated Gothic incunabulum leaf of the Latin Psalter (Psalterium), printed by Konrad Kachelofen (1450–1529). National Library of Poland (SD Inc.F.1072a adl.), 16.0 MP scan.",
+      "categories": [
+        "1485 books",
+        "Latin-language books",
+        "Psalters",
+        "Konrad Kachelofen",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1485",
+      "author_override": "Printed by Konrad Kachelofen (1450–1529), Leipzig 1485"
+    },
+    {
+      "seq": 5,
+      "stem": "Missale Misnense red-and-black incunabulum folio Mainz Peter Schoffer 1485 73 MP (Polona SD Inc.F.1545)",
+      "description_en": "27 June 1485 Mainz monumental red-and-black Gothic incunabulum folio leaf from the Missale Misnense printed by Johannes Gutenberg's successor Peter Schöffer (ca. 1425–1503). National Library of Poland (SD Inc.F.1545), 73.5 MP full-resolution scan.",
+      "categories": [
+        "1485 books",
+        "Latin-language books",
+        "Missals",
+        "Peter Schöffer",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1485-06-27",
+      "author_override": "Printed by Peter Schöffer (ca. 1425–1503), Mainz, 27 June 1485"
+    },
+    {
+      "seq": 7,
+      "stem": "Missale Brandenburgense red-and-black incunabulum leaf Nuremberg Georg Stuchs 1494 (Polona SD Inc.F.1817)",
+      "description_en": "14 July 1494 Nuremberg red-and-black Gothic incunabulum leaf from the Missale Brandenburgense, printed by Georg Stuchs (ca. 1460–1520). National Library of Poland (SD Inc.F.1817), 23.0 MP scan.",
+      "categories": [
+        "1494 books",
+        "Latin-language books",
+        "Missals",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1494-07-14",
+      "author_override": "Printed by Georg Stuchs (ca. 1460–1520), Nuremberg, 14 July 1494"
+    },
+    {
+      "seq": 8,
+      "stem": "Dilly and Robinson - Poland shewing the claims of Russia Prussia and Austria map London 1796 (Polona ZZK 54 832 A)",
+      "description_en": "1796 London copperplate map of partitioned Poland (Poland shewing the claims of Russia, Prussia & Austria from the best authorities), published by Charles Dilly (1739–1807) and George & James Robinson. National Library of Poland (ZZK 54 832 A), 30.1 MP scan.",
+      "categories": [
+        "1796 maps",
+        "Old maps of Poland",
+        "Partitions of Poland",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1796",
+      "author_override": "Printed for Charles Dilly and G. G. & J. Robinson (London, 1796)"
+    },
+    {
+      "seq": 11,
+      "stem": "Stefano della Bella - Entrata in Roma dell Ambasciatore di Polonia 1633 Plate 1 etching Rome 1650 31 MP (Polona G.915 Sz.)",
+      "description_en": "1650 Rome panoramic Baroque etching (Plate 1) by Florentine master Stefano della Bella (1610–1664) depicting Polish Ambassador Jerzy Ossoliński's legendary 1633 triumphal entry into Rome (Entrata in Roma dell'Eccel.mo Ambasciatore di Pollonia l'Anno MDCXXXIII), published by Giovanni Giacomo de Rossi. National Library of Poland (G.915/Sz.), 30.7 MP scan.",
+      "categories": [
+        "Etchings by Stefano della Bella",
+        "Jerzy Ossoliński",
+        "1650 prints"
+      ],
+      "date_override": "1650"
+    },
+    {
+      "seq": 12,
+      "stem": "Stefano della Bella - Entrata in Roma dell Ambasciatore di Polonia 1633 Plate 3 etching 1633 48 MP (Polona G.62916 III)",
+      "description_en": "1633 panoramic Baroque etching (Plate 3) by Stefano della Bella (1610–1664) depicting Polish noble cavalry and guards during Ambassador Jerzy Ossoliński's 1633 solemn entry into Rome (Entrata in Roma dell'Eccelmo Ambasciatore di Pollonia l'Anno MDCXXXIII). National Library of Poland (G.62916/III), 47.6 MP full-resolution scan.",
+      "categories": [
+        "Etchings by Stefano della Bella",
+        "Jerzy Ossoliński",
+        "1633 prints"
+      ],
+      "date_override": "1633"
+    },
+    {
+      "seq": 13,
+      "stem": "Friedrich Rossmassler after Anthony van Dyck - Portrait of Anthony van Dyck stipple engraving 1820-1829 (Polona G.64427)",
+      "description_en": "1820–1829 portrait engraving of Flemish Baroque painter Anthony van Dyck (1599–1641), engraved by Friedrich Rossmässler (1775–1858) after Van Dyck's self-portrait. National Library of Poland (G.64427), 3.6 MP scan.",
+      "categories": [
+        "Anthony van Dyck",
+        "1820s prints"
+      ],
+      "date_override": "1820-1829"
+    },
+    {
+      "seq": 14,
+      "stem": "Stefano della Bella - Entrata in Roma dell Ambasciatore di Polonia 1633 Plate 6 etching Rome 1650 35 MP (Polona G.913 Sz.)",
+      "description_en": "1650 Rome panoramic Baroque etching (Plate 6) by Stefano della Bella (1610–1664) depicting Ambassador Jerzy Ossoliński's 1633 solemn entry into Rome (Entrata in Roma dell'Eccel.mo Ambasciatore di Pollonia l'Anno MDCXXXIII), published by Giovanni Giacomo de Rossi. National Library of Poland (G.913/Sz.), 35.4 MP scan.",
+      "categories": [
+        "Etchings by Stefano della Bella",
+        "Jerzy Ossoliński",
+        "1650 prints"
+      ],
+      "date_override": "1650"
+    },
+    {
+      "seq": 15,
+      "stem": "Stefano della Bella - Entrata in Roma dell Ambasciatore di Polonia 1633 Plate 5 etching Rome 1650 33 MP (Polona G.914 Sz.)",
+      "description_en": "1650 Rome panoramic Baroque etching (Plate 5) by Stefano della Bella (1610–1664) depicting Polish courtiers and retainers during Ambassador Jerzy Ossoliński's 1633 solemn entry into Rome (Entrata in Roma dell'Eccel.mo Ambasciatore di Pollonia l'Anno MDCXXXIII), published by Giovanni Giacomo de Rossi. National Library of Poland (G.914/Sz.), 32.7 MP scan.",
+      "categories": [
+        "Etchings by Stefano della Bella",
+        "Jerzy Ossoliński",
+        "1650 prints"
+      ],
+      "date_override": "1650"
+    },
+    {
+      "seq": 16,
+      "stem": "Stefano della Bella - Entrata in Roma dell Ambasciatore di Polonia 1633 Plate 4 etching 1633 40 MP (Polona G.62912 III)",
+      "description_en": "1633 panoramic Baroque etching (Plate 4) by Stefano della Bella (1610–1664) depicting exotic steeds and Polish noble retainers during Ambassador Jerzy Ossoliński's 1633 solemn entry into Rome (Entrata in Roma dell'Eccelmo Ambasciatore di Pollonia l'Anno MDCXXXIII). National Library of Poland (G.62912/III), 39.7 MP scan.",
+      "categories": [
+        "Etchings by Stefano della Bella",
+        "Jerzy Ossoliński",
+        "1633 prints"
+      ],
+      "date_override": "1633"
+    },
+    {
+      "seq": 17,
+      "stem": "Stefano della Bella - Turbaned Horseman with Mount Baroque etching pre-1664 (Polona G.53570 II)",
+      "description_en": "Pre-1664 Baroque etching depicting a turbaned rider beside his mount (Jeździec) by Florentine printmaker Stefano della Bella (1610–1664). National Library of Poland (G.53570/II), 17.0 MP scan.",
+      "categories": [
+        "Etchings by Stefano della Bella"
+      ],
+      "date_override": "pre-1664"
+    },
+    {
+      "seq": 20,
+      "stem": "Ignacy Krieger - Cellari Family Renaissance Tomb and Stalls in St Mary Basilica Krakow ca 1880 33 MP (Polona F.111413 AFF.II-151)",
+      "description_en": "Ca. 1880 Kraków albumen architectural photograph of the late 16th-century Cellari family funerary monument and carved stalls inside St. Mary's Basilica (Grobowce ze stallami rodziny Cellarych z końca XVI wieku w kościele N. P. Maryi), photographed by Ignacy Krieger (1820–1889). National Library of Poland (F.111413/AFF.II-151), 32.9 MP scan.",
+      "categories": [
+        "Photographs by Ignacy Krieger",
+        "Saint Mary Basilica in Kraków",
+        "1880 photographs"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 22,
+      "stem": "Felix Bonfils - Jardin de Gethsemani Garden of Gethsemane Jerusalem albumen print ca 1875 71 MP (Polona F.20329 AFF.III-54)",
+      "description_en": "Ca. 1875 Jerusalem mounted albumen photograph of the Garden of Gethsemane and Mount of Olives (Jardin de Gethsémani) by French photographer Félix Bonfils (1831–1885). National Library of Poland (F.20329/AFF.III-54), 70.6 MP full-resolution scan.",
+      "categories": [
+        "Félix Bonfils",
+        "Garden of Gethsemane",
+        "1875 photographs"
+      ],
+      "date_override": "ca. 1875"
+    },
+    {
+      "seq": 23,
+      "stem": "Karol Beyer - Portrait of Ludwik Gorski carte-de-visite photograph Warsaw ca 1861 (Polona F.119298 W)",
+      "description_en": "Ca. 1861 Warsaw carte-de-visite albumen studio portrait of Polish agrarian reformer and writer Ludwik Górski (1818–1908), photographed by Karol Beyer (1818–1877) and issued by Józef Kaufmann & Co. National Library of Poland (F.119298/W), 3.5 MP scan.",
+      "categories": [
+        "Karol Beyer",
+        "1861 photographs"
+      ],
+      "date_override": "ca. 1861"
+    },
+    {
+      "seq": 28,
+      "stem": "Jozef Nowakowski - Fantazya z tematow polskich Op. 63 Polish title page Warsaw Gebethner i Wolff 1860-1865 (Polona Mus.III.110.026 Cim.)",
+      "description_en": "1860–1865 Warsaw Polish-edition lithographed title page of Józef Nowakowski's (1800–1865) Fantazya z tematów polskich na fortepian Op. 63, dedicated to Stanisław Moniuszko and published by Gebethner i Wolff. National Library of Poland (Mus.III.110.026 Cim.), 20.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Józef Nowakowski",
+        "1860s music"
+      ],
+      "date_override": "1860-1865"
+    },
+    {
+      "seq": 29,
+      "stem": "Jozef Nowakowski - Fantaisie sur des airs polonais Op. 63 French title page Warsaw Gebethner et Wolff ca 1870 (Polona Mus.III.62.412)",
+      "description_en": "Ca. 1870 Warsaw French-edition lithographed title page of Józef Nowakowski's (1800–1865) Fantaisie sur des airs polonais pour le piano Op. 63, dedicated to Stanisław Moniuszko and published by Gebethner & Wolff. National Library of Poland (Mus.III.62.412), 26.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Józef Nowakowski",
+        "1870s music"
+      ],
+      "date_override": "ca. 1870"
+    },
+    {
+      "seq": 31,
+      "stem": "John Field - Troisieme Concerto pour le pianoforte dedicated to Muzio Clementi title page Leipzig ca 1840 (Polona Mus.III.94.703)",
+      "description_en": "Ca. 1840 Leipzig engraved title page of Irish composer John Field's (1782–1837) Piano Concerto No. 3 in E-flat major (Troisième Concerto pour le pianoforte), dedicated to his teacher Muzio Clementi and published by Breitkopf & Härtel. National Library of Poland (Mus.III.94.703), 30.8 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "John Field (composer)",
+        "1840s music"
+      ],
+      "date_override": "ca. 1840"
+    },
+    {
+      "seq": 33,
+      "stem": "Sigismond Thalberg - Fantaisie sur des themes de Norma de Bellini Op. 57 No. 4 title page Leipzig ca 1850 (Polona Mus.III.102.255)",
+      "description_en": "Ca. 1850 Leipzig engraved title page of virtuoso pianist Sigismond Thalberg's (1812–1871) Fantaisie pour le piano sur des thèmes de l'opéra Norma de Bellini (Op. 57 No. 4), published by Breitkopf & Härtel. National Library of Poland (Mus.III.102.255), 22.2 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "1850s music"
+      ],
+      "date_override": "ca. 1850"
+    }
+  ]
+}
