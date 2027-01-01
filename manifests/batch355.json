@@ -1,0 +1,313 @@
+{
+	"batch": 355,
+	"summary": "Polona Batch 355 (1492 Basel Johann Amerbach St. Ambrose Opera & 1497-1498 Venice Ovid Opera incunabula, 1644 Leiden Francis Bacon Sermones Fideles engraved frontispiece & 1669 Amsterdam Blaeu Christophorus Sandius, four 99-195 MP maps incl. 195 MP 1807 Gussefeld/Homann Galicia, 174 MP 1831 Herder Storming of Warsaw, 124 MP 1836 Teofil Zebrawski hand-colored Plan of Krakow & 99 MP 1883 Wawel Cathedral architectural plan with royal tombs, eight 13-118 MP Kilian engravings incl. 70 MP 1606 Lucas Kilian False Dmitry I, 74 MP Russworm 123x upgrade, 73 MP 1649 Bartholomaus Kilian & 118 MP 1726 Wolfgang Philipp Kilian, 1878 Jan Mieczkowski Mamert Reniger & Karoli & Pusch portraits, 1836 Jozef Elsner / 1842 Carl Czerny / 1849-1885 Franz Liszt / 1875 Robert Schumann scores)",
+	"creator_death_years": {
+		"Owidiusz (43 p.n.e.-ok. 17) Autor": 17,
+		"Sandius, Christophorus (1644-1680)": 1680,
+		"Ambroży (święty ; ok. 337-397) Autor": 397,
+		"Bacon, Francis (1561-1626)": 1626,
+		"Güssefeld, Franz Ludwig (1744-1807). Autor": 1807,
+		"Kilian, Wolfgang Philipp (1654-1732). Rytownik": 1732,
+		"Kilian, Wolfgang Philipp (1654-1732). Ryt": 1732,
+		"Kilian, Lucas (1579-1637). Rytownik": 1637,
+		"Kilian, Bartholomäus (1630-1696). Rytownik": 1696,
+		"Elsner, Józef (1769-1854)": 1854,
+		"Czerny, Carl (1791-1857). Kompozytor": 1857,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Schumann, Robert (1810-1856)": 1856
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Ovid - Opera incunabulum opening leaf Venice Christophorus de Pensis 1497-1498 (Polona SD Inc.F.1118)",
+			"description_en": "1497–1498 Venetian Renaissance incunabulum opening leaf of Roman poet Ovid's (43 BC–ca. 17 AD) Opera with the Life of Ovid by Bonus Accursius, printed by Christophorus de Pensis. National Library of Poland (SD Inc.F.1118), 18.3 MP scan.",
+			"categories": [
+				"1498 books",
+				"Latin-language books",
+				"Ovid",
+				"National Library of Poland"
+			],
+			"date_override": "1497-1498"
+		},
+		{
+			"seq": 3,
+			"stem": "Christophorus Sandius - Nucleus historiae ecclesiasticae title page Amsterdam Joan Blaeu 1669 (Polona SD XVII.2.1130 adl.)",
+			"description_en": "1669 Amsterdam (fictitious imprint Cosmopoli: apud Libertum Pacificum) title page of Arian/Unitarian historian Christophorus Sandius the Younger's (1644–1680) Nucleus historiae ecclesiasticae, printed by Joan Blaeu (1596–1673). National Library of Poland (SD XVII.2.1130 adl.), 5.1 MP scan.",
+			"categories": [
+				"1669 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1669"
+		},
+		{
+			"seq": 5,
+			"stem": "Saint Ambrose - Opera incunabulum title leaf Basel Johann Amerbach 1492 (Polona SD Inc.F.1146)",
+			"description_en": "1492 Basel incunabulum title leaf (Expositio sancti Ambrosii in evangelium secundum Lucam) from Saint Ambrose of Milan's (ca. 337–397) Opera edited by Johannes Heynlin (1432–1496) and printed by Johann Amerbach (ca. 1441–1513). National Library of Poland (SD Inc.F.1146), 16.9 MP scan.",
+			"categories": [
+				"1492 books",
+				"Latin-language books",
+				"Saint Ambrose",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1492"
+		},
+		{
+			"seq": 6,
+			"stem": "Francis Bacon - Sermones Fideles engraved allegorical frontispiece Leiden Franciscus Hackius 1644 (Polona BJ Bien. A. IV. 16)",
+			"description_en": "1644 Leiden Dutch Golden Age engraved allegorical frontispiece of English philosopher Francis Bacon's (1561–1626) Sermones Fideles, Ethici, Politici, Oeconomici, sive Interiora Rerum, published by Franciscus Hackius. Jagiellonian Library (BJ Bien. A. IV. 16), 9.0 MP scan.",
+			"categories": [
+				"1644 books",
+				"Latin-language books",
+				"Francis Bacon",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1644"
+		},
+		{
+			"seq": 7,
+			"stem": "Plan Kosciola Katedralnego na Zamku krolewskim na Wawelu Wawel Cathedral floor plan Krakow 1883 99 MP (Polona ZZK 1 250)",
+			"description_en": "Detailed 1883 architectural floor plan of Wawel Cathedral in Kraków marking all royal tombs, chapels, and major artworks (Plan Kościoła Katedralnego, na Zamku królewskim na Wawelu w Krakowie). National Library of Poland (ZZK 1 250), 98.6 MP full-resolution scan.",
+			"categories": [
+				"Wawel Cathedral",
+				"1883 maps",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1883",
+			"author_override": "Anonymous Polish architectural plan (1883)"
+		},
+		{
+			"seq": 8,
+			"stem": "Teofil Zebrawski - Plan miasta Krakowa w obrebie okopow hand-colored map Krakow Friedlein 1836 124 MP (Polona ZZK 6 563)",
+			"description_en": "Monumental 1836 hand-colored copperplate city plan of the Free City of Kraków adorned with Polish and civic coats of arms (Plan miasta Krakowa w obrębie okopów = Plan de la ville de Cracovie), drawn by Teofil Żebrawski (1800–1887), engraved by Heinrich Kliewer, and published by Daniel Edward Friedlein (1802–1855). National Library of Poland (ZZK 6 563), 123.7 MP full-resolution scan.",
+			"categories": [
+				"1836 maps",
+				"Old maps of Kraków",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1836",
+			"author_override": "Drawn by Teofil Żebrawski (1800–1887), engraved by Heinrich Kliewer, published by Daniel Edward Friedlein (Kraków, 1836)"
+		},
+		{
+			"seq": 12,
+			"stem": "Bartholoma Herder - Ersturmung von Warschau 6-7 September 1831 November Uprising battle plan Freiburg 1831 174 MP (Polona ZZK 1 224)",
+			"description_en": "Monumental 1831 Freiburg im Breisgau lithographed military battle plan depicting the Storming of Warsaw on 6–7 September 1831 during the November Uprising (Erstürmung von Warschau am 6.ten und 7.ten September 1831 durch die Russen unter dem Feldmarschall Grafen Paskewitsch), produced by Bartholomä Herder (1774–1839). National Library of Poland (ZZK 1 224), 173.5 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Warsaw",
+				"November Uprising",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1831",
+			"author_override": "Bartholomä Herder (1774–1839), Freiburg im Breisgau 1831"
+		},
+		{
+			"seq": 14,
+			"stem": "Franz Ludwig Gussefeld - Charte von Ost und West Galizien Homann Heirs hand-colored map Nuremberg 1807 195 MP (Polona ZZK 1 766)",
+			"description_en": "Monumental 1807 Nuremberg hand-colored copperplate map of East and West (Old and New) Galicia (Charte von Ost- und West- oder Alt- und Neu-Galizien), compiled by Franz Ludwig Güssefeld (1744–1807) and published by Homann Heirs. National Library of Poland (ZZK 1 766), 195.0 MP full-resolution scan.",
+			"categories": [
+				"1807 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Franz Ludwig Güssefeld",
+				"German-language maps"
+			],
+			"date_override": "1807"
+		},
+		{
+			"seq": 15,
+			"stem": "Wolfgang Philipp Kilian - Portrait of historian Johann David Kohler engraving pre-1732 (Polona G.30191 WAF.142)",
+			"description_en": "Pre-1732 Baroque copperplate portrait of German historian, heraldist, and numismatist Johann David Köhler (1684–1755), engraved by Wolfgang Philipp Kilian (1654–1732). National Library of Poland (G.30191/WAF.142), 13.1 MP scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"Johann David Köhler",
+				"18th-century prints"
+			],
+			"date_override": "pre-1732"
+		},
+		{
+			"seq": 16,
+			"stem": "Wolfgang Philipp Kilian - Portrait of publisher Friedrich Roth-Scholtz engraving pre-1732 (Polona G.30227 WAF.148)",
+			"description_en": "Pre-1732 Baroque copperplate portrait of Nuremberg publisher and alchemical bibliographer Friedrich Roth-Scholtz (1687–1736), engraved by Wolfgang Philipp Kilian (1654–1732). National Library of Poland (G.30227/WAF.148), 13.9 MP scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"Friedrich Roth-Scholtz",
+				"18th-century prints"
+			],
+			"date_override": "pre-1732"
+		},
+		{
+			"seq": 17,
+			"stem": "Wolfgang Philipp Kilian - Portrait of Benjamin Wedel Baroque engraving 1726 118 MP (Polona G.30260 WAF.152)",
+			"description_en": "Monumental 1726 Baroque copperplate portrait of Altdorf bookseller Benjamin Wedel, engraved by Wolfgang Philipp Kilian (1654–1732). National Library of Poland (G.30260/WAF.152), 117.7 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"1726 prints"
+			],
+			"date_override": "1726"
+		},
+		{
+			"seq": 18,
+			"stem": "Wolfgang Philipp Kilian - Portrait of Nuremberg patrician Johann Friedrich Scheurl von Defersdorf engraving 1713 (Polona BJ Graf. I. 23472)",
+			"description_en": "1713 Nuremberg Baroque oval copperplate portrait of patrician Johann Friedrich Scheurl von Defersdorf (d. 20 August 1713), engraved by Wolfgang Philipp Kilian (1654–1732). Jagiellonian Library (BJ Graf. I. 23472), 39.4 MP scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"1713 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1713"
+		},
+		{
+			"seq": 19,
+			"stem": "Lucas Kilian - Contemporary portrait of Tsar False Dmitry I engraving Augsburg 1606 70 MP (Polona G.22020 II)",
+			"description_en": "1606 Augsburg contemporary Mannerist copperplate portrait of Tsar Dmitry I of Russia (False Dmitry I, ca. 1582–1606), engraved by Lucas Kilian (1579–1637). National Library of Poland (G.22020/II), 69.8 MP full-resolution scan.",
+			"categories": [
+				"Lucas Kilian",
+				"False Dmitriy I",
+				"1606 prints"
+			],
+			"date_override": "1606"
+		},
+		{
+			"seq": 20,
+			"stem": "Lucas Kilian after Hans von Aachen - Portrait of Field Marshal Hermann Christoph von Russworm engraving pre-1637 74 MP (Polona G.25592 II)",
+			"description_en": "Pre-1637 Augsburg Mannerist copperplate portrait of Imperial Field Marshal Hermann Christoph von Russworm (1565–1605), engraved by Lucas Kilian (1579–1637) after Hans von Aachen (1552–1615). National Library of Poland (G.25592/II), 74.0 MP full-resolution scan.",
+			"categories": [
+				"Lucas Kilian",
+				"Hans von Aachen",
+				"17th-century prints"
+			],
+			"date_override": "pre-1637"
+		},
+		{
+			"seq": 21,
+			"stem": "Bartholomaus Kilian - Portrait of Count Valentin von Salm-Reifferscheidt engraving 1649 73 MP (Polona G.25595 II)",
+			"description_en": "1649 Augsburg Baroque copperplate portrait of Count Valentin von Salm-Reifferscheidt zu Dyck und Hackenbroich, engraved by Bartholomäus Kilian (1630–1696). National Library of Poland (G.25595/II), 73.0 MP full-resolution scan.",
+			"categories": [
+				"Bartholomäus Kilian",
+				"1649 prints"
+			],
+			"date_override": "1649"
+		},
+		{
+			"seq": 22,
+			"stem": "Lucas Kilian - Portrait of Georg Friedrich Margrave of Baden-Durlach engraving pre-1637 (Polona G.25689 II)",
+			"description_en": "Pre-1637 Augsburg copperplate portrait of Georg Friedrich, Margrave of Baden-Durlach (1573–1638), engraved by Lucas Kilian (1579–1637). National Library of Poland (G.25689/II), 48.6 MP scan.",
+			"categories": [
+				"Lucas Kilian",
+				"George Frederick, Margrave of Baden-Durlach",
+				"17th-century prints"
+			],
+			"date_override": "pre-1637"
+		},
+		{
+			"seq": 24,
+			"stem": "Karoli and Pusch - Portrait of Marian Prazmowski photograph Warsaw ca 1885 (Polona F.59577)",
+			"description_en": "Ca. 1885 Warsaw studio albumen portrait of Marian Prażmowski, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.59577), 6.0 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1885",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 28,
+			"stem": "Karoli and Pusch - Portrait of Otylia Jakubowska photograph Warsaw ca 1880 (Polona F.43666)",
+			"description_en": "Ca. 1880 Warsaw studio albumen portrait of Otylia Jakubowska, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 6, Warsaw). National Library of Poland (F.43666), 6.0 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 29,
+			"stem": "Jan Mieczkowski - Portrait of Mamert Reniger photograph Warsaw 1878 (Polona F.2551)",
+			"description_en": "1878 Warsaw studio carte-de-visite albumen portrait of elderly Mamert Reniger (with New Year 1879 autograph dedication to Józef Ignacy Kraszewski on the verso), photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.2551), 4.1 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1878 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1878",
+			"author_override": "Jan Mieczkowski (1830–1889), Warsaw"
+		},
+		{
+			"seq": 30,
+			"stem": "Jozef Elsner - Dwie piosnki No. 2 Wianek Klukowski engraved title page Warsaw ca 1836 (Polona BJ Muz. 18370 III 2)",
+			"description_en": "Ca. 1836 Warsaw engraved title page of Józef Elsner's (1769–1854) Dwie piosnki No. 2 Wianek for voice and piano, dedicated to Kamilla Lemańska and published by Franciszek Klukowski. Jagiellonian Library (BJ Muz. 18370 III 2), 13.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Elsner",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1836"
+		},
+		{
+			"seq": 32,
+			"stem": "Carl Czerny and Leo Herz - Fantaisie on Gaetano Donizetti operas Mechetti title page Vienna ca 1842 (Polona Mus.III.96.455)",
+			"description_en": "Ca. 1842 Vienna engraved title page of Carl Czerny (1791–1857) and Leo Herz's (1808–1869) Fantaisie pour piano et violon concertans on motifs from Gaetano Donizetti's Parisina, Il Furioso, and Torquato Tasso, published by Pietro Mechetti. National Library of Poland (Mus.III.96.455), 23.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Carl Czerny",
+				"1840s music"
+			],
+			"date_override": "ca. 1842"
+		},
+		{
+			"seq": 33,
+			"stem": "Franz Liszt - Ein Liebestraum Sen milosci Echo Muzyczne score Warsaw 1885 (Polona Mus.III.85.595)",
+			"description_en": "1885 Warsaw music supplement page of Franz Liszt's (1811–1886) Ein Liebestraum (Sen miłości), issued by Echo Muzyczne, Teatralne i Artystyczne. National Library of Poland (Mus.III.85.595), 12.1 MP scan.",
+			"categories": [
+				"Franz Liszt",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 34,
+			"stem": "Robert Schumann - Pierwsza zielen Erstes Grun Arion Sennewald title page Warsaw ca 1875 (Polona BJ Muz. 12855 III)",
+			"description_en": "Ca. 1875 Warsaw title page of the Arion song collection (edited by Wilhelm Troschel, 1823–1887) containing Robert Schumann's (1810–1856) Erstes Grün (Pierwsza zieleń, text by Justinus Kerner), published by Gustaw Sennewald. Jagiellonian Library (BJ Muz. 12855 III), 14.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Robert Schumann",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt after Richard Wagner - Aus Richard Wagners Lohengrin S. 446 Breitkopf und Hartel title page Leipzig ca 1880 (Polona Mus.III.86.312)",
+			"description_en": "Ca. 1880 Leipzig Breitkopf & Härtel revised edition title page of Franz Liszt's (1811–1886) piano transcription Aus Richard Wagners Lohengrin (S. 446, No. 2 Elsas Traum und Lohengrins Verweis an Elsa). National Library of Poland (Mus.III.86.312), 12.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt - Zigeuner-Polka de Conradi Schlesinger ornamental title page Berlin ca 1849 (Polona Mus.III.146.441)",
+			"description_en": "Ca. 1849 Berlin floral-bordered lithographed title page of Franz Liszt's (1811–1886) Zigeuner-Polka de Conradi (after August Conradi, 1821–1873) for piano, published by A. M. Schlesinger. National Library of Poland (Mus.III.146.441), 26.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1840s music"
+			],
+			"date_override": "ca. 1849"
+		}
+	]
+}
