@@ -1,0 +1,274 @@
+{
+	"batch": 368,
+	"summary": "Polona Batch 368 (1487 Nuremberg Anton Koberger illuminated initial Biblia cum postillis Nicolai de Lyra incunabulum, 1660 Gdansk Joachim Pastorius Oliva Pacis Treaty of Oliva treatise & 1561 Krakow Stefan Mikan Dialecticae et rhetoricae praecepta, five 13-187 MP maps incl. 187 MP 1786 Vienna Artaria Francois Joseph Maire Tarnopol & Zaleszyk, 167 MP 1854 Vienna Moldavia/East Galicia/Bessarabia, 161 MP 1831 Masovia & Sandomierz campaign map, 1802 Walker & 1835 Thomas Poland maps, eight 9-38 MP Daniel Chodowiecki etchings incl. 38 MP 1798 Herbier moral & 1786 Nabob in seinem Garten, 1861 Leipzig Breitkopf & Hartel Franz Liszt Hunnenschlacht orchestral full score, 1816 & 1829 Oginski portrait Polonaises, 1841 Kurpinski & Gounod Faust scores)",
+	"creator_death_years": {
+		"Pastorius, Joachim (1611-1681)": 1681,
+		"Mikan, Stefan ( -1578)": 1578,
+		"Maire, François Joseph (1738-po 1788) Autor": 1788,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Ogiński, Michał Kleofas (1765-1833)": 1833,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Liszt, Ferenc (1811-1886). Kompozytor": 1886,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Joachim Pastorius - Oliva Pacis Treaty of Oliva title page Gdansk 1660 (Polona SD XVII.3.17478)",
+			"description_en": "1660 Gdańsk Baroque title page of Polish-German historian and diplomat Joachim Pastorius's (1611–1681) Oliva Pacis celebrating the 1660 Treaty of Oliva ending the Second Northern War, printed by Filip Christian Rhete (ca. 1632–1668). National Library of Poland (SD XVII.3.17478), 9.2 MP scan.",
+			"categories": [
+				"1660 books",
+				"Latin-language books",
+				"Joachim Pastorius",
+				"Treaty of Oliwa",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1660"
+		},
+		{
+			"seq": 4,
+			"stem": "Biblia cum postillis Nicolai de Lyra illuminated incunabulum leaf Nuremberg Anton Koberger 1487 (Polona SD Inc.F.1089)",
+			"description_en": "3 December 1487 Nuremberg Gothic incunabulum leaf with red-and-blue hand-illuminated initial from the Latin Bible with Nicholas of Lyra's (ca. 1270–1349) Postillae, printed by Anton Koberger (ca. 1440–1513). National Library of Poland (SD Inc.F.1089), 17.8 MP scan.",
+			"categories": [
+				"1487 books",
+				"Latin-language books",
+				"Anton Koberger",
+				"Nicholas of Lyra",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1487-12-03",
+			"author_override": "Nicholas of Lyra (ca. 1270–1349), printed by Anton Koberger (Nuremberg, 3 December 1487)"
+		},
+		{
+			"seq": 6,
+			"stem": "Stefan Mikan - Dialecticae et rhetoricae praecepta Renaissance title page Krakow 1561 (Polona 1561 Mikan)",
+			"description_en": "1561 Kraków Renaissance woodcut-bordered title page of Polish humanist physician and pedagogue Stefan Mikan's (d. 1578) textbook Dialecticae et rhetoricae praecepta, published by Jan Caspar. National Library of Poland, 1.9 MP scan.",
+			"categories": [
+				"1561 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1561"
+		},
+		{
+			"seq": 9,
+			"stem": "Karta chasti Voevodstv Mazovetskago i Sandomirskago November Uprising campaign map ca 1831 161 MP (Polona ZZK 5 504)",
+			"description_en": "Monumental ca. 1831 Russian-language military campaign map of parts of the Masovia and Sandomierz Voivodeships (Карта части Воеводств Мазовецкаго и Сандомирскаго) produced during the 1830–1831 November Uprising. National Library of Poland (ZZK 5 504), 161.4 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Sandomierz",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1831",
+			"author_override": "Anonymous Russian military cartographer (ca. 1831)"
+		},
+		{
+			"seq": 10,
+			"stem": "Francois Joseph Maire - Carte des deux cercles de Tarnopol et Zaleszyk map Vienna Artaria 1786 187 MP (Polona ZZK 10 765)",
+			"description_en": "Monumental 1786 Vienna bilingual French-and-German copperplate regional map of the Tarnopol (Ternopil) and Zaleszczyki (Zalishchyky) administrative circles in eastern Galicia (Carte des deux cercles de Tarnopol et Zaleszyk = Karte der zween Kreisen von Tarnopol und Zaleszyk), compiled by François Joseph Maire (1738–post 1788) and published by Artaria & Co. National Library of Poland (ZZK 10 765), 186.6 MP full-resolution scan.",
+			"categories": [
+				"1786 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Ternopil Oblast",
+				"French-language maps",
+				"German-language maps"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 13,
+			"stem": "Karte der Moldau Ostgalizien Siebenburgen und Bessarabien map Vienna Leopold Sommer 1854 167 MP (Polona ZZK 9 520)",
+			"description_en": "Monumental 1854 Vienna lithographed regional map of Moldavia, East Galicia, Transylvania, and Bessarabia (Karte der Moldau und der angrenzenden Länder Oesterreichs und Russlands) produced during the Crimean War, printed by M. R. Toma and published by Leopold Sommer. National Library of Poland (ZZK 9 520), 167.1 MP full-resolution scan.",
+			"categories": [
+				"1854 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Bessarabia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1854",
+			"author_override": "Published by Leopold Sommer, lithographed by M. R. Toma (Vienna, 1854)"
+		},
+		{
+			"seq": 14,
+			"stem": "Joseph Thomas and Rest Fenner - Poland previous to its first partition in 1772 map London 1835 (Polona ZZK 25 046)",
+			"description_en": "1835 London hand-colored engraved historical map of the Polish-Lithuanian Commonwealth prior to the First Partition (Poland previous to its first partition in 1772), engraved by Rest Fenner and published by Joseph Thomas. National Library of Poland (ZZK 25 046), 13.1 MP scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Poland",
+				"Partitions of Poland",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Engraved by Rest Fenner, published by Joseph Thomas (London, 1835)"
+		},
+		{
+			"seq": 15,
+			"stem": "John Walker - Poland engraved map London Darton and Harvey 1802 (Polona ZZK 14 695)",
+			"description_en": "1802 London copperplate map of Poland (Poland), compiled by English geographer John Walker (1759–1830) and printed by Darton and Harvey. National Library of Poland (ZZK 14 695), 32.6 MP scan.",
+			"categories": [
+				"1802 maps",
+				"Old maps of Poland",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1802",
+			"author_override": "John Walker (1759–1830), printed by Darton and Harvey (London, 1802)"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Johannes Ewald Fiskerne The Fishermen etching 1784 (Polona G.1113 Sz.)",
+			"description_en": "1784 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Danish poet Johannes Ewald's singspiel Fiskerne (The Fishermen). National Library of Poland (G.1113/Sz.), 21.2 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1784 prints"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Voltaire Candide plate IV etching 1777 (Polona G.1243 Sz.)",
+			"description_en": "1777 copperplate etching (plate IV) by Daniel Chodowiecki (1726–1801) illustrating Voltaire's philosophical satire Candide. National Library of Poland (G.1243/Sz.), 23.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"Candide",
+				"1777 prints"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Stephanie Felicite de Genlis Herbier moral frontispiece etching 1798 38 MP (Polona G.1142 Sz.)",
+			"description_en": "1798 copperplate allegorical frontispiece etching by Daniel Chodowiecki (1726–1801) for Stéphanie Félicité de Genlis's Herbier moral, inscribed On offre au dieu des arts les dons de la nature. National Library of Poland (G.1142/Sz.), 38.2 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1798 prints"
+			],
+			"date_override": "1798"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Ein Nabob in seinem Garten Orientalist etching 1786 (Polona G.1167 Sz.)",
+			"description_en": "1786 copperplate etching Ein Nabob in seinem Garten, der sich an der Music seiner Weiber ergötzt by Daniel Chodowiecki (1726–1801) for the Historisch-genealogischer Calender. National Library of Poland (G.1167/Sz.), 9.2 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1786 prints"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Johannes Ewald Fiskerne coastal rescue etching 1784 (Polona G.1115 Sz.)",
+			"description_en": "1784 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Johannes Ewald's singspiel Fiskerne (The Fishermen). National Library of Poland (G.1115/Sz.), 18.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1784 prints"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Theodor Gottlieb von Hippel Lebenslaufe etching 1778 (Polona G.1268 Sz.)",
+			"description_en": "1778 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Theodor Gottlieb von Hippel's novel Lebensläufe nach aufsteigender Linie. National Library of Poland (G.1268/Sz.), 20.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Theodor Gottlieb von Hippel Lebenslaufe second etching 1778 (Polona G.1267 Sz.)",
+			"description_en": "1778 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Theodor Gottlieb von Hippel's novel Lebensläufe nach aufsteigender Linie. National Library of Poland (G.1267/Sz.), 17.3 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Naturliche und affectirte Handlungen des Lebens Empfindung 3 etching 1779 (Polona G.1454 Sz.)",
+			"description_en": "1779 copperplate etching Empfindung (plate 3) from Daniel Chodowiecki's (1726–1801) celebrated satirical series Natürliche und affectirte Handlungen des Lebens. National Library of Poland (G.1454/Sz.), 16.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 24,
+			"stem": "Michal Kleofas Oginski - Polonaise pour le piano-forte early engraved title page 1816 (Polona BJ Muz. 500 III)",
+			"description_en": "1816 early engraved sheet-music title page of Michał Kleofas Ogiński's (1765–1833) Polonaise pour le piano-forte. Jagiellonian Library (BJ Muz. 500 III), 11.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Michał Kleofas Ogiński",
+				"1810s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1816"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Kurpinski - Zbior ulubionych polonezow Posz. No. 6 title page Warsaw Klukowski ca 1841 (Polona BJ Muz. 18408 III 6)",
+			"description_en": "Ca. 1841 Warsaw engraved title page of Karol Kurpiński's (1785–1857) Zbiór ulubionych polonezów (No. 6) arranged from orchestra for piano, published by Ignacy Klukowski and F. Brykner. Jagiellonian Library (BJ Muz. 18408 III 6), 12.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1840s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1841"
+		},
+		{
+			"seq": 26,
+			"stem": "Michal Kleofas Oginski - Collection de polonaises portrait medallion title page Warsaw Brzezina ca 1829 (Polona BJ Muz. 727 III)",
+			"description_en": "Ca. 1829 Warsaw lithographed title page with an oval portrait medallion of composer and statesman Michał Kleofas Ogiński (1765–1833) on his Collection de polonaises pour le Piano-Forte, published by Antoni Brzezina. Jagiellonian Library (BJ Muz. 727 III), 16.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Michał Kleofas Ogiński",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1829"
+		},
+		{
+			"seq": 27,
+			"stem": "Franz Liszt - Symphonische Dichtungen No. 11 Hunnenschlacht first-edition orchestral full score title page Leipzig Breitkopf und Hartel 1861 (Polona Mus.II.28.190)",
+			"description_en": "1861 Leipzig first-edition printed full orchestral score title page of Franz Liszt's (1811–1886) Symphonic Poem No. 11, Hunnenschlacht (nach Kaulbach), published by Breitkopf & Härtel. National Library of Poland (Mus.II.28.190), 11.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1860s music"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 28,
+			"stem": "Charles Gounod - Faust No. 9 C era un re di Tule vocal score title page Milan F. Lucca ca 1860 (Polona Mus.III.95.860)",
+			"description_en": "Ca. 1860 Milan Italian-edition vocal-score title page of Charles Gounod's (1818–1893) opera Faust (No. 9, Scena ed Aria: C'era un re, un re di Tule, Italian translation by Achille de Lauzières), published by F. Lucca. National Library of Poland (Mus.III.95.860), 12.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Charles Gounod - A toi mon coeur illustrated title page Paris Choudens ca 1880 (Polona Mus.III.97.580)",
+			"description_en": "Ca. 1880 Paris illustrated lithographed sheet-music title page of Charles Gounod's (1818–1893) melody À toi mon cœur, published by Choudens Père & Fils. National Library of Poland (Mus.III.97.580), 24.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
