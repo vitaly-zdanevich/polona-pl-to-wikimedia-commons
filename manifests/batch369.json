@@ -1,0 +1,261 @@
+{
+  "batch": 369,
+  "summary": "Polona Batch 369 (eight 15-145 MP historical maps of Poland 1794-1852 incl. 145 MP 1813 Edinburgh Menzies Poland as divided, 92 MP 1795 London Vernor & Hood, 67 MP 1814 Pinkerton/Neele, 57 MP 1802 Paris Langlois/Guthrie, 36 MP Thomson/Walker, 32 MP 1852 Meyer, 1797 Schneider & Weigel & 1794 Laurie & Whittle, seven Daniel Chodowiecki etchings, 1838 Berlin J. S. Bach Well-Tempered Clavier green ornamental cover, ca 1880 C. F. Peters Bach Organ Works Vol. 2 illustrated organ cover, 1865 Warsaw & 1868 Krakow Mendelssohn Songs Without Words, and 1870 Paris / 1878 Warsaw Haydn scores)",
+  "creator_death_years": {
+    "Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+    "Mendelssohn-Bartholdy, Felix (1809-1847)": 1847,
+    "Bach, Johann Sebastian (1685-1750)": 1750,
+    "Haydn, Joseph (1732-1809). Kompozytor": 1809
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "John Pinkerton Lewis Hebert and Samuel John Neele - Poland map London Cadell and Davies 1814 67 MP (Polona ZZK 14 880)",
+      "description_en": "1814 London hand-colored copperplate map of Poland (Poland) drawn by Lewis Hebert under John Pinkerton (1758–1826), engraved by Samuel John Neele (1758–1824), and published by T. Cadell & W. Davies and Longman. National Library of Poland (ZZK 14 880), 66.6 MP full-resolution scan.",
+      "categories": [
+        "1814 maps",
+        "Old maps of Poland",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1814",
+      "author_override": "John Pinkerton (1758–1826), drawn by Lewis Hebert, engraved by Samuel John Neele (1758–1824), London 1814"
+    },
+    {
+      "seq": 2,
+      "stem": "Laurie and Whittle - A new map of the Kingdom of Poland with its dismembered provinces London 1794 (Polona ZZK 22 865)",
+      "description_en": "1794 London hand-colored engraved map of Poland and Prussia during the Partitions (A new map of the Kingdom of Poland with its dismembered provinces and the Kingdom of Prussia), published by Laurie & Whittle. National Library of Poland (ZZK 22 865), 14.8 MP scan.",
+      "categories": [
+        "1794 maps",
+        "Old maps of Poland",
+        "Old maps of Prussia",
+        "Partitions of Poland",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1794",
+      "author_override": "Laurie & Whittle (London, 1794)"
+    },
+    {
+      "seq": 3,
+      "stem": "Joseph Meyer - Die Republik Polen 1772 und das Konigreich Polen seit 1815 map Hildburghausen 1849-1852 (Polona ZZK 27 725)",
+      "description_en": "1849–1852 Hildburghausen steel-engraved hand-colored historical map comparing the pre-partition Polish-Lithuanian Commonwealth of 1772 with Congress Poland since 1815 (Die Republik Polen nach ihrem Bestande im Jahre 1772 und das Königreich Polen seit dem Jahre 1815), published by Joseph Meyer's (1796–1856) Bibliographisches Institut. National Library of Poland (ZZK 27 725), 32.4 MP scan.",
+      "categories": [
+        "1852 maps",
+        "Old maps of Poland",
+        "Partitions of Poland",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1849-1852",
+      "author_override": "Joseph Meyer (1796–1856), Bibliographisches Institut (Hildburghausen, 1849–1852)"
+    },
+    {
+      "seq": 4,
+      "stem": "William Guthrie Hyacinthe Langlois and Alexandre Blondeau - La Pologne avec les partages de 1772 1793 et 1795 map Paris 1802 57 MP (Polona ZZK 14 669)",
+      "description_en": "1802 Paris hand-colored copperplate map illustrating the three Partitions of Poland (La Pologne avec les partages de 1772, 1793 et 1795), after William Guthrie (1708–1770), engraved by Alexandre Blondeau, and published by Hyacinthe Langlois (ca. 1771–1835). National Library of Poland (ZZK 14 669), 56.6 MP full-resolution scan.",
+      "categories": [
+        "1802 maps",
+        "Old maps of Poland",
+        "Partitions of Poland",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1802",
+      "author_override": "After William Guthrie (1708–1770), engraved by Alexandre Blondeau, published by Hyacinthe Langlois (Paris, 1802)"
+    },
+    {
+      "seq": 5,
+      "stem": "Vernor and Hood - Poland with the dismembered provinces and Prussia map London 1795 92 MP (Polona ZZK 36 353)",
+      "description_en": "12 February 1795 London copperplate map of Poland and Prussia showing partition boundaries (Poland with the dismembered provinces and Prussia), published by Vernor & Hood. National Library of Poland (ZZK 36 353), 91.7 MP full-resolution scan.",
+      "categories": [
+        "1795 maps",
+        "Old maps of Poland",
+        "Old maps of Prussia",
+        "Partitions of Poland",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1795-02-12",
+      "author_override": "Vernor & Hood (London, 12 February 1795)"
+    },
+    {
+      "seq": 6,
+      "stem": "John Walker and James Thomson - Poland engraved map London 1808-1823 (Polona ZZK 14 709)",
+      "description_en": "1808–1823 London copperplate map of Poland (Poland), compiled by John Walker (1759–1830) and engraved by James Thomson (1790–1850). National Library of Poland (ZZK 14 709), 35.6 MP scan.",
+      "categories": [
+        "Old maps of Poland",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1808-1823",
+      "author_override": "John Walker (1759–1830), engraved by James Thomson (1790–1850), London 1808–1823"
+    },
+    {
+      "seq": 7,
+      "stem": "Schneider und Weigel - General-Karte von den Preussischen Russischen und Oestreichischen Besitzungen im ehemaligen Polen Nuremberg 1797 (Polona ZZK 501)",
+      "description_en": "1797 Nuremberg hand-colored engraved post-partition map of the Prussian, Russian, and Austrian territories in former Poland (General-Karte von den Preussischen, Russischen und Oestreichischen Besitzungen im ehemaligen Polen), published by Schneider und Weigel. National Library of Poland (ZZK 501), 17.8 MP scan.",
+      "categories": [
+        "1797 maps",
+        "Old maps of Poland",
+        "Partitions of Poland",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1797",
+      "author_override": "Verlag der Schneider und Weigelschen Kunst- und Buchhandlung (Nuremberg, 1797)"
+    },
+    {
+      "seq": 8,
+      "stem": "J. and G. Menzies - Poland as divided copperplate map Edinburgh 1813 145 MP (Polona ZZK 23 581)",
+      "description_en": "Monumental 1813 Edinburgh hand-colored copperplate map of partitioned Poland (Poland as divided), engraved by J. & G. Menzies. National Library of Poland (ZZK 23 581), 144.7 MP full-resolution scan.",
+      "categories": [
+        "1813 maps",
+        "Old maps of Poland",
+        "Partitions of Poland",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1813",
+      "author_override": "J. & G. Menzies (Edinburgh, 1813)"
+    },
+    {
+      "seq": 9,
+      "stem": "Daniel Chodowiecki - Thomas Amory Johan Bunkels Leben etching 1778 (Polona G.13320 II)",
+      "description_en": "1778 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Thomas Amory's novel Leben, Bemerkungen und Meinungen Johann Bunkels. National Library of Poland (G.13320/II), 21.0 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1778 prints"
+      ],
+      "date_override": "1778"
+    },
+    {
+      "seq": 10,
+      "stem": "Daniel Chodowiecki - Nein liebes Mannchen das reicht noch nicht etching 1794 (Polona G.13359 II)",
+      "description_en": "1794 copperplate genre etching Nein liebes Männchen das reicht noch nicht by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13359/II), 10.9 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1794 prints"
+      ],
+      "date_override": "1794"
+    },
+    {
+      "seq": 11,
+      "stem": "Daniel Chodowiecki - Rousseau Julie ou la Nouvelle Heloise etching 1782 (Polona G.13342 II)",
+      "description_en": "1782 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Jean-Jacques Rousseau's novel Julie, ou la Nouvelle Héloïse. National Library of Poland (G.13342/II), 8.6 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1782 prints"
+      ],
+      "date_override": "1782"
+    },
+    {
+      "seq": 12,
+      "stem": "Daniel Chodowiecki - Lessing Fabeln und Erzahlungen etching 1779 (Polona G.13545 II)",
+      "description_en": "1779 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Gotthold Ephraim Lessing's Fabeln und Erzählungen. National Library of Poland (G.13545/II), 10.1 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "Gotthold Ephraim Lessing",
+        "1779 prints"
+      ],
+      "date_override": "1779"
+    },
+    {
+      "seq": 13,
+      "stem": "Daniel Chodowiecki - Heitere Abschieds-Stunde etching 1797 (Polona G.13294 II)",
+      "description_en": "1797 copperplate etching Heitere Abschieds-Stunde by Daniel Chodowiecki (1726–1801) for Carl Lang's Almanach und Taschenbuch für häusliche und gesellschaftliche Freuden. National Library of Poland (G.13294/II), 13.4 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1797 prints"
+      ],
+      "date_override": "1797"
+    },
+    {
+      "seq": 14,
+      "stem": "Daniel Chodowiecki - Virtuous and Vicious Life Goettinger Taschen Calender 1778 etching 1777 (Polona G.13160 II)",
+      "description_en": "1777 copperplate etching contrasting virtuous and vicious life by Daniel Chodowiecki (1726–1801) for the Göttinger Taschen-Calender vom Jahr 1778. National Library of Poland (G.13160/II), 9.4 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1777 prints"
+      ],
+      "date_override": "1777"
+    },
+    {
+      "seq": 16,
+      "stem": "Daniel Chodowiecki - Johann Carl Wezel Peter Marks plate I etching 1779 (Polona G.1298 Sz.)",
+      "description_en": "1779 copperplate etching (plate I) by Daniel Chodowiecki (1726–1801) illustrating Johann Carl Wezel's novel Peter Marks. National Library of Poland (G.1298/Sz.), 13.0 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1779 prints"
+      ],
+      "date_override": "1779"
+    },
+    {
+      "seq": 17,
+      "stem": "Felix Mendelssohn - Piesn bez slow Nr. 1 Songs Without Words score Krakow 1868 (Polona BJ Muz. 13795 III)",
+      "description_en": "1868 Kraków Polish-edition piano score of Felix Mendelssohn-Bartholdy's (1809–1847) Song Without Words No. 1 (Pieśń bez słów Nr. 1). Jagiellonian Library (BJ Muz. 13795 III), 13.1 MP scan.",
+      "categories": [
+        "Felix Mendelssohn",
+        "Sheet music",
+        "1860s music",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1868"
+    },
+    {
+      "seq": 18,
+      "stem": "Felix Mendelssohn - 6 ulubionych piesni bez slow Piesn wiosenna A-dur title page Warsaw Gebethner i Wolff ca 1865 (Polona Mus.III.111.146 Cim.)",
+      "description_en": "Ca. 1865 Warsaw decorative lithographed title page of Felix Mendelssohn-Bartholdy's (1809–1847) 6 ulubionych pieśni bez słów na fortepian (No. 1, Spring Song in A major), published by Gebethner i Wolff. National Library of Poland (Mus.III.111.146 Cim.), 26.8 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Felix Mendelssohn",
+        "1860s music"
+      ],
+      "date_override": "ca. 1865"
+    },
+    {
+      "seq": 19,
+      "stem": "Johann Sebastian Bach edited by Griepenkerl and Roitzsch - Compositionen fur die Orgel Bd. 2 illustrated title page Leipzig C. F. Peters ca 1880 (Polona Mus.III.147.021 2)",
+      "description_en": "Ca. 1880 Leipzig C. F. Peters Edition monumental pipe-organ illustrated title page of Johann Sebastian Bach's (1685–1750) Complete Organ Works (Compositionen für die Orgel, Vol. 2), critically edited by Friedrich Conrad Griepenkerl (1782–1849) and Friedrich August Roitzsch (1805–1889). National Library of Poland (Mus.III.147.021/2), 23.3 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Johann Sebastian Bach",
+        "1880s music"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 20,
+      "stem": "Johann Sebastian Bach - Le Clavecin bien tempere 48 Preludes et Fugues green ornamental title page Berlin Riefenstahl 1838 (Polona Mus.II.22.572 2 Cim.)",
+      "description_en": "1838 Berlin green ornamental lithographed title page of Johann Sebastian Bach's (1685–1750) Well-Tempered Clavier (Le Clavecin bien tempéré: 48 Préludes et Fugues), published by J. J. Riefenstahl. National Library of Poland (Mus.II.22.572/2 Cim.), 23.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Johann Sebastian Bach",
+        "1830s music"
+      ],
+      "date_override": "1838"
+    },
+    {
+      "seq": 22,
+      "stem": "Joseph Haydn - Adagio cantabile z tria Echo Muzyczne score Warsaw 1878 (Polona Mus.III.94.955)",
+      "description_en": "1878 Warsaw printed score page of Joseph Haydn's (1732–1809) Adagio cantabile from a piano trio, issued by Redakcja Echa Muzycznego under editor Wincenty Kruziński (1840–1928) with Jean-Henri Ravina (1818–1906). National Library of Poland (Mus.III.94.955), 12.0 MP scan.",
+      "categories": [
+        "Joseph Haydn",
+        "Sheet music",
+        "1870s music"
+      ],
+      "date_override": "1878"
+    },
+    {
+      "seq": 23,
+      "stem": "Joseph Haydn arranged by Felix Le Couppey - Rondo Hongrois Extrait du 1er trio title page Paris J. Maho ca 1870 (Polona Mus.III.96.050)",
+      "description_en": "Ca. 1870 Paris engraved sheet-music title page of Joseph Haydn's (1732–1809) Gypsy Rondo (Rondo Hongrois, Extrait du 1er trio) arranged for piano by Félix Le Couppey (1811–1887) and published by J. Maho. National Library of Poland (Mus.III.96.050), 12.2 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Joseph Haydn",
+        "1870s music"
+      ],
+      "date_override": "ca. 1870"
+    }
+  ]
+}
