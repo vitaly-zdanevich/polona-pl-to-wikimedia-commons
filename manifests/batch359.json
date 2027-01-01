@@ -1,0 +1,312 @@
+{
+	"batch": 359,
+	"summary": "Polona Batch 359 (1665 Frankfurt Francis Bacon Opera omnia engraved portrait & allegorical title spread, 1656 Paris Charles Ogier Ephemerides Iter Danicum Suecicum Polonicum & 1608 Geneva Cicero Opera omnia, four 18-160 MP maps incl. 160 MP 1840 Paris Leonard Chodzko Old Polish Republic, 56 MP 1826 & 54 MP 1827 Juliusz Kolberg hand-colored Mazovia & Krakow Voivodeship maps & 1859 1806 Siege of Breslau plan, eight 9-36 MP Daniel Chodowiecki etchings incl. 1786 Mughal processions, 1775 Sebaldus Nothanker, 1782 Rousseau Julie & 1800 Battlefield, four Karoli & Pusch Warsaw portraits incl. two distinct 1879-1880 portraits of painter Henryk Siemiradzki, Zofia Timirazjew & Jakub Sinicyn, seven 1854-1882 Henryk Wieniawski, Jozef Wieniawski & Robert Schumann Fantasiestucke Op. 12 scores)",
+	"creator_death_years": {
+		"Bacon, Francis (1561-1626)": 1626,
+		"Ogier, Charles (1595-1654)": 1654,
+		"Cyceron (106-43 p.n.e.)": 1572,
+		"Kolberg, Juliusz (1776-1831) Autor": 1831,
+		"Chodźko, Leonard (1800-1871) Autor": 1871,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Wieniawski, Henryk (1835-1880)": 1880,
+		"Schumann, Robert (1810-1856)": 1856
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Francis Bacon - Opera omnia engraved portrait and allegorical title page spread Frankfurt 1665 (Polona SD XVII.4.8641)",
+			"description_en": "1665 Frankfurt am Main double-page Baroque folio opening featuring an engraved portrait of English philosopher Francis Bacon (1561–1626) facing the allegorical title page of his Opera omnia, printed by Matthäus Kempfer for Johann Baptist Schönwetter. National Library of Poland (SD XVII.4.8641), 27.3 MP scan.",
+			"categories": [
+				"1665 books",
+				"Latin-language books",
+				"Francis Bacon",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1665"
+		},
+		{
+			"seq": 2,
+			"stem": "Charles Ogier - Caroli Ogerii Ephemerides sive Iter Danicum Suecicum Polonicum title page Paris 1656 (Polona SD XVII.3.4431)",
+			"description_en": "1656 Paris first-edition title page of French diplomat and chronicler Charles Ogier's (1595–1654) travel diary Caroli Ogerii Ephemerides, sive Iter Danicum, Suecicum, Polonicum (recording the 1634–1636 French embassy to Denmark, Sweden, and the Polish-Lithuanian Commonwealth under Comte d'Avaux), printed by Pierre Le Petit. National Library of Poland (SD XVII.3.4431), 5.8 MP scan.",
+			"categories": [
+				"1656 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1656"
+		},
+		{
+			"seq": 6,
+			"stem": "Cicero - Opera omnia Vol. 1 edited by Denis Lambin title page Geneva 1608 (Polona BJ Bien. J. I. 17 a)",
+			"description_en": "1608 Geneva Renaissance title page of Marcus Tullius Cicero's (106–43 BC) Opera omnia (Vol. 1) edited by French humanist Denis Lambin (1520–1572). Jagiellonian Library (BJ Bien. J. I. 17(a)), 16.4 MP scan.",
+			"categories": [
+				"1608 books",
+				"Latin-language books",
+				"Cicero",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1608",
+			"author_override": "Marcus Tullius Cicero (106–43 BC), edited by Denis Lambin (1520–1572), Geneva 1608"
+		},
+		{
+			"seq": 7,
+			"stem": "Juliusz Kolberg - Mappa jeneralna Wojewodztwa mazowieckiego hand-colored map Warsaw 1826 56 MP (Polona 15 II)",
+			"description_en": "1826 Warsaw hand-colored lithographed regional map of the Masovian Voivodeship (Mappa jeneralna Wojewodztwa mazowieckiego = Carte générale du Palatinat de Masovie), compiled by Polish cartographer Juliusz Kolberg (1776–1831) and engraved by Józef Sławiński. Regional Public Library in Lublin (15/II), 56.1 MP full-resolution scan.",
+			"categories": [
+				"1826 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1826"
+		},
+		{
+			"seq": 11,
+			"stem": "Juliusz Kolberg - Mappa jeneralna wojewodztwa krakowskiego i Wolnego Miasta Krakowa map Warsaw 1827 54 MP (Polona 13 II)",
+			"description_en": "1827 Warsaw hand-colored lithographed map of the Kraków Voivodeship and Free City of Kraków (Mappa jeneralna wojewodztwa krakowskiego wraz z okręgiem Wolnego Miasta Krakowa), compiled by Juliusz Kolberg (1776–1831) and engraved by Józef Sławiński. Regional Public Library in Lublin (13/II), 54.3 MP full-resolution scan.",
+			"categories": [
+				"1827 maps",
+				"Old maps of Kraków",
+				"Polish-language maps"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 13,
+			"stem": "Situations Plan der Stadt Breslau 1806 Napoleonic siege map Breslau J. Max 1859 (Polona ZZK 22 428)",
+			"description_en": "1859 Breslau (Wrocław) historical military siege map depicting the November–December 1806 Napoleonic siege of Breslau (Situations Plan der Stadt Breslau und ihrer Environs zur Zeit der Belagerung), published by Josef Max. National Library of Poland (ZZK 22 428), 18.1 MP scan.",
+			"categories": [
+				"1859 maps",
+				"Old maps of Wrocław",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1859",
+			"author_override": "Published by Josef Max (Breslau, 1859)"
+		},
+		{
+			"seq": 14,
+			"stem": "Leonard Chodzko - Carte generale de l ancienne Republique de Pologne hand-colored map Paris 1840 160 MP (Polona ZZK 13 436)",
+			"description_en": "Monumental 1840 Paris hand-colored historical-statistical map of the pre-partition Polish-Lithuanian Commonwealth (Carte générale routière, historique et statistique des états de l'ancienne République de Pologne), compiled by Polish historian and geographer Leonard Chodźko (1800–1871) for the Bureau central de la Pologne illustrée. National Library of Poland (ZZK 13 436), 160.4 MP full-resolution scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of Poland",
+				"Leonard Chodźko",
+				"French-language maps"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - The Mughal carried from his palace to his garden etching 1786 (Polona G.1169 Sz.)",
+			"description_en": "1786 Berlin copperplate etching depicting the Mughal Emperor carried in a palanquin from his palace to his garden (Dem Mogul der sich aus dem Pallast nach seinem Garten tragen lässt), for the Historisch-genealogischer Kalender, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1169/Sz.), 10.0 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1786 prints"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Friedrich Nicolai Sebaldus Nothanker etching 1775 (Polona G.13318 II)",
+			"description_en": "1775 Berlin book-illustration etching for Friedrich Nicolai's satirical Enlightenment novel Leben und Meinungen des Herrn Magisters Sebaldus Nothanker, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13318/II), 20.9 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1775 prints"
+			],
+			"date_override": "1775"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Battlefield scene Pobojowisko etching pre-1800 (Polona G.13642 II)",
+			"description_en": "Pre-1800 military landscape etching depicting troops encamped across a battlefield with wounded soldiers (Pobojowisko), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13642/II), 36.0 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki"
+			],
+			"date_override": "pre-1800"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Interior scene from Rousseau Julie ou la Nouvelle Heloise etching 1782 (Polona G.13348 II)",
+			"description_en": "1782 domestic narrative etching illustrating Jean-Jacques Rousseau's Julie, ou la Nouvelle Héloïse, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13348/II), 9.5 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1782 prints"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Courtyard scene for Almanac genealogique de Lauenbourg 1779 etching 1778 (Polona G.13183 II)",
+			"description_en": "1778 French-captioned miniature etching for the Almanac généalogique de Lauenbourg pour l'année 1779, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13183/II), 10.3 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Virtuous and Vicious Life Goettinger Taschen Calender 1778 etching 1777 (Polona G.13157 II)",
+			"description_en": "1777 Enlightenment satirical etching from the series Virtuous and Vicious Life for the Göttinger Taschen-Calender vom Jahr 1778, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13157/II), 9.4 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1777 prints"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - The Mughal riding in state on his elephant etching 1786 (Polona G.13337 II)",
+			"description_en": "1786 Berlin copperplate etching depicting the Mughal Emperor riding in state upon an elephant distributing alms (Der Mogul auf seinem Elephanten im Staat ausreitend), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13337/II), 9.8 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1786 prints"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Virtuous and Vicious Life double portrait medallion Goettinger Taschen Calender etching 1777 (Polona G.13158 II)",
+			"description_en": "1777 Enlightenment satirical double-medallion etching comparing virtuous and fashionable hairdressings for the Göttinger Taschen-Calender vom Jahr 1778, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13158/II), 9.6 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1777 prints"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 24,
+			"stem": "Karoli and Pusch - Portrait of officer Jakub Sinicyn photograph Warsaw 1876-1890 (Polona F.85681 W)",
+			"description_en": "1876–1890 Warsaw studio carte-de-visite albumen portrait of uniformed officer Jakub Sinicyn, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.85681/W), 11.9 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1876-1890",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 25,
+			"stem": "Karoli and Pusch - Actress Zofia Timirazjew in theatrical costume photograph Warsaw 1885 (Polona F.9961 G)",
+			"description_en": "1885 Warsaw theatrical studio albumen portrait of actress Zofia Timirazjew in stage costume, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.9961/G), 19.7 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1885 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1885",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 27,
+			"stem": "Karoli and Pusch - Portrait of painter Henryk Siemiradzki in fur-collared coat photograph Warsaw pre-1879 (Polona F.3297)",
+			"description_en": "Pre-November 1879 Warsaw studio albumen portrait of Polish academic painter Henryk Siemiradzki (1843–1902) wearing a fur-collared coat (with autograph dedication dated Rome, 8 November 1879 on the verso), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.3297), 6.0 MP scan.",
+			"categories": [
+				"Henryk Siemiradzki",
+				"1870s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1879-11-08",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 29,
+			"stem": "Karoli and Pusch - Vignette portrait of painter Henryk Siemiradzki photograph Warsaw ca 1880 (Polona F.3468)",
+			"description_en": "Ca. 1880 Warsaw studio vignette albumen portrait of Polish academic painter Henryk Siemiradzki (1843–1902), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.3468), 6.0 MP scan.",
+			"categories": [
+				"Henryk Siemiradzki",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 30,
+			"stem": "Jozef Wieniawski - Souvenir d une valse Op. 18 Kahnt title page Leipzig 1882 (Polona BJ Muz. 4425 III)",
+			"description_en": "1882 Leipzig ornamental title page of Polish pianist-composer Józef Wieniawski's (1837–1912) Souvenir d'une valse pour le piano, Op. 18, published by C. F. Kahnt Nachfolger. Jagiellonian Library (BJ Muz. 4425 III), 12.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1880s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 31,
+			"stem": "Henryk Wieniawski - Capriccio-valse Op. 7 Fr. Kistner violin and piano score Leipzig ca 1860 (Polona Mus.III.161.468)",
+			"description_en": "Ca. 1860 Leipzig engraved opening score page of Polish violin virtuoso Henryk Wieniawski's (1835–1880) Capriccio-valse, Op. 7 for violin and piano, published by Fr. Kistner. National Library of Poland (Mus.III.161.468), 22.4 MP scan.",
+			"categories": [
+				"Henryk Wieniawski",
+				"Sheet music",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Wieniawski - Deux morceaux de concert Op. 9 Breitkopf und Hartel Klavier-Bibliothek cover Leipzig ca 1854 (Polona BJ Muz. 4453 III)",
+			"description_en": "Ca. 1854 Leipzig green-tinted illustrated Klavier-Bibliothek cover of Józef Wieniawski's (1837–1912) Deux morceaux de concert pour le piano, Op. 9 (No. 1 Barcarolle-Caprice), published by Breitkopf & Härtel. Jagiellonian Library (BJ Muz. 4453 III), 13.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1854"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Wieniawski - Pensee fugitive Op. 8 Bote und Bock ornamental title page Berlin Posen ca 1880 (Polona Mus.III.153.929)",
+			"description_en": "Ca. 1880 Berlin and Posen (Poznań) decorative title page of Józef Wieniawski's (1837–1912) Pensée fugitive pour piano, Op. 8 (dedicated to Madame Thadée Wieniawska), published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.153.929), full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1880s music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Henryk Wieniawski - Kuyawiak 2me Mazourka P. Jurgenson floral title page Moscow ca 1880 (Polona Mus.III.66.147)",
+			"description_en": "Ca. 1880 Moscow green-floral ornamental title page of Henryk Wieniawski's (1835–1880) Kuyawiak (2me Mazourka, danse nationale polonaise for violin and piano), published by P. Jurgenson. National Library of Poland (Mus.III.66.147), 13.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Henryk Wieniawski",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Wieniawski - Pensee fugitive Op. 8 Girod Bote und Bock title page Paris Berlin 1860 (Polona BJ Muz. 9288 III)",
+			"description_en": "1860 Paris and Berlin engraved title page of Józef Wieniawski's (1837–1912) Pensée fugitive pour le piano, Op. 8, published by Girod and Bote & Bock. Jagiellonian Library (BJ Muz. 9288 III), 14.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 36,
+			"stem": "Robert Schumann - Fantasiestucke Op. 12 Heft 1 Breitkopf und Hartel title page Leipzig ca 1855 (Polona Mus.III.75.310)",
+			"description_en": "Ca. 1855 Leipzig Breitkopf & Härtel engraved title page of Robert Schumann's (1810–1856) Fantasiestücke für das Pianoforte, Op. 12, Heft 1 (Des Abends, Aufschwung, Warum?, Grillen), dedicated to Anna Robena Laidlaw. National Library of Poland (Mus.III.75.310), 11.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Robert Schumann",
+				"1850s music"
+			],
+			"date_override": "ca. 1855"
+		}
+	]
+}
