@@ -1,0 +1,328 @@
+{
+	"batch": 367,
+	"summary": "Polona Batch 367 (1492 Strasbourg Johann Gruninger rubricated Biblia cum postillis Nicolai de Lyra incunabulum, 1657 Comenius Janua linguarum reserata aurea & 1659 Cologne Christian Adolph Thulden, 158 MP 1839 Friedrich von Smitt Battle of Grochow 1831 tactical map, 120 MP 1830 Warsaw Praga post-fortification plan & four 1727-1800 Warsaw Visitation Sisters manuscript cadastral/canal plans, eight Daniel Chodowiecki etchings, three 1867-1868 Klosy front pages, 1827 Paris Jozef Elsner Messe, 1819 Maria Szymanowska Le depart & Divertissement, 1860 Warsaw Strauss II Blumenfest-Polka illustrated cover & Oginski/Strauss scores)",
+	"creator_death_years": {
+		"Komenský, Jan Amos (1592-1670)": 1670,
+		"Thülden, Christian Adolph (1610-1663) Autor": 1663,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Ogiński, Michał Kleofas (1765-1833)": 1833,
+		"Elsner, Józef (1769-1854). Kompozytor": 1854,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Szymanowska, Maria (1789-1831)": 1831
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan Amos Komensky - Janua linguarum reserata aurea title page Frankfurt and Hamburg 1657 (Polona SD XVII.3.4789)",
+			"description_en": "1657 Frankfurt and Hamburg Baroque title page of Czech pedagogue Jan Amos Komenský's (Comenius, 1592–1670) celebrated multilingual textbook Janua linguarum reserata aurea, published by Zacharias Härtel (d. 1678). National Library of Poland (SD XVII.3.4789), 5.2 MP scan.",
+			"categories": [
+				"1657 books",
+				"Latin-language books",
+				"Comenius",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1657"
+		},
+		{
+			"seq": 4,
+			"stem": "Christian Adolph Thulden - Tractatus historico-politici title page Cologne 1659 (Polona SD XVII.2.869b adl.)",
+			"description_en": "1659 Cologne Baroque title page of historian Christian Adolph Thülden's (1610–1663) Tractatus historico-politici documenting Danish and Swedish diplomatic manifestos of the Second Northern War, published by Johann Anton Kinckius (d. 1679). National Library of Poland (SD XVII.2.869b adl.), 5.1 MP scan.",
+			"categories": [
+				"1659 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1659"
+		},
+		{
+			"seq": 6,
+			"stem": "Biblia cum postillis Nicolai de Lyra rubricated incunabulum leaf Strasbourg Johann Gruninger 1492 (Polona SD Inc.F.1278 I)",
+			"description_en": "3 November 1492 Strasbourg Gothic rubricated incunabulum opening leaf of the Latin Bible with Nicholas of Lyra's (ca. 1270–1349) Postillae, Mathias Döring's and Pablo de Santa María's commentaries, and Saint Jerome's prologues, printed by Johann Grüninger (1455–1531). National Library of Poland (SD Inc.F.1278 I), 17.8 MP scan.",
+			"categories": [
+				"1492 books",
+				"Latin-language books",
+				"Nicholas of Lyra",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1492-11-03",
+			"author_override": "Nicholas of Lyra (ca. 1270–1349), printed by Johann Grüninger (Strasbourg, 3 November 1492)"
+		},
+		{
+			"seq": 8,
+			"stem": "Jozef Zochowski - Mappa Geometryczna Placow na Jurydyce Dziedziczney Panien Wizytek manuscript plan Warsaw 1770 (Polona M-3)",
+			"description_en": "1770 Warsaw hand-drawn manuscript cadastral survey plan of plots on the hereditary jurydyka estate of the Visitation Sisters (Mappa Geometryczna Placów na Jurydyce Dziedziczney Przewielebnych Panien Wizytek), drawn by surveyor Józef Żochowski. National Library of Poland (M-3), 4.6 MP scan.",
+			"categories": [
+				"1770 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1770",
+			"author_override": "Józef Żochowski (Warsaw, 1770)"
+		},
+		{
+			"seq": 9,
+			"stem": "Plan geometryczny placow na jurydyce dziedzicznej wizytek manuscript plan Warsaw pre-1727 (Polona R-8)",
+			"description_en": "Pre-1727 Warsaw hand-drawn manuscript cadastral plan of land parcels on the Visitation Sisters' hereditary jurydyka near Krakowskie Przedmieście (Plan geometryczny placów na jurydyce dziedzicznej wizytek). National Library of Poland (R-8), 8.7 MP scan.",
+			"categories": [
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1727",
+			"author_override": "Anonymous Warsaw manuscript surveyor (pre-1727)"
+		},
+		{
+			"seq": 10,
+			"stem": "Friedrich von Smitt - Schlacht von Grochow am 13-25 Februar 1831 battle map Berlin 1839 158 MP (Polona ZZK 23 910)",
+			"description_en": "Monumental 1839 Berlin tactical military map of the Battle of Olszynka Grochowska (25 February 1831) during the November Uprising (Schlacht von Grochow am 13/25 Februar 1831), compiled by historian Friedrich von Smitt (1788–1865) and published by Duncker und Humblot. National Library of Poland (ZZK 23 910), 158.3 MP full-resolution scan.",
+			"categories": [
+				"1839 maps",
+				"Battle of Olszynka Grochowska",
+				"Old maps of Warsaw",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1839",
+			"author_override": "Friedrich von Smitt (1788–1865), published by Duncker & Humblot (Berlin, 1839)"
+		},
+		{
+			"seq": 11,
+			"stem": "Planta czyli Ciag Kanalow Panien Wizytek i Jurydyki Stanislawowskiej manuscript canal plan Warsaw 18th century (Polona M-4)",
+			"description_en": "18th-century (1701–1800) Warsaw watercolor-tinted manuscript drainage canal plan of the Visitation Sisters and Stanisławowska jurydyka estates (Planta, czyli Ciąg Kanałów, tak Wielebnych Panien Wizytek, iako y Jurydyki Stanisławowskiey). National Library of Poland (M-4), 4.6 MP scan.",
+			"categories": [
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1701-1800",
+			"author_override": "Anonymous Warsaw manuscript surveyor (18th century)"
+		},
+		{
+			"seq": 12,
+			"stem": "Jozef Zochowski - Delineacya Geometryczna Grontu Panien Wizytek manuscript plan Warsaw 1769 (Polona M-5)",
+			"description_en": "1769 Warsaw hand-drawn manuscript property boundary plan of the Visitation Sisters' landholdings (Delineacya Geometryczna Grontu W.W. P.P. Wizytek), surveyed by Józef Żochowski. National Library of Poland (M-5), 4.6 MP scan.",
+			"categories": [
+				"1769 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1769",
+			"author_override": "Józef Żochowski (Warsaw, 1769)"
+		},
+		{
+			"seq": 14,
+			"stem": "Rys placow pofortyfikacyjnych na Pradze Warsaw manuscript cadastral plan 1830 120 MP (Polona ZZK 1 057)",
+			"description_en": "1830 Warsaw large-format hand-colored manuscript cadastral survey plan of post-fortification lots in the Praga district attached to property No. 184 (Rys placów pofortyfikacyjnych na Pradze położonych), surveyed by Stetkiewicz and Zalewski and copied by Szpilowski. National Library of Poland (ZZK 1 057), 120.4 MP full-resolution scan.",
+			"categories": [
+				"1830 maps",
+				"Old maps of Warsaw",
+				"Praga (Warsaw)",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1830",
+			"author_override": "Surveyors Stetkiewicz and Zalewski, copied by Szpilowski (Warsaw, 1830)"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Alain Rene Lesage Gil Blas plate V etching 1779 (Polona G.1302 Sz.)",
+			"description_en": "1779 copperplate etching (plate V) by Daniel Chodowiecki (1726–1801) illustrating Alain-René Lesage's picaresque novel Gil Blas. National Library of Poland (G.1302/Sz.), 15.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Thomas Amory Johan Bunkels Leben etching 1778 (Polona G.1248 Sz.)",
+			"description_en": "1778 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Thomas Amory's novel Leben, Bemerkungen und Meinungen Johann Bunkels. National Library of Poland (G.1248/Sz.), 22.0 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - August von Kotzebue Die Indianer in England etching 1790 31 MP (Polona G.1003 Sz)",
+			"description_en": "1790 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating August von Kotzebue's play Die Indianer in England. National Library of Poland (G.1003/Sz), 31.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"August von Kotzebue",
+				"1790 prints"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Frohes Alter etching 1795 (Polona G.1130 Sz.)",
+			"description_en": "1795 copperplate etching Frohes Alter by Daniel Chodowiecki (1726–1801), illustrating Carl Lang's Almanach und Taschenbuch für häusliche und gesellschaftliche Freuden. National Library of Poland (G.1130/Sz.), 17.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1795 prints"
+			],
+			"date_override": "1795"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Gluck der Liebe etching 1795 (Polona G.1127 Sz.)",
+			"description_en": "1795 copperplate etching Glück der Liebe by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1127/Sz.), 16.2 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1795 prints"
+			],
+			"date_override": "1795"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Haeusliches Gluk etching 1795 (Polona G.1128 Sz.)",
+			"description_en": "1795 copperplate etching Haeusliches Glük by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1128/Sz.), 16.0 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1795 prints"
+			],
+			"date_override": "1795"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Lessing Fabeln und Erzahlungen etching 1779 (Polona G.13548 II)",
+			"description_en": "1779 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Gotthold Ephraim Lessing's Fabeln und Erzählungen. National Library of Poland (G.13548/II), 9.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"Gotthold Ephraim Lessing",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Becker Taschenbuch zum Geselligen Vergnugen 1796 etching 1795 (Polona G.13341 II)",
+			"description_en": "1795 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Wilhelm Gottlieb Becker's Taschenbuch und Almanach zum Geselligen Vergnügen für 1796. National Library of Poland (G.13341/II), 10.4 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1795 prints"
+			],
+			"date_override": "1795"
+		},
+		{
+			"seq": 24,
+			"stem": "Klosy illustrated weekly Vol. 4 No. 95 24 April 1867 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 4, No. 95, 24 April 1867), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.7 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867-04-24",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1867)"
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy illustrated weekly Vol. 6 No. 155 18 June 1868 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 6, No. 155, 18 June 1868), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.5 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-06-18",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1868)"
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy illustrated weekly Vol. 4 No. 92 3 April 1867 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 4, No. 92, 3 April 1867), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.9 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867-04-03",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1867)"
+		},
+		{
+			"seq": 27,
+			"stem": "Michal Kleofas Oginski edited by Louis Kohler - Polonaises pour piano title page Braunschweig Litolff ca 1880 (Polona Mus.III.121.670)",
+			"description_en": "Ca. 1880 Braunschweig Collection Litolff printed title page of Michał Kleofas Ogiński's (1765–1833) Polonaises pour piano, edited by German music pedagogue Louis Köhler (1820–1886). National Library of Poland (Mus.III.121.670), 19.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Michał Kleofas Ogiński",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Jozef Elsner - Messe a trois voix egales engraved title page Paris Alexandre Choron 1827 (Polona Mus.III.162.280 Cim.)",
+			"description_en": "1827 Paris engraved vocal-score title page of Polish composer and Frédéric Chopin's teacher Józef Elsner's (1769–1854) Messe à trois voix égales avec deux motets, published by Mlle Alexandrine Choron. National Library of Poland (Mus.III.162.280 Cim.), 21.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Elsner",
+				"1820s music"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 29,
+			"stem": "Johann Strauss I - Die Landjunker Walzer Op. 182 title page Vienna Haslinger 1845 (Polona Mus.II.22.451 Cim.)",
+			"description_en": "1845 Vienna engraved title page of Johann Strauss I's (1804–1849) waltz Die Landjunker Op. 182 for piano, published by T. Haslinger's Witwe u. Sohn. National Library of Poland (Mus.II.22.451 Cim.), 21.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1840s music"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 30,
+			"stem": "Johann Strauss II - Potpourri walc piano score Warsaw Jozef Kaufmann 1870 (Polona Mus.III.127.189 Cim.)",
+			"description_en": "1870 Warsaw engraved piano score opening of Johann Strauss II's (1825–1899) Potpourri walc, published by Józef Kaufmann. National Library of Poland (Mus.III.127.189 Cim.), full-resolution scan.",
+			"categories": [
+				"Johann Strauss II",
+				"Sheet music",
+				"1870s music"
+			],
+			"page_index": 1,
+			"date_override": "1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Strauss II - Uroczystosc kwiatow Blumenfest-Polka Op. 111 illustrated title page Warsaw Bernstein ca 1860 (Polona Mus.III.110.136 Cim.)",
+			"description_en": "Ca. 1860 Warsaw illustrated floral-and-fairy lithographed title page of Johann Strauss II's (1825–1899) Uroczystość kwiatów (Blumenfest-Polka, Op. 111) for piano, published by Bernstein (No. 483). National Library of Poland (Mus.III.110.136 Cim.), full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1860s music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Maria Szymanowska - Le depart romance Quatrieme Livraison title page Leipzig Breitkopf und Hartel 1819 (Polona Mus.III.102.009 Cim.)",
+			"description_en": "1819 Leipzig first-edition engraved title page of Maria Szymanowska's (1789–1831) vocal romance Le départ (Quatrième Livraison), text after Miguel de Cervantes translated by Jean-Pierre Claris de Florian (1755–1794), published by Breitkopf & Härtel. National Library of Poland (Mus.III.102.009 Cim.), 11.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1810s music"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 33,
+			"stem": "Maria Szymanowska - Divertissement pour le pianoforte avec violon title page Leipzig Breitkopf und Hartel 1819 (Polona Mus.III.110.151 Cim.)",
+			"description_en": "1819 Leipzig first-edition engraved title page of Maria Szymanowska's (1789–1831) Divertissement pour le pianoforte avec accompagnement de violon, published by Breitkopf & Härtel. National Library of Poland (Mus.III.110.151 Cim.), 12.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1810s music"
+			],
+			"date_override": "1819"
+		}
+	]
+}
