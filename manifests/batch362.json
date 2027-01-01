@@ -1,0 +1,318 @@
+{
+	"batch": 362,
+	"summary": "Polona Batch 362 (1530 Hagenau Polybius Historiae, 1586 Venice Giunta Galeni Opera medical woodcut title page, 1655 Krakow Mikolaj Cichowski Epistola Paraenetica, 1597 Frankfurt-Oder & 1651 Rostock prints, six 15-178 MP maps incl. 178 MP 1837 Brzeziny forestry map, 135 MP 1618 Braun & Hogenberg Varsovia 1.62x Commons upgrade, 76 MP 1674 Isidoro Affaitati 1657 Siege of Krakow, 56 MP 1844 Joachim Lelewel Pologne demembree, 44 MP Gabriel Bodenehr Warschau panorama & ca 1685 Citta di Varsovia, eight 10-40 MP Daniel Chodowiecki etchings incl. 40 MP 1800 Crusaders & Saracens, seven 1843-1872 Gounod Sapho, Oginski, Johann Strauss I/II & Verdi Jerozolima scores)",
+	"creator_death_years": {
+		"Polibiusz (ok. 200-ok. 118 p.n.e.)": 1548,
+		"Cichowski, Mikołaj (1598-1669)": 1669,
+		"Galen (ok. 131-201) Autor": 201,
+		"Braun, Georg (1541-1622)": 1622,
+		"Lelewel, Joachim (1786-1861). Autor": 1861,
+		"Bodenehr, Gabriel (młodszy)": 1792,
+		"Affaitati, Isidoro (1622-ok. 1684) Autor": 1684,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893,
+		"Ogiński, Michał Kleofas (1765-1833)": 1833,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Verdi, Giuseppe (1813-1901). Kompozytor": 1901
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Polybius - Historiarum libri quinque Greek and Latin title page Hagenau Johann Setzer 1530 (Polona SD Inc.F.1461 adl.)",
+			"description_en": "March 1530 Hagenau first printed Greek-and-Latin edition title page of Hellenistic historian Polybius's (ca. 200–118 BC) Historiarum libri quinque edited by Vincentius Opsopoeus (d. 1548) with Niccolò Perotti's (1430–1480) Latin translation, printed by Johann Setzer (d. 1532). National Library of Poland (SD Inc.F.1461 adl.), 16.8 MP scan.",
+			"categories": [
+				"1530 books",
+				"Latin-language books",
+				"Polybius",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1530-03",
+			"author_override": "Polybius (ca. 200–118 BC), edited by Vincentius Opsopoeus (d. 1548), printed by Johann Setzer (Hagenau, March 1530)"
+		},
+		{
+			"seq": 2,
+			"stem": "Jacobus Danneelius and Daniel Michaelis - De dicto apostolico I ad Timoth III v XVI title page Rostock 1651 (Polona SD XVI.Qu.4779 adl.)",
+			"description_en": "January 1651 Rostock theological disputation title page by Jacobus Danneelius under praeses Daniel Michaelis (1622–1652), printed by Johann Richel. National Library of Poland (SD XVI.Qu.4779 adl.), 4.6 MP scan.",
+			"categories": [
+				"1651 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1651-01",
+			"author_override": "Jacobus Danneelius under praeses Daniel Michaelis (1622–1652), printed by Johann Richel (Rostock, 1651)"
+		},
+		{
+			"seq": 3,
+			"stem": "Mikolaj Cichowski - Epistola Paraenetica ad Ionam Schlichting title page Krakow 1655 (Polona BJ St. Dr. 39015 I)",
+			"description_en": "1655 Kraków anti-Socinian polemical title page of Polish Jesuit theologian Mikołaj Cichowski's (Nicolaus Cichovius, 1598–1669) Epistola Paraenetica ad Generosum Dominum Ionam Schlichting de Bukowiec, printed by the widow and heirs of Franciszek Cezary. Jagiellonian Library (BJ St. Dr. 39015 I), 21.2 MP scan.",
+			"categories": [
+				"1655 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1655"
+		},
+		{
+			"seq": 4,
+			"stem": "Congratulatory poems for Johannes Schosser woodcut-bordered title page Frankfurt an der Oder ca 1597 (Polona SD XVI.Qu.6149 adl.)",
+			"description_en": "Ca. 1597 Frankfurt an der Oder Renaissance woodcut-bordered epithalamium title page honoring Viadrina rhetoric professor Johannes Schosser, printed by Andreas Eichorn (1553–1615). National Library of Poland (SD XVI.Qu.6149 adl.), 8.1 MP scan.",
+			"categories": [
+				"1597 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1597",
+			"author_override": "Printed by Andreas Eichorn (1553–1615), Frankfurt an der Oder ca. 1597"
+		},
+		{
+			"seq": 5,
+			"stem": "Galen - Opera ex Sexta Iuntarum Editione medical woodcut border title page Venice Giunta 1586 (Polona Galen 1586)",
+			"description_en": "1586 Venice Sixth Giunta Edition Renaissance title page framed by eight narrative woodcut scenes from the life and medical practice of ancient physician Galen (ca. 131–201), edited by Giovanni Costeo (1528–1603) and published by Lucantonio Giunta (1542–1602). Franciscan Order Library, 20.2 MP scan.",
+			"categories": [
+				"1586 books",
+				"Latin-language books",
+				"Galenus of Pergamum",
+				"Title pages"
+			],
+			"date_override": "1586"
+		},
+		{
+			"seq": 8,
+			"stem": "Citta di Varsovia Italian Baroque panoramic view of Warsaw ca 1685 (Polona ZZK 18 664)",
+			"description_en": "Ca. 1685 Italian Baroque copperplate panoramic view of Warsaw across the Vistula River (Città di Varsovia). National Library of Poland (ZZK 18 664), 15.2 MP scan.",
+			"categories": [
+				"Warsaw in art",
+				"1680s prints"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1685",
+			"author_override": "Anonymous Italian engraver (ca. 1685)"
+		},
+		{
+			"seq": 9,
+			"stem": "Georg Braun Abraham Hogenberg and Jacob Hoefnagel - Varsovia panoramic view of Warsaw Cologne 1618 135 MP (Polona ZZK 6 144)",
+			"description_en": "Monumental 1618 Cologne panoramic copperplate view of Warsaw from Volume VI of Civitates orbis terrarum (Varsovia, with the Royal Castle and Polish nobles in the foreground), published by Georg Braun (1541–1622), drawn by Jacob Hoefnagel (1575–ca. 1630), and engraved by Abraham Hogenberg. National Library of Poland (ZZK 6 144), 134.6 MP full-resolution scan.",
+			"categories": [
+				"1618 maps",
+				"Old maps of Warsaw",
+				"Civitates orbis terrarum (Braun & Hogenberg)"
+			],
+			"date_override": "1618"
+		},
+		{
+			"seq": 10,
+			"stem": "Anton Lipps - Holzbestandskarte der Herrschaft Nawarya forestry estate map Brzeziny 1837 178 MP (Polona ZZK 2 008)",
+			"description_en": "Monumental 1837 manuscript hand-colored forestry map of the Zoltowski estate forests of Herrschaft Nawarya (Holzbestandskarte der dem Ritter von Żółtowski zur Herrschaft Nawarya), surveyed at Brzeziny by forester Anton Lipps. National Library of Poland (ZZK 2 008), 178.0 MP full-resolution scan.",
+			"categories": [
+				"1837 maps",
+				"Old maps of Poland",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1837",
+			"author_override": "Anton Lipps, Brzeziny 1837"
+		},
+		{
+			"seq": 11,
+			"stem": "Joachim Lelewel - Pologne demembree en 1772 1793 1795 Partitions of Poland map Paris Lille 1844 56 MP (Polona ZZK 5 902)",
+			"description_en": "1844 Paris/Lille historical copperplate map illustrating the Three Partitions of Poland (Pologne démembrée en 1772, 1793, 1795), compiled by Polish historian Joachim Lelewel (1786–1861) and engraved by David Monnier. National Library of Poland (ZZK 5 902), 55.8 MP full-resolution scan.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Poland",
+				"Joachim Lelewel",
+				"French-language maps"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 12,
+			"stem": "Gabriel Bodenehr the Younger - Warschau panoramic view across the Vistula Augsburg 1708-1730 (Polona ZZK 18 656)",
+			"description_en": "1708–1730 Augsburg Baroque copperplate panoramic skyline view of Warsaw across the Vistula (Warschau: Die gewöhnliche Residentz der Könige in Polen), engraved and published by Gabriel Bodenehr the Younger (1705–1792). National Library of Poland (ZZK 18 656), 44.3 MP scan.",
+			"categories": [
+				"Warsaw in art",
+				"Gabriel Bodenehr",
+				"18th-century prints"
+			],
+			"date_override": "1708-1730"
+		},
+		{
+			"seq": 13,
+			"stem": "Isidoro Affaitati and Galeazzo Gualdo Priorato - Craccovia 1657 Polish-Imperial Siege of Krakow map Vienna 1670-1674 76 MP (Polona ZZK 6 953)",
+			"description_en": "1670–1674 Vienna copperplate siege map depicting the August 1657 Polish-Imperial liberation siege of Kraków during the Swedish Deluge (Craccovia: Assediata dall'Armi Imperiali et Polacche presa nel mese d'agosto l'anno 1657), surveyed by architect-engineer Isidoro Affaitati (1622–ca. 1684) for Galeazzo Gualdo Priorato (1606–1678), printed by Johann Baptist Hacque. National Library of Poland (ZZK 6 953), 76.4 MP full-resolution scan.",
+			"categories": [
+				"1670s maps",
+				"Old maps of Kraków",
+				"Italian-language maps"
+			],
+			"date_override": "1670-1674"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration to Kotzebue Die Indianer in England Plate 9 etching 1790 (Polona G.1008 Sz)",
+			"description_en": "1790 theatrical copperplate etching (Plate 9: Act II, Scene 4) illustrating August von Kotzebue's play Die Indianer in England, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1008/Sz), 31.0 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration to Thomas Amory Leben Joh. Bunkels etching 1778 (Polona G.1245 Sz.)",
+			"description_en": "1778 book-illustration copperplate etching for Thomas Amory's Leben, Bemerkungen und Meinungen Johann Bunkels, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1245/Sz.), 22.1 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Christian Felix Weisse Kinderfreund etching 1784 (Polona G.1315 Sz.)",
+			"description_en": "1784 narrative copperplate etching for Christian Felix Weisse's Briefwechsel der Familie des Kinderfreundes, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1315/Sz.), 22.3 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1784 prints"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Alain-Rene Lesage Gil Blas Plate I etching 1779 (Polona G.1287 Sz.)",
+			"description_en": "1779 narrative copperplate etching (Plate I) illustrating Alain-René Lesage's novel Gil Blas, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1287/Sz.), 14.2 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Alain-Rene Lesage Gil Blas Plate II etching 1779 (Polona G.1283 Sz.)",
+			"description_en": "1779 narrative copperplate etching (Plate II) illustrating Alain-René Lesage's novel Gil Blas, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1283/Sz.), 24.4 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration to Magdalena Philippine Engelhard Die Falle etching 1778 (Polona G.1280 Sz.)",
+			"description_en": "1778 literary copperplate etching illustrating Magdalena Philippine Engelhard's poem Die Falle, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1280/Sz.), 20.6 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Kotzebue Die Indianer in England Plate 11 etching 1790 (Polona G.13305 II)",
+			"description_en": "1790 theatrical copperplate etching illustrating August von Kotzebue's play Die Indianer in England (Act II, Scene 10), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13305/II), 10.0 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Children of the Crusaders and Saracens play at war etching 1800 (Polona G.27849 II)",
+			"description_en": "1800 historical copperplate etching depicting the children of Crusaders and Saracens playing at soldiers (Die Kinder der Kreutzfahrer und der Sarazenen werden Soldaten und streiten miteinander), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.27849/II), 40.3 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1800 prints"
+			],
+			"date_override": "1800"
+		},
+		{
+			"seq": 29,
+			"stem": "Charles Gounod - Sapho Opera en 3 actes Choudens title page Paris ca 1870 (Polona Mus.III.91.544)",
+			"description_en": "Ca. 1870 Paris engraved title page of Charles Gounod's (1818–1893) three-act opera Sapho (libretto by Émile Augier, 1820–1889), published by Choudens. National Library of Poland (Mus.III.91.544), full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1870s music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Michal Kleofas Oginski - Les Adieux a la Patrie Idzikowski title page Warsaw ca 1855 (Polona BJ Muz. 1718 III)",
+			"description_en": "Ca. 1855 Warsaw title page of Prince Michał Kleofas Ogiński's (1765–1833) Les Adieux à la Patrie arranged for violin or flute and piano, published by Leon Idzikowski. Jagiellonian Library (BJ Muz. 1718 III), 14.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Michał Kleofas Ogiński",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Strauss II - Orpheus-Quadrille Joseph Kaufmann piano score Warsaw ca 1870 (Polona Mus.III.162.239 Cim.)",
+			"description_en": "Ca. 1870 Warsaw engraved piano score opening of Johann Strauss II's (1825–1899) Orpheus-Quadrille, published by Józef Kaufmann. National Library of Poland (Mus.III.162.239 Cim.), 13.8 MP scan.",
+			"categories": [
+				"Johann Strauss II",
+				"Sheet music",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 32,
+			"stem": "Johann Strauss II - Marche egyptienne Joseph Kaufmann piano score Warsaw 1870 (Polona Mus.III.162.253 Cim.)",
+			"description_en": "June 1870 Warsaw engraved piano score opening of Johann Strauss II's (1825–1899) Marche égyptienne (Egyptian March), published by Józef Kaufmann. National Library of Poland (Mus.III.162.253 Cim.), 13.7 MP scan.",
+			"categories": [
+				"Johann Strauss II",
+				"Sheet music",
+				"1870s music"
+			],
+			"date_override": "1870-06-23"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Strauss II - Maskenzug-Polka Tance ulubione warszawskie Hoesick cover Warsaw 1872 (Polona Mus.III.162.225 Cim.)",
+			"description_en": "1872 Warsaw ornamental title cover of Tańce ulubione warszawskie (containing Johann Strauss II's Maskenzug-Polka), published by Ferdynand Wilhelm Hoesick (1835–1900). National Library of Poland (Mus.III.162.225 Cim.), 13.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1870s music"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Strauss I - Beliebte Sperl-Polka Op. 133 Haslinger ornamental title page Vienna pre-1843 (Polona Mus.III.75.639 Cim.)",
+			"description_en": "Pre-1843 Vienna floral-wreath engraved title page of Johann Strauss I's (1804–1849) Beliebte Sperl-Polka für das Piano-Forte, Op. 133, published by Tobias Haslinger. National Library of Poland (Mus.III.75.639 Cim.), 12.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1840s music"
+			],
+			"date_override": "pre-1843",
+			"author_override": "Johann Strauss I (1804–1849)"
+		},
+		{
+			"seq": 35,
+			"stem": "Giuseppe Verdi - Jerusalem Jerozolima aria La mia letizia Sennewald score Warsaw ca 1870 (Polona Mus.III.94.180)",
+			"description_en": "Ca. 1870 Warsaw bilingual Italian-Polish vocal score opening of the aria La mia letizia (Ah moję radość) from Giuseppe Verdi's (1813–1901) opera Jérusalem (Jerozolima), published by Gustaw Sennewald. National Library of Poland (Mus.III.94.180), full-resolution scan.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Sheet music",
+				"1870s music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1870"
+		}
+	]
+}
