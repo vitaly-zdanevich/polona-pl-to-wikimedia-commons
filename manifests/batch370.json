@@ -1,0 +1,299 @@
+{
+  "batch": 370,
+  "summary": "Polona Batch 370 (1676 Prague Hieronymus Hirnhaim De Typho Generis Humani Baroque skeptical treatise, 1651 Gdansk Reprotestatio & Retorsio, 1649 Gdansk Mikolaj Volckmar Viertzig Dialogi & 1660 Vienna juridical disputation, seven 10-187 MP maps incl. 187 MP 1796 & 186 MP 1793 Weimar Franz Ludwig Gussefeld Poland maps, 176 MP Gall & Inglis/Playfair Poland, 100 MP 1791 Thomas Bowen Poland, 76 MP 1785 Thomas Kitchin Poland-Lithuania-Prussia, 50 MP 1794 Wilkinson/Conder Poland & ca 1850 Russian Battle of Grochow tactical plan, eight Daniel Chodowiecki etchings incl. 30 MP 1795 King Henry I at Fritzlar, 33 MP 1860-1867 Vilnius Maurycy Orgelbrand Oginski Douze Polonaises portrait cover, 1803 Breitkopf & Hartel Mozart Piano Concerto No. 16, 1819 Maria Szymanowska Six menuets, Mozart Don Juan & Gounod scores)",
+  "creator_death_years": {
+    "Volckmar, Mikołaj (?-1601)": 1601,
+    "Hirnhaim, Hieronymus (1637-1679)": 1679,
+    "Güssefeld, Franz Ludwig (1744-1807). Autor": 1807,
+    "Bowen, Thomas (1733-1790) Autor Wydawca": 1790,
+    "Güssefeld, Franz Ludwig (1744-1807) Autor": 1807,
+    "Kitchin, Thomas (1719-1784). Autor": 1784,
+    "Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+    "Ogiński, Michał Kleofas (1765-1833)": 1833,
+    "Gounod, Charles (1818-1893). Kompozytor": 1893,
+    "Szymanowska, Maria (1789-1831)": 1831,
+    "Mozart, Wolfgang Amadeus (1756-1791)": 1791
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Reprotestatio et Retorsio theological pamphlet title page Gdansk Georg Rhete Heirs 1651 (Polona BJ St. Dr. Neolat. 937 5 15)",
+      "description_en": "1651 Gdańsk Baroque theological polemical title page Reprotestatio & Retorsio published by the Widow and Heirs of Georg Rhete in response to the controversy over Henryk Nicolai's treatise De Pane. Jagiellonian Library (BJ St. Dr. Neolat. 937/5 (15)), 25.5 MP scan.",
+      "categories": [
+        "1651 books",
+        "Latin-language books",
+        "Title pages",
+        "Biblioteka Jagiellońska"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1651",
+      "author_override": "Printed by Georg Rhete Widow and Heirs (Gdańsk, 1651)"
+    },
+    {
+      "seq": 2,
+      "stem": "Mikolaj Volckmar - Viertzig Dialogi German-Polish conversation book title page Gdansk Andreas Hunefeld 1649 (Polona SD XVII.3.12284)",
+      "description_en": "1649 Gdańsk Baroque title page of linguist Mikołaj Volckmar's (d. 1601) celebrated German-Polish dialogue phrasebook Viertzig Dialogi oder lustige Arten zu reden, printed and published by Andreas Hünefeld (1581–1666). National Library of Poland (SD XVII.3.12284), 5.4 MP scan.",
+      "categories": [
+        "1649 books",
+        "German-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1649"
+    },
+    {
+      "seq": 3,
+      "stem": "Adam Franz Stanislaus Hallacz - Disputatio Iuridica De commodato title page Vienna Cosmerovius 1660 (Polona SD XVII.4.16535)",
+      "description_en": "1660 Vienna University Baroque legal disputation title page (Disputatio Iuridica De commodato) by Adam Franz Stanislaus Hallacz under praeses Johann Thomas Molitor, printed by imperial printer Matthäus Cosmerovius (1606–1674). National Library of Poland (SD XVII.4.16535), 15.0 MP scan.",
+      "categories": [
+        "1660 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1660",
+      "author_override": "Adam Franz Stanislaus Hallacz under praeses Johann Thomas Molitor, printed by Matthäus Cosmerovius (Vienna, 1660)"
+    },
+    {
+      "seq": 4,
+      "stem": "Hieronymus Hirnhaim - De Typho Generis Humani first-edition title page Prague Jiri Cernoch 1676 (Polona BJ Cam. L. V. 27)",
+      "description_en": "1676 Prague first-edition Baroque title page of Premonstratensian abbot and philosopher Hieronymus Hirnhaim's (1637–1679) celebrated skeptical philosophical treatise De Typho Generis Humani, printed by Jiří Černoch. Jagiellonian Library (BJ Cam. L. V. 27), 22.8 MP scan.",
+      "categories": [
+        "1676 books",
+        "Latin-language books",
+        "Hieronymus Hirnhaim",
+        "Title pages",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1676"
+    },
+    {
+      "seq": 5,
+      "stem": "Gall and Inglis after James Playfair - Map of Poland Edinburgh and London ca 1850 176 MP (Polona ZZK 26 943)",
+      "description_en": "Monumental ca. 1850 Edinburgh and London hand-colored engraved map of Poland (Gall & Inglis' Map of Poland), after Scottish geographer James Playfair (1738–1819). National Library of Poland (ZZK 26 943), 176.1 MP full-resolution scan.",
+      "categories": [
+        "1850 maps",
+        "Old maps of Poland",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1850",
+      "author_override": "After James Playfair (1738–1819), published by Gall & Inglis (Edinburgh & London, ca. 1850)"
+    },
+    {
+      "seq": 6,
+      "stem": "Robert Wilkinson and Thomas Conder - Poland with its dismembred provinces map London 1794 50 MP (Polona ZZK 14 707)",
+      "description_en": "1 January 1794 London hand-colored copperplate map of Poland during the Partitions (Poland with its dismembred provinces drawn from the best authorities), engraved by Thomas Conder and published by Robert Wilkinson (d. ca. 1825). National Library of Poland (ZZK 14 707), 49.5 MP scan.",
+      "categories": [
+        "1794 maps",
+        "Old maps of Poland",
+        "Partitions of Poland",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1794-01-01",
+      "author_override": "Engraved by Thomas Conder, published by Robert Wilkinson (London, 1 January 1794)"
+    },
+    {
+      "seq": 8,
+      "stem": "Franz Ludwig Gussefeld - Polen nach seiner lezten und ganzlichen Theilung 1795 map Weimar 1796 187 MP (Polona ZZK 23 681)",
+      "description_en": "Monumental 1796 Weimar hand-colored copperplate map documenting the final Third Partition of Poland between Austria, Russia, and Prussia (Polen nach seiner lezten und gänzlichen Theilung zwischen Oesterreich, Russland und Preussen im Jahr 1795), compiled by cartographer Franz Ludwig Güssefeld (1744–1807) and published by Verlag des Industrie-Comptoirs. National Library of Poland (ZZK 23 681), 186.6 MP full-resolution scan.",
+      "categories": [
+        "1796 maps",
+        "Old maps of Poland",
+        "Partitions of Poland",
+        "Franz Ludwig Güssefeld",
+        "German-language maps"
+      ],
+      "date_override": "1796"
+    },
+    {
+      "seq": 9,
+      "stem": "Srazheniya pri Grokhove Battle of Olszynka Grochowska 1831 Russian tactical plan ca 1850 (Polona 81 II)",
+      "description_en": "Ca. 1850 Russian-language military tactical battle map depicting the February 1831 Battle of Olszynka Grochowska outside Warsaw (Сражения при Грохове). Wojewódzka Biblioteka Publiczna w Lublinie (81/II), 9.5 MP scan.",
+      "categories": [
+        "1850 maps",
+        "Battle of Olszynka Grochowska",
+        "Old maps of Warsaw",
+        "Russian-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1850",
+      "author_override": "Anonymous Russian military cartographer (ca. 1850)"
+    },
+    {
+      "seq": 10,
+      "stem": "Thomas Bowen - Poland Exhibiting the Claims of Russia Prussia and Austria map London 1791 100 MP (Polona ZZK 54 282 A)",
+      "description_en": "1791 London hand-colored copperplate map of partitioned Poland (Poland: Exhibiting the Claims of Russia, Prussia & Austria from the most approv'd Maps), engraved by Thomas Bowen (1733–1790) and published by W. & J. Stratford. National Library of Poland (ZZK 54 282 A), 100.5 MP full-resolution scan.",
+      "categories": [
+        "1791 maps",
+        "Old maps of Poland",
+        "Partitions of Poland",
+        "English-language maps"
+      ],
+      "date_override": "1791"
+    },
+    {
+      "seq": 11,
+      "stem": "Franz Ludwig Gussefeld - Charte des Konigreichs Polen copperplate map Weimar 1793 186 MP (Polona ZZK 54 818)",
+      "description_en": "Monumental 1793 Weimar hand-colored copperplate map of the Polish-Lithuanian Commonwealth (Charte des Königreichs Polen), compiled by Franz Ludwig Güssefeld (1744–1807) and published by Verlag des Industrie-Comptoirs. National Library of Poland (ZZK 54 818), 186.4 MP full-resolution scan.",
+      "categories": [
+        "1793 maps",
+        "Old maps of Poland",
+        "Franz Ludwig Güssefeld",
+        "German-language maps"
+      ],
+      "date_override": "1793"
+    },
+    {
+      "seq": 12,
+      "stem": "Thomas Kitchin - Poland Lithuania and Prussia copperplate map London Dilly and Robinson 1779-1785 76 MP (Polona ZZK 22 797)",
+      "description_en": "1779–1785 London copperplate map of Poland, Lithuania, and Prussia (Poland, Lithuania and Prussia) for William Guthrie's geographical atlas, engraved by Royal Hydrographer Thomas Kitchin (1719–1784) and published by Charles Dilly (1739–1807) and George Robinson (1719–1801). National Library of Poland (ZZK 22 797), 76.1 MP full-resolution scan.",
+      "categories": [
+        "1785 maps",
+        "Old maps of Poland",
+        "Old maps of Prussia",
+        "Thomas Kitchin",
+        "English-language maps"
+      ],
+      "date_override": "1779-1785"
+    },
+    {
+      "seq": 13,
+      "stem": "Daniel Chodowiecki - King Henry I the Fowler receiving envoys at Fritzlar etching 1795 30 MP (Polona G.13584 II)",
+      "description_en": "1795 historical copperplate etching by Daniel Chodowiecki (1726–1801) depicting King Henry I the Fowler receiving royal envoys from Fritzlar, published in the Deutsche Monatsschrift. National Library of Poland (G.13584/II), 30.4 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1795 prints"
+      ],
+      "date_override": "1795"
+    },
+    {
+      "seq": 14,
+      "stem": "Daniel Chodowiecki - Philipp von Freudenthal novel etching 1781 (Polona G.1312 Sz.)",
+      "description_en": "1781 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating the novel Philipp von Freudenthal. National Library of Poland (G.1312/Sz.), 22.9 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1781 prints"
+      ],
+      "date_override": "1781"
+    },
+    {
+      "seq": 15,
+      "stem": "Daniel Chodowiecki - Johann Carl Wezel Die Wilde Betty etching 1779 (Polona G.1294 Sz.)",
+      "description_en": "1779 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Johann Carl Wezel's story Die Wilde Betty. National Library of Poland (G.1294/Sz.), 12.1 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1779 prints"
+      ],
+      "date_override": "1779"
+    },
+    {
+      "seq": 16,
+      "stem": "Daniel Chodowiecki - Schulze Elementarbuch der lateinischen Sprache etching 1779 (Polona G.1467 Sz.)",
+      "description_en": "1779 multi-vignette educational copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Johann Michael Friedrich Schulze's Elementarbuch der lateinischen Sprache. National Library of Poland (G.1467/Sz.), 24.7 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1779 prints"
+      ],
+      "date_override": "1779"
+    },
+    {
+      "seq": 17,
+      "stem": "Daniel Chodowiecki - Theodor Gottlieb von Hippel Lebenslaufe etching 1779 (Polona G.1464 Sz.)",
+      "description_en": "1779 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Theodor Gottlieb von Hippel's novel Lebensläufe nach aufsteigender Linie. National Library of Poland (G.1464/Sz.), 17.5 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1779 prints"
+      ],
+      "date_override": "1779"
+    },
+    {
+      "seq": 18,
+      "stem": "Daniel Chodowiecki - Salomon Gessner Idyllen Milon 3 etching 1771 (Polona G.1399 Sz.)",
+      "description_en": "1771 copperplate pastoral etching (Milon, plate 3) by Daniel Chodowiecki (1726–1801) illustrating Salomon Gessner's Idyllen. National Library of Poland (G.1399/Sz.), 7.8 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "Salomon Gessner",
+        "1771 prints"
+      ],
+      "date_override": "1771"
+    },
+    {
+      "seq": 19,
+      "stem": "Daniel Chodowiecki - Christian Furchtegott Gellert Fables Der Tanzbar etching 1776 (Polona G.1428 Sz.)",
+      "description_en": "1776 copperplate fable etching (Der Tanzbär) by Daniel Chodowiecki (1726–1801) illustrating Christian Fürchtegott Gellert's Fabeln und Erzählungen. National Library of Poland (G.1428/Sz.), 12.2 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "Christian Fürchtegott Gellert",
+        "1776 prints"
+      ],
+      "date_override": "1776"
+    },
+    {
+      "seq": 20,
+      "stem": "Daniel Chodowiecki - Reichard Bibliothek der Romane etching 1784 (Polona G.1082 Sz.)",
+      "description_en": "1784 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Heinrich August Ottokar Reichard's Bibliothek der Romane. National Library of Poland (G.1082/Sz.), 19.9 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1784 prints"
+      ],
+      "date_override": "1784"
+    },
+    {
+      "seq": 23,
+      "stem": "Michal Kleofas Oginski - Douze Polonaises No. 11 portrait title page Vilnius Maurycy Orgelbrand 1860-1867 33 MP (Polona Mus.III.66.724 11 Cim.)",
+      "description_en": "1860–1867 Vilnius portrait-medallion lithographed title page of Michał Kleofas Ogiński's (1765–1833) Douze Polonaises pour le pianoforte (No. 11), published by Maurycy Orgelbrand (1826–1904). National Library of Poland (Mus.III.66.724/11 Cim.), 33.4 MP full-resolution scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Michał Kleofas Ogiński",
+        "1860s music"
+      ],
+      "date_override": "1860-1867"
+    },
+    {
+      "seq": 24,
+      "stem": "Charles Gounod - Ce que je suis sans toi illustrated title page Paris Choudens ca 1850 (Polona Mus.III.96.566)",
+      "description_en": "Ca. 1850 Paris illustrated lithographed title page of Charles Gounod's (1818–1893) melody Ce que je suis sans toi, published by Choudens. National Library of Poland (Mus.III.96.566), 13.3 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Charles Gounod",
+        "1850s music"
+      ],
+      "date_override": "ca. 1850"
+    },
+    {
+      "seq": 25,
+      "stem": "Maria Szymanowska - Six menuets pour le pianoforte Cinquieme Livraison title page Leipzig Breitkopf und Hartel 1819 (Polona Mus.III.102.011 Cim.)",
+      "description_en": "1819 Leipzig first-edition engraved title page of Maria Szymanowska's (1789–1831) Six menuets pour le pianoforte (Cinquième Livraison), published by Breitkopf & Härtel. National Library of Poland (Mus.III.102.011 Cim.), 12.2 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "1810s music"
+      ],
+      "date_override": "1819"
+    },
+    {
+      "seq": 26,
+      "stem": "Wolfgang Amadeus Mozart - Don Juan Oper in zwei Aufzugen title page Braunschweig G. M. Meyer ca 1840 (Polona Mus.II.19.199 Cim.)",
+      "description_en": "Ca. 1840 Braunschweig ornamental engraved title page of Wolfgang Amadeus Mozart's (1756–1791) opera Don Giovanni (Don Juan: Oper in zwei Aufzügen), published by G. M. Meyer. National Library of Poland (Mus.II.19.199 Cim.), 19.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Wolfgang Amadeus Mozart",
+        "1840s music"
+      ],
+      "date_override": "ca. 1840"
+    },
+    {
+      "seq": 27,
+      "stem": "Wolfgang Amadeus Mozart - Piano Concerto No. 16 orchestral edition title page Leipzig Breitkopf und Hartel 1803 (Polona Mus.III.162.052 Cim.)",
+      "description_en": "1803 Leipzig early Breitkopf & Härtel edition title page of Wolfgang Amadeus Mozart's (1756–1791) Piano Concerto (Concert pour le pianoforte avec accompagnement d'orchestre). National Library of Poland (Mus.III.162.052 Cim.), 20.9 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Wolfgang Amadeus Mozart",
+        "1800s music"
+      ],
+      "date_override": "1803"
+    }
+  ]
+}
