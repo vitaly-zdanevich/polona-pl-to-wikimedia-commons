@@ -1,0 +1,318 @@
+{
+  "batch": 340,
+  "description": "Polona Batch 340 (1496 Nuremberg Koberger Henricus Institoris incunabulum, 1535 Venice Galeazzo Capella Commentarii & 1639 Geneva Michal Sedziwoj Novum lumen chymicum, six 39-171 MP maps incl. two 171 MP 1782 Lithuanian manuscript cadastral estate maps, 158 MP 1659 Nicolas Sanson Prussia 2.06x upgrade, 127 MP 1793 Louis Capitaine Poland-Lithuania postal map, 67 MP ca 1817 Thomas Kelly & pre-1860 Sidney Hall, 95 MP 1654 Falck Waclaw Leszczynski 6.3x upgrade, 93 MP 1653 Falck Lukasz Opalinski, 47 MP 1654 Falck/Strobel Jerzy Ossolinski & 71 MP 1831 Piwarski/Bacciarelli King Sigismund III Vasa, five 1868-1880 Vienna Atelier Adele portraits incl. Florian Ziemialkowski & Louise d Ayllon, 1824-1890 Warsaw & Kyiv Rossini/Donizetti/Meyerbeer scores)",
+  "creator_death_years": {
+    "Capella, Galeazzo Flavio (1487-1537) Autor": 1537,
+    "Sędziwój, Michał (1566-1636)": 1636,
+    "Institoris, Henricus (1430-1505) Autor": 1505,
+    "Sanson, Nicolas (1600-1667)": 1667,
+    "Capitaine, Louis (1749?-1797) Autor": 1797,
+    "Falck, Jeremiasz (ca 1610-1677)": 1677,
+    "Piwarski, Jan Feliks (1794-1859)": 1859,
+    "Meyerbeer, Giacomo (1791-1864)": 1864,
+    "Donizetti, Gaetano (1797-1848)": 1848,
+    "Rossini, Gioacchino (1792-1868)": 1868
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Galeazzo Flavio Capella - Commentarii de rebus gestis pro restitutione Francisci II title page Venice 1535 (Polona SD XVI.O.1240)",
+      "description_en": "1535 Venetian Renaissance title page of Milanese statesman and historian Galeazzo Flavio Capella's (1487–1537) Commentarii de rebus gestis pro restitutione Francisci II Mediolani Ducis, printed by Pietro Nicolini da Sabbio for Ottaviano Scotto. National Library of Poland (SD XVI.O.1240), 4.2 MP scan.",
+      "categories": [
+        "1535 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1535"
+    },
+    {
+      "seq": 2,
+      "stem": "Michal Sedziwoj - Novum lumen chymicum title page Geneva Jean de Tournes 1639 (Polona SD XVII.2.1143)",
+      "description_en": "1639 Geneva title page with printer's woodcut device of Polish alchemist and pioneer chemist Michał Sędziwój's (Michael Sendivogius, 1566–1636) celebrated treatise Novum lumen chymicum, printed by Jean de Tournes. National Library of Poland (SD XVII.2.1143), 4.6 MP scan.",
+      "categories": [
+        "1639 books",
+        "Latin-language books",
+        "Michał Sędziwój",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1639"
+    },
+    {
+      "seq": 3,
+      "stem": "Henricus Institoris - Tractatus varii contra errores adversus eucharistiam incunabulum title page Nuremberg Koberger 1496 (Polona SD Inc.Qu.266 adl.)",
+      "description_en": "1496 Nuremberg incunabulum title page of Dominican inquisitor Henricus Institoris's (Heinrich Kramer, 1430–1505) Tractatus varii cum sermonibus contra errores adversus eucharistiam exortos, printed by Anton Koberger on 26 January 1496. National Library of Poland (SD Inc.Qu.266 adl.), 10.1 MP scan.",
+      "categories": [
+        "1496 books",
+        "Latin-language books",
+        "Heinrich Kramer",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1496-01-26"
+    },
+    {
+      "seq": 5,
+      "stem": "Nicolas Sanson - La Prusse duche divisee en royale et ducale copperplate map Paris 1659 158 MP (Polona ZZK 14 607)",
+      "description_en": "Monumental 1659 Parisian hand-colored copperplate map of Royal and Ducal Prussia (La Prusse duché divisée en royale et ducale), by royal cartographer Nicolas Sanson (1600–1667), engraved by Jan van Somer and issued with Pierre Mariette. National Library of Poland (ZZK 14 607), 158.2 MP full-resolution scan.",
+      "categories": [
+        "1659 maps",
+        "Old maps of Prussia",
+        "Nicolas Sanson",
+        "French-language maps"
+      ],
+      "date_override": "1659"
+    },
+    {
+      "seq": 6,
+      "stem": "Sidney Hall - Prussia and Denmark hand-colored engraved map London Longman pre-1860 39 MP (Polona ZZK 22 875)",
+      "description_en": "Pre-1860 London hand-colored engraved map of Prussia and Denmark (Prussia and Denmark), drawn by Sidney Hall (1788–1831) and published by Longman & Co. National Library of Poland (ZZK 22 875), 39.3 MP full-resolution scan.",
+      "categories": [
+        "1850s maps",
+        "Old maps of Prussia",
+        "Old maps of Denmark",
+        "Sidney Hall",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "pre-1860",
+      "author_override": "Sidney Hall (1788–1831), published by Longman & Co. (London, before 1860)"
+    },
+    {
+      "seq": 8,
+      "stem": "Thomas Kelly and Alexander Findlay - Prussia hand-colored copperplate map London ca 1817 67 MP (Polona ZZK 25 037)",
+      "description_en": "Ca. 1817 London hand-colored engraved map of the Kingdom of Prussia (Prussia), engraved by Alexander Findlay (1790–1870) and published by Thomas Kelly (1772–1855). National Library of Poland (ZZK 25 037), 66.7 MP full-resolution scan.",
+      "categories": [
+        "1817 maps",
+        "Old maps of Prussia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1817",
+      "author_override": "Engraved by Alexander Findlay (1790–1870), published by Thomas Kelly (1772–1855), London ca. 1817"
+    },
+    {
+      "seq": 9,
+      "stem": "Manuscript cadastral map of Stasiun and Undrum villages Antonosz estate 1782 171 MP (Polona ZZK 3 064)",
+      "description_en": "Monumental 1782 hand-drawn and hand-colored Polish-Lithuanian manuscript geometric cadastral map of Stasiun and Undrum villages belonging to the Antonosz estate (Mappa dwuch wsi Stasiun y Undrum do dóbr Antonosza przysłuchuiących). National Library of Poland (ZZK 3 064), 170.9 MP full-resolution scan.",
+      "categories": [
+        "1782 maps",
+        "Old maps of Lithuania",
+        "Polish-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1782",
+      "author_override": "Anonymous Polish-Lithuanian geometric surveyor (1782)"
+    },
+    {
+      "seq": 10,
+      "stem": "Manuscript cadastral map of Szynkiszki and Wertibiszki estate and forests 1782 171 MP (Polona ZZK 3 062)",
+      "description_en": "Monumental 1782 hand-drawn and hand-colored Polish-Lithuanian manuscript geometric cadastral map of Szynkiszki, the Wertibiszki folwark, and adjoining forests (Rysunek geometryczny wyrażaiący obręb posady Szynkiszek, folwarku Wertibiszek). National Library of Poland (ZZK 3 062), 171.1 MP full-resolution scan.",
+      "categories": [
+        "1782 maps",
+        "Old maps of Lithuania",
+        "Polish-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1782",
+      "author_override": "Anonymous Polish-Lithuanian geometric surveyor (1782)"
+    },
+    {
+      "seq": 11,
+      "stem": "Louis Capitaine - Royaume de Pologne Grand Duche de Lithuanie et Royaume de Prusse postal map 1793 127 MP (Polona ZZK 54 273 A)",
+      "description_en": "Monumental 1793 French engraved postal-route map of Poland, the Grand Duchy of Lithuania, and Prussia (Royaume de Pologne, Grand Duché de Lithuanie et Royaume de Prusse avec les routes de postes), by French cartographer Louis Capitaine (ca. 1749–1797). National Library of Poland (ZZK 54 273 A), 127.1 MP full-resolution scan.",
+      "categories": [
+        "1793 maps",
+        "Old maps of Poland",
+        "Old maps of Lithuania",
+        "Old maps of Prussia",
+        "French-language maps"
+      ],
+      "date_override": "1793"
+    },
+    {
+      "seq": 13,
+      "stem": "Jeremias Falck after Daniel Schultz - Portrait of Court Marshal Lukasz Opalinski engraving 1653 93 MP (Polona G.33637 WAF.610)",
+      "description_en": "Monumental 1653 Baroque copperplate portrait of Polish Crown Court Marshal and political writer Łukasz Opaliński (1612–1662), engraved by Jeremias Falck (ca. 1610–1677) after Daniel Schultz and published by Georg Förster. National Library of Poland (G.33637/WAF.610), 93.3 MP full-resolution scan.",
+      "categories": [
+        "Jeremias Falck",
+        "Łukasz Opaliński",
+        "1653 prints"
+      ],
+      "date_override": "1653"
+    },
+    {
+      "seq": 16,
+      "stem": "Jeremias Falck - Portrait of Archbishop Primate Waclaw Leszczynski engraving pre-1654 95 MP (Polona G.33633 WAF.610)",
+      "description_en": "Monumental pre-1654 Baroque copperplate portrait of Polish statesman and future Primate Archbishop Wacław Leszczyński (1605–1666), engraved by Jeremias Falck (ca. 1610–1677) and published by Georg Förster. National Library of Poland (G.33633/WAF.610), 94.5 MP full-resolution scan.",
+      "categories": [
+        "Jeremias Falck",
+        "Wacław Leszczyński",
+        "1650s prints"
+      ],
+      "date_override": "pre-1654"
+    },
+    {
+      "seq": 18,
+      "stem": "Jeremias Falck after Bartlomiej Strobel - Portrait of Grand Crown Chancellor Jerzy Ossolinski engraving ca 1654 47 MP (Polona G.1535 Sz.7)",
+      "description_en": "Ca. 1654 Baroque copperplate portrait of Grand Crown Chancellor of Poland Prince Jerzy Ossoliński (1595–1650), engraved by Jeremias Falck (ca. 1610–1677) after Bartłomiej Strobel (1591–ca. 1650) and published by Georg Förster. National Library of Poland (G.1535/Sz.7), 47.2 MP full-resolution scan.",
+      "categories": [
+        "Jeremias Falck",
+        "Jerzy Ossoliński",
+        "1654 prints"
+      ],
+      "date_override": "ca. 1654"
+    },
+    {
+      "seq": 19,
+      "stem": "Jan Feliks Piwarski after Marcello Bacciarelli - Portrait of King Sigismund III Vasa lithograph Warsaw 1831 71 MP (Polona G.10753 III)",
+      "description_en": "1831 Warsaw lithograph portrait of Polish-Lithuanian King Sigismund III Vasa (1566–1632), drawn on stone by Jan Feliks Piwarski (1794–1859) after court painter Marcello Bacciarelli (1731–1818) at the School Lithographic Institute. National Library of Poland (G.10753/III), 70.6 MP full-resolution scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "Sigismund III of Poland",
+        "1831 prints"
+      ],
+      "date_override": "1831"
+    },
+    {
+      "seq": 20,
+      "stem": "Atelier Adele - Portrait of Galician politician Florian Ziemialkowski carte-de-visite photograph Vienna ca 1880 (Polona F.6779)",
+      "description_en": "Ca. 1880 Vienna studio carte-de-visite albumen portrait of Polish-Galician statesman and Mayor of Lviv Florian Ziemiałkowski (1817–1900), photographed by k. u. k. Hof-Atelier Adèle (Perlmutter family, Vienna). National Library of Poland (F.6779), 4.9 MP scan.",
+      "categories": [
+        "Atelier Adèle",
+        "Florian Ziemiałkowski",
+        "1880s photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1880",
+      "author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+    },
+    {
+      "seq": 21,
+      "stem": "Atelier Adele - Portrait of Ludwika Debinska nee Borkowska carte-de-visite photograph Vienna 1869 (Polona F.15066)",
+      "description_en": "1869 Vienna studio carte-de-visite albumen portrait of Ludwika Dębińska née Borkowska, photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.15066), 4.2 MP scan.",
+      "categories": [
+        "Atelier Adèle",
+        "1869 photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1869",
+      "author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+    },
+    {
+      "seq": 22,
+      "stem": "Atelier Adele - Studio portrait of a woman from the Stadnicki circle carte-de-visite photograph Vienna 1871 (Polona F.15048)",
+      "description_en": "1871 Vienna studio carte-de-visite albumen portrait of a Polish noblewoman from the Stadnicki circle (Radawiec Wielki and Osmolice), photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.15048), 4.2 MP scan.",
+      "categories": [
+        "Atelier Adèle",
+        "1871 photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1871",
+      "author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+    },
+    {
+      "seq": 23,
+      "stem": "Atelier Adele - Portrait of Mrs. Jedrzejowicz carte-de-visite photograph Vienna 1869 (Polona F.15044)",
+      "description_en": "1869 Vienna studio carte-de-visite albumen portrait of Mrs. Jędrzejowicz, photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.15044), 4.2 MP scan.",
+      "categories": [
+        "Atelier Adèle",
+        "1869 photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1869",
+      "author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+    },
+    {
+      "seq": 24,
+      "stem": "Atelier Adele - Double portrait of Louise d Ayllon and Ernestine von Berchem photograph Vienna 1868 (Polona F.15146 AFF.II-6)",
+      "description_en": "1868 Vienna cabinet albumen double portrait of Louise d'Ayllon and Ernestine von Berchem, photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.15146/AFF.II-6), 10.3 MP scan.",
+      "categories": [
+        "Atelier Adèle",
+        "1868 photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1868",
+      "author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+    },
+    {
+      "seq": 27,
+      "stem": "Giacomo Meyerbeer - Robert Djabel Robert le Diable No. 1 Ballada Sennewald title page Warsaw ca 1865 (Polona Mus.III.114.912 1)",
+      "description_en": "Ca. 1865 Warsaw decorative title page of Giacomo Meyerbeer's (1791–1864) opera Robert Djabeł (Robert le Diable), No. 1 Ballada, published by G. Sennewald (lithography by J. V. Fleck & Co.). National Library of Poland (Mus.III.114.912/1), 22.3 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Giacomo Meyerbeer",
+        "1860s music"
+      ],
+      "date_override": "ca. 1865"
+    },
+    {
+      "seq": 28,
+      "stem": "Giacomo Meyerbeer arranged by Wilhelm Troschel - Le Prophete Bachanale Sennewald title page Warsaw 1859 (Polona Mus.III.150.232)",
+      "description_en": "1859 Warsaw title page of the Bachanale from Giacomo Meyerbeer's (1791–1864) opera Le Prophète, arranged by Wilhelm Troschel (1823–1887) and published by G. Sennewald. National Library of Poland (Mus.III.150.232), 22.4 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Giacomo Meyerbeer",
+        "1850s music"
+      ],
+      "date_override": "1859"
+    },
+    {
+      "seq": 29,
+      "stem": "Gaetano Donizetti - Maria di Rohan Modlitwa Sennewald title page Warsaw ca 1860 (Polona Mus.III.111.163 Cim.)",
+      "description_en": "Ca. 1860 Warsaw title page of Modlitwa from Gaetano Donizetti's (1797–1848) opera Maria di Rohan, published by G. Sennewald. National Library of Poland (Mus.III.111.163 Cim.), 19.8 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gaetano Donizetti",
+        "1860s music"
+      ],
+      "date_override": "ca. 1860"
+    },
+    {
+      "seq": 30,
+      "stem": "Gaetano Donizetti - Excerpts from La Fille du Regiment Corka regimentu Klukowski title page Warsaw ca 1846 (Polona Mus.II.17.888 Cim.)",
+      "description_en": "Ca. 1846 Warsaw engraved title page of piano excerpts from Gaetano Donizetti's (1797–1848) opera La Fille du régiment (Córka regimentu), published by Ignacy Klukowski. National Library of Poland (Mus.II.17.888 Cim.), 19.8 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gaetano Donizetti",
+        "1840s music"
+      ],
+      "date_override": "ca. 1846"
+    },
+    {
+      "seq": 31,
+      "stem": "Gaetano Donizetti - Linda di Chamounix No. 2 Ballata Sennewald score title page Warsaw 1847 (Polona Mus.II.22.523 Cim.)",
+      "description_en": "1847 Warsaw engraved title/score page of No. 2 Ballata from Gaetano Donizetti's (1797–1848) opera Linda di Chamounix, published by G. Sennewald. National Library of Poland (Mus.II.22.523 Cim.), 28.0 MP scan.",
+      "categories": [
+        "Gaetano Donizetti",
+        "Sheet music",
+        "1840s music"
+      ],
+      "date_override": "1847"
+    },
+    {
+      "seq": 32,
+      "stem": "Gioachino Rossini - Waltz from Il turco in Italia Turek we Wloszech Klukowski score Warsaw 1824 (Polona Mus.II.24.752 Cim.)",
+      "description_en": "1824 Warsaw engraved title/score page of a piano waltz from Gioachino Rossini's (1792–1868) opera Il turco in Italia (Turek we Włoszech), published by Franciszek Klukowski. National Library of Poland (Mus.II.24.752 Cim.), 12.2 MP scan.",
+      "categories": [
+        "Gioachino Rossini",
+        "Sheet music",
+        "1820s music"
+      ],
+      "date_override": "1824"
+    },
+    {
+      "seq": 33,
+      "stem": "Gioachino Rossini - Le Barbier de Seville Overture Idzikowski title page Kyiv 1873-1890 (Polona BJ Muz. 13506 III)",
+      "description_en": "1873–1890 Kyiv musical edition title page of the Overture to Gioachino Rossini's (1792–1868) opera Le Barbier de Séville / Der Barbier von Sevilla, published by Leon Idzikowski. Jagiellonian Library (BJ Muz. 13506 III), 13.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gioachino Rossini",
+        "1880s music",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1873-1890"
+    }
+  ]
+}
