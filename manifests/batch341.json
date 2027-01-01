@@ -1,0 +1,360 @@
+{
+	"batch": 341,
+	"description": "Polona Batch 341 (1496 Nuremberg Koberger Henricus Institoris copy II, seven 43-165 MP maps incl. 165 MP 1775 Homann Heirs Russian Lithuania, 163 MP ca 1650 Janssonius Poland, 139 MP 1807 Justyn Krzywiec Sniegi manuscript map, 129 MP 1770 Kanter/Bakalowicz Poland-Lithuania, 110 MP ca 1742 Busch Silesia with Breslau panorama, 94 MP ca 1860 Warsaw Herkner world map & 1731 Munich Augustinian convents map of Poland-Lithuania, 115-127 MP 1649-1661 Robert Nanteuil Beaufort/Longueil/Hesselin, 66-70 MP 1696-1700 Edelinck Duperron/Pontchartrain/Blanchard, 1651 Willem Hondius Bohdan Khmelnytsky & 1550-1600 Jan Sadeler/Maerten de Vos Creation, five 1868-1876 Vienna Atelier Adele aristocratic portraits incl. Roman Potocki & Sleeping Beauty tableau, three 1867-1871 Klosy front pages, ca 1840 Vilnius Karol Kurpinski Wesele w Ojcowie & Warsaw Rossini/Liszt/Moniuszko scores)",
+	"creator_death_years": {
+		"Institoris, Henricus (1430-1505) Autor": 1505,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Hondius, Wilhelm (post 1597-1652)": 1652,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Sadeler, Jan (1550-1600). Rytownik": 1600,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Kurpiński, Karol (1785-1857)": 1857
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Henricus Institoris - Tractatus varii contra errores adversus eucharistiam incunabulum title page copy II Nuremberg 1496 (Polona SD Inc.Qu.165 adl.)",
+			"description_en": "1496 Nuremberg incunabulum title page (second copy with distinct rubrication and provenance markings) of Henricus Institoris's (Heinrich Kramer, 1430–1505) Tractatus varii cum sermonibus contra errores adversus eucharistiam exortos, printed by Anton Koberger on 26 January 1496. National Library of Poland (SD Inc.Qu.165 adl.), 10.9 MP scan.",
+			"categories": [
+				"1496 books",
+				"Latin-language books",
+				"Heinrich Kramer",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1496-01-26"
+		},
+		{
+			"seq": 5,
+			"stem": "Angelus Hoggmayr and Johannes Matthias Steudlin - Map of Augustinian convents in Poland and Lithuania Munich 1731 43 MP (Polona ZZK 35 888)",
+			"description_en": "1731 Munich copperplate ecclesiastical map of Order of Saint Augustine convents across the Polish-Lithuanian Commonwealth (Conventus Fr. Fr. Ord. Erem. S. Augustini per provinc. Poloniae et Lithuaniae), compiled by Angelus Höggmayr (1680–1739) and engraved by Johannes Matthias Steudlin. National Library of Poland (ZZK 35 888), 42.5 MP full-resolution scan.",
+			"categories": [
+				"1731 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"Latin-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1731",
+			"author_override": "Compiled by Angelus Höggmayr (1680–1739), engraved by Johannes Matthias Steudlin (Munich, 1731)"
+		},
+		{
+			"seq": 6,
+			"stem": "Johannes Janssonius - Novissima Poloniae Regni descriptio copperplate map Amsterdam ca 1650 163 MP (Polona ZZK 54 254 A)",
+			"description_en": "Monumental ca. 1650 Dutch copperplate map of the Kingdom of Poland (Novissima Poloniae Regni descriptio), published in Amsterdam by Johannes Janssonius (1588–1664). National Library of Poland (ZZK 54 254 A), 163.2 MP full-resolution scan.",
+			"categories": [
+				"1650 maps",
+				"Old maps of Poland",
+				"Jan Janssonius"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1650",
+			"author_override": "Johannes Janssonius (1588–1664), Amsterdam ca. 1650"
+		},
+		{
+			"seq": 7,
+			"stem": "Jan Bakalowicz and Johann Jakob Kanter - Regni Poloniae Magni Ducatus Lituaniae map Konigsberg 1770 129 MP (Polona ZZK 1 447)",
+			"description_en": "Monumental 1770 Königsberg hand-colored engraved map sheet of the Polish-Lithuanian Commonwealth (Regni Poloniae, Magni Ducatus Lituaniae), compiled by Polish military cartographer Jan Bakałowicz (1740–1794), engraved by Johann Wilhelm Schleuen (1750–1798), and published by Johann Jakob Kanter (1738–1786). National Library of Poland (ZZK 1 447–ZZK 1 452), 129.3 MP full-resolution scan.",
+			"categories": [
+				"1770 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"Jan Bakałowicz"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1770",
+			"author_override": "Compiled by Jan Bakałowicz (1740–1794), engraved by Johann Wilhelm Schleuen (1750–1798), published by Johann Jakob Kanter (Königsberg, 1770)"
+		},
+		{
+			"seq": 8,
+			"stem": "Georg Paul Busch - Das Hertzogthum Schlesien map with Breslau panorama Berlin ca 1742 110 MP (Polona ZZK 9 079)",
+			"description_en": "Monumental ca. 1742 Berlin hand-colored copperplate map of the Duchy of Silesia featuring an engraved panoramic prospect of Breslau (Wrocław) along the lower border (Das Hertzogthum Schlesien), engraved by Georg Paul Busch (d. 1756). National Library of Poland (ZZK 9 079), 110.0 MP full-resolution scan.",
+			"categories": [
+				"1742 maps",
+				"Old maps of Silesia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1742",
+			"author_override": "Georg Paul Busch (d. 1756), Berlin ca. 1742"
+		},
+		{
+			"seq": 9,
+			"stem": "Justyn Krzywiec - Manuscript cadastral map of Sniegi village Antonosz estate of Michal Romer 1807 139 MP (Polona ZZK 678)",
+			"description_en": "Monumental 1807 hand-drawn and hand-colored Polish-Lithuanian manuscript cadastral field-strip map of Sniegi village in Michał Römer's Antonosz estate (Vilnius Governorate), drawn by surveyor Justyn Krzywiec. National Library of Poland (ZZK 678), 138.9 MP full-resolution scan.",
+			"categories": [
+				"1807 maps",
+				"Old maps of Lithuania",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1807",
+			"author_override": "Justyn Krzywiec (1807)"
+		},
+		{
+			"seq": 10,
+			"stem": "Jozef Herkner - Planiglob Ziemi double-hemisphere world map Warsaw ca 1860 94 MP (Polona ZZK 0.2 019)",
+			"description_en": "Ca. 1860 Warsaw hand-colored lithographed double-hemisphere Polish-language world map (Planiglob Ziemi) opening Józef Herkner's (1802–1864) 20-map geographical atlas, lithographed by R. Baumann at J. Herkner's Lithography. National Library of Poland (ZZK 0.2 019), 93.7 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Old maps of the world",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1860",
+			"author_override": "Józef Herkner (1802–1864), lithographed by R. Baumann (Warsaw, ca. 1860)"
+		},
+		{
+			"seq": 11,
+			"stem": "Homann Heirs - Charte von Russisch Litauen First Partition territories map Nuremberg 1775 165 MP (Polona ZZK 8 134)",
+			"description_en": "Monumental 1775 Nuremberg hand-colored copperplate map illustrating the Polish-Lithuanian territories annexed by Russia in the First Partition — Livonia, Vitebsk, Polotsk, and Mstsislaw (Charte von Russisch Litauen), published by Homann Heirs. National Library of Poland (ZZK 8 134), 165.2 MP full-resolution scan.",
+			"categories": [
+				"1775 maps",
+				"Old maps of Lithuania",
+				"Old maps of Belarus",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1775",
+			"author_override": "Homann Heirs (Homännische Erben), Nuremberg 1775"
+		},
+		{
+			"seq": 12,
+			"stem": "Gerard Edelinck - Portrait of Cardinal Jacques Davy Duperron engraving 1700 70 MP (Polona G.26208 II)",
+			"description_en": "1700 Baroque engraved portrait of French Cardinal and poet Jacques Davy Duperron (1556–1618) by Gérard Edelinck (1640–1707), from Charles Perrault's Les Hommes illustres. National Library of Poland (G.26208/II), 70.3 MP full-resolution scan.",
+			"categories": [
+				"Gérard Edelinck",
+				"Jacques Davy Duperron",
+				"1700 prints"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 13,
+			"stem": "Gerard Edelinck - Portrait of Paul Phelypeaux de Pontchartrain engraving 1696 69 MP (Polona G.26224 II)",
+			"description_en": "1696 Baroque engraved portrait of French Secretary of State Paul Phélypeaux de Pontchartrain (1569–1621) by Gérard Edelinck (1640–1707), from Charles Perrault's Les Hommes illustres. National Library of Poland (G.26224/II), 68.7 MP full-resolution scan.",
+			"categories": [
+				"Gérard Edelinck",
+				"1696 prints"
+			],
+			"date_override": "1696"
+		},
+		{
+			"seq": 14,
+			"stem": "Gerard Edelinck after Jacques Blanchard - Portrait of painter Jacques Blanchard engraving 1700 66 MP (Polona G.21836 II)",
+			"description_en": "1700 Baroque engraved portrait of French Baroque painter Jacques Blanchard (1600–1638) by Gérard Edelinck (1640–1707) after Blanchard's self-portrait, from Charles Perrault's Les Hommes illustres. National Library of Poland (G.21836/II), 65.7 MP full-resolution scan.",
+			"categories": [
+				"Gérard Edelinck",
+				"Jacques Blanchard",
+				"1700 prints"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 15,
+			"stem": "Willem Hondius - Contemporary portrait of Hetman Bohdan Khmelnytsky engraving 1651 (Polona G.73)",
+			"description_en": "1651 Baroque copperplate life portrait of Zaporozhian Cossack Hetman Bohdan Khmelnytsky (ca. 1595–1657, titled Bohdan Chmielnicky Exercitus S.R.M.tis Zaporohscensis Praefectus), engraved in Gdańsk by Willem Hondius (after 1597–1652). National Library of Poland (G.73), 12.3 MP scan.",
+			"categories": [
+				"Willem Hondius",
+				"Bohdan Khmelnytsky",
+				"1651 prints"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 16,
+			"stem": "Robert Nanteuil after Jean Nocret - Portrait of Francois de Bourbon-Vendome Duc de Beaufort engraving ca 1649 118 MP (Polona G.30438 WAF.174)",
+			"description_en": "Monumental ca. 1649 French Baroque copperplate portrait of Fronde leader François de Bourbon-Vendôme, Duc de Beaufort (1616–1669), engraved by Robert Nanteuil (1623–1678) after Jean Nocret (1615–1672). National Library of Poland (G.30438/WAF.174), 118.0 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"1649 prints"
+			],
+			"date_override": "ca. 1649"
+		},
+		{
+			"seq": 17,
+			"stem": "Robert Nanteuil - Portrait of Rene de Longueil Marquis de Maisons engraving 1661 115 MP (Polona G.30501 WAF.181)",
+			"description_en": "Monumental 1661 French Baroque copperplate portrait of statesman René de Longueil, Marquis de Maisons (1596–1677), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30501/WAF.181), 114.5 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"1661 prints"
+			],
+			"date_override": "1661"
+		},
+		{
+			"seq": 18,
+			"stem": "Robert Nanteuil - Portrait of Louis Hesselin copperplate engraving 1658 127 MP (Polona G.30491 WAF.180)",
+			"description_en": "Monumental 1658 French Baroque copperplate portrait of French royal master of ceremonies and art collector Louis Hesselin (1602–1662), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30491/WAF.180), 126.6 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"1658 prints"
+			],
+			"date_override": "1658"
+		},
+		{
+			"seq": 19,
+			"stem": "Jan Sadeler I after Maerten de Vos - Creation of the World Separation of Waters and Land engraving 1550-1600 (Polona G.61349 I)",
+			"description_en": "Late 16th-century Flemish Mannerist copperplate engraving depicting the Third Day of Creation (separation of the waters and dry land), engraved by Jan Sadeler I (1550–1600) after Maerten de Vos (1532–1603). National Library of Poland (G.61349/I), 29.0 MP scan.",
+			"categories": [
+				"Jan Sadeler (I)",
+				"Maerten de Vos",
+				"Creation in art"
+			],
+			"date_override": "1550-1600"
+		},
+		{
+			"seq": 21,
+			"stem": "Atelier Adele - Double portrait of Josephine von Trauttmansdorff-Weinsberg and Johanne Szechenyi photograph Vienna 1868 (Polona F.15147 AFF.II-6)",
+			"description_en": "1868 Vienna cabinet albumen double portrait of Countesses Josephine von Trauttmansdorff-Weinsberg and Johanne Széchenyi von Sárvár-Felsövidék, photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.15147/AFF.II-6), 10.3 MP scan.",
+			"categories": [
+				"Atelier Adèle",
+				"1868 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868",
+			"author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+		},
+		{
+			"seq": 22,
+			"stem": "Atelier Adele - Portrait of Roman Potocki costumed as a theatrical prince photograph Vienna 1871 (Polona F.15158 AFF.II-6)",
+			"description_en": "1871 Vienna cabinet albumen portrait of Polish aristocrat Count Roman Potocki (1851–1915) costumed as a fairytale prince, photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.15158/AFF.II-6), 11.0 MP scan.",
+			"categories": [
+				"Atelier Adèle",
+				"Roman Potocki",
+				"1871 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1871",
+			"author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+		},
+		{
+			"seq": 23,
+			"stem": "Atelier Adele - Aristocratic Sleeping Beauty tableau vivant group photograph Vienna 1870 (Polona F.15157 AFF.II-6)",
+			"description_en": "1870 Vienna cabinet albumen group photograph of Austro-Hungarian and Polish aristocrats performing a costumed Sleeping Beauty (Śpiąca królewna) tableau vivant, photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.15157/AFF.II-6), 10.9 MP scan.",
+			"categories": [
+				"Atelier Adèle",
+				"1870 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1870",
+			"author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+		},
+		{
+			"seq": 24,
+			"stem": "Atelier Adele - Portrait of Countess Maria Mniszech photograph Vienna ca 1876 (Polona F.15164 AFF.II-6)",
+			"description_en": "Ca. 1876 Vienna cabinet albumen portrait of Countess Maria Mniszech, photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.15164/AFF.II-6), 10.8 MP scan.",
+			"categories": [
+				"Atelier Adèle",
+				"1870s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1876",
+			"author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+		},
+		{
+			"seq": 25,
+			"stem": "Atelier Adele - Portrait of Maria Gorajska nee Borowska photograph Vienna ca 1870 (Polona F.113783)",
+			"description_en": "Ca. 1870 Vienna studio albumen portrait of Maria Gorajska née Borowska, photographed by k. u. k. Hof-Atelier Adèle (Vienna). National Library of Poland (F.113783), 5.8 MP scan.",
+			"categories": [
+				"Atelier Adèle",
+				"1870s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1870",
+			"author_override": "k. u. k. Hof-Atelier Adèle (Perlmutter family: Samuel d. 1885, Wilhelm d. 1918, Max d. 1920, Adele Perlmutter-Heilpern 1845–1941), Vienna"
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy illustrated weekly Vol. 13 No. 326 28 September 1871 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 13, No. 326, 28 September 1871), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.3 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1871 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1871-09-28",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1871)"
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy illustrated weekly Vol. 8 No. 208 24 June 1869 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 8, No. 208, 24 June 1869), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.3 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1869-06-24",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1869)"
+		},
+		{
+			"seq": 29,
+			"stem": "Klosy illustrated weekly Vol. 4 No. 81 16 January 1867 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 4, No. 81, 16 January 1867), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.8 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867-01-16",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1867)"
+		},
+		{
+			"seq": 30,
+			"stem": "Gioachino Rossini Franz Liszt and Stanislaw Moniuszko - La gita in gondola Echo Muzyczne score Warsaw 1882 (Polona Mus.III.127.187 24 Cim.)",
+			"description_en": "1882 Warsaw Echo Muzyczne supplement score featuring Gioachino Rossini's (1792–1868) La gita in gondola (Spacer w gondoli, transcribed by Franz Liszt, 1811–1886) alongside Stanisław Moniuszko's (1819–1872) Gwiazdeczka. National Library of Poland (Mus.III.127.187/24 Cim.), 12.5 MP scan.",
+			"categories": [
+				"Gioachino Rossini",
+				"Franz Liszt",
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 31,
+			"stem": "Karol Kurpinski and Maurice Pion - Wesele w Ojcowie ballet score title page Vilnius ca 1840 (Polona Mus.III.104.521 Cim.)",
+			"description_en": "Ca. 1840 Vilnius musical score title page of Polish national ballet Wesele w Ojcowie (Wedding in Ojców), music by Karol Kurpiński (1785–1857) and choreography by Maurice Pion (1801–1869). National Library of Poland (Mus.III.104.521 Cim.), 26.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 32,
+			"stem": "Gioachino Rossini arranged by Wilhelm Troschel - Tankred Tancredi Sennewald title page Warsaw ca 1880 (Polona Mus.III.150.070)",
+			"description_en": "Ca. 1880 Warsaw title page of Recitativo e Cavatina from Gioachino Rossini's (1792–1868) opera Tancredi (Tankred), arranged by Wilhelm Troschel (1823–1887) with Polish translation by Jan Chęciński (1826–1874), published by G. Sennewald. National Library of Poland (Mus.III.150.070), 22.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gioachino Rossini",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Gioachino Rossini arranged by Wilhelm Troschel - Semiramida Semiramide Sennewald title page Warsaw ca 1880 (Polona Mus.III.150.068)",
+			"description_en": "Ca. 1880 Warsaw title page of excerpts from Gioachino Rossini's (1792–1868) opera Semiramide (Semiramida), arranged by Wilhelm Troschel (1823–1887) with Polish text by Jan Chęciński (1826–1874), published by G. Sennewald. National Library of Poland (Mus.III.150.068), 21.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gioachino Rossini",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Gioachino Rossini - Ouverture de L Italiana in Algeri Klukowski title page Warsaw 1824 (Polona Mus.III.112.578 Cim.)",
+			"description_en": "1824 Warsaw engraved title page of the piano-forte overture to Gioachino Rossini's (1792–1868) opera L'Italiana in Algeri, published by Franciszek Klukowski (au Bureau de Musique). National Library of Poland (Mus.III.112.578 Cim.), 11.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gioachino Rossini",
+				"1820s music"
+			],
+			"date_override": "1824"
+		}
+	]
+}
