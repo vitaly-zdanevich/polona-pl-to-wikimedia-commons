@@ -1,0 +1,163 @@
+{
+	"batch": 379,
+	"summary": "Polona Batch 379 (34 MP 1564 Konigsberg Jan Maczynski Lexicon Latino-Polonicum first printed Polish-Latin dictionary, 1512 Tubingen Thomas Anshelm Niccolo Perotti Grammaticae institutiones with Aldus Manutius Greek treatise, 1654 Konigsberg Adam Riccius & 1676 Leipzig Christian Funcke Vol. 1, 1865-1866 Teodor Szajnok Lviv portrait of Roman Pilat & group of five children, ca 1880 Konrad Brandel Warsaw portrait of Ludwika Laska, two 1867-1869 Klosy front pages, 1834 Paris Ignace Pleyel Friedrich Kalkbrenner Variations on a Chopin Mazurka Op. 120, Franz Liszt 6 Chants polonais Op. 74 after Chopin, 1874 Wladyslaw Krogulski Ave Maria & Henri Cramer Polonaise de Faust score)",
+	"creator_death_years": {
+		"Riccius, Adam (1605-1662)": 1662,
+		"Funcke, Christian (1626-1695)": 1695,
+		"Perotto, Niccolò (1430-1480)": 1480,
+		"Mączyński Jan (1520-1584)": 1584,
+		"Szajnok, Teodor (1833-1894)": 1894,
+		"Brandel, Konrad (1838-1920)": 1920,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Krogulski, Władysław (1843-1934)": 1934,
+		"Cramer, Henri (1818-1877). Kompozytor": 1877,
+		"Kalkbrenner, Friedrich Wilhelm Michael (1785-1849). Kompozytor": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Adam Riccius - Erotematum super institutiones juris Romani title page Konigsberg 1654 (Polona SD XVII.1.448 adl.)",
+			"description_en": "1654 Königsberg Baroque title page of legal scholar Adam Riccius's (1605–1662) Erotematum super institutiones juris Romani (Liber primus), printed by Paschalis Mensenius. National Library of Poland (SD XVII.1.448 adl.), 3.3 MP scan.",
+			"categories": [
+				"1654 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 2,
+			"stem": "Christian Funcke - Quadripartitum Historico-Politicum Orbis Hodie-Imperantis Breviarium Vol. 1 title page Leipzig 1676 (Polona S7601 I 1)",
+			"description_en": "1676 Leipzig red-and-black Baroque title page of Christian Funcke's (1626–1695) Quadripartitum Historico-Politicum Orbis Hodie-Imperantis Breviarium (Vol. 1), printed by Johann Erich Hahn for Johann Adam Kästner. Franciscan Order Library (S7601 I/1), 9.3 MP scan.",
+			"categories": [
+				"1676 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1676"
+		},
+		{
+			"seq": 4,
+			"stem": "Niccolo Perotti and Aldus Manutius - Grammaticae institutiones Renaissance title page Tubingen Thomas Anshelm 1512 (Polona SD XVI.Qu.6403-6404 adl.)",
+			"description_en": "July 1512 Tübingen Renaissance title page of Italian humanist Niccolò Perotti's (1430–1480) Grammaticae institutiones including Aldus Manutius's (ca. 1450–1515) De literis Graecis ac diphthongis, printed by Thomas Anshelm (d. 1523). National Library of Poland (SD XVI.Qu.6403-6404 adl.), 11.9 MP scan.",
+			"categories": [
+				"1512 books",
+				"Latin-language books",
+				"Niccolò Perotti",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1512-07"
+		},
+		{
+			"seq": 5,
+			"stem": "Jan Maczynski - Lexicon Latino-Polonicum first printed Polish-Latin dictionary title page Konigsberg 1564 34 MP (Polona ST 000199)",
+			"description_en": "1564 Königsberg monumental Renaissance title page of Jan Mączyński's (1520–1584) Lexicon Latino-Polonicum ex optimis Latinae linguae scriptoribus concinnatum — the first comprehensive printed Latin-Polish dictionary — printed by Johann Daubmann. Municipal Public Library in Kalisz (ST 000199 Zb. spec.), 33.6 MP scan.",
+			"categories": [
+				"1564 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1564"
+		},
+		{
+			"seq": 20,
+			"stem": "Teodor Szajnok - Group Portrait of Five Children carte-de-visite Lviv ca 1862 (Polona F.15086)",
+			"description_en": "Ca. 1862 Lviv carte-de-visite albumen studio group portrait of five children, photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.15086), 4.0 MP scan.",
+			"categories": [
+				"1862 photographs"
+			],
+			"date_override": "ca. 1862"
+		},
+		{
+			"seq": 21,
+			"stem": "Teodor Szajnok - Portrait of Roman Pilat literary historian carte-de-visite Lviv 1865-1866 (Polona F.76850)",
+			"description_en": "1865–1866 Lviv carte-de-visite albumen studio portrait of Polish literary historian and Lviv University rector Roman Pilat (1846–1906), photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.76850), 6.0 MP scan.",
+			"categories": [
+				"Roman Pilat",
+				"1866 photographs"
+			],
+			"date_override": "1865-1866"
+		},
+		{
+			"seq": 24,
+			"stem": "Konrad Brandel - Portrait of Ludwika Laska carte-de-visite Warsaw ca 1880 (Polona F.119925 AFF.II-168)",
+			"description_en": "Ca. 1880 Warsaw carte-de-visite albumen studio portrait of Ludwika Łaska, photographed by Konrad Brandel (1838–1920). National Library of Poland (F.119925/AFF.II-168), 3.9 MP scan.",
+			"categories": [
+				"Konrad Brandel",
+				"1880 photographs"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy illustrated weekly Vol. 5 No. 118 3 October 1867 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 5, No. 118, 3 October 1867) featuring a romantic forest waterfall wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 14.7 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1867 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1867-10-03",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1867)"
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy illustrated weekly Vol. 8 No. 197 8 April 1869 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 8, No. 197, 8 April 1869) featuring a full-width historical wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.7 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1869-04-08",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1869)"
+		},
+		{
+			"seq": 27,
+			"stem": "Franz Liszt after Frederic Chopin - 6 Chants polonais Op. 74 title page Berlin Schlesinger ca 1880 (Polona Mus.III.86.294)",
+			"description_en": "Ca. 1880 Berlin engraved sheet-music title page of Franz Liszt's (1811–1886) piano transcriptions Six Chants polonais (Op. 74 by Frédéric Chopin), dedicated to Princess Marie zu Hohenlohe-Schillingsfürst and published by A. M. Schlesinger. National Library of Poland (Mus.III.86.294), 12.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"Frédéric Chopin",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 28,
+			"stem": "Wladyslaw Krogulski - Ave Maria four-voice mens chorus Op. 12 title page Warsaw Unger 1874 (Polona Mus.III.150.734)",
+			"description_en": "1874 Warsaw ornamental lithographed title page of Władysław Krogulski's (1843–1934) Ave Maria hymn for four-part men's chorus Op. 12 (dedicated to the memory of Stanisław Moniuszko), published by Unger i Banarski. National Library of Poland (Mus.III.150.734), 25.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Władysław Krogulski (1843-1934)",
+				"1870s music"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 32,
+			"stem": "Henri Cramer - Polonaise de Faust piano score opening ca 1860 (Polona Mus.III.82.122 Cim.)",
+			"description_en": "Ca. 1860 engraved piano score opening of Henri Cramer's (1818–1877) Polonaise de Faust. National Library of Poland (Mus.III.82.122 Cim.), 21.4 MP scan.",
+			"categories": [
+				"Sheet music",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 34,
+			"stem": "Friedrich Kalkbrenner after Frederic Chopin - Variations brillantes sur une mazourka de Chopin Op. 120 title page Paris Pleyel 1834 (Polona Mus.III.162.282 Cim.)",
+			"description_en": "1834 Paris first-edition calligraphic engraved title page of Friedrich Kalkbrenner's (1785–1849) Variations brillantes pour piano-forte sur une mazourka de Chopin Op. 120, dedicated to Marie Pleyel and published by Ignace Pleyel. National Library of Poland (Mus.III.162.282 Cim.), 24.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Friedrich Kalkbrenner",
+				"Frédéric Chopin",
+				"1830s music"
+			],
+			"date_override": "1834"
+		}
+	]
+}
