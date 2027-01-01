@@ -1,0 +1,253 @@
+{
+	"batch": 366,
+	"summary": "Polona Batch 366 (1519 Leipzig Hieronymus Emser De disputatione Lipsicensi Leipzig Debate pamphlet & 1598 Greifswald disputation, 160 MP 1680 Ornehufvud/Moses Pitt Vistula Delta map, 58 MP 1879 Kozenn Galicia & Bukovina physical map, 1858 Stieler double-hemisphere world map & 1885 Mitau Burgberg Kurland map, eight 8-31 MP Daniel Chodowiecki etchings incl. 1796 Flucht nach Hanau, 52 MP 1792 Berlin Rellstab Mozart Variations No. 2, 1819 Maria Szymanowska Vingt Exercises et Preludes, Strauss family, Beyer/Donizetti & Gounod Fruhlingslied scores)",
+	"creator_death_years": {
+		"Emser, Hieronymus (1477-1527) Autor": 1527,
+		"Stieler, Adolf (1775-1836) Autor": 1836,
+		"Kozenn, Blasius (1821-1871)": 1871,
+		"Örnehufvud, Olof Hansson (1600-1644)": 1644,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Strauss, Eduard (1835-1916)": 1916,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Beyer, Ferdinand (1803-1863)": 1863,
+		"Mozart, Wolfgang Amadeus (1756-1791)": 1791,
+		"Szymanowska, Maria (1789-1831)": 1831,
+		"Gounod, Charles (1818-1893). Kompozytor": 1893
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Hieronymus Emser - De disputatione Lipsicensi quantum ad Boemos obiter deflexa est title page Leipzig 1519 (Polona SD XVI.Qu.6208 adl.)",
+			"description_en": "1519 Leipzig Reformation pamphlet title page of Catholic theologian Hieronymus Emser's (1477–1527) open letter on the Leipzig Debate with Martin Luther (De disputatione Lipsicensi, quantum ad Boemos obiter deflexa est), bearing Emser's heraldic goat woodcut arms and printed by Melchior Lotter (1470–1549). National Library of Poland (SD XVI.Qu.6208 adl.), 9.6 MP scan.",
+			"categories": [
+				"1519 books",
+				"Latin-language books",
+				"Hieronymus Emser",
+				"Leipzig Debate",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1519"
+		},
+		{
+			"seq": 2,
+			"stem": "David Horn and Peter Dagartz - Decades quinque positionum de privatis delictis title page Greifswald 1598 (Polona SD XVI.Qu.4796 adl.)",
+			"description_en": "April 1598 Greifswald University legal disputation title page (Decades quinque positionum de privatis delictis et quasi) by David Horn under praeses Peter Dagartz, with congratulatory verses by Georg Valentin von Winther (1578–1623), printed by Augustin Ferber (d. 1621). National Library of Poland (SD XVI.Qu.4796 adl.), 4.5 MP scan.",
+			"categories": [
+				"1598 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1598-04",
+			"author_override": "David Horn under praeses Peter Dagartz, printed by Augustin Ferber (Greifswald, 1598)"
+		},
+		{
+			"seq": 5,
+			"stem": "Adolf Stieler - Schul-Atlas Erdkarte double-hemisphere world map Gotha Justus Perthes 1858 (Polona A.50)",
+			"description_en": "1858 Gotha hand-colored double-hemisphere world map (Erdkarte) from Adolf Stieler's (1775–1836) Schul-Atlas über alle Theile der Erde, engraved by Hermann Berghaus (1828–1890) and colleagues and published by Justus Perthes. Wojewódzka Biblioteka Publiczna w Lublinie (A.50), 20.9 MP scan.",
+			"categories": [
+				"1858 maps of the world",
+				"Adolf Stieler",
+				"German-language maps"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 6,
+			"stem": "Blasius Kozenn - Mapa gor i rzek Galicyi i Bukowiny physical map Vienna Holzel 1879 58 MP (Polona ZZK 8 923)",
+			"description_en": "1879 Vienna Polish-language physical relief and hydrographic map of Galicia and Bukovina (Mapa gór i rzek Galicyi i Bukowiny), compiled by Slovenian-Austrian cartographer Blasius Kozenn (1821–1871) and published by Eduard Hölzel (1817–1885). National Library of Poland (ZZK 8 923), 57.9 MP full-resolution scan.",
+			"categories": [
+				"1879 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Old maps of Bukovina",
+				"Blasius Kozenn",
+				"Polish-language maps"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 7,
+			"stem": "Olof Hansson Ornehufvud and Moses Pitt - Tractuum Borussiae circa Gedanum et Elbingam Werder Vistula Delta map Oxford 1680 160 MP (Polona ZZK 40 561)",
+			"description_en": "Monumental 1680 Oxford copperplate map of the Vistula Delta, Gdańsk, Elbląg, and the Vistula Spit (Tractuum Borussiae, circa Gedanum et Elbingam, ab incolis Werder appellati, cum adiuncta Neringia), originally surveyed by Swedish military cartographer Olof Hansson Örnehufvud (1600–1644) and published by Johannes Janssonius van Waesberge (ca. 1616–1681) and Moses Pitt (1641–1697). National Library of Poland (ZZK 40 561), 160.5 MP full-resolution scan.",
+			"categories": [
+				"1680 maps",
+				"Old maps of Prussia",
+				"Old maps of Gdańsk",
+				"Żuławy Wiślane",
+				"Latin-language maps"
+			],
+			"date_override": "1680"
+		},
+		{
+			"seq": 10,
+			"stem": "Burgberg an der Bartau und Wartage Klein Kruhten Courland archaeological map Mitau 1885 (Polona ZZK 3 414)",
+			"description_en": "1885 Mitau (Jelgava) archaeological site map of the hillfort on the Bārta and Vārtāja rivers at Klein Kruhten (Krūte) in western Courland (Burgberg an der Bartau und Wartage im Gebiete von Klein Kruhten im westlichen Kurland), issued by the Kurländische Gesellschaft für Literatur und Kunst and printed by J. F. Steffenhagen. National Library of Poland (ZZK 3 414), 20.2 MP scan.",
+			"categories": [
+				"1885 maps",
+				"Old maps of Courland",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1885",
+			"author_override": "Kurländische Gesellschaft für Literatur und Kunst, printed by J. F. Steffenhagen (Mitau, 1885)"
+		},
+		{
+			"seq": 11,
+			"stem": "Daniel Chodowiecki - Almanac genealogique de Lauenbourg 1779 etching 1778 (Polona G.13182 II)",
+			"description_en": "1778 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating the Almanac généalogique de Lauenbourg pour l'année 1779. National Library of Poland (G.13182/II), 10.3 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Sophiens Reise von Memel nach Sachsen etching 1776 (Polona G.13309 II)",
+			"description_en": "1776 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Johann Timotheus Hermes's novel Sophiens Reise von Memel nach Sachsen. National Library of Poland (G.13309/II), 9.5 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1776 prints"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Lessing Fabeln und Erzahlungen etching 1779 (Polona G.13541 II)",
+			"description_en": "1779 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Gotthold Ephraim Lessing's Fabeln und Erzählungen. National Library of Poland (G.13541/II), 9.5 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"Gotthold Ephraim Lessing",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Allegorical composition etching pre-1800 (Polona G.13521 II)",
+			"description_en": "Pre-1800 copperplate allegorical etching by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13521/II), 9.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki"
+			],
+			"date_override": "pre-1800"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Friedrich Nicolai Sebaldus Nothanker etching 1775 (Polona G.13290 II)",
+			"description_en": "1775 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Friedrich Nicolai's satirical novel Leben und Meinungen des Herrn Magisters Sebaldus Nothanker. National Library of Poland (G.13290/II), 20.0 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1775 prints"
+			],
+			"date_override": "1775"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Leipziger Taschenbuch fur Frauenzimmer 1796 etching 1795 (Polona G.13135 II)",
+			"description_en": "1795 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating the Leipziger Taschenbuch für Frauenzimmer zum Nutzen und Vergnügen auf das Jahr 1796. National Library of Poland (G.13135/II), 13.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1795 prints"
+			],
+			"date_override": "1795"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Rousseau Julie ou la Nouvelle Heloise etching 1782 (Polona G.13636 II)",
+			"description_en": "1782 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Jean-Jacques Rousseau's epistolary novel Julie, ou la Nouvelle Héloïse. National Library of Poland (G.13636/II), 8.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1782 prints"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Flucht nach Hanau historical etching 1796 31 MP (Polona G.1139 Sz.)",
+			"description_en": "1796 historical copperplate etching Flucht nach Hanau by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1139/Sz.), 31.2 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1796 prints"
+			],
+			"date_override": "1796"
+		},
+		{
+			"seq": 19,
+			"stem": "Eduard Strauss - Bettelstudent-Quadrille after Carl Millocker piano title page Hamburg 1880-1885 (Polona Mus.III.153.629)",
+			"description_en": "1880–1885 Hamburg engraved sheet-music title page of Eduard Strauss's (1835–1916) Bettelstudent-Quadrille Op. 217 for piano, after themes from Carl Millöcker's (1842–1899) operetta Der Bettelstudent, published by A. Cranz. National Library of Poland (Mus.III.153.629), 22.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Eduard Strauß",
+				"1880s music"
+			],
+			"date_override": "1880-1885"
+		},
+		{
+			"seq": 20,
+			"stem": "Johann Strauss II - Maskenzug-Polka Op. 240 piano title page Vienna Haslinger 1860 (Polona Mus.III.102.640)",
+			"description_en": "1860 Vienna engraved sheet-music title page of Johann Strauss II's (1825–1899) Maskenzug-Polka française Op. 240 for piano, published by Carl Tobias Haslinger. National Library of Poland (Mus.III.102.640), 23.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1860s music"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 21,
+			"stem": "Johann Strauss I - Kunstler-Ball-Tanze Op. 94 piano title page Vienna Haslinger 1837 (Polona Mus.II.22.459 Cim.)",
+			"description_en": "1837 Vienna ornamental engraved title page of Johann Strauss I's (1804–1849) Künstler-Ball-Tänze Op. 94 for piano, dedicated to the Viennese Society of Visual Arts and published by Tobias Haslinger. National Library of Poland (Mus.II.22.459 Cim.), 21.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1830s music"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 22,
+			"stem": "Ferdinand Beyer after Gaetano Donizetti - Repertoire des jeunes pianistes Lucia di Lammermoor title page Warsaw ca 1870 (Polona Mus.III.149.346)",
+			"description_en": "Ca. 1870 Warsaw lithographed title page of Ferdinand Beyer's (1803–1863) Répertoire des jeunes pianistes piano fantasy on Gaetano Donizetti's (1797–1848) opera Lucia di Lammermoor, printed by Julian Müller (ca. 1825–1905). National Library of Poland (Mus.III.149.346), 22.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 23,
+			"stem": "Wolfgang Amadeus Mozart - Collection complette Des Variations No. 2 Rondo avec Variations score Berlin Rellstab 1792 52 MP (Polona Mus.III.615 2)",
+			"description_en": "1792 Berlin early posthumous printed score title page of Wolfgang Amadeus Mozart's (1756–1791) Collection complette Des Variations de Mozart No. 2, Rondo avec Variations for harpsichord or fortepiano, published by Johann Carl Friedrich Rellstab's Imprimerie de Musique. National Library of Poland (Mus.III.615/2), 52.0 MP full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Wolfgang Amadeus Mozart",
+				"1790s music"
+			],
+			"date_override": "1792"
+		},
+		{
+			"seq": 24,
+			"stem": "Maria Szymanowska - Vingt Exercises et Preludes pour le pianoforte first-edition title page Leipzig Breitkopf und Hartel 1819 (Polona Mus.III.102.018 Cim.)",
+			"description_en": "1819 Leipzig first-edition engraved title page of Polish virtuoso pianist and composer Maria Szymanowska's (1789–1831) Vingt Exercises et Préludes pour le pianoforte, dedicated to Countess Zofia Chodkiewicz and published by Breitkopf & Härtel. National Library of Poland (Mus.III.102.018 Cim.), 12.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1810s music"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 25,
+			"stem": "Charles Gounod - Fruhlingslied Melodie illustrated title page Paris Choudens ca 1870 (Polona Mus.III.87.140)",
+			"description_en": "Ca. 1870 Paris illustrated lithographed title page of Charles Gounod's (1818–1893) song Frühlingslied (text by Jules Barbier, 1825–1901), published by Choudens Père & Fils. National Library of Poland (Mus.III.87.140), 14.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Charles Gounod",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
