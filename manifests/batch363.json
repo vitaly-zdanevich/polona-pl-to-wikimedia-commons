@@ -1,0 +1,231 @@
+{
+  "batch": 363,
+  "summary": "Polona Batch 363 (1548 Cologne St. Athanasius of Alexandria Opera omnia, four 112-151 MP maps incl. 151 MP 1843 Chodziez County Bromberg & three 1820 Polish Kingdom Army Quartermaster-General Environs de Varsovie sheets for Wilanow, Raszyn & Laski, seven 10-35 MP Daniel Chodowiecki etchings incl. 1797 Catherine II & 1800 Seltener Muth, 1814 Wilno Michal Kleofas Oginski Polonaise a trois mains, ca 1860 Wilno Oginski/Stanislaw Moniuszko Adieux a la Patrie & five Warsaw Johann Strauss I/II illustrated scores)",
+  "creator_death_years": {
+    "Atanazy Wielki (święty ; ok. 295-373)": 373,
+    "Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+    "Strauss, Johann (1825-1899)": 1899,
+    "Strauss, Johann (1804-1849)": 1849,
+    "Ogiński, Michał Kleofas (1765-1833)": 1833
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Saint Athanasius of Alexandria - Opera omnia Renaissance title page Cologne Melchior von Neuss 1548 (Polona SD Z.A.120)",
+      "description_en": "1548 Cologne Renaissance title page featuring Melchior von Neuss's Festina Lente printer's device on Church Father Saint Athanasius of Alexandria's (ca. 295–373) Opera omnia. National Library of Poland (SD Z.A.120), 18.7 MP scan.",
+      "categories": [
+        "1548 books",
+        "Latin-language books",
+        "Athanasius of Alexandria",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1548"
+    },
+    {
+      "seq": 5,
+      "stem": "Carl Heymann - Karte des Chodziesener Kreises Regierungsbezirk Bromberg map Berlin 1843 151 MP (Polona ZZK 1 732)",
+      "description_en": "Monumental 1843 Berlin Prussian county map of Chodzież County in Regierungsbezirk Bromberg (Karte des Chodziesener Kreises), engraved by Hermann Delius and Nowack, published by Carl Heymann. National Library of Poland (ZZK 1 732), 151.2 MP full-resolution scan.",
+      "categories": [
+        "1843 maps",
+        "Old maps of Greater Poland",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1843",
+      "author_override": "Engraved by Hermann Delius and Nowack, published by Carl Heymann (Berlin, 1843)"
+    },
+    {
+      "seq": 7,
+      "stem": "Polish Kingdom Army Quartermaster-General - Environs de Varsovie Wilanow topographical map Warsaw 1820 113 MP (Polona ZZK 104)",
+      "description_en": "Monumental 1820 Warsaw lithographed military topographical map sheet of southern Warsaw and Wilanów (Environs de Varsovie [Wilanów]), surveyed and printed by the Quartermaster-General of the Army of the Kingdom of Poland (Kwatermistrzostwo Generalne Wojska Polskiego). National Library of Poland (ZZK 104), 113.1 MP full-resolution scan.",
+      "categories": [
+        "1820 maps",
+        "Old maps of Warsaw",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1820",
+      "author_override": "Kwatermistrzostwo Generalne Wojska Polskiego (Warsaw, 1820)"
+    },
+    {
+      "seq": 8,
+      "stem": "Polish Kingdom Army Quartermaster-General - Environs de Varsovie Raszyn topographical map Warsaw 1820 112 MP (Polona ZZK 101)",
+      "description_en": "Monumental 1820 Warsaw lithographed military topographical map sheet of southwestern Warsaw and Raszyn (Environs de Varsovie [Raszyn]), surveyed and printed by the Quartermaster-General of the Army of the Kingdom of Poland (Kwatermistrzostwo Generalne Wojska Polskiego). National Library of Poland (ZZK 101), 111.9 MP full-resolution scan.",
+      "categories": [
+        "1820 maps",
+        "Old maps of Warsaw",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1820",
+      "author_override": "Kwatermistrzostwo Generalne Wojska Polskiego (Warsaw, 1820)"
+    },
+    {
+      "seq": 9,
+      "stem": "Polish Kingdom Army Quartermaster-General - Environs de Varsovie Laski topographical map Warsaw 1820 115 MP (Polona ZZK 103)",
+      "description_en": "Monumental 1820 Warsaw lithographed military topographical map sheet of northwestern Warsaw, Kampinos Forest, and Laski (Environs de Varsovie [Laski]), surveyed and printed by the Quartermaster-General of the Army of the Kingdom of Poland (Kwatermistrzostwo Generalne Wojska Polskiego). National Library of Poland (ZZK 103), 114.7 MP full-resolution scan.",
+      "categories": [
+        "1820 maps",
+        "Old maps of Warsaw",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1820",
+      "author_override": "Kwatermistrzostwo Generalne Wojska Polskiego (Warsaw, 1820)"
+    },
+    {
+      "seq": 10,
+      "stem": "Daniel Chodowiecki - Seltener Muth des christlichen Heerfuhrers historical etching 1800 (Polona G.27848 II)",
+      "description_en": "1800 historical copperplate etching Seltener Muth des christlichen Heerführers for the Historisch-genealogischer Kalender, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.27848/II), 35.4 MP scan.",
+      "categories": [
+        "Daniel Chodowiecki",
+        "1800 prints"
+      ],
+      "date_override": "1800"
+    },
+    {
+      "seq": 11,
+      "stem": "Daniel Chodowiecki - Illustration to Theodor Gottlieb von Hippel Lebenslaufe bedroom scene etching 1778 (Polona G.1266 Sz.)",
+      "description_en": "1778 narrative copperplate etching illustrating Theodor Gottlieb von Hippel's novel Lebensläufe nach aufsteigender Linie, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1266/Sz.), 20.5 MP scan.",
+      "categories": [
+        "Daniel Chodowiecki",
+        "1778 prints"
+      ],
+      "date_override": "1778"
+    },
+    {
+      "seq": 12,
+      "stem": "Daniel Chodowiecki - Illustration to Hippel Lebenslaufe garden conversation etching 1778 (Polona G.1265 Sz.)",
+      "description_en": "1778 narrative copperplate etching illustrating Theodor Gottlieb von Hippel's novel Lebensläufe nach aufsteigender Linie, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1265/Sz.), 32.0 MP scan.",
+      "categories": [
+        "Daniel Chodowiecki",
+        "1778 prints"
+      ],
+      "date_override": "1778"
+    },
+    {
+      "seq": 14,
+      "stem": "Daniel Chodowiecki - Virtuous and Vicious Life male double medallion Goettinger Taschen Calender etching 1777 (Polona G.13162 II)",
+      "description_en": "1777 Enlightenment satirical double-medallion etching comparing virtuous and fashionable male expressions for the Göttinger Taschen-Calender vom Jahr 1778, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13162/II), 10.9 MP scan.",
+      "categories": [
+        "Daniel Chodowiecki",
+        "1777 prints"
+      ],
+      "date_override": "1777"
+    },
+    {
+      "seq": 15,
+      "stem": "Daniel Chodowiecki - Scene from the life of Empress Catherine II etching 1797 (Polona G.13204 II)",
+      "description_en": "1797 historical miniature etching depicting a court scene from the life of Russian Empress Catherine II (Consecration of banners at the tomb of Peter the Great), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13204/II), 10.6 MP scan.",
+      "categories": [
+        "Daniel Chodowiecki",
+        "Catherine II of Russia",
+        "1797 prints"
+      ],
+      "date_override": "1797"
+    },
+    {
+      "seq": 16,
+      "stem": "Daniel Chodowiecki - Carriage arrival for Almanac genealogique de Lauenbourg 1779 etching 1778 (Polona G.13187 II)",
+      "description_en": "1778 French-captioned miniature etching depicting a carriage departure for the Almanac généalogique de Lauenbourg pour l'année 1779, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13187/II), 10.1 MP scan.",
+      "categories": [
+        "Daniel Chodowiecki",
+        "1778 prints"
+      ],
+      "date_override": "1778"
+    },
+    {
+      "seq": 17,
+      "stem": "Daniel Chodowiecki - Illustration to Kotzebue Die Indianer in England Plate 12 etching 1790 (Polona G.13299 II)",
+      "description_en": "1790 theatrical copperplate etching illustrating August von Kotzebue's play Die Indianer in England (Act III, Scene 6), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13299/II), 10.0 MP scan.",
+      "categories": [
+        "Daniel Chodowiecki",
+        "1790 prints"
+      ],
+      "date_override": "1790"
+    },
+    {
+      "seq": 25,
+      "stem": "Johann Strauss II - Sangerfahrten Walzer Op. 41 Friedlein title page Warsaw 1850-1860 (Polona BJ Muz. 12792 III)",
+      "description_en": "1850–1860 Warsaw title page of Johann Strauss II's (1825–1899) Sängerfahrten Walzer, Op. 41, published by Rudolf Friedlein. Jagiellonian Library (BJ Muz. 12792 III), 14.2 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Johann Strauss II",
+        "1850s music",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1850-1860"
+    },
+    {
+      "seq": 26,
+      "stem": "Johann Strauss II - Promotionen Walzer Zbior ulubionych tancow Kaufmann cover Warsaw 1860-1861 (Polona Mus.III.153.650)",
+      "description_en": "1860–1861 Warsaw decorative series cover of Zbiór ulubionych tańców (containing Johann Strauss II's Promotionen Walzer), published by Józef Kaufmann i Spółka. National Library of Poland (Mus.III.153.650), 27.5 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Johann Strauss II",
+        "1860s music"
+      ],
+      "date_override": "1860-1861"
+    },
+    {
+      "seq": 27,
+      "stem": "Johann Strauss II - L enfantillage Zapperl-Polka Julian Muller calligraphic title page Warsaw ca 1870 (Polona Mus.III.153.634)",
+      "description_en": "Ca. 1870 Warsaw decorative calligraphic title page of Johann Strauss II's (1825–1899) L'enfantillage (Zäpperl-Polka), published by Julian Müller. National Library of Poland (Mus.III.153.634), 23.9 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Johann Strauss II",
+        "1870s music"
+      ],
+      "date_override": "ca. 1870"
+    },
+    {
+      "seq": 28,
+      "stem": "Johann Strauss I - Nachtfalter Walzer Op. 157 Julian Muller Gothic title page Warsaw ca 1865 (Polona Mus.III.111.557)",
+      "description_en": "Ca. 1865 Warsaw Gothic calligraphic title page of Johann Strauss II's / Strauss family Nachtfalter-Walzer, Op. 157, published by Julian Müller. National Library of Poland (Mus.III.111.557), full-resolution scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Johann Strauss II",
+        "1860s music"
+      ],
+      "page_index": 1,
+      "date_override": "ca. 1865"
+    },
+    {
+      "seq": 29,
+      "stem": "Johann Strauss II - Juristen Ball Tanze Op. 177 Julian Muller floral title page Warsaw ca 1860 (Polona Mus.III.78.062)",
+      "description_en": "Ca. 1860 Warsaw floral-bordered lithographed title page of Johann Strauss II's (1825–1899) Juristen-Ball-Tänze Walzer, Op. 177, published by Julian Müller. National Library of Poland (Mus.III.78.062), 12.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Johann Strauss II",
+        "1860s music"
+      ],
+      "date_override": "ca. 1860"
+    },
+    {
+      "seq": 30,
+      "stem": "Michal Kleofas Oginski arranged by Stanislaw Moniuszko - Adieux a la Patrie Zawadzki title page Vilnius ca 1860 (Polona BJ Muz. 9731 III)",
+      "description_en": "Ca. 1860 Vilnius (Wilno) green-bordered lithographed title page of Prince Michał Kleofas Ogiński's (1765–1833) Adieux à la Patrie arranged for piano by Polish opera composer Stanisław Moniuszko (1819–1872), published by Józef Zawadzki. Jagiellonian Library (BJ Muz. 9731 III), 14.1 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Michał Kleofas Ogiński",
+        "Stanisław Moniuszko",
+        "1860s music",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "ca. 1860"
+    },
+    {
+      "seq": 31,
+      "stem": "Michal Kleofas Oginski - Polonaise a trois mains for Countess Amelie Oginska title page Vilnius 1814 (Polona BJ Muz. 901 III)",
+      "description_en": "1814 Vilnius (Wilno) first-edition calligraphic engraved title page of Michał Kleofas Ogiński's (1765–1833) Polonaise à trois mains composed for his daughter Countess Amelia Ogińska. Jagiellonian Library (BJ Muz. 901 III), 12.9 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Michał Kleofas Ogiński",
+        "1810s music",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1814"
+    }
+  ]
+}
