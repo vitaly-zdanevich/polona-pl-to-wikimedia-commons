@@ -1,0 +1,316 @@
+{
+	"batch": 345,
+	"description": "Polona Batch 345 (1478 Venice Processus Satanae incunabulum, 1518 Augsburg woodcut-bordered Maciej z Miechowa Tractatus de duabus Sarmatiis, 1661 Gdansk Nicolaus Volckmar Viertzig Dialogi, 1667 Konigsberg Christian Dreier disputation & 1671 Krakow Tomasz Mlodzianowski, six 44-174 MP maps incl. 174 MP & 171 MP 1782 Benedykt Milaszewicz Antonosz & 136 MP 1807 Justyn Krzywiec manuscript cadastral maps, 116 MP 1863 Roderich von Erckert Lithuaniens et Lettons ethnographic map, ca 1870 Warsaw Wladyslaw Glowczewski waterways plan & 1835 Thomas Kelly Prussia and Poland, 88 MP 1841 Piwarski Piotr Moszynski, 72 MP 1841 Piwarski Warsaw zincograph album, 71 MP 1825 Piwarski/Blank Abraham Stern 2.91x upgrade, 38 MP 1579 Philippe Galle Ruth and Boaz & four Matthaus Merian portraits, 1859 Berlin Offenbach Orpheus in der Unterwelt illustrated cover / 1824 Karol Kurpinski Jadwiga / Bellini / Donizetti scores)",
+	"creator_death_years": {
+		"Volckmar, Mikołaj (?-1601)": 1601,
+		"Maciej z Miechowa (ok. 1457-1523)": 1523,
+		"Młodzianowski, Tomasz (1622-1686)": 1686,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Galle, Philippe (1537-1612). Ryt": 1612,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Donizetti, Gaetano (1797-1848). Kompozytor": 1848,
+		"Bellini, Vincenzo (1801-1835). Kompozytor": 1835,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857,
+		"Offenbach, Jacques (1819-1880). Kompozytor": 1880
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Christian Dreier and Cyprian Czudnochovius - De Principiis Fidei Christianae Disputatio IX title page Konigsberg 1667 (Polona BJ St. Dr. 585808 I)",
+			"description_en": "1667 Königsberg Lutheran theological disputation title page (De Principiis Fidei Christianae, Disputatio IX) presided over by Christian Dreier (1610–1688) with respondent Cyprian Czudnochovius, printed by Friedrich Reusner. Jagiellonian Library (BJ St. Dr. 585808 I), 20.1 MP scan.",
+			"categories": [
+				"1667 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1667",
+			"author_override": "Praeses Christian Dreier (1610–1688), respondent Cyprian Czudnochovius (Königsberg, 1667)"
+		},
+		{
+			"seq": 2,
+			"stem": "Nicolaus Volckmar - Viertzig Dialogi woodcut-bordered title page Gdansk 1661 (Polona BJ St. Dr. 585743 I)",
+			"description_en": "1661 Gdańsk woodcut-bordered title page of German-Polish lexicographer and Gdańsk Academic Gymnasium lecturer Nicolaus (Mikołaj) Volckmar's (d. 1601) celebrated bilingual conversation handbook Viertzig Dialogi (Czterdzieści dialogów), printed for Christian Mansklap and Jakob Puffer. Jagiellonian Library (BJ St. Dr. 585743 I), 8.2 MP scan.",
+			"categories": [
+				"1661 books",
+				"German-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1661"
+		},
+		{
+			"seq": 3,
+			"stem": "Maciej z Miechowa - Tractatus de duabus Sarmatiis Renaissance woodcut title page Augsburg 1518 (Polona SD XVI.Qu.969)",
+			"description_en": "1518 Augsburg Renaissance woodcut-bordered title page of Polish historian and geographer Maciej z Miechowa's (ca. 1457–1523) Tractatus de duabus Sarmatiis Asiana et Europiana, printed by Sigmund Grimm and Marx Wirsung on 4 August 1518. National Library of Poland (SD XVI.Qu.969), 18.7 MP scan.",
+			"categories": [
+				"1518 books",
+				"Latin-language books",
+				"Maciej Miechowita",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1518-08-04"
+		},
+		{
+			"seq": 4,
+			"stem": "Processus Satanae contra genus humanum incunabulum opening leaf Venice 1478 (Polona BJ St. Dr. Inc. 66)",
+			"description_en": "1478 Venetian Gothic incunabulum opening leaf of the medieval legal allegory Processus Satanae contra genus humanum (Tractatus procuratoris editus sub nomine diaboli), printed by Gerardus de Lisa (Geraert van der Leye) on 17 February 1478. Jagiellonian Library (BJ St. Dr. Inc. 66), 15.6 MP scan.",
+			"categories": [
+				"1478 books",
+				"Latin-language books",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1478-02-17",
+			"author_override": "Anonymous medieval jurist, printed by Gerardus de Lisa (Venice, 17 February 1478)"
+		},
+		{
+			"seq": 7,
+			"stem": "Tomasz Mlodzianowski - Praelectiones theologicae de peccatis et gratia title page Krakow 1671 (Polona)",
+			"description_en": "1671 Kraków Baroque theological treatise title page of Polish Jesuit philosopher and theologian Tomasz Młodzianowski's (1622–1686) Praelectiones theologicae de peccatis et gratia. National Library of Poland, 2.4 MP scan.",
+			"categories": [
+				"1671 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1671"
+		},
+		{
+			"seq": 8,
+			"stem": "Roderich von Erckert - Lithuaniens et Lettons ethnographic map of Lithuania and Latvia St. Petersburg 1863 116 MP (Polona ZZK 5 393)",
+			"description_en": "Monumental 1863 chromolithographed ethnographic distribution map of Lithuanians and Latvians across the Baltic and Belarusian borderlands (Lithuaniens et Lettons), from the Atlas ethnographique des provinces habitées en totalité ou en partie par des Polonais by Roderich von Erckert (1821–1900). National Library of Poland (ZZK 5 393), 116.2 MP full-resolution scan.",
+			"categories": [
+				"1863 maps",
+				"Old maps of Lithuania",
+				"Old maps of Latvia",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1863",
+			"author_override": "Roderich von Erckert (1821–1900), St. Petersburg / Berlin 1863"
+		},
+		{
+			"seq": 9,
+			"stem": "Benedykt Adam Milaszewicz - Manuscript geometric cadastral map of Antonosz estate 1782 174 MP (Polona ZZK 3 053)",
+			"description_en": "Monumental 1782 hand-drawn and hand-colored Polish-Lithuanian manuscript cadastral map with ornate Rococo cartouche depicting the Antonosz estate (Mappa geometryczna obejmuiąca obręb oddzielny Antonoski), drawn by surveyor Benedykt Adam Miłaszewicz. National Library of Poland (ZZK 3 053), 174.1 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of Lithuania",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1782",
+			"author_override": "Benedykt Adam Miłaszewicz (1782)"
+		},
+		{
+			"seq": 12,
+			"stem": "Benedykt Adam Milaszewicz - Manuscript overview map of all holdings of Antonosz estate 1782 171 MP (Polona ZZK 1 088)",
+			"description_en": "Monumental 1782 hand-drawn and hand-colored Polish-Lithuanian manuscript overview survey showing the spatial proportions of all lands belonging to the Antonosz estate (Zbiór y proporcya położenia wszystkich attynencyi maiętności dziedzicznej Antonosza), drawn by Benedykt Adam Miłaszewicz. National Library of Poland (ZZK 1 088), 171.0 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of Lithuania",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1782",
+			"author_override": "Benedykt Adam Miłaszewicz (1782)"
+		},
+		{
+			"seq": 13,
+			"stem": "Justyn Krzywiec - Manuscript cadastral map of Auksztokaje village Antonosz estate of Michal Romer 1807 136 MP (Polona ZZK 677)",
+			"description_en": "Monumental 1807 hand-drawn and hand-colored Polish-Lithuanian manuscript cadastral map of Auksztokaje village in Michał Römer's Antonosz estate (Vilnius Governorate), drawn by surveyor Justyn Krzywiec. National Library of Poland (ZZK 677), 135.5 MP full-resolution scan.",
+			"categories": [
+				"1807 maps",
+				"Old maps of Lithuania",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1807",
+			"author_override": "Justyn Krzywiec (1807)"
+		},
+		{
+			"seq": 14,
+			"stem": "Wladyslaw Glowczewski - Plan of projected inland waterways network in Poland Warsaw ca 1870 55 MP (Polona ZZK 5 854)",
+			"description_en": "Ca. 1870 Warsaw lithographed hydrographic map showing a projected inland canal and river navigation network across Congress Poland and adjacent basins (Plan projektowanej sieci dróg wodnych), printed by Władysław Główczewski (1843–1905). National Library of Poland (ZZK 5 854), 54.6 MP full-resolution scan.",
+			"categories": [
+				"1870 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1870",
+			"author_override": "Lithographed by Władysław Główczewski (1843–1905), Warsaw ca. 1870"
+		},
+		{
+			"seq": 15,
+			"stem": "Thomas Kelly and Alexander Findlay - Prussia and Poland hand-colored engraved map London 1835 44 MP (Polona ZZK 22 886)",
+			"description_en": "1835 London hand-colored engraved map of Prussia and Congress Poland (Prussia & Poland), drawn by Alexander Findlay (1790–1870) and published by Thomas Kelly (1772–1855). National Library of Poland (ZZK 22 886), 44.0 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Prussia",
+				"Old maps of Poland",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Drawn by Alexander Findlay (1790–1870), published by Thomas Kelly (1772–1855), London 1835"
+		},
+		{
+			"seq": 16,
+			"stem": "Matthaus Merian - Portrait of Hesse-Kassel diplomat Reinhard Scheffer the Younger engraving pre-1650 (Polona G.13386 I)",
+			"description_en": "Pre-1650 copperplate portrait of Hesse-Kassel statesman and Peace of Westphalia envoy Reinhard Scheffer the Younger (1590–1656), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13386/I), 17.2 MP scan.",
+			"categories": [
+				"Matthäus Merian",
+				"1640s prints"
+			],
+			"date_override": "pre-1650"
+		},
+		{
+			"seq": 17,
+			"stem": "Matthaus Merian - Portrait of imperial field marshal Johann Christoph III von Puchheim engraving pre-1650 (Polona G.13391 I)",
+			"description_en": "Pre-1650 copperplate portrait of Austrian imperial general Johann Christoph III von Puchheim (1605–1657), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13391/I), 18.2 MP scan.",
+			"categories": [
+				"Matthäus Merian",
+				"1640s prints"
+			],
+			"date_override": "pre-1650"
+		},
+		{
+			"seq": 18,
+			"stem": "Matthaus Merian - Portrait of Duke Louis Frederick of Wurttemberg-Montbeliard engraving 1635-1650 (Polona G.13378 I)",
+			"description_en": "1635–1650 copperplate portrait of Duke Louis Frederick of Württemberg-Montbéliard (1586–1631), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13378/I), 17.0 MP scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Louis Frederick, Duke of Württemberg-Montbéliard",
+				"1640s prints"
+			],
+			"date_override": "1635-1650"
+		},
+		{
+			"seq": 19,
+			"stem": "Matthaus Merian - Portrait of Marshal Nicolas de L Hopital Marquis de Vitry engraving 1635-1650 (Polona G.13374 I)",
+			"description_en": "1635–1650 copperplate portrait of Marshal of France Nicolas de L'Hôpital, Marquis de Vitry (1581–1644), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13374/I), 13.9 MP scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Nicolas de L'Hospital",
+				"1640s prints"
+			],
+			"date_override": "1635-1650"
+		},
+		{
+			"seq": 20,
+			"stem": "Philippe Galle after Adriaen de Weerdt - Ruth at the Feet of Boaz Antwerp engraving 1579 (Polona BJ Graf. I. 17513)",
+			"description_en": "1579 Antwerp Flemish Mannerist biblical copperplate engraving depicting Ruth at the feet of Boaz on the threshing floor (Ante pedes Boozi), engraved by Philippe Galle (1537–1612) after Adriaen de Weerdt (ca. 1510–ca. 1590) and published by Gerard de Jode. Jagiellonian Library (BJ Graf. I. 17513), 37.5 MP scan.",
+			"categories": [
+				"Philips Galle",
+				"Boaz",
+				"1579 prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1579"
+		},
+		{
+			"seq": 21,
+			"stem": "Jan Feliks Piwarski after Antoni Blank - Portrait of inventor Abraham Stern lithograph Warsaw 1825 71 MP (Polona G.33685 WAF.617)",
+			"description_en": "1825 Warsaw fine-margin lithographed portrait of Polish-Jewish inventor of mechanical calculating machines Abraham Stern (ca. 1769–1842), drawn by Jan Feliks Piwarski (1794–1859) after Antoni Blank (1785–1844). National Library of Poland (G.33685/WAF.617), 70.7 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Abraham Stern",
+				"1825 prints"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Feliks Piwarski - Album cynkograficzno-rysunkowe warszawskie illustrated title page Warsaw 1841 72 MP (Polona A.3015)",
+			"description_en": "1841 Warsaw illustrated zincograph title page bordered with genre vignettes from Jan Feliks Piwarski's (1794–1859) Album cynkograficzno-rysunkowe warszawskie w dwunastu obrazach, printed at the Bank of Poland Lithography. National Library of Poland (A.3015), 71.9 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Warsaw in art",
+				"1841 prints"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 23,
+			"stem": "Jan Feliks Piwarski - Portrait of collector Piotr Moszynski zincograph Warsaw 1841 88 MP (Polona G.23935 II)",
+			"description_en": "1841 Warsaw zincograph portrait of Polish patriot, art collector, and philanthropist Count Piotr Stanisław Moszyński (1800–1879), drawn by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Lithography. National Library of Poland (G.23935/II), 88.1 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Piotr Moszyński",
+				"1841 prints"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 32,
+			"stem": "Gaetano Donizetti - Zbior ulubionych Aryj Gebethner and Wolff title page Warsaw ca 1870 (Polona Mus.III.119.061)",
+			"description_en": "Ca. 1870 Warsaw title page of Zbiór ulubionych Aryj z rozmaitych oper featuring an aria by Gaetano Donizetti (1797–1848), published by Gebethner & Wolff. National Library of Poland (Mus.III.119.061), 24.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Vincenzo Bellini - Norma Arya Orovesa Sennewald score page Warsaw ca 1880 (Polona Mus.III.95.431)",
+			"description_en": "Ca. 1880 Warsaw bilingual Italian-Polish vocal score page of Oroveso's aria (Ah del Tebro al giogo / Przysiąg moich nie zdradzę) from Vincenzo Bellini's (1801–1835) Norma, published by Gustaw Sennewald. National Library of Poland (Mus.III.95.431), 29.4 MP scan.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Vincenzo Bellini - Scena e Duetto from I Capuleti e i Montecchi Ricordi engraved score Milan ca 1830 (Polona Mus.III.94.741)",
+			"description_en": "Ca. 1830 Milan early engraved score page of Scena e Duetto from Vincenzo Bellini's (1801–1835) opera I Capuleti e i Montecchi, published by Giovanni Ricordi. National Library of Poland (Mus.III.94.741), 28.3 MP scan.",
+			"categories": [
+				"Vincenzo Bellini",
+				"Sheet music",
+				"1830s music"
+			],
+			"date_override": "ca. 1830"
+		},
+		{
+			"seq": 35,
+			"stem": "Vincenzo Bellini - Norma A teraz poznaj gdy mie zdradziles Sennewald title page Warsaw ca 1860 (Polona Mus.III.85.978)",
+			"description_en": "Ca. 1860 Warsaw ornamental title page of Zbiór ulubionych śpiewów featuring Vincenzo Bellini's (1801–1835) Norma, arranged by Wilhelm Troschel and published by Gustaw Sennewald. National Library of Poland (Mus.III.85.978), 28.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 36,
+			"stem": "Karol Kurpinski - Nowa aria z opery Jadwiga Klukowski score page Warsaw 1824 (Polona BJ Muz. 18376 III)",
+			"description_en": "1824 Warsaw engraved opening score page of Karol Kurpiński's (1785–1857) Nowa aria z opery Jadwiga dedicated to Ludwika Dmuszewska, published by Franciszek Klukowski. Jagiellonian Library (BJ Muz. 18376 III), 15.0 MP scan.",
+			"categories": [
+				"Karol Kurpiński",
+				"Sheet music",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 37,
+			"stem": "Jacques Offenbach - Orpheus in der Unterwelt illustrated lithograph title cover Berlin Bote und Bock 1859 (Polona Mus.III.85.764)",
+			"description_en": "1859 Berlin and Posen illustrated lithographed theatrical cover of Jacques Offenbach's (1819–1880) operetta Orpheus in der Unterwelt (Orphée aux enfers, Overture), published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.85.764), 31.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Jacques Offenbach",
+				"1850s music"
+			],
+			"date_override": "1859"
+		}
+	]
+}
