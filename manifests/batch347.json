@@ -1,0 +1,299 @@
+{
+  "batch": 347,
+  "description": "Polona Batch 347 (1581 Ostrog Ivan Fedorov Ostrog Bible red-and-black woodcut title page 2.23x Commons upgrade, 1495-1498 Venice Aldus Manutius Aristotle Opera Graece Vol. I editio princeps, 1483 Venice Johann Herbort Biblia Latina & 1488 Brescia Francesco Filelfo/Plutarch/Galen incunabula, 1538 Strasbourg Galeazzo Capella, five 132-189 MP maps incl. 189 MP ca 1700 Petrus Schenk Elbing/Marienburg/Danzig Werder, 185 MP 1789 Endersch/Schraembl Danzig/Elbing/Marienburg, 170 MP 1843 Plan von Breslau with 16 city vignettes, 145 MP 1846 Paris Langlois Carte des insurrections polonaises et slaves & 132 MP 1812 Nuremberg Knittel Poland & Prussia, five 24-132 MP 1658-1678 Robert Nanteuil portraits incl. 123 MP 1660 Cardinal Mazarin, 62 MP Piwarski watercolor portrait of Jan Tomasz Seweryn Jasinski & 54 MP 1857 Piwarski/Wojniakowski, Karoli & Pusch Warsaw portrait, ca 1880 Milan Ricordi polychrome Egyptian Aida vocal score cover & Verdi/Gounod/Haydn/Rossini scores)",
+  "creator_death_years": {
+    "Filelfo, Francesco (1398-1481) ; Anaximenes (ca 380-320 a.C.) ; Plutarchus (ca 45-post 120) ; Galenus, Claudius (ca 131-201)": 1481,
+    "Arystoteles (384-322 p.n.e.) Autor": -322,
+    "Capella, Galeazzo Flavio (1487-1537)": 1537,
+    "Knittel, Johann Ernst (czynny 1805-1831) Autor": 1831,
+    "Endersch, Johann Friedrich (1705-1769). Autor": 1769,
+    "Piwarski, Jan Feliks (1794-1859)": 1859,
+    "Nanteuil, Robert (1623-1678). Rytownik": 1678,
+    "Verdi, Giuseppe (1813-1901)": 1901,
+    "Gounod, Charles (1818-1893)": 1893,
+    "Haydn, Joseph (1732-1809)": 1809,
+    "Rossini, Gioacchino (1792-1868)": 1868
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Francesco Filelfo Plutarch and Galen - Orationes incunabulum opening leaf Brescia Giovanni Britannico 1488 (Polona BJ St. Dr. Inc. 304)",
+      "description_en": "1488 Brescia Renaissance incunabulum opening leaf of Francesco Filelfo's (1398–1481) Orationes together with Latin translations of Anaximenes, Plutarch, and Galen by Giorgio Valla (1447–1500), printed by Giovanni Britannico. Jagiellonian Library (BJ St. Dr. Inc. 304), 24.6 MP scan.",
+      "categories": [
+        "1488 books",
+        "Latin-language books",
+        "Francesco Filelfo",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1488"
+    },
+    {
+      "seq": 2,
+      "stem": "Aristotle - Opera Graece Vol. I Aldus Manutius Aldine editio princeps title page Venice 1495-1498 (Polona SD Inc.F.1063 I)",
+      "description_en": "1495–1498 Venetian Greek incunabulum title page of Volume I (Organon) of the celebrated Aldine editio princeps of Aristotle's complete works in Greek (Opera, Graece), printed by Aldus Manutius (ca. 1450–1515). National Library of Poland (SD Inc.F.1063 I), 15.7 MP scan.",
+      "categories": [
+        "1498 books",
+        "Aldus Manutius",
+        "Aristotle",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1495-1498"
+    },
+    {
+      "seq": 3,
+      "stem": "Biblia Latina - Johann Herbort incunabulum title page Venice 1483 (Polona SD Inc.F.1047)",
+      "description_en": "1483 Venetian incunabulum title leaf with rubricated provenance inscriptions of Biblia Latina (with commentary by Franciscus Moneliensis and Quintius Aemilianus Cimbriacus), printed by Johann Herbort on 31 October 1483. National Library of Poland (SD Inc.F.1047), 15.2 MP scan.",
+      "categories": [
+        "1483 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1483-10-31",
+      "author_override": "Printed by Johann Herbort (Venice, 31 October 1483)"
+    },
+    {
+      "seq": 4,
+      "stem": "Ivan Fedorov - Ostrog Bible red-and-black woodcut title page Ostrog 1581 (Polona SD XVI.F.158)",
+      "description_en": "1581 Ostrog Renaissance red-and-black woodcut-bordered Cyrillic title page of the Ostrog Bible (Biblia sirěč Knigy vethago i novago zavěta), the first complete printed edition of the Bible in Church Slavonic, printed by Ivan Fedorov (ca. 1520–1583) under the patronage of Prince Konstanty Wasyl Ostrogski on 12 August 1581. National Library of Poland (SD XVI.F.158), 19.6 MP scan.",
+      "categories": [
+        "Ostrog Bible",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1581-08-12",
+      "author_override": "Printed by Ivan Fedorov (ca. 1520–1583), Ostrog 12 August 1581"
+    },
+    {
+      "seq": 5,
+      "stem": "Galeazzo Flavio Capella - Commentarii de rebus gestis pro restitutione Francisci II title page Strasbourg 1538 (Polona SD Z.A.14 adl.)",
+      "description_en": "1538 Strasbourg Renaissance title page of Galeazzo Flavio Capella's (1487–1537) Commentarii de rebus gestis pro restitutione Francisci Sfortiae II Mediolani ducis (preface by Joachim Camerarius), printed by Krafft Müller (Crato Mylius) in March 1538. National Library of Poland (SD Z.A.14 adl.), 5.3 MP scan.",
+      "categories": [
+        "1538 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1538-03"
+    },
+    {
+      "seq": 8,
+      "stem": "Johann Ernst Knittel - Neue militarische Situations und Post-Carte von Polen und Preussen Nuremberg Campe 1812 132 MP (Polona 4 II)",
+      "description_en": "Monumental 1812 Nuremberg Napoleonic-era bilingual German-French military and postal-route map of Poland and Prussia (Neue militärische Situations- und Post-Carte von Polen und Preussen), compiled by Johann Ernst Knittel (fl. 1805–1831) and published by Friedrich Campe (1777–1846). Regional Public Library in Lublin (4/II), 131.6 MP full-resolution scan.",
+      "categories": [
+        "1812 maps",
+        "Old maps of Poland",
+        "Old maps of Prussia",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1812",
+      "author_override": "Johann Ernst Knittel (fl. 1805–1831), published by Friedrich Campe (1777–1846), Nuremberg 1812"
+    },
+    {
+      "seq": 9,
+      "stem": "Petrus Schenk - Charta des Elbingischen Marienburgischen und Danziger Werders Vistula Delta map Amsterdam ca 1700 189 MP (Polona ZZK 7 886)",
+      "description_en": "Monumental ca. 1700 Amsterdam hand-colored copperplate map of the Vistula Delta — Elbląg, Malbork, and Gdańsk Żuławy (Charta des Elbingischen, Gros und Klein Marienburgischen wie auch des Danziger Werders), published by Petrus Schenk the Elder (1660–1711). National Library of Poland (ZZK 7 886), 189.3 MP full-resolution scan.",
+      "categories": [
+        "1700 maps",
+        "Old maps of Gdańsk",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1700",
+      "author_override": "Published by Petrus Schenk the Elder (1660–1711), Amsterdam ca. 1700"
+    },
+    {
+      "seq": 11,
+      "stem": "Johann Friedrich Endersch and Franz Anton Schraembl - Karte von Danzig Elbing und Marienburg West Prussia Vienna 1789 185 MP (Polona ZZK 2 967)",
+      "description_en": "Monumental 1789 Viennese hand-colored copperplate map of Gdańsk, Elbląg, and Malbork (Karte von Danzig, Elbing, und Marienburg oder erstes Blat von Westpreussen), compiled by Johann Friedrich Endersch (1705–1769), edited by Franz Anton Schraembl (1751–1803), engraved by Anton Amon, and published by Philipp Joseph Schalbacher. National Library of Poland (ZZK 2 967), 185.4 MP full-resolution scan.",
+      "categories": [
+        "1789 maps",
+        "Old maps of West Prussia",
+        "Old maps of Gdańsk",
+        "German-language maps"
+      ],
+      "date_override": "1789"
+    },
+    {
+      "seq": 12,
+      "stem": "Hyacinthe Langlois - Carte des insurrections polonaises et slaves dans la Prusse la Russie et l Autriche Paris 1846 145 MP (Polona ZZK 22 209)",
+      "description_en": "Monumental 1846 Parisian hand-colored lithographed political map documenting the 1846 Kraków Uprising and Polish/Slavic uprisings across Prussia, Russia, and Austria (Carte des insurrections polonaises et slaves), published by Hyacinthe Langlois. National Library of Poland (ZZK 22 209), 145.0 MP full-resolution scan.",
+      "categories": [
+        "1846 maps",
+        "Old maps of Poland",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1846",
+      "author_override": "Published by Hyacinthe Langlois, printed by Pierrat (Paris, 1846)"
+    },
+    {
+      "seq": 14,
+      "stem": "G. W. Redeker and Adolf Pusch - Plan von Breslau surrounded by 16 architectural vignettes Breslau 1843 170 MP (Polona ZZK 16 727)",
+      "description_en": "Monumental 1843 hand-colored lithographed city plan of Wrocław (Plan von Breslau mit den neuesten Veränderungen) framed by 16 engraved vignettes of major Breslau landmarks, compiled by G. W. Redeker and lithographed by Adolf Pusch. National Library of Poland (ZZK 16 727), 169.8 MP full-resolution scan.",
+      "categories": [
+        "1843 maps",
+        "Old maps of Wrocław",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1843",
+      "author_override": "Compiled by G. W. Redeker, lithographed by Adolf Pusch (Breslau, 1843)"
+    },
+    {
+      "seq": 16,
+      "stem": "Jan Feliks Piwarski - Portrait of dramatist and theater director Jan Tomasz Seweryn Jasinski drawing 1825-1859 62 MP (Polona BJ Graf. I.R. 44)",
+      "description_en": "1825–1859 hand-drawn colored portrait of Polish playwright, actor, and Warsaw theater director Jan Tomasz Seweryn Jasiński (1806–1879), by Jan Feliks Piwarski (1794–1859). Jagiellonian Library (BJ Graf. I.R. 44), 62.3 MP full-resolution scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "Jan Tomasz Seweryn Jasiński",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1825-1859"
+    },
+    {
+      "seq": 18,
+      "stem": "Jan Feliks Piwarski after Kazimierz Wojniakowski - Self-portrait of painter Kazimierz Wojniakowski zincograph Warsaw 1857 54 MP (Polona G.618 Sz.)",
+      "description_en": "1857 Warsaw zincograph portrait after the self-portrait of Polish Enlightenment painter Kazimierz Wojniakowski (ca. 1772–1812), drawn by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Zincography. National Library of Poland (G.618/Sz.), 53.6 MP full-resolution scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "Kazimierz Wojniakowski",
+        "1857 prints"
+      ],
+      "date_override": "1857"
+    },
+    {
+      "seq": 19,
+      "stem": "Robert Nanteuil - Portrait of Parlement President Louis de Bailleul copperplate engraving 1658 108 MP (Polona G.30416 WAF.171)",
+      "description_en": "Monumental 1658 French Baroque copperplate portrait of Parlement of Paris Président à mortier Louis de Bailleul (1622–1701), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30416/WAF.171), 107.6 MP full-resolution scan.",
+      "categories": [
+        "Robert Nanteuil",
+        "1658 prints"
+      ],
+      "date_override": "1658"
+    },
+    {
+      "seq": 20,
+      "stem": "Robert Nanteuil after Pierre Mignard - Portrait of Cardinal Jules Mazarin copperplate engraving 1660 123 MP (Polona G.40054 WAF.1512)",
+      "description_en": "Monumental 1660 French Baroque copperplate portrait of French Chief Minister Cardinal Jules Mazarin (1602–1661), engraved by Robert Nanteuil (1623–1678) after Pierre Mignard (1612–1695). National Library of Poland (G.40054/WAF.1512), 122.6 MP full-resolution scan.",
+      "categories": [
+        "Robert Nanteuil",
+        "Jules Mazarin",
+        "1660 prints"
+      ],
+      "date_override": "1660"
+    },
+    {
+      "seq": 21,
+      "stem": "Robert Nanteuil - Portrait of scholar and chancellor Jean Fronteau engraving 1663 (Polona G.30400 WAF.168)",
+      "description_en": "1663 French Baroque copperplate portrait of French theologian and Chancellor of the University of Paris Jean Fronteau (1614–1662), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30400/WAF.168), 24.3 MP scan.",
+      "categories": [
+        "Robert Nanteuil",
+        "1663 prints"
+      ],
+      "date_override": "1663"
+    },
+    {
+      "seq": 22,
+      "stem": "Robert Nanteuil - Portrait of Bishop Dominique de Ligny copperplate engraving 1661 105 MP (Polona G.30422 WAF.172)",
+      "description_en": "Monumental 1661 French Baroque copperplate portrait of Bishop of Meaux Dominique de Ligny (1606–1681), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30422/WAF.172), 105.0 MP full-resolution scan.",
+      "categories": [
+        "Robert Nanteuil",
+        "1661 prints"
+      ],
+      "date_override": "1661"
+    },
+    {
+      "seq": 23,
+      "stem": "Robert Nanteuil - Portrait of Bishop Philbert-Emmanuel de Beaumanoir de Lavardin engraving pre-1678 132 MP (Polona G.30414 WAF.170)",
+      "description_en": "Monumental pre-1678 French Baroque octagonal copperplate portrait of Bishop of Le Mans Philbert-Emmanuel de Beaumanoir de Lavardin (1617–1671), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30414/WAF.170), 131.9 MP full-resolution scan.",
+      "categories": [
+        "Robert Nanteuil",
+        "1670s prints"
+      ],
+      "date_override": "pre-1678"
+    },
+    {
+      "seq": 30,
+      "stem": "Karoli and Pusch - Portrait of Alojza Zawadzka nee Bojar studio photograph Warsaw ca 1876-1890 (Polona F.29914 W)",
+      "description_en": "Ca. 1876–1890 Warsaw studio cabinet albumen portrait of Alojza Zawadzka née Bojar, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902, Fotografia Teatrów Rządowych, Warsaw). National Library of Poland (F.29914/W), 14.2 MP scan.",
+      "categories": [
+        "Portrait photographs",
+        "1880s photographs"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1876-1890",
+      "author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902), Warsaw"
+    },
+    {
+      "seq": 31,
+      "stem": "Giuseppe Verdi - Aida polychrome Egyptian-motif Ricordi vocal score cover Milan ca 1880 (Polona Mus.II.31.012)",
+      "description_en": "Ca. 1880 Milan and Rome chromolithographed Egyptian-motif vocal score cover of Giuseppe Verdi's (1813–1901) grand opera Aida (libretto by Antonio Ghislanzoni, 1824–1893), published by Edizioni Ricordi. National Library of Poland (Mus.II.31.012), 16.8 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Aida (opera)",
+        "1880s music"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 32,
+      "stem": "Charles Gounod - Angeli Custodes Mass No. 5 Agnus Dei Goddard title page London 1873 (Polona Mus.II.29.344 5)",
+      "description_en": "1873 London vocal score title page of Charles Gounod's (1818–1893) Mass Angeli Custodes (No. 5, Agnus Dei), published by Goddard & Co. National Library of Poland (Mus.II.29.344/5), 11.3 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Charles Gounod",
+        "1870s music"
+      ],
+      "date_override": "1873"
+    },
+    {
+      "seq": 33,
+      "stem": "Charles Gounod - Valse de Romeo et Juliette Kaufmann score page Warsaw 1870 (Polona Mus.III.162.092 Cim.)",
+      "description_en": "1870 Warsaw piano score page of the Waltz from Charles Gounod's (1818–1893) opera Roméo et Juliette, published by Józef Kaufmann. National Library of Poland (Mus.III.162.092 Cim.), 23.3 MP scan.",
+      "categories": [
+        "Charles Gounod",
+        "Sheet music",
+        "1870s music"
+      ],
+      "date_override": "1870"
+    },
+    {
+      "seq": 35,
+      "stem": "Giuseppe Verdi - Miserere from Il Trovatore Trubadur Sennewald title page Warsaw ca 1860 (Polona Mus.III.154.676)",
+      "description_en": "Ca. 1860 Warsaw lithographed title page of the Miserere from Giuseppe Verdi's (1813–1901) opera Il Trovatore (Trubadur), published by Gustaw Sennewald (lithography by J. V. Fleck). National Library of Poland (Mus.III.154.676), 31.3 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Giuseppe Verdi",
+        "1860s music"
+      ],
+      "date_override": "ca. 1860"
+    },
+    {
+      "seq": 36,
+      "stem": "Joseph Haydn arranged by Friedrich Ferdinand Brissler - Serenade Bote und Bock illustrated cover Berlin 1867-1868 (Polona Mus.III.80.096)",
+      "description_en": "1867–1868 Berlin illustrated neoclassical title cover of Joseph Haydn's (1732–1809) Sérénade pour piano à 4 mains (arranged by Friedrich Ferdinand Brissler, 1818–1893), published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.80.096), 11.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Joseph Haydn",
+        "1860s music"
+      ],
+      "date_override": "1867-1868"
+    },
+    {
+      "seq": 37,
+      "stem": "Gioachino Rossini - Cerulik Sewilski The Barber of Seville excerpts Brzezina title page Warsaw 1825 (Polona Mus.III.127.979 Cim.)",
+      "description_en": "1825 Warsaw engraved title page of piano-forte excerpts from Gioachino Rossini's (1792–1868) opera The Barber of Seville (Cérulik Sewilski), published by Andrzej Brzezina. National Library of Poland (Mus.III.127.979 Cim.), 27.0 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gioachino Rossini",
+        "1820s music"
+      ],
+      "date_override": "1825"
+    }
+  ]
+}
