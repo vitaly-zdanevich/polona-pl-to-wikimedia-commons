@@ -1,0 +1,287 @@
+{
+	"batch": 337,
+	"description": "Polona Batch 337 (1497 Brescia rubricated Ioannes de Aquila & 1499 Lyon Jacobus de Voragine incunabula, 1663 Konigsberg Grabe/Zolner disputation, five 9-143 MP maps incl. 143 MP 1623 Mercator/Hondius Poland & Silesia, 114 MP 1815 Weimar Prussia Poland & Posen, 101 MP 1638 Merian & 78 MP 1789 Reilly Chelm/Volhynia, 140 MP 1663 Nanteuil Charles-Maurice Le Tellier, 71 MP 1658 Nanteuil Castelnau, 64 MP 1694 Edelinck Jean-Jacques Keller, 64 MP 1713 Audran George Monck, 1635-1650 Merian portraits of Ernst Casimir & Sultan Mustafa I, 34 MP 1872 Walery Rzewuski Antonina Hoffmann & 1861 Karol Beyer Dominik Zielinski, Bellini/Donizetti/Meyerbeer Warsaw & Vienna scores)",
+	"creator_death_years": {
+		"Johannes de Aquila (?-1479) Autor": 1479,
+		"Jakub z Voragine (błogosławiony ; ok. 1229-1298)": 1298,
+		"Mercator, Gerard (1512-1594) Autor": 1594,
+		"Merian, Matthäus (1593-1650) Autor": 1650,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Merian, Matthäus (1593-1650). Rytownik": 1650,
+		"Audran, Benoît (1661-1721). Rytownik": 1721,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Rzewuski, Walery (1837-1888). Fotografie": 1888,
+		"Bellini, Vincenzo (1801-1835)": 1835,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Meyerbeer, Giacomo (1791-1864)": 1864
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Ioannes de Aquila - Sermones quadragesimales rubricated incunabulum title page Brescia 1497 (Polona SD Inc.Qu.179 adl.)",
+			"description_en": "Red-printed rubricated 1497 Brescia incunabulum title page of Ioannes de Aquila's (d. 1479) Sermones quadragesimales, printed by Angelus Britannicus on 18 April 1497. National Library of Poland (SD Inc.Qu.179 adl.), 5.8 MP scan.",
+			"categories": [
+				"1497 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1497-04-18"
+		},
+		{
+			"seq": 2,
+			"stem": "Jacobus de Voragine - Sermones de tempore de sanctis et quadragesimales incunabulum title page Lyon 1499 (Polona BJ St. Dr. Inc. 329 c)",
+			"description_en": "1499 Lyon incunabulum title page of Blessed Jacobus de Voragine's (ca. 1229–1298) Sermones de tempore, de sanctis et quadragesimales (Part 2), printed by Pierre Bartelot and Jean Bachelier. Jagiellonian Library (BJ St. Dr. Inc. 329 (c)), 25.3 MP scan.",
+			"categories": [
+				"1499 books",
+				"Latin-language books",
+				"Jacopo da Varazze",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1499"
+		},
+		{
+			"seq": 3,
+			"stem": "Martin Silvester Grabe and Johann Zolner - Disputatio De Unione Duarum In Christo Naturarum title page Konigsberg 1663 (Polona BJ St. Dr. 585800 I)",
+			"description_en": "1663 Königsberg theological disputation title page (Disputatio De Unione Duarum In Christo Naturarum) presided over by Martin Silvester Grabe (1627–1686) with respondent Johann Zolner, printed by Johann Reusner. Jagiellonian Library (BJ St. Dr. 585800 I), 19.5 MP scan.",
+			"categories": [
+				"1663 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1663",
+			"author_override": "Praeses Martin Silvester Grabe (1627–1686), respondent Johann Zolner (Königsberg, 1663)"
+		},
+		{
+			"seq": 4,
+			"stem": "Thomas Starling - Prussian States hand-colored miniature atlas map London ca 1840 (Polona ZZK 25 043)",
+			"description_en": "Ca. 1840 London hand-colored engraved miniature atlas map of the Prussian States by English cartographer Thomas Starling (ca. 1791–1850). National Library of Poland (ZZK 25 043), 9.3 MP scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of Prussia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1840",
+			"author_override": "Thomas Starling (ca. 1791–1850), London ca. 1840"
+		},
+		{
+			"seq": 6,
+			"stem": "Franz Johann Joseph von Reilly - Voivodeships of Chelm and Volhynia Middle Lesser Poland map Vienna 1789 78 MP (Polona ZZK 2 840)",
+			"description_en": "1789 Viennese hand-colored copperplate map of Chełm Land and Volhynia Voivodeship (Der königlichen Republik Polen Woiwodschaften Chelm u. Wolhynien), engraved by Ignaz Albrecht (1759–1801) and published by Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching. National Library of Poland (ZZK 2 840), 77.7 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Poland",
+				"Volhynia",
+				"Franz Johann Joseph von Reilly",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Franz Johann Joseph von Reilly (1766–1820), engraved by Ignaz Albrecht (1759–1801), Vienna 1789"
+		},
+		{
+			"seq": 7,
+			"stem": "Gerardus Mercator and Jodocus Hondius - Polonia et Silesia copperplate map Amsterdam 1623 143 MP (Polona ZZK 54 590 A)",
+			"description_en": "Monumental 1623 Amsterdam copperplate map of the Kingdom of Poland and Duchy of Silesia (Polonia et Silesia), originally compiled by Gerardus Mercator (1512–1594) and issued by Henricus and Jodocus Hondius (1594–1629). National Library of Poland (ZZK 54 590 A), 143.0 MP full-resolution scan.",
+			"categories": [
+				"1623 maps",
+				"Old maps of Silesia",
+				"Gerardus Mercator"
+			],
+			"date_override": "1623"
+		},
+		{
+			"seq": 8,
+			"stem": "Matthaus Merian - Polonia Regnum et Silesia Ducatus copperplate map Frankfurt 1638 101 MP (Polona ZZK 1 601)",
+			"description_en": "1638 Frankfurt am Main copperplate map of the Kingdom of Poland and Duchy of Silesia (Polonia Regnum, et Silesia Ducatus) by Matthäus Merian the Elder (1593–1650). National Library of Poland (ZZK 1 601), 101.3 MP full-resolution scan.",
+			"categories": [
+				"1638 maps",
+				"Old maps of Silesia",
+				"Matthäus Merian"
+			],
+			"date_override": "1638"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Wilhelm Streit and Carl Ferdinand Weiland - Topographic military map of Prussia Poland and Grand Duchy of Posen Weimar 1815 114 MP (Polona ZZK 44 765)",
+			"description_en": "1815 Weimar hand-colored engraved sheet from Topographisch-militairische Charte von den Königreichen Preussen und Polen und dem Grossherzogthum Posen in 85 Blättern, by Friedrich Wilhelm Streit (1772–1839) and Carl Ferdinand Weiland (1782–1847), Geographisches Institut Weimar. National Library of Poland (ZZK 44 765), 114.2 MP full-resolution scan.",
+			"categories": [
+				"1815 maps",
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1815",
+			"author_override": "Friedrich Wilhelm Streit (1772–1839) and Carl Ferdinand Weiland (1782–1847), Geographisches Institut (Weimar, 1815)"
+		},
+		{
+			"seq": 12,
+			"stem": "Gerard Edelinck after Nicolas de Largilliere - Portrait of master cannon founder Jean-Jacques Keller engraving 1694 64 MP (Polona G.30489 WAF.180)",
+			"description_en": "1694 Baroque copperplate portrait of Swiss-French master bronze founder Jean-Jacques Keller (1635–1700), engraved by Gérard Edelinck (1640–1707) after Nicolas de Largillière (1656–1746). National Library of Poland (G.30489/WAF.180), 64.2 MP full-resolution scan.",
+			"categories": [
+				"Gérard Edelinck",
+				"Nicolas de Largillière",
+				"1694 prints"
+			],
+			"date_override": "1694"
+		},
+		{
+			"seq": 13,
+			"stem": "Robert Nanteuil - Portrait of Marshal Jacques de Castelnau copperplate engraving 1658 71 MP (Polona G.9488 II)",
+			"description_en": "1658 French Baroque engraved oval portrait of Marshal of France Jacques de Castelnau-Bochetel (1620–1658), engraved from life by Robert Nanteuil (1623–1678). National Library of Poland (G.9488/II), 70.6 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"1658 prints"
+			],
+			"date_override": "1658"
+		},
+		{
+			"seq": 15,
+			"stem": "Robert Nanteuil - Portrait of Archbishop Charles-Maurice Le Tellier copperplate engraving 1663 140 MP (Polona G.30420 WAF.172)",
+			"description_en": "Monumental 1663 French Baroque copperplate portrait of future Archbishop of Reims Charles-Maurice Le Tellier (1642–1710), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30420/WAF.172), 139.6 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"Charles-Maurice le Tellier",
+				"1663 prints"
+			],
+			"date_override": "1663"
+		},
+		{
+			"seq": 16,
+			"stem": "Matthaus Merian - Portrait of Ernest Casimir I Count of Nassau-Dietz engraving ca 1635 (Polona G.13366 I)",
+			"description_en": "Ca. 1635 copperplate portrait of Dutch stadtholder Ernest Casimir I, Count of Nassau-Dietz (1573–1632), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13366/I), 15.7 MP scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Ernest Casimir, Count of Nassau-Dietz",
+				"1635 prints"
+			],
+			"date_override": "ca. 1635"
+		},
+		{
+			"seq": 17,
+			"stem": "Matthaus Merian - Portrait of Ottoman Sultan Mustafa I engraving pre-1650 (Polona G.13405 I)",
+			"description_en": "Pre-1650 copperplate portrait of Ottoman Sultan Mustafa I (1591–1639), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13405/I), 17.0 MP scan.",
+			"categories": [
+				"Matthäus Merian",
+				"Mustafa I",
+				"1640s prints"
+			],
+			"date_override": "pre-1650"
+		},
+		{
+			"seq": 18,
+			"stem": "Benoit Audran after Adriaen van der Werff - Portrait of George Monck 1st Duke of Albemarle engraving 1713 64 MP (Polona G.3310 II)",
+			"description_en": "1713 Baroque engraved portrait of English general and statesman George Monck, 1st Duke of Albemarle (1608–1670), engraved by Benoît Audran the Elder (1661–1721) after Adriaen van der Werff (1659–1722). National Library of Poland (G.3310/II), 64.0 MP full-resolution scan.",
+			"categories": [
+				"Benoît Audran the Elder",
+				"George Monck",
+				"1713 prints"
+			],
+			"date_override": "1713"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Portrait of Dominik Zielinski carte-de-visite photograph Warsaw 1861 (Polona F.119296 W)",
+			"description_en": "1861 Warsaw carte-de-visite albumen studio portrait of Dominik Zieliński by pioneer Polish photographer Karol Beyer (1818–1877). National Library of Poland (F.119296/W), 3.5 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 23,
+			"stem": "Walery Rzewuski - Actress Antonina Hoffmann as the Countess in Adam Mickiewicz Konfederaci barscy photograph Krakow 1872 34 MP (Polona F.72778 G)",
+			"description_en": "1872 large-format studio albumen photograph by Walery Rzewuski (1837–1888) portraying Kraków stage actress Antonina Hoffmann (1842–1897) as the Countess in Adam Mickiewicz's drama Konfederaci barscy. National Library of Poland (F.72778/G), 34.1 MP full-resolution scan.",
+			"categories": [
+				"Walery Rzewuski",
+				"Antonina Hoffmann",
+				"1872 photographs"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 27,
+			"stem": "Vincenzo Bellini and Jan Checinski - Roza illustrated music cover Bernstein Warsaw ca 1850 (Polona Mus.III.111.122 Cim.)",
+			"description_en": "Illustrated ca. 1850 Warsaw lithographed title page of Róża, vocal arrangement of Vincenzo Bellini's (1801–1835) music with Polish lyrics by Jan Chęciński (1826–1874), published by Karol Bernstein. National Library of Poland (Mus.III.111.122 Cim.), 11.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 28,
+			"stem": "Vincenzo Bellini - Norma Oper in 2 Akten C. F. Peters score title page Leipzig ca 1870 (Polona Mus.II.21.821)",
+			"description_en": "Ca. 1870 Leipzig Edition Peters vocal score title page of Vincenzo Bellini's (1801–1835) opera Norma (libretto by Felice Romani), published by C. F. Peters. National Library of Poland (Mus.II.21.821), 14.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 29,
+			"stem": "Gaetano Donizetti - Lucia di Lammermoor Cavatina Klukowski score page Warsaw 1843 (Polona Mus.II.22.530 Cim.)",
+			"description_en": "1843 Warsaw engraved title/opening score page of the Cavatina from Gaetano Donizetti's (1797–1848) opera Lucia di Lammermoor, published by Ignacy Klukowski. National Library of Poland (Mus.II.22.530 Cim.), 27.7 MP scan.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"1840s music"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 30,
+			"stem": "Gaetano Donizetti - La Fille du Regiment No. 4 Pozegnanie Wywandyerki Klukowski score Warsaw 1850 (Polona Mus.III.111.032 Cim.)",
+			"description_en": "1850 Warsaw Polish-edition engraved score title page of No. 4 (Pożegnanie Wywandyerki) from Gaetano Donizetti's (1797–1848) opera La Fille du régiment, published by Ignacy Klukowski. National Library of Poland (Mus.III.111.032 Cim.), 21.4 MP scan.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"1850s music"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 31,
+			"stem": "Vincenzo Bellini - Aria Si vincemmo from Il Pirata Diabelli title page Vienna 1828 (Polona Mus.III.94.734)",
+			"description_en": "1828 Vienna early-edition engraved title page of Vincenzo Bellini's (1801–1835) Aria Si vincemmo / Ja wir siegten! from Il Pirata (German lyrics by Johann Anton Friedrich Reil), published by Anton Diabelli & Comp. National Library of Poland (Mus.III.94.734), 27.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Vincenzo Bellini",
+				"1820s music"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 32,
+			"stem": "Gaetano Donizetti - Cavatina Juz wkrotce moje zwloki Gebethner and Wolff title page Warsaw ca 1865 (Polona Mus.III.113.591)",
+			"description_en": "Ca. 1865 Warsaw title page of Gaetano Donizetti's (1797–1848) Cavatina Już wkrótce moje zwłoki, published by Gebethner & Wolff. National Library of Poland (Mus.III.113.591), 20.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 33,
+			"stem": "Giacomo Meyerbeer - Robert Djabel Robert le Diable No. 4 Cavatina Isabelli Sennewald title page Warsaw ca 1880 (Polona Mus.III.105.234)",
+			"description_en": "Ca. 1880 Warsaw decorative title page of Giacomo Meyerbeer's (1791–1864) opera Robert Djabeł (Robert le Diable), No. 4 Cavatina Isabelli, published by Gustaw Sennewald. National Library of Poland (Mus.III.105.234), 21.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giacomo Meyerbeer",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
