@@ -1,0 +1,302 @@
+{
+	"batch": 339,
+	"description": "Polona Batch 339 (1663 Cologne Nicolaus Vernulaeus Leuven Orationes, five 35-186 MP maps incl. 186 MP ca 1689 Nicolaes Visscher Prussia 2.75x upgrade, 161 MP 1782 Benedykt Milaszewicz Kroszty/Antokrewnia manuscript cadastral map, 156 MP 1828 London Lavoisne/Gros Poland Prussia & Hungary, 1836 Leonard Chodzko Prussian Poland & 1822 Sidney Hall, 120 MP 1651 Nanteuil Marie Jolly de Gillier, 118 MP 1662 Nanteuil Michel Le Tellier, 66-69 MP 1700 Edelinck Bellievre Scaliger & Rigault, 1653 Falck/Sandrart Dies 40x upgrade & 1649 Hondius/Schultz King John II Casimir, five ca 1860-1887 Rome Fratelli D Alessandri portraits incl. Bronislaw Zaleski Archbishop Wierzchlejski & Cardinal Ledochowski plus Sommer & Behles Kacper Grzywaczewski, 1829 Vienna Henri Herz Rossini Guillaume Tell & Warsaw Donizetti scores)",
+	"creator_death_years": {
+		"Vernulaeus, Nicolaus (1583-1649)": 1649,
+		"Visscher, Nicolaes (1649-1702)": 1702,
+		"Falck, Jeremiasz (ca 1610-1677)": 1677,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Hondius, Wilhelm (post 1597-1652)": 1652,
+		"Edelinck, Gérard (1640-1707). Rytownik": 1707,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Herz, Henri (1803-1888)": 1888
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Nicolaus Vernulaeus - Rhetorum Collegii Porcensis Academiae Lovaniensis Orationes title page Cologne 1663 (Polona SD XVII.1.706)",
+			"description_en": "1663 Cologne title page of Neo-Latin dramatist and University of Leuven rhetoric professor Nicolaus Vernulaeus's (1583–1649) Rhetorum Collegii Porcensis inclytae Academiae Lovaniensis Orationes, including orations by Polish-Lithuanian noble students (Sapieha, Kalinowski, Łahodowski), printed by Jodocus Kalcovius. National Library of Poland (SD XVII.1.706), 4.6 MP scan.",
+			"categories": [
+				"1663 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1663"
+		},
+		{
+			"seq": 4,
+			"stem": "Leonard Chodzko - Carte generale des terres prussiennes de la Pologne before 1772 Paris 1836 36 MP (Polona ZZK 14 752)",
+			"description_en": "1836 Paris engraved historical map of the Prussian lands of Poland prior to the First Partition of 1772 (Carte générale des terres prussiennes de la Pologne avant le premier démembrement de 1772), drawn by Polish historian and cartographer Leonard Chodźko (1800–1871). National Library of Poland (ZZK 14 752), 36.5 MP full-resolution scan.",
+			"categories": [
+				"1836 maps",
+				"Old maps of Prussia",
+				"Old maps of Poland",
+				"Leonard Chodźko",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1836",
+			"author_override": "Leonard Chodźko (1800–1871), Paris 1836"
+		},
+		{
+			"seq": 5,
+			"stem": "Nicolaes Visscher II - Magnae Prussiae ducatus tabula copperplate map Amsterdam ca 1689 186 MP (Polona ZZK 28 301)",
+			"description_en": "Monumental ca. 1689 Dutch copperplate map of Royal and Ducal Prussia (Magnae Prussiae ducatus tabula), published in Amsterdam by Nicolaes Visscher II (1649–1702). National Library of Poland (ZZK 28 301), 186.2 MP full-resolution scan.",
+			"categories": [
+				"1689 maps",
+				"Old maps of Prussia",
+				"Nicolaes Visscher II"
+			],
+			"date_override": "ca. 1689"
+		},
+		{
+			"seq": 6,
+			"stem": "Sidney Hall - Germany and Prussia hand-colored engraved map London Longman 1822 35 MP (Polona ZZK 22 902)",
+			"description_en": "1822 London hand-colored copperplate map of Germany and Prussia (Germany & Prussia), engraved by Sidney Hall (1788–1831) and published by Longman, Hurst, Rees, Orme & Brown. National Library of Poland (ZZK 22 902), 34.6 MP full-resolution scan.",
+			"categories": [
+				"1822 maps",
+				"Old maps of Prussia",
+				"Sidney Hall",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1822",
+			"author_override": "Sidney Hall (1788–1831), published by Longman, Hurst, Rees, Orme & Brown (London, 1822)"
+		},
+		{
+			"seq": 9,
+			"stem": "C. V. Lavoisne and C. Gros - Map of Poland Prussia and Hungary London Barfield 1828 156 MP (Polona ZZK 40 448)",
+			"description_en": "Monumental 1828 London hand-colored engraved historical battle map of Poland, Prussia, and Hungary flanked by printed English geographical-historical tables, by C. V. Lavoisne and C. Gros, engraved by John Walker (1787–1873) and published by John Barfield. National Library of Poland (ZZK 40 448), 156.0 MP full-resolution scan.",
+			"categories": [
+				"1828 maps",
+				"Old maps of Poland",
+				"Old maps of Prussia",
+				"Old maps of Hungary",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1828",
+			"author_override": "C. V. Lavoisne and C. Gros, engraved by John Walker (1787–1873), published by John Barfield (London, 1828)"
+		},
+		{
+			"seq": 10,
+			"stem": "Benedykt Adam Milaszewicz - Manuscript cadastral map of Kroszty and Antokrewnia estates 1782 161 MP (Polona ZZK 1 089)",
+			"description_en": "Monumental 1782 hand-drawn and hand-colored Polish-Lithuanian manuscript cadastral estate survey map of the Kroszty and Antokrewnia folwarks, drawn by surveyor Benedykt Adam Miłaszewicz. National Library of Poland (ZZK 1 089), 161.4 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of Lithuania",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1782",
+			"author_override": "Benedykt Adam Miłaszewicz (1782)"
+		},
+		{
+			"seq": 12,
+			"stem": "Jeremias Falck after Joachim von Sandrart - Dies Allegory of Day copperplate engraving 1653 (Polona G.24004)",
+			"description_en": "1653 Baroque copperplate engraving Dies (Allegory of Day), engraved by Jeremias Falck (ca. 1610–1677) after Joachim von Sandrart (1606–1688). National Library of Poland (G.24004), 23.1 MP scan.",
+			"categories": [
+				"Jeremias Falck",
+				"Joachim von Sandrart",
+				"1653 prints"
+			],
+			"date_override": "1653"
+		},
+		{
+			"seq": 13,
+			"stem": "Robert Nanteuil - Portrait of Chancellor Michel Le Tellier copperplate engraving 1662 118 MP (Polona G.30500 WAF.181)",
+			"description_en": "Monumental 1662 French Baroque copperplate portrait of French statesman and future Chancellor Michel Le Tellier (1603–1685), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30500/WAF.181), 117.8 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"Michel Le Tellier",
+				"1662 prints"
+			],
+			"date_override": "1662"
+		},
+		{
+			"seq": 14,
+			"stem": "Robert Nanteuil - Portrait of Marie Jolly de Gillier copperplate engraving 1651 120 MP (Polona G.30520 WAF.184)",
+			"description_en": "Monumental 1651 French Baroque copperplate portrait of Marie Jolly de Gillier, engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30520/WAF.184), 119.8 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"1651 prints"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 15,
+			"stem": "Willem Hondius after Daniel Schultz - Portrait of King John II Casimir of Poland engraving 1649 (Polona G.220 Sz.6)",
+			"description_en": "1649 Baroque engraved royal portrait of Polish-Lithuanian King John II Casimir Vasa (1609–1672), engraved by Willem Hondius (after 1597–1652) after court painter Daniel Schultz (ca. 1615–1683). National Library of Poland (G.220/Sz.6), 13.1 MP scan.",
+			"categories": [
+				"Willem Hondius",
+				"John II Casimir of Poland",
+				"1649 prints"
+			],
+			"date_override": "1649"
+		},
+		{
+			"seq": 16,
+			"stem": "Gerard Edelinck - Portrait of Chancellor Pomponne de Bellievre engraving 1700 67 MP (Polona G.21828 II)",
+			"description_en": "1700 Baroque engraved portrait of French Chancellor Pomponne de Bellièvre (1529–1607) by Gérard Edelinck (1640–1707), from Charles Perrault's Les Hommes illustres. National Library of Poland (G.21828/II), 66.7 MP full-resolution scan.",
+			"categories": [
+				"Gérard Edelinck",
+				"Pomponne de Bellièvre",
+				"1700 prints"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 17,
+			"stem": "Gerard Edelinck - Portrait of scholar Joseph Justus Scaliger copperplate engraving 1700 69 MP (Polona G.28178 II)",
+			"description_en": "1700 Baroque engraved portrait of Renaissance philologist and chronologist Joseph Justus Scaliger (1540–1609) by Gérard Edelinck (1640–1707), from Charles Perrault's Les Hommes illustres. National Library of Poland (G.28178/II), 69.2 MP full-resolution scan.",
+			"categories": [
+				"Gérard Edelinck",
+				"Joseph Justus Scaliger",
+				"1700 prints"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 18,
+			"stem": "Gerard Edelinck after Sylvain Bonnet - Portrait of philologist Nicolas Rigault engraving 1700 66 MP (Polona G.28039 II)",
+			"description_en": "1700 Baroque engraved portrait of French classical scholar and royal librarian Nicolas Rigault (1577–1654), engraved by Gérard Edelinck (1640–1707) after Sylvain Bonnet (1650–1705). National Library of Poland (G.28039/II), 65.6 MP full-resolution scan.",
+			"categories": [
+				"Gérard Edelinck",
+				"Nicolas Rigault",
+				"1700 prints"
+			],
+			"date_override": "1700"
+		},
+		{
+			"seq": 20,
+			"stem": "Fratelli D Alessandri - Portrait of Bronislaw Zaleski carte-de-visite photograph Rome 1860-1869 (Polona F.2372)",
+			"description_en": "1860–1869 Rome studio carte-de-visite albumen portrait of Polish graphic artist, writer, and historian Bronisław Zaleski (1819–1880), photographed by Fratelli D'Alessandri (Antonio 1818–1893 and Paolo Francesco 1824–1889). National Library of Poland (F.2372), 4.6 MP scan.",
+			"categories": [
+				"Fratelli D'Alessandri",
+				"Bronisław Zaleski",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1860-1869",
+			"author_override": "Fratelli D'Alessandri (Antonio D'Alessandri 1818–1893 and Paolo Francesco D'Alessandri 1824–1889), Rome"
+		},
+		{
+			"seq": 21,
+			"stem": "Fratelli D Alessandri - Portrait of Archbishop Franciszek Ksawery Wierzchlejski photograph Rome ca 1870 (Polona F.2359)",
+			"description_en": "Ca. 1870 Rome studio albumen portrait of Latin-Rite Archbishop of Lviv Franciszek Ksawery Wierzchlejski (1803–1884), photographed during Vatican I by Fratelli D'Alessandri (Antonio 1818–1893 and Paolo Francesco 1824–1889). National Library of Poland (F.2359), 4.2 MP scan.",
+			"categories": [
+				"Fratelli D'Alessandri",
+				"1870s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1870",
+			"author_override": "Fratelli D'Alessandri (Antonio D'Alessandri 1818–1893 and Paolo Francesco D'Alessandri 1824–1889), Rome"
+		},
+		{
+			"seq": 22,
+			"stem": "Sommer and Behles - Portrait of Kacper Grzywaczewski carte-de-visite photograph Rome ca 1865 (Polona F.6834)",
+			"description_en": "Ca. 1865 Rome studio carte-de-visite albumen portrait of Kacper Grzywaczewski, photographed by Sommer & Behles (Giorgio Sommer 1834–1914 and Edmondo Behles 1841–1921). National Library of Poland (F.6834), 4.7 MP scan.",
+			"categories": [
+				"Giorgio Sommer",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1865",
+			"author_override": "Sommer & Behles (Giorgio Sommer 1834–1914 and Edmondo Behles 1841–1921), Rome"
+		},
+		{
+			"seq": 23,
+			"stem": "Fratelli D Alessandri - Portrait of Cardinal Mieczyslaw Ledochowski photograph Rome ca 1870 (Polona F.13946)",
+			"description_en": "Ca. 1870 Rome studio albumen portrait of Primate of Poland Archbishop (later Cardinal) Mieczysław Halka Ledóchowski (1822–1902), photographed by Fratelli D'Alessandri (Antonio 1818–1893 and Paolo Francesco 1824–1889). National Library of Poland (F.13946), 1.0 MP scan.",
+			"categories": [
+				"Fratelli D'Alessandri",
+				"Mieczysław Ledóchowski",
+				"1870s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1870",
+			"author_override": "Fratelli D'Alessandri (Antonio D'Alessandri 1818–1893 and Paolo Francesco D'Alessandri 1824–1889), Rome"
+		},
+		{
+			"seq": 24,
+			"stem": "Fratelli D Alessandri - Portrait of Rev. Karol Lanz photograph Rome pre-1874 (Polona F.33962 W)",
+			"description_en": "Pre-1874 Rome studio albumen portrait of Catholic priest Karol Lanz, photographed by Fratelli D'Alessandri (Antonio 1818–1893 and Paolo Francesco 1824–1889). National Library of Poland (F.33962/W), 16.1 MP scan.",
+			"categories": [
+				"Fratelli D'Alessandri",
+				"1870s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1874",
+			"author_override": "Fratelli D'Alessandri (Antonio D'Alessandri 1818–1893 and Paolo Francesco D'Alessandri 1824–1889), Rome"
+		},
+		{
+			"seq": 25,
+			"stem": "Fratelli D Alessandri - Portrait of Ludwik Wolanski carte-de-visite photograph Rome pre-1887 (Polona F.2367)",
+			"description_en": "Pre-1887 Rome studio carte-de-visite albumen portrait of Ludwik Wolański, photographed by Fratelli D'Alessandri (Antonio 1818–1893 and Paolo Francesco 1824–1889). National Library of Poland (F.2367), 4.3 MP scan.",
+			"categories": [
+				"Fratelli D'Alessandri",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1887",
+			"author_override": "Fratelli D'Alessandri (Antonio D'Alessandri 1818–1893 and Paolo Francesco D'Alessandri 1824–1889), Rome"
+		},
+		{
+			"seq": 31,
+			"stem": "Gaetano Donizetti arranged by Wilhelm Troschel - Lucrezia Borgia Na smutnych polach Rimini Sennewald title page Warsaw ca 1880 (Polona Mus.III.98.423)",
+			"description_en": "Ca. 1880 Warsaw decorative title page of Gaetano Donizetti's (1797–1848) Lucrezia Borgia (Na smutnych polach Rimini), arranged by Wilhelm Troschel (1823–1887) and published by G. Sennewald. National Library of Poland (Mus.III.98.423), 13.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Gaetano Donizetti - Opera Lucrezia Borgia No. 1 Cavatine Jak on spi blogo Klukowski score Warsaw ca 1840 (Polona Mus.II.17.875 Cim.)",
+			"description_en": "Ca. 1840 Warsaw engraved score title page of No. 1 Cavatine (Jak on śpi błogo) from Gaetano Donizetti's (1797–1848) opera Lucrezia Borgia, published by Ignacy Klukowski. National Library of Poland (Mus.II.17.875 Cim.), 24.0 MP scan.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"1840s music"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 33,
+			"stem": "Gaetano Donizetti - Maria di Rohan No. 1 Cavatina Sennewald title page Warsaw ca 1850 (Polona Mus.III.112.555 Cim.)",
+			"description_en": "Ca. 1850 Warsaw title page of No. 1 Cavatina from Gaetano Donizetti's (1797–1848) Maria di Rohan, published by G. Sennewald. National Library of Poland (Mus.III.112.555 Cim.), 23.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 34,
+			"stem": "Gaetano Donizetti - Cavatina Wiec jestem twoja Gebethner and Wolff title page Warsaw ca 1860 (Polona Mus.III.154.022)",
+			"description_en": "Ca. 1860 Warsaw title page of Gaetano Donizetti's (1797–1848) Cavatina Więc jestem twoją, published by Gebethner & Wolff. National Library of Poland (Mus.III.154.022), 29.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gaetano Donizetti",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Henri Herz - Grandes Variations concertantes sur Guillaume Tell de Rossini Mechetti title page Vienna 1829 (Polona Mus.III.108.033)",
+			"description_en": "1829 Vienna engraved title page of pianist-composer Henri Herz's (1803–1888) Grandes Variations concertantes on Gioachino Rossini's Guillaume Tell, published by Pietro Mechetti. National Library of Poland (Mus.III.108.033), 22.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Henri Herz",
+				"Gioachino Rossini",
+				"1820s music"
+			],
+			"date_override": "1829"
+		}
+	]
+}
