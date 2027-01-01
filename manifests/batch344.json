@@ -1,0 +1,284 @@
+{
+	"batch": 344,
+	"description": "Polona Batch 344 (1492 Deventer Hesiod Opera et dies incunabulum & 1586 Wittenberg Johann Major elegy on Elector August of Saxony, five 23-168 MP maps incl. 168 MP 1702 Antonosz Mozejki/Kupry manuscript cadastral map, 164 MP 1635 Martin Helwig / Blaeu Silesia Ducatus 1.76x upgrade, 154 MP 1816 Soriof Silesia title sheet, 1832 Warsaw Dal Trozzo atlas title & ca 1737 Venice Albrizzi Piano della citta di Danzica, 165 MP 1857 Piwarski/Bacciarelli King Stefan Batory, 121 MP 1660 Nanteuil Duc de Longueville, 105 MP Nanteuil Archbishop Montpezat de Carbon, 75 MP 1831 Piwarski Queen Jadwiga, Piwarski portraits of Szymon Czechowicz & Wincenty Lesseur, three 1860s Paris photographs by Bayard & Bertall and Mayer & Pierson, 1818-1880 Rossini & Meyerbeer Warsaw/Vienna/Milan scores)",
+	"creator_death_years": {
+		"Major, Johann (1533-1600) Autor": 1600,
+		"Hesiodus (około 700 p.n.e.)": -700,
+		"Helwig, Martin (1516-1574)": 1574,
+		"Piwarski, Jan Feliks (1794-1859)": 1859,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Rossini, Gioacchino (1792-1868)": 1868,
+		"Meyerbeer, Giacomo (1791-1864)": 1864
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johann Major - Epigrammata deplorantia obitum Augusti Electoris Saxoniae title page Wittenberg 1586 (Polona SD S.2.779 adl.)",
+			"description_en": "1586 Wittenberg Renaissance woodcut-bordered title page of humanist poet Johann Major's (1533–1600) Epigrammata deplorantia obitum Augusti Electoris Saxoniae, printed by the heirs of Johann Krafft. National Library of Poland (SD S.2.779 adl.), 8.3 MP scan.",
+			"categories": [
+				"1586 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1586"
+		},
+		{
+			"seq": 2,
+			"stem": "Hesiod - Opera et dies Georgica incunabulum title page Deventer Jacob van Breda 1492 (Polona BJ St. Dr. Inc. 184)",
+			"description_en": "1492 Deventer incunabulum title page (Liber georgicorum) of Hesiod's Works and Days in the Latin verse translation of Niccolò della Valle (ca. 1451–1473), printed by Jacob van Breda. Jagiellonian Library (BJ St. Dr. Inc. 184), 21.0 MP scan.",
+			"categories": [
+				"1492 books",
+				"Latin-language books",
+				"Hesiod",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1492"
+		},
+		{
+			"seq": 3,
+			"stem": "Martin Helwig and Willem and Joan Blaeu - Silesia Ducatus hand-colored copperplate map Amsterdam 1635 164 MP (Polona ZZK 8 208)",
+			"description_en": "Monumental 1635 Amsterdam hand-colored copperplate map of the Duchy of Silesia (Silesia Ducatus), derived from Martin Helwig's (1516–1574) foundational 1561 survey and published by Willem Janszoon Blaeu (1571–1638) and Joan Blaeu (1596–1673). National Library of Poland (ZZK 8 208), 164.2 MP full-resolution scan.",
+			"categories": [
+				"1635 maps",
+				"Old maps of Silesia",
+				"Willem Blaeu"
+			],
+			"date_override": "1635"
+		},
+		{
+			"seq": 4,
+			"stem": "P. von Soriof and Ludwig Maisch - Militaerische Ubersichts Karte von dem Herzogthum Schlesien title sheet Vienna 1816 154 MP (Polona ZZK 44 584)",
+			"description_en": "1816 Vienna engraved title-and-key sheet of P. von Soriof's Militaerische Übersichts Karte von dem Herzogthum Schlesien, engraved by Sigmund Drechsler and published by Ludwig Maisch (1776–1816). National Library of Poland (ZZK 44 584), 154.3 MP full-resolution scan.",
+			"categories": [
+				"1816 maps",
+				"Old maps of Silesia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1816",
+			"author_override": "P. von Soriof, engraved by Sigmund Drechsler, published by Ludwig Maisch (1776–1816), Vienna 1816"
+		},
+		{
+			"seq": 6,
+			"stem": "A. Dal Trozzo and Dominik Biasoni - Powszechny doreczny atlas naynowszey jeografii title page Warsaw 1832 (Polona ZZK 0.1 376)",
+			"description_en": "1832 Warsaw engraved title page of the 28-map Polish geographical atlas Powszechny doręczny atlas naynowszey jeografii, published by A. Dal Trozzo and printed in Kraków by Dominik Biasoni. National Library of Poland (ZZK 0.1 376), 45.6 MP scan.",
+			"categories": [
+				"1832 books",
+				"Atlases",
+				"Polish-language books",
+				"Title pages"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1832",
+			"author_override": "Published by A. Dal Trozzo (Warsaw), printed by Dominik Biasoni (Kraków), 1832"
+		},
+		{
+			"seq": 9,
+			"stem": "Giambattista Albrizzi - Piano della citta di Danzica engraved city plan of Gdansk Venice ca 1737 (Polona ZZK 7 063)",
+			"description_en": "Ca. 1737 Venetian copperplate fortification plan of Gdańsk (Piano della città di Danzica), published by Giovanni Battista Albrizzi (1698–1777). National Library of Poland (ZZK 7 063), 23.2 MP scan.",
+			"categories": [
+				"1737 maps",
+				"Old maps of Gdańsk",
+				"Italian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1737",
+			"author_override": "Published by Giovanni Battista Albrizzi (1698–1777), Venice ca. 1737"
+		},
+		{
+			"seq": 10,
+			"stem": "Manuscript cadastral map of Mozejki and Kupry villages Antonosz estate 1702 168 MP (Polona ZZK 1 507)",
+			"description_en": "Monumental 1702 hand-drawn and hand-colored Polish-Lithuanian manuscript cadastral survey map of Możejki and Kupry villages belonging to the Antonosz estate (Mappa dwu wsi Możeyków y Kuprów do Maiętności Antonosza przysłuchuiących). National Library of Poland (ZZK 1 507), 167.9 MP full-resolution scan.",
+			"categories": [
+				"1702 maps",
+				"Old maps of Lithuania",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1702",
+			"author_override": "Anonymous Polish-Lithuanian estate surveyor (1702)"
+		},
+		{
+			"seq": 11,
+			"stem": "Jan Feliks Piwarski after Marcello Bacciarelli - Portrait of King Stefan Batory lithograph Warsaw 1857 165 MP (Polona G.64292 III)",
+			"description_en": "Monumental 1857 Warsaw lithographed royal portrait of Polish-Lithuanian King Stefan Batory (Stephen Báthory, 1533–1586), drawn by Jan Feliks Piwarski (1794–1859) after Marcello Bacciarelli (1731–1818), printed by Maksymilian Fajans (1827–1890) and published by Rudolf Friedlein. National Library of Poland (G.64292/III), 165.3 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Stefan Batory",
+				"1857 prints"
+			],
+			"date_override": "1857"
+		},
+		{
+			"seq": 13,
+			"stem": "Jan Feliks Piwarski after Marcello Bacciarelli - Portrait of Queen Jadwiga of Poland lithograph Warsaw 1830-1831 75 MP (Polona G.202 Sz.)",
+			"description_en": "1830–1831 Warsaw lithograph portrait of Queen Jadwiga of Poland (1373/1374–1399), drawn by Jan Feliks Piwarski (1794–1859) after Marcello Bacciarelli (1731–1818) at the School Lithographic Institute. National Library of Poland (G.202/Sz.), 74.9 MP full-resolution scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Jadwiga of Poland",
+				"1831 prints"
+			],
+			"date_override": "1830-1831"
+		},
+		{
+			"seq": 14,
+			"stem": "Jan Feliks Piwarski - Portrait of miniature painter Wincenty Lesseur zincograph Warsaw 1850 (Polona G.61378)",
+			"description_en": "1850 Warsaw zincograph portrait of Polish miniature painter Wincenty de Lesseur (1745–1813), drawn by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Zincography. National Library of Poland (G.61378), 5.6 MP scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Wincenty de Lesseur",
+				"1850 prints"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 15,
+			"stem": "Jan Feliks Piwarski - Portrait of Baroque painter Szymon Czechowicz zincograph Warsaw 1850 (Polona G.6669 I)",
+			"description_en": "1850 Warsaw zincograph portrait after the self-portrait of Polish Baroque painter Szymon Czechowicz (1689–1775), drawn by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Zincography. National Library of Poland (G.6669/I), 23.1 MP scan.",
+			"categories": [
+				"Jan Feliks Piwarski",
+				"Szymon Czechowicz",
+				"1850 prints"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 17,
+			"stem": "Robert Nanteuil - Portrait of Archbishop Jean de Montpezat de Carbon engraving 1674-1678 105 MP (Polona G.30427 WAF.172)",
+			"description_en": "Monumental 1674–1678 French Baroque copperplate portrait of Archbishop of Sens Jean de Montpezat de Carbon (1605–1685), engraved by Robert Nanteuil (1623–1678). National Library of Poland (G.30427/WAF.172), 105.3 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"1670s prints"
+			],
+			"date_override": "1674-1678"
+		},
+		{
+			"seq": 18,
+			"stem": "Robert Nanteuil after Louis Elle - Portrait of Jean-Louis-Charles d Orleans Duc de Longueville engraving 1660 121 MP (Polona G.30435 WAF.174)",
+			"description_en": "Monumental 1660 French Baroque copperplate portrait of Jean-Louis-Charles d'Orléans, Duc de Longueville (1646–1694), engraved by Robert Nanteuil (1623–1678) after Louis Elle (1612–1689). National Library of Poland (G.30435/WAF.174), 121.1 MP full-resolution scan.",
+			"categories": [
+				"Robert Nanteuil",
+				"1660 prints"
+			],
+			"date_override": "1660"
+		},
+		{
+			"seq": 19,
+			"stem": "Bayard and Bertall - Portrait of Marie de Chastellux-Duras carte-de-visite photograph Paris pre-1866 (Polona F.3042 W)",
+			"description_en": "Pre-1866 Paris studio carte-de-visite albumen portrait of Marie de Chastellux-Duras, photographed by Bayard & Bertall (Hippolyte Bayard 1801–1887 and Charles Albert d'Arnoux \"Bertall\" 1820–1882). National Library of Poland (F.3042/W), 10.7 MP scan.",
+			"categories": [
+				"Hippolyte Bayard",
+				"Bertall",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1866",
+			"author_override": "Bayard & Bertall (Hippolyte Bayard 1801–1887 and Bertall 1820–1882), Paris"
+		},
+		{
+			"seq": 20,
+			"stem": "Bayard and Bertall - Portrait of a woman in Polish folk costume photograph Paris 1860-1869 (Polona F.2835)",
+			"description_en": "1860–1869 Paris studio carte-de-visite albumen portrait of an unidentified woman wearing traditional Polish folk costume, photographed by Bayard & Bertall (Hippolyte Bayard 1801–1887 and Bertall 1820–1882). National Library of Poland (F.2835), 4.0 MP scan.",
+			"categories": [
+				"Hippolyte Bayard",
+				"Bertall",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1860-1869",
+			"author_override": "Bayard & Bertall (Hippolyte Bayard 1801–1887 and Bertall 1820–1882), Paris"
+		},
+		{
+			"seq": 21,
+			"stem": "Mayer and Pierson - Portrait of Celina Romer studio photograph Paris ca 1860 (Polona F.98477 AFF.III-123)",
+			"description_en": "Ca. 1860 Paris studio albumen portrait of Celina Römer, photographed by Mayer & Pierson (Léopold-Ernest Mayer 1822–1895 and Pierre-Louis Pierson 1822–1913). National Library of Poland (F.98477/AFF.III-123), 18.9 MP scan.",
+			"categories": [
+				"Mayer et Pierson",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1860",
+			"author_override": "Mayer & Pierson (Léopold-Ernest Mayer 1822–1895 and Pierre-Louis Pierson 1822–1913), Paris"
+		},
+		{
+			"seq": 26,
+			"stem": "Gioachino Rossini - Ouverture de Il turco in Italia Turek we Wloszech Brzezina title page Warsaw 1824 (Polona BJ Muz. 6933 II)",
+			"description_en": "1824 Warsaw engraved title page of the piano-forte overture to Gioachino Rossini's (1792–1868) opera Il turco in Italia (Turek we Włoszech), published by A. Brzezina i Kompania. Jagiellonian Library (BJ Muz. 6933 II), 12.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gioachino Rossini",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 27,
+			"stem": "Gioachino Rossini arranged by Franz Schoberlechner - Ouverture de Semiramide Artaria title page Vienna 1823 (Polona Mus.II.20.715 Cim.)",
+			"description_en": "1823 Vienna engraved title page of the piano-forte overture to Gioachino Rossini's (1792–1868) opera Semiramide, arranged by Franz Schoberlechner (1797–1843) and published by Artaria & Comp. National Library of Poland (Mus.II.20.715 Cim.), 22.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gioachino Rossini",
+				"1820s music"
+			],
+			"date_override": "1823"
+		},
+		{
+			"seq": 28,
+			"stem": "Gioachino Rossini arranged by Anton Diabelli - Cavatina from Otello Diabelli score Vienna ca 1818 (Polona Mus.II.23.663 Cim.)",
+			"description_en": "Ca. 1818 Vienna engraved opening score page of the Cavatina Ah sì per voi già sente from Gioachino Rossini's (1792–1868) opera Otello, arranged and published by Anton Diabelli (1781–1858). National Library of Poland (Mus.II.23.663 Cim.), 24.2 MP scan.",
+			"categories": [
+				"Gioachino Rossini",
+				"Sheet music",
+				"1810s music"
+			],
+			"date_override": "ca. 1818"
+		},
+		{
+			"seq": 29,
+			"stem": "Gioachino Rossini - Ouverture de Elisabetta Klukowski title page Warsaw 1825 (Polona Mus.III.127.980 Cim.)",
+			"description_en": "1825 Warsaw engraved title page of the piano-forte overture to Gioachino Rossini's (1792–1868) opera Elisabetta, regina d'Inghilterra, published by Franciszek Klukowski. National Library of Poland (Mus.III.127.980 Cim.), 27.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Gioachino Rossini",
+				"1820s music"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 30,
+			"stem": "Giacomo Meyerbeer - Hugonoci Les Huguenots No. 5 Sennewald illustrated title page Warsaw ca 1850 (Polona Mus.III.110.104 5 Cim.)",
+			"description_en": "Ca. 1850 Warsaw decorative Gothic-frame title page of Giacomo Meyerbeer's (1791–1864) opera Hugonoci (Les Huguenots, No. 5 excerpt from Act III duet), published by Gustaw Sennewald. National Library of Poland (Mus.III.110.104/5 Cim.), 21.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giacomo Meyerbeer",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 31,
+			"stem": "Giacomo Meyerbeer - Robert Djabel Robert le Diable No. 2 Sicilianne Sennewald title page Warsaw ca 1860 (Polona Mus.III.150.936)",
+			"description_en": "Ca. 1860 Warsaw ornamental title page of Giacomo Meyerbeer's (1791–1864) opera Robert Djabeł (Robert le Diable, No. 2 Sicilianne), published by Gustaw Sennewald (lithography by J. V. Fleck). National Library of Poland (Mus.III.150.936), 20.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giacomo Meyerbeer",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 32,
+			"stem": "Giacomo Meyerbeer - Gli Ugonotti Ricordi vocal score cover Milan ca 1880 (Polona Mus.II.21.863)",
+			"description_en": "Ca. 1880 Milan Edizioni Economiche vocal score title cover of Giacomo Meyerbeer's (1791–1864) grand opera Gli Ugonotti (Les Huguenots), published by R. Stabilimento Ricordi. National Library of Poland (Mus.II.21.863), 15.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Giacomo Meyerbeer",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
