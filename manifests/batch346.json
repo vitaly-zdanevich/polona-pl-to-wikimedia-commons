@@ -1,0 +1,272 @@
+{
+  "batch": 346,
+  "description": "Polona Batch 346 (1495-1498 Venice Aldus Manutius Aristotle Opera Graece Vol. V editio princeps, 1500 Leipzig Jan Haller & 1517 Strasbourg Johann Knobloch Jan z Glogowa logic editions, five 62-188 MP maps incl. 188 MP 1804 & 176 MP 1802 Daniel Friedrich Sotzmann Prussia maps, 167 MP 1789 Endersch/Schraembl Warmia 1.64x upgrade, 141 MP ca 1848 Seweryn Oleszczynski Warsaw-Vienna railway map & 1808 Wilkinson Prussia, 103 MP 1834 Jan Feliks Piwarski Krakow Botanical Garden, 66 MP Piwarski Senator Wyczechowski, 50 MP 1828 Piwarski Bishop Burzynski, Piwarski portraits of Franciszek Smuglewicz & Fr. Leczycki, 51 MP ca 1713 Bernhard Vogel mezzotint Georg Andreas Imhoff, Merian Emperor Ferdinand II & Ludwig Heinrich von Nassau-Dillenburg, 1841 Vienna Czerny & Herz Lucia di Lammermoor / Charles Gounod scores)",
+  "creator_death_years": {
+    "Jan z Głogowa (1445-1507) Autor": 1507,
+    "Jan XXI (papież ; ok. 1220-1277) ; Jan z Głogowa (1445-1507)": 1507,
+    "Arystoteles (384-322 p.n.e.) Autor": -322,
+    "Sotzmann, Daniel Friedrich (1754-1840) Autor": 1840,
+    "Endersch, Johann Friedrich (1705-1769). Autor": 1769,
+    "Sotzmann, Daniel Friedrich (1754-1840). Autor": 1840,
+    "Piwarski, Jan Feliks (1794-1859)": 1859,
+    "Vogel, Bernhard (1683-1737). Ryt": 1737,
+    "Merian, Matthäus (1593-1650). Rytownik": 1650,
+    "Gounod, Charles (1818-1893)": 1893,
+    "Czerny, Carl (1791-1857). Kompozytor": 1857
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Jan z Glogowa - Exercitium super omnes tractatus Parvorum logicalium title page Strasbourg Johann Knobloch 1517 (Polona SD XVI.Qu.1986)",
+      "description_en": "1517 Strasbourg Renaissance title page of Polish philosopher and astronomer Jan z Głogowa's (John of Głogów, 1445–1507) Exercitium super omnes tractatus parvorum logicalium Petri Hispani, printed by Johann Knobloch on 20 March 1517. National Library of Poland (SD XVI.Qu.1986), 8.6 MP scan.",
+      "categories": [
+        "1517 books",
+        "Latin-language books",
+        "Jan of Głogów",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1517-03-20"
+    },
+    {
+      "seq": 2,
+      "stem": "Pope John XXI and Jan z Glogowa - Exercitium super Parva logicalia incunabulum red-and-black title page Leipzig Jan Haller 1500 (Polona BJ St. Dr. Inc. 2596)",
+      "description_en": "1500 Leipzig red-and-black printed incunabulum title page of Jan z Głogowa's (1445–1507) Exercitium super omnes tractatus Parvorum logicalium Petri Hispani (with text of Pope John XXI's Summulae logicales), published by Kraków bookseller Jan Haller. Jagiellonian Library (BJ St. Dr. Inc. 2596), 23.0 MP scan.",
+      "categories": [
+        "1500 books",
+        "Latin-language books",
+        "Jan of Głogów",
+        "Ioannes XXI",
+        "Title pages",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1500"
+    },
+    {
+      "seq": 4,
+      "stem": "Aristotle - Opera Graece Vol. V Aldus Manutius Aldine editio princeps title page Venice 1495-1498 (Polona SD Inc.F.1063 V)",
+      "description_en": "1495–1498 Venetian Greek incunabulum title page of Volume V of the monumental Aldine editio princeps of Aristotle's complete works in Greek (Opera, Graece), printed by Renaissance humanist publisher Aldus Manutius (ca. 1450–1515). National Library of Poland (SD Inc.F.1063 V), 16.3 MP scan.",
+      "categories": [
+        "1498 books",
+        "Aldus Manutius",
+        "Aristotle",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1495-1498"
+    },
+    {
+      "seq": 5,
+      "stem": "Daniel Friedrich Sotzmann - Charte vom Konigreiche Preussen Ost-West-Sud und Neu Ost-Preussen Weimar 1804 188 MP (Polona ZZK 55 048 A)",
+      "description_en": "Monumental 1804 Weimar hand-colored copperplate map of East, West, South, and New East Prussia after the Third Partition (Charte vom Königreiche Preussen oder Ost-, West-, Süd- und Neu Ost-Preussen), compiled by royal Prussian cartographer Daniel Friedrich Sotzmann (1754–1840) and published by the Geographisches Institut Weimar. National Library of Poland (ZZK 55 048 A), 188.1 MP full-resolution scan.",
+      "categories": [
+        "1804 maps",
+        "Old maps of Prussia",
+        "Daniel Friedrich Sotzmann",
+        "German-language maps"
+      ],
+      "date_override": "1804"
+    },
+    {
+      "seq": 6,
+      "stem": "Johann Friedrich Endersch and Franz Anton Schraembl - Karte von Ermeland Warmia West Prussia Vienna 1789 167 MP (Polona ZZK 1 193)",
+      "description_en": "Monumental 1789 Viennese hand-colored copperplate map of Warmia / Ermland (Karte von Ermeland oder zweites Blat von Westpreussen), compiled by Elbląg cartographer Johann Friedrich Endersch (1705–1769), edited by Franz Anton Schraembl (1751–1803), engraved by Anton Amon, and published by Philipp Joseph Schalbacher. National Library of Poland (ZZK 1 193), 166.6 MP full-resolution scan.",
+      "categories": [
+        "1789 maps",
+        "Old maps of West Prussia",
+        "German-language maps"
+      ],
+      "date_override": "1789"
+    },
+    {
+      "seq": 8,
+      "stem": "Daniel Friedrich Sotzmann - General-Karte von den Konigl. Preussischen Staaten engraved eagle title sheet Berlin 1802 176 MP (Polona ZZK 5 556)",
+      "description_en": "Monumental 1802 Berlin engraved architectural title sheet crowned by the Prussian eagle for Daniel Friedrich Sotzmann's (1754–1840) General-Karte von den sämmtlichen Königl. Preussischen Staaten (postal map), published by Königl. Preuss. Academ. Kunst- und Buchhandlung. National Library of Poland (ZZK 5 556–5 567), 176.1 MP full-resolution scan.",
+      "categories": [
+        "1802 maps",
+        "Daniel Friedrich Sotzmann",
+        "Title pages",
+        "German-language maps"
+      ],
+      "date_override": "1802"
+    },
+    {
+      "seq": 9,
+      "stem": "Seweryn Oleszczynski - Plan kierunku drogi zelaznej warszawsko-wiedenskiej Warsaw-Vienna Railway map ca 1848 141 MP (Polona ZZK 4 373)",
+      "description_en": "Monumental ca. 1848 Polish engraved route map of the newly completed Warsaw–Vienna Railway (Plan kierunku drogi żelaznej warszawsko-wiedeńskiej), engraved by Seweryn Oleszczyński (1801–1876). National Library of Poland (ZZK 4 373), 141.0 MP full-resolution scan.",
+      "categories": [
+        "1848 maps",
+        "Old maps of Poland",
+        "Polish-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1848",
+      "author_override": "Engraved by Seweryn Oleszczyński (1801–1876), ca. 1848"
+    },
+    {
+      "seq": 12,
+      "stem": "Robert Wilkinson and Ebenezer Bourne - Prussia hand-colored copperplate map London 1808 62 MP (Polona ZZK 34 105)",
+      "description_en": "1808 London hand-colored copperplate map of the Kingdom of Prussia (Prussia), engraved by Ebenezer Bourne (fl. 1797–1823) and published by Robert Wilkinson (d. ca. 1825). National Library of Poland (ZZK 34 105), 62.4 MP full-resolution scan.",
+      "categories": [
+        "1808 maps",
+        "Old maps of Prussia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1808",
+      "author_override": "Engraved by Ebenezer Bourne (fl. 1797–1823), published by Robert Wilkinson (d. ca. 1825), London 1808"
+    },
+    {
+      "seq": 13,
+      "stem": "Jan Feliks Piwarski after Franciszek Smuglewicz - Portrait of painter Franciszek Smuglewicz zincograph Warsaw 1851 (Polona G.10482 III)",
+      "description_en": "1851 Warsaw zincograph portrait of Neoclassical painter Franciszek Smuglewicz (1745–1807), drawn by Jan Feliks Piwarski (1794–1859) at the Bank of Poland Zincography. National Library of Poland (G.10482/III), 23.4 MP scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "Franciszek Smuglewicz",
+        "1851 prints"
+      ],
+      "date_override": "1851"
+    },
+    {
+      "seq": 14,
+      "stem": "Jan Feliks Piwarski - View of the Botanical Garden in Krakow Widok ogrodu botanicznego w Krakowie print 1834 103 MP (Polona G.34033 WAF.664)",
+      "description_en": "Monumental 1834 view of the Jagiellonian University Botanical Garden and Śniadecki Observatory in Kraków (Widok ogrodu botanicznego w Krakowie), by Jan Feliks Piwarski (1794–1859). National Library of Poland (G.34033/WAF.664), 103.4 MP full-resolution scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "Botanical garden in Kraków",
+        "1834 prints"
+      ],
+      "date_override": "1834"
+    },
+    {
+      "seq": 15,
+      "stem": "Jan Feliks Piwarski after Jozef Sonntag - Portrait of Fr. Franciszek Leczycki zincograph Warsaw 1850 (Polona G.50404)",
+      "description_en": "1850 Warsaw zincograph portrait of Bernardine friar and painter Fr. Franciszek Łęczycki, drawn by Jan Feliks Piwarski (1794–1859) after Józef Sonntag (1784–1834) at the Bank of Poland Zincography. National Library of Poland (G.50404), 6.6 MP scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "1850 prints"
+      ],
+      "date_override": "1850"
+    },
+    {
+      "seq": 16,
+      "stem": "Jan Feliks Piwarski after Franciszek Pfanhauser - Portrait of Senator Onufry Wyczechowski zincograph Warsaw pre-1860 66 MP (Polona G.10685 III)",
+      "description_en": "Pre-1860 Warsaw zincograph portrait of Congress Poland Privy Councillor and Senator Onufry Wyczechowski (1774–1842), drawn by Jan Feliks Piwarski (1794–1859) after Franciszek Pfanhauser (1796–1865) at the Bank of Poland Zincography. National Library of Poland (G.10685/III), 66.4 MP full-resolution scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "1850s prints"
+      ],
+      "date_override": "pre-1860"
+    },
+    {
+      "seq": 17,
+      "stem": "Bernhard Vogel after Johann Leonhard Hirschmann - Mezzotint portrait of Nuremberg patrician Georg Andreas Imhoff Augsburg ca 1713 51 MP (Polona BJ Graf. I. 23480)",
+      "description_en": "Ca. 1713 Augsburg Baroque mezzotint portrait of Nuremberg senator and patrician Georg Andreas Imhoff von Ziegelstein (1640–1713), engraved by Bernhard Vogel (1683–1737) after Johann Leonhard Hirschmann (1672–1750). Jagiellonian Library (BJ Graf. I. 23480), 51.3 MP full-resolution scan.",
+      "categories": [
+        "1713 prints",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "ca. 1713"
+    },
+    {
+      "seq": 18,
+      "stem": "Jan Feliks Piwarski - Portrait of Bishop Adam Prosper Burzynski of Sandomierz lithograph Warsaw 1828 50 MP (Polona G.9684 III)",
+      "description_en": "1828 Warsaw lithograph portrait of Bishop of Sandomierz and Congress Poland Senator Adam Prosper Burzyński (1755–1830), drawn by Jan Feliks Piwarski (1794–1859). National Library of Poland (G.9684/III), 50.2 MP full-resolution scan.",
+      "categories": [
+        "Jan Feliks Piwarski",
+        "Adam Prosper Burzyński",
+        "1828 prints"
+      ],
+      "date_override": "1828"
+    },
+    {
+      "seq": 19,
+      "stem": "Matthaus Merian - Portrait of Count Louis Henry of Nassau-Dillenburg engraving 1635-1650 (Polona G.13371 I)",
+      "description_en": "1635–1650 copperplate portrait of Louis Henry, Prince of Nassau-Dillenburg (1594–1662), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13371/I), 16.9 MP scan.",
+      "categories": [
+        "Matthäus Merian",
+        "Louis Henry, Prince of Nassau-Dillenburg",
+        "1640s prints"
+      ],
+      "date_override": "1635-1650"
+    },
+    {
+      "seq": 20,
+      "stem": "Matthaus Merian - Portrait of Holy Roman Emperor Ferdinand II engraving pre-1650 (Polona G.13403 I)",
+      "description_en": "Pre-1650 copperplate portrait of Holy Roman Emperor Ferdinand II (1578–1637), engraved by Matthäus Merian the Elder (1593–1650). National Library of Poland (G.13403/I), 13.5 MP scan.",
+      "categories": [
+        "Matthäus Merian",
+        "Ferdinand II, Holy Roman Emperor",
+        "1640s prints"
+      ],
+      "date_override": "pre-1650"
+    },
+    {
+      "seq": 28,
+      "stem": "Charles Gounod - Faust No. 1 Spiew Siebla Sennewald title page Warsaw ca 1860 (Polona Mus.III.119.646 1)",
+      "description_en": "Ca. 1860 Warsaw title page of No. 1 Śpiew Siebla from Charles Gounod's (1818–1893) opera Faust (Polish lyrics by Leopold Matuszyński, 1820–1893), published by Gustaw Sennewald. National Library of Poland (Mus.III.119.646/1), 12.9 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Charles Gounod",
+        "1860s music"
+      ],
+      "date_override": "ca. 1860"
+    },
+    {
+      "seq": 29,
+      "stem": "Charles Gounod - Fausto Nim z rodzinnych Sennewald score page Warsaw ca 1880 (Polona Mus.III.150.424)",
+      "description_en": "Ca. 1880 Warsaw vocal score page of Charles Gounod's (1818–1893) Faust (Nim z rodzinnych, edited by Jan Ludwik Quattrini, 1822–1893), published by Gustaw Sennewald. National Library of Poland (Mus.III.150.424), 18.3 MP scan.",
+      "categories": [
+        "Charles Gounod",
+        "Sheet music",
+        "1880s music"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 31,
+      "stem": "Charles Gounod and Victor Hugo - Serenada Gebethner and Wolff title page Warsaw ca 1880 (Polona Mus.III.80.114)",
+      "description_en": "Ca. 1880 Warsaw ornamental title page of Charles Gounod's (1818–1893) Sérénade (poetry by Victor Hugo, Polish lyrics by Jan Chęciński, 1826–1874), published by Gebethner & Wolff. National Library of Poland (Mus.III.80.114), 11.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Charles Gounod",
+        "1880s music"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 32,
+      "stem": "Charles Gounod - Messe en Sol majeur No. 3 Le Beau vocal score cover Paris 1883 (Polona Mus.II.29.342)",
+      "description_en": "1883 Paris red-printed liturgical vocal score cover of Charles Gounod's (1818–1893) Messe No. 3 en Sol majeur for three equal voices and organ, published by Le Beau. National Library of Poland (Mus.II.29.342), 11.2 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Charles Gounod",
+        "1880s music"
+      ],
+      "date_override": "1883"
+    },
+    {
+      "seq": 33,
+      "stem": "Charles Gounod - Vingt Melodies 1er Recueil Choudens illustrated cover Paris ca 1880 (Polona Mus.II.23.446)",
+      "description_en": "Ca. 1880 Paris illustrated floral cover of Charles Gounod's (1818–1893) Vingt Mélodies pour chant et piano (1er Recueil), published by Choudens Fils. National Library of Poland (Mus.II.23.446), 14.9 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Charles Gounod",
+        "1880s music"
+      ],
+      "date_override": "ca. 1880"
+    },
+    {
+      "seq": 34,
+      "stem": "Carl Czerny and Leo Herz - Fantaisie sur Lucia di Lammermoor de Donizetti Mechetti title page Vienna 1841 (Polona Mus.III.96.450)",
+      "description_en": "1841 Vienna engraved title page of Carl Czerny's (1791–1857) and Leo Herz's (1808–1869) Fantaisie pour piano et violon concertans on themes from Gaetano Donizetti's Lucia di Lammermoor, published by Pietro Mechetti. National Library of Poland (Mus.III.96.450), 21.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Carl Czerny",
+        "Gaetano Donizetti",
+        "1840s music"
+      ],
+      "date_override": "1841"
+    }
+  ]
+}
