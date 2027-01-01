@@ -1,0 +1,271 @@
+{
+  "batch": 371,
+  "summary": "Polona Batch 371 (1648 Krakow Bartlomiej Soski & Marcin Radylinski Pallas Academica & 1631 Freiberg Eobald von Lettau Oratiuncula, seven 8-192 MP monumental maps incl. 192 MP 1663 Paris Nicolas Sanson Estats de La Couronne de Pologne, 183 MP 1796 Weimar Franz Ludwig Gussefeld Charte von Konigreichs Polen, 151 MP 1860-1863 Vienna Artaria Carl von Kummersberg Galizien administrative map, 144 MP 1832 Paris Aleksander Zakrzewski & Roman Soltyk Carte generale de la Pologne en 1830, 109 MP 1670 Vienna Galeazzo Gualdo Priorato & Gerard Bouttats Polonia Regnum, Pierre Duval Pologne Royaume electif & pre-1700 Poloniae Regnum, eight Daniel Chodowiecki etchings incl. 28 MP 1788 Frederick II Anecdotes & 25 MP 1777 Candide, 1853 Berlin Haydn Sinfonie No. 8, 1875 Warsaw Julian Muller Schubert Ave Maria, 1860 Paris Gounod Envoi de fleurs, Haydn Der Schulmeister & ca 1870 Warsaw Verdi Bal maskowy aria score)",
+  "creator_death_years": {
+    "Zakrzewski, Aleksander (1799-1866). Autor": 1866,
+    "Güssefeld, Franz Ludwig (1744-1807). Autor": 1807,
+    "Duval, Pierre (1619-1683)": 1683,
+    "Sanson, Nicolas (1600-1667)": 1667,
+    "Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+    "Haydn, Joseph (1732-1809). Kompozytor": 1809,
+    "Schubert, Franz (1797-1828) Kompozytor": 1828,
+    "Gounod, Charles (1818-1893). Kompozytor": 1893,
+    "Verdi, Giuseppe (1813-1901). Kompozytor": 1901
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Bartlomiej Soski and Marcin Radyminski - Pallas Academica Baroque title page Krakow Franciszek Cezary 1648 (Polona BJ St. Dr. 1189 I)",
+      "description_en": "1648 Kraków University Baroque woodcut-bordered academic laureation title page (Pallas Academica, Venerabilibus XII. Secundae Laureae Licentiatis) by Bartłomiej Soski under promoter Marcin Radymiński (1602–1664), printed at the press of Franciszek Cezary. Jagiellonian Library (BJ St. Dr. 1189 I), 17.9 MP scan.",
+      "categories": [
+        "1648 books",
+        "Latin-language books",
+        "Title pages",
+        "Biblioteka Jagiellońska"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1648",
+      "author_override": "Bartłomiej Soski under Marcin Radymiński (1602–1664), printed by Franciszek Cezary (Kraków, 1648)"
+    },
+    {
+      "seq": 2,
+      "stem": "Eobald von Lettau - Oratiuncula de gratitudine title page Freiberg Georg Beuther 1631 (Polona SD XVII.3.12356 adl.)",
+      "description_en": "September 1631 Freiberg Thirty Years' War academic valedictory oration title page (Oratiuncula, qua una eademque opera commendatur gratitudo) by Eobald von Lettau, printed by Georg Beuther (1591–1667). National Library of Poland (SD XVII.3.12356 adl.), 9.5 MP scan.",
+      "categories": [
+        "1631 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1631-09",
+      "author_override": "Eobald von Lettau, printed by Georg Beuther (Freiberg, 1631)"
+    },
+    {
+      "seq": 3,
+      "stem": "Aleksander Zakrzewski and Roman Soltyk - Carte generale de la Pologne en 1830 map Paris Pagnerre 1832 144 MP (Polona ZZK 1 673)",
+      "description_en": "Monumental 1832 Paris lithographed map of Poland at the outbreak of the November Uprising (Carte générale de la Pologne en 1830), compiled by Polish Great Emigration military cartographer Aleksander Zakrzewski (1799–1866) and General Roman Sołtyk (1790–1843), printed by Roissy and published by Pagnerre (1805–1854). National Library of Poland (ZZK 1 673), 143.7 MP full-resolution scan.",
+      "categories": [
+        "1832 maps",
+        "Old maps of Poland",
+        "Aleksander Zakrzewski",
+        "Roman Sołtyk",
+        "French-language maps"
+      ],
+      "date_override": "1832"
+    },
+    {
+      "seq": 4,
+      "stem": "Franz Ludwig Gussefeld - Charte von Konigreichs Polen copperplate map Weimar 1796 183 MP (Polona ZZK 35 900)",
+      "description_en": "Monumental 1796 Weimar hand-colored copperplate map of Poland (Charte von Königreichs Polen), compiled by cartographer Franz Ludwig Güssefeld (1744–1807) and published by Verlag des Industrie-Comptoirs. National Library of Poland (ZZK 35 900), 182.9 MP full-resolution scan.",
+      "categories": [
+        "1796 maps",
+        "Old maps of Poland",
+        "Franz Ludwig Güssefeld",
+        "German-language maps"
+      ],
+      "date_override": "1796"
+    },
+    {
+      "seq": 5,
+      "stem": "Carl von Kummersberg - Administrativ-Karte von Galizien und Lodomerien mit Krakau Vienna Artaria 1860-1863 151 MP (Polona ZZK 5 594)",
+      "description_en": "Monumental 1860–1863 Vienna large-scale administrative map sheet of the Kingdoms of Galicia and Lodomeria with the Grand Duchy of Kraków (Administrativ-Karte von den Königreichen Galizien und Lodomerien mit dem Grossherzogthume Krakau), compiled by Austrian military cartographer Carl von Kummersberg (1797–1877) and published by Artaria & Co. National Library of Poland (ZZK 5 594), 151.1 MP full-resolution scan.",
+      "categories": [
+        "1863 maps",
+        "Old maps of Galicia (Central Europe)",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1860-1863",
+      "author_override": "Carl von Kummersberg (1797–1877), published by Artaria & Co. (Vienna, 1860–1863)"
+    },
+    {
+      "seq": 7,
+      "stem": "Poloniae Regnum miniature Baroque copperplate map pre-1700 (Polona ZZK 14 644)",
+      "description_en": "Pre-1700 Baroque copperplate map of the Polish-Lithuanian Commonwealth (Poloniae Regnum). National Library of Poland (ZZK 14 644), 8.4 MP scan.",
+      "categories": [
+        "Old maps of Poland",
+        "Latin-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "pre-1700",
+      "author_override": "Anonymous Baroque cartographer (pre-1700)"
+    },
+    {
+      "seq": 8,
+      "stem": "Pierre Duval - Pologne Royaume electif Baroque copperplate map Paris 1661-1712 (Polona ZZK 29 721)",
+      "description_en": "1661–1712 Paris Baroque hand-colored copperplate map of the Polish-Lithuanian Commonwealth (Pologne Royaume électif) by French Royal Geographer Pierre Duval (1619–1683). National Library of Poland (ZZK 29 721), 11.3 MP scan.",
+      "categories": [
+        "Old maps of Poland",
+        "French-language maps"
+      ],
+      "date_override": "1661-1712"
+    },
+    {
+      "seq": 9,
+      "stem": "Nicolas Sanson and Jean Somer - Estats de La Couronne de Pologne copperplate map Paris Pierre Mariette 1663 192 MP (Polona ZZK 3 308)",
+      "description_en": "Monumental 1663 Paris Baroque hand-colored copperplate map of the Polish-Lithuanian Commonwealth (Estats de La Couronne de Pologne, où sont les Royaume de Pologne, duchés et provinces de Prusse, Cuiavie, Mazovie, Russie Noire, Grand Duché de Lithuanie, Volhynie et Podolie), compiled by Royal Geographer Nicolas Sanson (1600–1667), engraved by Jean Somer Pruthenus, and published by Pierre Mariette (1634–1716). National Library of Poland (ZZK 3 308), 191.8 MP full-resolution scan.",
+      "categories": [
+        "1663 maps",
+        "Old maps of Poland",
+        "Nicolas Sanson",
+        "French-language maps"
+      ],
+      "date_override": "1663"
+    },
+    {
+      "seq": 10,
+      "stem": "Galeazzo Gualdo Priorato and Gerard Bouttats - Polonia Regnum Baroque map Vienna 1670 109 MP (Polona ZZK 14 805)",
+      "description_en": "Monumental 1670 Vienna Baroque copperplate map of the Polish-Lithuanian Commonwealth (Polonia Regnum) from Count Galeazzo Gualdo Priorato's (1606–1678) Historia di Leopoldo Cesare, engraved by Gerard Bouttats (ca. 1630–ca. 1668) and printed by Johann Baptist Hacque (d. 1678). National Library of Poland (ZZK 14 805), 108.5 MP full-resolution scan.",
+      "categories": [
+        "1670 maps",
+        "Old maps of Poland",
+        "Galeazzo Gualdo Priorato",
+        "Gerard Bouttats",
+        "Latin-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1670",
+      "author_override": "Galeazzo Gualdo Priorato (1606–1678), engraved by Gerard Bouttats (ca. 1630–ca. 1668), Vienna 1670"
+    },
+    {
+      "seq": 11,
+      "stem": "Daniel Chodowiecki - Anecdoten aus dem Leben Friedrichs II IV Messieurs der hat viel gethan etching 1788 28 MP (Polona G.1070 Sz.)",
+      "description_en": "1788 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Anecdoten aus dem Leben Friedrichs II. (plate IV: Messieurs, der hat viel gethan), depicting King Frederick II of Prussia. National Library of Poland (G.1070/Sz.), 27.7 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "Frederick II of Prussia",
+        "1788 prints"
+      ],
+      "date_override": "1788"
+    },
+    {
+      "seq": 12,
+      "stem": "Daniel Chodowiecki - Sophiens Reise von Memel nach Sachsen etching 1776 (Polona G.13315 II)",
+      "description_en": "1776 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Johann Timotheus Hermes's novel Sophiens Reise von Memel nach Sachsen. National Library of Poland (G.13315/II), 9.3 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1776 prints"
+      ],
+      "date_override": "1776"
+    },
+    {
+      "seq": 13,
+      "stem": "Daniel Chodowiecki - Lessing Fabeln und Erzahlungen etching 1779 (Polona G.13549 II)",
+      "description_en": "1779 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Gotthold Ephraim Lessing's Fabeln und Erzählungen. National Library of Poland (G.13549/II), 10.1 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "Gotthold Ephraim Lessing",
+        "1779 prints"
+      ],
+      "date_override": "1779"
+    },
+    {
+      "seq": 14,
+      "stem": "Daniel Chodowiecki - Courage approchez hardiment etching pre-1800 (Polona G.13516 II)",
+      "description_en": "Pre-1800 copperplate etching Courage, approchez hardiment by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13516/II), 9.2 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki"
+      ],
+      "date_override": "pre-1800"
+    },
+    {
+      "seq": 15,
+      "stem": "Daniel Chodowiecki - August von Kotzebue Die Indianer in England etching 1790 (Polona G.13306 II)",
+      "description_en": "1790 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating August von Kotzebue's play Die Indianer in England. National Library of Poland (G.13306/II), 10.0 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "August von Kotzebue",
+        "1790 prints"
+      ],
+      "date_override": "1790"
+    },
+    {
+      "seq": 16,
+      "stem": "Daniel Chodowiecki - Eliza Geschichte Carl Ferdiners etching 1779 (Polona G.13513 II)",
+      "description_en": "1779 copperplate etching Eliza by Daniel Chodowiecki (1726–1801) illustrating Johann Jakob Dusch's novel Geschichte Carl Ferdiners. National Library of Poland (G.13513/II), 10.0 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1779 prints"
+      ],
+      "date_override": "1779"
+    },
+    {
+      "seq": 17,
+      "stem": "Daniel Chodowiecki - November Almanac genealogique 1778 etching 1777 (Polona G.13174 II)",
+      "description_en": "1777 copperplate monthly calendar etching (November) by Daniel Chodowiecki (1726–1801) for the Almanac généalogique pour l'an commun 1778. National Library of Poland (G.13174/II), 9.9 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "1777 prints"
+      ],
+      "date_override": "1777"
+    },
+    {
+      "seq": 18,
+      "stem": "Daniel Chodowiecki - Voltaire Candide ou l optimisme etching 1777 25 MP (Polona G.1240 Sz.)",
+      "description_en": "1777 copperplate etching by Daniel Chodowiecki (1726–1801) illustrating Voltaire's philosophical satire Candide, ou l'Optimisme. National Library of Poland (G.1240/Sz.), 25.2 MP scan.",
+      "categories": [
+        "Etchings by Daniel Chodowiecki",
+        "Candide",
+        "1777 prints"
+      ],
+      "date_override": "1777"
+    },
+    {
+      "seq": 19,
+      "stem": "Joseph Haydn - Sinfonie a quatre mains No. 8 C-moll illustrated title page Berlin Bote und Bock 1853 (Polona Mus.III.94.758)",
+      "description_en": "1853 Berlin illustrated lithographed title page of Joseph Haydn's (1732–1809) Symphony No. 8 in C minor arranged for piano four hands, published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.94.758), 11.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Joseph Haydn",
+        "1850s music"
+      ],
+      "date_override": "1853"
+    },
+    {
+      "seq": 20,
+      "stem": "Franz Schubert - Ave Maria calligraphic title page Warsaw Julian Muller ca 1875 (Polona Mus.III.88.386)",
+      "description_en": "Ca. 1875 Warsaw ornate calligraphic lithographed title page of Franz Schubert's (1797–1828) Ave Maria, published by Julian Müller (ca. 1825–1905). National Library of Poland (Mus.III.88.386), 21.7 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Franz Schubert",
+        "1870s music"
+      ],
+      "date_override": "ca. 1875"
+    },
+    {
+      "seq": 21,
+      "stem": "Charles Gounod - Envoi de fleurs illustrated portrait title page Paris Choudens ca 1860 (Polona Mus.III.96.561)",
+      "description_en": "Ca. 1860 Paris illustrated lithographed portrait title page of Charles Gounod's (1818–1893) song Envoi de fleurs (lyrics by Émile Augier, 1820–1889), published by Choudens. National Library of Poland (Mus.III.96.561), 13.2 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Charles Gounod",
+        "1860s music"
+      ],
+      "date_override": "ca. 1860"
+    },
+    {
+      "seq": 24,
+      "stem": "Joseph Haydn arranged by Karl Klage and Carl Burchard - Symphonie Nr. 35 Der Schulmeister title page Magdeburg ca 1860 (Polona Mus.III.94.942)",
+      "description_en": "Ca. 1860 Magdeburg engraved sheet-music title page of Joseph Haydn's (1732–1809) Symphony (Der Schulmeister) arranged by Karl Klage (1788–1850) and Carl Burchard (1818–1896), published by Heinrichshofen'sche Musikalienhandlung. National Library of Poland (Mus.III.94.942), 12.3 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Joseph Haydn",
+        "1860s music"
+      ],
+      "date_override": "ca. 1860"
+    },
+    {
+      "seq": 25,
+      "stem": "Giuseppe Verdi - Bal maskowy Un ballo in maschera aria Morro ma prima in grazia score Warsaw Sennewald ca 1870 (Polona Mus.III.95.872)",
+      "description_en": "Ca. 1870 Warsaw bilingual Polish-Italian vocal score opening of Amelia's aria Morrò, ma prima in grazia from Giuseppe Verdi's (1813–1901) opera Un ballo in maschera (Bal maskowy), published by Gustaw Sennewald. National Library of Poland (Mus.III.95.872), full-resolution scan.",
+      "categories": [
+        "Giuseppe Verdi",
+        "Sheet music",
+        "1870s music"
+      ],
+      "page_index": 1,
+      "date_override": "ca. 1870"
+    }
+  ]
+}
