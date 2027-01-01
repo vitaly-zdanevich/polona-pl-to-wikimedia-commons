@@ -1,0 +1,196 @@
+{
+	"batch": 377,
+	"summary": "Polona Batch 377 (30 MP 1478 Venice Jacopo Rossi Justiniani Institutiones with Accursius gloss incunabulum & 1528 Krakow Jan Laski Statuta provinciae Gnesnensis with Stanislaus Hosius epigram, six 56-191 MP maps incl. 191 MP 1808 Vienna Liechtenstern European Russia, 165 MP 1731 Nuremberg Homann Curioser Meilen-Zeiger European distance table, 139 MP 1875 Vienna Josef Schlacher Mittel-Europa, 106 MP 1852 Berlin Herbig/Kliewer Central Europe railway & post map, 71 MP 1779-1785 Venice Antonio Zatta Il Regno di Polonia & 56 MP ca 1850 London Russia territorial acquisitions, 64 MP Juste-Francois Boucher sarcophagus engraving & pre-1800 after Adriaen van Ostade Hurdy-Gurdy Player, two 58-60 MP 1867 Teodor Szajnok architectural photographs of St Lawrence Church & Glinska City Gate in Zhovkva, 1860 Warsaw first-edition Stanislaw Moniuszko Hrabina vocal score title page, 1873 Moscow Jurgenson/Klindworth Chopin Oeuvres Vol. 1 & 1844 Warsaw Jozef Stefani Dwa mazury)",
+	"creator_death_years": {
+		"Schlacher, Josef. Autor": 1902,
+		"Boucher, Juste-François (1736-1782). Rytownik": 1782,
+		"Szajnok, Teodor (1833-1894)": 1894,
+		"Moniuszko, Stanisław (1819-1872). Kompozytor": 1872,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Emperor Justinian I with gloss of Franciscus Accursius - Institutiones incunabulum leaf Venice Jacopo Rossi 1478 30 MP (Polona SD Inc.F.1629)",
+			"description_en": "20 July 1478 Venice red-and-black Gothic incunabulum leaf of Emperor Justinian I's Roman law textbook Institutiones surrounded by the Glossa Ordinaria of Franciscus Accursius (ca. 1182–ca. 1260), printed by Jacopo Rossi (Iacobus Rubeus). National Library of Poland (SD Inc.F.1629), 30.3 MP scan.",
+			"categories": [
+				"1478 books",
+				"Latin-language books",
+				"Iustinianus I",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1478-07-20",
+			"author_override": "Emperor Justinian I with gloss of Franciscus Accursius (ca. 1182–ca. 1260), printed by Jacopo Rossi (Venice, 20 July 1478)"
+		},
+		{
+			"seq": 2,
+			"stem": "Jan Laski and Stanislaus Hosius - Statuta provinciae Gnesnensis dedication leaf Krakow Maciej Szarfenberg 1528 (Polona SD XVI.Qu.358)",
+			"description_en": "7 May 1528 Kraków Renaissance dedication leaf of Archbishop Jan Łaski's (1456–1531) Statuta provinciae Gnesnensis antiqua et nova featuring a Latin laudatory epigram by young humanist and future Cardinal Stanislaus Hosius (Stanisław Hozjusz, 1504–1579), printed by Maciej Szarfenberg (d. 1547). National Library of Poland (SD XVI.Qu.358), 7.5 MP scan.",
+			"categories": [
+				"1528 books",
+				"Latin-language books",
+				"Jan Łaski",
+				"Stanisław Hozjusz",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1528-05-07",
+			"author_override": "Edited by Jan Łaski (1456–1531) with epigram by Stanislaus Hosius (1504–1579), printed by Maciej Szarfenberg (Kraków, 7 May 1528)"
+		},
+		{
+			"seq": 4,
+			"stem": "Joseph Marx von Liechtenstern and Martin Hartl - General Karte des Europaischen Russischen Reiches Vienna 1808 191 MP (Polona ZZK 13 276)",
+			"description_en": "Monumental 1808 Vienna hand-colored copperplate map of European Russia (General Karte von dem zu Europa gehörigen Theile des Russischen Reiches), compiled by Joseph Marx von Liechtenstern (1765–1828) and Martin Hartl, published by Verlag des Kunst und Industrie Comptoirs. National Library of Poland (ZZK 13 276), 191.0 MP full-resolution scan.",
+			"categories": [
+				"1808 maps",
+				"Old maps of Russia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1808",
+			"author_override": "Joseph Marx von Liechtenstern (1765–1828) and Martin Hartl, Vienna 1808"
+		},
+		{
+			"seq": 5,
+			"stem": "London Printing and Publishing Company - Russia in Europe showing territorial acquisitions since Peter the Great ca 1850 56 MP (Polona ZZK 24 325)",
+			"description_en": "Ca. 1850 London hand-colored engraved historical map of European Russia highlighting territorial annexations since Tsar Peter the Great (Russia in Europe showing the territorial acquisitions since the time of Peter the Great), published by the London Printing and Publishing Company. National Library of Poland (ZZK 24 325), 56.3 MP full-resolution scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "London Printing and Publishing Company (London, ca. 1850)"
+		},
+		{
+			"seq": 6,
+			"stem": "Friedrich Wilhelm Kliewer - Eisenbahnen und Haupt Poststrassen Karte von Mittel Europa Berlin Herbig 1852 106 MP (Polona ZZK 454)",
+			"description_en": "Monumental 1852 Berlin hand-colored engraved railway and main postal highway map of Central Europe (Eisenbahnen und Haupt Poststrassen Karte von Mittel Europa), drawn by Friedrich Wilhelm Kliewer (1829–1879) and published by Verlag von Friedrich August Herbig. National Library of Poland (ZZK 454), 105.9 MP full-resolution scan.",
+			"categories": [
+				"1852 maps",
+				"Old maps of Central Europe",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1852",
+			"author_override": "Drawn by Friedrich Wilhelm Kliewer (1829–1879), published by Friedrich August Herbig (Berlin, 1852)"
+		},
+		{
+			"seq": 7,
+			"stem": "Josef Schlacher - General-Karte von Mittel-Europa 1 to 1200000 Vienna 1875 139 MP (Polona ZZK 8 726)",
+			"description_en": "Monumental 1875 Vienna color-lithographed map sheet from the 12-sheet General-Karte von Mittel-Europa (1:1,200,000), dedicated to Crown Prince Rudolf of Austria by Austro-Hungarian military cartographer Josef Schlacher (1839–1902). National Library of Poland (ZZK 8 726), 138.7 MP full-resolution scan.",
+			"categories": [
+				"1875 maps",
+				"Old maps of Central Europe",
+				"German-language maps"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 8,
+			"stem": "Johann Baptist Homann - Neu vermehrter curioser Meilen-Zeiger European city distance table Nuremberg 1731 165 MP (Polona ZZK 28 011)",
+			"description_en": "Monumental 1731 Nuremberg hand-colored Baroque copperplate triangular road-distance matrix of major European and German cities with an ornate heraldic cartouche (Neu vermehrter curioser Meilen-Zeiger der vornehmsten Staedte in Europa), issued by Johann Baptist Homann's Officin. National Library of Poland (ZZK 28 011), 165.3 MP full-resolution scan.",
+			"categories": [
+				"1731 maps",
+				"Old maps of Europe",
+				"Johann Baptist Homann",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1731",
+			"author_override": "Homann Officin after Johann Baptist Homann (1664–1724), Nuremberg 1731"
+		},
+		{
+			"seq": 9,
+			"stem": "Antonio Zatta - Il Regno di Polonia partitioned provinces copperplate map Venice 1779-1785 71 MP (Polona ZZK 43 791 A)",
+			"description_en": "1779–1785 Venice hand-colored copperplate map of the Polish-Lithuanian Commonwealth showing First Partition boundaries (Il Regno di Polonia con le provincie ora possedute dalle tre confinanti potenze Prussia, Russia e Casa d'Austria), published by Antonio Zatta e Figli. National Library of Poland (ZZK 43 791 A), 70.6 MP full-resolution scan.",
+			"categories": [
+				"1785 maps",
+				"Old maps of Poland",
+				"Partitions of Poland",
+				"Antonio Zatta",
+				"Italian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1779-1785",
+			"author_override": "Antonio Zatta e Figli (Venice, 1779–1785)"
+		},
+		{
+			"seq": 13,
+			"stem": "After Adriaen van Ostade - Man Playing a Hurdy-Gurdy Baroque etching pre-1800 (Polona G.31571 WAF.293)",
+			"description_en": "Pre-1800 etching depicting a Dutch peasant musician playing a hurdy-gurdy (Mężczyzna grający na lirze korbowej), after Golden Age master Adriaen van Ostade (1610–1685). National Library of Poland (G.31571/WAF.293), 27.2 MP scan.",
+			"categories": [
+				"Adriaen van Ostade"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1800",
+			"author_override": "After Adriaen van Ostade (1610–1685), pre-1800"
+		},
+		{
+			"seq": 15,
+			"stem": "Juste-Francois Boucher - Neoclassical Design for a Sarcophagus with Urn on Column engraving Paris 1755-1768 64 MP (Polona G.31971 WAF.342)",
+			"description_en": "1755–1768 Paris neoclassical architectural funerary engraving depicting a sarcophagus with a column-mounted urn inside a vaulted rotunda (Projekt sarkofagu z urną na kolumnie), designed and engraved by Juste-François Boucher (1736–1782). National Library of Poland (G.31971/WAF.342), 64.1 MP full-resolution scan.",
+			"categories": [
+				"1760s prints",
+				"Architectural drawings"
+			],
+			"date_override": "1755-1768"
+		},
+		{
+			"seq": 19,
+			"stem": "Teodor Szajnok - St Lawrence Collegiate Church in Zhovkva Kosciol parafialny w Zolkwi albumen print 1867 60 MP (Polona F-157)",
+			"description_en": "1867 monumental albumen architectural photograph of the Renaissance Collegiate Church of St. Lawrence and bell tower in Zhovkva, Ukraine (Kościół parafialny w Żółkwi), photographed by Lviv photographer Teodor Szajnok (1833–1894). University Library of the John Paul II Catholic University of Lublin (F-157), 59.5 MP full-resolution scan.",
+			"categories": [
+				"Zhovkva",
+				"1867 photographs"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 20,
+			"stem": "Teodor Szajnok - Glinska Western City Gate in Zhovkva Glowna brama wjazdowa albumen print 1867 58 MP (Polona F-161)",
+			"description_en": "1867 monumental albumen architectural photograph of the Baroque Glińska Western City Gate of Zhovkva, Ukraine (Żółkiew: Główna brama wjazdowa do miasta od strony zachodniej), photographed by Lviv photographer Teodor Szajnok (1833–1894). University Library of the John Paul II Catholic University of Lublin (F-161), 58.4 MP full-resolution scan.",
+			"categories": [
+				"Zhovkva",
+				"1867 photographs"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 23,
+			"stem": "Stanislaw Moniuszko - Hrabina The Countess opera first-edition vocal score title page Warsaw Gebethner 1860 (Polona Mus.III.102.016 Cim.)",
+			"description_en": "1860 Warsaw first-edition lithographed complete vocal score title page of Polish composer Stanisław Moniuszko's (1819–1872) three-act opera Hrabina (The Countess, libretto by Włodzimierz Wolski, 1824–1882), published by Gustaw Gebethner i Spółka. National Library of Poland (Mus.III.102.016 Cim.), 22.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1860s music"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 25,
+			"stem": "Frederic Chopin edited by Karl Klindworth - Oeuvres de Fr. Chopin Tome 1 ornamental title page Moscow Jurgenson 1873 (Polona Mus.II.31.149 1)",
+			"description_en": "1873 Moscow ornate engraved title page of Frédéric Chopin's (1810–1849) Oeuvres de Fr. Chopin (Tome 1), critically edited by Karl Klindworth (1830–1916) and published by Pyotr Ivanovich Jurgenson (1836–1904). National Library of Poland (Mus.II.31.149/1), 14.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "1873"
+		},
+		{
+			"seq": 27,
+			"stem": "Jozef Stefani - Dwa mazury from ballets Robert i Bertram and Wesele w Ojcowie title page Warsaw Sennewald 1844 (Polona Mus.II.19.202 Cim.)",
+			"description_en": "1844 Warsaw calligraphic engraved title page of Józef Stefani's (1800–1876) Dwa mazury (from the ballet Robert i Bertram and performed during the 185th performance of Wesele w Ojcowie), published by Gustaw Sennewald. National Library of Poland (Mus.II.19.202 Cim.), 12.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Stefani",
+				"1840s music"
+			],
+			"date_override": "1844"
+		}
+	]
+}
