@@ -1,0 +1,357 @@
+{
+	"batch": 365,
+	"summary": "Polona Batch 365 (1550 Basel St. Gregory of Nazianzus Opera, 1614 Antwerp Fronton du Duc St. John Chrysostom Opera omnia, 1583 Leipzig epithalamium & 1658-1677 disputations, six 5-124 MP maps incl. 124 MP 1696 Erik Dahlbergh 1655 Swedish Siege of Krakow panorama, 115 MP ca 1750 Philippsburg fortress plan & panorama, 99 MP 1751 Werner/Strahowsky Czarnowasy Abbey, 82 MP 1663 Merian/Eygird Prince Radziwill camp at Rechytsa Belarus & 63 MP Schrimm Prussian topographical sheet, eight Daniel Chodowiecki etchings incl. 1795 hand-colored Die Feyer der Liebe & 1789 Joseph II and Frederick the Great at Mahrisch Neustadt, 1882 Wojciech Piechowski portrait of Dr. Tytus Chalubinski, four 1866-1883 Klosy front pages, 1821 Karol Kurpinski Fugue on Jeszcze Polska nie zginela / 1820 Xiaze Czaromysl / Handel / Verdi scores)",
+	"creator_death_years": {
+		"Jan Chryzostom (święty ; około 354-407). Autor": 407,
+		"Omuth, Christian (?-1680) Autor": 1680,
+		"Redtel, Friedrich (1636-1705)": 1705,
+		"Grzegorz z Nazjanzu (święty ; ok. 330-390)": 390,
+		"Dahlbergh, Erik (1625-1703)": 1703,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Piechowski, Wojciech (1849-1911)": 1911,
+		"Händel, Georg Friedrich (1685-1759)": 1759,
+		"Verdi, Giuseppe (1813-1901). Kompozytor": 1901,
+		"Kurpiński, Karol Kazimierz (1785-1857)": 1857
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Saint John Chrysostom edited by Fronton du Duc - Opera Omnia Vol. 1 title page Antwerp 1614 (Polona 2076 1)",
+			"description_en": "1614 Antwerp Baroque red-and-black folio title page with copperplate vignette of Saint John Chrysostom's (ca. 354–407) Opera Omnia (Vol. 1) edited by French Jesuit patristics scholar Fronton du Duc (1558–1624) and published by Gaspard Bellerus. Diocesan Library in Sandomierz (2076/1), 15.5 MP scan.",
+			"categories": [
+				"1614 books",
+				"Latin-language books",
+				"John Chrysostom",
+				"Title pages"
+			],
+			"date_override": "1614"
+		},
+		{
+			"seq": 2,
+			"stem": "Christian Omuth and Johann Meisner - Disputatio theologica de resurrectione impiorum title page Wittenberg 1677 (Polona SD XVII.3.17503)",
+			"description_en": "1677 Wittenberg Lutheran theological disputation title page (Disputatio theologica de resurrectione impiorum) by Christian Omuth (d. 1680) under praeses Johann Meisner (1615–1681), printed by Matthäus Henckel. National Library of Poland (SD XVII.3.17503), 7.2 MP scan.",
+			"categories": [
+				"1677 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1677"
+		},
+		{
+			"seq": 3,
+			"stem": "In festivitatem nuptiarum Georgii Placii Renaissance wedding poems title page Leipzig 1583 (Polona SD XVI.Qu.1786 adl.)",
+			"description_en": "1583 Leipzig Renaissance woodcut-bordered wedding-poems title page (In festivitatem nuptiarum Georgii Placii) by Georg Weinrich (1554–1617), Kaspar Amthor, and Abraham Gispach, printed by Johann Beyer (1551–1596). National Library of Poland (SD XVI.Qu.1786 adl.), 10.3 MP scan.",
+			"categories": [
+				"1583 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1583",
+			"author_override": "Georg Weinrich (1554–1617) and colleagues, printed by Johann Beyer (Leipzig, 1583)"
+		},
+		{
+			"seq": 4,
+			"stem": "Friedrich Redtel and Daniel Schultze - Disputatio metaphysica de duratione title page Stettin 1658 (Polona SD XVII.3.31927 adl.)",
+			"description_en": "February 1658 Stettin (Szczecin) Royal Pedagogium metaphysical disputation title page (Disputatio metaphysica de duratione) by Friedrich Redtel (1636–1705) under praeses Daniel Schultze (1625–1681), printed by Georg Götzke (1582–1663). National Library of Poland (SD XVII.3.31927 adl.), 11.4 MP scan.",
+			"categories": [
+				"1658 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1658-02"
+		},
+		{
+			"seq": 5,
+			"stem": "Saint Gregory of Nazianzus - Opera omnia Renaissance title page Basel Johann Herwagen 1550 (Polona SD Z.A.134)",
+			"description_en": "September 1550 Basel Renaissance title page bearing Johann Herwagen's (1497–1558) Hermes caduceus device on Church Father Saint Gregory of Nazianzus's (ca. 330–390) Opera omnia. National Library of Poland (SD Z.A.134), 19.7 MP scan.",
+			"categories": [
+				"1550 books",
+				"Latin-language books",
+				"Gregory of Nazianzus",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1550-09"
+		},
+		{
+			"seq": 6,
+			"stem": "Prussian Topographical Bureau - Schrimm Srem topographical survey map Berlin ca 1880 63 MP (Polona ZZK S-8 787)",
+			"description_en": "Ca. 1880 Berlin Prussian General Staff Topographical Bureau sheet of Śrem and central Greater Poland (Schrimm), engraved by Weissig. National Library of Poland (ZZK S-8 787), 62.9 MP full-resolution scan.",
+			"categories": [
+				"1880 maps",
+				"Old maps of Greater Poland",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Topographisches Bureau des Königlich Preussischen Generalstabes (Berlin, ca. 1880)"
+		},
+		{
+			"seq": 8,
+			"stem": "Site and cellar architectural plan on Krakowskie Przedmiescie Warsaw pre-1855 (Polona M-38)",
+			"description_en": "Pre-1855 Warsaw watercolor-tinted manuscript architectural site and cellar floor plan of a townhouse parcel on Krakowskie Przedmieście (Plan sytuacyjny i plan piwnic przy ulicy Krakowskie Przedmieście). National Library of Poland (M-38), 4.6 MP scan.",
+			"categories": [
+				"Krakowskie Przedmieście Street in Warsaw",
+				"Architectural drawings"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1855",
+			"author_override": "Anonymous Warsaw architectural drawing (pre-1855)"
+		},
+		{
+			"seq": 9,
+			"stem": "Matthaus Merian Heirs after Krzysztof Eygird - Castra defensiva Ducis Radivily Reciciae Rechytsa camp map Frankfurt 1663 82 MP (Polona ZZK 25 544)",
+			"description_en": "1663 Frankfurt am Main Baroque copperplate military fortification plan and riverine panoramic prospect depicting Grand Hetman of Lithuania Prince Janusz Radziwiłł's defensive camp on the Dnieper at Rechytsa in Belarus during the Khmelnytsky Uprising (Castra defensiva Ducis Radivily Reciciae, obiecta adventui Eliae Bohaczenko), drawn by Krzysztof Eygird and published by Matthäus Merian Heirs. National Library of Poland (ZZK 25 544), 82.2 MP full-resolution scan.",
+			"categories": [
+				"1663 maps",
+				"Old maps of Belarus",
+				"Matthäus Merian",
+				"Khmelnytsky Uprising"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1663",
+			"author_override": "Drawn by Krzysztof Eygird, published by Matthäus Merian Heirs (Frankfurt am Main, 1663)"
+		},
+		{
+			"seq": 11,
+			"stem": "Joseph Friedrich Querfeld - Plan and panoramic prospect of Philippsburg Fortress on the Rhine Breslau ca 1750 115 MP (Polona ZZK 44 253 A)",
+			"description_en": "Monumental ca. 1750 Breslau (Wrocław) Baroque copperplate fortification plan held aloft by allegorical figures above a panoramic skyline view of the Imperial Fortress of Philippsburg on the Rhine (Eigentlicher Grundriss nebst dem Prospect der Festung Philippsburg), published by Joseph Friedrich Querfeld. National Library of Poland (ZZK 44 253 A), 114.9 MP full-resolution scan.",
+			"categories": [
+				"1750 maps",
+				"Philippsburg",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1750",
+			"author_override": "Published by Joseph Friedrich Querfeld (Breslau, ca. 1750)"
+		},
+		{
+			"seq": 12,
+			"stem": "Friedrich Bernhard Werner and Bartholomaus Strahowsky - Prospectus Coenobii Czarnowancensis Czarnowasy Abbey Breslau 1751 99 MP (Polona ZZK 2 902)",
+			"description_en": "1751 Breslau (Wrocław) Baroque bird's-eye copperplate prospect of the Premonstratensian Convent of Czarnowąsy near Opole in Silesia (Prospectus Coenobii Czarnowancensis), by Friedrich Bernhard Werner (1690–1776) and Bartholomäus Strahowsky (ca. 1693–1759). National Library of Poland (ZZK 2 902), 99.3 MP full-resolution scan.",
+			"categories": [
+				"Friedrich Bernhard Werner",
+				"Czarnowąsy",
+				"1751 prints"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1751",
+			"author_override": "Friedrich Bernhard Werner (1690–1776) and Bartholomäus Strahowsky (ca. 1693–1759), Breslau 1751"
+		},
+		{
+			"seq": 13,
+			"stem": "Erik Dahlbergh and Willem Swidde - Cracovia Sedes Regia 1655 Swedish Siege of Krakow panorama Nuremberg 1696 124 MP (Polona ZZK 18 686)",
+			"description_en": "Monumental 1696 Nuremberg Baroque panoramic copperplate view and fortification plan depicting the October 1655 Swedish Siege of Kraków during the Deluge (Cracovia Sedes Regia obsessa et à Carolo Gustavo deditione capta d. 8 Octob. 1655), drawn by Erik Dahlbergh (1625–1703), engraved by Willem Swidde (ca. 1660–1697), for Samuel Pufendorf (1632–1694). National Library of Poland (ZZK 18 686), 123.7 MP full-resolution scan.",
+			"categories": [
+				"1696 maps",
+				"Old maps of Kraków",
+				"Erik Dahlbergh",
+				"Siege of Kraków (1655)"
+			],
+			"date_override": "1696"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration to Sophiens Reise von Memel nach Sachsen three figures etching 1776 (Polona G.1450 Sz.)",
+			"description_en": "1776 narrative copperplate etching illustrating Johann Timotheus Hermes's Sophiens Reise von Memel nach Sachsen (Vol. III), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1450/Sz.), 7.6 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1776 prints"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration to Salomon Gessner Idyllen Milon Plate 9 etching 1771 (Polona G.1405 Sz.)",
+			"description_en": "1771 pastoral copperplate etching (Milon, Plate 9) illustrating Salomon Gessner's Idyllen, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1405/Sz.), 7.4 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1771 prints"
+			],
+			"date_override": "1771"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Friedrich Nicolai Sebaldus Nothanker interior trio etching 1775 (Polona G.1419 Sz.)",
+			"description_en": "1775 Berlin book-illustration copperplate etching for Friedrich Nicolai's Leben und Meinungen des Herrn Magisters Sebaldus Nothanker, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1419/Sz.), 22.8 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1775 prints"
+			],
+			"date_override": "1775"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Voltaire Melanges de poesies et de litterature etching 1781 (Polona G.13213 II)",
+			"description_en": "1781 narrative miniature etching illustrating Voltaire's Mélanges de poésies, de littérature, d'histoire et de philosophie, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13213/II), 10.4 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1781 prints"
+			],
+			"date_override": "1781"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Emperor Joseph II and Frederick the Great meeting at Mahrisch Neustadt 1770 etching 1789 (Polona G.1030 Sz.)",
+			"description_en": "1789 historical copperplate etching depicting the 1770 summit of Holy Roman Emperor Joseph II and Prussian King Frederick the Great at Mährisch Neustadt (Der Kayser Joseph und Friedrich der Einzige kommen 1770 zu Mährisch Neustadt zusammen), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1030/Sz.), 25.2 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Frederick II of Prussia",
+				"Joseph II, Holy Roman Emperor",
+				"1789 prints"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Illustration to Ludovico Ariosto Orlando Furioso Canto XXIV etching 1771 (Polona G.13216 II)",
+			"description_en": "1771 literary miniature etching illustrating Canto XXIV of Ludovico Ariosto's epic Orlando Furioso, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13216/II), 2.4 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"Orlando Furioso",
+				"1771 prints"
+			],
+			"date_override": "1771"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Hand-colored frontispiece to Christian Gottlieb Flittner Die Feyer der Liebe etching 1795 (Polona G.1125 Sz.)",
+			"description_en": "1795 delicately hand-colored Neoclassical frontispiece etching for Christian Gottlieb Flittner's Die Feyer der Liebe, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1125/Sz.), 23.6 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1795 prints"
+			],
+			"date_override": "1795"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Virtuous and Vicious Life Goettinger Taschen Calender double medallion etching 1777 (Polona G.1231 Sz.)",
+			"description_en": "1777 satirical double-medallion etching from Virtuous and Vicious Life for the Göttinger Taschen-Calender vom Jahr 1778, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1231/Sz.), 9.3 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1777 prints"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 24,
+			"stem": "Wojciech Piechowski - Portrait of physician and Tatra pioneer Dr. Tytus Chalubinski card Warsaw 1882 (Polona F.17403)",
+			"description_en": "1882 Warsaw portrait photograph card of Polish physician, botanist, and Tatra Mountains pioneer Dr. Tytus Chałubiński (1820–1889), produced by painter-photographer Wojciech Piechowski (1849–1911). National Library of Poland (F.17403), 6.0 MP scan.",
+			"categories": [
+				"Tytus Chałubiński",
+				"1882 photographs"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy illustrated weekly Vol. 2 No. 37 14 March 1866 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 2, No. 37, 14 March 1866) featuring an engraved portrait of Polish poet Kazimierz Brodziński, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.9 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1866 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1866-03-14",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1866)"
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy illustrated weekly Vol. 6 No. 135 30 January 1868 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 6, No. 135, 30 January 1868) featuring an interior woodcut of the historic Fukier wine house on Warsaw Old Town Market Square, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.7 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-01-30",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1868)"
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy illustrated weekly Vol. 36 No. 916 18 January 1883 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 36, No. 916, 18 January 1883) featuring a full-width wood-engraved genre scene, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.1 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1883 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1883-01-18",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1883)"
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy illustrated weekly Vol. 14 No. 356 25 April 1872 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 14, No. 356, 25 April 1872) featuring a pastoral landscape wood engraving accompanying the poem Zaścianek, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 23.6 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1872 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1872-04-25",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1872)"
+		},
+		{
+			"seq": 29,
+			"stem": "George Frideric Handel edited by Friedrich Chrysander - Werke Vol. 73 Opera Admeto title page Leipzig 1877 (Polona Mus.III.98.397 73)",
+			"description_en": "1877 Leipzig Deutsche Händelgesellschaft complete-edition Gothic title page of George Frideric Handel's (1685–1759) opera Admeto (Lfg. 73, Opern Bd. 19), edited by Friedrich Chrysander (1826–1901). National Library of Poland (Mus.III.98.397/73), 15.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Georg Friedrich Händel",
+				"1870s music"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 30,
+			"stem": "George Frideric Handel - Menuet from Concerto No. 5 Echo Muzyczne score Warsaw 1882 (Polona Mus.III.127.187 23 Cim.)",
+			"description_en": "1882 Warsaw music supplement score page of George Frideric Handel's (1685–1759) Menuet from Concerto No. 5 for strings arranged for piano, published by Echo Muzyczne. National Library of Poland (Mus.III.127.187/23 Cim.), 12.5 MP scan.",
+			"categories": [
+				"Georg Friedrich Händel",
+				"Sheet music",
+				"1880s music"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 33,
+			"stem": "Giuseppe Verdi - La traviata Violetta aria Ah fors e lui Sennewald score Warsaw ca 1870 (Polona Mus.III.94.196)",
+			"description_en": "Ca. 1870 Warsaw bilingual Italian-Polish vocal score opening of Violetta's romanza Ah, fors'è lui from Giuseppe Verdi's (1813–1901) La traviata, published by Gustaw Sennewald. National Library of Poland (Mus.III.94.196), full-resolution scan.",
+			"categories": [
+				"Giuseppe Verdi",
+				"Sheet music",
+				"1870s music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Karol Kurpinski - Fugue et coda on Jeszcze Polska nie zginela Letronne title page Warsaw 1821 (Polona BJ Muz. 378 III)",
+			"description_en": "1821 Warsaw calligraphic engraved title page of Karol Kurpiński's (1785–1857) Fugue et coda pour le piano-forte sur le motif d'une chansonette des Légions Polonaises en Italie (Jeszcze Polska nie zginęła — Poland's national anthem), dedicated to Princess Aleksandra Zajączek and published by Ludwik Letronne. Jagiellonian Library (BJ Muz. 378 III), 13.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1821"
+		},
+		{
+			"seq": 35,
+			"stem": "Karol Kurpinski arranged by Walenty Kratzer - Overture to opera Xiaze Czaromysl title page Warsaw 1820 (Polona BJ Muz. 39063 II)",
+			"description_en": "1820 Warsaw engraved title page of the overture to Karol Kurpiński's (1785–1857) opera Xiąże Czaromysł arranged for piano by Walenty Kratzer (1780–1855) and published by Franciszek Klukowski. Jagiellonian Library (BJ Muz. 39063 II), 10.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Karol Kurpiński",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1820"
+		}
+	]
+}
