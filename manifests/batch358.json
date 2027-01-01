@@ -1,0 +1,350 @@
+{
+	"batch": 358,
+	"summary": "Polona Batch 358 (1493 Lubeck Matthaus Brandis Jakob von Paradies / Jakub z Paradyza & 1497 Nuremberg Georg Stuchs William of Auvergne incunabula, 1587 Lyon Apuleius Opera, 1648 Frankfurt Conrad Horneius, 1650 Krakow Szymon Starowolski, 1651 Gdansk Henryk Nicolai De Pane & 1658 Nuremberg John Amos Comenius, four 47-177 MP maps incl. 177 MP 1871 Vienna Military Geographical Institute Umgebung von Krakau, 108 MP 1831 Regierungsbezirk Breslau, 52 MP 1744 Battle of Warsaw 1705 order of battle & 47 MP 1883 Bronislaw Gustawicz Okolice Lwowa, 157 MP 1833 F. K. Dietrich Pomnik religii moyzeszowey Hebrew-Polish architectural engraving, 35 MP Sarcophagus of King Wladyslaw IV Vasa, 1845 Adolf Fryderyk Dietrich St. John Archcathedral Warsaw & four Daniel Chodowiecki literary etchings, three 14-28 MP Karoli & Pusch portraits incl. opera soprano Jozefina Reszke, Helena Marcello-Palinska & Edward Kerntopf, seven 1839-1885 Johann Strauss I/II, Eduard Strauss & Schubert/Heller Erlkonig scores)",
+	"creator_death_years": {
+		"Apuleius, Lucius Madaurensis (ca 125-ca 180)": 180,
+		"Nicolai, Henryk (1605-1660)": 1660,
+		"Guillaume d'Auvergne (około 1180-1249)": 1249,
+		"Horneius, Conrad (1590-1649)": 1649,
+		"Jakub z Paradyża (około 1380-1464) ; Johannes de Mechlinia (1433-1507)": 1507,
+		"Starowolski, Szymon (1588-1656)": 1656,
+		"Komenský, Jan Amos (1592-1670)": 1670,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Dietrich, Adolf Fryderyk (1817-1860)": 1860,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Strauss, Eduard (1835-1916)": 1916,
+		"Schubert, Franz (1797-1828)": 1828
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Apuleius - Opera quae extant omnia title page Lyon Sibylle de La Porte 1587 (Polona 2152 I Cim)",
+			"description_en": "1587 Lyon Renaissance title page of Roman Platonist philosopher Apuleius's (ca. 125–ca. 180) Opera omnia with commentaries of Filippo Beroaldo and Godescalc Steewech, published by Sibylle de La Porte. Princes Czartoryski Library in Kraków (2152 I Cim), 17.4 MP scan.",
+			"categories": [
+				"1587 books",
+				"Latin-language books",
+				"Apuleius",
+				"Title pages",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1587"
+		},
+		{
+			"seq": 2,
+			"stem": "Henryk Nicolai - De Pane eius natura usu affectionibus title page Gdansk Georg Rhete heirs 1651 (Polona BJ St. Dr. Neolat. 937 5 13)",
+			"description_en": "1651 Gdańsk Baroque scholarly treatise title page (De Pane: eius natura, usu, affectionibus; operationibus, divisionibus et varietatibus) by Gdańsk Academic Gymnasium philosophy professor Henryk Nicolai (Heinrich Nicolai, 1605–1660), printed by the widow and heirs of Georg Rhete. Jagiellonian Library (BJ St. Dr. Neolat. 937/5 (13)), 26.5 MP scan.",
+			"categories": [
+				"1651 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 3,
+			"stem": "William of Auvergne - De sacramentis De causis Cur Deus homo incunabulum title leaf Nuremberg Georg Stuchs 1497 (Polona BJ St. Dr. Inc. 237)",
+			"description_en": "1497 Nuremberg incunabulum title leaf of Paris Bishop and scholastic theologian William of Auvergne's (Guillaume d'Auvergne, ca. 1180–1249) De sacramentis, De causis Cur Deus homo, and De poenitentia, printed by Georg Stuchs (1460–1520). Jagiellonian Library (BJ St. Dr. Inc. 237), 38.0 MP scan.",
+			"categories": [
+				"1497 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1497"
+		},
+		{
+			"seq": 4,
+			"stem": "Conrad Horneius - Disputationes Ethicae X title page Frankfurt Johann Press 1648 (Polona BJ Bien. F. II. 19 c)",
+			"description_en": "1648 Frankfurt Baroque title page of Helmstedt Lutheran philosopher Conrad Horneius's (1590–1649) Disputationes Ethicae X on Aristotle's Nicomachean Ethics, printed by Johann Press. Jagiellonian Library (BJ Bien. F. II. 19 (c)), 14.0 MP scan.",
+			"categories": [
+				"1648 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1648"
+		},
+		{
+			"seq": 5,
+			"stem": "Jakob von Paradies Jakub z Paradyza - De valore et utilitate missarum pro defunctis incunabulum title page Lubeck Matthaus Brandis 1493 (Polona BJ St. Dr. Inc. 33)",
+			"description_en": "1493 Lübeck incunabulum title leaf of Carthusian theologian Jakob von Paradies's (Jakub z Paradyża / Jacobus Carthusiensis, ca. 1381–1465) De valore et utilitate missarum pro defunctis celebratarum together with Johannes de Mechlinia's (1433–1507) Determinatio, printed by Matthäus Brandis. Jagiellonian Library (BJ St. Dr. Inc. 33), 18.8 MP scan.",
+			"categories": [
+				"1493 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1493"
+		},
+		{
+			"seq": 6,
+			"stem": "Szymon Starowolski - Camaldula Argentini title page Krakow Franciszek Cezary 1650 (Polona SD XVII.1.87)",
+			"description_en": "1650 Kraków Baroque title page of Polish historian Szymon Starowolski's (1588–1656) Camaldula Argentini celebrating the Camaldolese Hermitage on Silver Mountain (Bielany) near Kraków and founder Mikołaj Wolski, printed by Franciszek Cezary (1583–1651). National Library of Poland (SD XVII.1.87), 3.4 MP scan.",
+			"categories": [
+				"1650 books",
+				"Latin-language books",
+				"Szymon Starowolski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1650"
+		},
+		{
+			"seq": 7,
+			"stem": "John Amos Comenius - Janua sive Introductorium in Biblia Sacra red-and-black title page Nuremberg 1658 (Polona SD XVII.2.1203 adl.)",
+			"description_en": "1658 Nuremberg red-and-black Baroque title page of Czech pedagogue and Moravian bishop John Amos Comenius's (Jan Amos Komenský, 1592–1670) Janua sive Introductorium in Biblia Sacra, printed by Michael Endter (1613–1682). National Library of Poland (SD XVII.2.1203 adl.), 4.0 MP scan.",
+			"categories": [
+				"1658 books",
+				"Latin-language books",
+				"Comenius",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1658"
+		},
+		{
+			"seq": 8,
+			"stem": "August Kneisel - Charte vom Koniglich Preussischen Regierungsbezirk Breslau map Erfurt Leipzig 1831 108 MP (Polona ZZK 449)",
+			"description_en": "Monumental 1831 Prussian administrative district map of Regierungsbezirk Breslau divided into 22 Kreise (Charte vom Königlich Preussischen Regierungsbezirk Breslau), lithographed by Johann Friedrich August Kneisel (1782–1855) and C. Dathe. National Library of Poland (ZZK 449), 108.3 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Silesia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1831",
+			"author_override": "Lithographed by Johann Friedrich August Kneisel (1782–1855) and C. Dathe (Erfurt / Leipzig, 1831)"
+		},
+		{
+			"seq": 9,
+			"stem": "Gottfried Christian Pingeling - Battle of Warsaw 31 July 1705 order of battle plan Hamburg 1744 52 MP (Polona ZZK 21 453)",
+			"description_en": "1744 Hamburg Great Northern War copperplate order-of-battle map depicting the Battle of Warsaw (Rakowiec) fought on 21/31 July 1705 between Swedish and Saxon-Polish forces (Vorstellung der Schlachtordnung in dem Treffen bey Warschau), drawn by Zacharias Wolff and engraved by Gottfried Christian Pingeling (1688–1769). National Library of Poland (ZZK 21 453), 51.8 MP full-resolution scan.",
+			"categories": [
+				"1744 maps",
+				"Old maps of Warsaw",
+				"Great Northern War",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1744",
+			"author_override": "Drawn by Zacharias Wolff, engraved by Gottfried Christian Pingeling (1688–1769), Hamburg 1744"
+		},
+		{
+			"seq": 13,
+			"stem": "Bronislaw Gustawicz - Okolice Lwowa topographical map Vienna Eduard Holzel 1883 (Polona ZZK 8 915)",
+			"description_en": "1883 Vienna Polish-language topographical map of Lviv and its surroundings (Okolice Lwowa), compiled by Polish geographer Bronisław Gustawicz (1852–1916) and published by Eduard Hölzel (1817–1885). National Library of Poland (ZZK 8 915), 47.3 MP scan.",
+			"categories": [
+				"1883 maps",
+				"Old maps of Lviv",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1883",
+			"author_override": "Bronisław Gustawicz (1852–1916), published by Eduard Hölzel (1817–1885), Vienna 1883"
+		},
+		{
+			"seq": 14,
+			"stem": "Imperial-Royal Military Geographical Institute - Umgebung von Krakau topographical map Vienna 1871 177 MP (Polona ZZK 40 562)",
+			"description_en": "Monumental 1871 Viennese General Staff photolithographed topographical map of Kraków and its environs (Umgebung von Krakau, after the Generalstabs-Abtheilung of the 12th Infantry Division), issued by the k.k. Militär-Geographisches Institut. National Library of Poland (ZZK 40 562), 176.9 MP full-resolution scan.",
+			"categories": [
+				"1871 maps",
+				"Old maps of Kraków",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1871",
+			"author_override": "k.k. Militär-Geographisches Institut (Vienna, 1871)"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to August von Kotzebue Die Indianer in England etching 1790 (Polona G.1010 Sz)",
+			"description_en": "1790 theatrical copperplate etching illustrating August von Kotzebue's play Die Indianer in England (Act II, Scene 10), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1010/Sz), 31.0 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1790 prints"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 18,
+			"stem": "Adolf Fryderyk Dietrich - St. John Archcathedral in Warsaw Kosciol Archikatedralny Sw. Jana print 1845 (Polona G.11525 I)",
+			"description_en": "1845 Warsaw architectural engraving depicting the English Neo-Gothic facade of St. John's Archcathedral in Warsaw (Kościół Archikatedralny Św. Jana w Warszawie), by Adolf Fryderyk Dietrich (1817–1860). National Library of Poland (G.11525/I), 9.5 MP scan.",
+			"categories": [
+				"St. John's Cathedral, Warsaw",
+				"1845 prints"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 19,
+			"stem": "Fryderyk Krzysztof Dietrich - Pomnik religii moyzeszowey Monument of the Mosaic Religion aquatint 1833 157 MP (Polona G.33732 WAF.625)",
+			"description_en": "Monumental 1833 Warsaw architectural aquatint Pomnik religii moyżeszowey (Monument of the Mosaic Religion) featuring Temple motifs, Moses and Aaron, and bilingual Polish-Hebrew inscriptions, engraved by Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.33732/WAF.625), 156.9 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Judaism in Poland",
+				"1833 prints"
+			],
+			"date_override": "1833"
+		},
+		{
+			"seq": 20,
+			"stem": "Fryderyk Krzysztof Dietrich after Michal Stachowicz - Sarcophagus of King Wladyslaw IV Vasa Wawel Cathedral 1822-1827 (Polona G.54543 WAF.1689)",
+			"description_en": "1822–1827 architectural aquatint depicting three views of the Baroque tin-and-bronze royal sarcophagus of King Władysław IV Vasa (1595–1648) in Wawel Cathedral, Kraków (Sarcophagus Vladislai IV), engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Michał Stachowicz (1768–1825). National Library of Poland (G.54543/WAF.1689), 35.0 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Michał Stachowicz",
+				"Wladislaus IV of Poland",
+				"Wawel Cathedral",
+				"1820s prints"
+			],
+			"date_override": "1822-1827"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Illustration for Almanac genealogique de Lauenbourg 1779 etching 1778 (Polona G.13185 II)",
+			"description_en": "1778 French-captioned miniature etching for the Almanac généalogique de Lauenbourg pour l'année 1779, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13185/II), 10.8 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 22,
+			"stem": "Daniel Chodowiecki - Illustration to Voltaire tragedy Alzire Act IV Scene 2 etching 1780 (Polona G.13209 II)",
+			"description_en": "1780 theatrical miniature etching illustrating Voltaire's tragedy Alzire (Act IV, Scene 2), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13209/II), 8.9 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1780 prints"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 23,
+			"stem": "Daniel Chodowiecki - Illustration to Jean-Jacques Rousseau Julie ou la Nouvelle Heloise etching 1782 (Polona G.13634 II)",
+			"description_en": "1782 narrative miniature etching illustrating Jean-Jacques Rousseau's epistolary novel Julie, ou la Nouvelle Héloïse, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13634/II), 7.4 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1782 prints"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 26,
+			"stem": "Karoli and Pusch - Portrait of piano maker Edward Kerntopf photograph Warsaw 1880 (Polona F.3009 W)",
+			"description_en": "1880 Warsaw studio carte-de-visite albumen portrait of Polish piano manufacturer Edward Kerntopf (1846–1901), with autograph dedication on the verso, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.3009/W), 13.5 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 27,
+			"stem": "Karoli and Pusch - Portrait of actress Helena Marcello-Palinska photograph Warsaw 1880 (Polona F.45038 W)",
+			"description_en": "1880 Warsaw theatrical studio albumen portrait of Polish stage actress Helena Marcello-Palińska (1859–1939), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.45038/W), 27.8 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 28,
+			"stem": "Karoli and Pusch - Portrait of operatic soprano Jozefina Reszke photograph Warsaw pre-1884 (Polona F.3445 G)",
+			"description_en": "Pre-1884 Warsaw studio cabinet albumen portrait of renowned Polish operatic soprano Józefina Reszke (Joséphine de Reszke, 1855–1891), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.3445/G), 25.1 MP scan.",
+			"categories": [
+				"Josephine de Reszke",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1884",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Strauss I - Taglioni-Walzer Op. 110 Marie Taglioni illustrated title page Vienna 1839 (Polona Mus.II.22.461 Cim.)",
+			"description_en": "1839 Vienna lithographed title page with vignette of ballerina Marie Taglioni for Johann Strauss I's (1804–1849) Taglioni-Walzer, Op. 110, published by Tobias Haslinger. National Library of Poland (Mus.II.22.461 Cim.), 21.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"Marie Taglioni",
+				"1830s music"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 32,
+			"stem": "Johann Strauss II - Wiener-Bonbons Op. 307 Julian Muller illustrated cover Warsaw ca 1870 (Polona Mus.III.162.218 Cim.)",
+			"description_en": "Ca. 1870 Warsaw illustrated lithographed cover depicting Cupid for Johann Strauss II's (1825–1899) Wiener-Bonbons Walzer, Op. 307, published by Julian Müller (ca. 1825–1905). National Library of Poland (Mus.III.162.218 Cim.), 13.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Strauss I - Ludwiki Kontredanse Louisen Quadrille Klukowski title page Warsaw ca 1850 (Polona Mus.III.127.966 Cim.)",
+			"description_en": "Ca. 1850 Warsaw title page of Johann Strauss I's (1804–1849) Ludwiki Kontredanse (Louisen Quadrille), published by Ignacy Klukowski. National Library of Poland (Mus.III.127.966 Cim.), 25.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1850s music"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Strauss II - Der lustige Krieg Quadrille Op. 402 Cranz illustrated title page Hamburg 1880-1885 (Polona Mus.III.75.352)",
+			"description_en": "1880–1885 Hamburg illustrated lithographed title page of Johann Strauss II's (1825–1899) Quadrille Op. 402 on motifs from the operetta Der lustige Krieg, published by A. Cranz. National Library of Poland (Mus.III.75.352), 12.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1880s music"
+			],
+			"date_override": "1880-1885"
+		},
+		{
+			"seq": 35,
+			"stem": "Johann Strauss II - Figaro-Polka Op. 320 Julian Muller ornamental cover Warsaw ca 1870 (Polona Mus.III.85.956)",
+			"description_en": "Ca. 1870 Warsaw decorative calligraphic cover of Johann Strauss II's (1825–1899) Figaro-Polka française, Op. 320, published by Julian Müller (ca. 1825–1905). National Library of Poland (Mus.III.85.956), 11.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Eduard Strauss - Herz an Herz Polka-Mazur Op. 27 Julian Muller ornamental cover Warsaw ca 1870 (Polona Mus.III.154.543)",
+			"description_en": "Ca. 1870 Warsaw ornamental calligraphic cover of Eduard Strauss's (1835–1916) Herz an Herz Polka-Mazur, Op. 27, published by Julian Müller. National Library of Poland (Mus.III.154.543), 30.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Eduard Strauß",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Schubert arranged by Stephen Heller - 30 Lieder Nr. 15 Erlkonig Schloss title page Cologne 1852-1859 (Polona Mus.III.64.578 15)",
+			"description_en": "1852–1859 Cologne decorative red-bordered title page of Franz Schubert's (1797–1828) 30 Lieder transcribed for piano by Stephen Heller (1813–1888), Nr. 15 Erlkönig, published by M. Schloss. National Library of Poland (Mus.III.64.578/15), 11.2 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Schubert",
+				"1850s music"
+			],
+			"date_override": "1852-1859"
+		}
+	]
+}
