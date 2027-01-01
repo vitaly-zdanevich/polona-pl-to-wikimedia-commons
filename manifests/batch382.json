@@ -1,0 +1,319 @@
+{
+	"batch": 382,
+	"summary": "Polona Batch 382 (1659 Lubeck Helmold & Arnold of Lubeck Chronica Slavorum Baroque frontispiece, 1654 Stockholm Ericus Olai Historia Suecorum Gothorumque & 1658 Cologne Augustinus Gudicanus Polonia in Aquila, seven 24-183 MP maps of Europe incl. 183 MP 1858 London Lowry & Weller, 91 MP ca 1860 Warsaw Jozef Herkner, 57 MP 1782 London Bayly, 51 MP John George Bartholomew physical Europe, 47 MP 1840 Paris Vuillemin Europe 1789, 1884 Warsaw Tadeusz Korzon & ca 1850 Hughes Charlemagne empires, 1621-1622 Jacques Callot Le porte-etendard, 70 MP Dead Sea & 68 MP Samaria Felix Bonfils albumen prints, ca 1880 Jozef Sebald Krakow portrait of Boleslaw Ladnowski as Father Marek & ca 1870 Aleksander Karoli Ludwika Kowalska, four 1868-1872 Klosy front pages, 1860-1886 Lviv Alojzy Lipinski scores incl. Mikolaj Zyblikiewicz portrait cover, 1865 Jozef Nowakowski Wisla portrait cover & 1872 Krogulski Moniuszko Elegy score)",
+	"creator_death_years": {
+		"Ericus Olai (?-1486)": 1486,
+		"Helmoldus (ante 1125-post 1177)": 1177,
+		"Vuillemin, Alexandre Aimé (1812-1886)": 1886,
+		"Bayly, John Abraham (fl. 1755-1794)": 1794,
+		"Lowry, Joseph Wilson": 1879,
+		"Bartholomew, John George (1860-1920)": 1920,
+		"Korzon, Tadeusz (1839-1918)": 1918,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Karoli, Aleksander (1838-po 1912)": 1915,
+		"Sebald, Józef (1853-1931)": 1931,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Lipiński, Alojzy": 1887,
+		"Krogulski, Władysław (1843-1934)": 1934,
+		"Nowakowski, Józef (1800-1865)": 1865
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Augustinus Gudicanus - Polonia sive Nova Regni Poloniae in Aquila descriptio title page Cologne 1658 (Polona SD XVII.3.3021 adl)",
+			"description_en": "1658 Cologne Baroque title page of Prussian author Augustinus Gudicanus's heraldic chorography Polonia sive Nova Regni Poloniae in Aquila, ejusdem regni insigni, descriptio et chorographia, published by Johann Anton Kinckius (d. 1679). National Library of Poland (SD XVII.3.3021 adl), 17.4 MP scan.",
+			"categories": [
+				"1658 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1658",
+			"author_override": "Augustinus Gudicanus Borussus, published by Johann Anton Kinckius (Cologne, 1658)"
+		},
+		{
+			"seq": 7,
+			"stem": "Ericus Olai edited by Johannes Loccenius - Historia Suecorum Gothorumque title page Stockholm 1654 (Polona BJ St. Dr. 910485 I)",
+			"description_en": "1654 Stockholm Baroque title page of Swedish chronicler Ericus Olai's (ca. 1420–1486) foundational chronicle Historia Suecorum Gothorumque, edited by royal historiographer Johannes Loccenius (1598–1677) and printed by Johannes Janssonius. Jagiellonian Library (BJ St. Dr. 910485 I), 12.1 MP scan.",
+			"categories": [
+				"1654 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1654"
+		},
+		{
+			"seq": 9,
+			"stem": "Helmold of Bosau and Arnold of Lubeck - Chronica Slavorum Baroque engraved frontispiece Lubeck 1659 (Polona 7706 I)",
+			"description_en": "1659 Lübeck Baroque copperplate architectural frontispiece of the medieval Slavic chronicles Chronica Slavorum by Helmold of Bosau (ca. 1120–post 1177) and Arnold of Lübeck (ca. 1150–1211/14), published by Statius Wessel and printed by Jacob Hinderling. Franciscan Order Library (7706 I), 24.6 MP scan.",
+			"categories": [
+				"1659 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1659"
+		},
+		{
+			"seq": 12,
+			"stem": "William Hughes - Sketch of the Great Empires in the Time of Charlemagne map London George Virtue ca 1850 (Polona ZZK 22 890)",
+			"description_en": "Ca. 1850 London hand-colored steel-engraved historical map showing the Carolingian, Byzantine, and Abbasid empires around 800 AD (Sketch of the great empires in the time of Charlemagne), drawn by William Hughes (1818–1876) and published by George Virtue. National Library of Poland (ZZK 22 890), 23.7 MP scan.",
+			"categories": [
+				"1850 maps",
+				"Old maps of Europe",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "Drawn by William Hughes (1818–1876), published by George Virtue (London, ca. 1850)"
+		},
+		{
+			"seq": 14,
+			"stem": "Alexandre Aime Vuillemin - Europe en 1789 historical map Paris Langlume et Peltier 1840 47 MP (Polona ZZK 22 887)",
+			"description_en": "1840 Paris hand-colored steel-engraved historical map of pre-revolutionary Europe (Europe en 1789), compiled by French cartographer Alexandre Aimé Vuillemin (1812–1886) and published by J. Langlumé et Peltier. National Library of Poland (ZZK 22 887), 47.3 MP scan.",
+			"categories": [
+				"1840 maps",
+				"Old maps of Europe",
+				"Alexandre Vuillemin",
+				"French-language maps"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 15,
+			"stem": "Jozef Herkner Lithography - Mappa Europy Polish-language lithographed map Warsaw ca 1860 91 MP (Polona ZZK 3 129)",
+			"description_en": "Ca. 1860 Warsaw Polish-language hand-colored lithographed map of Europe (Mappa Europy), issued by Józef Herkner's Lithography (Litografia J. Herknera). National Library of Poland (ZZK 3 129), 90.7 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Old maps of Europe",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1860",
+			"author_override": "Litografia Józefa Herknera (Warsaw, ca. 1860)"
+		},
+		{
+			"seq": 16,
+			"stem": "John Abraham Bayly - A New Map of Europe copperplate map London Harrison 1782 57 MP (Polona ZZK 22 775)",
+			"description_en": "1782 London copperplate map of Europe (A new map of Europe), engraved by John Abraham Bayly (fl. 1755–1794) and published by Harrison & Co. National Library of Poland (ZZK 22 775), 56.9 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of Europe",
+				"English-language maps"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 17,
+			"stem": "Joseph Wilson Lowry and Edward Weller - Europe monumental color map London Day and Son 1858 183 MP (Polona ZZK 22 928)",
+			"description_en": "Monumental 1858 London hand-colored engraved map of Europe (Europe), engraved by Joseph Wilson Lowry (1803–1879) and Edward Weller (1819–1884) and printed by Day & Son. National Library of Poland (ZZK 22 928), 183.4 MP full-resolution scan.",
+			"categories": [
+				"1858 maps",
+				"Old maps of Europe",
+				"English-language maps"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 18,
+			"stem": "John George Bartholomew - Physical Map of Europe color-lithographed map London and Edinburgh pre-1883 51 MP (Polona ZZK 27 038)",
+			"description_en": "Pre-1883 London and Edinburgh color-lithographed hypsometric physical map of Europe (Physical map of Europe), compiled by Scottish cartographer John George Bartholomew (1860–1920) and published by W. & R. Chambers. National Library of Poland (ZZK 27 038), 50.6 MP full-resolution scan.",
+			"categories": [
+				"Old maps of Europe",
+				"John George Bartholomew",
+				"English-language maps"
+			],
+			"date_override": "pre-1883"
+		},
+		{
+			"seq": 19,
+			"stem": "Tadeusz Korzon and Feliks Kasprzykiewicz - Europa w epoce wielkiego najscia narodow Migration Period map Warsaw 1884 (Polona ZZK 0.348)",
+			"description_en": "1884 Warsaw Polish-language color-lithographed historical map of Europe during the Migration Period (Europa w epoce wielkiego najścia narodów), by historian Tadeusz Korzon (1839–1918), engraved by Feliks Julian Kasprzykiewicz (1840–1915), and published by Gebethner i Wolff. National Library of Poland (ZZK 0.348), 30.5 MP scan.",
+			"categories": [
+				"1884 maps",
+				"Old maps of Europe",
+				"Tadeusz Korzon",
+				"Polish-language maps"
+			],
+			"date_override": "1884"
+		},
+		{
+			"seq": 24,
+			"stem": "Jacques Callot - Le porte-etendard Standard-Bearer Baroque etching 1621-1622 (Polona G.2696 Sz.)",
+			"description_en": "1621–1622 Baroque copperplate etching depicting a military standard-bearer waving a banner (Le porte-étendard) by Lorraine master Jacques Callot (1592–1635). National Library of Poland (G.2696/Sz.), 12.6 MP scan.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"1620s prints"
+			],
+			"date_override": "1621-1622"
+		},
+		{
+			"seq": 30,
+			"stem": "Aleksander Karoli - Portrait of Ludwika Kowalska carte-de-visite photograph Warsaw ca 1870 (Polona F.551)",
+			"description_en": "Ca. 1870 Warsaw carte-de-visite albumen studio portrait of Ludwika Kowalska, photographed by Aleksander Karoli (ca. 1828–1915). National Library of Poland (F.551), 6.0 MP scan.",
+			"categories": [
+				"Aleksander Karoli",
+				"1870 photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Jozef Sebald - Boleslaw Ladnowski as Father Marek in Adam Mickiewicz Konfederaci barscy photograph Krakow ca 1880 (Polona F.379)",
+			"description_en": "Ca. 1880 Kraków albumen theatrical studio portrait of renowned Polish stage actor Bolesław Ładnowski (1841–1911) in the role of Father Marek in Adam Mickiewicz's drama Konfederaci barscy, photographed by Józef Sebald (1853–1931). National Library of Poland (F.379), 6.0 MP scan.",
+			"categories": [
+				"Józef Sebald",
+				"Bolesław Ładnowski",
+				"1880 photographs"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Felix Bonfils - Samarie ancient Roman colonnade of Sebaste albumen print ca 1875 68 MP (Polona F.20354 AFF.III-54)",
+			"description_en": "Ca. 1875 monumental mounted albumen photograph of the ancient Roman colonnade at Samaria-Sebaste (Samarie), photographed by French pioneer photographer Félix Bonfils (1831–1885). National Library of Poland (F.20354/AFF.III-54), 68.4 MP full-resolution scan.",
+			"categories": [
+				"Félix Bonfils",
+				"Samaria",
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 33,
+			"stem": "Felix Bonfils - La mer morte Palestine Dead Sea shoreline albumen print ca 1875 70 MP (Polona F.20347 AFF.III-54)",
+			"description_en": "Ca. 1875 monumental mounted albumen photograph of the Dead Sea shoreline (La mer morte, Palestine), photographed by Félix Bonfils (1831–1885). National Library of Poland (F.20347/AFF.III-54), 70.0 MP full-resolution scan (3.1x resolution upgrade over existing Commons copy).",
+			"categories": [
+				"Félix Bonfils",
+				"Dead Sea",
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 34,
+			"stem": "Klosy illustrated weekly Vol. 14 No. 342 18 January 1872 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 14, No. 342, 18 January 1872) featuring a dramatic interior genre wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 23.5 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1872 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1872-01-18",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1872)"
+		},
+		{
+			"seq": 35,
+			"stem": "Klosy illustrated weekly Vol. 8 No. 186 21 January 1869 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 8, No. 186, 21 January 1869) featuring a winter snowy road wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.7 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1869-01-21",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1869)"
+		},
+		{
+			"seq": 36,
+			"stem": "Klosy illustrated weekly Vol. 6 No. 142 19 March 1868 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 6, No. 142, 19 March 1868) featuring an alpine storm wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.4 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-03-19",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1868)"
+		},
+		{
+			"seq": 37,
+			"stem": "Klosy illustrated weekly Vol. 14 No. 362 6 June 1872 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 14, No. 362, 6 June 1872), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 23.4 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1872 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1872-06-06",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1872)"
+		},
+		{
+			"seq": 38,
+			"stem": "Alojzy Lipinski - Po dawnemu Polonez No. 48 green ornamental title page Lviv ca 1870 (Polona BJ Muz. 16910 III)",
+			"description_en": "Ca. 1870 Lviv green-bordered lithographed title page of Polish composer Alojzy Lipiński's (1841–1887) polonaise Po dawnemu No. 48 for piano. Jagiellonian Library (BJ Muz. 16910 III), 12.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Wladyslaw Krogulski - Elegja na smierc Stanislawa Moniuszki piano score opening Warsaw Kaufmann 1872 (Polona Mus.III.162.114 Cim.)",
+			"description_en": "1872 Warsaw engraved piano score opening of Władysław Krogulski's (1843–1934) commemorative Elegja na śmierć Stanisława Moniuszki, published by Józef Kaufmann. National Library of Poland (Mus.III.162.114 Cim.), 20.7 MP scan.",
+			"categories": [
+				"Władysław Krogulski (1843-1934)",
+				"Stanisław Moniuszko",
+				"Sheet music",
+				"1870s music"
+			],
+			"date_override": "1872"
+		},
+		{
+			"seq": 40,
+			"stem": "Alojzy Lipinski - Album Karnawalowe Naj budy jak buwalo Kolomyjki Op. 87 Mikolaj Zyblikiewicz portrait cover Lviv 1880-1886 (Polona Mus.III.72.579)",
+			"description_en": "1880–1886 Lviv illustrated portrait title page depicting Galician statesman and Mayor of Kraków Mikołaj Zyblikiewicz (1823–1887) on Alojzy Lipiński's (1841–1887) Album Karnawałowe: Naj budy jak buwało (Kołomyjki, Op. 87), published by Gubrynowicz i Schmidt. National Library of Poland (Mus.III.72.579), 13.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Mikołaj Zyblikiewicz",
+				"1880s music"
+			],
+			"date_override": "1880-1886"
+		},
+		{
+			"seq": 41,
+			"stem": "Jozef Nowakowski - Spiewy polskie Wisla composer portrait title page Warsaw Kaufmann ca 1865 30 MP (Polona Mus.III.99.374 Cim.)",
+			"description_en": "Ca. 1865 Warsaw lithographed title page with an oval portrait of composer Józef Nowakowski (1800–1865) on his Śpiewy polskie: X, Wisła for piano, published by Józef Kaufmann. National Library of Poland (Mus.III.99.374 Cim.), 30.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Nowakowski",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 42,
+			"stem": "Alojzy Lipinski - Kwiaty pamieci dwie mazurki ornamental title page Lviv ca 1860 (Polona Mus.III.143.972)",
+			"description_en": "Ca. 1860 Lviv Stauropigian Institute lithographed title page of Alojzy Lipiński's (1841–1887) Kwiaty pamięci: dwie mazurki for piano. National Library of Poland (Mus.III.143.972), 11.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 43,
+			"stem": "Alojzy Lipinski - Precz z bieda gora wiara Mazury ornamental title page Lviv ca 1870 (Polona Mus.III.83.342)",
+			"description_en": "Ca. 1870 Lviv floral wreath lithographed title page of Alojzy Lipiński's (1841–1887) Precz z biedą - górą wiara: Mazury for piano, lithographed by J. Lang. National Library of Poland (Mus.III.83.342), 12.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 44,
+			"stem": "Alojzy Lipinski - Skryta Mazurka Op. 80 medallion title page Lviv Seyfarth i Czajkowski ca 1875 (Polona Mus.III.69.434)",
+			"description_en": "Ca. 1875 Lviv ornate three-medallion lithographed title page of Alojzy Lipiński's (1841–1887) Skryta Mazurka Op. 80 dedicated to Countess Jadwiga Wodzicka née Zamoyska, published by Seyfarth i Czajkowski. National Library of Poland (Mus.III.69.434), full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1870s music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1875"
+		}
+	]
+}
