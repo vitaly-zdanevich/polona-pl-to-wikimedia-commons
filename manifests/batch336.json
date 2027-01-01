@@ -1,0 +1,350 @@
+{
+  "batch": 336,
+  "description": "Polona Batch 336 (1493 Hagenau hand-colored woodcut Ioannes de Verdena Dormi secure, 1494 Strasbourg St. Vincent Ferrer, 1497 Brescia & 1499 Venice Ioannes de Aquila incunabula & ca 1520 Paris Stephen Baron Sermones, six 33-91 MP maps of Prussia incl. 91 MP 1845 Charles Knight & 77 MP 1789 Reilly West Prussia/Thorn, 106 MP 1778 Morghen/Raphael Virtues, 38 MP 1738 Hogarth Noon, 1650 Hondius Henricus Nicolai, 65-67 MP 1696-1700 Edelinck Rossignol & Sarrazin, three 1844-1852 Smokowski prints, three 72 MP 1859 Karol Beyer Krakow Exhibition of Antiquities plates & 49 MP Ignacy Krieger Krakow Barbican, 1816 Jan Peszke Maria Szymanowska / Bellini-Sullivan / Johann Strauss II / Gustav Schumann / Donizetti scores)",
+  "creator_death_years": {
+    "Ioannes de Aquila": 1479,
+    "Wincenty Ferreriusz (święty ; ok. 1350-1419) Autor": 1419,
+    "Johannes de Aquila (?-1479) Autor": 1479,
+    "Ioannes de Verdena (około 1400-1437)": 1437,
+    "Smokowski, Wincenty (1797-1876) Rytownik": 1876,
+    "Hogarth, William (1697-1764). Rytownik": 1764,
+    "Smokowski, Wincenty (1797-1876). Rytownik": 1876,
+    "Morghen, Rafaello (1758-1833) Rytownik": 1833,
+    "Hondius, Wilhelm (post 1597-1652)": 1652,
+    "Edelinck, Gérard (1640-1707). Rytownik": 1707,
+    "Beyer, Karol (1818-1877)": 1877,
+    "Krieger, Ignacy (1820-1889)": 1889,
+    "Peszke, Jan (1787-1830)": 1830,
+    "Bellini, Vincenzo (1801-1835)": 1835,
+    "Strauss, Johann (1825-1899)": 1899,
+    "Schumann, Gustav (1815-1889)": 1889,
+    "Donizetti, Gaetano (1797-1848)": 1848
+  },
+  "items": [
+    {
+      "seq": 1,
+      "stem": "Ioannes de Aquila - Sermones quadragesimales incunabulum title page Brescia Angelus Britannicus 1497 (Polona Inc.2.I. adl.)",
+      "description_en": "1497 Brescia incunabulum title page of Dominican preacher Ioannes de Aquila's (d. 1479) Sermones quadragesimales, edited by Benedictus Brixianus with additions by Daniel Vincentinus and printed by Angelus Britannicus on 18 April 1497. Franciscan Order Library (Inc.2.I. adl.), 13.6 MP scan.",
+      "categories": [
+        "1497 books",
+        "Latin-language books",
+        "Title pages"
+      ],
+      "date_override": "1497-04-18"
+    },
+    {
+      "seq": 2,
+      "stem": "Stephen Baron - Sermones declamati coram alma universitate Cantabrigiensi title page Paris ca 1520 (Polona Inc.6.I adl.)",
+      "description_en": "Ca. 1520 Paris early-printed title page of English Franciscan friar and royal confessor Stephen Baron's (d. ca. 1520) Sermones declamati coram alma universitate Cantabrigiensi and Tractatulus de regimine principum. Franciscan Order Library (Inc.6.I adl.), 11.6 MP scan.",
+      "categories": [
+        "1520 books",
+        "Latin-language books",
+        "Title pages"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1520",
+      "author_override": "Stephen Baron (d. ca. 1520), Paris ca. 1520"
+    },
+    {
+      "seq": 5,
+      "stem": "Saint Vincent Ferrer - Sermones de tempore et de sanctis incunabulum title page Strasbourg 1493-1494 (Polona SD Inc.F.1405)",
+      "description_en": "1493–1494 Strasbourg incunabulum title page of Saint Vincent Ferrer's (ca. 1350–1419) Sermones de tempore et de sanctis, printed by Georg Husner. National Library of Poland (SD Inc.F.1405), 14.6 MP scan.",
+      "categories": [
+        "1494 books",
+        "Latin-language books",
+        "Saint Vincent Ferrer",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1493-1494"
+    },
+    {
+      "seq": 6,
+      "stem": "Ioannes de Aquila - Sermones quadragesimales incunabulum title page Venice Pietro Quarengi 1499 (Polona SD Inc.Qu.7)",
+      "description_en": "1499 Venetian incunabulum title page of Ioannes de Aquila's (d. 1479) Sermones quadragesimales, printed by Pietro Quarengi for Alessandro Calcedonio on 21 October 1499. National Library of Poland (SD Inc.Qu.7), 4.8 MP scan.",
+      "categories": [
+        "1499 books",
+        "Latin-language books",
+        "Title pages",
+        "National Library of Poland"
+      ],
+      "date_override": "1499-10-21"
+    },
+    {
+      "seq": 7,
+      "stem": "Ioannes de Verdena - Sermones Dormi secure hand-colored woodcut title page Hagenau 1493 (Polona BJ St. Dr. Inc. 327)",
+      "description_en": "Hand-colored Gothic woodcut incunabulum title page of German Franciscan preacher Ioannes de Verdena's (Johannes von Werden, ca. 1400–1437) Sermones Dormi secure de tempore et de sanctis (Part 2), printed in Hagenau by Heinrich Gran on 27 December 1493. Jagiellonian Library (BJ St. Dr. Inc. 327), 18.5 MP scan.",
+      "categories": [
+        "1493 books",
+        "Latin-language books",
+        "Title pages",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1493-12-27"
+    },
+    {
+      "seq": 8,
+      "stem": "Samuel John Neele - Prussia hand-colored copperplate map Liverpool Nuttall Fisher 1814 33 MP (Polona ZZK 26 503)",
+      "description_en": "1814 English hand-colored copperplate map of Prussia and neighboring Polish lands, engraved by Samuel John Neele (1758–1824) and published in Liverpool by Nuttall, Fisher & Co. National Library of Poland (ZZK 26 503), 32.7 MP full-resolution scan.",
+      "categories": [
+        "1814 maps",
+        "Old maps of Prussia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1814",
+      "author_override": "Engraved by Samuel John Neele (1758–1824), published by Nuttall, Fisher & Co. (Liverpool, 1814)"
+    },
+    {
+      "seq": 9,
+      "stem": "Robert Wilkinson - Prussia hand-colored copperplate map London 1814 54 MP (Polona ZZK 23 046)",
+      "description_en": "1814 London hand-colored copperplate map of the Kingdom of Prussia (Prussia), engraved by Joshua Archer and published by Robert Wilkinson (d. ca. 1825). National Library of Poland (ZZK 23 046), 54.2 MP full-resolution scan.",
+      "categories": [
+        "1814 maps",
+        "Old maps of Prussia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1814",
+      "author_override": "Published by Robert Wilkinson (d. ca. 1825), engraved by Joshua Archer (London, 1814)"
+    },
+    {
+      "seq": 10,
+      "stem": "Charles Knight - Germany Eastern part of the Prussian States map London 1845 91 MP (Polona ZZK 22 961)",
+      "description_en": "1845 London hand-colored steel-engraved map of the Eastern part of the Prussian States (East and West Prussia, Posen, and Silesia), based on Friedrich Leopold von Schrötter (1743–1815) and Ludwig August von Fallon (1776–1828), published by Charles Knight & Co. National Library of Poland (ZZK 22 961), 90.8 MP full-resolution scan.",
+      "categories": [
+        "1845 maps",
+        "Old maps of Prussia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1845",
+      "author_override": "Published by Charles Knight & Co. after Friedrich Leopold von Schrötter (1743–1815) and Ludwig August von Fallon (1776–1828), London 1845"
+    },
+    {
+      "seq": 11,
+      "stem": "Franz Johann Joseph von Reilly - Western part of the Kingdom of Prussia with Free City of Thorn map Vienna 1789 77 MP (Polona ZZK 3 801)",
+      "description_en": "1789 Viennese hand-colored copperplate map of West Prussia and the Free City of Thorn/Toruń (Des Königreichs Preussen westlicher Theil mit der freyen Stadt Thorn), published by Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793). National Library of Poland (ZZK 3 801), 77.1 MP full-resolution scan.",
+      "categories": [
+        "1789 maps",
+        "Old maps of West Prussia",
+        "Franz Johann Joseph von Reilly",
+        "German-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "1789",
+      "author_override": "Franz Johann Joseph von Reilly (1766–1820) after Anton Friedrich Büsching (1724–1793), Vienna 1789"
+    },
+    {
+      "seq": 12,
+      "stem": "Thierry - Prusse hand-colored French copperplate map Paris pre-1850 69 MP (Polona ZZK 26 505)",
+      "description_en": "Pre-1850 Parisian hand-colored engraved map of Prussia and surrounding Central European territories (Prusse), engraved by Thierry. National Library of Poland (ZZK 26 505), 68.6 MP full-resolution scan.",
+      "categories": [
+        "1850 maps",
+        "Old maps of Prussia",
+        "French-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "pre-1850",
+      "author_override": "Engraved by Thierry (Paris, before 1850)"
+    },
+    {
+      "seq": 13,
+      "stem": "John Dower - Prussia hand-colored map London Orr and Smith ca 1850 42 MP (Polona ZZK 26 499)",
+      "description_en": "Ca. 1850 London hand-colored map of Prussia (Prussia), drawn and engraved by John Dower (fl. 1820–1847) and published by Orr & Smith. National Library of Poland (ZZK 26 499), 42.2 MP full-resolution scan.",
+      "categories": [
+        "1850 maps",
+        "Old maps of Prussia",
+        "English-language maps"
+      ],
+      "allow_anonymous_override": true,
+      "date_override": "ca. 1850",
+      "author_override": "John Dower (fl. 1820–1847), published by Orr & Smith (London, ca. 1850)"
+    },
+    {
+      "seq": 16,
+      "stem": "Wincenty Smokowski - Portrait of King Wladyslaw I Lokietek print 1852 (Polona G.63541 I)",
+      "description_en": "1852 historical portrait print of Polish King Władysław I Łokietek (the Elbow-High, 1260/1261–1333) by Wincenty Smokowski (1797–1876). National Library of Poland (G.63541/I), 22.9 MP scan.",
+      "categories": [
+        "Wincenty Smokowski",
+        "Wladislaus I of Poland",
+        "1852 prints"
+      ],
+      "date_override": "1852"
+    },
+    {
+      "seq": 17,
+      "stem": "William Hogarth - Noon from The Four Times of Day copperplate engraving 1738 38 MP (Polona G.44977 AFG.V-8)",
+      "description_en": "1738 English copperplate engraving Noon from William Hogarth's (1697–1764) celebrated satirical series The Four Times of Day, depicting Hog Lane and the French Huguenot church in Soho, London. National Library of Poland (G.44977 / AFG.V-8), 37.8 MP full-resolution scan.",
+      "categories": [
+        "William Hogarth",
+        "1738 prints"
+      ],
+      "date_override": "1738"
+    },
+    {
+      "seq": 18,
+      "stem": "Wincenty Smokowski - Illustration to Jozef Ignacy Kraszewski Anafielas engraving 1846 41 MP (Polona G.50907 I)",
+      "description_en": "1846 Romantic historical engraving by Wincenty Smokowski (1797–1876) illustrating Lithuanian epic poem Anafielas by Józef Ignacy Kraszewski (1812–1887). National Library of Poland (G.50907/I), 41.4 MP full-resolution scan.",
+      "categories": [
+        "Wincenty Smokowski",
+        "Józef Ignacy Kraszewski",
+        "1846 prints"
+      ],
+      "date_override": "1846"
+    },
+    {
+      "seq": 19,
+      "stem": "Raffaello Morghen after Raphael - Cardinal and Theological Virtues Fortitude Prudence and Temperance engraving ca 1778 106 MP (Polona G.54321 WAF.1661)",
+      "description_en": "Monumental ca. 1778 Italian copperplate engraving of Raphael's (1483–1520) Vatican lunette fresco Cardinal and Theological Virtues (Fortitude, Prudence, and Temperance), engraved by Raffaello Morghen (1758–1833) after a drawing by Stefano Tofanelli (1752–1812). National Library of Poland (G.54321/WAF.1661), 105.7 MP full-resolution scan.",
+      "categories": [
+        "Raffaello Morghen",
+        "Raphael",
+        "1778 prints"
+      ],
+      "date_override": "ca. 1778"
+    },
+    {
+      "seq": 20,
+      "stem": "Willem Hondius after Andreas Gartner - Portrait of Henricus Nicolai Gdansk engraving 1650 (Polona G.1610 Sz.7)",
+      "description_en": "1650 Baroque copperplate portrait of Gdańsk philosopher and theologian Henricus (Heinrich) Nicolai (1605–1660), engraved by Willem Hondius (after 1597–1652) after Andreas Gartner. National Library of Poland (G.1610/Sz.7), 27.8 MP scan.",
+      "categories": [
+        "Willem Hondius",
+        "1650 prints"
+      ],
+      "date_override": "1650"
+    },
+    {
+      "seq": 21,
+      "stem": "Wincenty Smokowski after Maciej Schilling - Portrait of Katarzyna Przybylo print 1844 (Polona G.13042 I)",
+      "description_en": "1844 historical portrait engraving of 16th-century burgher wife Katarzyna Przybyło (dated 1534 in plate), engraved by Wincenty Smokowski (1797–1876) after Maciej Schilling. National Library of Poland (G.13042/I), 9.9 MP scan.",
+      "categories": [
+        "Wincenty Smokowski",
+        "1844 prints"
+      ],
+      "date_override": "1844"
+    },
+    {
+      "seq": 22,
+      "stem": "Gerard Edelinck - Portrait of cryptographer Antoine Rossignol copperplate engraving 1696 65 MP (Polona G.28046 II)",
+      "description_en": "1696 Baroque engraved portrait of French Royal cryptographer Antoine Rossignol (1600–1682) by Gérard Edelinck (1640–1707), from Charles Perrault's Les Hommes illustres. National Library of Poland (G.28046/II), 64.8 MP full-resolution scan.",
+      "categories": [
+        "Gérard Edelinck",
+        "Antoine Rossignol",
+        "1696 prints"
+      ],
+      "date_override": "1696"
+    },
+    {
+      "seq": 23,
+      "stem": "Gerard Edelinck - Portrait of sculptor Jacques Sarrazin copperplate engraving 1700 67 MP (Polona G.28176 II)",
+      "description_en": "1700 Baroque engraved portrait of French Baroque sculptor Jacques Sarrazin (1592–1660) by Gérard Edelinck (1640–1707), from Charles Perrault's Les Hommes illustres. National Library of Poland (G.28176/II), 67.3 MP full-resolution scan.",
+      "categories": [
+        "Gérard Edelinck",
+        "1700 prints"
+      ],
+      "date_override": "1700"
+    },
+    {
+      "seq": 25,
+      "stem": "Karol Beyer - Exhibition of Antiquities and Art Monuments in Krakow 1858-1859 Plate 26 albumen photograph 1859 72 MP (Polona F.120115 V)",
+      "description_en": "Monumental 1859 albumen plate photograph (Plate 26) documenting historical Polish artifacts at the Exhibition of Antiquities and Art Monuments in Kraków (1858/1859), by pioneer Warsaw photographer Karol Beyer (1818–1877). National Library of Poland (F.120115/V), 72.3 MP full-resolution scan.",
+      "categories": [
+        "Karol Beyer",
+        "1859 photographs",
+        "Kraków in the 19th century"
+      ],
+      "date_override": "1859"
+    },
+    {
+      "seq": 26,
+      "stem": "Karol Beyer - Exhibition of Antiquities and Art Monuments in Krakow 1858-1859 Plate 13 albumen photograph 1859 72 MP (Polona F.120111 V)",
+      "description_en": "Monumental 1859 albumen plate photograph (Plate 13) documenting medieval and Renaissance artifacts at the Exhibition of Antiquities and Art Monuments in Kraków (1858/1859), by Karol Beyer (1818–1877). National Library of Poland (F.120111/V), 72.5 MP full-resolution scan.",
+      "categories": [
+        "Karol Beyer",
+        "1859 photographs",
+        "Kraków in the 19th century"
+      ],
+      "date_override": "1859"
+    },
+    {
+      "seq": 29,
+      "stem": "Karol Beyer - Exhibition of Antiquities and Art Monuments in Krakow 1858-1859 Plate 14 albumen photograph 1859 72 MP (Polona F.120112 V)",
+      "description_en": "Monumental 1859 albumen plate photograph (Plate 14) documenting historical liturgical and artistic treasures at the Exhibition of Antiquities and Art Monuments in Kraków (1858/1859), by Karol Beyer (1818–1877). National Library of Poland (F.120112/V), 72.5 MP full-resolution scan.",
+      "categories": [
+        "Karol Beyer",
+        "1859 photographs",
+        "Kraków in the 19th century"
+      ],
+      "date_override": "1859"
+    },
+    {
+      "seq": 30,
+      "stem": "Ignacy Krieger - Krakow Barbican Rotunda by St. Florian Gate albumen photograph ca 1870 49 MP (Polona F.17803 AFF.III-42)",
+      "description_en": "Ca. 1870 large-format albumen photograph of the Gothic Kraków Barbican (Rotunda przy Bramie Floriańskiej) by Kraków master photographer Ignacy Krieger (1820–1889). National Library of Poland (F.17803/AFF.III-42), 48.8 MP full-resolution scan.",
+      "categories": [
+        "Ignacy Krieger",
+        "Barbakan in Kraków",
+        "1870s photographs"
+      ],
+      "date_override": "ca. 1870"
+    },
+    {
+      "seq": 31,
+      "stem": "Jan Peszke - Divertissement pour le piano-forte dedicated to Maria Szymanowska Cybulski title page Warsaw 1816 (Polona BJ Muz. 19973 III)",
+      "description_en": "1816 Warsaw engraved title page of Polish composer Jan Peszke's (1787–1830) Divertissement pour le piano-forte dedicated to pianist-composer Maria Szymanowska, published by Izydor Józef Cybulski. Jagiellonian Library (BJ Muz. 19973 III), 14.0 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Maria Agata Szymanowska",
+        "1810s music",
+        "Biblioteka Jagiellońska"
+      ],
+      "date_override": "1816"
+    },
+    {
+      "seq": 33,
+      "stem": "Vincenzo Bellini edited by Arthur Sullivan - La Sonnambula Boosey vocal score title page London ca 1865 (Polona Mus.II.21.757 Cim.)",
+      "description_en": "Ca. 1865 London Royal Edition vocal score title page of Vincenzo Bellini's (1801–1835) opera La Sonnambula, edited by Sir Arthur Sullivan (1842–1900) and published by Boosey & Co. National Library of Poland (Mus.II.21.757 Cim.), 22.6 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Vincenzo Bellini",
+        "Arthur Sullivan",
+        "1860s music"
+      ],
+      "date_override": "ca. 1865"
+    },
+    {
+      "seq": 35,
+      "stem": "Johann Strauss II - Marche egyptienne Op. 335 Kaufmann lithographed title page Warsaw 1870 (Polona Mus.III.162.100 Cim.)",
+      "description_en": "1870 Warsaw lithographed title page of Johann Strauss II's (1825–1899) Marche égyptienne (Egyptian March, Op. 335), published by Józef Kaufmann (lithography by J. Müller). National Library of Poland (Mus.III.162.100 Cim.), 23.2 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Johann Strauss II",
+        "1870s music"
+      ],
+      "date_override": "1870"
+    },
+    {
+      "seq": 36,
+      "stem": "Gustav Schumann - Grande Fantaisie sur Lucrezia Borgia de Donizetti Op. 3 Bote und Bock title page Berlin 1843 (Polona Mus.III.152.900)",
+      "description_en": "1843 Berlin ornamental title page of German composer Gustav Schumann's (1815–1889) Grande Fantaisie sur des motifs de l'opéra Lucrezia Borgia de Donizetti, Op. 3, published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.152.900), 23.1 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gaetano Donizetti",
+        "1840s music"
+      ],
+      "date_override": "1843"
+    },
+    {
+      "seq": 37,
+      "stem": "Gaetano Donizetti - Belisario Bernstein lithographed title page Warsaw 1850 (Polona Mus.III.163.404)",
+      "description_en": "1850 Warsaw lithographed title page of excerpts from Gaetano Donizetti's (1797–1848) opera Belisario, published by Karol Bernstein (lithography by J. Müller). National Library of Poland (Mus.III.163.404), 11.7 MP scan.",
+      "categories": [
+        "Title pages of sheet music",
+        "Gaetano Donizetti",
+        "1850s music"
+      ],
+      "date_override": "1850"
+    }
+  ]
+}
