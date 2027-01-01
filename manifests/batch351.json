@@ -1,0 +1,287 @@
+{
+	"batch": 351,
+	"description": "Polona Batch 351 (32 MP 1494 Strasbourg Martin Flach Jean Gerson pilgrim woodcut incunabulum & 1573 Paris Francois Bauduin Ad Academiam Cracoviensem Czartoryski Library, 131 MP 1696 Erik Dahlbergh Danzig & Wisloujscie panorama/plan & 52 MP 1807 Weimar Danzig harbor map, 64 MP pre-1762 Bartolomeo Francesco Rastrelli Fourth Winter Palace polychrome parquet floor design, four 1777-1791 Daniel Chodowiecki etchings & two 1820-1829 Fryderyk Dietrich Warsaw views of St. Alexander Church & Lazienki Palace, five 1872-1890 Warsaw Karoli & Pusch portraits incl. Bishop Juliusz Bursche & Helena Paderewska plus Konrad Brandel i Spolka portrait, 1863 Wedrowiec Series 1 Vol. 1 No. 2, 1852 Dresden Karol Lipinski edition of Joseph Haydn String Quartets / Jozef Wieniawski / Donizetti scores)",
+	"creator_death_years": {
+		"Gerson, Ioannes": 1429,
+		"Bauduin, François (1520-1573)": 1573,
+		"Dahlbergh, Erik (1625-1703)": 1703,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771)": 1771,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Wieniawski, Józef (1837-1912)": 1912,
+		"Donizetti, Gaetano (1797-1848)": 1848,
+		"Haydn, Joseph (1732-1809)": 1809
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jean Gerson - Opera full-page pilgrim woodcut incunabulum opening Strasbourg Martin Flach 1494 (Polona Inc.299.III)",
+			"description_en": "1494 Strasbourg incunabulum double-page spread featuring the famous full-page Gothic woodcut of Chancellor Jean Gerson (1363–1429) as a pilgrim facing the opening text of his Opera, printed by Martin Flach. Franciscan Order Library (Inc.299.III), 31.6 MP full-resolution scan.",
+			"categories": [
+				"1494 books",
+				"Latin-language books",
+				"Jean Gerson"
+			],
+			"date_override": "1494"
+		},
+		{
+			"seq": 5,
+			"stem": "Francois Bauduin - Ad Academiam Cracoviensem Disputatio Renaissance title page Paris 1573 (Polona 139 II Cim)",
+			"description_en": "1573 Paris Renaissance title page with olive-tree printer's device of French jurist François Bauduin's (1520–1573) Ad Academiam Cracoviensem Disputatio (addressed to Kraków Academy during the Polish royal election of Henry of Valois), printed by Pierre L'Huillier. Princes Czartoryski Library in Kraków (139 II Cim), 22.6 MP scan.",
+			"categories": [
+				"1573 books",
+				"Latin-language books",
+				"Title pages",
+				"Czartoryski Library in Kraków"
+			],
+			"date_override": "1573"
+		},
+		{
+			"seq": 10,
+			"stem": "Erik Dahlbergh - Ichnographia Urbi Gedani et Castelli Weichselmunde Gdansk plan and panorama Nuremberg 1696 131 MP (Polona ZZK 16 780)",
+			"description_en": "Monumental 1696 Nuremberg copperplate plate combining a sweeping panoramic prospect of Gdańsk above a detailed fortification plan of the city and Wisłoujście Fortress (Ichnographia Urbi Gedani et Castelli ad ostium Vistulae vulgo Weichselmünde), by Swedish military architect Erik Dahlbergh (1625–1703) for Samuel Pufendorf's history, published by Christoph Riegel. National Library of Poland (ZZK 16 780), 130.9 MP full-resolution scan.",
+			"categories": [
+				"1696 maps",
+				"Old maps of Gdańsk",
+				"Erik Dahlbergh"
+			],
+			"date_override": "1696"
+		},
+		{
+			"seq": 11,
+			"stem": "Charte der Stadt und des Hafens von Dantzig Siege of Danzig map Weimar 1807 52 MP (Polona ZZK 55 049 A)",
+			"description_en": "1807 Weimar copperplate military map of Gdańsk, its harbor, and surrounding Vistula Delta terrain during the 1807 Napoleonic Siege of Danzig (Charte der Stadt und des Hafens von Dantzig und der umliegenden Gegend), published by Landes-Industrie-Comptoir Weimar. National Library of Poland (ZZK 55 049 A), 51.6 MP full-resolution scan.",
+			"categories": [
+				"1807 maps",
+				"Old maps of Gdańsk",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1807",
+			"author_override": "Landes-Industrie-Comptoir (Weimar, 1807)"
+		},
+		{
+			"seq": 14,
+			"stem": "Bartolomeo Francesco Rastrelli - Fourth Winter Palace polychrome inlaid parquet floor watercolor design pre-1762 64 MP (Polona R.5403)",
+			"description_en": "Pre-1762 Saint Petersburg Baroque architectural watercolor drawing by imperial court architect Bartolomeo Francesco Rastrelli (ca. 1700–1771) showing an ornate polychrome inlaid wooden parquet floor design with floral medallion, trellis, and checkerboard borders for the Fourth Winter Palace. National Library of Poland (R.5403), 63.6 MP full-resolution scan.",
+			"categories": [
+				"Winter Palace",
+				"Architectural drawings"
+			],
+			"date_override": "pre-1762"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Denis Diderot Jacques le Fataliste etching 1791 (Polona G.963 Sz.)",
+			"description_en": "1791 Enlightenment book illustration etching for Denis Diderot's novel Jacques le Fataliste (Miła gospodyni w roli rozjemczyni) by Daniel Chodowiecki (1726–1801). National Library of Poland (G.963/Sz.), 7.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1791 prints"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 17,
+			"stem": "Fryderyk Krzysztof Dietrich - View of St. Alexander Church toward Nowy Swiat Street Warsaw 1827-1829 (Polona G.33971)",
+			"description_en": "1827–1829 Warsaw architectural aquatint depicting St. Alexander's Church on Three Crosses Square looking toward Nowy Świat Street (Widok kościoła św. Alexandra ku ulicy Nowy Świat w Warszawie), by Fryderyk Krzysztof Dietrich (1779–1847), published by Antoni Dal Trozzo. National Library of Poland (G.33971), 4.7 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Saint Alexander church in Warsaw",
+				"1829 prints"
+			],
+			"date_override": "1827-1829"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Die Monate oder Jahreszeiten Plate 1 rustic winter hearth etching 1777 (Polona G.13.164)",
+			"description_en": "1777 calendar etching (No. 1 from Die Monate oder auch Jahreszeiten genannt) depicting a peasant family gathered around a hearth, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.13.164), 1.3 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1777 prints"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 19,
+			"stem": "Fryderyk Krzysztof Dietrich - Vue du Chateau et de l Amphitheatre a Lazienki Warsaw 1820 (Polona G.34020 WAF.663)",
+			"description_en": "1820 Warsaw pastoral aquatint depicting the Palace on the Isle and the Island Amphitheatre across the pond in Royal Łazienki Park (Vue du Château et de l'Amphithéâtre à Łazienki), by Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.34020/WAF.663), 6.0 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Palace on the Water",
+				"1820 prints"
+			],
+			"date_override": "1820"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Memorial vignette portrait of Elisabeth 1778 (Polona G.1272)",
+			"description_en": "1778 Baroque-Neoclassical memorial portrait etching inscribed Elisabeth geb. den 22. May 1770, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1272), 1.1 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Illustration to Thomas Amory Life of John Buncle Plate 15 etching 1778 (Polona G.1259 Sz.)",
+			"description_en": "1778 copperplate illustration (Plate 15, Miss West's tale) for the German edition of Thomas Amory's novel The Life of John Buncle (Johann Bunkels Leben), by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1259/Sz.), 24.7 MP scan.",
+			"categories": [
+				"Prints by Daniel Chodowiecki",
+				"1778 prints"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 22,
+			"stem": "Karoli and Pusch - Portrait of an unidentified young woman cabinet photograph Warsaw ca 1880 (Polona F.119271 G)",
+			"description_en": "Ca. 1880 Warsaw studio cabinet albumen portrait of an unidentified young woman, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902, ul. Miodowa 4, Warsaw). National Library of Poland (F.119271/G), 10.5 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902), Warsaw"
+		},
+		{
+			"seq": 23,
+			"stem": "Karoli and Pusch - Portrait of young Juliusz Bursche carte-de-visite photograph Warsaw 1880-1884 (Polona F.94856 W)",
+			"description_en": "1880–1884 Warsaw studio carte-de-visite albumen portrait of young Juliusz Bursche (1862–1942), later Bishop of the Evangelical-Augsburg Church in Poland, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902). National Library of Poland (F.94856/W), 3.7 MP scan.",
+			"categories": [
+				"Juliusz Bursche",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1880-1884",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902), Warsaw"
+		},
+		{
+			"seq": 24,
+			"stem": "Konrad Brandel i Spolka - Portrait of an unidentified bearded gentleman photograph Warsaw 1865-1870 (Polona F.29908 W)",
+			"description_en": "1865–1870 Warsaw studio albumen portrait of an unidentified bearded gentleman, photographed by Konrad Brandel i Spółka (Konrad Brandel 1838–1920, Władysław Brandel 1839–1896, and Marcin Olszyński 1829–1904, Warsaw). National Library of Poland (F.29908/W), 14.3 MP scan.",
+			"categories": [
+				"Konrad Brandel",
+				"1860s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1865-1870",
+			"author_override": "Konrad Brandel i Spółka (Konrad Brandel 1838–1920, Władysław Brandel 1839–1896, and Marcin Olszyński 1829–1904), Warsaw"
+		},
+		{
+			"seq": 26,
+			"stem": "Karoli and Pusch - Portrait of a gentleman with spectacles from the Fitzke circle Warsaw 1876-1890 (Polona F.119069 AFF.III-148)",
+			"description_en": "1876–1890 Warsaw studio carte-de-visite albumen portrait of a gentleman wearing pince-nez spectacles (Fitzke–Heise–Guthke family circle), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902). National Library of Poland (F.119069/AFF.III-148), 4.1 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1876-1890",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902), Warsaw"
+		},
+		{
+			"seq": 27,
+			"stem": "Karoli and Pusch - Portrait of a mustachioed gentleman from the Fitzke circle Warsaw 1876-1890 (Polona F.119053 AFF.III-148)",
+			"description_en": "1876–1890 Warsaw studio carte-de-visite albumen portrait of a mustachioed gentleman (Fitzke–Heise–Guthke family circle), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902). National Library of Poland (F.119053/AFF.III-148), 4.2 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1876-1890",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902), Warsaw"
+		},
+		{
+			"seq": 28,
+			"stem": "Karoli and Pusch - Portrait of Helena Paderewska nee Rosen carte-de-visite photograph Warsaw 1872 (Polona F.6794)",
+			"description_en": "1872 Warsaw studio carte-de-visite albumen portrait of young Helena Paderewska née Rosen (1856–1934, social activist and wife of Ignacy Jan Paderewski) with contemporary dedication on verso, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902). National Library of Poland (F.6794), 4.7 MP scan.",
+			"categories": [
+				"Helena Paderewska",
+				"1872 photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1872",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–ca. 1915 and Maurycy Pusch 1828–1901/1902), Warsaw"
+		},
+		{
+			"seq": 29,
+			"stem": "Wedrowiec illustrated weekly Series 1 Vol. 1 No. 2 15 January 1863 front page Warsaw (Polona P.35011 A)",
+			"description_en": "Early inaugural-month front page of the Warsaw illustrated weekly magazine Wędrowiec (Series 1, Vol. 1, No. 2, 15 January 1863, featuring a woodcut view of Estremoz in Portugal), published by Józef Unger (1817–1874). National Library of Poland (P.35011 A), 13.4 MP scan.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1863 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1863-01-15",
+			"author_override": "Wędrowiec, published by Józef Unger (Warsaw, 1863)"
+		},
+		{
+			"seq": 30,
+			"stem": "Jozef Wieniawski - Souvenir d une valse Wspomnienie walca Op. 18 Ruch Muzyczny title page Warsaw ca 1870 (Polona Mus.III.62.807)",
+			"description_en": "Ca. 1870 Warsaw title page of Józef Wieniawski's (1837–1912) Souvenir d'une valse (Wspomnienie walca, Op. 18), published by Redakcja Ruchu Muzycznego. National Library of Poland (Mus.III.62.807), 20.8 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Gaetano Donizetti - Opera Lucrezia Borgia No. 3 Cavatine Klukowski score page Warsaw 1850 (Polona Mus.III.112.556 Cim.)",
+			"description_en": "1850 Warsaw engraved score page of No. 3 Cavatine from Gaetano Donizetti's (1797–1848) opera Lucrezia Borgia, published by Ignacy Klukowski. National Library of Poland (Mus.III.112.556 Cim.), 24.2 MP scan.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"1850s music"
+			],
+			"date_override": "1850"
+		},
+		{
+			"seq": 32,
+			"stem": "Gaetano Donizetti - Cavatina Juz wiec skonal syn moj drogi Gebethner and Wolff score Warsaw ca 1860 (Polona Mus.III.154.019)",
+			"description_en": "Ca. 1860 Warsaw vocal score page of Gaetano Donizetti's (1797–1848) Cavatina Już więc skonał syn mój drogi, published by Gebethner & Wolff. National Library of Poland (Mus.III.154.019), 28.9 MP scan.",
+			"categories": [
+				"Gaetano Donizetti",
+				"Sheet music",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Wieniawski - Valse de concert Op. 3 Koreywo ornamental title page Kyiv 1875 (Polona Mus.III.153.930)",
+			"description_en": "1875 Kyiv floral-bordered musical title page of Józef Wieniawski's (1837–1912) Valse de concert pour le piano, Op. 3 (dedicated to Antoine François Marmontel), published by Bolesław Bernard Koreywo (1843–1912). National Library of Poland (Mus.III.153.930), 23.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Wieniawski",
+				"1870s music"
+			],
+			"date_override": "1875"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Wieniawski - Piesn bez slow dedicated to Princess Janina Czetwertynska Ruch Muzyczny Warsaw 1858 (Polona Mus.III.78.754 Cim.)",
+			"description_en": "1858 Warsaw Ruch Muzyczny musical supplement featuring Józef Wieniawski's (1837–1912) Pieśń bez słów dedicated to Princess Janina Czetwertyńska. National Library of Poland (Mus.III.78.754 Cim.), 16.4 MP scan.",
+			"categories": [
+				"Józef Wieniawski",
+				"Sheet music",
+				"1850s music"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 36,
+			"stem": "Joseph Haydn edited by Karol Lipinski - Complete String Quartets Vol. 3 title page Dresden 1852 (Polona Mus.III.128.994 3 Cim)",
+			"description_en": "1852 Dresden engraved title page of Volume 3 of Joseph Haydn's (1732–1809) Vollständige Sammlung der Quartetten, edited by Polish violinist-composer Karol Józef Lipiński (1790–1861) and published by Wilhelm Paul. National Library of Poland (Mus.III.128.994/3 Cim), 13.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Joseph Haydn",
+				"Karol Lipiński",
+				"1850s music"
+			],
+			"date_override": "1852"
+		}
+	]
+}
