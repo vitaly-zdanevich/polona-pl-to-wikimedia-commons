@@ -1,0 +1,289 @@
+{
+	"batch": 374,
+	"summary": "Polona Batch 374 (37 MP 1500 Nuremberg Jan Haller Missale Cracoviense & 1505 Leipzig Konrad Kachelofen Breviarium Caminense, five 51-186 MP maps incl. 186 MP 1838 & 81 MP 1842 Weimar Carl Ferdinand Weiland Europa, 165 MP 1688 Amsterdam Frederick de Wit Tabula Russia vulgo Moscovia, 138 MP 1837 Leipzig Streit Europa & 51 MP 1879 Vienna Kozenn/Janota/Gustawicz Polish Europa, eight 46-75 MP 1838-1858 Paul Gavarni lithographs incl. 75 MP hand-colored D apres nature, two 1862 Karol Beyer Warsaw architectural photographs of Lazienki Palace & Roads and Bridges Building, 1885 Milan Ricordi Giacomo Puccini Le Villi first vocal score title page, 1851-1885 Chopin Op. 36/40/57/71, Jozef Nowakowski Op. 25 dedicated to Chopin & Adolf Rzepko Moniuszko Verbum nobile scores)",
+	"creator_death_years": {
+		"Weiland, Carl Ferdinand (1782-1847)": 1847,
+		"Streit, Friedrich Wilhelm (1772-1839)": 1839,
+		"Gavarni, Paul (1804-1866). Rytownik": 1866,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Puccini, Giacomo (1858-1924)": 1924,
+		"Rzepko, Adolf (1825-1892)": 1892,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Nowakowski, Józef (1800-1865)": 1865
+	},
+	"items": [
+		{
+			"seq": 6,
+			"stem": "Breviarium iuxta ritum dioecesis Caminensis red-and-black Renaissance leaf Leipzig Konrad Kachelofen 1505 (Polona SD XVI.O.3261)",
+			"description_en": "1505 Leipzig red-and-black Renaissance liturgical leaf from the Breviarium iuxta ritum dioecesis Caminensis (Kamień Pomorski Breviary), printed by Konrad Kachelofen (1450–1529) for Petrus Wernizer and Albert Bucholtz. National Library of Poland (SD XVI.O.3261), 7.0 MP scan.",
+			"categories": [
+				"1505 books",
+				"Latin-language books",
+				"Breviaries",
+				"Konrad Kachelofen",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1505",
+			"author_override": "Printed by Konrad Kachelofen (1450–1529), Leipzig 1505"
+		},
+		{
+			"seq": 7,
+			"stem": "Missale Cracoviense privilege leaf issued by Cardinal Fryderyk Jagiellonczyk Nuremberg Jan Haller 1500 37 MP (Polona BJ St. Dr. Inc. 2849)",
+			"description_en": "1500 Nuremberg rubricated Gothic incunabulum privilege leaf of the Missale Cracoviense issued by Cardinal Fryderyk Jagiellończyk, Archbishop of Gniezno and Bishop of Kraków, published by Jan Haller (ca. 1467–1525). Jagiellonian Library (BJ St. Dr. Inc. 2849), 36.7 MP scan.",
+			"categories": [
+				"1500 books",
+				"Latin-language books",
+				"Missals",
+				"Johann Haller (printer)",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1500",
+			"author_override": "Published by Jan Haller (ca. 1467–1525), Nuremberg 1500"
+		},
+		{
+			"seq": 9,
+			"stem": "Blasius Kozenn Eugeniusz Janota and Bronislaw Gustawicz - Europa Polish-language map Vienna Holzel 1879 51 MP (Polona ZZK 9 334)",
+			"description_en": "1879 Vienna Polish-language physical-political map of Europe (Europa) edited by Blasius Kozenn (1821–1871), Eugeniusz Janota (1823–1878), and Bronisław Gustawicz (1852–1916), published by Eduard Hölzel's Geographisches Institut. National Library of Poland (ZZK 9 334), 50.9 MP full-resolution scan.",
+			"categories": [
+				"1879 maps",
+				"Old maps of Europe",
+				"Blasius Kozenn",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1879",
+			"author_override": "Blasius Kozenn (1821–1871), Eugeniusz Janota (1823–1878), and Bronisław Gustawicz (1852–1916), Vienna 1879"
+		},
+		{
+			"seq": 11,
+			"stem": "Carl Ferdinand Weiland - Europa hand-colored map Weimar Geographisches Institut 1842 81 MP (Polona 6 VII)",
+			"description_en": "1842 Weimar hand-colored copperplate map of Europe (Europa), compiled by Carl Ferdinand Weiland (1782–1847), engraved by W. Kratz, and published by the Geographisches Institut. Wojewódzka Biblioteka Publiczna w Lublinie (6/VII), 80.5 MP full-resolution scan.",
+			"categories": [
+				"1842 maps",
+				"Old maps of Europe",
+				"Carl Ferdinand Weiland",
+				"German-language maps"
+			],
+			"date_override": "1842"
+		},
+		{
+			"seq": 12,
+			"stem": "Carl Ferdinand Weiland - Europa monumental copperplate map Weimar Geographisches Institut 1838 186 MP (Polona ZZK 8 769)",
+			"description_en": "Monumental 1838 Weimar hand-colored copperplate map of Europe (Europa), compiled by Carl Ferdinand Weiland (1782–1847), engraved by W. Kratz, and published by the Geographisches Institut. National Library of Poland (ZZK 8 769), 185.7 MP full-resolution scan.",
+			"categories": [
+				"1838 maps",
+				"Old maps of Europe",
+				"Carl Ferdinand Weiland",
+				"German-language maps"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 13,
+			"stem": "Friedrich Wilhelm Streit - Europa copperplate map Leipzig Hinrichs 1837 138 MP (Polona ZZK 3 083)",
+			"description_en": "Monumental 1837 Leipzig hand-colored copperplate map of Europe (Europa) with statistical tables, compiled by Friedrich Wilhelm Streit (1772–1839), engraved by Heinrich Leutemann, and published by J. C. Hinrichs. National Library of Poland (ZZK 3 083), 137.8 MP full-resolution scan.",
+			"categories": [
+				"1837 maps",
+				"Old maps of Europe",
+				"German-language maps"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 14,
+			"stem": "Frederick de Wit and Jan L Huilier - Tabula Russia vulgo Moscovia Baroque map Amsterdam 1688 165 MP (Polona ZZK 9 431)",
+			"description_en": "Monumental 1688 Amsterdam hand-colored Baroque copperplate map of Russia and Muscovy with an allegorical trade-and-fur-tribute cartouche (Tabula Russia vulgo Moscovia), engraved by Jan L'Huilier and published by Frederick de Wit (1630–1706). National Library of Poland (ZZK 9 431), 164.6 MP full-resolution scan.",
+			"categories": [
+				"1688 maps",
+				"Old maps of Russia",
+				"Frederick de Wit",
+				"Latin-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1688",
+			"author_override": "Published by Frederick de Wit (1630–1706), engraved by Jan L'Huilier (Amsterdam, 1688)"
+		},
+		{
+			"seq": 16,
+			"stem": "Paul Gavarni - D apres nature hand-colored Parisian character lithograph 1858 75 MP (Polona G.51229 II)",
+			"description_en": "1858 hand-colored satirical character lithograph from the series D'après nature by French illustrator Paul Gavarni (1804–1866). National Library of Poland (G.51229/II), 75.1 MP full-resolution scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1858 prints"
+			],
+			"date_override": "1858"
+		},
+		{
+			"seq": 17,
+			"stem": "Paul Gavarni - Le Manteau d arlequin No. 11 Parisian lithograph 1852 57 MP (Polona G.51220 II)",
+			"description_en": "1852 satirical Parisian lithograph (Le Manteau d'arlequin, No. 11) by French illustrator Paul Gavarni (1804–1866). National Library of Poland (G.51220/II), 57.3 MP full-resolution scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1852 prints"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 18,
+			"stem": "Paul Gavarni - Le Manteau d arlequin No. 12 Parisian lithograph 1852 46 MP (Polona G.51221 II)",
+			"description_en": "1852 satirical Parisian lithograph (Le Manteau d'arlequin, No. 12) by French illustrator Paul Gavarni (1804–1866). National Library of Poland (G.51221/II), 46.0 MP scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1852 prints"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 19,
+			"stem": "Paul Gavarni - Le Carnaval masked ball lithograph Paris 1838 66 MP (Polona G.51217 II)",
+			"description_en": "1838 Parisian satirical masked-ball lithograph from the series Le Carnaval (La Caricature) by Paul Gavarni (1804–1866). National Library of Poland (G.51217/II), 66.4 MP full-resolution scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1838 prints"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 20,
+			"stem": "Paul Gavarni - Les Actrices theatrical backstage lithograph Paris ca 1840 64 MP (Polona G.51222 II)",
+			"description_en": "Ca. 1840 Parisian satirical theatrical lithograph from the series Les Actrices (Le Charivari) by Paul Gavarni (1804–1866). National Library of Poland (G.51222/II), 64.1 MP full-resolution scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1840 prints"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 21,
+			"stem": "Paul Gavarni - Impressions de menage domestic satire lithograph Paris 1843 64 MP (Polona G.51227 II)",
+			"description_en": "1843 Parisian satirical lithograph from the series Impressions de ménage (Le Charivari) by Paul Gavarni (1804–1866). National Library of Poland (G.51227/II), 64.2 MP full-resolution scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1843 prints"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 22,
+			"stem": "Paul Gavarni - Politique des femmes Parisian genre lithograph 1839 63 MP (Polona G.51224 II)",
+			"description_en": "1839 Parisian satirical genre lithograph from the series Politique des femmes (Le Charivari) by Paul Gavarni (1804–1866). National Library of Poland (G.51224/II), 63.4 MP full-resolution scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1839 prints"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 23,
+			"stem": "Paul Gavarni - Nuances du sentiment Parisian genre lithograph 1839 64 MP (Polona G.51223 II)",
+			"description_en": "1839 Parisian satirical salon lithograph from the series Nuances du sentiment (Le Charivari) by Paul Gavarni (1804–1866). National Library of Poland (G.51223/II), 64.1 MP full-resolution scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1839 prints"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Palace on the Water in Lazienki Park Warsaw photograph 1862 (Polona F.115633)",
+			"description_en": "1862 early Warsaw albumen architectural photograph of the Palace on the Water in Łazienki Park (Łazienki) by pioneering Polish photographer Karol Beyer (1818–1877). National Library of Poland (F.115633), 6.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Palace on the Water",
+				"1862 photographs"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Department of Roads and Bridges Building Warsaw photograph 1862 (Polona F.115625 IV)",
+			"description_en": "1862 early Warsaw albumen architectural photograph of the Department of Roads and Bridges building (Zakład dróg i mostów) by pioneering Polish photographer Karol Beyer (1818–1877). National Library of Poland (F.115625/IV), 6.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1862 photographs"
+			],
+			"date_override": "1862"
+		},
+		{
+			"seq": 28,
+			"stem": "Giacomo Puccini - Le Villi opera-ballo first vocal score title page Milan Ricordi 1885 (Polona Mus.II.25.718)",
+			"description_en": "1885 Milan first published vocal score title page of Italian composer Giacomo Puccini's (1858–1924) debut opera-ballet Le Villi (libretto by Ferdinando Fontana, 1850–1919; piano reduction by Carlo Chiusuri, ca. 1840–ca. 1910), published by R. Stabilimento Ricordi. National Library of Poland (Mus.II.25.718), 15.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Le Villi"
+			],
+			"date_override": "1885"
+		},
+		{
+			"seq": 29,
+			"stem": "Adolf Rzepko after Stanislaw Moniuszko - Portefeuille des jeunes pianistes Op. 12 No. 7 Verbum nobile title page Warsaw ca 1885 (Polona Mus.III.162.647)",
+			"description_en": "Ca. 1885 Warsaw lithographed title page of Adolf Rzepko's (1825–1892) Portefeuille des jeunes pianistes Op. 12 No. 7 on Stanisław Moniuszko's (1819–1872) comic opera Verbum nobile, published by Gebethner & Wolff. National Library of Poland (Mus.III.162.647), 24.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Stanisław Moniuszko",
+				"1880s music"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 30,
+			"stem": "Frederic Chopin - Deux Polonoises Op. 40 dedicated to Jules Fontana title page Leipzig Breitkopf und Hartel ca 1860 (Polona Mus.III.128.815 Cim.)",
+			"description_en": "Ca. 1860 Leipzig calligraphic engraved title page of Frédéric Chopin's (1810–1849) Deux Polonoises pour le piano Op. 40 (including the Military Polonaise), dedicated to Julian Fontana and published by Breitkopf & Härtel. National Library of Poland (Mus.III.128.815 Cim.), 22.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Frédéric Chopin",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 31,
+			"stem": "Frederic Chopin - Berceuse Op. 57 piano score opening Warsaw Gebethner i Wolff ca 1880 (Polona Mus.III.113.144)",
+			"description_en": "Ca. 1880 Warsaw engraved piano score opening of Frédéric Chopin's (1810–1849) Berceuse Op. 57 in D-flat major, published by Gebethner & Wolff. National Library of Poland (Mus.III.113.144), full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1880s music"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Nowakowski - 12 Etudes pour piano Op. 25 dedicated to Frederic Chopin red ornamental title page Leipzig Kistner ca 1870 (Polona Mus.III.120.400 1)",
+			"description_en": "Ca. 1870 Leipzig red ornamental lithographed title page of Józef Nowakowski's (1800–1865) 12 Études pour piano Op. 25 (Book 1, Nos. 1–6), dedicated to his friend Frédéric Chopin and published by Fr. Kistner. National Library of Poland (Mus.III.120.400/1), 20.1 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Józef Nowakowski",
+				"Frédéric Chopin",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Frederic Chopin - Impromptu Op. 36 piano score opening Paris Brandus 1851-1852 (Polona Mus.III.162.041 Cim.)",
+			"description_en": "1851–1852 Paris engraved piano score opening of Frédéric Chopin's (1810–1849) Impromptu No. 2 in F-sharp major Op. 36, published by Brandus et Cie. National Library of Poland (Mus.III.162.041 Cim.), 27.9 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1850s music"
+			],
+			"date_override": "1851-1852"
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin edited by Julian Fontana - 1re Polonaise Op. 71 No. 1 score opening Berlin Schlesinger ca 1860 (Polona BJ Muz. 10738 III 1)",
+			"description_en": "Ca. 1860 Berlin engraved piano score opening of Frédéric Chopin's (1810–1849) Polonaise in D minor Op. 71 No. 1, edited from posthumous manuscripts by Julian Fontana (1810–1869) and published by Schlesinger. Jagiellonian Library (BJ Muz. 10738 III 1), 12.7 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
