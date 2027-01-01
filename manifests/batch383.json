@@ -1,0 +1,244 @@
+{
+	"batch": 383,
+	"summary": "Polona Batch 383 (1612 Dobromil Jan Szeliga first printed edition of Wincenty Kadlubek Historia Polonica, 1499 Venice Dictys Cretensis Historia Troiana & 1500 Strasbourg Peter Comestor Historia Scholastica incunabula, 1510 Strasbourg Missale Cracoviense, 1680 Comenius Lexicon Januale & 1661 Amsterdam Michael Radau engraved frontispiece, four 31-194 MP maps incl. 194 MP 1706 Paris Guillaume Sanson & Alexis Hubert Jaillot L Europe, 179 MP 1793 Graz Kindermann Untersteiermark/Cillier Kreis, 81 MP 1750s Rigobert Bonne Empire d Allemagne & 1785 London Guthrie/Russell Europe, 1621-1622 Jacques Callot Florence Santa Maria Novella chariot race etching, 1828 Vienna Johann Nepomuk Hummel Piano Method, 1852-1859 Muzio Clementi Gradus ad Parnassum ed. Chrysander, three 1844-1869 Louis Spohr scores & three Lviv Alojzy Lipinski scores incl. 1883 Battle of Vienna bicentennial illustrated cover)",
+	"creator_death_years": {
+		"Pierre le Mangeur (1100?-1179?) Autor": 1179,
+		"Wincenty Kadłubek (błogosławiony ; 1150-1223)": 1223,
+		"Komenský, Jan Amos (1592-1670)": 1670,
+		"Radau, Michał (ca 1616-1687)": 1687,
+		"Bonne, Rigobert (1727-1795)": 1795,
+		"Kindermann, Joseph Karl (1744-1801)": 1801,
+		"Sanson, Guillaume (1633-1703). Autor": 1703,
+		"Callot, Jacques (1592-1635)": 1635,
+		"Hummel, Johann Nepomuk (1778-1837)": 1837,
+		"Spohr, Louis (1784-1859)": 1859,
+		"Spohr, Louis (1784-1859) Kompozytor": 1859,
+		"Clementi, Muzio (1752-1832)": 1832,
+		"Lipiński, Alojzy": 1887
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Peter Comestor - Historia Scholastica incunabulum title page Strasbourg Georg Husner 1500 (Polona SD Inc.F.1392 adl.)",
+			"description_en": "15 July 1500 Strasbourg Gothic incunabulum title page of medieval French theologian Peter Comestor's (ca. 1100–ca. 1179) biblical history Historia Scholastica, printed by Georg Husner (d. 1506). National Library of Poland (SD Inc.F.1392 adl.), 16.5 MP scan.",
+			"categories": [
+				"1500 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1500-07-15"
+		},
+		{
+			"seq": 2,
+			"stem": "Dictys Cretensis - Historia Troiana incunabulum title page Venice Francesco Faraoni 1499 (Polona BJ St. Dr. Inc. 41)",
+			"description_en": "1499 Venice Renaissance Roman-type incunabulum title page of Dictys Cretensis's Trojan War chronicle Historia Troiana (with Dares Phrygius, translated by Lucius Septimius), printed by Francesco Faraoni. Jagiellonian Library (BJ St. Dr. Inc. 41), 22.4 MP scan.",
+			"categories": [
+				"1499 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1499",
+			"author_override": "Dictys Cretensis, translated by Lucius Septimius, printed by Francesco Faraoni (Venice, 1499)"
+		},
+		{
+			"seq": 3,
+			"stem": "Missale Cracoviense red-and-black Renaissance title page Strasbourg Johann Knobloch 1510 (Polona SD XVI.Qu.268)",
+			"description_en": "14 October 1510 Strasbourg red-and-black Renaissance title page of the Missale Cracoviense with Hugh of Saint Victor's Expositio missae, printed by Johann Knobloch (d. 1528) for Mikołaj Szykwik. National Library of Poland (SD XVI.Qu.268), 11.1 MP scan.",
+			"categories": [
+				"1510 books",
+				"Latin-language books",
+				"Missals",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1510-10-14",
+			"author_override": "Printed by Johann Knobloch (d. 1528), Strasbourg, 14 October 1510"
+		},
+		{
+			"seq": 4,
+			"stem": "Wincenty Kadlubek - Historia Polonica first printed edition title page Dobromil Jan Szeliga 1612 (Polona SD XVII.2.808)",
+			"description_en": "1612 Dobromil editio princeps (first printed edition) title page of Bishop Wincenty Kadłubek's (1150–1223) medieval Polish chronicle Historia Polonica, published under the patronage of Jan Szczęsny Herburt (1567–1616) at the press of itinerant Polish printer Jan Szeliga (d. 1636). National Library of Poland (SD XVII.2.808), 2.4 MP scan.",
+			"categories": [
+				"1612 books",
+				"Latin-language books",
+				"Wincenty Kadłubek",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1612"
+		},
+		{
+			"seq": 5,
+			"stem": "Jan Amos Komensky - Lexicon Januale novissimum title page 1680 (Polona SD XVII.2.924)",
+			"description_en": "1680 Baroque title page of Jan Amos Komenský's (Comenius, 1592–1670) Latin-German etymological dictionary Lexicon Januale novissimum. National Library of Poland (SD XVII.2.924), 10.5 MP scan.",
+			"categories": [
+				"1680 books",
+				"Latin-language books",
+				"Comenius",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1680"
+		},
+		{
+			"seq": 6,
+			"stem": "Michael Radau - Orator extemporaneus Baroque engraved frontispiece Amsterdam Jacob van Meurs 1661 (Polona SD XVII.1.303)",
+			"description_en": "1661 Amsterdam Baroque allegorical copperplate frontispiece of Braunsberg Jesuit rhetorician Michael Radau's (1617–1687) Orator extemporaneus, published by Jacob van Meurs (ca. 1619–pre-1680). National Library of Poland (SD XVII.1.303), 2.8 MP scan.",
+			"categories": [
+				"1661 books",
+				"Latin-language books",
+				"Michael Radau",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1661"
+		},
+		{
+			"seq": 8,
+			"stem": "William Guthrie and John Russell - Europe from the best authorities map London 1785 (Polona ZZK 22 676)",
+			"description_en": "1785 London copperplate map of Europe (Europe from the best authorities), drawn by John Russell (fl. 1763–1824) for William Guthrie's (1708–1770) geographical grammar. National Library of Poland (ZZK 22 676), 31.1 MP scan.",
+			"categories": [
+				"1785 maps",
+				"Old maps of Europe",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1785",
+			"author_override": "Drawn by John Russell (fl. 1763–1824) for William Guthrie (1708–1770), London 1785"
+		},
+		{
+			"seq": 9,
+			"stem": "Rigobert Bonne and Pietro Scattaglia - Empire d Allemagne avec la Boheme et la Silesie map 1750s 81 MP (Polona ZZK 22 790)",
+			"description_en": "1750s copperplate map of the Holy Roman Empire, Bohemia, and Silesia (Empire d'Allemagne avec le Royaume de Bohême, la Silésie) by Rigobert Bonne (1727–1795), engraved by Pietro Scattaglia. National Library of Poland (ZZK 22 790), 80.8 MP full-resolution scan.",
+			"categories": [
+				"Old maps of Germany",
+				"Rigobert Bonne",
+				"French-language maps"
+			],
+			"date_override": "1750s"
+		},
+		{
+			"seq": 10,
+			"stem": "Joseph Karl Kindermann - Inner-Oesterreich Untersteyermark Cillier Kreis map Graz 1793 179 MP (Polona ZZK 10 990)",
+			"description_en": "Monumental 1793 Graz copperplate map of southern Lower Styria and the Celje district (Der südliche Theil von Untersteyermark oder der Cillier Kreis) from Inner-Oesterreich, compiled by Joseph Karl Kindermann (1744–1801), engraved by Keresztély Junker (1757–1841), and published by Franz Xaver Miller. National Library of Poland (ZZK 10 990), 179.1 MP full-resolution scan.",
+			"categories": [
+				"1793 maps",
+				"Old maps of Styria",
+				"German-language maps"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 11,
+			"stem": "Guillaume Sanson and Alexis Hubert Jaillot - L Europe monumental Baroque map Paris 1706 194 MP (Polona ZZK 6 A)",
+			"description_en": "Monumental 1706 Paris hand-colored Baroque copperplate wall map of Europe with an ornate allegorical cartouche (L'Europe divisée suivant l'estendue de ses principaux estats), compiled by French Royal Geographer Guillaume Sanson (1633–1703) and published by Alexis Hubert Jaillot (ca. 1632–1712). National Library of Poland (ZZK 6 A), 194.1 MP full-resolution scan.",
+			"categories": [
+				"1706 maps",
+				"Old maps of Europe",
+				"Guillaume Sanson",
+				"French-language maps"
+			],
+			"date_override": "1706"
+		},
+		{
+			"seq": 13,
+			"stem": "Jacques Callot - La course de chars sur la place Santa Maria Novella a Florence etching 1621-1622 (Polona G.2702 Sz.)",
+			"description_en": "1621–1622 Baroque copperplate etching depicting the Palio dei Cocchi chariot race on Piazza Santa Maria Novella in Florence (La course de chars sur la place Santa Maria Novella à Florence) by Lorraine master Jacques Callot (1592–1635). National Library of Poland (G.2702/Sz.), 13.6 MP scan.",
+			"categories": [
+				"Etchings by Jacques Callot",
+				"1620s prints"
+			],
+			"date_override": "1621-1622"
+		},
+		{
+			"seq": 23,
+			"stem": "Johann Nepomuk Hummel - Ausfuhrliche theoretisch-practische Anweisung zum Piano-Forte-Spiel Part 3 opening Vienna 1828 (Polona Mus.III.75.734 3 Cim.)",
+			"description_en": "1828 Vienna first-edition treatise opening page of Part 3 of Johann Nepomuk Hummel's (1778–1837) landmark piano method Ausführliche theoretisch-practische Anweisung zum Piano-Forte-Spiel, published by Tobias Haslinger. National Library of Poland (Mus.III.75.734/3 Cim.), 10.0 MP scan.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"Sheet music",
+				"1820s music"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 24,
+			"stem": "Louis Spohr - Troisieme grand duo concertant Op. 112 ornamental title page Dresden G. Paul pre-1844 (Polona Mus.III.79.060)",
+			"description_en": "Pre-1844 Dresden red-bordered ornamental lithographed title page of Louis Spohr's (1784–1859) Troisième grand duo concertant pour piano et violon Op. 112, published by G. Paul. National Library of Poland (Mus.III.79.060), 11.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Louis Spohr",
+				"1840s music"
+			],
+			"date_override": "pre-1844"
+		},
+		{
+			"seq": 25,
+			"stem": "Louis Spohr edited by Karl Rundnagel - Adagio fur Fagott und Pianoforte Op. 115 title page Mainz Schott 1869 (Polona Mus.III.96.185)",
+			"description_en": "1869 Mainz green lithographed title page of Louis Spohr's (1784–1859) Adagio in F major for bassoon and piano Op. 115, edited by Karl Rundnagel (1835–1911) and published by B. Schott's Söhne. National Library of Poland (Mus.III.96.185), 24.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Louis Spohr",
+				"1860s music"
+			],
+			"date_override": "1869"
+		},
+		{
+			"seq": 26,
+			"stem": "Muzio Clementi edited by Friedrich Chrysander - Gradus ad Parnassum Vol. 5 title page Wolfenbuttel Holle 1852-1859 (Polona Mus.III.75.735 1 Cim.)",
+			"description_en": "1852–1859 Wolfenbüttel engraved title page of Muzio Clementi's (1752–1832) pedagogical masterwork Gradus ad Parnassum (Compositionen Band 5), critically edited by musicologist Friedrich Chrysander (1826–1901) and published by L. Holle. National Library of Poland (Mus.III.75.735/1 Cim.), 26.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Muzio Clementi",
+				"1850s music"
+			],
+			"date_override": "1852-1859"
+		},
+		{
+			"seq": 27,
+			"stem": "Louis Spohr - Premiere Concertante pour 2 Violons Op. 48 title page Leipzig C. F. Peters 1853 (Polona Mus.III.88.973)",
+			"description_en": "1853 Leipzig calligraphic printed wrapper title page of Louis Spohr's (1784–1859) Première Concertante in A major for two violins and piano Op. 48, published by C. F. Peters. National Library of Poland (Mus.III.88.973), 23.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Louis Spohr",
+				"1850s music"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 28,
+			"stem": "Alojzy Lipinski - Glosy uczucia Mazury No. 2 ornamental title page Lviv ca 1860 31 MP (Polona Mus.III.154.370)",
+			"description_en": "Ca. 1860 Lviv Stauropigian Institute decorative lithographed title page of Alojzy Lipiński's (1841–1887) Głosy uczucia: Mazury No. 2, dedicated to Polish theater director Adam Miłaszewski. National Library of Poland (Mus.III.154.370), 30.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Alojzy Lipinski - Chocby az do rana Mazury pink ornamental title page Lviv ca 1865 (Polona Mus.III.70.066 Cim.)",
+			"description_en": "Ca. 1865 Lviv pink-tinted floral-frame lithographed title page of Alojzy Lipiński's (1841–1887) Choćby aż do rana: Mazury na fortepian. National Library of Poland (Mus.III.70.066 Cim.), 13.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"1860s music"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 30,
+			"stem": "Alojzy Lipinski - Uroczysty Polonez Op. 91 Battle of Vienna 1683 bicentennial illustrated title page Lviv 1883 (Polona Mus.III.70.337)",
+			"description_en": "1883 Lviv bicentennial commemorative lithographed title page featuring an illustrated vignette of King Jan III Sobieski's 1683 Relief of Vienna (Na pamiątkę 200-letniej rocznicy zwycięstwa pod Wiedniem przez Króla Jana III) on Alojzy Lipiński's (1841–1887) Uroczysty Polonez Op. 91 and Naprzód zuchy Op. 92. National Library of Poland (Mus.III.70.337), 12.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Battle of Vienna",
+				"1880s music"
+			],
+			"date_override": "1883"
+		}
+	]
+}
