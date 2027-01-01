@@ -1,0 +1,290 @@
+{
+	"batch": 361,
+	"summary": "Polona Batch 361 (1655 Isaac de La Peyrere Prae-Adamitae first edition, 1625 Torun Johann Gerhard, 1675 Cologne Jakob Merlo-Horstius engraved Baroque spread, 1587 Wittenberg & 1641-1668 disputations, five 24-134 MP maps incl. 134 MP 1776 Bunzelwitz attack plan, 106 MP 1817 Florence Borghi Silesia, 82 MP 1741 Werner/Schleuen Breslau with skyline panorama, 78 MP 1848 Herkner 1770 Warsaw Ramparts plan & 1719 Manesson-Mallet Wawel Castle, 75 MP 1749 Bartolomeo Francesco Rastrelli Grotto Pavilion at Tsarskoye Selo, 67 MP 1827 Dietrich/Stachowicz Sigismund I & II Wawel Chapel tombs & three Chodowiecki etchings, two 1868-1887 Klosy front pages, four 1840-1880 Franz Liszt scores incl. Hungarian Rhapsodies 2 & 10 plus Schubert Adieu)",
+	"creator_death_years": {
+		"Merlo-Horstius, Jakob (1597-1644)": 1644,
+		"La Peyrère, Isaac de (1594-1676)": 1676,
+		"Gerhard, Johann (1582-1637)": 1637,
+		"Borghi, Bartolomeo (1750-1821) Autor": 1821,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Rastrelli, Bartolomeo Francesco (ca 1700-1771). Rysunki": 1771,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Schubert, Franz (1797-1828)": 1828
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jakob Merlo-Horstius - Paradisus Animae Christianae Baroque engraved plate and dedication Cologne 1675 (Polona S7606 I)",
+			"description_en": "1675 Cologne Baroque double-page spread featuring an engraved devotional plate facing the dedication to Elector-Archbishop Ferdinand of Bavaria in Jakob Merlo-Horstius's (1597–1644) Paradisus Animae Christianae, published by Frisius. Franciscan Order Library (S7606 I), 5.8 MP scan.",
+			"categories": [
+				"1675 books",
+				"Latin-language books"
+			],
+			"date_override": "1675"
+		},
+		{
+			"seq": 2,
+			"stem": "Carmina propemptika for Gregorius Nostwitz woodcut-bordered title page Wittenberg 1587 (Polona SD S.2.618 adl.)",
+			"description_en": "1587 Wittenberg Renaissance woodcut-bordered academic farewell-poems title page (Carmina propemptika in honorem Gregorii Nostwitzii). National Library of Poland (SD S.2.618 adl.), 5.2 MP scan.",
+			"categories": [
+				"1587 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1587",
+			"author_override": "University of Wittenberg (1587)"
+		},
+		{
+			"seq": 3,
+			"stem": "Isaac de La Peyrere - Prae-Adamitae first-edition title page 1655 (Polona BJ St. Dr. Teol. 3597 I)",
+			"description_en": "1655 first-edition title page of French theologian and early biblical critic Isaac de La Peyrère's (1594–1676) landmark treatise Prae-Adamitae, sive Exercitatio super Versibus duodecimo, decimotertio et decimoquarto capitis quinti Epistolae D. Pauli ad Romanos. Jagiellonian Library (BJ St. Dr. Teol. 3597 I), 9.4 MP scan.",
+			"categories": [
+				"1655 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1655"
+		},
+		{
+			"seq": 4,
+			"stem": "Johann Gerhard - Quinquaginta Meditationes Sacrae title page Torun Franciszek Schnellboltz 1625 (Polona BJ St. Dr. 38076 I)",
+			"description_en": "1625 Toruń devotional title page of Lutheran theologian Johann Gerhard's (1582–1637) Quinquaginta Meditationes Sacrae, printed by Franciszek Schnellboltz. Jagiellonian Library (BJ St. Dr. 38076 I), 5.5 MP scan.",
+			"categories": [
+				"1625 books",
+				"Latin-language books",
+				"Johann Gerhard",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1625"
+		},
+		{
+			"seq": 5,
+			"stem": "Nicolaus Starck and Simon Friedrich Frenzel - Disputatio politica de republica optima title page Wittenberg 1668 (Polona SD XVII.3.6683 adl.)",
+			"description_en": "June 1668 Wittenberg political-philosophy disputation title page (Disputatio politica de republica optima) by Nicolaus Starck under praeses Simon Friedrich Frenzel, printed by Michael Wendt (1628–1669). National Library of Poland (SD XVII.3.6683 adl.), 5.2 MP scan.",
+			"categories": [
+				"1668 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1668-06",
+			"author_override": "Nicolaus Starck under praeses Simon Friedrich Frenzel, printed by Michael Wendt (Wittenberg, 1668)"
+		},
+		{
+			"seq": 6,
+			"stem": "Kaspar Ledebuhr and Jonas Ramelov - Disputatio critica secunda title page Konigsberg 1641 (Polona SD XVII.3.4287 adl.)",
+			"description_en": "March 1641 Königsberg biblical-criticism disputation title page (Disputatio critica secunda super orationem Jesaianam tertiam) under praeses Kaspar Ledebuhr with respondent Jonas Ramelov (1617–1660), printed by Johann Reusner (1598–1666). National Library of Poland (SD XVII.3.4287 adl.), 9.3 MP scan.",
+			"categories": [
+				"1641 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1641-03",
+			"author_override": "Kaspar Ledebuhr and Jonas Ramelov (1617–1660), printed by Johann Reusner (Königsberg, 1641)"
+		},
+		{
+			"seq": 8,
+			"stem": "Allain Manesson-Mallet - Chateau de Cracovie Wawel Castle Baroque engraving Frankfurt 1719 (Polona ZZK 22 665)",
+			"description_en": "1719 Frankfurt am Main German-edition Baroque copperplate view of Wawel Royal Castle in Kraków (Ch. de Cracovie / Das Schlos zu Crakau), after Allain Manesson-Mallet (1630–1706), published by Johann Adam Jung (1675–1737). National Library of Poland (ZZK 22 665), 24.2 MP scan.",
+			"categories": [
+				"1719 maps",
+				"Wawel",
+				"Alain Manesson-Mallet"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1719",
+			"author_override": "After Allain Manesson-Mallet (1630–1706), published by Johann Adam Jung (Frankfurt am Main, 1719)"
+		},
+		{
+			"seq": 9,
+			"stem": "Jozef Herkner - Plan okopow otaczajacych Warszawe w roku 1770 Lubomirski Ramparts plan Warsaw 1848 78 MP (Polona ZZK 3 940)",
+			"description_en": "1848 Warsaw lithographed historical plan of the 1770 defensive earthwork ramparts surrounding Warsaw commissioned by King Stanisław August Poniatowski and Grand Crown Marshal Stanisław Lubomirski (Plan okopów otaczających Warszawę w roku 1770), engraved by Józef Herkner (1802–1864). National Library of Poland (ZZK 3 940), 78.3 MP full-resolution scan.",
+			"categories": [
+				"1848 maps",
+				"Old maps of Warsaw",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1848",
+			"author_override": "Engraved by Józef Herkner (1802–1864), Warsaw 1848"
+		},
+		{
+			"seq": 11,
+			"stem": "Friedrich Bernhard Werner and Johann David Schleuen - Das Furstenthum Breslau map with Wroclaw panorama Berlin 1741 82 MP (Polona ZZK 34 628)",
+			"description_en": "1741 Berlin hand-colored copperplate map of the Principality of Breslau in Lower Silesia accompanied by a full-width panoramic skyline view of Wrocław (Das Fürstenthum Breslau in Nieder-Schlesien), drawn by Friedrich Bernhard Werner (1690–1776) and engraved by Johann David Schleuen (1711–1774). National Library of Poland (ZZK 34 628), 81.7 MP full-resolution scan.",
+			"categories": [
+				"1741 maps",
+				"Old maps of Wrocław",
+				"Friedrich Bernhard Werner",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1741",
+			"author_override": "Friedrich Bernhard Werner (1690–1776), engraved by Johann David Schleuen (1711–1774), Berlin 1741"
+		},
+		{
+			"seq": 12,
+			"stem": "Bartolomeo Borghi - La Slesia prussiana come era nel 1790 hand-colored map Florence 1817 106 MP (Polona ZZK 52 260 A)",
+			"description_en": "Monumental 1817 Florence hand-colored copperplate map of Prussian Silesia (La Slesia prussiana come era nel 1790), compiled by Italian geographer Bartolomeo Borghi (1750–1821). National Library of Poland (ZZK 52 260 A), 106.1 MP full-resolution scan.",
+			"categories": [
+				"1817 maps",
+				"Old maps of Silesia",
+				"Italian-language maps"
+			],
+			"date_override": "1817"
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Gottlieb Tielke and Michael Keyl - Entwurf zum Angriffe auf das Preussische Lager bey Buntzelwitz Freiberg 1776 134 MP (Polona ZZK 9 575)",
+			"description_en": "Monumental 1776 Freiberg Seven Years' War tactical copperplate plan showing the projected Austrian-Russian assault on Frederick the Great's fortified camp at Bunzelwitz in 1761 (Entwurf zum Angriffe auf das Koenigl. Preuss. Lager bey Buntzelwitz), by military historian Johann Gottlieb Tielke (1731–1787) and engraved by Michael Keyl (1722–1798). National Library of Poland (ZZK 9 575), 134.0 MP full-resolution scan.",
+			"categories": [
+				"1776 maps",
+				"Old maps of Silesia",
+				"Seven Years' War",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1776",
+			"author_override": "Johann Gottlieb Tielke (1731–1787), engraved by Michael Keyl (1722–1798), Freiberg 1776"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration to Johann Carl Wezel Peter Marks Plate II etching 1779 (Polona G.1299 Sz.)",
+			"description_en": "1779 narrative book-illustration etching (Plate II) for Johann Carl Wezel's novel Peter Marks, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1299/Sz.), 19.8 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Alain-Rene Lesage Gil Blas Plate IV etching 1779 (Polona G.1292 Sz.)",
+			"description_en": "1779 narrative copperplate etching (Plate IV) illustrating Alain-René Lesage's picaresque novel Gil Blas, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1292/Sz.), 17.6 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Johann Gottwerth Muller Siegfried von Lindenberg Plate 1 etching 1783 (Polona G.1329 Sz.)",
+			"description_en": "1783 satirical copperplate etching (Plate 1) illustrating Johann Gottwerth Müller's comic novel Siegfried von Lindenberg, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1329/Sz.), 11.5 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1783 prints"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 19,
+			"stem": "Bartolomeo Francesco Rastrelli - Elevation of the Grotto Pavilion at Tsarskoye Selo drawing 1749 75 MP (Polona R.5377 WAF.100)",
+			"description_en": "1749 ink-and-wash Russian Baroque architectural elevation drawing for the facade of the Grotto Pavilion in Catherine Park at Tsarskoye Selo (Pushkin), by Imperial Court Architect Francesco Bartolomeo Rastrelli (ca. 1700–1771). National Library of Poland (R.5377/WAF.100), 75.4 MP full-resolution scan.",
+			"categories": [
+				"Grotto pavilion in Catherine park of Tsarskoe Selo",
+				"Architectural drawings"
+			],
+			"date_override": "1749"
+		},
+		{
+			"seq": 22,
+			"stem": "Fryderyk Krzysztof Dietrich after Michal Stachowicz - Tomb of Kings Sigismund I and Sigismund II Augustus Wawel Cathedral 1822-1827 67 MP (Polona G.10942 III)",
+			"description_en": "1822–1827 architectural aquatint depicting the Renaissance double tomb of Kings Sigismund I the Old and Sigismund II Augustus in the Sigismund Chapel of Wawel Cathedral, Kraków (Monumentum Sigismundi I ejusque filii Sigism. Augusti), engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Michał Stachowicz (1768–1825). National Library of Poland (G.10942/III), 67.4 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Michał Stachowicz",
+				"Wawel Cathedral",
+				"1820s prints"
+			],
+			"date_override": "1822-1827"
+		},
+		{
+			"seq": 30,
+			"stem": "Klosy illustrated weekly Vol. 6 No. 156 25 June 1868 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 6, No. 156, 25 June 1868) featuring an engraved view of commemorative medals honoring Aleksander hr. Fredro, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.5 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1868 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868-06-25",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1868)"
+		},
+		{
+			"seq": 31,
+			"stem": "Klosy illustrated weekly Vol. 44 No. 1137 14 April 1887 front page Warsaw (Polona P.35004 A)",
+			"description_en": "Front page of the Warsaw illustrated weekly magazine Kłosy (Vol. 44, No. 1137, 14 April 1887) featuring a wood-engraved interior illustration of Józef Ignacy Kraszewski's study in Dresden, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.4 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1887 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1887-04-14",
+			"author_override": "Kłosy, published by Salomon Lewental (Warsaw, 1887)"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt - La Romanesca melodie du 16e siecle Haslinger title page Vienna 1840 (Polona Mus.III.96.722)",
+			"description_en": "1840 Vienna first-edition engraved title page of Franz Liszt's (1811–1886) La Romanesca, mélodie du 16e siècle transcrite pour le piano, published by Tobias Haslinger. National Library of Poland (Mus.III.96.722), 14.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1840s music"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 35,
+			"stem": "Franz Liszt - Rhapsodie hongroise No. 2 dedicated to Count Ladislas Teleky Senff title page Leipzig ca 1880 (Polona Mus.III.87.091)",
+			"description_en": "Ca. 1880 Leipzig title page of Franz Liszt's (1811–1886) famous Hungarian Rhapsody No. 2 (Rhapsodie hongroise S. 244 Nr. 2, dedicated to Count László Teleki), published by Bartholf Senff. National Library of Poland (Mus.III.87.091), 14.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Franz Liszt - Rhapsodie hongroise No. 10 Schott ornamental title page Mainz ca 1880 (Polona Mus.III.91.420)",
+			"description_en": "Ca. 1880 Mainz ornamental lithographed cover of Franz Liszt's (1811–1886) Rhapsodie hongroise No. 10 (S. 244 Nr. 10), published by B. Schott's Söhne. National Library of Poland (Mus.III.91.420), 14.3 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Franz Liszt - 3 Caprices-Valses No. 3 Haslinger title page Vienna 1852 (Polona Mus.III.83.743 Cim.)",
+			"description_en": "1852 Vienna engraved title page of Franz Liszt's (1811–1886) 3 Caprices-Valses pour le piano (No. 3, Valse de Concert sur deux motifs de Lucia et Parisina), published by Carl Haslinger. National Library of Poland (Mus.III.83.743 Cim.), 12.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1850s music"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 38,
+			"stem": "Franz Schubert - Adieu Lebe wohl Spina title page Vienna 1860-1867 (Polona Mus.III.65.535)",
+			"description_en": "1860–1867 Vienna lithographed title page of Adieu! Lebe wohl! (D. App. I, attributed to Franz Schubert, 1797–1828, German text by Albert Jungmann, 1824–1892), published by C. A. Spina. National Library of Poland (Mus.III.65.535), 11.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Schubert",
+				"1860s music"
+			],
+			"date_override": "1860-1867"
+		}
+	]
+}
