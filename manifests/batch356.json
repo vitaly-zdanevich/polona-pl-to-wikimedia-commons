@@ -1,0 +1,321 @@
+{
+	"batch": 356,
+	"summary": "Polona Batch 356 (91 MP 1488 Venice Priscian Opera illuminated incunabulum, 1507 Nuremberg Albertus de Ferrariis, 1545 Paris Robert Estienne Biblia, 1556 Basel Jan Laski Epistolae tres, 1593 Frankfurt-Oder & 1662 Breslau Johann Fechner, 171 MP 1800 Gussefeld/Homann Galicia map, 135 MP 1843 Adolf Fryderyk Dietrich Muslim cavalry exhibition on Saxon Square in Warsaw, 102 MP 1838 & 1829 F. K. Dietrich Lazienki Amphitheatre, 72 MP ca 1819 Aleksander Orlowski Persian hunter & three Wolfgang Philipp Kilian portraits, 10 MP Karoli & Pusch Antonio Aramburo & Edward Wolski portraits plus Karoli & Troczewski Boleslaw Ladnowski as Hamlet 10x upgrade, two 1873-1874 Wedrowiec illustrated front pages, seven 1843-1885 Johann Strauss I, Johann Strauss II & Eduard Strauss illustrated dance scores)",
+	"creator_death_years": {
+		"Fechner, Johann (1604-1686) Autor": 1686,
+		"Pryscjan Autor": 530,
+		"Łaski, Jan (1499-1560)": 1560,
+		"Güssefeld, Franz Ludwig (1744-1807) Autor": 1807,
+		"Kilian, Wolfgang Philipp (1654-1732). Rytownik": 1732,
+		"Dietrich, Adolf Fryderyk (1817-1860)": 1860,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Orłowski, Aleksander (1777-1832). Rytownik": 1832,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Strauss, Eduard (1835-1916)": 1916,
+		"Strauss, Johann (1825-1899)": 1899
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Johann Fechner - De irruptionibus gentium orations title page Breslau 1662 (Polona SD XVII.3.16664 adl.)",
+			"description_en": "July 1662 Breslau (Wrocław) Baroque school-oration title page (De irruptionibus gentium, quae diversas Imperii Romani provincias olim infestarunt) by rector Johann Fechner (1604–1686) at St. Mary Magdalene Gymnasium, printed by Gottfried Gründer at the Baumann Press. National Library of Poland (SD XVII.3.16664 adl.), 7.7 MP scan.",
+			"categories": [
+				"1662 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1662-07-26"
+		},
+		{
+			"seq": 3,
+			"stem": "Priscian - Opera illuminated Renaissance incunabulum leaf Venice Giorgio Arrivabene 1488 91 MP (Polona SD Inc.F.1143)",
+			"description_en": "4 December 1488 Venetian Renaissance incunabulum opening leaf of late-antique grammarian Priscian's Opera (edited by Benedetto Brugnoli with commentary of Johannes de Aingre, printed by Giorgio Arrivabene), adorned with a hand-painted gold and polychrome historiated initial. National Library of Poland (SD Inc.F.1143), 90.8 MP full-resolution scan.",
+			"categories": [
+				"1488 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "1488-12-04"
+		},
+		{
+			"seq": 4,
+			"stem": "Biblia Sacra - Robert Estienne olive-tree title page Paris 1545 (Polona XVI 65)",
+			"description_en": "1545 Paris Renaissance Latin Bible title page bearing royal printer Robert Estienne's (1503–1559) olive-tree device (Noli altum sapere). Płock Scientific Society (XVI, 65), 15.6 MP scan.",
+			"categories": [
+				"1545 books",
+				"Latin-language books",
+				"Robert Estienne",
+				"Title pages"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1545",
+			"author_override": "Printed by Robert Estienne (1503–1559), Paris 1545"
+		},
+		{
+			"seq": 5,
+			"stem": "Albertus de Ferrariis de Placentia - Tractatus de horis Canonicis title page Nuremberg Hieronymus Holtzel 1507 (Polona 578)",
+			"description_en": "1507 Nuremberg Gothic post-incunabulum title page of jurist Albertus de Ferrariis de Placentia's Tractatus de horis Canonicis dicendis pulcherrimus, printed by Hieronymus Höltzel. Diocesan Library in Sandomierz (578), 8.1 MP scan.",
+			"categories": [
+				"1507 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1507",
+			"author_override": "Albertus de Ferrariis de Placentia, printed by Hieronymus Höltzel (Nuremberg, 1507)"
+		},
+		{
+			"seq": 6,
+			"stem": "Euphema carmina for Jacob Ebert and Bartholomaus Radtmann woodcut title page Frankfurt an der Oder 1593 (Polona SD XVI.Qu.2747 adl.)",
+			"description_en": "1593 Frankfurt an der Oder Renaissance woodcut-bordered academic congratulatory poems title page (Euphema carmina honoribus Jacobi Eberti et Barth. Radtmanni). National Library of Poland (SD XVI.Qu.2747 adl.), 5.3 MP scan.",
+			"categories": [
+				"1593 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1593",
+			"author_override": "University of Frankfurt an der Oder (1593)"
+		},
+		{
+			"seq": 7,
+			"stem": "Jan Laski Johannes a Lasco - Epistolae tres title page Basel Johann Oporinus 1556 (Polona BJ St. Dr. Cim. 677)",
+			"description_en": "1556 Basel Renaissance title page of Polish Protestant Reformer Jan Łaski's (Johannes a Lasco, 1499–1560) Epistolae tres lectu dignissimae, de recta et legitima ecclesiarum bene instituendarum ratione addressed to King Sigismund II Augustus and the Polish Senate, printed by Johann Oporinus. Jagiellonian Library (BJ St. Dr. Cim. 677), 12.0 MP scan.",
+			"categories": [
+				"1556 books",
+				"Latin-language books",
+				"Jan Łaski (Johannes a Lasco)",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1556"
+		},
+		{
+			"seq": 14,
+			"stem": "Franz Ludwig Gussefeld - Charte von Ost und West Galizien Homann Heirs hand-colored map Nuremberg 1800 171 MP (Polona ZZK 52 259 A)",
+			"description_en": "Monumental 1800 Nuremberg hand-colored copperplate map of East and West (Old and New) Galicia (Charte von Ost- und West- oder Alt- und Neu-Galizien), compiled by Franz Ludwig Güssefeld (1744–1807) and published by Homann Heirs. National Library of Poland (ZZK 52 259 A), 171.4 MP full-resolution scan.",
+			"categories": [
+				"1800 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Franz Ludwig Güssefeld",
+				"German-language maps"
+			],
+			"date_override": "1800"
+		},
+		{
+			"seq": 16,
+			"stem": "Wolfgang Philipp Kilian - Portrait of physician Georg Glacianus engraving pre-1732 (Polona G.30091 WAF.129)",
+			"description_en": "Pre-1732 Baroque copperplate portrait of scholar and professor Georg Glacianus, engraved by Wolfgang Philipp Kilian (1654–1732). National Library of Poland (G.30091/WAF.129), 13.2 MP scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"18th-century prints"
+			],
+			"date_override": "pre-1732"
+		},
+		{
+			"seq": 17,
+			"stem": "Wolfgang Philipp Kilian - Portrait of Lothar von Metternich Archbishop-Elector of Trier engraving pre-1732 71 MP (Polona G.25532 II)",
+			"description_en": "Pre-1732 Baroque copperplate portrait of Lothar von Metternich (1551–1623), Archbishop-Elector of Trier, engraved by Wolfgang Philipp Kilian (1654–1732). National Library of Poland (G.25532/II), 71.4 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"Lothar von Metternich",
+				"18th-century prints"
+			],
+			"date_override": "pre-1732"
+		},
+		{
+			"seq": 18,
+			"stem": "Wolfgang Philipp Kilian - Portrait of Nuremberg publisher Johann Daniel Tauber engraving pre-1732 75 MP (Polona G.30218 WAF.147)",
+			"description_en": "Pre-1732 Baroque copperplate portrait of Nuremberg publisher Johann Daniel Tauber (1641–1716), engraved by Wolfgang Philipp Kilian (1654–1732). National Library of Poland (G.30218/WAF.147), 74.7 MP full-resolution scan.",
+			"categories": [
+				"Wolfgang Philipp Kilian",
+				"18th-century prints"
+			],
+			"date_override": "pre-1732"
+		},
+		{
+			"seq": 19,
+			"stem": "Adolf Fryderyk Dietrich - Muslim cavalry horsemanship exhibition on Saxon Square in Warsaw aquatint 1843 135 MP (Polona G.3882 Sz.)",
+			"description_en": "Monumental 1843 Warsaw aquatint depicting a demonstration of Caucasian Muslim cavalry horsemanship on Saxon Square before the Saxon Palace (Popis konnej jazdy muzułmańskiej na Placu Saskim w Warszawie), by Polish-German printmaker Adolf Fryderyk Dietrich (1817–1860). National Library of Poland (G.3882/Sz.), 134.8 MP full-resolution scan.",
+			"categories": [
+				"Warsaw in art",
+				"1843 prints"
+			],
+			"date_override": "1843"
+		},
+		{
+			"seq": 20,
+			"stem": "Fryderyk Krzysztof Dietrich - Portrait of Zuzanna z Redlow Wilczynska engraving 1837-1838 102 MP (Polona G.33699 WAF.620)",
+			"description_en": "Monumental 1837–1838 stipple-and-aquatint portrait of Zuzanna z Redlów Wilczyńska, engraved by Fryderyk Krzysztof Dietrich (1779–1847). National Library of Poland (G.33699/WAF.620), 102.3 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"1830s prints"
+			],
+			"date_override": "1837-1838"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Krzysztof Dietrich - View of the Palace and Amphitheatre in Lazienki Warsaw aquatint 1827-1829 (Polona G.33968 WAF.658)",
+			"description_en": "1827–1829 Warsaw architectural aquatint depicting the Palace on the Isle and Roman Amphitheatre in Royal Łazienki Park (Vue du château et l'Amphithéatre à Lazienki = Widok pałacu i amfiteatru w Łazienkach w Warszawie), by Fryderyk Krzysztof Dietrich (1779–1847), published by Antoni Dal Trozzo. National Library of Poland (G.33968/WAF.658), 6.0 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Palace on the Water",
+				"1820s prints"
+			],
+			"date_override": "1827-1829"
+		},
+		{
+			"seq": 23,
+			"stem": "Aleksander Orlowski - Persian hunter with hounds lithograph ca 1819 72 MP (Polona G.53892 II)",
+			"description_en": "Ca. 1819 Orientalist Romantic lithograph depicting a Persian hunter accompanied by hunting dogs (Perski myśliwy z psami), by Aleksander Orłowski (1777–1832). National Library of Poland (G.53892/II), 71.8 MP full-resolution scan.",
+			"categories": [
+				"Aleksander Orłowski",
+				"1819 prints"
+			],
+			"date_override": "ca. 1819"
+		},
+		{
+			"seq": 25,
+			"stem": "Karoli and Pusch - Portrait of Edward Wolski photograph Warsaw ca 1880 (Polona F.3696)",
+			"description_en": "Ca. 1880 Warsaw studio albumen portrait of Edward Wolski holding a top hat, photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 6, Warsaw). National Library of Poland (F.3696), 6.0 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 27,
+			"stem": "Karoli and Pusch - Portrait of Spanish tenor Antonio Aramburo photograph Warsaw ca 1880 (Polona F.9804 G)",
+			"description_en": "Ca. 1880 Warsaw theatrical studio albumen portrait of Spanish operatic tenor Antonio Aramburo (1840–1912), photographed by Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902, ul. Miodowa 6, Warsaw). National Library of Poland (F.9804/G), 10.3 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1880s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1880",
+			"author_override": "Karoli & Pusch (Aleksander Karoli ca. 1828–1915 and Maurycy Pusch 1828–1902), Warsaw"
+		},
+		{
+			"seq": 30,
+			"stem": "Karoli and Troczewski - Actor Boleslaw Ladnowski as Shakespeare Hamlet theatrical photograph Warsaw ca 1892 (Polona F.4286)",
+			"description_en": "Ca. 1892 Warsaw full-length theatrical albumen photograph of Polish actor Bolesław Ładnowski (1841–1911) in the title role of William Shakespeare's Hamlet, photographed by Karoli & Troczewski (Aleksander Karoli ca. 1828–1915 and Edward Troczewski ca. 1850–ca. 1910, ul. Krakowskie Przedmieście 42, Warsaw). National Library of Poland (F.4286), 6.0 MP scan.",
+			"categories": [
+				"Bolesław Ładnowski",
+				"Hamlet",
+				"1890s photographs"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1892",
+			"author_override": "Karoli & Troczewski (Aleksander Karoli ca. 1828–1915 and Edward Troczewski ca. 1850–ca. 1910), Warsaw"
+		},
+		{
+			"seq": 31,
+			"stem": "Wedrowiec illustrated weekly Series 2 Vol. 10 No. 248 19 September 1874 front page Warsaw (Polona P.35011 A)",
+			"description_en": "Front page of the Warsaw illustrated geographical and cultural weekly Wędrowiec (Series 2, Vol. 10, No. 248, 19 September / 1 October 1874) featuring an ethnographic woodcut of Bulgarian folk dress (Między Bułgarami), published by Józef Unger (1817–1874). National Library of Poland (P.35011 A), 12.8 MP scan.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1874 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1874-09-19",
+			"author_override": "Wędrowiec, published by Józef Unger (1817–1874), Warsaw 1874"
+		},
+		{
+			"seq": 32,
+			"stem": "Wedrowiec illustrated weekly Series 2 Vol. 8 No. 183 3 July 1873 front page Warsaw (Polona P.35011 A)",
+			"description_en": "Front page of the Warsaw illustrated geographical and cultural weekly Wędrowiec (Series 2, Vol. 8, No. 183, 21 June / 3 July 1873) featuring a woodcut view of West Africa (Wybrzeża Afryki: Gorée in Senegambia), published by Józef Unger (1817–1874). National Library of Poland (P.35011 A), 13.3 MP scan.",
+			"categories": [
+				"Wędrowiec (magazine)",
+				"1873 newspapers"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1873-07-03",
+			"author_override": "Wędrowiec, published by Józef Unger (1817–1874), Warsaw 1873"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Strauss I - Rosen ohne Dornen Op. 166 Haslinger engraved title page Vienna 1844 (Polona Mus.II.22.455 Cim.)",
+			"description_en": "1844 Vienna floral-vignette engraved title page of Johann Strauss I's (1804–1849) waltz Rosen ohne Dornen, Op. 166, published by Tobias Haslinger's Witwe u. Sohn. National Library of Poland (Mus.II.22.455 Cim.), 22.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1840s music"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 34,
+			"stem": "Eduard Strauss - Fatinitza-Quadrille Op. 136 after Franz von Suppe illustrated title page Vienna 1874-1879 (Polona Mus.III.153.631)",
+			"description_en": "1874–1879 Vienna/Hamburg ornamental lithographed title page of Eduard Strauss's (1835–1916) Fatinitza-Quadrille, Op. 136 on motifs from Franz von Suppé's operetta, published by C. A. Spina and A. Cranz. National Library of Poland (Mus.III.153.631), full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Eduard Strauß",
+				"1870s music"
+			],
+			"page_index": 1,
+			"date_override": "1874-1879"
+		},
+		{
+			"seq": 35,
+			"stem": "Johann Strauss II - Kuss-Walzer Op. 400 Der lustige Krieg Cranz illustrated cover Hamburg 1880-1885 (Polona Mus.III.80.104)",
+			"description_en": "1880–1885 Hamburg floral-illustrated cover of Johann Strauss II's (1825–1899) Kuss-Walzer, Op. 400 on motifs from the operetta Der lustige Krieg, published by A. Cranz. National Library of Poland (Mus.III.80.104), 11.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1880s music"
+			],
+			"date_override": "1880-1885"
+		},
+		{
+			"seq": 36,
+			"stem": "Johann Strauss II - Goldene Hochzeits-Quadrille imperial portraits title page Berlin 1879 (Polona Mus.III.71.977)",
+			"description_en": "1879 Berlin lithographed commemorative cover bearing medallion portraits of German Emperor Wilhelm I and Empress Augusta for Johann Strauss II's (1825–1899) Goldene Hochzeits-Quadrille, published by Hermann Erler. National Library of Poland (Mus.III.71.977), 12.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1870s music"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 37,
+			"stem": "Johann Strauss II - Champagner-Polka Kaufmann illustrated title page Warsaw ca 1860 (Polona BJ Muz. 12819 III)",
+			"description_en": "Ca. 1860 Warsaw lithographed title page with champagne-bottle festive vignette of Johann Strauss II's (1825–1899) Champagner-Polka, published by J. Kaufmann & Co. Jagiellonian Library (BJ Muz. 12819 III), 13.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 38,
+			"stem": "Johann Strauss II - Ins Centrum Walzer Op. 387 Cranz illustrated Alpine marksmen cover Hamburg ca 1870 (Polona Mus.III.102.529)",
+			"description_en": "Ca. 1870 Hamburg illustrated lithographed cover depicting Alpine marksmen at a target range for Johann Strauss II's (1825–1899) Ins Centrum! Walzer, Op. 387, published by Aug. Cranz. National Library of Poland (Mus.III.102.529), 23.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1870s music"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 39,
+			"stem": "Johann Strauss I - Minos-Klange Walzer Haslinger calligraphic title page Vienna 1843 (Polona Mus.II.22.456 Cim.)",
+			"description_en": "1843 Vienna calligraphic engraved title page of Johann Strauss I's (1804–1849) Minos-Klänge Walzer dedicated to Vienna University law students, published by Tobias Haslinger. National Library of Poland (Mus.II.22.456 Cim.), full-resolution scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1840s music"
+			],
+			"page_index": 1,
+			"date_override": "1843"
+		}
+	]
+}
