@@ -1,0 +1,332 @@
+{
+	"batch": 364,
+	"summary": "Polona Batch 364 (1538 Cologne Ovid Heroides, 1552 Basel St. Bernard of Clairvaux Opera, 1584 Frankfurt-Oder Christoph Pelargus, 1659 Krakow Stanislaw Zyznowski, 1660 Stettin disputation & 1664 Frankfurt Sir Kenelm Digby engraved frontispiece spread, four 64-175 MP maps incl. 95 MP 1493 Nuremberg Chronicle first printed view of Krakow Casmirus Cracovia Clepardia, 175 MP ca 1685 Beauplan/de Ram Poland-Lithuania-Ukraine, 99 MP 1828 Karol Belcikowski Free City of Krakow & 64 MP ca 1834 Reymann/Fils Gnesen, 35 MP 1827 Dietrich/Stachowicz Kings Michal Korybut & Jan III Sobieski Wawel tombs, 1789 Jan Piotr Norblin Raising of Lazarus & three Daniel Chodowiecki etchings, two 58-60 MP 1867 Teodor Szajnok architectural photographs of Zhovkva Royal Castle, pre-1877 Stanislaw Rodecki Bishop Antoni Galecki 138x Commons upgrade, 1868 Przezdziecki Jagiellonki polskie & 1882 Wojciech Piechowski Zbigniew Olesnicki, seven 1844-1880 Strauss family & Franz Liszt Polonaise scores)",
+	"creator_death_years": {
+		"Digby, Kenelm (1603-1665)": 1665,
+		"Owidiusz (43 p.n.e.-ok. 17)": 17,
+		"Bernard z Clairvaux (święty ; 1090-1153) Autor": 1153,
+		"Beauplan, Guillaume le Vasseur de (ok. 1600-1675) Autor": 1675,
+		"Fils, August Wilhelm von (1799-1878). Autor Rysunki": 1878,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Norblin de la Gourdaine, Jean-Pierre (1745-1830)": 1830,
+		"Szajnok, Teodor (1833-1894)": 1894,
+		"Rodecki, Stanisław (?-1877)": 1877,
+		"Przeździecki, Aleksander (1814-1871)": 1871,
+		"Piechowski, Wojciech (1849-1911)": 1911,
+		"Strauss, Johann (1825-1899)": 1899,
+		"Strauss, Johann (1804-1849)": 1849,
+		"Liszt, Ferenc (1811-1886)": 1886,
+		"Strauss, Eduard (1835-1916)": 1916,
+		"Strauss, Josef (1827-1870)": 1870
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Congratulatory poems for Christoph Pelargus title page Frankfurt an der Oder Andreas Eichorn 1584 (Polona SD XVI.Qu.6895 adl.)",
+			"description_en": "1584 Frankfurt an der Oder Renaissance congratulatory-poems title page honoring Silesian Lutheran theologian Christoph Pelargus (1565–1633) upon his doctorate, printed by Andreas Eichorn (1553–1615). National Library of Poland (SD XVI.Qu.6895 adl.), 8.3 MP scan.",
+			"categories": [
+				"1584 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1584",
+			"author_override": "Printed by Andreas Eichorn (1553–1615), Frankfurt an der Oder 1584"
+		},
+		{
+			"seq": 3,
+			"stem": "Stanislaw Zyznowski - Cursus gloriae Alexandri Koniecpolski funeral panegyric title page Krakow 1659 (Polona SD XVII.4.15949)",
+			"description_en": "1659 Kraków Baroque funeral panegyric title page (Cursus gloriae Alexandri in Koniecpole Koniecpolski, Voivode of Sandomierz) by Kraków Academy professor Stanisław Żyznowski, printed by the widow and heirs of Krzysztof Schedel. National Library of Poland (SD XVII.4.15949), 7.4 MP scan.",
+			"categories": [
+				"1659 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1659",
+			"author_override": "Stanisław Żyznowski, printed by Krzysztof Schedel heirs (Kraków, 1659)"
+		},
+		{
+			"seq": 4,
+			"stem": "Kenelm Digby - Demonstratio Immortalitatis Animae Rationalis engraved frontispiece and title spread Frankfurt 1664 (Polona 7819 I)",
+			"description_en": "1664 Frankfurt Baroque double-page spread featuring the allegorical engraved frontispiece and title page of English natural philosopher Sir Kenelm Digby's (1603–1665) Demonstratio Immortalitatis Animae Rationalis, published by Balthasar Christoph Wust. Franciscan Order Library (7819 I), 16.7 MP scan.",
+			"categories": [
+				"1664 books",
+				"Latin-language books",
+				"Kenelm Digby",
+				"Title pages"
+			],
+			"date_override": "1664"
+		},
+		{
+			"seq": 5,
+			"stem": "Ovid - Heroides Epistolae Renaissance title page Cologne Johann Gymnich 1538 (Polona BJ Bien. A. VIII. 14 b)",
+			"description_en": "1538 Cologne Renaissance title page of Roman poet Ovid's (43 BC–ca. 17 AD) Heroides Epistolae with Aulus Sabinus's replies, printed by Johann Gymnich. Jagiellonian Library (BJ Bien. A. VIII. 14 (b)), 11.5 MP scan.",
+			"categories": [
+				"1538 books",
+				"Latin-language books",
+				"Ovid",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1538"
+		},
+		{
+			"seq": 6,
+			"stem": "Gustav Heinrich Schwallenberg and Daniel Schultze - Disputatio philosophica de prudentia title page Stettin 1660 (Polona SD XVII.3.31931 adl.)",
+			"description_en": "February 1660 Stettin (Szczecin) Royal Pedagogium philosophical disputation title page (Disputatio philosophica de prudentia) by Gustav Heinrich Schwallenberg under praeses Daniel Schultze (1625–1681), printed by Georg Götzke (1582–1663). National Library of Poland (SD XVII.3.31931 adl.), 11.3 MP scan.",
+			"categories": [
+				"1660 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1660-02",
+			"author_override": "Gustav Heinrich Schwallenberg under praeses Daniel Schultze (1625–1681), printed by Georg Götzke (Stettin, 1660)"
+		},
+		{
+			"seq": 7,
+			"stem": "Saint Bernard of Clairvaux - Opera omnia title page Basel Johann Herwagen 1552 (Polona Bernard 1552)",
+			"description_en": "March 1552 Basel Renaissance title page bearing Johann Herwagen's (1497–1558) printer's mark on Cistercian abbot Saint Bernard of Clairvaux's (1090–1153) Opera omnia. Franciscan Order Library, 18.8 MP scan.",
+			"categories": [
+				"1552 books",
+				"Latin-language books",
+				"Bernard of Clairvaux",
+				"Title pages"
+			],
+			"date_override": "1552-03"
+		},
+		{
+			"seq": 8,
+			"stem": "Hartmann Schedel Michael Wolgemut and Wilhelm Pleydenwurff - Casmirus Cracovia Clepardia Nuremberg Chronicle woodcut 1493 95 MP (Polona ZZK 1 254)",
+			"description_en": "1493 Nuremberg Chronicle (Liber Chronicarum) double-page panoramic woodcut — the earliest printed view of Kraków, Kazimierz, and Kleparz (Casmirus Cracovia Clepardia) — designed by Michael Wolgemut (1434–1519) and Wilhelm Pleydenwurff (1460–1494) for Hartmann Schedel (1440–1514) and printed by Anton Koberger (ca. 1440–1513). National Library of Poland (ZZK 1 254), 94.9 MP full-resolution scan.",
+			"categories": [
+				"Nuremberg Chronicle",
+				"Kraków in art"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1493",
+			"author_override": "Michael Wolgemut (1434–1519) and Wilhelm Pleydenwurff (1460–1494), Hartmann Schedel (1440–1514), Anton Koberger (Nuremberg, 1493)"
+		},
+		{
+			"seq": 9,
+			"stem": "Karol Belcikowski - Mappa Wolnego Miasta Krakowa i jego okregu hand-colored map Krakow 1828 99 MP (Polona ZZK 29 722)",
+			"description_en": "1828 Kraków hand-colored copperplate map of the Free City of Kraków and its district (Mappa Wol. Miasta Krakowa i iego okręgu), drawn by sworn surveyor Karol Bełcikowski and engraved by Antoni Spindler. National Library of Poland (ZZK 29 722), 98.8 MP full-resolution scan.",
+			"categories": [
+				"1828 maps",
+				"Old maps of Kraków",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1828",
+			"author_override": "Karol Bełcikowski, engraved by Antoni Spindler (Kraków, 1828)"
+		},
+		{
+			"seq": 10,
+			"stem": "Guillaume le Vasseur de Beauplan and Johannes de Ram - Regni Poloniae et Ducatus Lithuaniae Ukraine map Amsterdam ca 1685 175 MP (Polona ZZK 49 592 A)",
+			"description_en": "Monumental ca. 1685 Amsterdam hand-colored Baroque copperplate map of the Polish-Lithuanian Commonwealth, Ukraine, Prussia, Livonia, and Courland (Regni Poloniae et Ducatus Lithuaniae, Voliniae, Podoliae, Ucrainae, Prussiae, Livoniae et Curlandiae), after Guillaume le Vasseur de Beauplan (ca. 1600–1675) and Huych Allard (1625–1691), updated by Johannes de Ram (1648–1693). National Library of Poland (ZZK 49 592 A), 174.5 MP full-resolution scan.",
+			"categories": [
+				"1685 maps",
+				"Old maps of Poland",
+				"Old maps of Ukraine",
+				"Latin-language maps"
+			],
+			"date_override": "ca. 1685"
+		},
+		{
+			"seq": 15,
+			"stem": "August Wilhelm von Fils and Gottlob Daniel Reymann - Gnesen Gniezno topographical sheet ca 1834 64 MP (Polona ZZK S-5 306 A)",
+			"description_en": "Ca. 1834 detailed topographical map sheet of Gniezno and northern Greater Poland (Gnesen) from Gottlob Daniel Reymann's (1759–1837) Topographische Special-Karte von Deutschland, drawn by August Wilhelm von Fils (1799–1878) and engraved by Wilhelm Brose. National Library of Poland (ZZK S-5 306 A), 63.7 MP full-resolution scan.",
+			"categories": [
+				"1834 maps",
+				"Old maps of Greater Poland",
+				"German-language maps"
+			],
+			"date_override": "ca. 1834"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Alain-Rene Lesage Gil Blas interior scene etching 1779 (Polona G.1281 Sz.)",
+			"description_en": "1779 narrative copperplate etching (Vol. I) illustrating Alain-René Lesage's novel Gil Blas, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1281/Sz.), 23.2 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Title vignette for Volume 4 of Lesage Gil Blas etching Berlin 1779 (Polona G.1291 Sz.)",
+			"description_en": "1779 Berlin title-page vignette etching for Volume 4 (Vierter Band) of Alain-René Lesage's Gil Blas, etched by Daniel Chodowiecki (1726–1801) and published by Christian Friedrich Himburg (1733–1801). National Library of Poland (G.1291/Sz.), 17.0 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1779 prints"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Salomon Gessner Idyllen Daphnis Plate 12 etching 1771 (Polona G.1407 Sz.)",
+			"description_en": "1771 pastoral landscape copperplate etching (Daphnis, Plate 12) illustrating Salomon Gessner's Idyllen, by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1407/Sz.), 7.7 MP scan.",
+			"categories": [
+				"Daniel Chodowiecki",
+				"1771 prints"
+			],
+			"date_override": "1771"
+		},
+		{
+			"seq": 21,
+			"stem": "Fryderyk Krzysztof Dietrich after Michal Stachowicz - Monuments of Kings Michal Korybut Wisniowiecki and Jan III Sobieski Wawel Cathedral 1822-1827 (Polona G.54541 WAF.1689)",
+			"description_en": "1822–1827 architectural aquatint depicting the Baroque royal wall monuments of Kings Michał Korybut Wiśniowiecki and Jan III Sobieski and their queens in Wawel Cathedral, Kraków, engraved by Fryderyk Krzysztof Dietrich (1779–1847) after Michał Stachowicz (1768–1825). National Library of Poland (G.54541//WAF.1689), 34.5 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Michał Stachowicz",
+				"Wawel Cathedral",
+				"1820s prints"
+			],
+			"date_override": "1822-1827"
+		},
+		{
+			"seq": 23,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - The Raising of Lazarus small plate etching 1789 (Polona G.67042)",
+			"description_en": "1789 Rembrandt-inspired biblical etching The Raising of Lazarus, small plate (Wskrzeszenie Łazarza mniejsze), by French-Polish master Jean-Pierre Norblin de La Gourdaine (Jan Piotr Norblin, 1745–1830). National Library of Poland (G.67042), 6.0 MP scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"1789 prints"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 25,
+			"stem": "Teodor Szajnok - Gate of the Royal Castle in Zhovkva Brama do zamku krolewskiego w Zolkwi photograph 1867 60 MP (Polona F-159)",
+			"description_en": "1867 monumental architectural albumen photograph of the Renaissance portal and entrance gate of the Royal Castle in Zhovkva (Brama do zamku królewskiego w Żółkwi), photographed by Lviv pioneer Teodor Szajnok (1833–1894). Catholic University of Lublin Library (F-159), 59.5 MP full-resolution scan.",
+			"categories": [
+				"Zhovkva Castle",
+				"1867 photographs"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 26,
+			"stem": "Stanislaw Rodecki - Portrait of Bishop Antoni Galecki photograph Lviv pre-1877 (Polona F.2504)",
+			"description_en": "Pre-1877 Lviv studio full-length albumen portrait of Polish Catholic Bishop Antoni Gałecki (1811–1885), photographed by Stanisław Rodecki (d. 1877) and distributed by Antoni Bogdanowicz. National Library of Poland (F.2504), 6.0 MP scan.",
+			"categories": [
+				"Portrait photographs",
+				"1870s photographs"
+			],
+			"date_override": "pre-1877"
+		},
+		{
+			"seq": 27,
+			"stem": "Teodor Szajnok - Courtyard ruins of the Royal Castle in Zhovkva Ruiny zamku w Zolkwi photograph 1867 58 MP (Polona F-160)",
+			"description_en": "1867 monumental architectural albumen photograph of the arcaded courtyard ruins of the Royal Castle in Zhovkva (Ruiny zamku w Żółkwi), photographed by Lviv pioneer Teodor Szajnok (1833–1894). Catholic University of Lublin Library (F-160), 57.9 MP full-resolution scan.",
+			"categories": [
+				"Zhovkva Castle",
+				"1867 photographs"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 28,
+			"stem": "Aleksander Przezdziecki - Queen Anna Jagiellon portrait plate from Jagiellonki polskie w XVI wieku Krakow 1868 (Polona A.1925 F.XIX II-2)",
+			"description_en": "1868 Kraków photographic portrait plate of Queen Anna Jagiellon (1523–1596) from historian Aleksander Przezdziecki's (1814–1871) Wizerunki fotografowane do dzieła Jagiellonki polskie w XVI wieku. National Library of Poland (A.1925/F.XIX/II-2), 25.6 MP scan.",
+			"categories": [
+				"Anna Jagiellonka",
+				"1868 photographs"
+			],
+			"date_override": "1868"
+		},
+		{
+			"seq": 30,
+			"stem": "Wojciech Piechowski - Cardinal Zbigniew Olesnicki portrait card Warsaw 1882 (Polona F.2467)",
+			"description_en": "1882 Warsaw historical portrait photograph card depicting Cardinal Zbigniew Oleśnicki (1389–1455), produced by painter and photographer Wojciech Piechowski (1849–1911). National Library of Poland (F.2467), 6.0 MP scan.",
+			"categories": [
+				"Zbigniew Oleśnicki",
+				"1882 photographs"
+			],
+			"date_override": "1882"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Strauss I - Ulubiona Anna polka Op. 137 Klukowski title page Warsaw 1844 (Polona Mus.II.21.815 Cim.)",
+			"description_en": "1844 Warsaw calligraphic title page of Johann Strauss I's (1804–1849) Annen-Polka (Ulubiona Anna polka, Op. 137), published by Ignacy Klukowski. National Library of Poland (Mus.II.21.815 Cim.), 21.7 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1840s music"
+			],
+			"date_override": "1844",
+			"author_override": "Johann Strauss I (1804–1849)"
+		},
+		{
+			"seq": 32,
+			"stem": "Johann Strauss I - Willkommen-Rufe Walzer Haslinger engraved title page Vienna 1844 (Polona Mus.II.22.453 Cim.)",
+			"description_en": "1844 Vienna engraved title page of Johann Strauss I's (1804–1849) Willkommen-Rufe Walzer honoring Archduke Albrecht and Archduchess Hildegarde, published by Tobias Haslinger's Witwe u. Sohn. National Library of Poland (Mus.II.22.453 Cim.), 21.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss I",
+				"1840s music"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Strauss II - La favorite Polka francaise Op. 217 Haslinger illustrated cover Vienna 1859 (Polona Mus.III.153.635)",
+			"description_en": "1859 Vienna floral-illustrated lithographed title page of Johann Strauss II's (1825–1899) La favorite, polka française, Op. 217, published by Carl Haslinger. National Library of Poland (Mus.III.153.635), 27.4 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1850s music"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 34,
+			"stem": "Franz Liszt - Polonaise pour le piano S. 223 Senff title page Leipzig ca 1860 (Polona Mus.III.99.443)",
+			"description_en": "Ca. 1860 Leipzig engraved title page of Franz Liszt's (1811–1886) Polonaise pour le piano (No. 1, S. 223), published by Bartholf Senff. National Library of Poland (Mus.III.99.443), 13.6 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Franz Liszt",
+				"1860s music"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Eduard Strauss - Das Leben ist doch schon Op. 150 Spina Cranz illustrated cover Vienna Hamburg ca 1880 (Polona Mus.III.88.087)",
+			"description_en": "Ca. 1880 Vienna/Hamburg illustrated lithographed cover depicting dancing figures for Eduard Strauss's (1835–1916) Das Leben ist doch schön Walzer, Op. 150, published by C. A. Spina and Aug. Cranz. National Library of Poland (Mus.III.88.087), 14.0 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Eduard Strauß",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 36,
+			"stem": "Josef Strauss - Ungarischer Kronungsmarsch Op. 225 Hungarian Crown title page Hamburg ca 1880 (Polona Mus.III.151.019)",
+			"description_en": "Ca. 1880 Hamburg lithographed title page adorned with the Holy Crown of Hungary for Josef Strauss's (1827–1870) Ungarischer Krönungsmarsch, Op. 225, published by A. Cranz. National Library of Poland (Mus.III.151.019), 13.5 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Josef Strauss",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Johann Strauss II - Vibrationen Walzer Russian Cyrillic title cover Saint Petersburg A. Bitner ca 1880 (Polona Mus.III.88.092)",
+			"description_en": "Ca. 1880 Saint Petersburg Russian-language Cyrillic lithographed title cover (Detskiy bal: Kadrili, valsy, polki Ivana Strausa) for Johann Strauss II's (1825–1899) Vibrationen Walzer, published by A. Bitner. National Library of Poland (Mus.III.88.092), 13.9 MP scan.",
+			"categories": [
+				"Title pages of sheet music",
+				"Johann Strauss II",
+				"1880s music"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
