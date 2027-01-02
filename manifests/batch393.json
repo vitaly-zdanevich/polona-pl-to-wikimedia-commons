@@ -1,0 +1,344 @@
+{
+	"batch": 393,
+	"summary": "Polona Batch 393 (1673 Copenhagen Peder Hansen Resen editio princeps of Poetic Edda Voluspa, 1565 Wittenberg Philipp Melanchthon Epistolae selectiores woodcut portrait title page, 1665-1672 Grand Duchy of Lithuania Alexander Ohurcewicz Philosophia Aristotelica Baroque thesis frontispiece & dedication leaf, 1539 & 1576 Lyon Johann Boehme editions, 128 MP 1762 Rome Giovanni Battista Piranesi Emissario del Lago Albano etched title page, 165 MP Dietrich after Michal Stachowicz King Stanislaw August at Wawel Jagiellonian sarcophagi, 106 MP Jiri Dobler Jerusalem Tombs of the Judges, 80 MP Joseph Richter Mountain Landscape, 109 MP 1872 Sztromince cadastral map & 65 MP 1772 Plan de la ligne de Perekop Crimea, five 1776-1783 Chodowiecki etchings, Awit Szubert & Karol Beyer portraits incl. Colonel Konstanty Fiszer & Stanislaw Teofil Rybicki, plus 1819-1881 Brahms Op. 43, Hummel Op. 35, Thalberg Graziosa illustrated cover, Berr & Dobrzynski scores)",
+	"creator_death_years": {
+		"Ohurcewicz, Alexander. Autor": 1700,
+		"Boehme, Johann (1485-1535)": 1535,
+		"Melanchthon, Philipp (1497-1560)": 1560,
+		"Ohurcewicz, Alexander": 1700,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Döbler, Jiří (1788-1845) Rytownik": 1845,
+		"Richter, Joseph (1780-1837)": 1837,
+		"Piranesi, Giovanni Battista (1720-1778)": 1778,
+		"Szubert, Awit (1837-1919)": 1919,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Berr, Friedrich (1794-1838). Kompozytor": 1838,
+		"Brahms, Johannes (1833-1897)": 1897,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867,
+		"Hummel, Johann Nepomuk (1778-1837)": 1837,
+		"Thalberg, Sigismond (1812-1871). Kompozytor": 1871
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Alexander Ohurcewicz - Philosophia Aristotelica engraved Baroque thesis frontispiece Grand Duchy of Lithuania 1665-1672 (Polona SD XVII.4.3412)",
+			"description_en": "1665–1672 Grand Duchy of Lithuania Baroque allegorical copperplate thesis frontispiece engraved by Laurenty Willatz for Alexander Ohurcewicz's Philosophia Aristotelica proposita, dedicated to Mścisław Voivode Mikołaj Walerian Ciechanowiecki (ca. 1620–1672). National Library of Poland (SD XVII.4.3412), 14.9 MP scan.",
+			"categories": [
+				"1672 books",
+				"Latin-language books",
+				"Frontispieces",
+				"National Library of Poland"
+			],
+			"date_override": "1665–1672"
+		},
+		{
+			"seq": 3,
+			"stem": "Johann Boehme - Omnium gentium mores leges et ritus title page Lyon Jean Barbou 1539 (Polona SD Z.A.27 adl.)",
+			"description_en": "1539 Lyon Renaissance title page of Johann Boehme's (Johannes Boemus, 1485–1535) comparative ethnography Omnium gentium mores, leges et ritus, printed by Jean Barbou. National Library of Poland (SD Z.A.27 adl.), 5.3 MP scan.",
+			"categories": [
+				"1539 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1539"
+		},
+		{
+			"seq": 4,
+			"stem": "Peder Hansen Resen - Philosophia antiquissima Norvego-Danica dicta Voluspa Edda Saemundi first edition title page Copenhagen 1673 (Polona SD XVII.3.21782)",
+			"description_en": "1673 Copenhagen Baroque title page of the second, expanded edition of Danish scholar Peder Hansen Resen's (1625–1688) landmark first printed edition of the Old Norse Poetic Edda poem Völuspá (Philosophia antiquissima Norvego-Danica dicta Vøluspa alias Edda Saemundi). National Library of Poland (SD XVII.3.21782), 8.5 MP scan.",
+			"categories": [
+				"1673 books",
+				"Latin-language books",
+				"Völuspá",
+				"Peder Hansen Resen",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1673",
+			"author_override": "Edited by Peder Hansen Resen (1625–1688), Copenhagen, 1673"
+		},
+		{
+			"seq": 5,
+			"stem": "Philipp Melanchthon - Epistolae selectiores woodcut portrait title page Wittenberg 1565 (Polona SD XVI.O.712)",
+			"description_en": "1565 Wittenberg Renaissance title page with woodcut portrait medallion for Protestant Reformer Philipp Melanchthon's (1497–1560) Epistolae selectiores, edited by his son-in-law Kaspar Peucer (1525–1602) and printed by Johann Krafft (Crato). National Library of Poland (SD XVI.O.712), 6.2 MP scan.",
+			"categories": [
+				"1565 books",
+				"Latin-language books",
+				"Philipp Melanchthon",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1565"
+		},
+		{
+			"seq": 6,
+			"stem": "Johann Boehme - Mores leges et ritus omnium gentium title page Lyon Barthélemy Vincent 1576 (Polona XVI.O.6481 adl.)",
+			"description_en": "1576 Lyon Renaissance title page of Johann Boehme's (1485–1535) Mores, leges et ritus omnium gentium, published by Barthélemy Vincent. National Library of Poland (XVI.O.6481 adl.), 3.0 MP scan.",
+			"categories": [
+				"1576 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1576"
+		},
+		{
+			"seq": 7,
+			"stem": "Alexander Ohurcewicz - Philosophia Aristotelica dedication leaf to Mikolaj Walerian Ciechanowiecki ca 1650 (Polona SD XVII.4.2054)",
+			"description_en": "Ca. 1650 Grand Duchy of Lithuania Baroque ornamental typographic dedication leaf to Mścisław Voivode Mikołaj Walerian Ciechanowiecki from Alexander Ohurcewicz's Philosophia Aristotelica proposita. National Library of Poland (SD XVII.4.2054), 15.1 MP scan.",
+			"categories": [
+				"1650 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1650"
+		},
+		{
+			"seq": 9,
+			"stem": "Mapa posiadlosci dworskiej dobr Sztromince cadastral map 1872 109 MP (Polona ZZK 2 026)",
+			"description_en": "1872 hand-colored manuscript cadastral estate map of Sztromince (Mapa posiadłości dworskiej dóbr Sztromince) delineating manor fields, roads, and neighboring villages. National Library of Poland (ZZK 2 026), 108.8 MP full-resolution scan.",
+			"categories": [
+				"1872 maps",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1872",
+			"author_override": "Anonymous land surveyor (1872)"
+		},
+		{
+			"seq": 10,
+			"stem": "Christoph Hermann von Manstein - Plan de la ligne de Perekop Crimea Lyon 1772 65 MP (Polona ZZK 1 387)",
+			"description_en": "1772 Lyon engraved military fortification plan of the Isthmus of Perekop connecting Crimea to the mainland (Plan de la ligne de Perekop), engraved by J. J. Rolffsen for Christoph Hermann von Manstein's (1711–1757) memoirs of Russia, published by Jean-Marie Bruyset. National Library of Poland (ZZK 1 387), 65.1 MP full-resolution scan.",
+			"categories": [
+				"1772 maps",
+				"Old maps of Crimea",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1772",
+			"author_override": "Engraved by J. J. Rolffsen after Christoph Hermann von Manstein (1711–1757), published by Jean-Marie Bruyset (Lyon, 1772)"
+		},
+		{
+			"seq": 11,
+			"stem": "Daniel Chodowiecki - Illustration to Hermes Sophiens Reise Plate 5 etching 1777 (Polona G.1223 Sz.)",
+			"description_en": "1777 book illustration etching (Plate 5) for Johann Timotheus Hermes's novel Sophiens Reise von Memel nach Sachsen, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1223/Sz.), 8.3 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Illustration to Adelheid von Veltheim etching 1783 (Polona G.1324 Sz.)",
+			"description_en": "1783 theatrical book illustration etching for Gustav Friedrich Wilhelm Großmann's Singspiel Adelheid von Veltheim, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1324/Sz.), 9.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Illustration to Gellert Fables Chloris etching 1776 (Polona G.1430 Sz.)",
+			"description_en": "1776 book illustration etching for Christian Fürchtegott Gellert's Fables and Tales (Chloris, ach Göttin...), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1430/Sz.), 11.5 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration to Gellert Fables Der sterbende Vater etching 1776 (Polona G.1434 Sz.)",
+			"description_en": "1776 book illustration etching for Christian Fürchtegott Gellert's Fables and Tales (Der sterbende Vater), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1434/Sz.), 7.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 15,
+			"stem": "Friedrich Christoph Dietrich after Michal Stachowicz - King Stanislaw August visiting the Jagiellonian sarcophagi at Wawel 1822-1827 165 MP (Polona G.33734 WAF.625)",
+			"description_en": "Monumental 1822–1827 historical etching depicting King Stanisław August Poniatowski visiting the royal crypt sarcophagi of Sigismund I, Sigismund II Augustus, and Anna Jagiellon at Wawel Cathedral (Stanislaus Aug. visitans sarcophagos Sigism. I, Sig. Aug. et Annae Jagiellonidae), engraved by Friedrich Christoph Dietrich (1779–1847) after Michał Stachowicz (1768–1825). National Library of Poland (G.33734/WAF.625), 164.6 MP full-resolution scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Michał Stachowicz",
+				"Stanislaus II August of Poland",
+				"Wawel Cathedral",
+				"1820s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1822–1827"
+		},
+		{
+			"seq": 16,
+			"stem": "Jiri Dobler - Eingang in die Grabstatte der Richter zu Jerusalem etching pre-1845 106 MP (Polona G.35423 WAF.822)",
+			"description_en": "Pre-1845 topographical copperplate engraving depicting the rock-cut entrance to the Tombs of the Judges in Jerusalem (Eingang in die Grabstätte der Richter zu Jerusalem), engraved by Bohemian printmaker Jiří Döbler (1788–1845). National Library of Poland (G.35423/WAF.822), 106.0 MP full-resolution scan.",
+			"categories": [
+				"Jerusalem",
+				"1840s prints",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1845"
+		},
+		{
+			"seq": 17,
+			"stem": "Joseph Richter - Mountain landscape drawing pre-1837 80 MP (Polona R.4434 WAF.23)",
+			"description_en": "Pre-1837 Romantic mountain landscape drawing with gnarled tree overlooking an alpine valley (Pejzaż górski), by artist Joseph Richter (1780–1837). National Library of Poland (R.4434/WAF.23), 80.1 MP full-resolution scan.",
+			"categories": [
+				"National Library of Poland"
+			],
+			"date_override": "pre-1837"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg Plate 9 etching 1783 (Polona G.1337 Sz.)",
+			"description_en": "1783 book illustration etching (Plate 9) for Johann Gottwerth Müller's novel Siegfried von Lindenberg, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1337/Sz.), 9.3 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 19,
+			"stem": "Giovanni Battista Piranesi - Descrizione e Disegno dell Emissario del Lago Albano etched title page Rome 1762 128 MP (Polona BJ Graf. 116 V Albumy)",
+			"description_en": "Monumental 1762 Rome architectural etched title page of Italian master Giovanni Battista Piranesi's (1720–1778) archaeological treatise Descrizione e Disegno dell'Emissario del Lago Albano, illustrating the ancient Roman drainage tunnel of Lake Albano. Jagiellonian Library (BJ Graf. 116 V Albumy), 128.4 MP full-resolution scan.",
+			"categories": [
+				"Etchings by Giovanni Battista Piranesi",
+				"Lake Albano",
+				"1760s prints",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1762"
+		},
+		{
+			"seq": 21,
+			"stem": "Awit Szubert - Portrait of a gentleman in spectacles Krakow ca 1870 (Polona F.120928 AFF.III-151)",
+			"description_en": "Ca. 1870 Kraków oval carte-de-visite albumen studio portrait of a bearded gentleman wearing spectacles, photographed by Awit Szubert (1837–1919). National Library of Poland (F.120928/AFF.III-151), 3.8 MP scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1870 photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 22,
+			"stem": "Awit Szubert - Portrait of a woman from the Stanislaw Zelenski circle Krakow ca 1875 (Polona F.43038)",
+			"description_en": "Ca. 1875 Kraków carte-de-visite albumen studio portrait of a woman in riding costume from the circle of Stanisław Żeleński, photographed by Awit Szubert (1837–1919). National Library of Poland (F.43038), 6.0 MP scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of an unidentified gentleman Warsaw 1861-1863 (Polona F.2659 W)",
+			"description_en": "1861–1863 Warsaw carte-de-visite albumen studio portrait of a seated young gentleman, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2659/W), 3.7 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw in the 1860s"
+			],
+			"date_override": "1861–1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Portrait of Colonel Konstanty Fiszer Warsaw 1861 (Polona F.119175 W)",
+			"description_en": "1861 Warsaw full-length carte-de-visite albumen studio portrait of former Polish army officer Colonel Konstanty Fiszer, photographed by Karol Beyer (1818–1877). National Library of Poland (F.119175/W), 3.9 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Portrait of Stanislaw Teofil Rybicki Warsaw ca 1863 (Polona F.6759 AFF.I-3)",
+			"description_en": "Ca. 1863 Warsaw studio albumen portrait of Stanisław Teofil Rybicki in Polish national costume, photographed by Karol Beyer (1818–1877). National Library of Poland (F.6759/AFF.I-3), 11.7 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1863 photographs"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Albumen reproduction of a Madonna painting Warsaw ca 1860 (Polona F.67453 W)",
+			"description_en": "Ca. 1860 Warsaw carte-de-visite albumen reproduction photograph of a Madonna painting, issued by the studio of Karol Beyer (1818–1877). National Library of Poland (F.67453/W), 4.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860 photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 30,
+			"stem": "Friedrich Berr - 4 Fantaisies pour la clarinette cover Leipzig Breitkopf und Hartel ca 1850 (Polona Mus.III.86.326)",
+			"description_en": "Ca. 1850 Leipzig sheet music title page for German-French clarinetist Friedrich Berr's (1794–1838) 4 Fantaisies on opera themes by Meyerbeer, Hérold, Adam, and Bellini, published by Breitkopf & Härtel. National Library of Poland (Mus.III.86.326), 25.1 MP scan.",
+			"categories": [
+				"French-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Johannes Brahms - Vier Gesange Op. 43 Die Mainacht title page Leipzig Rieter-Biedermann ca 1880 (Polona Mus.III.144.666)",
+			"description_en": "Ca. 1880 Leipzig ornamental-bordered sheet music title page for Johannes Brahms's (1833–1897) Vier Gesänge, Op. 43 (including Die Mainacht to a poem by Ludwig Hölty), published by J. Rieter-Biedermann. National Library of Poland (Mus.III.144.666), 25.7 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"German-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Ignacy Feliks Dobrzynski - Impromptu and Polonez Op. 3 score Warsaw Echo Muzyczne 1881 (Polona Mus.III.87.518)",
+			"description_en": "1881 Warsaw music supplement opening page of Ignacy Feliks Dobrzyński's (1807–1867) Impromptu and Polonaise, Op. 3, published by Echo Muzyczne. National Library of Poland (Mus.III.87.518), 12.3 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "1881"
+		},
+		{
+			"seq": 35,
+			"stem": "Johann Nepomuk Hummel - Piano Trio Op. 35 title page Bonn Cologne Simrock 1819 (Polona Mus.III.111.199 Cim.)",
+			"description_en": "1819 Bonn and Cologne engraved title page for Johann Nepomuk Hummel's (1778–1837) Piano Trio in G major, Op. 35, published by Nikolaus Simrock. National Library of Poland (Mus.III.111.199 Cim.), 23.0 MP scan.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"French-language sheet music",
+				"1810s music",
+				"National Library of Poland"
+			],
+			"date_override": "1819"
+		},
+		{
+			"seq": 36,
+			"stem": "Sigismond Thalberg - Graziosa Romance sans paroles illustrated cover Mainz Schott 1843 (Polona Mus.III.127.140 Cim.)",
+			"description_en": "1843 Mainz Romantic lithographed vignette sheet music cover for Sigismond Thalberg's (1812–1871) Graziosa: Romance sans paroles for piano, published by B. Schott's Söhne. National Library of Poland (Mus.III.127.140 Cim.), 23.8 MP scan.",
+			"categories": [
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1843"
+		}
+	]
+}
