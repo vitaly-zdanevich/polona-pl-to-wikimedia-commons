@@ -1,0 +1,218 @@
+{
+	"batch": 388,
+	"summary": "Polona Batch 388 (1689 Berlin Andreas Muller Geographia Mosaica red-and-black title page, two 1828 Warsaw Joachim Lelewel Atlas do historyi i geografii starozytnej lithographed title variants, 35 MP Cacilie Brandt portrait of poet Stanislaw Trembecki, Kajetan Wincenty Kielisinski hand-colored Brama Nowa & Baszta Kowali fortifications of Krakow, 31 MP Bishop Stanislaw Tarlo Krosno tombstone drawing, 25 MP 1387 Queen Jadwiga seal etching & Krakow painter Michal Janowski portrait, 19 MP Jean-Pierre Norblin The Sick Woodcutter chiaroscuro etching, seven 1825-1858 Warsaw Jozef Stefani scores incl. illustrated Mazur lazienkowski cover & ca 1880 Stanislaw Moniuszko Gate of Dawn Vespers organ score)",
+	"creator_death_years": {
+		"Müller, Andreas (1630-1694) Autor": 1694,
+		"Brandt, Cäcilie (1767-1841)": 1841,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Norblin, Jan Piotr (1745-1830)": 1830,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Moniuszko, Stanisław (1819-1872)": 1872
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Andreas Muller - Geographia Mosaica generalis title page Berlin 1689 (Polona SD XVII.3.22924 adl.)",
+			"description_en": "1689 Berlin Baroque red-and-black printed title page of German orientalist and sinologist Andreas Müller's (1630–1694) biblical geography treatise Geographia Mosaica generalis ex Genesios capite decimo, printed by the widow of David Salfeld for Gottfried Bartsch. National Library of Poland (SD XVII.3.22924 adl.), 9.0 MP scan.",
+			"categories": [
+				"1689 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1689"
+		},
+		{
+			"seq": 6,
+			"stem": "Joachim Lelewel - Atlas do historyi i geografii starozytnej school edition title Warsaw 1828 (Polona A.110)",
+			"description_en": "1828 Warsaw calligraphic lithographed title page (public-school edition variant approved by the Government Commission for Religious Denominations and Public Enlightenment) of Joachim Lelewel's (1786–1861) Atlas do historyi i geografii starożytnej, lithographed by Seweryn Oleszczyński, Józef Sławiński, and Wilhelm Ruchacz at the School Lithographic Institute. Provincial Public Library in Lublin (A.110), 25.2 MP scan.",
+			"categories": [
+				"1828 maps",
+				"Joachim Lelewel",
+				"Title pages"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1828",
+			"author_override": "Joachim Lelewel (1786–1861), lithographed by Seweryn Oleszczyński (1801–1876), Józef Sławiński, and Wilhelm Ruchacz (Warsaw, 1828)"
+		},
+		{
+			"seq": 7,
+			"stem": "Joachim Lelewel - Atlas do historyi i geografii starozytnej author title Warsaw 1828 (Polona A.23)",
+			"description_en": "1828 Warsaw calligraphic lithographed title page naming author Joachim Lelewel (1786–1861) for his Atlas do historyi i geografii starożytnej, lithographed by Seweryn Oleszczyński, Józef Sławiński, and Wilhelm Ruchacz at the School Lithographic Institute. Provincial Public Library in Lublin (A.23), 21.6 MP scan.",
+			"categories": [
+				"1828 maps",
+				"Joachim Lelewel",
+				"Title pages"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1828",
+			"author_override": "Joachim Lelewel (1786–1861), lithographed by Seweryn Oleszczyński (1801–1876), Józef Sławiński, and Wilhelm Ruchacz (Warsaw, 1828)"
+		},
+		{
+			"seq": 8,
+			"stem": "Cacilie Brandt - Portrait of poet Stanislaw Trembecki lithograph 1825-1850 35 MP (Polona G.28874 I)",
+			"description_en": "1825–1850 lithographed portrait of Polish Enlightenment poet Stanisław Trembecki (1739–1812), drawn by German lithographer Cäcilie Brandt (1767–1841) and printed by R. Weber. National Library of Poland (G.28874/I), 35.2 MP scan.",
+			"categories": [
+				"Stanisław Trembecki",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1850"
+		},
+		{
+			"seq": 11,
+			"stem": "Kajetan Wincenty Kielisinski after Jerzy Glogowski - Brama Nowa and Baszta Kowali fortifications of Krakow watercolor 1834-1839 (Polona R.109 I)",
+			"description_en": "1834–1839 hand-colored watercolor depicting the demolished medieval New Gate (Brama Nowa) and Blacksmiths' Tower (Baszta Kowali) of Kraków's old city fortifications, painted by Kajetan Wincenty Kielisiński (1808–1849) after Jerzy Głogowski (1777–1838). National Library of Poland (R.109/I), 21.8 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "1834–1839"
+		},
+		{
+			"seq": 12,
+			"stem": "Kajetan Wincenty Kielisinski - Tombstone of Bishop Stanislaw Tarlo in Krosno Parish Church drawing 1835 31 MP (Polona R.130 I)",
+			"description_en": "1835 detailed ink and wash architectural drawing of the Renaissance tombstone of Przemyśl Bishop Stanisław Tarło (d. 1544) in the Parish Church of Krosno, drawn by Kajetan Wincenty Kielisiński (1808–1849). National Library of Poland (R.130/I), 30.7 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Stanisław Tarło",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 14,
+			"stem": "Kajetan Wincenty Kielisinski after Jozef Brodowski - Portrait of Krakow painter Michal Janowski etching 1838 (Polona G.9923)",
+			"description_en": "1838 portrait etching of 18th-century Kraków painter Michał Janowski, etched by Kajetan Wincenty Kielisiński (1808–1849) after a drawing by Józef Brodowski (ca. 1780–1853). National Library of Poland (G.9923), 1.5 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"1838 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 15,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Chory drwal The Sick Woodcutter etching 1774-1800 (Polona G.67740 I)",
+			"description_en": "1774–1800 Rembrandtesque chiaroscuro etching depicting a sick woodcutter tended at bedside (Chory drwal), by French-born Polish master Jean-Pierre Norblin de La Gourdaine (1745–1830). National Library of Poland (G.67740/I), 18.9 MP scan.",
+			"categories": [
+				"Jean-Pierre Norblin de La Gourdaine",
+				"National Library of Poland"
+			],
+			"date_override": "1774–1800"
+		},
+		{
+			"seq": 17,
+			"stem": "Kajetan Wincenty Kielisinski - Royal seal of Queen Jadwiga of Poland of 1387 etching ca 1834 25 MP (Polona G.23837 I)",
+			"description_en": "Ca. 1834 antiquarian etching reproducing the 1387 royal majesty seal of Queen Jadwiga of Poland (Pieczęć Jadwigi Kr. Pol. z r. p. 1387), etched by Kajetan Wincenty Kielisiński (1808–1849). National Library of Poland (G.23837/I), 24.9 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jadwiga of Poland",
+				"Seals of Poland",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1834"
+		},
+		{
+			"seq": 18,
+			"stem": "Jozef Stefani - Hymn do swietej Cecylii Ruch Muzyczny Warsaw 1858 (Polona Mus.II.27.687 Cim.)",
+			"description_en": "November 1858 Warsaw printed music supplement from the journal Ruch Muzyczny featuring Józef Stefani's (1800–1876) choral Hymn do świętej Cecylii. National Library of Poland (Mus.II.27.687 Cim.), 7.8 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "1858-11"
+		},
+		{
+			"seq": 19,
+			"stem": "Jozef Stefani - Walec grany na Balu dla Najjasniejszego Pana Warsaw Brzezina 1825 (Polona Mus.II.24.751 Cim.)",
+			"description_en": "1825 Warsaw calligraphic sheet music cover for Józef Stefani's (1800–1876) waltz performed at the grand ball hosted by the Polish Senate, Sejm, and Council of State, published by Andrzej Brzezina. National Library of Poland (Mus.II.24.751 Cim.), 12.4 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1820s music",
+				"National Library of Poland"
+			],
+			"date_override": "1825"
+		},
+		{
+			"seq": 20,
+			"stem": "Jozef Stefani - Dwa walce z opery Niema z Portici Warsaw Klukowski 1831 (Polona BJ Muz. 401 III)",
+			"description_en": "1831 Warsaw sheet music cover for Józef Stefani's (1800–1876) Two Waltzes for piano from Daniel Auber's opera La Muette de Portici (Niema z Portici), published by Ignacy Klukowski during the November Uprising year. Jagiellonian Library (BJ Muz. 401 III), 13.5 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"La muette de Portici",
+				"Polish-language sheet music",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1831"
+		},
+		{
+			"seq": 21,
+			"stem": "Jozef Stefani - Mazur z baletu Hrabina i wiesniaczka Warsaw Hirszel ca 1840 (Polona Mus.III.75.646 Cim.)",
+			"description_en": "Ca. 1840 Warsaw lithographed sheet music cover for Józef Stefani's (1800–1876) Mazur performed between acts of the ballet Hrabina i wieśniaczka at the Royal Łazienki Orangery Theatre, printed by H. Hirszel. National Library of Poland (Mus.III.75.646 Cim.), 12.4 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 22,
+			"stem": "Jozef Stefani - Walc i mazur grane na Resursie Kupieckiej Warsaw Klukowski 1827 27 MP (Polona Mus.III.128.852 Cim.)",
+			"description_en": "1827 Warsaw engraved sheet music title page for Józef Stefani's (1800–1876) Waltz and Mazurka performed at the Warsaw Merchants' Club (Resursa Kupiecka), published by Franciszek Klukowski. National Library of Poland (Mus.III.128.852 Cim.), 27.0 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1820s music",
+				"National Library of Poland"
+			],
+			"date_override": "1827"
+		},
+		{
+			"seq": 23,
+			"stem": "Jozef Stefani after Gioacchino Rossini - Polonez z opery Cyrulik Sewilski Warsaw Klukowski ca 1826 (Polona BJ Muz. 18468 III)",
+			"description_en": "Ca. 1826 Warsaw engraved sheet music title page for Józef Stefani's (1800–1876) piano polonaise on themes from Gioacchino Rossini's opera Il barbiere di Siviglia (Cyrulik Sewilski), published by Franciszek Klukowski. Jagiellonian Library (BJ Muz. 18468 III), 11.5 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Il barbiere di Siviglia (Rossini)",
+				"Polish-language sheet music",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1826"
+		},
+		{
+			"seq": 24,
+			"stem": "Jozef Stefani - Mazur lazienkowski illustrated cover Warsaw Friedlein ca 1850 (Polona Mus.III.71.017 Cim.)",
+			"description_en": "Ca. 1850 Warsaw illustrated lithographed sheet music cover depicting Royal Łazienki Park for Józef Stefani's (1800–1876) Mazur łazienkowski, published by Rudolf Friedlein. National Library of Poland (Mus.III.71.017 Cim.), 13.0 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 25,
+			"stem": "Stanislaw Moniuszko - Nieszpory i Piesn Ostrobramska organ score cover Warsaw Gebethner i Wolff ca 1880 (Polona Mus.III.128.542)",
+			"description_en": "Ca. 1880 Warsaw sheet music cover for Stanisław Moniuszko's (1819–1872) sacred organ collection Nieszpory i Pieśń Ostrobramska \"Witaj Święta\" (Vespers and Gate of Dawn Hymn), published by Gebethner & Wolff. National Library of Poland (Mus.III.128.542), 13.4 MP scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Gate of Dawn",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
