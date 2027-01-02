@@ -1,0 +1,315 @@
+{
+	"batch": 394,
+	"summary": "Polona Batch 394 (ca 1680 Teodor Billewicz Triplex philosophia Baroque engraved allegorical frontispiece, 106 MP 1853 Carl Heinrich Studt color Plan von Breslau, 89 MP 1860 Gniezno Antoni Jerzykowski Mapa dawnej Rzeczypospolitej Polskiej, 83 MP 1829 Vasily Pyadyshev Podolia Governorate map & 39 MP 1774 Leipzig Johanna Dorothea Sysang Plan de la forteresse de Leopol Lviv, nine 1777-1791 Daniel Chodowiecki etchings incl. 67 MP 12-plate proof sheet & two 42 MP Prussian history plates, Karol Beyer theatrical portrait of Ludwik Panczykowski as Dyndalski in Fredro Zemsta, Piotr Mieczkowski Lviv portrait of Stanislaw Gabriel Zelenski & Jan Mieczkowski Warsaw portraits, 1878 Klosy Vol. 27 No. 698 front page, plus 1846-1880 Brahms Opp. 32/36 & Moscow Danses hongroises, Moniuszko Kolysanka, Alojzy Lipinski & Michal/Wladyslaw Krogulski scores)",
+	"creator_death_years": {
+		"Billewicz, Teodor (ca 1655-ca 1724)": 1724,
+		"Studt, C": 1889,
+		"Berenz, Jean": 1800,
+		"Pâdyšev, Vasilij Pietrovič (1768-1835)": 1835,
+		"Jerzykowski, Antoni (1821-1889). Autor": 1889,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Mieczkowski, Piotr (1849-1906)": 1906,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Brahms, Johannes (1833-1897)": 1897,
+		"Lipiński, Alojzy. Kompozytor": 1887,
+		"Krogulski, Władysław (1843-1934)": 1934,
+		"Krogulski, Michał (1791-1859)": 1859,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Brahms, Johannes (1833-1897). Kompozytor": 1897
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Teodor Billewicz - Triplex philosophia Baroque allegorical thesis frontispiece ca 1680 (Polona SD XVII.4.2034)",
+			"description_en": "Ca. 1680 Polish-Lithuanian Baroque copperplate allegorical thesis frontispiece for Teodor Billewicz's (ca. 1655–ca. 1724) philosophical disputation Triplex philosophia rationalis, naturalis et moralis, presided over by Jan Stanisław Sadkowski (ca. 1630–1683). National Library of Poland (SD XVII.4.2034), 27.9 MP scan.",
+			"categories": [
+				"1680 books",
+				"Latin-language books",
+				"Frontispieces",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1680"
+		},
+		{
+			"seq": 2,
+			"stem": "Carl Heinrich Studt - Plan von Breslau color city map Wroclaw 1853 106 MP (Polona M-472)",
+			"description_en": "Monumental 1853 Breslau (Wrocław) hand-colored lithographed city plan (Plan von Breslau nach den neuesten Veränderungen), surveyed by municipal architect Carl Heinrich Studt (1799–1889), published by Johann Urban Kern, and printed at Hermann Stein's Lithographic Institute. Nicolaus Copernicus University Library in Toruń (M-472), 105.6 MP full-resolution scan.",
+			"categories": [
+				"1853 maps",
+				"Old maps of Wrocław",
+				"German-language maps"
+			],
+			"date_override": "1853"
+		},
+		{
+			"seq": 4,
+			"stem": "Jean Berenz and Johanna Dorothea Sysang - Plan de la forteresse de Leopol Lviv Leipzig 1774 39 MP (Polona ZZK 1 345)",
+			"description_en": "1774 Leipzig copperplate military fortification plan of Lviv (Plan de la forteresse de Léopol), drawn by Jean Berenz and engraved by Johanna Dorothea Sysang (1729–1791) for Guillaume Gottlob Sommer. National Library of Poland (ZZK 1 345), 39.3 MP full-resolution scan.",
+			"categories": [
+				"1774 maps",
+				"Old maps of Lviv",
+				"French-language maps"
+			],
+			"date_override": "1774"
+		},
+		{
+			"seq": 7,
+			"stem": "Vasily Pyadyshev - General Map of Podolia Governorate St. Petersburg 1829 83 MP (Polona ZZK 13 814)",
+			"description_en": "1829 St. Petersburg hand-colored bilingual Russian-French postal and road map of Podolia Governorate (Генеральная карта Подольской губернии / Carte générale du gouvernement de Podolie), compiled by Vasily Pyadyshev (1768–1835) and engraved by M. Ivanov at the Military Topographical Depot. National Library of Poland (ZZK 13 814), 83.3 MP full-resolution scan.",
+			"categories": [
+				"1829 maps",
+				"Podolia",
+				"Old maps of Ukraine",
+				"Russian-language maps",
+				"French-language maps"
+			],
+			"date_override": "1829"
+		},
+		{
+			"seq": 9,
+			"stem": "Antoni Jerzykowski - Mapa dawnej Rzeczypospolitej Polskiej Gniezno Lange 1860 89 MP (Polona ZZK 3 301)",
+			"description_en": "1860 Gniezno historical map of the pre-partition Polish-Lithuanian Commonwealth with its voivodeships and historic borders (Mapa dawnej Rzeczypospolitej Polskiej), compiled by Polish philologist and historian Antoni Jerzykowski (1821–1889) and published by Jan Bernard Lange (1817–1881). National Library of Poland (ZZK 3 301), 88.9 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 10,
+			"stem": "Daniel Chodowiecki - Illustration to Blumauer Virgils Aeneis travestirt banquet scene etching 1789 (Polona G.1061 Sz.)",
+			"description_en": "1789 comic book illustration etching for Aloys Blumauer's travesty of Virgil's Aeneid (Virgils Aeneis travestirt), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1061/Sz.), 23.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 11,
+			"stem": "Daniel Chodowiecki - Illustration to Blumauer Virgils Aeneis travestirt Trojan horse scene etching 1789 (Polona G.1058 Sz.)",
+			"description_en": "1789 comic book illustration etching depicting the Trojan Horse for Aloys Blumauer's Virgils Aeneis travestirt, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1058/Sz.), 23.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Die Konigin court scene etching 1791 (Polona G.971 Sz.)",
+			"description_en": "1791 narrative etching titled Die Königin depicting an allegorical court scene, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.971/Sz.), 25.5 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Preussisch-Brandenburgische Staatsgeschichte Plate 2 etching 1789 42 MP (Polona G.1025 Sz.)",
+			"description_en": "1789 historical etching (Plate 2) illustrating Prussian-Brandenburg state history (Preussisch-Brandenburgische Staatsgeschichte), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1025/Sz.), 41.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Preussisch-Brandenburgische Staatsgeschichte Plate 6 etching 1789 42 MP (Polona G.1029 Sz.)",
+			"description_en": "1789 historical etching (Plate 6) illustrating Prussian-Brandenburg state history (Preussisch-Brandenburgische Staatsgeschichte), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1029/Sz.), 41.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Der General equestrian allegory etching 1791 (Polona G.969 Sz.)",
+			"description_en": "1791 satirical equestrian etching titled Der General, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.969/Sz.), 24.4 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1791"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Freuden der Jugend children riding hobby-horses etching 1779 (Polona G.1290 Sz.)",
+			"description_en": "1779 genre etching titled Freuden der Jugend depicting children playfully riding hobby-horses, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1290/Sz.), 7.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1779"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Chenier tragedy Charles IX etching 1790 (Polona G.1016 Sz.)",
+			"description_en": "1790 historical drama etching for Marie-Joseph Chénier's tragedy Charles IX, ou la Saint-Barthélemy, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1016/Sz.), 23.5 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Sophiens Reise von Memel nach Sachsen uncut 12-plate proof sheet 1777 67 MP (Polona G.1221 Sz.)",
+			"description_en": "1777 uncut 12-plate proof sheet of book illustrations for Johann Timotheus Hermes's novel Sophiens Reise von Memel nach Sachsen, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1221/Sz.), 67.1 MP full-resolution scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 20,
+			"stem": "Karol Beyer - Ludwik Panczykowski as Dyndalski in Fredro Zemsta Warsaw pre-1868 (Polona F.432)",
+			"description_en": "Pre-1868 Warsaw theatrical albumen studio portrait of renowned Polish comedic actor Ludwik Panczykowski (1804–1871) in costume as Dyndalski in Aleksander Fredro's comedy Zemsta, photographed by Karol Beyer (1818–1877). National Library of Poland (F.432), 6.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Ludwik Panczykowski",
+				"Warsaw in the 1860s"
+			],
+			"date_override": "pre-1868"
+		},
+		{
+			"seq": 21,
+			"stem": "Piotr Mieczkowski - Portrait of Stanislaw Gabriel Zelenski Lviv ca 1875 (Polona F.43037)",
+			"description_en": "Ca. 1875 Lviv carte-de-visite albumen studio portrait of Stanisław Gabriel Żeleński, photographed at Ulica Pańska 4 by Piotr Mieczkowski (1849–1906). National Library of Poland (F.43037), 6.0 MP scan.",
+			"categories": [
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of school inspector Szczerbakow Warsaw ca 1874 (Polona F.629)",
+			"description_en": "Ca. 1874 Warsaw carte-de-visite albumen studio portrait of school inspector Szczerbakow, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.629), 6.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1874 photographs"
+			],
+			"date_override": "ca. 1874"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Portrait of Maria Gruszczynska Warsaw ca 1863 (Polona F.510)",
+			"description_en": "Ca. 1863 Warsaw full-length carte-de-visite albumen studio portrait of Maria Gruszczyńska, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.510), 6.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1863 photographs"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 27,
+			"stem": "Klosy Vol. 27 No. 698 14 November 1878 front page Warsaw (Polona P.35004 A)",
+			"description_en": "14 November 1878 Warsaw front page of the Polish illustrated weekly magazine Kłosy (Vol. 27, No. 698) featuring a full-width wood engraving of a horse-drawn wagon crossing flooded lowlands, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 25.0 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1878 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1878-11-14",
+			"author_override": "Published by Salomon Lewental (1839–1902), Warsaw, 14 November 1878"
+		},
+		{
+			"seq": 28,
+			"stem": "Johannes Brahms - Lieder und Gesange Op. 32 title page Leipzig Rieter-Biedermann ca 1880 (Polona Mus.III.144.664)",
+			"description_en": "Ca. 1880 Leipzig ornamental-bordered sheet music title page for Johannes Brahms's (1833–1897) Lieder und Gesänge, Op. 32, on poems by August von Platen and Georg Friedrich Daumer (1800–1875), published by J. Rieter-Biedermann. National Library of Poland (Mus.III.144.664), 25.5 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"German-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 29,
+			"stem": "Alojzy Lipinski - Po dawnemu polonez No. 48 ornate cover Lviv ca 1870 (Polona Mus.III.154.371)",
+			"description_en": "Ca. 1870 Lviv ornate lithographed sheet music cover for Alojzy Lipiński's (1841–1887) piano polonaise Po dawnemu, No. 48, printed by the Stauropigian Institute. National Library of Poland (Mus.III.154.371), 30.0 MP scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 30,
+			"stem": "Wladyslaw Krogulski - Romeo et Juliette Nocturne Op. 15 ornate cover Warsaw Unger i Banarski 1874 (Polona Mus.III.111.055 Cim.)",
+			"description_en": "1874 Warsaw ornate calligraphic lithographed sheet music cover for Władysław Krogulski's (1843–1934) piano nocturne Roméo et Juliette, Op. 15, published by Unger i Banarski. National Library of Poland (Mus.III.111.055 Cim.), 29.8 MP scan.",
+			"categories": [
+				"Władysław Krogulski (1843-1934)",
+				"French-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 31,
+			"stem": "Michal Krogulski - Cecylia polka cover Warsaw Sennewald ca 1846 (Polona BJ Muz. 18357 III)",
+			"description_en": "Ca. 1846 Warsaw calligraphic sheet music title page for Michał Krogulski's (1789–1859) piano polka Cecylia polka, dedicated to his student Miłosława Chromińska and published by Gustaw Sennewald. Jagiellonian Library (BJ Muz. 18357 III), 14.0 MP scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1840s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1846"
+		},
+		{
+			"seq": 32,
+			"stem": "Stanislaw Moniuszko - Kolysanka vocal score Warsaw Echo Muzyczne 1880 (Polona Mus.III.127.185 2 Cim.)",
+			"description_en": "1880 Warsaw music supplement opening page of Stanisław Moniuszko's (1819–1872) lullaby Kołysanka, published by Echo Muzyczne. National Library of Poland (Mus.III.127.185/2 Cim.), 12.8 MP scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Johannes Brahms - String Sextet No. 2 in G major Op. 36 four-hand piano cover Paris Maho ca 1880 (Polona Mus.III.85.945)",
+			"description_en": "Ca. 1880 Paris sheet music cover for Johannes Brahms's (1833–1897) String Sextet No. 2 in G major, Op. 36, arranged for piano four hands, published by J. Maho. National Library of Poland (Mus.III.85.945), 24.4 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"French-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 35,
+			"stem": "Johannes Brahms arr. Robert Keller - Danses hongroises cover Moscow Jurgenson ca 1880 (Polona Mus.III.75.303 2)",
+			"description_en": "Ca. 1880 Moscow decorative sheet music cover for Johannes Brahms's (1833–1897) Hungarian Dances (Danses hongroises, Book 2) in simplified arrangement by Robert Keller (1828–1891), published by P. Jurgenson. National Library of Poland (Mus.III.75.303/2), 12.2 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"French-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		}
+	]
+}
