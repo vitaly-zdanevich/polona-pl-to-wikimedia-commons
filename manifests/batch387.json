@@ -1,0 +1,276 @@
+{
+	"batch": 387,
+	"summary": "Polona Batch 387 (1638 Lyubcha Belarus Jan Daniel Kmita Baltazar Labecki Anatomia conscientiae, 1652 Gdansk Mateo Aleman/Gaspar Ens Guzman de Alfarache, 1668 Leiden Georgius Hornius Orbis politicus frontispiece, 1656 Second Northern War Swedish universals pamphlet, 117 MP 1868 Berlin Adolf Brecher Brandenburg-Prussia historical map, 88 MP ca 1850 London SDUK Western Siberia & Independent Tartary map, 66 MP Berlin Karl Wilhelm Kummer Nord-Amerika relief map, 64 MP Kajetan Kielisinski Junosza arms of Adam Rosciszewski & Batowski/Pawlikowski/self ex-libris, 54 MP Johann Daniel von Menzel portrait, 35 MP 1832 Paul Gavarni portrait of General Jozef Szymanowski, plus 1822-1885 Offenbach, Meyerbeer, Bizet Carmen Habanera, Thalberg & Jozef Stefani scores)",
+	"creator_death_years": {
+		"Alemán, Mateo (1547-1615)": 1615,
+		"Horn, Georg (1620-1670)": 1670,
+		"Łabęcki, Baltazar (?-1645)": 1645,
+		"Kummer, Karl Wilhelm (1785-1855) Autor Wydawca": 1855,
+		"Kielisiński, Kajetan Wincenty (1808-1849) Rytownik": 1849,
+		"Gavarni, Paul (1804-1866). Rytownik": 1866,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rytownik": 1849,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Bizet, Georges (1838-1875)": 1875,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Mateo Aleman trans. Gaspar Ens - Proscenii Vitae Humanae pars tertia title page Gdansk 1652 (Polona BJ Cam. K. I. 21 3)",
+			"description_en": "1652 Gdańsk Baroque title page of Part 3 of Gaspar Ens's (1570–1612) Latin adaptation of Mateo Alemán's (1547–1615) picaresque novel Guzmán de Alfarache (Proscenii Vitae Humanae pars tertia), published by Georg Förster. Jagiellonian Library (BJ Cam. K. I. 21 /(3)), 7.4 MP scan.",
+			"categories": [
+				"1652 books",
+				"Latin-language books",
+				"Guzmán de Alfarache",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1652"
+		},
+		{
+			"seq": 4,
+			"stem": "Georgius Hornius - Orbis politicus engraved frontispiece Leiden 1668 (Polona SD XVII.1.1066)",
+			"description_en": "1668 Leiden Baroque allegorical copperplate frontispiece by G. Wingendorp for German historian Georg Horn's (Georgius Hornius, 1620–1670) political geography treatise Orbis politicus imperiorum, regnorum, principatuum, rerum publicarum, printed by Cornelis Driehuysen. National Library of Poland (SD XVII.1.1066), 4.3 MP scan.",
+			"categories": [
+				"1668 books",
+				"Latin-language books",
+				"Georgius Hornius",
+				"Frontispieces",
+				"National Library of Poland"
+			],
+			"date_override": "1668"
+		},
+		{
+			"seq": 5,
+			"stem": "Anatomia binorum Sveciae regis universalium Second Northern War pamphlet title page 1656 (Polona SD XVII.3.16032)",
+			"description_en": "1656 anonymous Baroque political pamphlet title page Anatomia binorum Sveciae regis universalium, examining two May 1656 Marienburg (Malbork) proclamations of Swedish King Charles X Gustav during the Second Northern War (Swedish Deluge). National Library of Poland (SD XVII.3.16032), 8.8 MP scan.",
+			"categories": [
+				"1656 books",
+				"Latin-language books",
+				"Second Northern War",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1656",
+			"author_override": "Anonymous (1656)"
+		},
+		{
+			"seq": 6,
+			"stem": "Baltazar Labecki - Anatomia conscientiae title page Lubcz Jan Daniel Kmita 1638 (Polona SD XVII.3.506)",
+			"description_en": "1638 Lyubcha (Lubcz, Grand Duchy of Lithuania / modern Belarus) Baroque woodcut-bordered title page of Baltazar Łabęcki's (d. 1645) sermon collection Anatomia conscientiae, sponsored by Dorota Podbereska (d. 1641) and printed at the renowned Lyubcha printing house of Jan Daniel Kmita. National Library of Poland (SD XVII.3.506), 10.1 MP scan.",
+			"categories": [
+				"1638 books",
+				"Polish-language books",
+				"Liubča",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1638"
+		},
+		{
+			"seq": 10,
+			"stem": "Adolf Brecher - Darstellung der territorialen Entwicklung des Brandenburgisch-Preussischen Staates 1415-1868 Berlin 1868 117 MP (Polona M-820)",
+			"description_en": "Monumental 1868 Berlin color-lithographed historical map illustrating the territorial expansion of Brandenburg-Prussia from 1415 to 1868 (Darstellung der territorialen Entwicklung des Brandenburgisch-Preussischen Staates vom Jahre 1415 bis jetzt), compiled by German historian Adolf Brecher (1836–1901) and published by Dietrich Reimer Verlag. Nicolaus Copernicus University Library in Toruń (M-820), 116.7 MP full-resolution scan.",
+			"categories": [
+				"1868 maps",
+				"Old maps of Prussia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868",
+			"author_override": "Adolf Brecher (1836–1901), published by Dietrich Reimer Verlag (Berlin, 1868)"
+		},
+		{
+			"seq": 11,
+			"stem": "SDUK Charles Knight - Western Siberia Independent Tartary Khiva Bokhara map London ca 1850 88 MP (Polona ZZK 22 946)",
+			"description_en": "Ca. 1850 London hand-colored steel-engraved SDUK map of Western Siberia, Independent Tartary, Khiva, and Bukhara (Western Siberia, Independent Tartary, Khiva, Bokhara &c.), compiled from sources by Julius von Klaproth, Alexander Burnes, and Vasily Pyadyshev and published by Charles Knight & Co. National Library of Poland (ZZK 22 946), 88.1 MP full-resolution scan.",
+			"categories": [
+				"1850 maps of Asia",
+				"Old maps of Central Asia",
+				"Old maps of Siberia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1850",
+			"author_override": "Society for the Diffusion of Useful Knowledge, published by Charles Knight & Co. (London, ca. 1850)"
+		},
+		{
+			"seq": 12,
+			"stem": "Karl Wilhelm Kummer - Nord-Amerika shaded relief map Berlin 1825-1852 66 MP (Polona ZZK 13 775)",
+			"description_en": "1825–1852 Berlin shaded physical relief map of North America (Nord-Amerika), crafted and published by pioneering German relief-map and globe maker Karl Wilhelm Kummer (1785–1855). National Library of Poland (ZZK 13 775), 66.1 MP full-resolution scan.",
+			"categories": [
+				"1852 maps of North America",
+				"German-language maps"
+			],
+			"date_override": "1825–1852"
+		},
+		{
+			"seq": 14,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris Aleksander Konstanty Batowski etching 1835 (Polona E.4134)",
+			"description_en": "1835 calligraphic etched bookplate (Ze zbioru xiąg Alexandra Konstantego Batowskiego) created for Polish bibliophile and historian Aleksander Konstanty Batowski (1799–1862) by Kajetan Wincenty Kielisiński (1808–1849). National Library of Poland (E.4134), 20.0 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"1835 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 15,
+			"stem": "Kajetan Wincenty Kielisinski - Foliate ex libris Gwalbert Pawlikowski etching 1834-1839 (Polona E.452)",
+			"description_en": "1834–1839 foliate vignette etched bookplate (Z biblioteki Gwalberta Pawlikowskiego) created for Polish collector Józef Gwalbert Pawlikowski (1793–1852) by Kajetan Wincenty Kielisiński (1808–1849). National Library of Poland (E.452), 19.4 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"National Library of Poland"
+			],
+			"date_override": "1834–1839"
+		},
+		{
+			"seq": 17,
+			"stem": "Paul Gavarni - Portrait of General Jozef Szymanowski lithograph Paris 1832 35 MP (Polona G.28161 I)",
+			"description_en": "1832 Paris lithographed military portrait of Polish Brigadier General Józef Szymanowski (1779–1867), veteran of the Napoleonic Wars and November Uprising, drawn on stone by Paul Gavarni (1804–1866) and printed by François le Villain. National Library of Poland (G.28161/I), 35.4 MP scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1832 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 18,
+			"stem": "Kajetan Wincenty Kielisinski - Junosza coat of arms of Adam Felicjan Rosciszewski etching 1825-1849 64 MP (Polona G.23854 I)",
+			"description_en": "1825–1849 circular heraldic etching of the Junosza coat of arms of Polish bibliophile and Ossolineum benefactor Adam Felicjan Rościszewski (1774–1844), etched by Kajetan Wincenty Kielisiński (1808–1849). National Library of Poland (G.23854/I), 63.9 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Junosza (coat of arms)",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1849"
+		},
+		{
+			"seq": 19,
+			"stem": "Kajetan Wincenty Kielisinski - Personal owl and shield ex libris etching pre-1849 (Polona E.226)",
+			"description_en": "Pre-1849 personal etched bookplate featuring a perched owl and heraldic vignette created by Polish graphic artist Kajetan Wincenty Kielisiński (1808–1849) for his own library. National Library of Poland (E.226), 19.5 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1849"
+		},
+		{
+			"seq": 21,
+			"stem": "Portrait of Hussar Colonel Johann Daniel von Menzel 18th-century copperplate engraving 54 MP (Polona G.25306 I)",
+			"description_en": "18th-century copperplate military portrait engraving of Austrian-Prussian hussar commander Johann Daniel von Menzel (1698–1744), framed in an oval medallion flanked by two armed hussars and pandours. National Library of Poland (G.25306/I), 54.1 MP scan.",
+			"categories": [
+				"Johann Daniel von Menzel",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "pre-1800",
+			"author_override": "Anonymous 18th-century engraver (pre-1800)"
+		},
+		{
+			"seq": 26,
+			"stem": "Jacques Offenbach - Orfeusz w piekle illustrated Polish song album cover Warsaw Kaufmann 1861 (Polona Mus.III.112.598 3 Cim.)",
+			"description_en": "1861 Warsaw illustrated mythological lithographed sheet music cover for a Polish-text vocal selection from Jacques Offenbach's (1819–1880) operetta Orpheus in the Underworld (Orfeusz w piekle), published by J. Kaufmann i Spółka. National Library of Poland (Mus.III.112.598/3 Cim.), 22.5 MP scan.",
+			"categories": [
+				"Orphée aux Enfers",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 27,
+			"stem": "Giacomo Meyerbeer - Hugonoci Les Huguenots No. 4 Cavatina cover Warsaw Sennewald 1883 (Polona Mus.III.163.080)",
+			"description_en": "12 August 1883 Warsaw decorative lithographed sheet music cover for the Page's Cavatina (No. 4) from Giacomo Meyerbeer's (1791–1864) grand opera Les Huguenots (Hugonoci), published by Gustaw Sennewald. National Library of Poland (Mus.III.163.080), 24.9 MP scan.",
+			"categories": [
+				"Les Huguenots",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "1883-08-12"
+		},
+		{
+			"seq": 28,
+			"stem": "Georges Bizet - Habanera from Carmen Polish-French vocal score Warsaw Hosick ca 1885 (Polona Mus.III.111.655)",
+			"description_en": "Ca. 1885 Warsaw bilingual Polish-French vocal-piano opening page of the Habanera (Miłość / L'Amour) from Georges Bizet's (1838–1875) opera Carmen, with Polish text by Feliks Schober (1846–1879), published by Ferdynand Hösick. National Library of Poland (Mus.III.111.655), 11.4 MP scan.",
+			"categories": [
+				"Sheet music of Georges Bizet",
+				"Carmen",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 29,
+			"stem": "Sigismond Thalberg - Grande fantaisie sur Zampa Op. 53 cover Leipzig Hofmeister ca 1845 (Polona Mus.III.153.833)",
+			"description_en": "Ca. 1845 Leipzig geometric-bordered sheet music cover for Sigismond Thalberg's (1812–1871) Grande fantaisie pour piano sur Zampa de F. Hérold, Op. 53, published by Friedrich Hofmeister. National Library of Poland (Mus.III.153.833), 23.2 MP scan.",
+			"categories": [
+				"Zampa (Hérold)",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1845"
+		},
+		{
+			"seq": 30,
+			"stem": "Jacques Offenbach - La belle Helene vocal score title page Paris Heugel ca 1870 (Polona Mus.II.24.986)",
+			"description_en": "Ca. 1870 Paris vocal-piano score title page of Jacques Offenbach's (1819–1880) opéra bouffe La Belle Hélène (libretto by Henri Meilhac and Ludovic Halévy, arranged by Léon Roques 1839–1923), published by Au Ménestrel / Heugel et Cie. National Library of Poland (Mus.II.24.986), 14.4 MP scan.",
+			"categories": [
+				"La Belle Hélène",
+				"French-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 31,
+			"stem": "Jozef Stefani - Polonaise No. 29 pour le Piano-Forte Warsaw Klukowski 1822 47 MP (Polona Mus.II.28.874 Cim.)",
+			"description_en": "1822 Warsaw calligraphic sheet music title page for Józef Stefani's (1800–1876) Polonaise No. 29 for piano, published by Franciszek Klukowski (1770–1830). National Library of Poland (Mus.II.28.874 Cim.), 46.7 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"French-language sheet music",
+				"1820s music",
+				"National Library of Poland"
+			],
+			"date_override": "1822"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Stefani - Trzy mazury i galopada Warsaw Klukowski ca 1826 (Polona BJ Muz. 18482 III)",
+			"description_en": "Ca. 1826 Warsaw calligraphic sheet music title page for Józef Stefani's (1800–1876) Trzy mazury i galopada for piano, published by Franciszek Klukowski. Jagiellonian Library (BJ Muz. 18482 III), 12.5 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1826"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Stefani - Gwiazdka polka Dolina Szwajcarska Warsaw Friedlein ca 1860 (Polona Mus.III.128.860 Cim.)",
+			"description_en": "Ca. 1860 Warsaw lithographed sheet music cover for Józef Stefani's (1800–1876) Gwiazdka polka performed in Warsaw's Dolina Szwajcarska garden, published by Rudolf Friedlein. National Library of Poland (Mus.III.128.860 Cim.), 20.6 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
