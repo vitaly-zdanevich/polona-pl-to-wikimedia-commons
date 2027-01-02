@@ -1,0 +1,184 @@
+{
+	"batch": 386,
+	"summary": "Polona Batch 386 (1697 Leipzig A. Pherotee de La Croix Geographia Universalis red-and-black title page, 1692 Cologne Ambrogio Marliani Theatrum politicum, 39 MP 1838 Kajetan Wincenty Kielisinski portrait of court painter Jakob Troschel & two Gwalbert Pawlikowski bookplates, Cacilie Brandt portrait of poet Jozef Szymanowski, Aleksander Karoli Warsaw portrait of Ludwika Kowalska, 1835-1880 Giacomo Meyerbeer, Muzio Clementi, Jozef Stefani, George Alexander Osborne dedicated to Chopin & Chopin Op. 74 No. 10 Wojak scores)",
+	"creator_death_years": {
+		"La Croix, A. Phérotée de (1640?-1715?). Autor": 1715,
+		"Marliani, Ambrogio (1562-1632)": 1632,
+		"Kielisiński, Kajetan Wincenty (1808-1849)": 1849,
+		"Kielisiński, Kajetan Wincenty (1808-1849) Rytownik": 1849,
+		"Brandt, Cäcilie (1767-1841)": 1841,
+		"Karoli, Aleksander (1838-po 1912)": 1915,
+		"Meyerbeer, Giacomo (1791-1864)": 1864,
+		"Clementi, Muzio (1752-1832)": 1832,
+		"Stefani, Józef (1800-1876)": 1876,
+		"Osborne, George Alexander (1806-1893)": 1893,
+		"Chopin, Fryderyk (1810-1849)": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "A. Pherotee de La Croix - Geographia Universalis title page Leipzig 1697 (Polona SD XVII.3.1006 I)",
+			"description_en": "1697 Leipzig Baroque red-and-black printed title page of French royal geographer A. Phérotée de La Croix's (ca. 1640–1715) Geographia Universalis, translated into German by Hieronymus Ditzel (1642–1710) and published by Johann Ludwig Gleditsch and the heirs of Moritz Georg Weidmann. National Library of Poland (SD XVII.3.1006 I), 9.1 MP scan.",
+			"categories": [
+				"1697 books",
+				"German-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1697"
+		},
+		{
+			"seq": 3,
+			"stem": "Ambrogio Marliani - Theatrum politicum title page Cologne Martin Endter 1692 (Polona SD XVII.2.1165)",
+			"description_en": "1692 Cologne Baroque title page of Italian political writer Ambrogio Marliani's (1562–1632) mirror-for-princes treatise Theatrum politicum, published by Martin Endter. National Library of Poland (SD XVII.2.1165), 4.5 MP scan.",
+			"categories": [
+				"1692 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1692"
+		},
+		{
+			"seq": 4,
+			"stem": "Kajetan Wincenty Kielisinski after Peter Troschel - Portrait of Jakob Troschel etching 1838 39 MP (Polona G.23470 I)",
+			"description_en": "3 February 1838 portrait etching of King Sigismund III Vasa's court painter Jakob Troschel (1583–1624), etched by Polish graphic artist Kajetan Wincenty Kielisiński (1808–1849) after Peter Troschel (1620–post 1667). National Library of Poland (G.23470/I), 39.4 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Jakob Troschel",
+				"1838 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1838-02-03"
+		},
+		{
+			"seq": 6,
+			"stem": "Kajetan Wincenty Kielisinski - Ex libris Gwalbert Pawlikowski etching pre-1849 (Polona E.451)",
+			"description_en": "Pre-1849 etched bookplate (Z biblioteki Gwalb: Pawlikowskiego) created for Polish art collector Józef Gwalbert Pawlikowski (1793–1852) by Kajetan Wincenty Kielisiński (1808–1849). National Library of Poland (E.451), 19.5 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1849"
+		},
+		{
+			"seq": 9,
+			"stem": "Kajetan Wincenty Kielisinski - Heraldic ex libris Gwalbert Pawlikowski etching pre-1849 (Polona E.4927)",
+			"description_en": "Pre-1849 heraldic etched bookplate (Ze zbioru Gwalberta Pawlikowskiego) created for Polish collector Józef Gwalbert Pawlikowski (1793–1852) by Kajetan Wincenty Kielisiński (1808–1849). National Library of Poland (E.4927), 19.3 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Ex libris",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1849"
+		},
+		{
+			"seq": 10,
+			"stem": "Cacilie Brandt - Portrait of poet Jozef Szymanowski lithograph 1825-1850 (Polona G.28162 I)",
+			"description_en": "1825–1850 lithographed portrait of Polish Enlightenment poet and politician Józef Szymanowski (1748–1801), drawn by German lithographer Cäcilie Brandt (1767–1841) and printed by R. Weber. National Library of Poland (G.28162/I), 14.8 MP scan.",
+			"categories": [
+				"Józef Szymanowski",
+				"National Library of Poland"
+			],
+			"date_override": "1825–1850"
+		},
+		{
+			"seq": 13,
+			"stem": "Aleksander Karoli - Profile portrait of Ludwika Kowalska Warsaw ca 1870 (Polona F.552)",
+			"description_en": "Ca. 1870 Warsaw carte-de-visite albumen studio portrait of Ludwika Kowalska in profile, photographed by Aleksander Karoli (1838–post 1912). National Library of Poland (F.552), 6.0 MP scan.",
+			"categories": [
+				"Photographs by Aleksander Karoli",
+				"1870 photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 14,
+			"stem": "Giacomo Meyerbeer - Robert Djabel Cavatina cover Warsaw Sennewald ca 1870 (Polona Mus.III.104.175)",
+			"description_en": "Ca. 1870 Warsaw lithographed sheet music cover for Cavatina No. 4 from Giacomo Meyerbeer's (1791–1864) grand opera Robert le diable (Robert Djabeł), published by Gustaw Sennewald. National Library of Poland (Mus.III.104.175), 11.9 MP scan.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Polish-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 15,
+			"stem": "Muzio Clementi - Sonatina II Op. 36 No. 2 piano score Warsaw Hosick ca 1880 (Polona Mus.III.105.029)",
+			"description_en": "Ca. 1880 Warsaw opening page of Muzio Clementi's (1752–1832) Piano Sonatina in G major, Op. 36 No. 2, published by Ferdynand Hösick. National Library of Poland (Mus.III.105.029), 26.8 MP scan.",
+			"categories": [
+				"Muzio Clementi",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 16,
+			"stem": "Jozef Stefani - Nowy polonez Wielki Teatr Warsaw Klukowski 1835 (Polona Mus.II.24.822 Cim.)",
+			"description_en": "1835 Warsaw lithographed sheet music title page for Józef Stefani's (1800–1876) Nowy polonez performed at the Grand Theatre (Teatr Wielki), published by Ignacy Klukowski. National Library of Poland (Mus.II.24.822 Cim.), 12.4 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1835"
+		},
+		{
+			"seq": 17,
+			"stem": "Giacomo Meyerbeer - Do brzegu lodke wiedz vocal score Warsaw Hirszel 1840 (Polona Mus.III.128.719 Cim.)",
+			"description_en": "1840 Warsaw lithographed vocal-piano opening page of Giacomo Meyerbeer's (1791–1864) Polish-text song Do brzegu łódkę wiedź, printed by H. Hirszel. National Library of Poland (Mus.III.128.719 Cim.), 25.9 MP scan.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Polish-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 18,
+			"stem": "Giacomo Meyerbeer - Le Prophete Arioso No. 2 vocal score Warsaw Bernstein ca 1850 (Polona Mus.III.150.937)",
+			"description_en": "Ca. 1850 Warsaw vocal-piano score opening of Arioso No. 2 from Giacomo Meyerbeer's (1791–1864) opera Le Prophète, edited by Jan Ludwik Quattrini (1822–1893) with Polish text by Jan Chęciński (1826–1874) and published by J. Bernstein. National Library of Poland (Mus.III.150.937), 27.2 MP scan.",
+			"categories": [
+				"Le prophète",
+				"French-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 19,
+			"stem": "George Alexander Osborne - La Castillan Op. 38 dedicated to Frederic Chopin Paris ca 1840 (Polona Mus.III.98.572 Cim.)",
+			"description_en": "Ca. 1840 Paris first-edition piano score opening of Irish composer George Alexander Osborne's (1806–1893) bolero La Castillan, Op. 38, dedicated to his friend Frédéric Chopin and published by Chabal. National Library of Poland (Mus.III.98.572 Cim.), 33.5 MP scan.",
+			"categories": [
+				"George Alexander Osborne",
+				"Frédéric Chopin",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 20,
+			"stem": "Frederic Chopin - Wojak Op. 74 No. 10 vocal score Warsaw Gebethner i Wolff 1857-1861 (Polona Mus.III.64.374 10)",
+			"description_en": "1857–1861 Warsaw posthumous first-edition vocal-piano opening page of Frédéric Chopin's (1810–1849) Polish song Wojak (The Warrior), Op. 74 No. 10, set to lyrics by Stefan Witwicki (1801–1847), edited by Julian Fontana (1810–1869), and published by Gebethner i Wolff. National Library of Poland (Mus.III.64.374/10), full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Julian Fontana",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "1857–1861"
+		}
+	]
+}
