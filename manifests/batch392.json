@@ -1,0 +1,354 @@
+{
+	"batch": 392,
+	"summary": "Polona Batch 392 (1481 Nuremberg Anton Koberger illuminated Vocabularius iuris utriusque & 1499 Strasbourg Georg Husner Compendium iuris canonici incunabula, 1536 Freiburg Johann Boehme Omnium gentium mores, 1680 Oliwa Cistercian Press Wojciech Tylkowski Physica Curiosa, seven 21-166 MP maps incl. two 115-166 MP 1798 hand-colored Vistula river hydrographic plans, 112 MP 1789 Seale/Tindal & 56 MP 1788 Cooke/Bankes Italy maps, 95 MP ca 1879 Plan von Warmbrunn, 67 MP 1834 Jagiellonian University Botanical Garden plan & 1863 Szczesny Morawski Tropsztyn Castle reconstruction, four 1776-1783 Chodowiecki etchings, six 1860-1867 Karol Beyer Warsaw photographs incl. Zdzislaw Rutkowski of the Five Fallen of 1861 & actress Aniela Gillert, plus 1838-1880 Chopin Carl Mikuli Vol. 9 portrait cover, Chopin Op. 74 No. 8, Moniuszko Vilnius songs, Brahms Hungarian Dance No. 7, Ferdinand Beyer & Michal/Wladyslaw Krogulski scores)",
+	"creator_death_years": {
+		"Tylkowski, Wojciech (1625-1695)": 1695,
+		"Iodocus Autor": 1490,
+		"Boehme, Johann (1485-1535)": 1535,
+		"Morawski, Szczęsny (1818-1898)": 1898,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Krogulski, Władysław (1843-1934)": 1934,
+		"Krogulski, Michał (1791-1859)": 1859,
+		"Moniuszko, Stanisław (1819-1872)": 1872,
+		"Beyer, Ferdinand (1803-1863)": 1863,
+		"Brahms, Johannes (1833-1897)": 1897
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Compendium iuris canonici incunabulum title leaf Strasbourg Georg Husner 1499 (Polona SD Inc.F.1433)",
+			"description_en": "9 February 1499 Strasbourg incunabulum title leaf of the legal reference Compendium iuris canonici, printed by Georg Husner (Printer of the 1483 Jordanus de Quedlinburg). National Library of Poland (SD Inc.F.1433), 16.3 MP scan.",
+			"categories": [
+				"1499 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1499-02-09",
+			"author_override": "Printed by Georg Husner (Strasbourg, 9 February 1499)"
+		},
+		{
+			"seq": 3,
+			"stem": "Wojciech Tylkowski - Physica Curiosa Part 2 De Mundo title page Oliwa 1680 (Polona BJ Bien. E. III. 12)",
+			"description_en": "1680 Oliwa Baroque title page of Polish Jesuit polymath Wojciech Tylkowski's (1625–1695) natural-philosophy compendium Physicae Curiosae Pars Secunda: De Mundo, printed at the Cistercian Press in Oliwa. Jagiellonian Library (BJ Bien. E. III. 12), 13.1 MP scan.",
+			"categories": [
+				"1680 books",
+				"Latin-language books",
+				"Wojciech Tylkowski",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1680"
+		},
+		{
+			"seq": 5,
+			"stem": "Jodocus of Erfurt - Vocabularius iuris utriusque illuminated incunabulum Nuremberg Anton Koberger 1481 (Polona SD Inc.F.1742 adl.)",
+			"description_en": "4 September 1481 Nuremberg Gothic incunabulum opening page of Jodocus of Erfurt's legal dictionary Vocabularius iuris utriusque, printed by Anton Koberger (ca. 1440–1513) and adorned with a large hand-painted blue-and-red illuminated initial Q. National Library of Poland (SD Inc.F.1742 adl.), 19.3 MP scan.",
+			"categories": [
+				"1481 books",
+				"Latin-language books",
+				"Anton Koberger",
+				"National Library of Poland"
+			],
+			"date_override": "1481-09-04"
+		},
+		{
+			"seq": 7,
+			"stem": "Johann Boehme - Omnium gentium mores leges et ritus title page Freiburg Johann Faber 1536 (Polona SD XVI.O.147)",
+			"description_en": "1536 Freiburg im Breisgau Renaissance title page with woodcut printer's device for German ethnographer Johann Boehme's (Johannes Boemus, 1485–1535) classic comparative ethnography Omnium gentium mores, leges et ritus, printed by Johann Faber Emmeus. National Library of Poland (SD XVI.O.147), 11.1 MP scan.",
+			"categories": [
+				"1536 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1536"
+		},
+		{
+			"seq": 8,
+			"stem": "Richard William Seale and Nicolas Tindal - A map of Italy London 1789 112 MP (Polona ZZK 22 829)",
+			"description_en": "1789 London copperplate map of Italy with its kingdoms and states (A map of Italy with its kingdoms, states &c., for Mr. Tindal's Continuation of Mr. Rapin's History), engraved by Richard William Seale (d. 1785). National Library of Poland (ZZK 22 829), 112.2 MP full-resolution scan.",
+			"categories": [
+				"1789 maps",
+				"Old maps of Italy",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1789",
+			"author_override": "Engraved by Richard William Seale (d. 1785) for Nicolas Tindal's Continuation of Rapin de Thoyras (London, 1789)"
+		},
+		{
+			"seq": 9,
+			"stem": "Charles Cooke and Thomas Bankes - An accurate map of Italy London 1788 56 MP (Polona ZZK 22 827)",
+			"description_en": "1788 London engraved map of the Italian peninsula (An accurate map of Italy from the latest improvements and regulated by astronomical observations), issued for Thomas Bankes's Geography by Charles Cooke. National Library of Poland (ZZK 22 827), 56.3 MP full-resolution scan.",
+			"categories": [
+				"1788 maps",
+				"Old maps of Italy",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1788",
+			"author_override": "Published by Charles Cooke for Thomas Bankes (London, 1788)"
+		},
+		{
+			"seq": 12,
+			"stem": "Plan von Warmbrunn in Schlesien Cieplice Slaskie-Zdroj ca 1879 95 MP (Polona ZZK 8 591)",
+			"description_en": "Ca. 1879 spa-town lithographed plan of Warmbrunn in Lower Silesia (modern Cieplice Śląskie-Zdrój, Jelenia Góra), published by E. Gruhn in Warmbrunn. National Library of Poland (ZZK 8 591), 94.5 MP full-resolution scan.",
+			"categories": [
+				"1879 maps",
+				"Cieplice Śląskie-Zdrój",
+				"Old maps of Silesia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1879",
+			"author_override": "Published by Verlag von E. Gruhn (Warmbrunn, ca. 1879)"
+		},
+		{
+			"seq": 14,
+			"stem": "Plan Ogrodu Botanicznego w Krakowie Jagiellonian University Botanical Garden 1834 67 MP (Polona ZZK 55 057 A)",
+			"description_en": "1834 engraved architectural plan of the historic Botanical Garden of the Jagiellonian University in Kraków (Plan Ogrodu Botanicznego w Krakowie) with legend of beds, greenhouses, and observatory. National Library of Poland (ZZK 55 057 A), 67.1 MP full-resolution scan.",
+			"categories": [
+				"1834 maps",
+				"Old maps of Kraków",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1834",
+			"author_override": "Anonymous cartographer (Kraków, 1834)"
+		},
+		{
+			"seq": 15,
+			"stem": "Wisla Strom Plan Litt A manuscript Vistula hydrographic map Sheet 1 1798 115 MP (Polona ZZK 42 541 A)",
+			"description_en": "1798 hand-colored manuscript hydrographic river survey of the Vistula (Wisła Strom Plan Litt: A, Sheet 1) showing riverbanks, sandbars, and regulation works. National Library of Poland (ZZK 42 541 A), 114.8 MP full-resolution scan.",
+			"categories": [
+				"1798 maps",
+				"Vistula",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1798",
+			"author_override": "Anonymous hydraulic engineer (1798)"
+		},
+		{
+			"seq": 16,
+			"stem": "Wisla Strom Plan Litt A manuscript Vistula hydrographic map Sheet 2 1798 166 MP (Polona ZZK 42 539 A)",
+			"description_en": "Monumental 1798 hand-colored manuscript hydrographic river survey of the Vistula (Wisła Strom Plan Litt: A, Sheet 2) with compass rose and channel depth profiles. National Library of Poland (ZZK 42 539 A), 165.9 MP full-resolution scan.",
+			"categories": [
+				"1798 maps",
+				"Vistula",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1798",
+			"author_override": "Anonymous hydraulic engineer (1798)"
+		},
+		{
+			"seq": 17,
+			"stem": "Szczesny Morawski - Tropsztyn Castle plan and architectural reconstruction drawing 1863 (Polona ZZK 3 913)",
+			"description_en": "1863 architectural plan and historical reconstruction drawing of medieval Tropsztyn Castle on the Dunajec River, drawn by Polish historian and artist Szczęsny Morawski (1818–1898). National Library of Poland (ZZK 3 913), 21.2 MP scan.",
+			"categories": [
+				"1863 maps",
+				"Tropsztyn Castle",
+				"National Library of Poland"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Gellert Fables Die beiden Madchen etching 1776 (Polona G.1433 Sz.)",
+			"description_en": "1776 book illustration etching for Christian Fürchtegott Gellert's Fables and Tales (Die beiden Mädchen, zwey junge Mädchen hofften beide...), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1433/Sz.), 8.0 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg Plate 2 etching 1783 (Polona G.1330 Sz.)",
+			"description_en": "1783 book illustration etching (Plate 2) for Johann Gottwerth Müller's novel Siegfried von Lindenberg (Mama seliger hatte wohl recht...), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1330/Sz.), 11.5 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Hermes Sophiens Reise Plate 7 etching 1777 (Polona G.1225 Sz.)",
+			"description_en": "1777 book illustration etching (Plate 7) for Johann Timotheus Hermes's novel Sophiens Reise von Memel nach Sachsen, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1225/Sz.), 8.4 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 25,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg Plate 12 etching 1783 (Polona G.1340 Sz.)",
+			"description_en": "1783 book illustration etching (Plate 12) for Johann Gottwerth Müller's novel Siegfried von Lindenberg, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1340/Sz.), 9.2 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Theatrical portrait of actress Aniela Gillert Warsaw 1860-1867 (Polona F.2604 W)",
+			"description_en": "1860–1867 Warsaw albumen theatrical studio portrait of Polish actress Aniela Gillert in stage costume, photographed by pioneer Polish photographer Karol Beyer (1818–1877). National Library of Poland (F.2604/W), 6.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw in the 1860s",
+				"National Library of Poland"
+			],
+			"date_override": "1860–1867"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Post-mortem portrait of Zdzislaw Rutkowski Five Fallen Warsaw 28 February 1861 (Polona F.13752)",
+			"description_en": "28 February 1861 Warsaw historic post-mortem albumen photograph of Zdzisław Rutkowski, one of the Five Fallen (Pięciu Poległych) killed during the patriotic demonstration of 27 February 1861, photographed by Karol Beyer (1818–1877). National Library of Poland (F.13752), 4.6 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-02-28"
+		},
+		{
+			"seq": 30,
+			"stem": "Karol Beyer - Portrait of a gentleman from the Stadnicki circle Warsaw ca 1865 (Polona F.15036)",
+			"description_en": "Ca. 1865 Warsaw carte-de-visite albumen studio portrait of an unidentified gentleman from the Stadnicki family circle of Radawiec Wielki and Osmolice, photographed by Karol Beyer (1818–1877). National Library of Poland (F.15036), 4.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1865 photographs"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 32,
+			"stem": "Karol Beyer - Albumen photograph of a fresco Warsaw 1860-1867 (Polona F.76422 AFF.III-96)",
+			"description_en": "1860–1867 Warsaw albumen art-reproduction photograph of a religious fresco scene, photographed by Karol Beyer (1818–1877). National Library of Poland (F.76422/AFF.III-96), 4.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"National Library of Poland"
+			],
+			"date_override": "1860–1867"
+		},
+		{
+			"seq": 33,
+			"stem": "Karol Beyer - Portrait of Wladyslaw Chelmski Warsaw ca 1865 (Polona F.114027 AFF.III-139)",
+			"description_en": "Ca. 1865 Warsaw carte-de-visite albumen studio portrait of Władysław Chełmski, photographed by Karol Beyer (1818–1877). National Library of Poland (F.114027/AFF.III-139), 5.7 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1865 photographs"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 34,
+			"stem": "Karol Beyer - Portrait of the Mierzynski family Warsaw 1860-1867 (Polona F.74731 W)",
+			"description_en": "1860–1867 Warsaw albumen family studio portrait of the Mierzyński family, photographed by Karol Beyer (1818–1877). National Library of Poland (F.74731/W), 1.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw in the 1860s"
+			],
+			"date_override": "1860–1867"
+		},
+		{
+			"seq": 36,
+			"stem": "Frederic Chopin - Sliczny chlopiec Op. 74 No. 8 vocal score Warsaw Gebethner i Wolff ca 1880 (Polona Mus.III.118.971 8)",
+			"description_en": "Ca. 1880 Warsaw vocal-piano score opening of Frédéric Chopin's (1810–1849) Polish song Śliczny chłopiec (Handsome Lad), Op. 74 No. 8, set to lyrics by Józef Bohdan Zaleski (1802–1886), edited by Julian Fontana (1810–1869), and published by Gebethner & Wolff. National Library of Poland (Mus.III.118.971/8), full-resolution scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Julian Fontana",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Wladyslaw Krogulski - Dwa walczyki salonowe cover Warsaw Sennewald ca 1880 (Polona Mus.III.161.893)",
+			"description_en": "Ca. 1880 Warsaw lithographed sheet music cover for Władysław Krogulski's (1843–1934) Dwa walczyki salonowe for piano, published by Gustaw Sennewald. National Library of Poland (Mus.III.161.893), 23.5 MP scan.",
+			"categories": [
+				"Władysław Krogulski (1843-1934)",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 38,
+			"stem": "Michal Krogulski - Mazur dedicated to Count Michal Starzenski Warsaw Sennewald 1838 (Polona BJ Muz. 7416 II)",
+			"description_en": "1838 Warsaw calligraphic lithographed sheet music title page for Michał Krogulski's (1789–1859) piano Mazur dedicated to his pupil Count Michał Starzeński, published by Gustaw Sennewald. Jagiellonian Library (BJ Muz. 7416 II), 9.4 MP scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 39,
+			"stem": "Stanislaw Moniuszko - Trzy piosnki czteroglosowe cover Vilnius Zawadzki ca 1880 (Polona Mus.III.127.836)",
+			"description_en": "Ca. 1880 Vilnius sheet music cover for Stanisław Moniuszko's (1819–1872) four-part songs Trzy piosnki czterogłosowe (with lyrics by Jan Czeczot, dedicated to Józef Sikorski), published by Józef Zawadzki. National Library of Poland (Mus.III.127.836), 22.0 MP scan.",
+			"categories": [
+				"Stanisław Moniuszko",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 40,
+			"stem": "Ferdinand Beyer after Giacomo Meyerbeer - Repertoire des jeunes pianistes Les Huguenots cover Warsaw ca 1865 (Polona Mus.III.104.532 Cim.)",
+			"description_en": "Ca. 1865 Warsaw ornate green Gothic-arch lithographed sheet music cover for Ferdinand Beyer's (1803–1863) piano fantasy on Meyerbeer's Les Huguenots, lithographed by Julian Müller. National Library of Poland (Mus.III.104.532 Cim.), 19.5 MP scan.",
+			"categories": [
+				"Ferdinand Beyer",
+				"Les Huguenots",
+				"French-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 41,
+			"stem": "Johannes Brahms - Taniec wegierski No. 7 piano score Warsaw Hosick ca 1880 (Polona Mus.III.104.386)",
+			"description_en": "Ca. 1880 Warsaw opening piano score page of Johannes Brahms's (1833–1897) Hungarian Dance No. 7 (Taniec węgierski nr 7), published by Ferdynand Hösick. National Library of Poland (Mus.III.104.386), 27.2 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 42,
+			"stem": "Frederic Chopin ed. Carl Mikuli - Pianoforte-Werke Vol. 9 Rondos portrait cover Leipzig Kistner 1879 (Polona Mus.III.67.560 9)",
+			"description_en": "1879 Leipzig iconic architectural portrait cover of Fr. Chopin's Pianoforte-Werke, Vol. 9 (Rondos), critically edited by Chopin's pupil Carl Mikuli (1819–1897) and published by Fr. Kistner. National Library of Poland (Mus.III.67.560/9), 14.0 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Karol Mikuli",
+				"German-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		}
+	]
+}
