@@ -1,0 +1,389 @@
+{
+	"batch": 396,
+	"summary": "Polona Batch 396 (1557 Basel Heinrich Petri Johannes Herold Originum ac Germanicarum antiquitatum libri, 1666 Braniewo Mikolaj Kazimierz Garczynski allegorical Baroque thesis frontispiece, 1772 Warsaw Dominik Szybinski Atlas dziecinny red-and-black title page, 191 MP 1876 Vistula Podgorze-Kazimierz hydrographic plan, 150 MP 1819 St. Petersburg Battle of Napue Finland, 116 MP 1787 Piaski manor survey, 86 MP 1810 Battle of Kolin & 61 MP 1784 Thomas Kitchin Vyshny Volochyok and Ladoga Canals map, 80 MP Carl August Richter Arcadia drawing, 62 MP 1798 Daniel Chodowiecki sketching Zingg & Lippert + six 1776-1790 Chodowiecki etchings, seven 1861-1873 Karol Beyer Warsaw portraits incl. Helena Modrzejewska as Jolanta, 36 MP Roza Sobanska, Tomasz Lubienski, Grand Duchess Alexandra & Karol Brendel of the Five Fallen, plus 1821-1880 Brahms Violin Sonata Op. 78 first edition, Hummel Piano Concerto Op. 85 first edition, Meyerbeer, Cramer & Dobrzynski scores)",
+	"creator_death_years": {
+		"Garczyński, Mikołaj Kazimierz": 1700,
+		"Herold, Johannes (1514-1567)": 1567,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801) Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Richter, Carl August (1770-1848)": 1848,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864,
+		"Brahms, Johannes (1833-1897) Kompozytor": 1897,
+		"Hummel, Johann Nepomuk (1778-1837)": 1837,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867,
+		"Cramer, Johann Baptist (1771-1858)": 1858
+	},
+	"items": [
+		{
+			"seq": 2,
+			"stem": "Mikolaj Kazimierz Garczynski - Conclusiones ex Universa Philosophia Baroque thesis frontispiece Braniewo 1666 (Polona BJ St. Dr. 53201 I)",
+			"description_en": "1666 Braniewo (Braunsberg) Baroque allegorical copperplate thesis title page for Mikołaj Kazimierz Garczyński's Conclusiones ex Universa Philosophia. Jagiellonian Library (BJ St. Dr. 53201 I), 9.0 MP scan.",
+			"categories": [
+				"1666 books",
+				"Latin-language books",
+				"Frontispieces",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1666"
+		},
+		{
+			"seq": 3,
+			"stem": "Johannes Herold - Originum ac Germanicarum antiquitatum libri first edition title page Basel Heinrich Petri 1557 (Polona SD Z.A.128 adl.)",
+			"description_en": "September 1557 Basel Renaissance first-edition title page of historian Basilius Johannes Herold's (1514–1567) landmark compilation of early medieval Germanic tribal law codes (Salic, Ripuarian, Alamannic, Saxon, Frisian, Lombard, and others), Originum ac Germanicarum antiquitatum libri, printed by Heinrich Petri (1508–1579). National Library of Poland (SD Z.A.128 adl.), 20.5 MP scan.",
+			"categories": [
+				"1557 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1557-09"
+		},
+		{
+			"seq": 4,
+			"stem": "Dominik Gabriel Szybinski - Atlas dziecinny red-and-black title page Warsaw Michal Groll 1772 (Polona ZZK 0.2 789)",
+			"description_en": "1772 Warsaw Enlightenment red-and-black printed title page of Piarist educator Dominik Gabriel Szybiński's (1730–1799) pioneering Polish children's geography textbook Atlas dziecinny, published by Michał Gröll (1722–1798). National Library of Poland (ZZK 0.2 789), 10.1 MP scan.",
+			"categories": [
+				"1772 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1772",
+			"author_override": "Translated and adapted by Dominik Gabriel Szybiński (1730–1799), published by Michał Gröll (Warsaw, 1772)"
+		},
+		{
+			"seq": 7,
+			"stem": "Plan der Gegend bey Kollin in Boehmen Battle of Kolin terrain map 1810 86 MP (Polona ZZK 66)",
+			"description_en": "1810 finely hachured military terrain map of the 1757 Battle of Kolín battlefield in Bohemia (Plan der Gegend bey Kollin in Böhmen), drawn by Gröling. National Library of Poland (ZZK 66), 86.0 MP full-resolution scan.",
+			"categories": [
+				"1810 maps",
+				"Battle of Kolín",
+				"Old maps of Bohemia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1810",
+			"author_override": "Drawn by Gröling (1810)"
+		},
+		{
+			"seq": 9,
+			"stem": "Thomas Kitchin - Plan of the Canal of Vishnei Voloshok and Ladoga Canal London Cadell 1784 61 MP (Polona ZZK 22 807)",
+			"description_en": "1784 London dual-panel copperplate map depicting the Vyshny Volochyok Waterway uniting the Baltic and Caspian seas alongside the Ladoga Canal (Plan of the Canal of Vishnei Voloshok / Plan of the Ladoga Canal), engraved by Thomas Kitchin (1719–1784) and published by Thomas Cadell (1742–1802). National Library of Poland (ZZK 22 807), 60.9 MP full-resolution scan.",
+			"categories": [
+				"1784 maps",
+				"Thomas Kitchin",
+				"Vyshny Volochyok",
+				"Ladoga Canal",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1784",
+			"author_override": "Engraved by Thomas Kitchin (1719–1784), published by Thomas Cadell (London, 1784)"
+		},
+		{
+			"seq": 10,
+			"stem": "Plan Wisly w okolicach Podgorza i Kazimierza Vistula River survey Krakow 1876 191 MP (Polona ZZK 1 935)",
+			"description_en": "Monumental 1876 hand-colored manuscript hydrographic survey of the Vistula River bending between Podgórze and Kazimierz in Kraków (Plan Wisły w okolicach Podgórza i Kazimierza). National Library of Poland (ZZK 1 935), 190.8 MP full-resolution scan.",
+			"categories": [
+				"1876 maps",
+				"Podgórze",
+				"Kazimierz",
+				"Vistula",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1876",
+			"author_override": "Anonymous hydraulic engineer (1876)"
+		},
+		{
+			"seq": 12,
+			"stem": "Adam Wlochi - Plan der Herrschaftlichen Waltung des Dominii Piasky estate survey 1787 116 MP (Polona ZZK 1 411)",
+			"description_en": "1787 hand-colored manuscript forestry and estate survey of the Piaski domain (Plan der Herrschaftlichen Waltung des Dominii Piasky), surveyed by Adam Wlochi. National Library of Poland (ZZK 1 411), 116.1 MP full-resolution scan.",
+			"categories": [
+				"1787 maps",
+				"Old maps of Poland",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1787",
+			"author_override": "Surveyed by Adam Wlochi (1787)"
+		},
+		{
+			"seq": 13,
+			"stem": "Aleksandr Khatov - Plan of the Battle of Napue near Vaasa Finland St. Petersburg 1819 150 MP (Polona ZZK 1 842)",
+			"description_en": "Monumental 1819 St. Petersburg Russian-French military map of the 1714 Battle of Napue near Vaasa in Finland during the Great Northern War (План сражению при деревне Наппо / Plan de la bataille près de Nappo), compiled by Aleksandr Khatov and engraved by Pinaev at the Imperial General Staff Military Printing Office. National Library of Poland (ZZK 1 842), 150.4 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Old maps of Finland",
+				"Russian-language maps",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "Compiled by Aleksandr Khatov, engraved by Pinaev, Military Printing Office of the General Staff (St. Petersburg, 1819)"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration to Hermes Sophiens Reise Plate 2 etching 1777 (Polona G.1220 Sz.)",
+			"description_en": "1777 book illustration etching (Plate 2) for Johann Timotheus Hermes's novel Sophiens Reise von Memel nach Sachsen, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1220/Sz.), 8.4 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1777"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration to Adelheid von Veltheim Plate 12 etching 1783 (Polona G.1328 Sz.)",
+			"description_en": "1783 theatrical book illustration etching (Plate 12) for Gustav Friedrich Wilhelm Großmann's Singspiel Adelheid von Veltheim, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1328/Sz.), 9.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Gellert Fables Lisette etching 1776 (Polona G.1431 Sz.)",
+			"description_en": "1776 book illustration etching for Christian Fürchtegott Gellert's Fables and Tales (Lisette, ach... lieber Mann), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1431/Sz.), 7.4 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Chenier tragedy Charles IX Plate 10 etching 1790 (Polona G.1021 Sz.)",
+			"description_en": "1790 dramatic book illustration etching (Plate 10) for Marie-Joseph Chénier's tragedy Charles IX, ou la Saint-Barthélemy, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1021/Sz.), 23.5 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Chenier tragedy Charles IX Plate 3 etching 1790 (Polona G.1014 Sz.)",
+			"description_en": "1790 dramatic book illustration etching (Plate 3) for Marie-Joseph Chénier's tragedy Charles IX, ou la Saint-Barthélemy, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1014/Sz.), 23.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Self-portrait sketching Adrian Zingg and Philipp Daniel Lippert etching 1798 62 MP (Polona G.31596 WAF.297)",
+			"description_en": "1798 intimate studio-friendship etching showing Daniel Chodowiecki (1726–1801) sketching Swiss landscape engraver Adrian Zingg and antiquarian Philipp Daniel Lippert in conversation. National Library of Poland (G.31596/WAF.297), 61.9 MP full-resolution scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1798"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Thomas Amory John Buncle Plate 7 etching 1778 (Polona G.1251 Sz.)",
+			"description_en": "1778 book illustration etching (Plate 7) for the German edition of Thomas Amory's novel The Life of John Buncle (Johann Bunkels Leben), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1251/Sz.), 9.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 21,
+			"stem": "Carl August Richter - Kai ego en Arkadia Et in Arcadia ego landscape drawing pre-1837 80 MP (Polona R.4448 WAF.26)",
+			"description_en": "Pre-1837 Romantic pastoral landscape drawing titled Kai ego en Arkadia (Et in Arcadia ego) depicting shepherds contemplating a tomb beneath ancient trees, by Dresden artist Carl August Richter (1770–1848). National Library of Poland (R.4448/WAF.26), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Carl August Richter",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1837"
+		},
+		{
+			"seq": 22,
+			"stem": "Karol Beyer - Portrait of Grand Duchess Alexandra Iosifovna of Saxe-Altenburg Warsaw 1862 (Polona F.119389 W)",
+			"description_en": "30 December 1862 Warsaw carte-de-visite albumen portrait of Princess Alexandra of Saxe-Altenburg (Grand Duchess Alexandra Iosifovna of Russia, 1830–1911), photographed during her stay in Warsaw by Karol Beyer (1818–1877). National Library of Poland (F.119389/W), 3.6 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Princess Alexandra of Saxe-Altenburg",
+				"1862 photographs"
+			],
+			"date_override": "1862-12-30"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Portrait of pharmacist Henryk Rose Warsaw pre-1863 (Polona F.6744 AFF.I-3)",
+			"description_en": "Pre-1863 Warsaw full-length albumen studio portrait of pharmacist and January Uprising participant Henryk Rose (killed at Miechów in February 1863), photographed by Karol Beyer (1818–1877). National Library of Poland (F.6744/AFF.I-3), 11.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1863 photographs"
+			],
+			"date_override": "pre-1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Helena Modrzejewska as Jolanta in Henrik Hertz King Rene Daughter Warsaw June 1873 (Polona F.399)",
+			"description_en": "June 1873 Warsaw theatrical albumen studio portrait of celebrated Polish tragedienne Helena Modrzejewska (Modjeska, 1840–1909) in the role of Jolanta in Henrik Hertz's drama King René's Daughter at the Warsaw Summer Theatre, photographed by Karol Beyer (1818–1877). National Library of Poland (F.399), 6.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Helena Modrzejewska",
+				"1873 photographs"
+			],
+			"date_override": "1873-06"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Portrait of a mother and young daughter Warsaw ca 1869 (Polona F.119322 W)",
+			"description_en": "Ca. 1869 Warsaw carte-de-visite albumen double portrait of an unidentified mother and young girl, photographed by Karol Beyer (1818–1877). National Library of Poland (F.119322/W), 3.6 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1869 photographs"
+			],
+			"date_override": "ca. 1869"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Portrait of Countess Roza Sobanska Warsaw 1861 36 MP (Polona F.2422 W)",
+			"description_en": "1861 Warsaw large-format albumen studio portrait of Countess Róża Sobańska née Łubieńska (1798–1880), renowned Polish philanthropist and caregiver to Siberian exiles, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2422/W), 35.8 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Portrait of General Tomasz Lubienski Warsaw 1861 (Polona F.2017 W)",
+			"description_en": "1861 Warsaw full-length albumen studio portrait of Napoleonic general and Polish statesman Count Tomasz Łubieński (1784–1870), photographed by Karol Beyer (1818–1877). National Library of Poland (F.2017/W), 4.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Tomasz Łubieński",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 29,
+			"stem": "Karol Beyer - Post-mortem portrait of Karol Brendel Five Fallen Warsaw 28 February 1861 (Polona F.3089)",
+			"description_en": "28 February 1861 Warsaw historic post-mortem albumen photograph of metalworker Karol Brendel, one of the Five Fallen (Pięciu Poległych) killed during the patriotic demonstration of 27 February 1861, photographed by Karol Beyer (1818–1877). National Library of Poland (F.3089), 1.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"date_override": "1861-02-28"
+		},
+		{
+			"seq": 30,
+			"stem": "Giacomo Meyerbeer - La barque legere vocal score title page Berlin Schlesinger 1830 (Polona Mus.III.97.177)",
+			"description_en": "1830 Berlin bilingual French-German sheet music title page for Giacomo Meyerbeer's (1791–1864) barcarolle La barque légère (Der leichte Nachen), published by A. M. Schlesinger. National Library of Poland (Mus.III.97.177), 28.8 MP scan.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"French-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 31,
+			"stem": "Giacomo Meyerbeer - Barkarola Mina Russian-French vocal score Moscow Jurgenson 1875 (Polona Mus.III.87.740)",
+			"description_en": "1875 Moscow bilingual Russian-French vocal-piano opening page of Giacomo Meyerbeer's (1791–1864) Barkarola (Mina), published by Pyotr Jurgenson (1836–1904). National Library of Poland (Mus.III.87.740), full-resolution scan.",
+			"categories": [
+				"Giacomo Meyerbeer",
+				"Sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "1875"
+		},
+		{
+			"seq": 32,
+			"stem": "Johannes Brahms - Violin Sonata No. 1 in G major Op. 78 first edition cover Berlin Simrock 1880 (Polona Mus.III.88.655)",
+			"description_en": "1880 Berlin first-edition sheet music cover for Johannes Brahms's (1833–1897) Violin Sonata No. 1 in G major, Op. 78 (Regensonate), published by N. Simrock. National Library of Poland (Mus.III.88.655), 22.2 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"German-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Nepomuk Hummel - La bella capricciosa Op. 55 title page Leipzig Breitkopf und Hartel ca 1825 (Polona Mus.III.127.982 Cim.)",
+			"description_en": "Ca. 1825 Leipzig calligraphic engraved title page for Johann Nepomuk Hummel's (1778–1837) piano polonaise La bella capricciosa, published by Breitkopf & Härtel. National Library of Poland (Mus.III.127.982 Cim.), 13.9 MP scan.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"French-language sheet music",
+				"1820s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1825"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Nepomuk Hummel - Piano Concerto in A minor Op. 85 first edition title page Vienna Haslinger ca 1821 (Polona Mus.III.104.504 Cim.)",
+			"description_en": "Ca. 1821 Vienna first-edition decorative title page for Johann Nepomuk Hummel's (1778–1837) landmark Piano Concerto No. 2 in A minor, Op. 85 (dedicated to Princess Auguste of Saxony), published by Tobias Haslinger. National Library of Poland (Mus.III.104.504 Cim.), 30.9 MP scan.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"German-language sheet music",
+				"1820s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1821"
+		},
+		{
+			"seq": 35,
+			"stem": "Ignacy Feliks Dobrzynski and Karol Kucz - Piesn do Najswietszej Maryi Panny illustrated cover Warsaw Friedlein 1860 (Polona Mus.III.72.682 Cim.)",
+			"description_en": "1860 Warsaw ornamental lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) sacred hymn Pieśń do N. Maryi Panny with lyrics by Karol Kucz (1815–1892), published by Rudolf Friedlein. National Library of Poland (Mus.III.72.682 Cim.), 13.6 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 36,
+			"stem": "Johann Baptist Cramer - Der beste Rathgeber am Clavier Op. 98 Part 3 Berlin Schlesinger 1845 (Polona Mus.III.78.707 3 Cim.)",
+			"description_en": "1845 Berlin bilingual German-French music instruction page from Johann Baptist Cramer's (1771–1858) piano method Der beste Rathgeber am Clavier, Op. 98, Part 3, published by A. M. Schlesinger. National Library of Poland (Mus.III.78.707/3 Cim.), 24.3 MP scan.",
+			"categories": [
+				"Johann Baptist Cramer",
+				"German-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 37,
+			"stem": "Ignacy Feliks Dobrzynski - Marsz ulubiony Ksiecia Jozefa Poniatowskiego cover Warsaw Kaufmann ca 1860 (Polona Mus.III.72.723 Cim.)",
+			"description_en": "Ca. 1860 Warsaw lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) piano arrangement Marsz ulubiony Xięcia Józefa Poniatowskiego, published by J. Kaufmann i Spółka. National Library of Poland (Mus.III.72.723 Cim.), 13.6 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
