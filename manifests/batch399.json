@@ -1,0 +1,273 @@
+{
+	"batch": 399,
+	"summary": "Polona Batch 399 (1512-1514 Krakow Florian Ungler woodcut-bordered Johannes de Auerbach Processus iudiciarius, 1534 Ungler Jan Cervus of Tuchola Epitome iuris, 1558 Vienna Martin Eisengrein Oratio, 1663 Krakow Franciszek Jozef Przewoski Quaestio logica & 1676 Oliwa Jan Vosdassi Ethica, three 1784-1787 Chodowiecki etchings & three 1839 Paris Honore Daumier lithographs incl. Le Bain de famille, 1860-1879 Karol Beyer & Jan Mieczkowski Warsaw portraits incl. Count Henryk Potocki & writer Jan Kanty Gregorowicz, 1882 Klosy Vol. 34 No. 880 front page, plus six 1834-1870 Ignacy Feliks Dobrzynski editions incl. 1861 Vilnius Mazur Dabrowskiego Polish national anthem arrangement, Monbar vocal score & Veni Creator ed. Moniuszko and Freyer)",
+	"creator_death_years": {
+		"Johannes de Auerbach (1405?-1469?)": 1469,
+		"Eisengrein, Martin (1535-1578)": 1578,
+		"Vosdassi, Jan": 1700,
+		"Cervus, Jan (?-ok. 1557)": 1557,
+		"Przewoski, Franciszek Józef (1629-1701)": 1701,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Daumier, Honoré (1806-1879)": 1879,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Johannes de Auerbach - Processus iudiciarius Renaissance woodcut title page Krakow Florian Ungler 1512-1514 (Polona BJ St. Dr. Cim. 4015)",
+			"description_en": "1512–1514 Kraków early Renaissance title page framed by a floral and architectural woodcut border for canon-law jurist Johannes de Auerbach's (ca. 1405–1469) Processus iudiciarius, printed by Florian Ungler (d. 1536). Jagiellonian Library (BJ St. Dr. Cim. 4015), 22.2 MP scan.",
+			"categories": [
+				"1514 books",
+				"Latin-language books",
+				"Florian Ungler",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1512–1514"
+		},
+		{
+			"seq": 4,
+			"stem": "Martin Eisengrein - Oratio de summo gradu in artibus liberalibus title page Vienna Singriener 1558 (Polona SD XVI.Qu.1014 adl.)",
+			"description_en": "1558 Vienna Renaissance title page of theologian Martin Eisengrein's (1535–1578) University of Vienna academic oration Oratio de summo gradu in artibus liberalibus et philosophia, printed by Johann Singriener (d. 1562). National Library of Poland (SD XVI.Qu.1014 adl.), 17.3 MP scan.",
+			"categories": [
+				"1558 books",
+				"Latin-language books",
+				"Martin Eisengrein",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1558"
+		},
+		{
+			"seq": 5,
+			"stem": "Jan Vosdassi - Ethica ex moribus et cultu Domini in Cruce title page Oliwa 1676 (Polona BJ Cam. I. I. 17)",
+			"description_en": "1676 Oliwa Baroque title page of Polish clerical writer Jan Vosdassi's moral treatise Ethica ex moribus et cultu Domini in Cruce, printed at the Cistercian Monastery Press in Oliwa. Jagiellonian Library (BJ Cam. I. I. 17), 10.3 MP scan.",
+			"categories": [
+				"1676 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1676"
+		},
+		{
+			"seq": 8,
+			"stem": "Jan Cervus of Tuchola - Epitome pontificii ac caesarei iuris Renaissance leaf Krakow Florian Ungler 1534 (Polona SD XVI.O.6418)",
+			"description_en": "1534 Kraków Renaissance printed legal leaf on marriage affinity (De affinitatis gradibus) from Polish jurist Jan Cervus of Tuchola's (d. ca. 1557) Epitome pontificii ac caesarei iuris, printed by Florian Ungler (d. 1536). National Library of Poland (SD XVI.O.6418), 10.0 MP scan.",
+			"categories": [
+				"1534 books",
+				"Latin-language books",
+				"Florian Ungler",
+				"National Library of Poland"
+			],
+			"date_override": "1534"
+		},
+		{
+			"seq": 9,
+			"stem": "Franciszek Jozef Przewoski - Quaestio logica de ente rationis woodcut-bordered title page Krakow 1663 (Polona BJ St. Dr. 59489 III)",
+			"description_en": "1663 Kraków Baroque woodcut-bordered disputation title page of Jagiellonian University scholar and future rector Franciszek Józef Przewoski's (1629–1701) Quaestio logica de ente rationis, dedicated to rector Andrzej Kucharski and printed by Wojciech Siekielowic. Jagiellonian Library (BJ St. Dr. 59489 III), 30.9 MP scan.",
+			"categories": [
+				"1663 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1663"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Plate 4 tea scene etching 1787 (Polona G.1156 Sz.)",
+			"description_en": "1787 book illustration etching (Plate 4, Je fais le thé aussi bien que qui que ce soit) for the French edition of Fanny Burney's novel Cecilia, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1156/Sz.), 10.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Plate 6 etching 1787 (Polona G.1158 Sz.)",
+			"description_en": "1787 book illustration etching (Plate 6, J'ai promis à Miss Beverley) for the French edition of Fanny Burney's novel Cecilia, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1158/Sz.), 10.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 15,
+			"stem": "Honore Daumier - Mon cher vous vous etes admirablement bien evanoui lithograph Paris 1839 (Polona G.68863 I)",
+			"description_en": "1839 Paris satirical lithograph depicting two smiling lawyers conversing (Mon cher! Vous vous êtes admirablement bien évanoui!), drawn by Honoré Daumier (1808–1879) and published by Gabriel Aubert. National Library of Poland (G.68863/I), 9.1 MP scan.",
+			"categories": [
+				"Lithographs by Honoré Daumier",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 16,
+			"stem": "Honore Daumier - Le Bain de famille lithograph Paris 1839 (Polona G.68857 I)",
+			"description_en": "1839 Paris domestic satirical lithograph titled Le Bain de famille showing a father bathing with his infant in a wooden tub, drawn by Honoré Daumier (1808–1879) and published by Gabriel Aubert. National Library of Poland (G.68857/I), 9.2 MP scan.",
+			"categories": [
+				"Lithographs by Honoré Daumier",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Bretzner Liebe nach der Mode Mariage au grand galopp etching 1784 (Polona G.1106 Sz.)",
+			"description_en": "1784 theatrical book illustration etching for Christoph Friedrich Bretzner's comedy Liebe nach der Mode, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1106/Sz.), 9.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 18,
+			"stem": "Honore Daumier - Oui ma petite voila plus de trois semaines lithograph Paris 1839 (Polona G.68858 I)",
+			"description_en": "1839 Paris satirical lithograph (Oui ma petite voilà plus de trois semaines...), drawn by Honoré Daumier (1808–1879) and published by Gabriel Aubert. National Library of Poland (G.68858/I), 9.7 MP scan.",
+			"categories": [
+				"Lithographs by Honoré Daumier",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Seated studio portrait of an unidentified lady Warsaw 1860-1865 (Polona F.2787 W)",
+			"description_en": "1860–1865 Warsaw carte-de-visite albumen studio portrait of a seated woman in dark Victorian dress, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2787/W), 3.7 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw in the 1860s"
+			],
+			"date_override": "1860–1865"
+		},
+		{
+			"seq": 24,
+			"stem": "Karol Beyer - Portrait of Count Henryk Potocki Warsaw 1861 (Polona F.119163 W)",
+			"description_en": "1861 Warsaw carte-de-visite albumen studio portrait of Count Henryk Potocki, photographed by Karol Beyer (1818–1877). National Library of Poland (F.119163/W), 3.8 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Studio portrait of two young girls with bouquet Warsaw 1879 (Polona F.113814 AFF.II-154)",
+			"description_en": "1879 Warsaw cabinet-card albumen double portrait of two young girls holding a floral bouquet, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.113814/AFF.II-154), 6.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1879 photographs"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Full-length portrait of writer Jan Kanty Gregorowicz Warsaw ca 1861 (Polona F.6725)",
+			"description_en": "Ca. 1861 Warsaw full-length albumen studio portrait of Polish novelist, journalist, and children's magazine editor Jan Kanty Gregorowicz (1818–1890) in Polish kontusz attire, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.6725), 6.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1861 photographs"
+			],
+			"date_override": "ca. 1861"
+		},
+		{
+			"seq": 28,
+			"stem": "Klosy Vol. 34 No. 880 11 May 1882 front page Warsaw (Polona P.35004 A)",
+			"description_en": "11 May 1882 Warsaw front page of the Polish illustrated weekly magazine Kłosy (Vol. 34, No. 880) featuring a portrait wood engraving, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 24.7 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1882 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1882-05-11",
+			"author_override": "Published by Salomon Lewental (1839–1902), Warsaw, 11 May 1882"
+		},
+		{
+			"seq": 29,
+			"stem": "Ignacy Feliks Dobrzynski - Trois mazourkas Op. 27 title page Leipzig Hofmeister ca 1846 (Polona Mus.III.127.037 Cim.)",
+			"description_en": "Ca. 1846 Leipzig engraved sheet music title page for Ignacy Feliks Dobrzyński's (1807–1867) Trois mazourkas for piano, Op. 27, published by Friedrich Hofmeister. National Library of Poland (Mus.III.127.037 Cim.), 21.5 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1846"
+		},
+		{
+			"seq": 30,
+			"stem": "Ignacy Feliks Dobrzynski - Romans z opery Monbar czyli Flibustiery cover Warsaw Friedlein 1852 (Polona BJ Muz. 765 III)",
+			"description_en": "1852 Warsaw lithographed sheet music cover for the Romance from Ignacy Feliks Dobrzyński's (1807–1867) opera Monbar czyli Flibustierowie (dedicated to Prince Kazimierz Lubomirski), published by Rudolf Friedlein. Jagiellonian Library (BJ Muz. 765 III), 13.0 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1852"
+		},
+		{
+			"seq": 32,
+			"stem": "Ignacy Feliks Dobrzynski - Mazur Dabrowskiego piano arrangement cover Vilnius 1861 (Polona Mus.III.113.580)",
+			"description_en": "1861 Vilnius patriotic lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) piano arrangement of Dąbrowski's Mazurka (Mazur Dąbrowskiego, Poland's national anthem). National Library of Poland (Mus.III.113.580), 13.6 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Mazurek Dąbrowskiego",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 33,
+			"stem": "Ignacy Feliks Dobrzynski - Fantaisie et variations sur Kujawianka Op. 23 title page Leipzig Hofmeister 1834 (Polona Mus.III.99.326)",
+			"description_en": "1834 Leipzig engraved sheet music title page for Ignacy Feliks Dobrzyński's (1807–1867) Fantaisie et variations dans le style facile et brillant sur la masure (Kujawianka), Op. 23, published by Friedrich Hofmeister. National Library of Poland (Mus.III.99.326), 30.3 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"French-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 35,
+			"stem": "Ignacy Feliks Dobrzynski - Monbar czyli Flibustierowie complete vocal score cover Warsaw Gebethner i Wolff ca 1863 (Polona Mus.III.75.609 Cim.)",
+			"description_en": "Ca. 1863 Warsaw full piano-vocal score cover for Ignacy Feliks Dobrzyński's (1807–1867) three-act Romantic opera Monbar czyli Flibustierowie (libretto by Seweryna Duchińska and Ludwik Paprocki), published by Gebethner & Wolff. National Library of Poland (Mus.III.75.609 Cim.), 28.7 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 36,
+			"stem": "Ignacy Feliks Dobrzynski ed. Moniuszko and Freyer - Veni Creator cover Warsaw Hosick ca 1870 (Polona Mus.III.77.965)",
+			"description_en": "Ca. 1870 Warsaw red-and-black bordered sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) sacred Veni Creator from the anthology Msze i śpiewy kościelne edited by Stanisław Moniuszko (1819–1872) and August Freyer (1803–1883), published by Ferdynand Hösick. National Library of Poland (Mus.III.77.965), 23.9 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Stanisław Moniuszko",
+				"Polish-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
