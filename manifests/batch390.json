@@ -1,0 +1,271 @@
+{
+	"batch": 390,
+	"summary": "Polona Batch 390 — 10,000-FILE MILESTONE BATCH (1496 Venice Hugh of Saint-Cher illuminated Postilla super Psalterium, 1494 Venice Consultus Fortunatianus Rhetorica & 1496 Nuremberg Anton Koberger Pope Pius II Epistolae familiares incunabula, 178 MP 1868 Hermann Hoppe St. Petersburg, 95 MP 1822 Chelm city survey, 65 MP 1853 Voronezh, 41 MP 1800 John Stockdale Ratisbon & 1844 Firmin-Didot Carthage plans, 1830 Dietrich portrait of Sebastian Klonowicz, 1780 Chodowiecki etching, Aleksander Karoli Warsaw portraits incl. Gracjan Zapolski, two 1866 Klosy front pages, 1840-1860 Michal Krogulski & Jozef Stefani Warsaw scores)",
+	"creator_death_years": {
+		"Hugues de Saint-Cher (ok. 1190-1263) Autor": 1263,
+		"Fortunatianus, Consultus Autor": 450,
+		"Pius II (papież ; 1405-1464) Autor": 1464,
+		"Dietrich, Friedrich Christoph (1779-1847)": 1847,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Karoli, Aleksander (1838-po 1912). Fotografie": 1912,
+		"Karoli, Aleksander (1838-po 1912) Fotografie": 1912,
+		"Krogulski, Michał (1791-1859)": 1859,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Hugh of Saint-Cher - Postilla super Psalterium illuminated incunabulum Venice 1496 (Polona SD Inc.F.1255 adl.)",
+			"description_en": "12 November 1496 Venice Renaissance incunabulum opening leaf of Dominican cardinal Hugh of Saint-Cher's (ca. 1190–1263) Postilla super Psalterium, printed by Johannes and Gregorius de Gregoriis with a hand-painted illuminated Gothic initial. National Library of Poland (SD Inc.F.1255 adl.), 20.6 MP scan.",
+			"categories": [
+				"1496 books",
+				"Latin-language books",
+				"Hugues de Saint-Cher",
+				"National Library of Poland"
+			],
+			"date_override": "1496-11-12"
+		},
+		{
+			"seq": 2,
+			"stem": "Consultus Fortunatianus - Rhetorica rubricated incunabulum Venice ca 1494-1498 (Polona SD Inc.Qu.49)",
+			"description_en": "Ca. 1494–1498 Venice Renaissance incunabulum opening leaf of Consultus Fortunatianus's Rhetorica (edited by Franciscus Puteolanus and including treatises by Dionysius of Halicarnassus translated by Theodorus Gaza), printed by Christophorus de Pensis with red rubrication and contemporary marginalia. National Library of Poland (SD Inc.Qu.49), 7.8 MP scan.",
+			"categories": [
+				"1494 books",
+				"Latin-language books",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1494–1498"
+		},
+		{
+			"seq": 3,
+			"stem": "Pope Pius II - Epistolae familiares incunabulum title page Nuremberg Anton Koberger 1496 (Polona SD Inc.Qu.271 adl.)",
+			"description_en": "17 May 1496 Nuremberg incunabulum title leaf of Pope Pius II's (Aeneas Silvius Piccolomini, 1405–1464) Epistolae familiares, printed by Anton Koberger (ca. 1440–1513) with rubricated title and early manuscript provenance inscriptions. National Library of Poland (SD Inc.Qu.271 adl.), 11.0 MP scan.",
+			"categories": [
+				"1496 books",
+				"Latin-language books",
+				"Pius II",
+				"Anton Koberger",
+				"National Library of Poland"
+			],
+			"date_override": "1496-05-17"
+		},
+		{
+			"seq": 5,
+			"stem": "Nikolay Ustryalov - Plan Voronezha s okrestnostyami St. Petersburg 1853 65 MP (Polona ZZK 10 001)",
+			"description_en": "1853 St. Petersburg historical map of Voronezh and its environs (План Воронежа с окрестностями) from Russian historian Nikolay Ustryalov's (1805–1870) historical atlas. National Library of Poland (ZZK 10 001), 64.9 MP full-resolution scan.",
+			"categories": [
+				"1853 maps",
+				"Old maps of Voronezh",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1853",
+			"author_override": "Accompanying text by Nikolay Ustryalov (1805–1870), St. Petersburg, 1853"
+		},
+		{
+			"seq": 6,
+			"stem": "Plan sytuacyjny Miasta Chelma manuscript city survey Chelm 1822 95 MP (Polona 16 VI)",
+			"description_en": "1822 hand-drawn and hand-tinted architectural city survey of Chełm (Plan sytuacyjny Miasta Chełma zrobiony przez Uczniów Klassy czwartey w Roku 1822), drafted by students including Maksymilian Krzemiński. Provincial Public Library in Lublin (16/VI), 95.3 MP full-resolution scan.",
+			"categories": [
+				"1822 maps",
+				"Chełm",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1822",
+			"author_override": "Fourth-grade school survey students (incl. Maksymilian Krzemiński), Chełm, 1822"
+		},
+		{
+			"seq": 10,
+			"stem": "John Stockdale - A plan of Ratisbon Regensburg London 1800 41 MP (Polona ZZK 26 517)",
+			"description_en": "1800 London engraved city plan of Regensburg (A plan of Ratisbon) on the Danube with numbered architectural key, published by John Stockdale. National Library of Poland (ZZK 26 517), 41.0 MP full-resolution scan.",
+			"categories": [
+				"1800 maps",
+				"Old maps of Regensburg",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1800",
+			"author_override": "Published by John Stockdale (London, 1800)"
+		},
+		{
+			"seq": 12,
+			"stem": "Hermann Hoppe - Nouveau plan de Saint-Petersbourg avec Environs 1868 178 MP (Polona ZZK 10 819)",
+			"description_en": "Monumental 1868 St. Petersburg bilingual French-Russian city plan of Saint Petersburg and its suburbs (Nouveau plan de St. Pétersbourg avec Environs / Новый план С.-Петербурга и окрестностей), published by Hermann Hoppe (1836–1885). National Library of Poland (ZZK 10 819), 178.3 MP full-resolution scan.",
+			"categories": [
+				"1868 maps",
+				"Old maps of Saint Petersburg",
+				"French-language maps",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1868",
+			"author_override": "Published by Hermann Hoppe (1836–1885), St. Petersburg, 1868"
+		},
+		{
+			"seq": 13,
+			"stem": "Firmin-Didot - Plan de Carthage et de la Peninsule Paris 1844 (Polona 48 IX)",
+			"description_en": "1844 Paris engraved archaeological map of ancient Carthage and the Tunis peninsula (Plan de Carthage et de la Péninsule), published by Firmin-Didot Frères. Provincial Public Library in Lublin (48/IX), 5.4 MP scan.",
+			"categories": [
+				"1844 maps",
+				"Old maps of Carthage",
+				"French-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1844",
+			"author_override": "Published by Firmin-Didot Frères (Paris, 1844)"
+		},
+		{
+			"seq": 18,
+			"stem": "Friedrich Christoph Dietrich - Portrait of poet Sebastian Klonowicz Acernus engraving 1830 (Polona G.5893 I)",
+			"description_en": "1830 medallion portrait engraving of Polish Renaissance poet Sebastian Fabian Klonowic (Acernus, ca. 1545–1602), engraved by Friedrich Christoph Dietrich (1779–1847). National Library of Poland (G.5893/I), 15.5 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"Sebastian Fabian Klonowic",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Windbeutels etching 1780 (Polona G.1485 Sz.)",
+			"description_en": "1780 satirical narrative etching titled Heirats Antrag des Windbeutels / Proposition de mariage du sac à vent (Plate 10), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1485/Sz.), 9.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 21,
+			"stem": "Aleksander Karoli - Portrait of a young girl Warsaw 1876 (Polona F.2804)",
+			"description_en": "22 February 1876 Warsaw carte-de-visite albumen studio portrait of a young girl in a fur-trimmed jacket, photographed at Ulica Długa No. 4 by Aleksander Karoli (1838–post 1912). National Library of Poland (F.2804), 4.1 MP scan.",
+			"categories": [
+				"Photographs by Aleksander Karoli",
+				"1876 photographs"
+			],
+			"date_override": "1876-02-22"
+		},
+		{
+			"seq": 22,
+			"stem": "Aleksander Karoli - Portrait of Gracjan Zapolski and wife Maria Warsaw 1863 25 MP (Polona F.55353 G)",
+			"description_en": "1863 Warsaw albumen double portrait of Gracjan Zapolski and his wife Maria, photographed by Aleksander Karoli (1838–post 1912). National Library of Poland (F.55353/G), 24.6 MP scan.",
+			"categories": [
+				"Photographs by Aleksander Karoli",
+				"1863 photographs"
+			],
+			"date_override": "1863"
+		},
+		{
+			"seq": 25,
+			"stem": "Klosy Vol. 2 No. 39 28 March 1866 front page Warsaw (Polona P.35004 A)",
+			"description_en": "28 March 1866 Warsaw front page of the Polish illustrated weekly magazine Kłosy (Vol. 2, No. 39), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.9 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1866 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1866-03-28",
+			"author_override": "Published by Salomon Lewental (1839–1902), Warsaw, 28 March 1866"
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 3 No. 67 10 October 1866 front page Warsaw (Polona P.35004 A)",
+			"description_en": "10 October 1866 Warsaw front page of the Polish illustrated weekly magazine Kłosy (Vol. 3, No. 67) featuring a wood engraving of Cretan insurgents (Kandyoci), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 14.1 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1866 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1866-10-10",
+			"author_override": "Published by Salomon Lewental (1839–1902), Warsaw, 10 October 1866"
+		},
+		{
+			"seq": 28,
+			"stem": "Michal Krogulski - Mazur w rozowym humorze piano score Warsaw Sennewald 1860 (Polona BJ Muz. 2701 III)",
+			"description_en": "1860 Warsaw opening music page of Polish composer Michał Krogulski's (1789–1859) piano mazurka Mazur w różowym humorze dedicated to Józef Goliński, published by Gustaw Sennewald. Jagiellonian Library (BJ Muz. 2701 III), 13.1 MP scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1860"
+		},
+		{
+			"seq": 29,
+			"stem": "Jozef Stefani - Mazur No. 2 Palac Namiestnikow Warsaw Klukowski ca 1856 (Polona BJ Muz. 1060 III)",
+			"description_en": "Ca. 1856 Warsaw lithographed sheet music cover for Józef Stefani's (1800–1876) Mazur No. 2 performed at the Viceroy's Palace ball on 26 May 1856, published by Ignacy Klukowski. Jagiellonian Library (BJ Muz. 1060 III), 13.5 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1856"
+		},
+		{
+			"seq": 30,
+			"stem": "Jozef Stefani - Nowy mazur chlopski Wesele w Ojcowie Warsaw Klukowski 1844 (Polona BJ Muz. 18413 III)",
+			"description_en": "1844 Warsaw calligraphic sheet music title page for Józef Stefani's (1800–1876) Nowy mazur chłopski from the ballet Wesele w Ojcowie performed at the Grand Theatre, published by Franciszek Klukowski. Jagiellonian Library (BJ Muz. 18413 III), 14.4 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1840s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 31,
+			"stem": "Jozef Stefani - Polonez militarny Palac Bruhlowski ornate blue cover Warsaw Sennewald ca 1840 (Polona Mus.III.75.622 Cim.)",
+			"description_en": "Ca. 1840 Warsaw ornate blue lithographed sheet music cover for Józef Stefani's (1800–1876) Polonez militarny opening the Brühl Palace ball, published by Gustaw Sennewald and printed by H. Hirszel. National Library of Poland (Mus.III.75.622 Cim.), 12.8 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Stefani - Ulubiony taniec wegierski Bertrand i Robert Warsaw Klukowski 1844 (Polona Mus.II.21.816 Cim)",
+			"description_en": "1844 Warsaw sheet music title page for Józef Stefani's (1800–1876) Ulubiony taniec węgierski danced by Konstancja Turczynowicz in the ballet Bertrand i Robert, published by Ignacy Klukowski. National Library of Poland (Mus.II.21.816 Cim), 10.7 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1844"
+		},
+		{
+			"seq": 33,
+			"stem": "Jozef Stefani - Mazur Wesele w Ojcowie Lazienki Orangery Warsaw Klukowski 1846 (Polona Mus.II.17.835 Cim.)",
+			"description_en": "1846 Warsaw calligraphic sheet music title page for Józef Stefani's (1800–1876) Mazur from Wesele w Ojcowie performed at the Royal Łazienki Orangery Theatre, published by Ignacy Klukowski. National Library of Poland (Mus.II.17.835 Cim.), 10.4 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 34,
+			"stem": "Jozef Stefani and Karol Kucz - Spiew mazurkowy Warsaw Klukowski ca 1850 (Polona Mus.III.110.138 Cim.)",
+			"description_en": "Ca. 1850 Warsaw decorative lithographed sheet music cover for Józef Stefani's (1800–1876) choral Śpiew mazurkowy with lyrics by Karol Kucz (1815–1892), published by Ignacy Klukowski. National Library of Poland (Mus.III.110.138 Cim.), 21.7 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		}
+	]
+}
