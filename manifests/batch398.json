@@ -1,0 +1,373 @@
+{
+	"batch": 398,
+	"summary": "Polona Batch 398 (1657 Gdansk Andreas Hunefeld Jura Municipalia Terrarum Prussiae & 1678 Kalisz Jesuit Press Cipriano Suarez De Arte Rhetorica, 192 MP 1876 K. Viskovsky Plan of Odesa, 149 MP 1851 London George Bradshaw Central Europe railway map, 143 MP 1870 Warsaw Julian Mekarski Central Europe railway map, 120 MP 1813 London Military Chronicle Map of Poland, 87 MP 1835 SDUK Russia in Europe Part VIII, 70 MP ca 1800 San River valley land-use survey & 68 MP 1881 Aureliusz Pruszynski Plan of Krakow, 47 MP Joseph Richter river landscape, 1793 Chodowiecki Capture of Richard the Lionheart & Pope Alexander VI giving America to Spain + five 1784-1787 Chodowiecki etchings, 1839 Honore Daumier lithograph, 33 MP 1876 Konrad Brandel photo after Franciszek Kostrzewski Odpust na wsi & Brandel/Jan Mieczkowski portraits incl. Sardou Safanduly stage scene & Tomasz Wilkonski, plus 1839-1880 Karol Lipinski Rondo alla Polacca Op. 7 & seven Ignacy Feliks Dobrzynski scores incl. Symfonia charakterystyczna Op. 15 & Monbar)",
+	"creator_death_years": {
+		"Suárez, Cipriano (1524-1593)": 1593,
+		"Bradshaw, George (1801-1853)": 1853,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Richter, Joseph (1780-1837)": 1837,
+		"Daumier, Honoré (1806-1879)": 1879,
+		"Brandel, Konrad (1838-1920). Fotografie": 1920,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Lipiński, Karol (1790-1861)": 1861,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jura Municipalia Terrarum Prussiae title page Gdansk Andreas Hunefeld 1657 (Polona BJ St. Dr. 7698 II)",
+			"description_en": "1657 Gdańsk Baroque title page of the Royal Prussian municipal law compendium Jura Municipalia Terrarum Prussiae et Leges ad eas Terras Privatim Pertinentes, published by Andreas Hünefeld (1581–1666). Jagiellonian Library (BJ St. Dr. 7698 II), 28.2 MP scan.",
+			"categories": [
+				"1657 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1657",
+			"author_override": "Published by Andreas Hünefeld (1581–1666), Gdańsk, 1657"
+		},
+		{
+			"seq": 2,
+			"stem": "Cipriano Suarez - De Arte Rhetorica Libri Tres title page Kalisz Jesuit Press 1678 (Polona BJ St. Dr. 51672 I)",
+			"description_en": "1678 Kalisz Baroque title page of Spanish Jesuit rhetorician Cipriano Suárez's (1524–1593) De Arte Rhetorica Libri Tres with tables by Ludovico Carbone, printed at the Kalisz Jesuit College Press. Jagiellonian Library (BJ St. Dr. 51672 I), 10.6 MP scan.",
+			"categories": [
+				"1678 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1678"
+		},
+		{
+			"seq": 3,
+			"stem": "J. Davis - A map of Poland Military Chronicle London 1813 120 MP (Polona ZZK 45 745)",
+			"description_en": "1813 London Napoleonic-era copperplate map of Poland (A map of Poland, engraved for the Military Chronicle), published by J. Davis. National Library of Poland (ZZK 45 745), 119.7 MP full-resolution scan.",
+			"categories": [
+				"1813 maps",
+				"Old maps of Poland",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1813",
+			"author_override": "Published by J. Davis for the Military Chronicle (London, 1813)"
+		},
+		{
+			"seq": 5,
+			"stem": "Aureliusz Pruszynski - Plan miasta Krakowa z nowemi nazwami ulic Krakow 1881 68 MP (Polona 18 XVI)",
+			"description_en": "1881 Kraków lithographed street map of Kraków with updated street names (Plan miasta Krakowa z nowemi nazwami ulic 1881), printed at the Lithographic Establishment of Aureliusz Pruszyński. Provincial Public Library in Lublin (18/XVI), 67.5 MP full-resolution scan.",
+			"categories": [
+				"1881 maps",
+				"Old maps of Kraków",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1881",
+			"author_override": "Lithographic Establishment of Aureliusz Pruszyński (Kraków, 1881)"
+		},
+		{
+			"seq": 6,
+			"stem": "K. Viskovsky - Plan goroda Odessy seven police districts Odesa 1876 192 MP (Polona ZZK 29 759)",
+			"description_en": "Monumental 1876 Odesa color-lithographed street plan of Odesa divided into seven police districts (План г. Одессы разделенный на 7 полицейских участков), published by K. Viskovsky and lithographed by M. Ya. Gorodetsky. National Library of Poland (ZZK 29 759), 192.4 MP full-resolution scan.",
+			"categories": [
+				"1876 maps",
+				"Old maps of Odesa",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1876",
+			"author_override": "Published by K. Viskovsky, lithographed by M. Ya. Gorodetsky (Odesa, 1876)"
+		},
+		{
+			"seq": 7,
+			"stem": "SDUK Baldwin and Cradock - Russia in Europe Part VIII London 1835 87 MP (Polona ZZK 22 921)",
+			"description_en": "1835 London hand-colored steel-engraved SDUK sheet of southern European Russia and Ukraine (Russia in Europe, Part VIII, with small index map), engraved by J. & C. Walker and published by Baldwin & Cradock. National Library of Poland (ZZK 22 921), 86.9 MP full-resolution scan.",
+			"categories": [
+				"1835 maps",
+				"Old maps of Russia",
+				"Old maps of Ukraine",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1835",
+			"author_override": "Society for the Diffusion of Useful Knowledge, engraved by J. & C. Walker, published by Baldwin & Cradock (London, 1835)"
+		},
+		{
+			"seq": 8,
+			"stem": "George Bradshaw - Map of the railways in Central Europe London Manchester 1851 149 MP (Polona ZZK 8 251)",
+			"description_en": "Monumental 1851 London/Manchester folding railway network map of Central Europe (Bradshaw's map of the railways in Central Europe 1851), compiled by pioneering railway-guide publisher George Bradshaw (1801–1853) and printed by Bradshaw & Blacklock. National Library of Poland (ZZK 8 251), 148.6 MP full-resolution scan.",
+			"categories": [
+				"1851 maps",
+				"George Bradshaw",
+				"Rail transport maps of Europe",
+				"Old maps of Central Europe",
+				"English-language maps"
+			],
+			"date_override": "1851"
+		},
+		{
+			"seq": 9,
+			"stem": "Mapa uzytkowania ziemi doliny Sanu miedzy Zbydniowem a Dzierdziowka ca 1800 70 MP (Polona ZZK 2 064)",
+			"description_en": "Ca. 1800 hand-colored manuscript land-use and river-meander map of the San River valley between Zbydniów and Dzierdziówka in Subcarpathia. National Library of Poland (ZZK 2 064), 70.1 MP full-resolution scan.",
+			"categories": [
+				"1800 maps",
+				"San (river)",
+				"Old maps of Poland",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1800",
+			"author_override": "Anonymous surveyor (ca. 1800)"
+		},
+		{
+			"seq": 12,
+			"stem": "Julian Aleksander Mekarski - Mapa komunikacyjna Europy Srodkowej Kurjer Codzienny Warsaw 1870 143 MP (Polona ZZK 4 415)",
+			"description_en": "Monumental 1870 Warsaw lithographed Central European railway and communications map issued as a Franco-Prussian War special supplement to Kurjer Codzienny, lithographed by Julian Aleksander Mękarski (d. 1895). National Library of Poland (ZZK 4 415), 143.2 MP full-resolution scan.",
+			"categories": [
+				"1870 maps",
+				"Rail transport maps of Europe",
+				"Old maps of Central Europe",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1870",
+			"author_override": "Lithographed by Julian Aleksander Mękarski (d. 1895) for Kurjer Codzienny (Warsaw, 1870)"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Mortimer Delville etching 1787 (Polona G.1397 Sz.)",
+			"description_en": "1787 book illustration etching for the French edition of Fanny Burney's novel Cecilia (Mr Mortimer Delville...), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1397/Sz.), 8.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 14,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Plate 10 etching 1787 (Polona G.1395 Sz.)",
+			"description_en": "1787 book illustration etching (Plate 10) for the French edition of Fanny Burney's novel Cecilia, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1395/Sz.), 9.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Plate 9 etching 1787 (Polona G.1394 Sz.)",
+			"description_en": "1787 book illustration etching (Plate 9, Je m'y opose!) for the French edition of Fanny Burney's novel Cecilia, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1394/Sz.), 7.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Capture of King Richard the Lionheart etching 1793 29 MP (Polona G.939 Sz.)",
+			"description_en": "1793 historical etching depicting the capture of King Richard I of England near Vienna in 1192 (Die Gefangennehmung von König Richard Löwenherz / Emprisonnement du Roi Richard Coeur de Lion, Plate 9), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.939/Sz.), 28.9 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"Richard I of England",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Fanny Burney Cecilia Miss Beverley etching 1787 (Polona G.1154 Sz.)",
+			"description_en": "1787 book illustration etching for the French edition of Fanny Burney's novel Cecilia (Aimable Miss Beverley!), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1154/Sz.), 10.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Pope Alexander VI granting America to the King of Spain etching 1793 29 MP (Polona G.936 Sz.)",
+			"description_en": "1793 historical etching depicting Pope Alexander VI granting the New World to Spain (Der Pabst Alexander VI schenkt dem Könige von Spanien America, Plate 6), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.936/Sz.), 29.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"Alexander VI",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 19,
+			"stem": "Joseph Richter - River landscape with woman carrying firewood and boy drawing ca 1837 47 MP (Polona R.4439 WAF.24)",
+			"description_en": "Ca. 1837 Romantic ink and wash landscape depicting a woman carrying faggots with a boy beside a rushing mountain river, drawn by Joseph Richter (1780–1837). National Library of Poland (R.4439 / WAF.24), 47.1 MP scan.",
+			"categories": [
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1837"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Illustration to Bretzner Liebe nach der Mode etching 1784 (Polona G.1110 Sz.)",
+			"description_en": "1784 theatrical book illustration etching for Christoph Friedrich Bretzner's comedy Liebe nach der Mode, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1110/Sz.), 9.3 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1784"
+		},
+		{
+			"seq": 22,
+			"stem": "Honore Daumier - Laissez moi donc tranquille lithograph Paris 1839 (Polona G.68866 I)",
+			"description_en": "1839 Paris satirical lithograph (Laissez moi donc tranquille... Est-ce qu'on meurt jamais de faim!..), drawn by Honoré Daumier (1808–1879) and published by Gabriel Aubert. National Library of Poland (G.68866/I), 9.0 MP scan.",
+			"categories": [
+				"Lithographs by Honoré Daumier",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 23,
+			"stem": "Konrad Brandel after Franciszek Kostrzewski - Odpust na wsi village parish fair albumen print Warsaw 1876 33 MP (Polona F.57000 G)",
+			"description_en": "1876 Warsaw large-format albumen photograph reproducing Polish genre artist Franciszek Kostrzewski's (1826–1911) village parish fair composition Odpust na wsi, photographed by Konrad Brandel (1838–1920) and published by Altenberg i Robitschek. National Library of Poland (F.57000/G), 33.3 MP scan.",
+			"categories": [
+				"Konrad Brandel",
+				"Franciszek Kostrzewski",
+				"1876 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "1876"
+		},
+		{
+			"seq": 24,
+			"stem": "Konrad Brandel - Studio portrait of a gentleman from the Machczynski circle Warsaw ca 1875 (Polona F.86061 W)",
+			"description_en": "Ca. 1875 Warsaw cabinet-card albumen portrait of an unidentified gentleman from the Machczyński, Cybulski, and Bąkowski family circle, photographed by Konrad Brandel (1838–1920). National Library of Poland (F.86061/W), 17.3 MP scan.",
+			"categories": [
+				"Konrad Brandel",
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Portrait of two girls from the Mielecki circle Warsaw ca 1875 (Polona F.114041 AFF.III-139)",
+			"description_en": "Ca. 1875 Warsaw carte-de-visite albumen studio portrait of two young girls from the Mielęcki family circle, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.114041/AFF.III-139), 5.5 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Theatrical scene from Victorien Sardou Safanduly Warsaw ca 1870 (Polona F.656)",
+			"description_en": "Ca. 1870 Warsaw staged theatrical albumen photograph showing three Polish actors in costume during a scene from Victorien Sardou's comedy Safanduły (Les Ganaches), photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.656), 6.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 28,
+			"stem": "Jan Mieczkowski - Portrait of Tomasz Wilkonski Warsaw ca 1880 (Polona F.48043 AFF.III-74)",
+			"description_en": "Ca. 1880 Warsaw oval vignette carte-de-visite albumen studio portrait of landowner Tomasz Wilkoński (1814–1882), photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.48043/AFF.III-74), 3.8 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880 photographs"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 31,
+			"stem": "Karol Lipinski - Rondo alla Polacca Op. 7 violin-piano score Leipzig Breitkopf und Hartel 1839 (Polona Mus.III.121.854)",
+			"description_en": "1839 Leipzig opening engraved violin-piano music page of Polish virtuoso Karol Lipiński's (1790–1861) Rondo alla Polacca, Op. 7, published by Breitkopf & Härtel. National Library of Poland (Mus.III.121.854), 21.5 MP scan.",
+			"categories": [
+				"Karol Lipiński",
+				"Sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 32,
+			"stem": "Ignacy Feliks Dobrzynski - Resignation Op. 48 ornate cover Berlin Posen Bote und Bock ca 1850 (Polona Mus.III.85.851)",
+			"description_en": "Ca. 1850 Berlin and Poznań ornate lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) salon piano piece Résignation, Op. 48, published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.85.851), 11.7 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"French-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 33,
+			"stem": "Ignacy Feliks Dobrzynski - Album pamiatkowe Two Mazurkas cover Warsaw Hosick ca 1880 (Polona Mus.III.104.162)",
+			"description_en": "Ca. 1880 Warsaw decorative-bordered sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) posthumous Album pamiątkowe, No. 3 (Two Mazurkas for piano), published by Ferdynand Hösick. National Library of Poland (Mus.III.104.162), 13.9 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 34,
+			"stem": "Ignacy Feliks Dobrzynski and Jozef Dionizy Minasowicz - Ah to zle spiewka cover Warsaw Friedlein ca 1855 (Polona Mus.III.119.273)",
+			"description_en": "Ca. 1855 Warsaw lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) song Ah! to źle set to verse by Józef Dionizy Minasowicz (1792–1849), published by Rudolf Friedlein. National Library of Poland (Mus.III.119.273), 22.9 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1855"
+		},
+		{
+			"seq": 35,
+			"stem": "Ignacy Feliks Dobrzynski - Monbar czyli Flibustierowie thematic incipits title page Warsaw Gebethner i Wolff ca 1860 (Polona BJ Muz. 4960 III 13)",
+			"description_en": "Ca. 1860 Warsaw lithographed thematic-index cover listing vocal numbers across all three acts of Ignacy Feliks Dobrzyński's (1807–1867) Romantic opera Monbar czyli Flibustierowie (libretto by Seweryna Duchińska and Ludwik Paprocki), published by Gebethner & Wolff. Jagiellonian Library (BJ Muz. 4960 III 13), 14.0 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1860s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 37,
+			"stem": "Ignacy Feliks Dobrzynski - La Primavera Rayon d esperance Op. 55 ornate cover Berlin Breslau 1846 (Polona Mus.III.99.328 Cim)",
+			"description_en": "1846 Berlin and Breslau richly ornamented lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) piano piece La Primavera: Rayon d'espérance, Op. 55, published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.99.328 Cim), 13.9 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1846"
+		},
+		{
+			"seq": 38,
+			"stem": "Ignacy Feliks Dobrzynski - Symfonia charakterystyczna Op. 15 cover Warsaw Sennewald 1862 (Polona Mus.III.75.189 4)",
+			"description_en": "1862 Warsaw ornamental lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) prize-winning Symphony No. 2 in C minor, Op. 15 (Symfonia charakterystyczna w duchu muzyki polskiej), arranged for piano four hands by the composer and published by Gustaw Sennewald. National Library of Poland (Mus.III.75.189/4), 13.0 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "1862"
+		}
+	]
+}
