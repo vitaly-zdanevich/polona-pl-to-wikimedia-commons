@@ -1,0 +1,136 @@
+{
+	"batch": 389,
+	"summary": "Polona Batch 389 (1680 Gdansk Joachim Pastorius Alea Mundi seu Theatrum title page, 1861 Warsaw reprint of Stanislaw Grzepski 1566 Geometria, 23 MP ca 1832 Kajetan Wincenty Kielisinski Na Kazimierzu pod Krakowem architectural drawing, 30 MP 1878-1880 Warsaw Johannes Brahms Hungarian Dances cover, 1874 Warsaw Offenbach-Josef Strauss La belle Helene Quadrille, ca 1880 Ignacy Feliks & Bronislaw Dobrzynski Marche triomphale, 1838-1881 Michal & Wladyslaw Krogulski Warsaw mazurka and polka editions & ca 1860 Mainz Henri Cramer Souvenir de Pologne Op. 143)",
+	"creator_death_years": {
+		"Pastorius, Joachim (1611-1681)": 1681,
+		"Grzepski, Stanisław (1524-1570)": 1570,
+		"Kielisiński, Kajetan Wincenty (1808-1849). Rysunki": 1849,
+		"Dobrzyński, Ignacy Feliks": 1867,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Brahms, Johannes (1833-1897)": 1897,
+		"Krogulski, Michał (1791-1859)": 1859,
+		"Krogulski, Władysław (1843-1934)": 1934,
+		"Cramer, Henri (1818-1877)": 1877
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Joachim Pastorius - Alea Mundi seu Theatrum title page Gdansk Rhete 1680 (Polona BJ St. Dr. 53758 I)",
+			"description_en": "1680 Gdańsk Baroque title page of Polish royal historiographer Joachim Pastorius's (1611–1681) moral-historical treatise Alea Mundi seu Theatrum Vicissitudines et Metamorphoses and Meditationes Passionum Christi, printed by Dawid Fryderyk Rhete. Jagiellonian Library (BJ St. Dr. 53758 I), 11.4 MP scan.",
+			"categories": [
+				"1680 books",
+				"Latin-language books",
+				"Joachim Pastorius",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1680"
+		},
+		{
+			"seq": 2,
+			"stem": "Stanislaw Grzepski - Geometria to iest Miernicka nauka 1566 reprint title page Warsaw 1861 (Polona 47.884)",
+			"description_en": "1861 Warsaw reprint half-title page of Polish humanist Stanisław Grzepski's (1524–1570) pioneering 1566 Polish-language geometry and land-surveying textbook Geometria, to iest Miernicka nauka, printed by S. Oleszczyński. National Library of Poland (47.884), 7.0 MP scan.",
+			"categories": [
+				"1861 books",
+				"Polish-language books",
+				"Stanisław Grzepski",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 9,
+			"stem": "Kajetan Wincenty Kielisinski - Na Kazimierzu pod Krakowem architectural drawing ca 1832 23 MP (Polona R.136 I)",
+			"description_en": "Ca. 1832 sepia ink and wash architectural drawing of a historic townhouse in Kazimierz, Kraków (Na Kazimierzu pod Krakowem), by Polish artist Kajetan Wincenty Kielisiński (1808–1849). National Library of Poland (R.136/I), 22.9 MP scan.",
+			"categories": [
+				"Kajetan Kielisiński",
+				"Kazimierz",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1832"
+		},
+		{
+			"seq": 15,
+			"stem": "Ignacy Feliks Dobrzynski arr. Bronislaw Dobrzynski - Marche triomphale piano score Warsaw Hosick ca 1880 (Polona Mus.III.78.484)",
+			"description_en": "Ca. 1880 Warsaw opening page of Ignacy Feliks Dobrzyński's (1807–1867) Marche triomphale arranged for piano four hands by his son Bronisław Dobrzyński (ca. 1837–1915) and edited by Adolf Gustaw Sonnenfeld (1837–1914), published by Ferdynand Hösick. National Library of Poland (Mus.III.78.484), 12.1 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 17,
+			"stem": "Jacques Offenbach arr. Josef Strauss - La belle Helene Quadrille cover Warsaw Kaufmann 1874 (Polona Mus.III.111.095 Cim.)",
+			"description_en": "1874 Warsaw lithographed sheet music cover for the Quadrille from Jacques Offenbach's (1819–1880) operetta La Belle Hélène arranged for solo piano by Josef Strauss (1827–1870), published by Józef Kaufmann with Gebethner & Wolff. National Library of Poland (Mus.III.111.095 Cim.), 11.1 MP scan.",
+			"categories": [
+				"La Belle Hélène",
+				"Josef Strauss",
+				"French-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 18,
+			"stem": "Johannes Brahms - Dwa tance wegierskie Hungarian Dances cover Warsaw Sennewald 1878-1880 30 MP (Polona Mus.III.109.885)",
+			"description_en": "1878–1880 Warsaw bold typographic sheet music cover for two Hungarian Dances (Dwa tańce węgierskie) by Johannes Brahms (1833–1897) arranged for piano, published by Gustaw Sennewald. National Library of Poland (Mus.III.109.885), 30.0 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "1878–1880"
+		},
+		{
+			"seq": 19,
+			"stem": "Michal Krogulski - Mazur na piano forte Warsaw Sennewald 1838 (Polona Mus.I.1043 Cim.)",
+			"description_en": "1838 Warsaw calligraphic lithographed sheet music title page for Polish composer Michał Krogulski's (1789–1859) piano Mazur dedicated to Apolonia and Karolina Czarnecka, published by Gustaw Sennewald and printed by H. Hirszel. National Library of Poland (Mus.I.1043 Cim.), 18.8 MP scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 20,
+			"stem": "Wladyslaw Krogulski - Matulenko mazurek do spiewu cover Warsaw Sennewald 1881 (Polona Mus.III.91.351)",
+			"description_en": "14 October 1881 Warsaw ornate lithographed sheet music cover for Władysław Krogulski's (1843–1934) vocal mazurka Matuleńko with lyrics by Adam Maszewski (1844–1901), published by Gustaw Sennewald. National Library of Poland (Mus.III.91.351), 12.1 MP scan.",
+			"categories": [
+				"Władysław Krogulski (1843-1934)",
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "1881-10-14"
+		},
+		{
+			"seq": 21,
+			"stem": "Michal Krogulski - Piekna Podolanka polka cover Warsaw Sennewald ca 1850 (Polona BJ Muz. 2699 III)",
+			"description_en": "Ca. 1850 Warsaw decorative sheet music cover for Polish composer Michał Krogulski's (1789–1859) piano polka Piękna Podolanka, published by Gustaw Sennewald. Jagiellonian Library (BJ Muz. 2699 III), 14.5 MP scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1850"
+		},
+		{
+			"seq": 22,
+			"stem": "Henri Cramer - Souvenir de Pologne Mazurka Op. 143 Mainz Schott ca 1860 (Polona Mus.III.111.112 Cim.)",
+			"description_en": "Ca. 1860 Mainz sheet music cover for German composer Henri Cramer's (1818–1877) piano mazurka Souvenir de Pologne, Op. 143, published by B. Schott's Söhne. National Library of Poland (Mus.III.111.112 Cim.), 11.3 MP scan.",
+			"categories": [
+				"French-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
