@@ -1,0 +1,289 @@
+{
+	"batch": 397,
+	"summary": "Polona Batch 397 (1665 Hamburg Pawel Iwanicki Institutio politica C. Cornelii Taciti verbis & 1651 Gdansk Cipriano Suarez De Arte Rhetorica, 184 MP 1880 Paris Godfryd Ossowski Carte geologique de la Wolhynie, 160 MP 1869-1882 Vistula Nadbrzezie hydrographic survey, 116 MP 1855 Lviv Galicia road map, 115 MP ca 1827 Oder River Sakrau survey, 63 MP 1837 Ignacy Czernik Polish history synoptic table, 1844 Battle of Heilsberg & 1870 Mackenzie Plan of Lucknow 1857-58, 80 MP Johann Elias Ridinger hand-colored squirrels & rodents plate, four 1778-1783 Chodowiecki etchings, 1876 Klosy Vol. 23 No. 599 front page, plus 1828-1877 Johannes Brahms Symphony No. 1 Op. 68 first-edition orchestral full score, ca 1860 Krakow Chopin Deux valses melancoliques, 1828 Jozef Wladyslaw Krogulski Mazur & four Ignacy Feliks Dobrzynski scores)",
+	"creator_death_years": {
+		"Iwanicki, Paweł": 1680,
+		"Suárez, Cipriano (1524-1593)": 1593,
+		"Ossowski, Godfryd (1835-1897) Autor": 1897,
+		"Czernik, Ignacy (1803-1887). Autor": 1887,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Chodowiecki, Daniel (1726-1801)": 1801,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867,
+		"Brahms, Johannes (1833-1897). Kompozytor": 1897,
+		"Krogulski, Józef Władysław (1815-1842)": 1842,
+		"Chopin, Fryderyk (1810-1849) Kompozytor": 1849
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Pawel Iwanicki - Institutio politica C. Cornelii Taciti verbis title page Hamburg 1665 (Polona SD XVII.1.478 adl.)",
+			"description_en": "1665 Hamburg second-edition Baroque title page of Polish nobleman Paweł Iwanicki's Tacitean political aphorisms Institutio politica C. Cornelii Taciti verbis concinnata, printed by Georg Rebenlein for Nikolaus Pauschardt. National Library of Poland (SD XVII.1.478 adl.), 4.0 MP scan.",
+			"categories": [
+				"1665 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1665"
+		},
+		{
+			"seq": 2,
+			"stem": "Cipriano Suarez - De Arte Rhetorica Libri Tres title page Gdansk Georg Forster 1651 (Polona BJ St. Dr. 51669 I)",
+			"description_en": "1651 Gdańsk Baroque title page with Jesuit emblem of Spanish Jesuit rhetorician Cipriano Suárez's (1524–1593) widely used textbook De Arte Rhetorica Libri Tres with tables by Ludovico Carbone, published by Georg Förster. Jagiellonian Library (BJ St. Dr. 51669 I), 11.9 MP scan.",
+			"categories": [
+				"1651 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 5,
+			"stem": "Godfryd Ossowski - Mapa geologiczna Wolynia Carte geologique de la Wolhynie Paris 1880 184 MP (Polona 105 II)",
+			"description_en": "Monumental 1880 Paris bilingual Polish-French color-lithographed geological map of Volhynia (Mapa geologiczna Wołynia / Carte géologique de la Wolhynie), surveyed by Polish-Ukrainian geologist and archaeologist Godfryd Ossowski (1835–1897), engraved by Rémy Hausermann (1843–1933), and published by Zygmunt Działowski (1843–1878). Provincial Public Library in Lublin (105/II), 183.5 MP full-resolution scan.",
+			"categories": [
+				"1880 maps",
+				"Gotfryd Ossowski",
+				"Geological maps of Ukraine",
+				"Volhynia",
+				"Polish-language maps",
+				"French-language maps"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 6,
+			"stem": "Mapa goscincow w Lwowskim okregu administracyjnym Galicyi road map Lviv 1855 116 MP (Polona ZZK 5 610)",
+			"description_en": "Monumental 1855 Lviv lithographed administrative and highway map of the Lviv district of Galicia (Mapa gościńców w Lwowskim okręgu administracyjnym Galicyi), printed at the Imperial-Royal Galician Government Printing Office. National Library of Poland (ZZK 5 610), 115.9 MP full-resolution scan.",
+			"categories": [
+				"1855 maps",
+				"Old maps of Galicia (Central Europe)",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1855",
+			"author_override": "Imperial-Royal Galician Government Printing Office (Lviv, 1855)"
+		},
+		{
+			"seq": 7,
+			"stem": "Plan sytuacyjny rzeki Wisly pod Nadbrzeziem i Ostrowkiem Vistula survey 1869-1882 160 MP (Polona ZZK 1 937)",
+			"description_en": "Monumental 1869–1882 hand-colored manuscript hydrographic river survey of the Vistula near Nadbrzezie and Ostrówek (copied by L. Goldmann). National Library of Poland (ZZK 1 937), 160.0 MP full-resolution scan.",
+			"categories": [
+				"1882 maps",
+				"Vistula",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1869–1882",
+			"author_override": "Copied by L. Goldmann (1869–1882)"
+		},
+		{
+			"seq": 10,
+			"stem": "Ignacy Czernik - Przeglad dziejow polskich historical chronological chart France 1837 63 MP (Polona ZZK 0.3 350)",
+			"description_en": "1837 French-emigration lithographed synoptic chart of Polish history and territorial changes (Przegląd dziejów polskich), compiled by Polish Great Emigration officer and engineer Ignacy Czernik (1803–1887). National Library of Poland (ZZK 0.3 350), 62.5 MP full-resolution scan.",
+			"categories": [
+				"1837 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1837"
+		},
+		{
+			"seq": 11,
+			"stem": "Situations Plan von dem Oder Strom Vorwerk Sakrau manuscript Oder survey ca 1827 115 MP (Polona ZZK 9 292)",
+			"description_en": "Ca. 1827 hand-colored manuscript hydrographic survey of the Oder River near Vorwerk Sakrau in Silesia (Situations Plan von dem Oder Strom). National Library of Poland (ZZK 9 292), 115.2 MP full-resolution scan.",
+			"categories": [
+				"1827 maps",
+				"Oder River",
+				"Old maps of Silesia",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1827",
+			"author_override": "Anonymous Prussian hydraulic surveyor (ca. 1827)"
+		},
+		{
+			"seq": 12,
+			"stem": "Plan srazheniya pri Geilsberge Battle of Heilsberg 10 June 1807 St. Petersburg 1844 (Polona 85 II)",
+			"description_en": "1844 St. Petersburg engraved military map of the 10 June 1807 Battle of Heilsberg (Lidzbark Warmiński) during the War of the Fourth Coalition (План сражения при Гейльсберге). Provincial Public Library in Lublin (85/II), 8.0 MP scan.",
+			"categories": [
+				"1844 maps",
+				"Battle of Heilsberg",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1844",
+			"author_override": "Anonymous Russian military cartographer (St. Petersburg, 1844)"
+		},
+		{
+			"seq": 13,
+			"stem": "William Mackenzie - Plan of Lucknow showing operations in 1857-58 London 1870 28 MP (Polona ZZK 22 980)",
+			"description_en": "1870 London color-tinted engraved military plan of Lucknow illustrating the 1857–1858 Siege and Relief of Lucknow, published by William Mackenzie. National Library of Poland (ZZK 22 980), 27.6 MP scan.",
+			"categories": [
+				"1870 maps",
+				"Siege of Lucknow",
+				"Lucknow",
+				"Old maps of India",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1870",
+			"author_override": "Published by William Mackenzie (London, 1870)"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Illustration to Adelheid von Veltheim Zittre etching 1783 (Polona G.1319 Sz.)",
+			"description_en": "1783 theatrical book illustration etching for Gustav Friedrich Wilhelm Großmann's Singspiel Adelheid von Veltheim (Zittre! Fürchte eines Weibes Rache!), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1319/Sz.), 9.0 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Illustration to Adelheid von Veltheim Plate 6 etching 1783 (Polona G.1322 Sz.)",
+			"description_en": "1783 theatrical book illustration etching (Plate 6, Hier liegt mein Zorn) for Gustav Friedrich Wilhelm Großmann's Adelheid von Veltheim, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1322/Sz.), 9.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Illustration to Adelheid von Veltheim Plate 2 etching 1783 (Polona G.1318 Sz.)",
+			"description_en": "1783 theatrical book illustration etching (Plate 2, Du bist bey Laune, Adelheit) for Gustav Friedrich Wilhelm Großmann's Adelheid von Veltheim, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1318/Sz.), 9.0 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Thomas Amory John Buncle Plate 10 etching 1778 (Polona G.1254 Sz.)",
+			"description_en": "1778 book illustration etching (Plate 10) for the German edition of Thomas Amory's novel The Life of John Buncle (Johann Bunkels Leben), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1254/Sz.), 9.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1778"
+		},
+		{
+			"seq": 22,
+			"stem": "Johann Elias Ridinger - Squirrels flying squirrel and domestic rodents hand-colored engraving pre-1767 80 MP (Polona G.9242 II)",
+			"description_en": "Pre-1767 Augsburg hand-colored natural-history copperplate engraving depicting red and dark squirrels, a flying squirrel (Sciurus petaurista), and house rodents, by Johann Elias Ridinger (1698–1767). National Library of Poland (G.9242/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Sciuridae",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1767"
+		},
+		{
+			"seq": 26,
+			"stem": "Klosy Vol. 23 No. 599 21 December 1876 front page Warsaw (Polona P.35004 A)",
+			"description_en": "21 December 1876 Warsaw front page of the Polish illustrated weekly magazine Kłosy (Vol. 23, No. 599) featuring a full-width wood engraving of a family holiday scene, published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 13.6 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1876 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1876-12-21",
+			"author_override": "Published by Salomon Lewental (1839–1902), Warsaw, 21 December 1876"
+		},
+		{
+			"seq": 27,
+			"stem": "Ignacy Feliks Dobrzynski - Les Larmes Die Thranen Op. 41 cello-piano title page Magdeburg 1855 (Polona BJ Muz. 12123 III)",
+			"description_en": "1855 Magdeburg engraved sheet music title page for Ignacy Feliks Dobrzyński's (1807–1867) salon piece Les Larmes (Die Thränen) for cello or violin and piano, Op. 41, published by Heinrichshofen's Verlag. Jagiellonian Library (BJ Muz. 12123 III), 16.3 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"French-language sheet music",
+				"1850s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1855"
+		},
+		{
+			"seq": 28,
+			"stem": "Ignacy Feliks Dobrzynski - Deux nocturnes Op. 24 title page Leipzig Hofmeister 1832-1834 (Polona Mus.III.99.323)",
+			"description_en": "1832–1834 Leipzig first-edition engraved sheet music title page for Ignacy Feliks Dobrzyński's (1807–1867) Deux nocturnes for piano, Op. 24, published by Friedrich Hofmeister. National Library of Poland (Mus.III.99.323), 14.3 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"French-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1832–1834"
+		},
+		{
+			"seq": 30,
+			"stem": "Johannes Brahms - Symphony No. 1 in C minor Op. 68 first edition orchestral full score cover Leipzig Simrock 1877 (Polona Mus.III.125.581)",
+			"description_en": "1877 Leipzig first-edition full orchestral score cover of Johannes Brahms's (1833–1897) Symphony No. 1 in C minor, Op. 68 (Grosses Orchester Partitur), published by N. Simrock. National Library of Poland (Mus.III.125.581), 24.0 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"Symphony No. 1 (Brahms)",
+				"German-language sheet music",
+				"National Library of Poland"
+			],
+			"date_override": "1877"
+		},
+		{
+			"seq": 31,
+			"stem": "Ignacy Feliks Dobrzynski - Deux mazurkas Op. 25 title page Leipzig Hofmeister ca 1846 (Polona Mus.III.127.035 Cim.)",
+			"description_en": "Ca. 1846 Leipzig engraved title page for Ignacy Feliks Dobrzyński's (1807–1867) Deux mazurkas for piano, Op. 25 (dedicated to Ferdinand Stegmayer), published by Friedrich Hofmeister. National Library of Poland (Mus.III.127.035 Cim.), 11.5 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1846"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Wladyslaw Krogulski - Mazur dedicated to Maria Lasocka Warsaw Kosminski 1828 (Polona Mus.II.21.792 Cim.)",
+			"description_en": "1828 Warsaw calligraphic lithographed sheet music title page for prodigy composer Józef Władysław Krogulski's (1815–1842, then aged 13) piano Mazur dedicated to Maria Lasocka, printed by Józef Kośmiński. National Library of Poland (Mus.II.21.792 Cim.), 13.6 MP scan.",
+			"categories": [
+				"Józef Władysław Krogulski",
+				"Polish-language sheet music",
+				"1820s music",
+				"National Library of Poland"
+			],
+			"date_override": "1828"
+		},
+		{
+			"seq": 33,
+			"stem": "Ignacy Feliks Dobrzynski - Fantaisie sur Don Giovanni Op. 59 cover Berlin Posen Bote und Bock 1847-1849 (Polona Mus.III.119.082)",
+			"description_en": "1847–1849 Berlin and Poznań ornamental lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) Hommage à Mozart: Fantaisie on Don Giovanni, Op. 59, published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.119.082), 14.3 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Don Giovanni",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1847–1849"
+		},
+		{
+			"seq": 34,
+			"stem": "Frederic Chopin - Deux valses melancoliques Opp. 69 No. 2 and 70 No. 2 cover Krakow Wildt ca 1860 (Polona Mus.III.87.499)",
+			"description_en": "Ca. 1860 Kraków posthumous sheet music cover for Frédéric Chopin's (1810–1849) Deux valses mélancoliques (Op. 69 No. 2 in B minor and Op. 70 No. 2 in F minor), published by Juliusz Wildt. National Library of Poland (Mus.III.87.499), 23.2 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"French-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		}
+	]
+}
