@@ -1,0 +1,230 @@
+{
+	"batch": 384,
+	"summary": "Polona Batch 384 (1620 Krakow Jan Brozek Arithmetica integrorum, 1499 Venice Simon Bevilaqua Plautus Comoediae illuminated incunabulum, 121.5 MP 1662 Robert Nanteuil portrait of Victor le Bouthillier, 58 MP Cornelis Galle St. Joseph, 38 MP Jean-Pierre Norblin Classical Scene drawing, 31.5 MP Johann Elias Ridinger Stag engraving, two 65-68 MP 1839 Paul Gavarni theatre lithographs, pre-1868 Teodor Szajnok Lviv portrait of Florian Ziemialkowski, 1869 Klosy Vol. 9 No. 216 front page, 1824-1883 Alojzy Lipinski, Jacques Offenbach, Muzio Clementi & Jozef Stefani sheet music)",
+	"creator_death_years": {
+		"Brożek, Jan (1585-1652)": 1652,
+		"Plaut (ok. 250-184 p.n.e.) Autor": -184,
+		"Gavarni, Paul (1804-1866). Rytownik": 1866,
+		"Norblin, Jan Piotr (1745-1830)": 1830,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Nanteuil, Robert (1623-1678). Rytownik": 1678,
+		"Galle, Cornelis (1576-1650). Rytownik": 1650,
+		"Szajnok, Teodor (1833-1894). Fotografie": 1894,
+		"Lipiński, Alojzy": 1887,
+		"Offenbach, Jacques (1819-1880)": 1880,
+		"Clementi, Muzio (1752-1832)": 1832,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Jan Brozek - Arithmetica integrorum title page Krakow 1620 (Polona SD XVII.2.816)",
+			"description_en": "1620 Kraków Baroque title page of Polish mathematician and astronomer Jan Brożek's (1585–1652) landmark number-theory treatise Arithmetica integrorum, funded by Bartłomiej Nowodworski and printed by Maciej Jędrzejowczyk at the Nowodworski Press. National Library of Poland (SD XVII.2.816), 4.5 MP scan.",
+			"categories": [
+				"1620 books",
+				"Latin-language books",
+				"Jan Brożek",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1620"
+		},
+		{
+			"seq": 4,
+			"stem": "Plautus - Comoediae illuminated incunabulum opening leaf Venice Simon Bevilaqua 1499 (Polona SD Inc.F.1311)",
+			"description_en": "17 September 1499 Venice Renaissance incunabulum opening page of Titus Maccius Plautus's Comoediae with commentaries by Giovanni Pietro Valla and Bernardo Saraceni, printed by Simon Bevilaqua and rubricated with hand-painted blue and red illuminated initials. National Library of Poland (SD Inc.F.1311), 19.3 MP scan.",
+			"categories": [
+				"1499 books",
+				"Latin-language books",
+				"Plautus",
+				"National Library of Poland"
+			],
+			"date_override": "1499-09-17"
+		},
+		{
+			"seq": 10,
+			"stem": "Paul Gavarni - Marie Remond Theatre du Vaudeville lithograph Paris 1839 66 MP (Polona G.51225 II)",
+			"description_en": "1839 Paris theatrical costume lithograph depicting actress Marie Rémond at the Théâtre du Vaudeville, drawn on stone by French printmaker Paul Gavarni (1804–1866). National Library of Poland (G.51225/II), 65.7 MP scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1839 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 11,
+			"stem": "Paul Gavarni - Le Chevalier de Nogaroulet lithograph Paris 1839 68 MP (Polona G.51219 II)",
+			"description_en": "1839 Paris theatrical costume lithograph titled Le Chevalier de Nogaroulet, drawn on stone by French printmaker Paul Gavarni (1804–1866). National Library of Poland (G.51219/II), 68.3 MP scan.",
+			"categories": [
+				"Paul Gavarni",
+				"1839 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 12,
+			"stem": "Jean-Pierre Norblin de La Gourdaine - Classical scene wash drawing pre-1830 38 MP (Polona R.20188 II)",
+			"description_en": "Pre-1830 ink and wash drawing of a classical scene (Scena antyczna) by French-born Polish artist Jean-Pierre Norblin de La Gourdaine (1745–1830). National Library of Poland (R.20188/II), 38.1 MP scan.",
+			"categories": [
+				"Drawings by Jean-Pierre Norblin de La Gourdaine",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1830"
+		},
+		{
+			"seq": 13,
+			"stem": "Johann Elias Ridinger - Stag in a forest copperplate engraving pre-1767 31 MP (Polona G.32539)",
+			"description_en": "Pre-1767 Augsburg wildlife copperplate engraving depicting a stag standing in a rocky forest clearing (Jeleń), by German animalier Johann Elias Ridinger (1698–1767) with Martin Elias Ridinger (ca. 1730–1780). National Library of Poland (G.32539), 31.5 MP scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1767"
+		},
+		{
+			"seq": 14,
+			"stem": "Robert Nanteuil - Portrait of Victor le Bouthillier Archbishop of Tours engraving 1662 121 MP (Polona G.40055 WAF.1512)",
+			"description_en": "Monumental 1662 French Baroque copperplate portrait engraving of Victor Le Bouthillier (1597–1670), Archbishop of Tours and First Almoner to Monsieur, engraved ad vivum by Robert Nanteuil (1623–1678). National Library of Poland (G.40055/WAF.1512), 121.5 MP full-resolution scan.",
+			"categories": [
+				"Engravings by Robert Nanteuil",
+				"Victor Le Bouthillier",
+				"1662 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1662"
+		},
+		{
+			"seq": 17,
+			"stem": "Cornelis Galle - Saint Joseph Baroque engraving Antwerp pre-1678 58 MP (Polona G.50771 I)",
+			"description_en": "Pre-1678 Flemish Baroque copperplate devotional engraving depicting Saint Joseph holding a flowering lily staff, engraved by Cornelis Galle I (1576–1650) or Cornelis Galle II (1615–1678). National Library of Poland (G.50771/I), 58.3 MP scan.",
+			"categories": [
+				"Cornelis Galle (I)",
+				"Cornelis Galle (II)",
+				"Saint Joseph",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1678"
+		},
+		{
+			"seq": 18,
+			"stem": "Teodor Szajnok - Portrait of Florian Ziemialkowski Lviv pre-1868 (Polona F.2425 W)",
+			"description_en": "Pre-1868 Lviv albumen studio portrait of Polish-Austrian statesman and future Mayor of Lviv Florian Ziemiałkowski (1817–1900), photographed by Teodor Szajnok (1833–1894). National Library of Poland (F.2425/W), 18.7 MP scan.",
+			"categories": [
+				"Photographs by Teodor Szajnok",
+				"Florian Ziemiałkowski",
+				"1868 photographs"
+			],
+			"date_override": "pre-1868"
+		},
+		{
+			"seq": 19,
+			"stem": "Klosy Vol. 9 No. 216 19 August 1869 front page Warsaw (Polona P.35004 A)",
+			"description_en": "19 August 1869 Warsaw front page of the Polish illustrated weekly magazine Kłosy (Vol. 9, No. 216), published by Salomon Lewental (1839–1902). National Library of Poland (P.35004 A), 25.5 MP scan.",
+			"categories": [
+				"Kłosy (magazine)",
+				"1869 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1869-08-19",
+			"author_override": "Published by Salomon Lewental (1839–1902), Warsaw, 19 August 1869"
+		},
+		{
+			"seq": 20,
+			"stem": "Alojzy Lipinski - Ze swiata tonow quadrilles Op. 96 piano score opening Lviv 1883 (Polona Mus.III.154.372)",
+			"description_en": "1883 Lviv/Leipzig opening music page of Alojzy Lipiński's (1841–1887) piano quadrilles Ze świata tonów, Op. 96 (engraved in Leipzig by C. G. Röder). National Library of Poland (Mus.III.154.372), full-resolution scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"page_index": 1,
+			"date_override": "1883"
+		},
+		{
+			"seq": 21,
+			"stem": "Alojzy Lipinski - Gora nasi mazurkas for piano cover Lviv ca 1875 (Polona BJ Muz. 999 III)",
+			"description_en": "Ca. 1875 Lviv decorative lithographed sheet music cover for Alojzy Lipiński's (1841–1887) piano mazurkas Górą nasi. Jagiellonian Library (BJ Muz. 999 III), 13.5 MP scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 22,
+			"stem": "Jacques Offenbach - La Ronde du Bresilien vocal score Berlin Posen Bote und Bock ca 1864 (Polona Mus.III.162.878)",
+			"description_en": "Ca. 1864 Berlin and Poznań sheet music edition of Jacques Offenbach's (1819–1880) comic vocal number La Ronde du Brésilien with German translation by Ferdinand Gumbert (1818–1896, as G. Ernst), published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.162.878), 23.6 MP scan.",
+			"categories": [
+				"Jacques Offenbach",
+				"German-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1864"
+		},
+		{
+			"seq": 23,
+			"stem": "Muzio Clementi - Sonata No. 63 Op. 50 No. 2 piano score Leipzig Breitkopf und Hartel 1858-1859 (Polona Mus.III.145.886)",
+			"description_en": "1858–1859 Leipzig opening page of Muzio Clementi's (1752–1832) Piano Sonata No. 63 in D minor, Op. 50 No. 2, published by Breitkopf & Härtel. National Library of Poland (Mus.III.145.886), 23.0 MP scan.",
+			"categories": [
+				"Muzio Clementi",
+				"Sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "1858–1859"
+		},
+		{
+			"seq": 24,
+			"stem": "Jozef Stefani - Wielki los Polka for piano Warsaw Hirszel 1848 (Polona BJ Muz. 4930 III)",
+			"description_en": "1848 Warsaw lithographed sheet music cover for Józef Stefani's (1800–1876) polka Wielki los, first performed at the Royal Łazienki Orangery Theatre, printed by H. Hirszel. Jagiellonian Library (BJ Muz. 4930 III), 14.1 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1840s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 25,
+			"stem": "Jozef Stefani - Deux polonaises pour le pianoforte Warsaw Brzezina ca 1824 (Polona BJ Muz. 586 III)",
+			"description_en": "Ca. 1824 Warsaw calligraphic sheet music title page for Józef Stefani's (1800–1876) Deux polonaises arranged for piano, published by A. Brzezina i Kompania. Jagiellonian Library (BJ Muz. 586 III), 14.1 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"French-language sheet music",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1824"
+		},
+		{
+			"seq": 26,
+			"stem": "Jozef Stefani - Polonaise pour le piano forte Warsaw Brzezina 1824 (Polona BJ Muz. 585 III)",
+			"description_en": "1824 Warsaw engraved sheet music title page for Józef Stefani's (1800–1876) Polonaise arranged for piano, published by A. Brzezina i Kompania. Jagiellonian Library (BJ Muz. 585 III), 13.8 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"French-language sheet music",
+				"1820s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 27,
+			"stem": "Jozef Stefani - Mazur grany w Teatrze Rozmaitosci Warsaw Sennewald ca 1834 (Polona BJ Muz. 19918 III)",
+			"description_en": "Ca. 1834 Warsaw sheet music title page for Józef Stefani's (1800–1876) Mazur performed at the Teatr Rozmaitości, published by Gustaw Sennewald. Jagiellonian Library (BJ Muz. 19918 III), 12.3 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1834"
+		}
+	]
+}
