@@ -1,0 +1,405 @@
+{
+	"batch": 391,
+	"summary": "Polona Batch 391 (1513 Vienna Hieronim Wietor Ovid Heroides, ca 1506 Strasbourg Filelfo & Poliziano Epistolae, 1680 Bologna Antoine Goudin Philosophia Thomistica & 1678 Warsaw Adam Kwiryn Krasnodebski Philosophia Aristotelis, seven 50-155 MP maps incl. 155 MP 1883 Jan Trejdosiewicz Lublin Tertiary geology map, 145 MP Josef von Scheda Europe/Iceland, 91 MP 1845 SDUK Russia in Europe, 87 MP 1831 Baldwin & Cradock Warsaw plan, 64 MP 1859 Jozef Herkner Poland, 54 MP 1782 Bayly Poland & 50 MP 1861 Battle of Szczekociny plan, Ridinger/Chodowiecki/Dietrich prints, Ignacy Krieger Aleksander Polujanski & Awit Szubert Jan Matejko portraits, four 1861 Tygodnik Illustrowany Vol. 3 front pages, plus 1832-1879 Brahms, Louis Spohr Violinschule first edition, Cramer, Offenbach-Osmanski, Lipinski & Stefani scores)",
+	"creator_death_years": {
+		"Owidiusz (43 p.n.e.-ok. 17)": 17,
+		"Goudin, Antonio (ca 1639-1695)": 1695,
+		"Filelfo, Francesco (1398-1481); Poliziano, Angelo (1454-1494)": 1494,
+		"Krasnodębski, Adam Kwiryn (1628-1702)": 1702,
+		"Herkner, Józef (1802-1864). Autor Wydawca": 1864,
+		"Trejdosiewicz, Jan (1831-1900)": 1900,
+		"Bayly, John Abraham (fl. 1755-1794)": 1794,
+		"Scheda, Josef von (1815-1888) Autor Wydawca": 1888,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Ridinger, Martin Elias (ca 1730-1780)": 1780,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Dietrich, Fryderyk (1779-1847)": 1847,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Szubert, Awit (1837-1919)": 1919,
+		"Brahms, Johannes (1833-1897)": 1897,
+		"Lipiński, Alojzy. Kompozytor": 1887,
+		"Spohr, Louis (1784-1859). Kompozytor": 1859,
+		"Stefani, Józef (1800-1876) Kompozytor": 1876,
+		"Offenbach, Jacques (1819-1880). Kompozytor": 1880,
+		"Spohr, Louis (1784-1859) Kompozytor": 1859,
+		"Cramer, Johann Baptist (1771-1858)": 1858
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Ovid - Heroidum epistolae title page Vienna Hieronim Wietor and Johann Singriener 1513 (Polona SD XVI.Qu.6089)",
+			"description_en": "1513 Vienna Renaissance title page of Ovid's Heroides with three epistles by Aulus Sabinus, printed by Hieronim Wietor (ca. 1480–1546) and Johann Singriener for Leonhard and Lukas Alantsee. National Library of Poland (SD XVI.Qu.6089), 7.5 MP scan.",
+			"categories": [
+				"1513 books",
+				"Latin-language books",
+				"Ovid",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1513"
+		},
+		{
+			"seq": 2,
+			"stem": "Antoine Goudin - Philosophia iuxta Divi Thomae dogmata title page Bologna 1680 (Polona 7729 I 1)",
+			"description_en": "1680 Bologna Baroque title page of French Dominican philosopher Antoine Goudin's (ca. 1639–1695) influential Thomistic textbook Philosophia iuxta inconcussa tutissimaque Divi Thomae dogmata (Vol. 1: Logica), printed by Giuseppe Longhi. Franciscan Order Library (7729 I #1), 9.6 MP scan.",
+			"categories": [
+				"1680 books",
+				"Latin-language books",
+				"Title pages"
+			],
+			"date_override": "1680"
+		},
+		{
+			"seq": 3,
+			"stem": "Francesco Filelfo and Angelo Poliziano - Epistolae Gothic title page Strasbourg ca 1506 (Polona BJ St. Dr. Inc. 3048)",
+			"description_en": "Ca. 1506 Strasbourg Renaissance Gothic title page with woodcut initial for Francesco Filelfo's (1398–1481) and Angelo Poliziano's (1454–1494) Epistolae breviores, printed by Matthias Hupfuff. Jagiellonian Library (BJ St. Dr. Inc. 3048), 20.1 MP scan.",
+			"categories": [
+				"1506 books",
+				"Latin-language books",
+				"Francesco Filelfo",
+				"Angelo Poliziano",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1506"
+		},
+		{
+			"seq": 5,
+			"stem": "Adam Kwiryn Krasnodebski - Philosophia Aristotelis title page Warsaw Elert 1678 (Polona BJ St. Dr. 56176 I)",
+			"description_en": "1678 Warsaw Baroque title page of Polish Jesuit philosopher Adam Kwiryn Krasnodębski's (1628–1702) Philosophia Aristotelis explicata, printed at the press of Piotr Elert's widow and heirs. Jagiellonian Library (BJ St. Dr. 56176 I), 6.3 MP scan.",
+			"categories": [
+				"1678 books",
+				"Latin-language books",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1678"
+		},
+		{
+			"seq": 7,
+			"stem": "SDUK Charles Knight - Russia in Europe general map London 1845 91 MP (Polona ZZK 22 943)",
+			"description_en": "1845 London hand-colored steel-engraved SDUK general map of European Russia (Russia in Europe: general map), engraved by J. & C. Walker and published by Charles Knight & Co. National Library of Poland (ZZK 22 943), 90.8 MP full-resolution scan.",
+			"categories": [
+				"1845 maps",
+				"Old maps of Russia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1845",
+			"author_override": "Society for the Diffusion of Useful Knowledge, engraved by J. & C. Walker, published by Charles Knight & Co. (London, 1845)"
+		},
+		{
+			"seq": 8,
+			"stem": "Jozef Herkner - Mappa Krolestwa Polskiego statistical map Warsaw 1859 64 MP (Polona ZZK 1 661)",
+			"description_en": "1859 Warsaw engraved statistical and administrative map of Congress Poland (Mappa Królestwa Polskiego obejmująca wszystkie miasta ze statystyką), drafted and published by Józef Herkner (1802–1864). National Library of Poland (ZZK 1 661), 63.9 MP full-resolution scan.",
+			"categories": [
+				"1859 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 9,
+			"stem": "Jan Trejdosiewicz - Mapa utworow trzeciorzedowych Gubernii Lubelskiej geological map Warsaw 1883 155 MP (Polona ZZK 19 469)",
+			"description_en": "Monumental 1883 Warsaw color-lithographed geological map of Tertiary formations in the Lublin Governorate (Mapa utworów trzeciorzędowych Gubernii Lubelskiej), surveyed by Polish geologist Jan Trejdosiewicz (1831–1900) and lithographed by W. Główczewski. National Library of Poland (ZZK 19 469), 155.1 MP full-resolution scan.",
+			"categories": [
+				"1883 maps",
+				"Geological maps of Poland",
+				"Old maps of Lublin Voivodeship",
+				"Polish-language maps"
+			],
+			"date_override": "1883"
+		},
+		{
+			"seq": 10,
+			"stem": "John Abraham Bayly - A new map of Poland London Harrison 1782 54 MP (Polona ZZK 22 701)",
+			"description_en": "1782 London copperplate map of the Polish-Lithuanian Commonwealth (A new map of Poland), engraved by John Abraham Bayly (fl. 1755–1794) and published by Harrison & Co. National Library of Poland (ZZK 22 701), 54.4 MP full-resolution scan.",
+			"categories": [
+				"1782 maps",
+				"Old maps of Poland",
+				"English-language maps"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 13,
+			"stem": "W. B. Clarke and T. E. Nicholson - Warsaw Warszawa SDUK city plan London Baldwin and Cradock 1831 87 MP (Polona ZZK 14 734)",
+			"description_en": "1831 London SDUK engraved city plan of Warsaw (Warsaw = Warszawa) with comparative elevation silhouettes of key Warsaw churches and palaces along the bottom border, drawn by W. B. Clarke, engraved by T. E. Nicholson, and published by Baldwin & Cradock. National Library of Poland (ZZK 14 734), 87.4 MP full-resolution scan.",
+			"categories": [
+				"1831 maps",
+				"Old maps of Warsaw",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1831",
+			"author_override": "Drawn by W. B. Clarke, engraved by T. E. Nicholson, published by Baldwin & Cradock (London, 1831)"
+		},
+		{
+			"seq": 15,
+			"stem": "Josef von Scheda - General-Karte von Europa Iceland sheet Vienna 1845-1847 145 MP (Polona ZZK 9 918)",
+			"description_en": "Monumental 1845–1847 Vienna lithographed northwestern sheet depicting Iceland and the North Atlantic from the 25-sheet General-Karte von Europa, drafted and published by Josef von Scheda (1815–1888) with Rudolf Maschek. National Library of Poland (ZZK 9 918), 144.7 MP full-resolution scan.",
+			"categories": [
+				"1847 maps",
+				"Old maps of Iceland",
+				"German-language maps"
+			],
+			"date_override": "1845–1847"
+		},
+		{
+			"seq": 16,
+			"stem": "Plan bitwy pod Rawka Szczekocinami 6 czerwca 1794 Poznan Zupanski 1861 50 MP (Polona ZZK 9 594)",
+			"description_en": "1861 Poznań/Brussels historical military map of the 6 June 1794 Battle of Szczekociny during the Kościuszko Uprising (Plan bitwy pod Rawką (Szczekocinami) 6-go czerwca 1794 roku), published by Jan Konstanty Żupański. National Library of Poland (ZZK 9 594), 50.4 MP full-resolution scan.",
+			"categories": [
+				"1861 maps",
+				"Kościuszko Uprising",
+				"Szczekociny",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861",
+			"author_override": "Published by Jan Konstanty Żupański (Poznań, 1861), printed at Établissement Géographique de Bruxelles"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Heirats Antrag des Geizigen etching 1780 (Polona G.1483 Sz.)",
+			"description_en": "1780 satirical narrative etching titled Heirats Antrag des Geizigen / Proposition de mariage de l'avare (Plate 8), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1483/Sz.), 8.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1780"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg Plate 11 etching 1783 (Polona G.1339 Sz.)",
+			"description_en": "1783 book illustration etching (Plate 11) for Johann Gottwerth Müller's comic novel Siegfried von Lindenberg, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1339/Sz.), 9.2 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 21,
+			"stem": "Martin Elias Ridinger after Johann Elias Ridinger - Vogelfanger mit dem Schuhu engraving pre-1780 32 MP (Polona G.32541)",
+			"description_en": "Pre-1780 Augsburg copperplate hunting engraving depicting a bird-catcher using an eagle owl and lime-twigs (Vogelfänger mit dem Schuhu / Oiseleur avec la Chouette), engraved by Martin Elias Ridinger (ca. 1730–1780) after Johann Elias Ridinger (1698–1767). National Library of Poland (G.32541), 32.1 MP scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1780"
+		},
+		{
+			"seq": 22,
+			"stem": "Johann Elias Ridinger - Der unerschrockne Nicander hunting engraving pre-1767 35 MP (Polona G.9401)",
+			"description_en": "Pre-1767 Augsburg copperplate engraving titled Der unerschrockne Nicander / Nicander intrepidus depicting a hunter with hound in a rocky woodland, by Johann Elias Ridinger (1698–1767). National Library of Poland (G.9401), 35.1 MP scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1767"
+		},
+		{
+			"seq": 23,
+			"stem": "Friedrich Christoph Dietrich after Jan Feliks Piwarski - Mundur paradny Wydzialu Skarbowego ca 1835 (Polona G.23906)",
+			"description_en": "Ca. 1835 Polish civil-service dress uniform engraving depicting the ceremonial uniform of the Treasury Department (Mundur paradny Wydziału Skarbowego), engraved by Friedrich Christoph Dietrich (1779–1847) after Jan Feliks Piwarski (1794–1859). National Library of Poland (G.23906), 12.8 MP scan.",
+			"categories": [
+				"Fryderyk Krzysztof Dietrich",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1835"
+		},
+		{
+			"seq": 24,
+			"stem": "Ignacy Krieger - Portrait of forester Aleksander Polujanski Krakow 1865 (Polona F.120904 AFF.III-151)",
+			"description_en": "1865 Kraków carte-de-visite albumen studio portrait of Polish forestry pioneer and writer Aleksander Połujański (1814–1866), photographed by Ignacy Krieger (1820–1889). National Library of Poland (F.120904/AFF.III-151), 3.8 MP scan.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"1865 photographs"
+			],
+			"date_override": "1865"
+		},
+		{
+			"seq": 25,
+			"stem": "Awit Szubert - Portrait of painter Jan Matejko Krakow ca 1887 (Polona F.17402)",
+			"description_en": "Ca. 1887 Kraków albumen studio portrait of Polish historical painter Jan Matejko (1838–1893), photographed at Ulica Krupnicza 17 by Awit Szubert (1837–1919). National Library of Poland (F.17402), 6.0 MP scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"Jan Matejko",
+				"1887 photographs"
+			],
+			"date_override": "ca. 1887"
+		},
+		{
+			"seq": 26,
+			"stem": "Awit Szubert - Portrait of a woman from the Ramult family circle Krakow ca 1870 (Polona F.119765 AFF.III-149)",
+			"description_en": "Ca. 1870 Kraków carte-de-visite albumen studio portrait of a woman from the Ramułt family circle, photographed by Awit Szubert (1837–1919). National Library of Poland (F.119765/AFF.III-149), 3.9 MP scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1870 photographs"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 27,
+			"stem": "Awit Szubert - Studio cabinet portrait of parents with two children Krakow ca 1876 27 MP (Polona F.72193 AFF.III-107)",
+			"description_en": "Ca. 1876 Kraków cabinet-card albumen family portrait of parents seated with two young children, photographed by Awit Szubert (1837–1919). National Library of Poland (F.72193/AFF.III-107), 26.8 MP scan.",
+			"categories": [
+				"Photographs by Awit Szubert",
+				"1876 photographs"
+			],
+			"date_override": "ca. 1876"
+		},
+		{
+			"seq": 28,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 71 1 February 1861 front page Warsaw (Polona)",
+			"description_en": "1 February 1861 (20 January OS) Warsaw front page of the Polish illustrated weekly magazine Tygodnik Illustrowany (Vol. 3, No. 71) featuring a portrait wood engraving of Cardinal Stanislaus Hosius, published by Józef Unger (1817–1874). National Library of Poland, 17.6 MP scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-02-01",
+			"author_override": "Published by Józef Unger (1817–1874), Warsaw, 1 February 1861"
+		},
+		{
+			"seq": 29,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 77 16 March 1861 front page Warsaw (Polona)",
+			"description_en": "16 March 1861 Warsaw front page of the Polish illustrated weekly magazine Tygodnik Illustrowany (Vol. 3, No. 77), published by Józef Unger (1817–1874). National Library of Poland, 17.4 MP scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-03-16",
+			"author_override": "Published by Józef Unger (1817–1874), Warsaw, 16 March 1861"
+		},
+		{
+			"seq": 30,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 86 18 May 1861 front page Warsaw (Polona)",
+			"description_en": "18 May 1861 Warsaw front page of the Polish illustrated weekly magazine Tygodnik Illustrowany (Vol. 3, No. 86) with a rural ploughing woodcut (Orka), published by Józef Unger (1817–1874). National Library of Poland, 17.2 MP scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-05-18",
+			"author_override": "Published by Józef Unger (1817–1874), Warsaw, 18 May 1861"
+		},
+		{
+			"seq": 31,
+			"stem": "Tygodnik Illustrowany Vol. 3 No. 75 3 March 1861 front page Warsaw (Polona)",
+			"description_en": "3 March 1861 Warsaw front page of the Polish illustrated weekly magazine Tygodnik Illustrowany (Vol. 3, No. 75) with a portrait wood engraving, published by Józef Unger (1817–1874). National Library of Poland, 17.4 MP scan.",
+			"categories": [
+				"Tygodnik Illustrowany",
+				"1861 in Poland",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1861-03-03",
+			"author_override": "Published by Józef Unger (1817–1874), Warsaw, 3 March 1861"
+		},
+		{
+			"seq": 32,
+			"stem": "Johannes Brahms - Scherzo in E-flat minor Op. 4 title page Leipzig Breitkopf und Hartel ca 1875 (Polona Mus.III.162.867)",
+			"description_en": "Ca. 1875 Leipzig lithographed sheet music title page for Johannes Brahms's (1833–1897) Scherzo in E-flat minor for piano, Op. 4 (dedicated to Ernst Ferdinand Wenzel), published by Breitkopf & Härtel. National Library of Poland (Mus.III.162.867), 22.2 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"German-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 33,
+			"stem": "Johannes Brahms - Alte Liebe Op. 72 No. 1 vocal score Leipzig Simrock 1879 (Polona Mus.III.146.520)",
+			"description_en": "1879 Leipzig first-edition opening page of Johannes Brahms's (1833–1897) art song Alte Liebe (The Old Love), Op. 72 No. 1, set to lyrics by Karl Candidus (1817–1872), published by N. Simrock. National Library of Poland (Mus.III.146.520), 27.5 MP scan.",
+			"categories": [
+				"Sheet music of Johannes Brahms",
+				"German-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "1879"
+		},
+		{
+			"seq": 34,
+			"stem": "Alojzy Lipinski - Zawiedziona spiewka ornate cover Lviv ca 1860 (Polona Mus.III.96.673)",
+			"description_en": "Ca. 1860 Lviv floral lithographed sheet music cover for Alojzy Lipiński's (1841–1887) baritone song Zawiedziona śpiewka, printed by the Stauropigian Institute. National Library of Poland (Mus.III.96.673), 12.0 MP scan.",
+			"categories": [
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 35,
+			"stem": "Louis Spohr - Gebet vor der Schlacht WoO 83 male chorus cover Ilfeld 1870 (Polona Mus.II.22.178)",
+			"description_en": "1870 Ilfeld sheet music cover for Louis Spohr's (1784–1859) male chorus Gebet vor der Schlacht, WoO 83, set to a poem by Wilhelm Bennecke (1846–1906) and arranged by Karl Rundnagel (1835–1911), published by Ch. Fulda. National Library of Poland (Mus.II.22.178), 6.6 MP scan.",
+			"categories": [
+				"Louis Spohr",
+				"German-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 36,
+			"stem": "Jozef Stefani - Six nouvelles contredanses La jolie fille de Gand Warsaw Bernstein 1848 (Polona Mus.III.78.757 Cim.)",
+			"description_en": "1848 Warsaw lithographed sheet music cover for Józef Stefani's (1800–1876) Six nouvelles contredanses on themes from the ballet La jolie fille de Gand, published by J. Bernstein and printed by H. Hirszel. National Library of Poland (Mus.III.78.757 Cim.), 19.0 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1848"
+		},
+		{
+			"seq": 37,
+			"stem": "Jacques Offenbach arr. Wojciech Osmanski - La Belle Helene Helene-Polka cover Warsaw Kaufmann 1871-1872 (Polona Mus.III.128.058)",
+			"description_en": "1871–1872 Warsaw lithographed sheet music cover for the Hélène-Polka from Jacques Offenbach's (1819–1880) operetta La Belle Hélène arranged for piano by Wojciech Osmański (1834–1908), published by J. Kaufmann. National Library of Poland (Mus.III.128.058), 23.5 MP scan.",
+			"categories": [
+				"La Belle Hélène",
+				"French-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "1871–1872"
+		},
+		{
+			"seq": 38,
+			"stem": "Louis Spohr - Violinschule first edition title page Vienna Haslinger 1832 (Polona Mus.III.118.034)",
+			"description_en": "1832 Vienna first-edition decorative engraved title page of composer and virtuoso violinist Louis Spohr's (1784–1859) seminal treatise Violinschule mit erläuternden Kupfertafeln, published by Tobias Haslinger. National Library of Poland (Mus.III.118.034), 20.0 MP scan.",
+			"categories": [
+				"Louis Spohr",
+				"German-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1832"
+		},
+		{
+			"seq": 39,
+			"stem": "Johann Baptist Cramer - Der beste Rathgeber am Clavier Op. 98 Part 2 Berlin Schlesinger 1845 (Polona Mus.III.78.707 2 Cim.)",
+			"description_en": "1845 Berlin opening bilingual German-French music page of Johann Baptist Cramer's (1771–1858) piano method Der beste Rathgeber am Clavier, Op. 98, Part 2 (42 Elementary Pieces and Preludes), published by A. M. Schlesinger. National Library of Poland (Mus.III.78.707/2 Cim.), 24.3 MP scan.",
+			"categories": [
+				"Johann Baptist Cramer",
+				"German-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		}
+	]
+}
