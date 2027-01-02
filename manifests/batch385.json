@@ -1,0 +1,176 @@
+{
+	"batch": 385,
+	"summary": "Polona Batch 385 (31 MP 1681 Leiden Stanislaw Lubieniecki Theatrum cometicum engraved constellation plate, 1683 Krakow Krzysztof Dobinski Theatrum zalobnego aktu Anny Warszyckiej, 59 MP Felix Bonfils Jerusalem Valley of Jehoshaphat, 74 MP Edward Trzemeski Pidhirtsi Castle Mirror Room & Stanislaw Dobrzanski portrait, 49 MP Ignacy Krieger Wawel Cathedral 16th-century choir stalls, 1840-1870 Maurycy Dietrich & Adolf Rzepko on Moniuszko Straszny Dwor, Alojzy Lipinski illustrated Polka francaise, Chopin-Lipinski Tarantelle Op. 43, Sigismond Thalberg Opp. 38 & 42 & Jozef Stefani scores)",
+	"creator_death_years": {
+		"Lubieniecki, Stanisław (1623-1675) Autor": 1675,
+		"Dobiński, Krzysztof (16..-17..)": 1750,
+		"Bonfils, Félix (1831-1885)": 1885,
+		"Trzemeski, Edward (1843-1905)": 1905,
+		"Krieger, Ignacy (1820-1889)": 1889,
+		"Dietrich, Maurycy (1816-1887)": 1887,
+		"Lipiński, Alojzy": 1887,
+		"Rzepko, Adolf (1825-1892)": 1892,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Thalberg, Sigismond (1812-1871)": 1871,
+		"Stefani, Józef (1800-1876)": 1876
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Stanislaw Lubieniecki - Theatrum cometicum engraved constellation plate Leiden 1681 31 MP (Polona SD XVII.4.16628)",
+			"description_en": "1681 Leiden Baroque copperplate astronomical constellation plate depicting the track of the Great Comet of 1664–1665 from Polish astronomer Stanisław Lubieniecki's (1623–1675) Theatrum cometicum, printed by Pieter van der Meersche. National Library of Poland (SD XVII.4.16628), 31.0 MP scan.",
+			"categories": [
+				"1681 books",
+				"Stanisław Lubieniecki",
+				"Comets",
+				"National Library of Poland"
+			],
+			"date_override": "1681"
+		},
+		{
+			"seq": 2,
+			"stem": "Krzysztof Dobinski - Theatrum zalobnego aktu Anny Warszyckiej title page Krakow 1683 (Polona SD XVII.3.15804)",
+			"description_en": "1683 Kraków Baroque title page of Krzysztof Dobiński's funeral panegyric Theatrum żałobnego aktu Anny Warszyckiej, printed at the Academic Press (Drukarnia Akademicka). National Library of Poland (SD XVII.3.15804), 6.9 MP scan.",
+			"categories": [
+				"1683 books",
+				"Polish-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1683",
+			"author_override": "Krzysztof Dobiński (17th century), printed at Drukarnia Akademicka, Kraków, 1683"
+		},
+		{
+			"seq": 11,
+			"stem": "Felix Bonfils - Vallee des tombeaux de Josaphat Jerusalem albumen print ca 1875 59 MP (Polona F.22686 IV A)",
+			"description_en": "Ca. 1875 large-format albumen photograph of the Valley of Jehoshaphat (Kidron Valley) and its ancient rock-cut tombs in Jerusalem (Vallée des tombeaux de Josaphat), photographed by French pioneer Félix Bonfils (1831–1885). National Library of Poland (F.22686/IV A), 59.0 MP scan.",
+			"categories": [
+				"Félix Bonfils",
+				"Wadi al-Nar",
+				"1875 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 13,
+			"stem": "Edward Trzemeski - Podhorce Pidhirtsi Castle Mirror Room albumen print ca 1880 74 MP (Polona F.12941 IV A)",
+			"description_en": "Ca. 1880 large-format interior albumen photograph of the historic Mirror Room (Pokój Zwierciadlany) at Pidhirtsi Castle (Podhorce), photographed by Lviv studio master Edward Trzemeski (1843–1905). National Library of Poland (F.12941/IV A), 74.3 MP scan.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"Pidhirtsi Castle",
+				"1880 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 14,
+			"stem": "Ignacy Krieger - 16th-century choir stalls in Wawel Cathedral albumen print Krakow ca 1880 49 MP (Polona F.17829 AFF.III-42)",
+			"description_en": "Ca. 1880 architectural albumen photograph of a late 16th-century carved choir stall section in Wawel Cathedral, Kraków (Fragment stalli z końca XVI wieku w katedrze krakowskiej), photographed by Ignacy Krieger (1820–1889). National Library of Poland (F.17829/AFF.III-42), 48.8 MP scan.",
+			"categories": [
+				"Photographs by Ignacy Krieger",
+				"Wawel Cathedral",
+				"Choir stalls in Poland",
+				"1880 photographs",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 16,
+			"stem": "Edward Trzemeski - Portrait of playwright Stanislaw Dobrzanski Lviv ca 1875 (Polona F.3380)",
+			"description_en": "Ca. 1875 Lviv carte-de-visite albumen studio portrait of Polish dramatist, actor, and theatre director Stanisław Dobrzański (1847–1880), photographed by Edward Trzemeski (1843–1905). National Library of Poland (F.3380), 3.6 MP scan.",
+			"categories": [
+				"Photographs by Edward Trzemeski",
+				"Stanisław Dobrzański",
+				"1875 photographs"
+			],
+			"date_override": "ca. 1875"
+		},
+		{
+			"seq": 17,
+			"stem": "Maurycy Dietrich after Stanislaw Moniuszko - Le carillon Straszny dwor Op. 52 cover Warsaw 1870 (Polona Mus.III.111.168 Cim.)",
+			"description_en": "1870 Warsaw green-and-gold ornamental sheet music cover for Maurycy Dietrich's (1816–1887) piano transcription Le carillon, Op. 52, after Stanisław Moniuszko's opera The Haunted Manor (Straszny dwór), published by Gebethner & Wolff. National Library of Poland (Mus.III.111.168 Cim.), 30.8 MP scan.",
+			"categories": [
+				"Straszny dwór",
+				"French-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "1870"
+		},
+		{
+			"seq": 18,
+			"stem": "Alojzy Lipinski - Polka francaise illustrated cover Lviv ca 1860 (Polona Mus.III.143.970)",
+			"description_en": "Ca. 1860 Lviv illustrated lithographed sheet music cover for Alojzy Lipiński's (1841–1887) Polka française, printed by the Stauropigian Institute lithography press. National Library of Poland (Mus.III.143.970), 11.4 MP scan.",
+			"categories": [
+				"French-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 19,
+			"stem": "Adolf Rzepko after Stanislaw Moniuszko - Reminiscences de Straszny dwor cover Warsaw ca 1870 (Polona BJ Muz. 8940 III)",
+			"description_en": "Ca. 1870 Warsaw lithographed sheet music cover for Adolf Rzepko's (1825–1892) four-hand piano transcription Réminiscences de l'opéra Le Château mystérieux (Straszny dwór) after Stanisław Moniuszko, published by Gebethner & Wolff. Jagiellonian Library (BJ Muz. 8940 III), 13.5 MP scan.",
+			"categories": [
+				"Adolf Rzepko",
+				"Straszny dwór",
+				"French-language sheet music",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 20,
+			"stem": "Frederic Chopin arr. Karol Lipinski - Tarantelle Op. 43 violin-piano score Hamburg Leipzig ca 1843 (Polona Mus.III.151.420)",
+			"description_en": "Ca. 1843 Hamburg and Leipzig engraved music page of Frédéric Chopin's (1810–1849) Tarantelle, Op. 43, arranged for violin and piano by Karol Lipiński (1790–1861) and published by Schuberth & Co. National Library of Poland (Mus.III.151.420), 10.9 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"Sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1843"
+		},
+		{
+			"seq": 21,
+			"stem": "Sigismond Thalberg - Romance et etude Op. 38 filigree cover Vienna Mechetti 1840 (Polona Mus.III.106.724)",
+			"description_en": "1840 Vienna red ornamental filigree sheet music cover for Sigismond Thalberg's (1812–1871) Romance et étude, Op. 38, published by Pietro Mechetti. National Library of Poland (Mus.III.106.724), 30.3 MP scan.",
+			"categories": [
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1840"
+		},
+		{
+			"seq": 23,
+			"stem": "Sigismond Thalberg - Grande fantaisie sur Don Juan Op. 42 cover Mainz Schott 1841 (Polona Mus.III.153.831)",
+			"description_en": "1841 Mainz first-edition sheet music cover for Sigismond Thalberg's (1812–1871) Grande fantaisie pour le piano sur la sérénade et le menuet de Don Juan, Op. 42 (after Mozart), published by B. Schott's Söhne. National Library of Poland (Mus.III.153.831), 19.9 MP scan.",
+			"categories": [
+				"Don Giovanni",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1841"
+		},
+		{
+			"seq": 24,
+			"stem": "Jozef Stefani - Wspomnienia karnawalu Warsaw Plachecki ca 1841 (Polona BJ Muz. 19967 III)",
+			"description_en": "Ca. 1841 Warsaw lithographed sheet music cover for Józef Stefani's (1800–1876) carnival dance album Wspomnienia karnawału, published by Antoni Płachecki. Jagiellonian Library (BJ Muz. 19967 III), 14.1 MP scan.",
+			"categories": [
+				"Józef Stefani",
+				"Polish-language sheet music",
+				"1840s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1841"
+		}
+	]
+}
