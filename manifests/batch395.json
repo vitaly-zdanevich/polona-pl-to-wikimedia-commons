@@ -1,0 +1,345 @@
+{
+	"batch": 395,
+	"summary": "Polona Batch 395 (1483 Pavia Giovanni d Andrea illuminated Quaestiones mercuriales incunabulum, 1651 Gdansk Aron Aleksander Olizarowski De Politica Hominum Societate Baroque architectural frontispiece, 1679 Helmstedt Hermann Conring/Lautitz & 1651 Greifswald Julichius political dissertations, 188 MP 1828 Warsaw Jozef Kosminski & Jozef Slawinski Karta Krolestwa Polskiego, 110 MP 1874 Gniezno Antoni Jerzykowski color Mapa dawnej Rzeczypospolitej Polskiej & 31 MP 1799 Montrose Alexander Aitchison Poland-Lithuania-Prussia map, 80 MP Johann Elias Ridinger hand-colored European Hare Lepus campestris, 1839 Honore Daumier lithograph & six 1776-1793 Daniel Chodowiecki etchings incl. 42 MP Prussian history & 30 MP Charles VI of France, five 1863-1885 Jan Mieczkowski Warsaw portraits incl. actress Aleksandra Lude & Father Bogacki, plus 1839-1880 Offenbach Pariser Leben & Malzenstwo przy latarniach, Jozef Nowakowski Op. 13 dedicated to Izabela Barcinska nee Chopin, Thalberg Barcarolle Op. 60, Hummel Op. 49, J. B. Cramer Op. 98, Meyerbeer Die Afrikanerin & Bizet Chanson d avril)",
+	"creator_death_years": {
+		"Lautitz, Friedrich Jacob (1657-1719)": 1719,
+		"Giovanni d'Andrea (ok. 1270-1348) Autor": 1348,
+		"Julichius, Ephraim Autor": 1700,
+		"Olizarowski, Aron Aleksander (1610-1659)": 1659,
+		"Jerzykowski, Antoni (1821-1889). Autor": 1889,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Ridinger, Johann Elias (1698-1767)": 1767,
+		"Daumier, Honoré (1806-1879)": 1879,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Offenbach, Jacques (1819-1880). Kompozytor": 1880,
+		"Thalberg, Sigismond (1812-1871) Kompozytor": 1871,
+		"Nowakowski, Józef (1800-1865)": 1865,
+		"Hummel, Johann Nepomuk (1778-1837)": 1837,
+		"Cramer, Johann Baptist (1771-1858)": 1858,
+		"Meyerbeer, Giacomo (1791-1864). Kompozytor": 1864,
+		"Bizet, Georges (1838-1875). Kompozytor": 1875
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Friedrich Jacob Lautitz and Hermann Conring - Dissertatio politica title page Helmstedt 1679 (Polona SD XVII.3.5679 adl.)",
+			"description_en": "1679 Helmstedt Baroque academic dissertation title page for Friedrich Jacob Lautitz's (1657–1719) Dissertatio politica de necessariis civitatis partibus presided over by celebrated German polymath Hermann Conring (1606–1681), printed by Heinrich David Müller. National Library of Poland (SD XVII.3.5679 adl.), 9.1 MP scan.",
+			"categories": [
+				"1679 books",
+				"Latin-language books",
+				"Hermann Conring",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1679"
+		},
+		{
+			"seq": 2,
+			"stem": "Giovanni d Andrea - Quaestiones mercuriales super regulis iuris illuminated incunabulum Pavia 1483 (Polona SD Inc.F.1559)",
+			"description_en": "17 May 1483 Pavia Gothic incunabulum opening leaf of Bolognese canonist Giovanni d'Andrea's (ca. 1270–1348) Quaestiones mercuriales super regulis iuris, printed by Nicolaus Girardengus with hand-painted blue-and-red penwork initial. National Library of Poland (SD Inc.F.1559), 27.8 MP scan.",
+			"categories": [
+				"1483 books",
+				"Latin-language books",
+				"Giovanni d'Andrea",
+				"National Library of Poland"
+			],
+			"date_override": "1483-05-17"
+		},
+		{
+			"seq": 3,
+			"stem": "Ephraim Julichius and Georg Preuss - Dissertatio politica de bello et pace title page Greifswald 1651 (Polona SD XVII.3.12704 adl.)",
+			"description_en": "1651 Greifswald Baroque political dissertation title page of Ephraim Julichius's Dissertatio politica de bello & pace presided over by Georg Preuss, printed by university printer Jakob Jäger. National Library of Poland (SD XVII.3.12704 adl.), 9.8 MP scan.",
+			"categories": [
+				"1651 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 5,
+			"stem": "Aron Aleksander Olizarowski - De Politica Hominum Societate Baroque engraved frontispiece Gdansk Forster 1651 (Polona BJ St. Dr. 391212 II)",
+			"description_en": "1651 Gdańsk Baroque architectural engraved frontispiece of Vilnius Academy jurist and political theorist Aron Aleksander Olizarowski's (1610–1659) landmark treatise De Politica Hominum Societate Libri Tres, published by Georg Förster. Jagiellonian Library (BJ St. Dr. 391212 II), 21.1 MP scan.",
+			"categories": [
+				"1651 books",
+				"Latin-language books",
+				"Frontispieces",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1651"
+		},
+		{
+			"seq": 7,
+			"stem": "Antoni Jerzykowski - Mapa dawnej Rzeczypospolitej Polskiej color edition Gniezno Lange 1874 110 MP (Polona ZZK 6 967)",
+			"description_en": "Monumental 1874 Gniezno vibrantly hand-colored historical map of the pre-partition Polish-Lithuanian Commonwealth showing the Crown and Grand Duchy of Lithuania with all voivodeships (Mapa dawnej Rzeczypospolitej Polskiej), compiled by Antoni Jerzykowski (1821–1889) and published by Jan Bernard Lange (1817–1881). National Library of Poland (ZZK 6 967), 109.5 MP full-resolution scan.",
+			"categories": [
+				"1874 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"Polish-language maps"
+			],
+			"date_override": "1874"
+		},
+		{
+			"seq": 8,
+			"stem": "Alexander Aitchison - A New Map of Poland Lithuania and Prussia Montrose 1799 31 MP (Polona ZZK 54 305 A)",
+			"description_en": "1799 Montrose (Scotland) engraved map of post-partition Poland, Lithuania, and Prussia (A New Map of Poland, Lithuania & Prussia from the best authorities), engraved by Alexander Aitchison and printed by David Buchanan and James Morison. National Library of Poland (ZZK 54 305 A), 30.8 MP scan.",
+			"categories": [
+				"1799 maps",
+				"Old maps of Poland",
+				"Old maps of Lithuania",
+				"Old maps of Prussia",
+				"English-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1799",
+			"author_override": "Engraved by Alexander Aitchison, printed by David Buchanan & James Morison (Montrose, 1799)"
+		},
+		{
+			"seq": 11,
+			"stem": "Jozef Kosminski and Jozef Slawinski - Karta Krolestwa Polskiego monumental Warsaw map 1828 188 MP (Polona ZZK 497)",
+			"description_en": "Monumental 1828 Warsaw lithographed postal and ecclesiastical map of Congress Poland (Karta Królestwa Polskiego obejmująca wszystkie miasta i wsie, a mianowicie kościelne, wszystkie trakty pocztowe), compiled by Józef Kośmiński and lithographed by Józef Sławiński at the Map Lithography Press on Marszałkowska Street. National Library of Poland (ZZK 497), 188.2 MP full-resolution scan.",
+			"categories": [
+				"1828 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1828",
+			"author_override": "Compiled by Józef Kośmiński, lithographed by Józef Sławiński (Warsaw, 1828)"
+		},
+		{
+			"seq": 12,
+			"stem": "Daniel Chodowiecki - Illustration to Gellert Fables Die kranke Frau etching 1776 (Polona G.1432 Sz.)",
+			"description_en": "1776 book illustration etching for Christian Fürchtegott Gellert's Fables and Tales (Die kranke Frau), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1432/Sz.), 11.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1770s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1776"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Preussisch-Brandenburgische Staatsgeschichte Plate 4 etching 1789 42 MP (Polona G.1027 Sz.)",
+			"description_en": "1789 historical etching (Plate 4) illustrating Prussian-Brandenburg state history (Preussisch-Brandenburgische Staatsgeschichte), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1027/Sz.), 41.8 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1789"
+		},
+		{
+			"seq": 16,
+			"stem": "Johann Elias Ridinger - Lepus campestris European Hare hand-colored engraving pre-1767 80 MP (Polona G.9233 II)",
+			"description_en": "Pre-1767 Augsburg hand-colored natural-history copperplate engraving of a European brown hare in a rocky meadow (Lepus campestris = Gemeiner Feld-Hase), by German wildlife artist Johann Elias Ridinger (1698–1767). National Library of Poland (G.9233/II), 80.1 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"National Library of Poland"
+			],
+			"date_override": "pre-1767"
+		},
+		{
+			"seq": 17,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg Plate 5 etching 1783 (Polona G.1333 Sz.)",
+			"description_en": "1783 book illustration etching (Plate 5) for Johann Gottwerth Müller's comic novel Siegfried von Lindenberg, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1333/Sz.), 10.7 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 18,
+			"stem": "Daniel Chodowiecki - Illustration to Camille oder Briefe zweier Madchen etching 1787 (Polona G.1205 Sz.)",
+			"description_en": "1787 book illustration etching for Camille, oder Briefe zweier Mädchen aus unserm Zeitalter, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1205/Sz.), 10.2 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1787"
+		},
+		{
+			"seq": 19,
+			"stem": "Daniel Chodowiecki - Siegfried von Lindenberg Plate 10 etching 1783 (Polona G.1338 Sz.)",
+			"description_en": "1783 book illustration etching (Plate 10) for Johann Gottwerth Müller's novel Siegfried von Lindenberg, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1338/Sz.), 8.9 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1783"
+		},
+		{
+			"seq": 20,
+			"stem": "Daniel Chodowiecki - Charles VI of France in the Forest of Le Mans etching 1793 30 MP (Polona G.942 Sz.)",
+			"description_en": "1793 historical etching depicting King Charles VI of France seized by madness in the Forest of Le Mans (Karl VI König von Frankreich im Walde bey Mans, Plate 12), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.942/Sz.), 30.0 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 21,
+			"stem": "Honore Daumier - Mon cher je vous felicite votre tableau est d un effet delirant lithograph Paris 1839 (Polona G.68855 I)",
+			"description_en": "1839 Paris satirical lithograph mocking Salon art critics (Mon cher, je vous félicite, votre tableau est d'un effet délirant!!!), drawn by Honoré Daumier (1808–1879) and published by Gabriel Aubert. National Library of Poland (G.68855/I), 10.0 MP scan.",
+			"categories": [
+				"Lithographs by Honoré Daumier",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 24,
+			"stem": "Jan Mieczkowski - Portrait of Pelagia Bienkowska Warsaw pre-1870 (Polona F.9814 G)",
+			"description_en": "Pre-1870 Warsaw cabinet-card albumen studio portrait of Pelagia Bieńkowska née Słomińska (d. 1870), photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.9814/G), 6.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1870 photographs"
+			],
+			"date_override": "pre-1870"
+		},
+		{
+			"seq": 25,
+			"stem": "Jan Mieczkowski - Portrait of January Uprising chaplain Father Bogacki Warsaw ca 1880 (Polona F.27427)",
+			"description_en": "Ca. 1880 Warsaw carte-de-visite albumen studio portrait of Polish Catholic priest and 1863 January Uprising chaplain Father Bogacki, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.27427), 6.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1880 photographs"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 26,
+			"stem": "Jan Mieczkowski - Portrait of actress Aleksandra Lude Warsaw ca 1885 (Polona F.638)",
+			"description_en": "Ca. 1885 Warsaw cabinet-card albumen studio profile portrait of Polish stage actress Aleksandra Lüde (1858–1920), photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.638), 6.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1885 photographs"
+			],
+			"date_override": "ca. 1885"
+		},
+		{
+			"seq": 27,
+			"stem": "Jan Mieczkowski - Portrait of a gentleman from the Fitzke family circle Warsaw ca 1865 (Polona F.119048 AFF.III-148)",
+			"description_en": "Ca. 1865 Warsaw carte-de-visite albumen studio portrait of a seated gentleman from the Fitzke/Heise/Guthke family circle, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.119048/AFF.III-148), 4.2 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1865 photographs"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Jan Mieczkowski - Portrait of a woman from the Wilkonski circle Warsaw ca 1863 (Polona F.48102 AFF.III-74)",
+			"description_en": "Ca. 1863 Warsaw full-length carte-de-visite albumen studio portrait of a woman from the Wilkoński family circle, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.48102/AFF.III-74), 3.7 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1863 photographs"
+			],
+			"date_override": "ca. 1863"
+		},
+		{
+			"seq": 30,
+			"stem": "Jacques Offenbach - Pariser Leben La Vie parisienne German vocal score cover Berlin Bote und Bock 1867 (Polona Mus.II.21.743)",
+			"description_en": "1867 Berlin first German vocal-score title page of Jacques Offenbach's (1819–1880) operetta Pariser Leben (La Vie parisienne), translated by Carl Treumann (1823–1877) after Meilhac and Halévy, arranged by Friedrich Ferdinand Brissler (1818–1893), and published by E. Bote & G. Bock. National Library of Poland (Mus.II.21.743), 15.4 MP scan.",
+			"categories": [
+				"Jacques Offenbach",
+				"German-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "1867"
+		},
+		{
+			"seq": 31,
+			"stem": "Sigismond Thalberg - Barcarolle Op. 60 cover Leipzig Breitkopf und Hartel 1845-1846 (Polona Mus.III.96.485)",
+			"description_en": "1845–1846 Leipzig first-edition sheet music cover for Sigismond Thalberg's (1812–1871) Barcarolle for piano, Op. 60, published by Breitkopf & Härtel. National Library of Poland (Mus.III.96.485), 24.9 MP scan.",
+			"categories": [
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1845–1846"
+		},
+		{
+			"seq": 32,
+			"stem": "Jozef Nowakowski - Air polonois varie Op. 13 dedicated to Izabela Barcinska nee Chopin Leipzig 1839 (Polona BJ Muz. 1316 III)",
+			"description_en": "1839 Leipzig first-edition sheet music title page for Polish composer Józef Nowakowski's (1800–1865) Air polonois varié for piano, Op. 13, dedicated to Frédéric Chopin's sister Izabela Barcińska née Chopin and published by Breitkopf & Härtel. Jagiellonian Library (BJ Muz. 1316 III), 13.6 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"French-language sheet music",
+				"1830s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Nepomuk Hummel - Caprice Op. 49 cover Berlin Bote und Bock ca 1870 (Polona Mus.III.72.446)",
+			"description_en": "Ca. 1870 Berlin lithographed sheet music cover for Johann Nepomuk Hummel's (1778–1837) Caprice in F major for piano, Op. 49, published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.72.446), 11.2 MP scan.",
+			"categories": [
+				"Johann Nepomuk Hummel",
+				"French-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Baptist Cramer - Der beste Rathgeber am Clavier Op. 98 Part 1 Methode cover Berlin Schlesinger 1845 (Polona Mus.III.78.707 1 Cim.)",
+			"description_en": "1845 Berlin bilingual German-French title page for Johann Baptist Cramer's (1771–1858) complete piano method Der beste Rathgeber am Clavier / Nouvelle Méthode complète de piano, Op. 98, Part 1, published by A. M. Schlesinger. National Library of Poland (Mus.III.78.707/1 Cim.), 24.1 MP scan.",
+			"categories": [
+				"Johann Baptist Cramer",
+				"German-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "1845"
+		},
+		{
+			"seq": 35,
+			"stem": "Jacques Offenbach - Malzenstwo przy latarniach Le mariage aux lanternes score Warsaw Sennewald 1859 (Polona Mus.III.127.114 Cim.)",
+			"description_en": "1859 Warsaw Polish-edition vocal-piano opening page of Jacques Offenbach's (1819–1880) operetta Małżeństwo przy latarniach (Le mariage aux lanternes), No. 1, published by Gustaw Sennewald. National Library of Poland (Mus.III.127.114 Cim.), 25.2 MP scan.",
+			"categories": [
+				"Jacques Offenbach",
+				"Polish-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 36,
+			"stem": "Giacomo Meyerbeer - Die Afrikanerin Act 5 Cavatine vocal score Berlin Bote und Bock ca 1880 (Polona Mus.III.91.577)",
+			"description_en": "Ca. 1880 Berlin vocal-piano score opening of Act 5 Cavatine No. 27bis from Giacomo Meyerbeer's (1791–1864) grand opera L'Africaine (Die Afrikanerin, libretto by Eugène Scribe), published by Ed. Bote & G. Bock. National Library of Poland (Mus.III.91.577), 13.2 MP scan.",
+			"categories": [
+				"L'Africaine",
+				"German-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1880"
+		},
+		{
+			"seq": 37,
+			"stem": "Georges Bizet - Chanson d avril illustrated cover Paris Choudens ca 1870 (Polona Mus.III.91.562)",
+			"description_en": "Ca. 1870 Paris botanical lithographed sheet music cover for Georges Bizet's (1838–1875) song Chanson d'avril set to lyrics by Louis Hyacinthe Bouilhet (1821–1869), published by Choudens. National Library of Poland (Mus.III.91.562), 21.4 MP scan.",
+			"categories": [
+				"Sheet music of Georges Bizet",
+				"French-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		}
+	]
+}
