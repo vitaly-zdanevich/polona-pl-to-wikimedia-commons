@@ -1,0 +1,242 @@
+{
+	"batch": 401,
+	"summary": "Polona Batch 401 (1553 Krakow Jakub Przyluski Leges seu Statuta ac privilegia Regni Poloniae landmark Renaissance statute book, 1518 Basel Adam Petri woodcut-bordered Guillelmus Parisiensis Postilla, 149 MP ca 1828 Warsaw Jozef Slawinski outline historical map of Poland & 59 MP 1819 Vienna Carl Stein Plan der Schlacht von Waterloo 1815, eight 1860-1869 Karol Beyer Warsaw portraits incl. opera soprano Bronislawa Dowiakowska, banker Mathias Rosen, actress Wanda Lesiewska & actor Maurycy Bodurkiewicz, plus 1830-1870 Ignacy Feliks Dobrzynski Les Burgraves Op. 70 after Victor Hugo & Monbar Duettino and six Jozef Nowakowski Warsaw scores incl. illustrated Ulan lancer cover)",
+	"creator_death_years": {
+		"Guillermus Parisiensis (1437-1485)": 1485,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Dobrzyński, Ignacy Feliks (1807-1867)": 1867,
+		"Nowakowski, Józef (1800-1865)": 1865
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Guillelmus Parisiensis - Postilla super Epistolas et Evangelia woodcut border title page Basel Adam Petri 1518 (Polona 2373 A II Cim)",
+			"description_en": "1518 Basel Renaissance title page framed by an ornate woodcut border for Guillelmus Parisiensis's (1437–1485) Postilla super Epistolas et Evangelia, printed by Adam Petri of Langendorff (1454–1527). Czartoryski Library / National Museum in Kraków (2373 A II Cim), 19.8 MP scan.",
+			"categories": [
+				"1518 books",
+				"Latin-language books",
+				"Title pages",
+				"Czartoryski Museum"
+			],
+			"date_override": "1518"
+		},
+		{
+			"seq": 2,
+			"stem": "Jakub Przyluski - Leges seu Statuta ac privilegia Regni Poloniae title page Krakow 1553 (Polona SD XVI.F.96)",
+			"description_en": "1553 Kraków landmark Renaissance red-and-black printed title page of Polish jurist Jakub Przyłuski's (ca. 1512–1554) codification of Polish constitutional law Leges seu Statuta ac privilegia Regni Poloniae omnia (with contributions by Stanisław Orzechowski and Andrzej Trzecieski). National Library of Poland (SD XVI.F.96), 17.2 MP scan.",
+			"categories": [
+				"1553 books",
+				"Latin-language books",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1553",
+			"author_override": "Compiled by Jakub Przyłuski (ca. 1512–1554), with Stanisław Orzechowski and Andrzej Trzecieski (Kraków, 1553)"
+		},
+		{
+			"seq": 3,
+			"stem": "Carl Stein - Plan der Schlacht von Waterloo 18 June 1815 Vienna 1819 59 MP (Polona ZZK 1 821)",
+			"description_en": "1819 Vienna engraved military battle plan of the 18 June 1815 Battle of Waterloo (Plan der Schlacht von Waterloo den 18ten Juny 1815), engraved by Carl Stein. National Library of Poland (ZZK 1 821), 58.5 MP full-resolution scan.",
+			"categories": [
+				"1819 maps",
+				"Battle of Waterloo",
+				"German-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1819",
+			"author_override": "Engraved by Carl Stein (Vienna, 1819)"
+		},
+		{
+			"seq": 8,
+			"stem": "Jozef Slawinski - Polska za panowania historical outline map of Poland Warsaw ca 1828 149 MP (Polona ZZK 2 983)",
+			"description_en": "Monumental ca. 1828 Warsaw lithographed historical outline base map of the Polish-Lithuanian lands (Polska za panowania w roku...), engraved by Józef Sławiński. National Library of Poland (ZZK 2 983), 148.5 MP full-resolution scan.",
+			"categories": [
+				"1828 maps",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "ca. 1828",
+			"author_override": "Engraved by Józef Sławiński (Warsaw, ca. 1828)"
+		},
+		{
+			"seq": 13,
+			"stem": "Karol Beyer - Vignette portrait of a bearded gentleman Warsaw ca 1869 (Polona F.119315 W)",
+			"description_en": "Ca. 1869 Warsaw vignette carte-de-visite albumen studio portrait of an unidentified bearded gentleman, photographed by Karol Beyer (1818–1877). National Library of Poland (F.119315/W), 3.7 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1869 photographs"
+			],
+			"date_override": "ca. 1869"
+		},
+		{
+			"seq": 14,
+			"stem": "Karol Beyer - Studio portrait of actor Maurycy Bodurkiewicz Warsaw ca 1860 (Polona F.2310)",
+			"description_en": "Ca. 1860 Warsaw full-length albumen studio portrait of Polish stage actor Maurycy Bodurkiewicz in formal attire, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2310), 6.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860 photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 15,
+			"stem": "Karol Beyer - Portrait of Rudolf Jachowicz Warsaw ca 1865 (Polona F.2668)",
+			"description_en": "Ca. 1865 Warsaw vignette albumen studio portrait of Rudolf Jachowicz, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2668), 6.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1865 photographs"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 16,
+			"stem": "Karol Beyer - Portrait of ballet dancer Wanda Lesiewska Warsaw ca 1860 (Polona F.2374 W)",
+			"description_en": "Ca. 1860 Warsaw full-length carte-de-visite albumen studio portrait of Warsaw ballet dancer Wanda Lesiewska (Zuberbier), photographed by Karol Beyer (1818–1877). National Library of Poland (F.2374/W), 4.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860 photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 17,
+			"stem": "Karol Beyer - Vignette portrait of an unidentified young woman Warsaw 1860-1867 (Polona F.2770)",
+			"description_en": "1860–1867 Warsaw carte-de-visite albumen studio portrait of an unidentified young woman, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2770), 3.9 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw in the 1860s"
+			],
+			"date_override": "1860–1867"
+		},
+		{
+			"seq": 18,
+			"stem": "Karol Beyer - Theatrical portrait of opera soprano Bronislawa Dowiakowska Warsaw ca 1860 (Polona F.2318 W)",
+			"description_en": "Ca. 1860 Warsaw full-length theatrical albumen studio portrait of celebrated Warsaw Opera soprano Bronisława Dowiakowska (1840–1910) in stage costume, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2318/W), 4.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Bronisława Dowiakowska",
+				"1860 photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 19,
+			"stem": "Karol Beyer - Seated studio portrait of an unidentified gentleman Warsaw 1860-1865 (Polona F.2666 W)",
+			"description_en": "1860–1865 Warsaw carte-de-visite albumen studio portrait of a seated mustachioed gentleman, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2666/W), 3.8 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw in the 1860s"
+			],
+			"date_override": "1860–1865"
+		},
+		{
+			"seq": 20,
+			"stem": "Karol Beyer - Full-length portrait of banker Mathias Rosen Warsaw 1861 (Polona F.2523)",
+			"description_en": "1861 Warsaw full-length carte-de-visite albumen studio portrait of prominent Warsaw Jewish banker, community leader, and philanthropist Mathias Rosen (1804–1865), photographed by Karol Beyer (1818–1877). National Library of Poland (F.2523), 1.1 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Mathias Rosen",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 21,
+			"stem": "Ignacy Feliks Dobrzynski - Les Burgraves Op. 70 overture after Victor Hugo cover Warsaw 1861 (Polona Mus.III.94.813)",
+			"description_en": "1861 Warsaw Baroque-cartouche lithographed sheet music cover for Ignacy Feliks Dobrzyński's (1807–1867) overture Les Burgraves, Op. 70 (after Victor Hugo's drama translated by Kazimierz Kaszewski), published by A. Dzwonkowski & Co. National Library of Poland (Mus.III.94.813), 11.5 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"French-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 22,
+			"stem": "Ignacy Feliks Dobrzynski - Monbar czyli Flibustierowie No. 5 Duettino score Warsaw Gebethner i Wolff ca 1860 (Polona Mus.III.154.017)",
+			"description_en": "Ca. 1860 Warsaw vocal-piano opening page of No. 5 Duettino, scena, recitativo e cavatina from Ignacy Feliks Dobrzyński's (1807–1867) opera Monbar czyli Flibustierowie, published by Gebethner & Wolff. National Library of Poland (Mus.III.154.017), 27.7 MP scan.",
+			"categories": [
+				"Ignacy Feliks Dobrzyński",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 23,
+			"stem": "Jozef Nowakowski and Teofil Nowosielski - Tesknota gorala vocal score Warsaw Gebethner ca 1870 (Polona Mus.III.72.501)",
+			"description_en": "Ca. 1870 Warsaw vocal-piano opening page of Józef Nowakowski's (1800–1865) song Tęsknota górala with lyrics by Teofil Stanisław Nowosielski (1812–1888), published by G. Gebethner i Spółka. National Library of Poland (Mus.III.72.501), 11.3 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"Polish-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 24,
+			"stem": "Jozef Nowakowski - Deux nouvelles mazoures dedicated to Ignacy Turkull Warsaw Spiess ca 1840 (Polona Mus.II.19.205 Cim.)",
+			"description_en": "Ca. 1840 Warsaw lithographed sheet music title page for Józef Nowakowski's (1800–1865) Deux nouvelles mazoures for piano dedicated to Minister Ignacy Turkułł, published by F. Spiess & Co. National Library of Poland (Mus.II.19.205 Cim.), 11.7 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"French-language sheet music",
+				"1840s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 25,
+			"stem": "Jozef Nowakowski - Sophie valse Op. 47 cover Warsaw Gebethner 1857-1859 (Polona Mus.III.69.240 Cim.)",
+			"description_en": "1857–1859 Warsaw lithographed sheet music cover for Józef Nowakowski's (1800–1865) Sophie valse for piano, Op. 47, dedicated to Sophie Malhomme and published by G. Gebethner & Co. National Library of Poland (Mus.III.69.240 Cim.), 12.6 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"French-language sheet music",
+				"1850s music",
+				"National Library of Poland"
+			],
+			"date_override": "1857–1859"
+		},
+		{
+			"seq": 26,
+			"stem": "Jozef Nowakowski - Polonaise dedicated to Helena Tarczewska Warsaw Klukowski 1838 (Polona Mus.II.17.309 Cim.)",
+			"description_en": "1838 Warsaw engraved title page with lyre vignette for Józef Nowakowski's (1800–1865) Polonaise performed at the Grand Theatre and dedicated to Helena Tarczewska, published by Ignacy Klukowski. National Library of Poland (Mus.II.17.309 Cim.), 10.2 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"French-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1838"
+		},
+		{
+			"seq": 27,
+			"stem": "Jozef Nowakowski - Taniec polski royal ball polonaise Warsaw Klukowski 1830 (Polona Mus.II.17.306 Cim.)",
+			"description_en": "1830 Warsaw calligraphic engraved title page for Józef Nowakowski's (1800–1865) Taniec polski composed for the 27 May royal ball hosted by Count Walenty Sobolewski, published by J. Klukowski. National Library of Poland (Mus.II.17.306 Cim.), 12.2 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"Polish-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1830"
+		},
+		{
+			"seq": 28,
+			"stem": "Jozef Nowakowski - Ulan illustrated lancer song cover Warsaw Kaufmann and Hosick 1860-1866 (Polona Mus.III.114.985)",
+			"description_en": "1860–1866 Warsaw dramatic lithographed sheet music cover depicting a mounted Polish uhlan lancer bidding farewell to a maiden, for Józef Nowakowski's (1800–1865) song Ułan, published by J. Kaufmann and F. Hösick. National Library of Poland (Mus.III.114.985), 22.3 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "1860–1866"
+		}
+	]
+}
