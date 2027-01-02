@@ -1,0 +1,375 @@
+{
+	"batch": 400,
+	"summary": "Polona Batch 400 — 400TH BATCH MILESTONE (1661 Helmstedt Hermann Conring & Friedrich Lenten Exercitatio politica de oligarchiis & 1666 Braniewo Wojciech Tylkowski & Klein brothers Aristotelis Philosophia, 162 MP 1884 color Plan of Kazan, 101 MP 1869 medieval Kazimierz Krakow historical plan, three 46-101 MP Adam Naruszewicz historical maps of ancient Poland & 57 MP 1880 Godfryd Ossowski archaeological map of the Wierzyca River, 56 MP 1738 Johann Elias Ridinger Angry Aurochs Auer Ochse im Zorn, 1790 Chodowiecki Captain James Cook received by King George III + three Chodowiecki etchings & three 1839 Honore Daumier lithographs, 73 MP 1859 Karol Beyer Krakow Antiquities Exhibition plate 28 & five Beyer/Mieczkowski portraits incl. Count Jozef Badeni, plus 1824-1885 Chopin Op. 28 arr. Rudolf Bibl, four Johann Baptist Cramer editions incl. two portrait covers & three Jozef Nowakowski scores)",
+	"creator_death_years": {
+		"Lenten, Friedrich Autor": 1700,
+		"Klein, Albert. Respondent": 1700,
+		"Ossowski, Godfryd (1835-1897). Autor": 1897,
+		"Chodowiecki, Daniel (1726-1801). Rytownik": 1801,
+		"Ridinger, Johann Elias (1698-1767) Rytownik": 1767,
+		"Daumier, Honoré (1806-1879)": 1879,
+		"Mieczkowski, Jan (1830-1889)": 1889,
+		"Beyer, Karol (1818-1877)": 1877,
+		"Chopin, Fryderyk (1810-1849)": 1849,
+		"Cramer, Johann Baptist (1771-1858). Kompozytor": 1858,
+		"Cramer, Johann Baptist (1771-1858) Kompozytor": 1858,
+		"Nowakowski, Józef (1800-1865)": 1865
+	},
+	"items": [
+		{
+			"seq": 1,
+			"stem": "Friedrich Lenten and Hermann Conring - Exercitatio politica de morbis oligarchiarum title page Helmstedt 1661 (Polona SD XVII.3.5678 adl.)",
+			"description_en": "1661 Helmstedt Baroque academic political dissertation title page for Friedrich Lenten's Exercitatio politica de morbis ac mutationibus oligarchiarum presided over by German polymath Hermann Conring (1606–1681), printed by Henning Müller. National Library of Poland (SD XVII.3.5678 adl.), 9.1 MP scan.",
+			"categories": [
+				"1661 books",
+				"Latin-language books",
+				"Hermann Conring",
+				"Title pages",
+				"National Library of Poland"
+			],
+			"date_override": "1661"
+		},
+		{
+			"seq": 2,
+			"stem": "Wojciech Tylkowski and Albert and Reinhold Klein - Conclusiones ex universa Aristotelis Philosophia Braniewo 1666 (Polona BJ St. Dr. 53238 I)",
+			"description_en": "1666 Braniewo (Braunsberg) Baroque title page of the Jesuit College philosophical disputation Conclusiones ex universa Aristotelis Philosophia defended by Reinhold and Albert Klein under promoter Wojciech Tylkowski SJ (1625–1695), printed by Henryk Schultz. Jagiellonian Library (BJ St. Dr. 53238 I), 11.2 MP scan.",
+			"categories": [
+				"1666 books",
+				"Latin-language books",
+				"Wojciech Tylkowski",
+				"Title pages",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1666"
+		},
+		{
+			"seq": 3,
+			"stem": "Adam Naruszewicz - Polska jakiemi narodami byla osadzona w I i II wieku Warsaw 1824-1860 101 MP (Polona ZZK 1 685 A)",
+			"description_en": "1824–1860 Warsaw engraved historical map of peoples inhabiting Polish lands in the 1st and 2nd centuries CE (Polska jakiemi narodami była osadzona w I i II wieku po Chrystusie), after Polish Enlightenment historian Bishop Adam Naruszewicz (1733–1796). National Library of Poland (ZZK 1 685 A), 100.7 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Adam Naruszewicz",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1824–1860",
+			"author_override": "After Adam Naruszewicz (1733–1796), Warsaw, 1824–1860"
+		},
+		{
+			"seq": 5,
+			"stem": "Godfryd Ossowski - Mapa archeologiczna rzeki Wierzycy od Kulic do ujscia Krakow 1880 57 MP (Polona ZZK 9 094)",
+			"description_en": "1880 Kraków color-tinted archaeological river map of the Wierzyca River valley in Pomerania (Mapa archeologiczna r. Wieżycy od w. Kulic do jej ujścia), compiled by archaeologist Godfryd Ossowski (1835–1897) and engraved by Rémy Hausermann (1843–1933). National Library of Poland (ZZK 9 094), 57.4 MP full-resolution scan.",
+			"categories": [
+				"1880 maps",
+				"Gotfryd Ossowski",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"date_override": "1880"
+		},
+		{
+			"seq": 7,
+			"stem": "Plan miasta Kazimierza za Kazimierza Wielkiego historical map Krakow 1869 101 MP (Polona ZZK 1 272)",
+			"description_en": "Monumental 1869 Kraków color-lithographed historical reconstruction plan of medieval Kazimierz (Plan miasta Kazimierza dla zrozumienia stanu w jakim był prawdopodobnie za Kazimierza Wielkiego), based on Andrzej Buchowski (d. 1709) and printed at the Czas lithography press of M. Salb. National Library of Poland (ZZK 1 272), 100.9 MP full-resolution scan.",
+			"categories": [
+				"1869 maps",
+				"Kazimierz",
+				"Old maps of Kraków",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1869",
+			"author_override": "After Andrzej Buchowski (d. 1709), lithographed by M. Salb (Kraków, 1869)"
+		},
+		{
+			"seq": 8,
+			"stem": "Adam Naruszewicz - Polska pod imieniem Scytii za czasow Herodota Warsaw 1824-1860 65 MP (Polona ZZK 1 683 A)",
+			"description_en": "1824–1860 Warsaw engraved historical map of ancient Polish and Eastern European lands under the name Scythia in Herodotus's era (4th century BCE), after Adam Naruszewicz (1733–1796). National Library of Poland (ZZK 1 683 A), 64.9 MP full-resolution scan.",
+			"categories": [
+				"1860 maps",
+				"Adam Naruszewicz",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1824–1860",
+			"author_override": "After Adam Naruszewicz (1733–1796), Warsaw, 1824–1860"
+		},
+		{
+			"seq": 10,
+			"stem": "Plan goroda Kazani color municipal city plan Kazan 1884 162 MP (Polona ZZK 18 560)",
+			"description_en": "Monumental 1884 Kazan color-lithographed official municipal city plan of Kazan (План г. Казани составленный согласно проекта утвержденного в 1884 г.), compiled by M. K. Krylov and printed at the V. M. Klyuchnikov typolithography press. National Library of Poland (ZZK 18 560), 162.1 MP full-resolution scan.",
+			"categories": [
+				"1884 maps",
+				"Old maps of Kazan",
+				"Russian-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1884",
+			"author_override": "Compiled by M. K. Krylov, printed by V. M. Klyuchnikov (Kazan, 1884)"
+		},
+		{
+			"seq": 11,
+			"stem": "Adam Naruszewicz - Polska pod wplywem Gotow w III do V wieku Warsaw 1824-1860 46 MP (Polona 15 III)",
+			"description_en": "1824–1860 Warsaw engraved historical map of Polish lands under Gothic influence during the 3rd–5th centuries CE (Polska pod wpływem Gotów), after Adam Naruszewicz (1733–1796). Provincial Public Library in Lublin (15/III), 46.1 MP scan.",
+			"categories": [
+				"1860 maps",
+				"Adam Naruszewicz",
+				"Old maps of Poland",
+				"Polish-language maps"
+			],
+			"allow_anonymous_override": true,
+			"date_override": "1824–1860",
+			"author_override": "After Adam Naruszewicz (1733–1796), Warsaw, 1824–1860"
+		},
+		{
+			"seq": 13,
+			"stem": "Daniel Chodowiecki - Captain James Cook received by King George III etching 1790 26 MP (Polona G.990 Sz.)",
+			"description_en": "1790 historical etching depicting British explorer Captain James Cook received with honor by King George III of Great Britain (Cook der Entdecker, vom Könige von England ehrenvoll empfangen), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.990/Sz.), 25.9 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"James Cook",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1790"
+		},
+		{
+			"seq": 14,
+			"stem": "Johann Elias Ridinger - Auer Ochse im Zorn charging European bison engraving 1738 56 MP (Polona G.11340 II)",
+			"description_en": "1738 Augsburg wildlife copperplate engraving titled Auer Ochse im Zorn depicting an enraged wild European bison/aurochs charging in a forest clearing, by Johann Elias Ridinger (1698–1767). National Library of Poland (G.11340/II), 56.2 MP full-resolution scan.",
+			"categories": [
+				"Johann Elias Ridinger",
+				"Bison bonasus",
+				"1738 prints",
+				"National Library of Poland"
+			],
+			"date_override": "1738"
+		},
+		{
+			"seq": 15,
+			"stem": "Daniel Chodowiecki - Centi Folium Stultorum Complimentir-Narr etching 1782 (Polona G.1350 Sz.)",
+			"description_en": "1782 satirical etching illustrating Complimentir-Narr / Fou Complimenteur (Plate 10) for Abraham a Sancta Clara's Centi-Folium Stultorum, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1350/Sz.), 8.6 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1782"
+		},
+		{
+			"seq": 16,
+			"stem": "Daniel Chodowiecki - Die Freundschaft Amitie etching 1793 26 MP (Polona G.943 Sz.)",
+			"description_en": "1793 allegorical pastoral etching titled Die Freundschaft / Amitié (Plate 1), etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.943/Sz.), 26.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1790s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1793"
+		},
+		{
+			"seq": 17,
+			"stem": "Honore Daumier - Laisser un homme quatre heures avec trois brigands d enfants lithograph Paris 1839 (Polona G.68852 I)",
+			"description_en": "1839 Paris comic domestic lithograph showing an exasperated father left alone with three noisy children, drawn by Honoré Daumier (1808–1879) and published by Gabriel Aubert. National Library of Poland (G.68852/I), 8.9 MP scan.",
+			"categories": [
+				"Lithographs by Honoré Daumier",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 19,
+			"stem": "Honore Daumier - Visite d un Creancier lithograph Paris 1839 (Polona G.68862 I)",
+			"description_en": "1839 Paris satirical lithograph titled Visite d'un Créancier (Mais enfin, me devez-vous ou ne me devez-vous pas?), drawn by Honoré Daumier (1808–1879) and published by Gabriel Aubert. National Library of Poland (G.68862/I), 9.5 MP scan.",
+			"categories": [
+				"Lithographs by Honoré Daumier",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 20,
+			"stem": "Honore Daumier - Appuyez fort ca fait rentrer la bosse lithograph Paris 1839 (Polona G.68865 I)",
+			"description_en": "1839 Paris comic lithograph (Appuyez fort ça fait rentrer la bosse), drawn by Honoré Daumier (1808–1879) and published by Gabriel Aubert. National Library of Poland (G.68865/I), 9.5 MP scan.",
+			"categories": [
+				"Lithographs by Honoré Daumier",
+				"1830s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1839"
+		},
+		{
+			"seq": 21,
+			"stem": "Daniel Chodowiecki - Illustration to Isabelle de Montolieu Caroline de Lichtfield etching 1786 (Polona G.1173 Sz.)",
+			"description_en": "1786 book illustration etching for Isabelle de Montolieu's sentimental novel Caroline de Lichtfield, etched by Daniel Chodowiecki (1726–1801). National Library of Poland (G.1173/Sz.), 10.1 MP scan.",
+			"categories": [
+				"Etchings by Daniel Chodowiecki",
+				"1780s prints",
+				"National Library of Poland"
+			],
+			"date_override": "1786"
+		},
+		{
+			"seq": 22,
+			"stem": "Jan Mieczkowski - Portrait of Maria and Teresa Oborska Warsaw 1868 (Polona F.120901 AFF.III-151)",
+			"description_en": "December 1868 Warsaw carte-de-visite albumen double portrait of Maria and Teresa Oborska, photographed by Jan Mieczkowski (1830–1889). National Library of Poland (F.120901/AFF.III-151), 4.0 MP scan.",
+			"categories": [
+				"Jan Mieczkowski",
+				"1868 photographs"
+			],
+			"date_override": "1868-12"
+		},
+		{
+			"seq": 23,
+			"stem": "Karol Beyer - Wystawa starozytnosci w Krakowie 1858-1859 Plate 28 historic Polish swords 1859 73 MP (Polona F.120117 V)",
+			"description_en": "1859 large-format folio albumen photograph (Plate 28: historic Polish swords and halberds) from pioneer Polish photographer Karol Beyer's (1818–1877) landmark documentary album Wystawa starożytności i zabytków sztuki w Krakowie 1858/1859. National Library of Poland (F.120117/V), 72.8 MP full-resolution scan.",
+			"categories": [
+				"Karol Beyer",
+				"1859 photographs",
+				"Kraków",
+				"National Library of Poland"
+			],
+			"date_override": "1859"
+		},
+		{
+			"seq": 25,
+			"stem": "Karol Beyer - Portrait of an unidentified gentleman Warsaw 1860-1865 (Polona F.2678 W)",
+			"description_en": "1860–1865 Warsaw oval carte-de-visite albumen studio portrait of a seated gentleman, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2678/W), 4.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"Warsaw in the 1860s"
+			],
+			"date_override": "1860–1865"
+		},
+		{
+			"seq": 26,
+			"stem": "Karol Beyer - Portrait of an unidentified lady in plaid shawl Warsaw ca 1860 (Polona F.13948)",
+			"description_en": "Ca. 1860 Warsaw carte-de-visite albumen studio portrait of a lady wearing a plaid shawl, photographed by Karol Beyer (1818–1877). National Library of Poland (F.13948), 1.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1860 photographs"
+			],
+			"date_override": "ca. 1860"
+		},
+		{
+			"seq": 27,
+			"stem": "Karol Beyer - Full-length portrait of Count Jozef Badeni Warsaw ca 1865 (Polona F.15060)",
+			"description_en": "Ca. 1865 Warsaw full-length carte-de-visite albumen studio portrait of Count Józef Badeni, photographed by Karol Beyer (1818–1877). National Library of Poland (F.15060), 4.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1865 photographs"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 28,
+			"stem": "Karol Beyer - Portrait of Jakub Piotrowski Warsaw 1861 (Polona F.2602)",
+			"description_en": "1861 Warsaw full-length albumen studio portrait of Jakub Piotrowski wearing a patriotic armband, photographed by Karol Beyer (1818–1877). National Library of Poland (F.2602), 1.0 MP scan.",
+			"categories": [
+				"Karol Beyer",
+				"1861 photographs"
+			],
+			"date_override": "1861"
+		},
+		{
+			"seq": 30,
+			"stem": "Frederic Chopin arr. Rudolf Bibl - Sechs Praludien Op. 28 for harmonium and piano cover Berlin 1880-1885 (Polona Mus.III.113.074)",
+			"description_en": "1880–1885 Berlin decorative lithographed sheet music cover for six Preludes from Frédéric Chopin's Op. 28 arranged for harmonium and piano by Viennese court organist and composer Rudolf Bibl (1832–1902), published by Schlesinger (Robert Lienau). National Library of Poland (Mus.III.113.074), 13.4 MP scan.",
+			"categories": [
+				"Frédéric Chopin",
+				"German-language sheet music",
+				"1880s music",
+				"National Library of Poland"
+			],
+			"date_override": "1880–1885"
+		},
+		{
+			"seq": 31,
+			"stem": "Johann Baptist Cramer - Rondeau a la walse Op. 84 title page Vienna Artaria 1836 (Polona Mus.III.94.931)",
+			"description_en": "1836 Vienna engraved sheet music title page for Johann Baptist Cramer's (1771–1858) Rondeau à la walse for piano, Op. 84, published by Artaria & Comp. National Library of Poland (Mus.III.94.931), 20.0 MP scan.",
+			"categories": [
+				"Johann Baptist Cramer",
+				"French-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1836"
+		},
+		{
+			"seq": 32,
+			"stem": "Johann Baptist Cramer - Etudes pour le piano forte Book 1 portrait cover Leipzig Siegel ca 1870 (Polona Mus.III.87.331)",
+			"description_en": "Ca. 1870 Leipzig lithographed portrait sheet music cover for Johann Baptist Cramer's (1771–1858) celebrated Etudes pour le piano forte, Book 1, published by C. F. W. Siegel. National Library of Poland (Mus.III.87.331), 20.0 MP scan.",
+			"categories": [
+				"Johann Baptist Cramer",
+				"French-language sheet music",
+				"1870s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1870"
+		},
+		{
+			"seq": 33,
+			"stem": "Johann Baptist Cramer - Etudes pour le piano forte Book 4 title page Vienna Haslinger 1824 (Polona Mus.III.82.140 4)",
+			"description_en": "1824 Vienna engraved title page for Johann Baptist Cramer's (1771–1858) Etudes pour le piano forte (Exercices doigtés), Book 4, published by Tobias Haslinger. National Library of Poland (Mus.III.82.140/4), 13.3 MP scan.",
+			"categories": [
+				"Johann Baptist Cramer",
+				"French-language sheet music",
+				"1820s music",
+				"National Library of Poland"
+			],
+			"date_override": "1824"
+		},
+		{
+			"seq": 34,
+			"stem": "Johann Baptist Cramer - Etudes pour le Piano-Forte Book 2 portrait cover Leipzig Peters 1834 (Polona Mus.III.94.726)",
+			"description_en": "1834 Leipzig engraved portrait title page for Johann Baptist Cramer's (1771–1858) Etudes pour le Piano-Forte, Book 2, published by C. F. Peters. National Library of Poland (Mus.III.94.726), 21.5 MP scan.",
+			"categories": [
+				"Johann Baptist Cramer",
+				"French-language sheet music",
+				"1830s music",
+				"National Library of Poland"
+			],
+			"date_override": "1834"
+		},
+		{
+			"seq": 35,
+			"stem": "Jozef Nowakowski and Karol Kucz - Tesknota mazurek dedicated to Kornelia Hollosy Warsaw Sennewald ca 1865 (Polona Mus.III.99.376 Cim.)",
+			"description_en": "Ca. 1865 Warsaw decorative sheet music cover for Józef Nowakowski's (1800–1865) song-mazurka Tęsknota (lyrics by Karol Kucz, dedicated to Hungarian opera soprano Kornélia Hollósy), published by Gustaw Sennewald. National Library of Poland (Mus.III.99.376 Cim.), 11.6 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"Polish-language sheet music",
+				"1860s music",
+				"National Library of Poland"
+			],
+			"date_override": "ca. 1865"
+		},
+		{
+			"seq": 36,
+			"stem": "Jozef Nowakowski - Six mazourkas Op. 15 title page Vienna Mechetti ca 1840 (Polona BJ Muz. 14448 III)",
+			"description_en": "Ca. 1840 Vienna imperial-eagle engraved title page for Polish composer Józef Nowakowski's (1800–1865) Six mazourkas for piano, Op. 15, published by Pietro Mechetti. Jagiellonian Library (BJ Muz. 14448 III), 11.7 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"French-language sheet music",
+				"1840s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "ca. 1840"
+		},
+		{
+			"seq": 37,
+			"stem": "Jozef Nowakowski - Regrets Morceau de salon Op. 58 floral cover Warsaw Gebethner i Wolff 1860-1880 (Polona BJ Muz. 4474 III)",
+			"description_en": "1860–1880 Warsaw floral lithographed sheet music cover for Józef Nowakowski's (1800–1865) piano piece Regrets, Op. 58, published by Gebethner & Wolff. Jagiellonian Library (BJ Muz. 4474 III), 15.5 MP scan.",
+			"categories": [
+				"Józef Nowakowski",
+				"French-language sheet music",
+				"1870s music",
+				"Biblioteka Jagiellońska"
+			],
+			"date_override": "1860–1880"
+		}
+	]
+}
